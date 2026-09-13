@@ -93,6 +93,23 @@ def list_audit(
     return {"count": len(items), "results": items}
 
 
+@router.get("/stats/")
+def resource_stats(request: Request, language: Language = Depends(get_language)) -> dict[str, int]:
+    _actor(request, language)
+    content = get_content(force_reload=True)
+    return {
+        "complexities": len(content.complexities),
+        "sections": len(content.sections),
+        "axes": len(content.axes),
+        "conditioners": len(content.conditioners),
+        "ideologies": len(content.ideologies),
+        "tags": len(content.tags),
+        "religions": len(content.religions),
+        "countries": len(content.countries),
+        "regions": len(content.regions),
+    }
+
+
 @router.post("/media/upload-url/")
 def create_upload_url(
     payload: UploadUrlRequest,

@@ -60,7 +60,9 @@ class StructureApiTestCase(BaseTestCase):
         axis = next(item for item in response.json()["results"] if item["uuid"] == AXIS_UUID)
 
         self.assertEqual(len(axis["condition_rules"]), 1)
-        self.assertEqual(axis["condition_rules"][0]["conditioner"]["uuid"], CONDITIONER_UUID)
+        rule = axis["condition_rules"][0]
+        self.assertEqual(rule["conditioner"]["uuid"], CONDITIONER_UUID)
+        self.assertEqual(rule["conditioner"]["condition_rules"], [])
 
     def test_list_conditioners_by_complexity(self) -> None:
         response = self.api().get(f"/api/structure/conditioners/{COMPLEXITY_UUID}/aggregated/")

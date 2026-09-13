@@ -377,6 +377,30 @@ class ImportContentTestCase(BaseTestCase):
         self.assertEqual(len(content.axes), 2)
         self.assertEqual(len(content.rules), 3)
 
+    def test_module_entrypoint_dispatches_import_content(self) -> None:
+        from app.cli.__main__ import main as cli_main
+        from app.services.content_cache import get_content
+
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            self._write_fixtures(directory)
+
+            exit_code = cli_main(
+                [
+                    "import-content",
+                    "--fixtures",
+                    str(directory),
+                    "--media",
+                    str(directory),
+                    "--skip-media",
+                ]
+            )
+
+        self.assertEqual(exit_code, 0)
+        content = get_content(force_reload=True)
+        self.assertEqual(len(content.ideologies), 1)
+        self.assertEqual(len(content.axes), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

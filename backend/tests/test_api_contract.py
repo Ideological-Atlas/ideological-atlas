@@ -104,6 +104,11 @@ class ApiContractTestCase(unittest.TestCase):
             ("GET", "/api/answers/completed/{}"),
             ("GET", "/api/answers/completed/{}/affinity"),
             ("POST", "/api/answers/completed/{}/copy"),
+            ("GET", "/api/admin/stats"),
+            ("GET", "/api/admin/audit"),
+            ("POST", "/api/admin/tags"),
+            ("DELETE", "/api/admin/tags/{}"),
+            ("POST", "/api/admin/conditioners/{}/rules"),
         }
 
         backend = {

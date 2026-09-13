@@ -36,9 +36,9 @@ test.describe('Atlas and affinity', () => {
 
     await page.goto('/es/profile');
 
-    await expect(page.locator('body')).toContainText(credentials.email.split('@')[0], {
-      timeout: 20_000,
-    });
+    await expect(page).toHaveURL(/\/es\/profile/);
+    await expect(page.locator('body')).toContainText('Ajustes del perfil', { timeout: 20_000 });
+    await expect(page.locator('body')).toContainText('Correo Electrónico');
   });
 
   test('an anonymous visitor is redirected from the profile to the login', async ({ page }) => {

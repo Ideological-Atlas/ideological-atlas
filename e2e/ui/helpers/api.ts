@@ -112,3 +112,8 @@ export async function firstIdeologyUuid(): Promise<string> {
   const listing = await api<{ results: { uuid: string }[] }>('/api/ideologies/');
   return listing.results[0].uuid;
 }
+
+export async function firstIdeology(): Promise<{ uuid: string; name: string }> {
+  const listing = await api<{ results: { uuid: string; name: string }[] }>('/api/ideologies/');
+  return { uuid: listing.results[0].uuid, name: listing.results[0].name };
+}

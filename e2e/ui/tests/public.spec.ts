@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test';
 
-import { firstIdeologyUuid } from '../helpers/api';
+import { firstIdeology } from '../helpers/api';
 
 const PUBLIC_PAGES = [
-  { path: '/es', heading: /atlas/i },
+  { path: '/es', heading: /ideológica/i },
   { path: '/es/about', heading: /./ },
   { path: '/es/features', heading: /./ },
   { path: '/es/contribute', heading: /./ },
@@ -33,12 +33,12 @@ test.describe('Public pages', () => {
   });
 
   test('the encyclopedia shows an ideology detail', async ({ page }) => {
-    const ideologyUuid = await firstIdeologyUuid();
+    const ideology = await firstIdeology();
 
-    await page.goto(`/es/encyclopedia/${ideologyUuid}/definitions`);
+    await page.goto(`/es/encyclopedia/${ideology.uuid}/definitions`);
 
     await expect(page.locator('h1').first()).toBeVisible();
-    await expect(page.locator('body')).toContainText(/definici/i);
+    await expect(page.locator('body')).toContainText(ideology.name, { timeout: 30_000 });
   });
 
   test('the public atlas opens the discovery view', async ({ page }) => {

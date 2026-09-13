@@ -1,5 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
+const browserChannel = process.env.E2E_BROWSER_CHANNEL;
+
 export default defineConfig({
   testDir: './tests',
   timeout: 60_000,
@@ -14,6 +16,7 @@ export default defineConfig({
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
+    ...(browserChannel ? { channel: browserChannel as 'chrome' } : {}),
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
 });

@@ -563,21 +563,21 @@ class Importer:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="python -m app.cli")
-    subparsers = parser.add_subparsers(dest="command", required=True)
+    arguments = list(sys.argv[1:] if argv is None else argv)
+    if arguments and arguments[0] == "import-content":
+        arguments = arguments[1:]
 
-    import_parser = subparsers.add_parser("import-content", help="Load the fixtures into DynamoDB")
-    import_parser.add_argument("--fixtures", default="../content/fixtures")
-    import_parser.add_argument("--media", default="../content/fixtures/flags")
-    import_parser.add_argument("--bucket", default=None)
-    import_parser.add_argument("--skip-media", action="store_true")
-    import_parser.add_argument("--publish", action="store_true")
+    parser = argparse.ArgumentParser(
+        prog="python -m app.cli import-content",
+        description="Load the fixtures into DynamoDB",
+    )
+    parser.add_argument("--fixtures", default="../content/fixtures")
+    parser.add_argument("--media", default="../content/fixtures/flags")
+    parser.add_argument("--bucket", default=None)
+    parser.add_argument("--skip-media", action="store_true")
+    parser.add_argument("--publish", action="store_true")
 
-    args = parser.parse_args(argv)
-
-    if args.command != "import-content":
-        parser.print_help()
-        return 1
+    args = parser.parse_args(arguments)
 
     fixtures_dir = Path(args.fixtures).resolve()
     media_dir = Path(args.media).resolve()

@@ -11,7 +11,7 @@ test.describe('Authentication', () => {
     await page.locator('#email').fill(email);
     await page.locator('#password').fill(password);
     await page.locator('#confirmPassword').fill(password);
-    await page.getByRole('button', { name: 'Registrarse' }).click();
+    await page.locator('button[type="submit"]').click();
 
     await page.waitForURL(/\/es\//, { timeout: 20_000 });
 
@@ -19,10 +19,11 @@ test.describe('Authentication', () => {
     await page.goto(`/es/verify/${verificationToken}`);
     await expect(page.locator('body')).toContainText(/verific/i, { timeout: 20_000 });
 
+    await page.context().clearCookies();
     await page.goto('/es/login');
     await page.locator('#username').fill(email);
     await page.locator('#password').fill(password);
-    await page.getByRole('button', { name: 'Iniciar Sesión' }).click();
+    await page.locator('button[type="submit"]').click();
 
     await page.waitForURL(/\/es\/(atlas|welcome)/, { timeout: 20_000 });
     await expect(page.locator('body')).toContainText(/atlas/i);
@@ -32,11 +33,9 @@ test.describe('Authentication', () => {
     await page.goto('/es/login');
     await page.locator('#username').fill('nadie@example.com');
     await page.locator('#password').fill('WrongPassword1!');
-    await page.getByRole('button', { name: 'Iniciar Sesión' }).click();
+    await page.locator('button[type="submit"]').click();
 
-    await expect(page.locator('[role="alert"], .text-destructive').first()).toBeVisible({
-      timeout: 20_000,
-    });
+    await expect(page.getByText(/credenciales incorrectas/i)).toBeVisible({ timeout: 20_000 });
   });
 
   test('reset the password with the link from the email', async ({ page }) => {
@@ -44,7 +43,7 @@ test.describe('Authentication', () => {
 
     await page.goto('/es/forgot-password');
     await page.locator('#email').fill(email);
-    await page.getByRole('button').first().click();
+    await page.locator('button[type="submit"]').click();
 
     const resetToken = await waitForEmailToken(email, '/reset-password/');
     await page.goto(`/es/reset-password/${resetToken}`);
@@ -54,12 +53,12 @@ test.describe('Authentication', () => {
     if ((await passwordInputs.count()) > 1) {
       await passwordInputs.nth(1).fill('BrandNewPass9!');
     }
-    await page.getByRole('button').first().click();
+    await page.locator('button[type="submit"]').click();
 
     await page.goto('/es/login');
     await page.locator('#username').fill(email);
     await page.locator('#password').fill('BrandNewPass9!');
-    await page.getByRole('button', { name: 'Iniciar Sesión' }).click();
+    await page.locator('button[type="submit"]').click();
 
     await page.waitForURL(/\/es\/(atlas|welcome)/, { timeout: 20_000 });
   });

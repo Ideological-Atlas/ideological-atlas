@@ -1,16 +1,13 @@
 'use client';
 
-import { useMemo, useState, useTransition } from 'react';
+import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
 
 import { deleteResource, saveResource } from '@/app/[locale]/admin/actions';
 import type { AdminField, AdminResource } from '@/lib/admin/config';
-
-export type AdminOption = { value: string | number; label: string };
+import { fetchResourceOptions, fetchResourceRows, type AdminOption } from '@/lib/admin/client';
 
 type Props = {
   resource: AdminResource;
-  rows: Record<string, unknown>[];
-  options: Record<string, AdminOption[]>;
   conditionerTypes: AdminOption[];
 };
 
@@ -65,24 +62,66 @@ function buildPayload(resource: AdminResource, values: Record<string, unknown>) 
   return payload;
 }
 
-export function ResourceManager({ resource, rows, options, conditionerTypes }: Props) {
+export function ResourceManager({ resource, conditionerTypes }: Props) {
   const [editing, setEditing] = useState<Record<string, unknown> | null>(null);
   const [values, setValues] = useState<Record<string, unknown>>(() => initialValues(resource));
   const [error, setError] = useState<string | null>(null);
+  const [rows, setRows] = useState<Record<string, unknown>[]>([]);
+  const [options, setOptions] = useState<Record<string, AdminOption[]>>({});
+  const [loading, setLoading] = useState(true);
   const [pending, startTransition] = useTransition();
 
   const typeOptions = useMemo(() => conditionerTypes, [conditionerTypes]);
+
+  const loadRows = useCallback(async () => {
+    try {
+      const page = await fetchResourceRows(resource.key);
+      setRows(page.results);
+      setError(null);
+    } catch (caught) {
+      setError(caught instanceof Error ? caught.message : 'Could not load the records');
+    } finally {
+      setLoading(false);
+    }
+  }, [resource.key]);
+
+  useEffect(() => {
+    void loadRows();
+  }, [loadRows]);
+
+  const loadOptions = useCallback(async () => {
+    const keys = new Set<string>();
+    for (const field of resource.fields) {
+      if (field.optionsFrom) {
+        keys.add(field.optionsFrom);
+      }
+    }
+
+    const entries = await Promise.all(
+      Array.from(keys).map(async key => {
+        try {
+          return [key, await fetchResourceOptions(key)] as const;
+        } catch {
+          return [key, [] as AdminOption[]] as const;
+        }
+      }),
+    );
+
+    setOptions(Object.fromEntries(entries));
+  }, [resource.fields]);
 
   const openCreate = () => {
     setEditing({});
     setValues(initialValues(resource));
     setError(null);
+    void loadOptions();
   };
 
   const openEdit = (row: Record<string, unknown>) => {
     setEditing(row);
     setValues(initialValues(resource, row));
     setError(null);
+    void loadOptions();
   };
 
   const close = () => {
@@ -99,6 +138,7 @@ export function ResourceManager({ resource, rows, options, conditionerTypes }: P
       try {
         await saveResource(resource.key, resource.idField, id, payload);
         close();
+        await loadRows();
       } catch (caught) {
         setError(caught instanceof Error ? caught.message : 'Could not save');
       }
@@ -110,6 +150,7 @@ export function ResourceManager({ resource, rows, options, conditionerTypes }: P
     startTransition(async () => {
       try {
         await deleteResource(resource.key, id);
+        await loadRows();
       } catch (caught) {
         setError(caught instanceof Error ? caught.message : 'Could not delete');
       }
@@ -281,7 +322,13 @@ export function ResourceManager({ resource, rows, options, conditionerTypes }: P
                 </td>
               </tr>
             ))}
-            {rows.length === 0 ? (
+            {loading ? (
+              <tr>
+                <td className="text-muted-foreground px-3 py-6 text-center" colSpan={6}>
+                  Loading…
+                </td>
+              </tr>
+            ) : rows.length === 0 ? (
               <tr>
                 <td className="text-muted-foreground px-3 py-6 text-center" colSpan={6}>
                   No records yet.

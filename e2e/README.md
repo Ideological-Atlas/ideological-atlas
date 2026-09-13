@@ -46,6 +46,8 @@ pnpm test
 
 Environment variables: `E2E_BASE_URL` (defaults to `http://localhost:3000`),
 `E2E_API_BASE_URL`, `E2E_MAILPIT_URL`, `E2E_ADMIN_EMAIL`, `E2E_ADMIN_PASSWORD`.
+Set `E2E_BROWSER_CHANNEL=chrome` to drive an installed Google Chrome instead of the bundled
+Chromium build.
 
 The UI suite drives the backend against the same local database; every test prepares the state it
 needs, so it can be run repeatedly against the development environment.

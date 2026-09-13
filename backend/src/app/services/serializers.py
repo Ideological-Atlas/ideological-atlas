@@ -3,7 +3,7 @@ from typing import Any
 from app.services.content_cache import Content, localized
 from app.services.media import media_url
 
-MAX_RULE_DEPTH = 3
+MAX_RULE_DEPTH = 1
 
 
 def serialize_country(item: dict[str, Any], language: str) -> dict[str, Any]:
@@ -91,7 +91,9 @@ def serialize_rule(
         "name": localized(rule, "name", language),
         "description": localized(rule, "description", language),
         "conditioner": (
-            serialize_conditioner(conditioner, language, content, depth) if conditioner else None
+            serialize_conditioner(conditioner, language, content, MAX_RULE_DEPTH)
+            if conditioner
+            else None
         ),
     }
 

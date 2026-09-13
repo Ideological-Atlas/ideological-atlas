@@ -4,13 +4,6 @@ import { revalidatePath } from 'next/cache';
 
 import { adminFetch } from '@/lib/admin/api';
 
-export async function listResource(resource: string, params: Record<string, string> = {}) {
-  const query = new URLSearchParams(params).toString();
-  return adminFetch<{ count: number; results: Record<string, unknown>[] }>(
-    `/api/admin/${resource}/${query ? `?${query}` : ''}`,
-  );
-}
-
 export async function saveResource(resource: string, idField: string, id: unknown, payload: Record<string, unknown>) {
   const isUpdate = id !== undefined && id !== null && id !== '';
   const path = isUpdate ? `/api/admin/${resource}/${id}/` : `/api/admin/${resource}/`;
