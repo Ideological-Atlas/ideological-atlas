@@ -151,7 +151,7 @@ jobs:
       - name: Spell check
         uses: codespell-project/actions-codespell@v2
         with:
-          skip: "*.json,pnpm-lock.yaml,uv.lock,content/fixtures/*"
+          skip: "*.json,pnpm-lock.yaml,uv.lock,*content/fixtures*,*node_modules*,*.venv*,*playwright-report*,*cdk.out*"
 
   e2e-suite:
     name: E2E suite (static checks only)

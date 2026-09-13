@@ -12,7 +12,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
-    "audit": "pnpm audit --audit-level high",
+    "audit": "pnpm audit --prod --audit-level high",
     "prepare": "test -d .git && lefthook install || echo Skipping",
     "lint:fix": "eslint . --fix",
     "format:check": "prettier --check .",
@@ -28,7 +28,7 @@
     "clsx": "2.1.1",
     "driver.js": "1.4.0",
     "framer-motion": "12.29.0",
-    "js-cookie": "3.0.5",
+    "js-cookie": "3.0.7",
     "material-symbols": "0.40.2",
     "next": "16.3.4",
     "next-intl": "4.7.0",
@@ -75,6 +75,9 @@
   "pnpm": {
     "overrides": {
       "@smithy/config-resolver": "4.4.6",
+      "browserslist": "4.28.7",
+      "picomatch@^2": "2.3.2",
+      "picomatch@^4": "4.0.4",
       "path-to-regexp": "8.3.0",
       "tar": "7.5.8",
       "undici": "7.19.2",

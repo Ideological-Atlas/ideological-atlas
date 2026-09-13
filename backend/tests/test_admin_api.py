@@ -237,7 +237,7 @@ class AdminFullCrudTestCase(BaseTestCase):
         created = self.client.post(
             "/api/admin/complexities/",
             headers=self.headers,
-            json={"name_es": "Abstracto", "name_en": "Abstract", "complexity": 5},
+            json={"name_es": "Abstract", "name_en": "Abstract", "complexity": 5},
         )
         self.assertEqual(created.status_code, 201, created.text)
         complexity_uuid = created.json()["uuid"]
@@ -248,7 +248,7 @@ class AdminFullCrudTestCase(BaseTestCase):
         updated = self.client.put(
             f"/api/admin/complexities/{complexity_uuid}/",
             headers=self.headers,
-            json={"name_es": "Muy abstracto", "complexity": 6},
+            json={"name_es": "Very abstract", "complexity": 6},
         )
         self.assertEqual(updated.status_code, 200)
         self.assertEqual(updated.json()["complexity"], 6)

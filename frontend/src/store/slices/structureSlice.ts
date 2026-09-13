@@ -61,8 +61,8 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
               const condAnswersRes = await AnswersService.answersConditionerListList(comp.uuid, 100);
               set(state => {
                 const newCondAnswers = { ...state.conditionerAnswers };
-                condAnswersRes.results.forEach(ans => {
-                  newCondAnswers[ans.conditioner_uuid] = ans.answer;
+                condAnswersRes.results.forEach(answer => {
+                  newCondAnswers[answer.conditioner_uuid] = answer.answer;
                 });
                 return { conditionerAnswers: newCondAnswers };
               });
@@ -84,12 +84,12 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
                   set(state => {
                     const newAnswers = { ...state.answers };
                     if (answersRes.results) {
-                      answersRes.results.forEach(ans => {
-                        newAnswers[ans.axis_uuid] = {
-                          value: ans.value ?? null,
-                          margin_left: ans.margin_left,
-                          margin_right: ans.margin_right,
-                          is_indifferent: ans.is_indifferent,
+                      answersRes.results.forEach(answer => {
+                        newAnswers[answer.axis_uuid] = {
+                          value: answer.value ?? null,
+                          margin_left: answer.margin_left,
+                          margin_right: answer.margin_right,
+                          is_indifferent: answer.is_indifferent,
                         };
                       });
                     }

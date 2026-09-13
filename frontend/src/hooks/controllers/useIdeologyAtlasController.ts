@@ -458,8 +458,8 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
             if (visibilityChecker(axis.condition_rules)) {
               secTotal++;
               totalItems++;
-              const ans = axisAnswers[axis.uuid];
-              if (ans && (ans.value !== null || ans.is_indifferent)) {
+              const answer = axisAnswers[axis.uuid];
+              if (answer && (answer.value !== null || answer.is_indifferent)) {
                 secAnswered++;
                 answeredItems++;
               }
@@ -486,8 +486,8 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
           secAxes.forEach(axis => {
             if (myVisibilityChecker(axis.condition_rules)) {
               totalItems++;
-              const ans = myUserAnswers[axis.uuid];
-              if (ans && (ans.value !== null || ans.is_indifferent)) {
+              const answer = myUserAnswers[axis.uuid];
+              if (answer && (answer.value !== null || answer.is_indifferent)) {
                 answeredItems++;
               }
             }

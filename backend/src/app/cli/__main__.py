@@ -11,7 +11,7 @@ COMMANDS = {
 def main(argv: list[str] | None = None) -> int:
     arguments = list(sys.argv[1:] if argv is None else argv)
     if not arguments or arguments[0] not in COMMANDS:
-        print("Comandos disponibles:", ", ".join(sorted(COMMANDS)))
+        print("Available commands:", ", ".join(sorted(COMMANDS)))
         return 1
     return COMMANDS[arguments[0]](arguments[1:])
 
