@@ -1,0 +1,214 @@
+import unittest
+
+from app.services.affinity import AffinityCalculator
+from app.services.calculation import CalculationItem
+
+COMPLEXITY = "comp1"
+SECTION = "sec1"
+
+
+def axis_item(value=None, margin_left=0, margin_right=0, is_indifferent=False):
+    return CalculationItem(
+        type="axis",
+        value=value,
+        is_indifferent=is_indifferent,
+        complexity_uuid=COMPLEXITY,
+        section_uuid=SECTION,
+        margin_left=margin_left,
+        margin_right=margin_right,
+    )
+
+
+class AffinityCalculatorTestCase(unittest.TestCase):
+    def test_unmatched_axes_return_null(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(50)}, {"axis_2": axis_item(50)}
+        ).calculate_detailed()
+
+        self.assertIsNone(result["total"])
+        self.assertIsNone(result["complexities"][0]["affinity"])
+
+    def test_partial_overlap_union(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(10), "axis_2": axis_item(10)},
+            {"axis_1": axis_item(10)},
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 100.0)
+
+    def test_empty_users(self) -> None:
+        self.assertIsNone(AffinityCalculator({}, {}).calculate_detailed()["total"])
+
+    def test_mutual_indifference(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(is_indifferent=True)},
+            {"axis_1": axis_item(is_indifferent=True)},
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 100.0)
+
+    def test_one_sided_indifference(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(50)}, {"axis_1": axis_item(is_indifferent=True)}
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 51.0)
+
+    def test_gap_logic_min2_greater_max1(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(10)}, {"axis_1": axis_item(40)}
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 36.12)
+
+    def test_gap_logic_min1_greater_max2(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(40)}, {"axis_1": axis_item(10)}
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 36.12)
+
+    def test_contact_distance_v1_less_than_v2(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(10, 5, 5)}, {"axis_1": axis_item(14, 5, 5)}
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 68.0)
+
+    def test_contact_distance_v1_greater_than_v2(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(20, 5, 5)}, {"axis_1": axis_item(15, 5, 5)}
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 62.5)
+
+    def test_perfect_match(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(50)}, {"axis_1": axis_item(50)}
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 100.0)
+
+    def test_large_gap_zero_score(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(-100)}, {"axis_1": axis_item(100)}
+        ).calculate_detailed()
+
+        self.assertEqual(result["total"], 0.0)
+
+    def test_missing_complexity_is_ignored(self) -> None:
+        result = AffinityCalculator(
+            {"bad_key": None},
+            {"no_complexity": CalculationItem(type="axis", value=50, complexity_uuid=None)},
+        ).calculate_detailed()
+
+        self.assertIsNone(result["total"])
+
+    def test_orphaned_axis_without_section(self) -> None:
+        data = {
+            "axis_no_section": CalculationItem(
+                type="axis", value=50, complexity_uuid=COMPLEXITY, section_uuid=None
+            )
+        }
+        result = AffinityCalculator(data, {}).calculate_detailed()
+
+        self.assertEqual(len(result["complexities"][0]["sections"]), 0)
+
+    def test_conditioner_modifier_mechanics(self) -> None:
+        data_a = {
+            "base_axis": CalculationItem(
+                type="axis",
+                value=50,
+                is_indifferent=True,
+                complexity_uuid=COMPLEXITY,
+                section_uuid=SECTION,
+            ),
+            "cond_match": CalculationItem(
+                type="conditioner", value="yes", complexity_uuid=COMPLEXITY
+            ),
+            "cond_mismatch": CalculationItem(
+                type="conditioner", value="yes", complexity_uuid=COMPLEXITY
+            ),
+            "cond_indiff": CalculationItem(
+                type="conditioner",
+                value="yes",
+                is_indifferent=True,
+                complexity_uuid=COMPLEXITY,
+            ),
+            "cond_missing_in_b": CalculationItem(
+                type="conditioner", value="yes", complexity_uuid=COMPLEXITY
+            ),
+        }
+        data_b = {
+            "base_axis": CalculationItem(
+                type="axis", value=50, complexity_uuid=COMPLEXITY, section_uuid=SECTION
+            ),
+            "cond_match": CalculationItem(
+                type="conditioner", value="yes", complexity_uuid=COMPLEXITY
+            ),
+            "cond_mismatch": CalculationItem(
+                type="conditioner", value="no", complexity_uuid=COMPLEXITY
+            ),
+            "cond_indiff": CalculationItem(
+                type="conditioner", value="yes", complexity_uuid=COMPLEXITY
+            ),
+        }
+
+        result = AffinityCalculator(data_a, data_b).calculate_detailed()
+        complexity = result["complexities"][0]
+
+        self.assertEqual(complexity["base_affinity"], 51.0)
+        self.assertEqual(complexity["conditioner_modifier"], 2.5)
+        self.assertEqual(result["total"], 53.5)
+
+    def test_conditioner_caps(self) -> None:
+        data_a = {
+            "base": axis_item(50),
+            **{
+                f"cond_{index}": CalculationItem(
+                    type="conditioner", value="yes", complexity_uuid=COMPLEXITY
+                )
+                for index in range(10)
+            },
+        }
+        data_b = {
+            "base": axis_item(50),
+            **{
+                f"cond_{index}": CalculationItem(
+                    type="conditioner", value="no", complexity_uuid=COMPLEXITY
+                )
+                for index in range(10)
+            },
+        }
+
+        result = AffinityCalculator(data_a, data_b).calculate_detailed()
+
+        self.assertEqual(result["complexities"][0]["conditioner_modifier"], -20.0)
+        self.assertEqual(result["total"], 80.0)
+
+    def test_multiple_complexities_average(self) -> None:
+        data_a = {
+            "axis_a": CalculationItem(
+                type="axis", value=0, complexity_uuid="low", section_uuid="s1"
+            ),
+            "axis_b": CalculationItem(
+                type="axis", value=100, complexity_uuid="high", section_uuid="s2"
+            ),
+        }
+        data_b = {
+            "axis_a": CalculationItem(
+                type="axis", value=0, complexity_uuid="low", section_uuid="s1"
+            ),
+            "axis_b": CalculationItem(
+                type="axis", value=0, complexity_uuid="high", section_uuid="s2"
+            ),
+        }
+
+        result = AffinityCalculator(data_a, data_b).calculate_detailed()
+
+        self.assertIsInstance(result["total"], float)
+        self.assertEqual(len(result["complexities"]), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

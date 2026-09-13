@@ -1,0 +1,180 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  backend:
+    name: Backend
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        working-directory: backend
+        run: uv sync --group dev
+
+      - name: Ruff
+        working-directory: backend
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: Mypy
+        working-directory: backend
+        run: uv run mypy src
+
+      - name: Bandit
+        working-directory: backend
+        run: uv run bandit -c pyproject.toml -q -r src
+
+      - name: Tests with coverage
+        working-directory: backend
+        run: |
+          uv run coverage run -m unittest discover -s tests -t .
+          uv run coverage xml
+
+      - name: Upload coverage
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-coverage
+          path: backend/coverage.xml
+          if-no-files-found: error
+
+  frontend:
+    name: Frontend
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "pnpm"
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - name: Install dependencies
+        working-directory: frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Formatting
+        working-directory: frontend
+        run: pnpm exec prettier --check .
+
+      - name: Linting
+        working-directory: frontend
+        run: pnpm run lint
+
+      - name: Type checking
+        working-directory: frontend
+        run: pnpm run typecheck
+
+      - name: Security audit
+        working-directory: frontend
+        run: pnpm audit --audit-level=high
+
+      - name: Build check
+        working-directory: frontend
+        run: pnpm run build
+        env:
+          SKIP_ENV_VALIDATION: "1"
+
+  infrastructure:
+    name: Infrastructure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        working-directory: infra/cdk
+        run: uv sync --group dev
+
+      - name: Ruff
+        working-directory: infra/cdk
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: CDK tests
+        working-directory: infra/cdk
+        env:
+          JSII_SILENCE_WARNING_UNTESTED_NODE_VERSION: "1"
+        run: uv run python -m unittest discover -s tests -t .
+
+  security:
+    name: Security
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Secret scanning
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Spell check
+        uses: codespell-project/actions-codespell@v2
+        with:
+          skip: "*.json,pnpm-lock.yaml,uv.lock,content/fixtures/*"
+
+  e2e-suite:
+    name: E2E suite (static checks only)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install dependencies
+        working-directory: e2e/ui
+        run: pnpm install
+
+      - name: Type check
+        working-directory: e2e/ui
+        run: pnpm exec tsc --noEmit
+
+      - name: Validate specs
+        working-directory: e2e/ui
+        run: pnpm exec playwright test --list
+
+      - name: Compile API suite
+        run: python3 -m py_compile e2e/api/test_e2e_api.py

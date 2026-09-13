@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block subject %}{{ t.base.subject_prefix }}{% endblock %}</title>
+    <style type="text/css">
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; }
+        body { margin: 0; padding: 0; width: 100% !important; height: 100% !important; }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: {{ theme.foreground }}; }
+        a { color: {{ theme.primary }}; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body style="margin: 0; padding: 0;">
+
+    <div style="width: 100%;">
+        <table role="presentation" style="width: 100%; border-collapse: collapse; border: 0; border-spacing: 0;">
+            <tr>
+                <td align="center" style="padding: 40px 0;">
+
+                    <table role="presentation" style="width: 100%; max-width: 600px; border-collapse: collapse; border: 0; border-spacing: 0;">
+                        <tr>
+                            <td style="padding: 0 0 20px 0; text-align: center;">
+                                <img src="{{ site_url }}/logo.png" alt="{{ project_name }}" width="48" height="48" style="display: block; margin: 0 auto; border: 0; outline: none; text-decoration: none;">
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table role="presentation" style="width: 100%; max-width: 600px; border-collapse: separate; border-spacing: 0; background-color: {{ theme.card }}; border-radius: 12px; border: 1px solid {{ theme.border }}; overflow: hidden; box-shadow: 0px 4px 20px rgba(0,0,0,0.25);">
+                        <tr>
+                            <td style="padding: 40px; color: {{ theme.foreground }}; font-size: 16px; line-height: 1.6;">
+                                {% block content %}{% endblock %}
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td style="padding: 30px; background-color: {{ theme.secondary }}; border-top: 1px solid {{ theme.border }}; font-size: 13px; line-height: 1.6; color: {{ theme.muted_foreground }}; text-align: center;">
+                                <p style="margin: 0 0 15px 0;">
+                                    <strong style="color: {{ theme.foreground }};">{{ t.base.doubts }}</strong><br>
+                                    {{ t.base.contact_text }} <a href="mailto:{{ t.base.contact_email }}" style="color: {{ theme.primary }}; font-weight: bold;">{{ t.base.contact_email }}</a> {{ t.base.help_text }}
+                                </p>
+                                <p style="margin: 0 0 15px 0;">
+                                    {{ t.base.thanks }}
+                                </p>
+                                <p style="margin: 0; font-size: 12px; color: {{ theme.muted_foreground }};">
+                                    {{ t.base.footer_reason }} <a href="mailto:{{ t.base.contact_email }}" style="color: {{ theme.primary }};">{{ t.base.contact_email }}</a>.
+                                </p>
+                                 <p style="margin: 15px 0 0 0; font-size: 12px; color: {{ theme.muted_foreground }};">
+                                    © {{ year | default('2026') }} {{ t.base.rights }}
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table role="presentation" style="width: 100%; max-width: 600px; border-collapse: collapse; border: 0; border-spacing: 0;">
+                        <tr>
+                            <td style="padding: 20px 0;"></td>
+                        </tr>
+                    </table>
+
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

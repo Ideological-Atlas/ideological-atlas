@@ -1,0 +1,597 @@
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+from app.core.config import settings
+from app.core.logging import logger
+from app.db.client import table
+from app.db.keys import (
+    axis_key,
+    complexity_key,
+    conditioner_key,
+    content_gsi,
+    country_key,
+    ideology_axis_definition_key,
+    ideology_conditioner_definition_key,
+    ideology_key,
+    region_key,
+    religion_key,
+    section_key,
+    tag_key,
+)
+
+FIXTURE_FILES = {
+    "complexities": "01_complexities.json",
+    "sections": "02_sections.json",
+    "axes": "03_axes.json",
+    "conditioners": "04_conditioners.json",
+    "ideologies": "05_ideologies.json",
+    "axis_definitions": "06_axis_definitions.json",
+    "conditioner_definitions": "07_conditioner_definitions.json",
+    "geography": "08_geography.json",
+    "religions": "09_religions.json",
+    "tags": "10_tags.json",
+    "associations": "11_associations.json",
+}
+
+
+def to_bool(value: Any, default: bool = False) -> bool:
+    if value is None:
+        return default
+    if isinstance(value, bool):
+        return value
+    return str(value).strip().lower() in {"true", "1", "yes"}
+
+
+def to_int(value: Any, default: int = 0) -> int:
+    if value in (None, "", "None"):
+        return default
+    return int(value)
+
+
+def to_optional_int(value: Any) -> int | None:
+    if value in (None, "", "None"):
+        return None
+    return int(value)
+
+
+def to_optional_str(value: Any) -> str | None:
+    if value in (None, "", "None"):
+        return None
+    return str(value)
+
+
+def to_list(value: Any) -> list[Any]:
+    if value in (None, "", "None"):
+        return []
+    if isinstance(value, list):
+        return value
+    if isinstance(value, str):
+        try:
+            parsed = json.loads(value.replace("'", '"'))
+            return parsed if isinstance(parsed, list) else []
+        except json.JSONDecodeError:
+            return []
+    return []
+
+
+def load_fixture(directory: Path, key: str) -> list[dict[str, Any]]:
+    path = directory / FIXTURE_FILES[key]
+    if not path.exists():
+        logger.warning("Fixture %s not found", path)
+        return []
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    return payload if isinstance(payload, list) else []
+
+
+class Importer:
+    def __init__(
+        self, fixtures_dir: Path, media_dir: Path, bucket: str | None, skip_media: bool
+    ) -> None:
+        self.fixtures_dir = fixtures_dir
+        self.media_dir = media_dir
+        self.bucket = bucket
+        self.skip_media = skip_media
+        self.items: list[dict[str, Any]] = []
+        self.counters: dict[str, int] = {}
+
+    def add(self, item: dict[str, Any]) -> None:
+        self.items.append(item)
+        if len(self.items) >= 200:
+            self.flush()
+
+    def flush(self) -> None:
+        if not self.items:
+            return
+        table().batch_put(self.items)
+        self.items = []
+
+    def bump(self, entity: str) -> None:
+        self.counters[entity] = self.counters.get(entity, 0) + 1
+
+    def run(self) -> dict[str, int]:
+        complexities = load_fixture(self.fixtures_dir, "complexities")
+        sections = load_fixture(self.fixtures_dir, "sections")
+        axes = load_fixture(self.fixtures_dir, "axes")
+        conditioners = load_fixture(self.fixtures_dir, "conditioners")
+        ideologies = load_fixture(self.fixtures_dir, "ideologies")
+        axis_definitions = load_fixture(self.fixtures_dir, "axis_definitions")
+        conditioner_definitions = load_fixture(self.fixtures_dir, "conditioner_definitions")
+        geography = load_fixture(self.fixtures_dir, "geography")
+        religions = load_fixture(self.fixtures_dir, "religions")
+        tags = load_fixture(self.fixtures_dir, "tags")
+        associations = load_fixture(self.fixtures_dir, "associations")
+
+        complexity_map = self._import_complexities(complexities)
+        section_map = self._import_sections(sections, complexity_map)
+        axis_map = self._import_axes(axes, section_map)
+        conditioner_map = self._import_conditioners(conditioners, axis_map)
+        religion_map = self._import_named(religions, "RELIGION", religion_key)
+        tag_map = self._import_named(tags, "TAG", tag_key)
+        country_map = self._import_geography(geography)
+
+        self._import_rules(sections, axes, conditioners, section_map, axis_map, conditioner_map)
+        self._import_ideologies(
+            ideologies,
+            associations,
+            country_map,
+            religion_map,
+            tag_map,
+            axis_map,
+            conditioner_map,
+            axis_definitions,
+            conditioner_definitions,
+        )
+
+        self.flush()
+        from app.repositories.content import bump_version
+
+        bump_version()
+        return self.counters
+
+    def _import_complexities(self, entries: list[dict[str, Any]]) -> dict[Any, str]:
+        mapping: dict[Any, str] = {}
+        for entry in entries:
+            if entry["model"] != "ideology.ideologyabstractioncomplexity":
+                continue
+            fields = entry["fields"]
+            identifier = fields["uuid"].replace("-", "")
+            mapping[entry["pk"]] = identifier
+            score = to_int(fields.get("complexity"), 0)
+            item = {
+                **complexity_key(identifier),
+                **content_gsi("COMPLEXITY", f"{score:05d}#{identifier}"),
+                "uuid": identifier,
+                "name_es": fields.get("name_es") or fields.get("name"),
+                "name_en": fields.get("name_en") or fields.get("name"),
+                "description_es": fields.get("description_es") or fields.get("description"),
+                "description_en": fields.get("description_en"),
+                "complexity": score,
+                "visible": to_bool(fields.get("visible"), True),
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump("complexities")
+        return mapping
+
+    def _import_sections(
+        self, entries: list[dict[str, Any]], complexity_map: dict[Any, str]
+    ) -> dict[Any, str]:
+        mapping: dict[Any, str] = {}
+        for entry in entries:
+            if entry["model"] != "ideology.ideologysection":
+                continue
+            fields = entry["fields"]
+            identifier = fields["uuid"].replace("-", "")
+            mapping[entry["pk"]] = identifier
+            item = {
+                **section_key(identifier),
+                **content_gsi("SECTION", f"{(fields.get('name_es') or '').lower()}#{identifier}"),
+                "uuid": identifier,
+                "name_es": fields.get("name_es") or fields.get("name"),
+                "name_en": fields.get("name_en") or fields.get("name"),
+                "description_es": fields.get("description_es") or fields.get("description"),
+                "description_en": fields.get("description_en"),
+                "icon": to_optional_str(fields.get("icon")),
+                "complexity_uuid": complexity_map.get(fields.get("abstraction_complexity")),
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump("sections")
+        return mapping
+
+    def _import_axes(
+        self, entries: list[dict[str, Any]], section_map: dict[Any, str]
+    ) -> dict[Any, str]:
+        mapping: dict[Any, str] = {}
+        for entry in entries:
+            if entry["model"] != "ideology.ideologyaxis":
+                continue
+            fields = entry["fields"]
+            identifier = fields["uuid"].replace("-", "")
+            mapping[entry["pk"]] = identifier
+            item = {
+                **axis_key(identifier),
+                **content_gsi("AXIS", f"{(fields.get('name_es') or '').lower()}#{identifier}"),
+                "uuid": identifier,
+                "name_es": fields.get("name_es") or fields.get("name"),
+                "name_en": fields.get("name_en") or fields.get("name"),
+                "description_es": fields.get("description_es") or fields.get("description"),
+                "description_en": fields.get("description_en"),
+                "left_label_es": fields.get("left_label_es") or fields.get("left_label"),
+                "left_label_en": fields.get("left_label_en") or fields.get("left_label"),
+                "right_label_es": fields.get("right_label_es") or fields.get("right_label"),
+                "right_label_en": fields.get("right_label_en") or fields.get("right_label"),
+                "section_uuid": section_map.get(fields.get("section")),
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump("axes")
+        return mapping
+
+    def _import_conditioners(
+        self, entries: list[dict[str, Any]], axis_map: dict[Any, str]
+    ) -> dict[Any, str]:
+        mapping: dict[Any, str] = {}
+        for entry in entries:
+            if entry["model"] != "ideology.ideologyconditioner":
+                continue
+            fields = entry["fields"]
+            identifier = fields["uuid"].replace("-", "")
+            mapping[entry["pk"]] = identifier
+
+            accepted_es = to_list(fields.get("accepted_values_es")) or to_list(
+                fields.get("accepted_values")
+            )
+            accepted_en = to_list(fields.get("accepted_values_en")) or accepted_es
+            conditioner_type = fields.get("type") or "categorical"
+            if conditioner_type == "axis_range":
+                accepted_es = ["true", "false"]
+                accepted_en = ["true", "false"]
+
+            item = {
+                **conditioner_key(identifier),
+                **content_gsi(
+                    "CONDITIONER", f"{(fields.get('name_es') or '').lower()}#{identifier}"
+                ),
+                "uuid": identifier,
+                "name_es": fields.get("name_es") or fields.get("name"),
+                "name_en": fields.get("name_en") or fields.get("name"),
+                "description_es": fields.get("description_es") or fields.get("description"),
+                "description_en": fields.get("description_en"),
+                "accepted_values_es": accepted_es,
+                "accepted_values_en": accepted_en,
+                "type": conditioner_type,
+                "source_axis_uuid": axis_map.get(fields.get("source_axis")),
+                "axis_min_value": to_optional_int(fields.get("axis_min_value")),
+                "axis_max_value": to_optional_int(fields.get("axis_max_value")),
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump("conditioners")
+        return mapping
+
+    def _import_named(
+        self, entries: list[dict[str, Any]], entity: str, key_builder: Any
+    ) -> dict[Any, str]:
+        mapping: dict[Any, str] = {}
+        for entry in entries:
+            fields = entry["fields"]
+            identifier = fields["uuid"].replace("-", "")
+            mapping[entry["pk"]] = identifier
+            item = {
+                **key_builder(identifier),
+                **content_gsi(entity, f"{(fields.get('name_es') or '').lower()}#{identifier}"),
+                "uuid": identifier,
+                "name_es": fields.get("name_es") or fields.get("name"),
+                "name_en": fields.get("name_en") or fields.get("name"),
+                "description_es": fields.get("description_es") or fields.get("description"),
+                "description_en": fields.get("description_en"),
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump(entity.lower())
+        return mapping
+
+    def _import_geography(self, entries: list[dict[str, Any]]) -> dict[Any, str]:
+        mapping: dict[Any, str] = {}
+        for entry in entries:
+            fields = entry["fields"]
+            identifier = str(entry["pk"])
+            mapping[entry["pk"]] = identifier
+
+            if entry["model"] == "core.country":
+                item = {
+                    **country_key(int(entry["pk"])),
+                    **content_gsi(
+                        "COUNTRY", f"{(fields.get('name_es') or '').lower()}#{entry['pk']}"
+                    ),
+                    "id": int(entry["pk"]),
+                    "uuid": fields["uuid"].replace("-", ""),
+                    "name_es": fields.get("name_es") or fields.get("name"),
+                    "name_en": fields.get("name_en") or fields.get("name"),
+                    "code2": fields.get("code2"),
+                    "flag": to_optional_str(fields.get("flag")),
+                    "created": fields.get("created"),
+                    "modified": fields.get("modified"),
+                }
+                self.bump("countries")
+            else:
+                item = {
+                    **region_key(int(entry["pk"])),
+                    **content_gsi(
+                        "REGION", f"{(fields.get('name_es') or '').lower()}#{entry['pk']}"
+                    ),
+                    "id": int(entry["pk"]),
+                    "uuid": fields["uuid"].replace("-", ""),
+                    "country_id": to_int(fields.get("country"), 0),
+                    "name_es": fields.get("name_es") or fields.get("name"),
+                    "name_en": fields.get("name_en") or fields.get("name"),
+                    "flag": to_optional_str(fields.get("flag")),
+                    "created": fields.get("created"),
+                    "modified": fields.get("modified"),
+                }
+                self.bump("regions")
+
+            self.add(item)
+        return mapping
+
+    def _import_rules(
+        self,
+        sections: list[dict[str, Any]],
+        axes: list[dict[str, Any]],
+        conditioners: list[dict[str, Any]],
+        section_map: dict[Any, str],
+        axis_map: dict[Any, str],
+        conditioner_map: dict[Any, str],
+    ) -> None:
+        mapping = {
+            "ideology.ideologysectionconditioner": ("section", "section"),
+            "ideology.ideologyaxisconditioner": ("axis", "axis"),
+            "ideology.ideologyconditionerconditioner": ("conditioner", "target_conditioner"),
+        }
+
+        for entries, model in (
+            (sections, "ideology.ideologysectionconditioner"),
+            (axes, "ideology.ideologyaxisconditioner"),
+            (conditioners, "ideology.ideologyconditionerconditioner"),
+        ):
+            kind_key, owner_key = mapping[model]
+            kind = {"section": "section", "axis": "axis", "conditioner": "conditioner"}[kind_key]
+            owner_map = {
+                "section": section_map,
+                "axis": axis_map,
+                "conditioner": conditioner_map,
+            }[kind]
+
+            for entry in entries:
+                if entry["model"] != model:
+                    continue
+                fields = entry["fields"]
+                identifier = fields["uuid"].replace("-", "")
+                conditioner_uuid = conditioner_map.get(fields.get("conditioner"))
+                owner_uuid = owner_map.get(fields.get(owner_key))
+                if not conditioner_uuid or not owner_uuid:
+                    continue
+
+                item = {
+                    "pk": "CONTENT#RULE",
+                    "sk": f"{kind}#{identifier}",
+                    "gsi1pk": "CONTENT#RULE",
+                    "gsi1sk": f"{kind}#{identifier}",
+                    "uuid": identifier,
+                    "kind": kind,
+                    "owner_uuid": owner_uuid,
+                    "conditioner_uuid": conditioner_uuid,
+                    "name_es": fields.get("name_es") or fields.get("name"),
+                    "name_en": fields.get("name_en") or fields.get("name"),
+                    "description_es": fields.get("description_es") or fields.get("description"),
+                    "description_en": fields.get("description_en"),
+                    "condition_values_es": to_list(fields.get("condition_values_es"))
+                    or to_list(fields.get("condition_values")),
+                    "condition_values_en": to_list(fields.get("condition_values_en"))
+                    or to_list(fields.get("condition_values")),
+                    "created": fields.get("created"),
+                    "modified": fields.get("modified"),
+                }
+                self.add(item)
+                self.bump("rules")
+
+    def _import_ideologies(
+        self,
+        ideologies: list[dict[str, Any]],
+        associations: list[dict[str, Any]],
+        country_map: dict[Any, str],
+        religion_map: dict[Any, str],
+        tag_map: dict[Any, str],
+        axis_map: dict[Any, str],
+        conditioner_map: dict[Any, str],
+        axis_definitions: list[dict[str, Any]],
+        conditioner_definitions: list[dict[str, Any]],
+    ) -> None:
+        ideology_map: dict[Any, str] = {}
+
+        tag_assignments: dict[str, list[str]] = {}
+        country_assignments: dict[str, list[int]] = {}
+        region_assignments: dict[str, list[int]] = {}
+        religion_assignments: dict[str, list[str]] = {}
+
+        for entry in ideologies:
+            fields = entry["fields"]
+            identifier = fields["uuid"].replace("-", "")
+            ideology_map[entry["pk"]] = identifier
+
+        for entry in associations:
+            fields = entry["fields"]
+            ideology_uuid = ideology_map.get(fields.get("ideology"))
+            if not ideology_uuid:
+                continue
+            if entry["model"] == "ideology.ideologytag":
+                tag_uuid = tag_map.get(fields.get("tag"))
+                if tag_uuid:
+                    tag_assignments.setdefault(ideology_uuid, []).append(tag_uuid)
+            else:
+                if fields.get("country") is not None:
+                    country_assignments.setdefault(ideology_uuid, []).append(
+                        to_int(fields.get("country"))
+                    )
+                if fields.get("region") is not None:
+                    region_assignments.setdefault(ideology_uuid, []).append(
+                        to_int(fields.get("region"))
+                    )
+                if fields.get("religion") is not None:
+                    religion_uuid = religion_map.get(fields.get("religion"))
+                    if religion_uuid:
+                        religion_assignments.setdefault(ideology_uuid, []).append(religion_uuid)
+
+        counts: dict[str, int] = {}
+        for entry in axis_definitions:
+            ideology_uuid = ideology_map.get(entry["fields"].get("ideology"))
+            if ideology_uuid:
+                counts[ideology_uuid] = counts.get(ideology_uuid, 0) + 1
+
+        for entry in ideologies:
+            fields = entry["fields"]
+            identifier = ideology_map[entry["pk"]]
+            item = {
+                **ideology_key(identifier),
+                **content_gsi("IDEOLOGY", f"{(fields.get('name_es') or '').lower()}#{identifier}"),
+                "uuid": identifier,
+                "name_es": fields.get("name_es") or fields.get("name"),
+                "name_en": fields.get("name_en") or fields.get("name"),
+                "description_supporter_es": fields.get("description_supporter_es"),
+                "description_supporter_en": fields.get("description_supporter_en"),
+                "description_detractor_es": fields.get("description_detractor_es"),
+                "description_detractor_en": fields.get("description_detractor_en"),
+                "description_neutral_es": fields.get("description_neutral_es"),
+                "description_neutral_en": fields.get("description_neutral_en"),
+                "color": fields.get("color"),
+                "flag": to_optional_str(fields.get("flag")),
+                "background": to_optional_str(fields.get("background")),
+                "visible": True,
+                "tag_uuids": sorted(set(tag_assignments.get(identifier, []))),
+                "country_ids": sorted(set(country_assignments.get(identifier, []))),
+                "region_ids": sorted(set(region_assignments.get(identifier, []))),
+                "religion_uuids": sorted(set(religion_assignments.get(identifier, []))),
+                "axis_definition_count": counts.get(identifier, 0),
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump("ideologies")
+
+        for entry in axis_definitions:
+            fields = entry["fields"]
+            ideology_uuid = ideology_map.get(fields.get("ideology"))
+            axis_uuid = axis_map.get(fields.get("axis"))
+            if not ideology_uuid or not axis_uuid:
+                continue
+
+            is_indifferent = to_bool(fields.get("is_indifferent"), False)
+            item = {
+                **ideology_axis_definition_key(ideology_uuid, axis_uuid),
+                "uuid": fields["uuid"].replace("-", ""),
+                "ideology_uuid": ideology_uuid,
+                "axis_uuid": axis_uuid,
+                "value": None if is_indifferent else to_optional_int(fields.get("value")),
+                "margin_left": (
+                    None if is_indifferent else to_optional_int(fields.get("margin_left"))
+                ),
+                "margin_right": (
+                    None if is_indifferent else to_optional_int(fields.get("margin_right"))
+                ),
+                "is_indifferent": is_indifferent,
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump("axis_definitions")
+
+        for entry in conditioner_definitions:
+            fields = entry["fields"]
+            ideology_uuid = ideology_map.get(fields.get("ideology"))
+            conditioner_uuid = conditioner_map.get(fields.get("conditioner"))
+            if not ideology_uuid or not conditioner_uuid:
+                continue
+
+            item = {
+                **ideology_conditioner_definition_key(ideology_uuid, conditioner_uuid),
+                "uuid": fields["uuid"].replace("-", ""),
+                "ideology_uuid": ideology_uuid,
+                "conditioner_uuid": conditioner_uuid,
+                "answer": fields.get("answer") or "",
+                "created": fields.get("created"),
+                "modified": fields.get("modified"),
+            }
+            self.add(item)
+            self.bump("conditioner_definitions")
+
+    def upload_flags(self) -> int:
+        if self.skip_media or not self.media_dir.exists():
+            return 0
+
+        import boto3
+
+        bucket = self.bucket or settings.media_bucket
+        if not bucket:
+            logger.warning("No media bucket configured, skipping image upload")
+            return 0
+
+        client = boto3.client("s3", region_name=settings.aws_region)
+        uploaded = 0
+
+        for path in sorted(self.media_dir.iterdir()):
+            if not path.is_file():
+                continue
+            key = f"Ideology/{path.name}"
+            extra = {"ContentType": "image/png" if path.suffix == ".png" else "image/jpeg"}
+            client.upload_file(str(path), bucket, key, ExtraArgs=extra)
+            uploaded += 1
+
+            item = table().get(**ideology_key(path.stem))
+            if item:
+                table().update(**ideology_key(path.stem), values={"flag": key})
+
+        return uploaded
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="python -m app.cli")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    import_parser = subparsers.add_parser("import-content", help="Load the fixtures into DynamoDB")
+    import_parser.add_argument("--fixtures", default="../content/fixtures")
+    import_parser.add_argument("--media", default="../content/fixtures/flags")
+    import_parser.add_argument("--bucket", default=None)
+    import_parser.add_argument("--skip-media", action="store_true")
+    import_parser.add_argument("--publish", action="store_true")
+
+    args = parser.parse_args(argv)
+
+    if args.command != "import-content":
+        parser.print_help()
+        return 1
+
+    fixtures_dir = Path(args.fixtures).resolve()
+    media_dir = Path(args.media).resolve()
+
+    importer = Importer(fixtures_dir, media_dir, args.bucket, args.skip_media)
+    counters = importer.run()
+    uploaded = importer.upload_flags()
+    counters["images"] = uploaded
+
+    for entity, total in sorted(counters.items()):
+        logger.info("Imported %s: %s", entity, total)
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

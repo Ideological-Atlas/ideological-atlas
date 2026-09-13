@@ -1,0 +1,141 @@
+from __future__ import annotations
+
+from pydantic import BaseModel, Field
+
+
+class CountryModel(BaseModel):
+    id: int
+    name: str
+    code2: str | None = None
+
+
+class RegionModel(BaseModel):
+    id: int
+    name: str
+    country: int
+
+
+class SimpleComplexityModel(BaseModel):
+    uuid: str
+    name: str
+    complexity: int
+
+
+class ComplexityModel(SimpleComplexityModel):
+    description: str | None = None
+
+
+class SimpleSectionModel(BaseModel):
+    uuid: str
+    name: str
+    icon: str | None = None
+
+
+class SimpleAxisModel(BaseModel):
+    uuid: str
+    name: str
+    left_label: str
+    right_label: str
+
+
+class ConditionerRuleModel(BaseModel):
+    uuid: str
+    name: str
+    description: str | None = None
+    condition_values: list[str] | None = None
+    conditioner: ConditionerModel | None = None
+
+
+class ConditionerModel(BaseModel):
+    uuid: str
+    name: str
+    description: str | None = None
+    type: str
+    accepted_values: list[str] | None = None
+    condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
+    source_axis_uuid: str | None = None
+    axis_min_value: int | None = None
+    axis_max_value: int | None = None
+
+
+class SectionModel(BaseModel):
+    uuid: str
+    name: str
+    description: str | None = None
+    icon: str | None = None
+    condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
+
+
+class AxisModel(BaseModel):
+    uuid: str
+    name: str
+    description: str | None = None
+    left_label: str
+    right_label: str
+    condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
+
+
+class TagModel(BaseModel):
+    uuid: str
+    name: str
+    description: str | None = None
+
+
+class ReligionModel(BaseModel):
+    uuid: str
+    name: str
+    description: str | None = None
+
+
+class TargetIdeologyModel(BaseModel):
+    uuid: str
+    name: str
+    description_supporter: str | None = None
+    description_detractor: str | None = None
+    description_neutral: str | None = None
+    flag: str | None = None
+    background: str | None = None
+    color: str | None = None
+
+
+class AxisDefinitionModel(BaseModel):
+    uuid: str
+    axis_uuid: str
+    value: int | None = None
+    margin_left: int | None = None
+    margin_right: int | None = None
+    is_indifferent: bool = False
+
+
+class ConditionerDefinitionModel(BaseModel):
+    uuid: str
+    conditioner_uuid: str
+    answer: str
+
+
+class IdeologyListModel(BaseModel):
+    uuid: str
+    name: str
+    description_supporter: str | None = None
+    description_detractor: str | None = None
+    description_neutral: str | None = None
+    flag: str | None = None
+    background: str | None = None
+    color: str | None = None
+    tags: list[TagModel] = Field(default_factory=list)
+    associated_countries: list[CountryModel] = Field(default_factory=list)
+    associated_regions: list[RegionModel] = Field(default_factory=list)
+    associated_religions: list[ReligionModel] = Field(default_factory=list)
+
+
+class IdeologyDetailModel(IdeologyListModel):
+    axis_definitions: list[AxisDefinitionModel] = Field(default_factory=list)
+    conditioner_definitions: list[ConditionerDefinitionModel] = Field(default_factory=list)
+
+
+class VisibleUpdateRequest(BaseModel):
+    visible: bool
+
+
+ConditionerRuleModel.model_rebuild()
+ConditionerModel.model_rebuild()

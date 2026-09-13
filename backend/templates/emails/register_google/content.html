@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block subject %}{{ t.register_google.subject }}{% endblock %}
+
+{% block content %}
+<h1 style="color: {{ theme.foreground }}; margin-top: 0; font-size: 24px; font-weight: bold; text-align: center;">{{ t.register_google.title }}</h1>
+<p style="color: #cbd5e1; text-align: center; margin-bottom: 30px;">
+    {{ t.register_google.intro|safe }}
+</p>
+
+<p style="text-align: center; margin-bottom: 30px;">
+    <a href="{{site_url}}" style="background-color: {{ theme.primary }}; color: {{ theme.primary_foreground }}; padding: 14px 32px; text-decoration: none; border-radius: 8px; font-weight: bold; display: inline-block; font-size: 16px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">
+        {{ t.register_google.button }}
+    </a>
+</p>
+
+<p style="margin-top: 30px; color: {{ theme.foreground }};">
+    {{ t.register_google.salutation }}<br>
+    <strong style="color: {{ theme.primary }};">{{ t.register_google.team }}</strong>
+</p>
+{% endblock %}

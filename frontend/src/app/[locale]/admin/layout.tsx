@@ -1,0 +1,24 @@
+import { redirect } from 'next/navigation';
+
+import { fetchCurrentUser } from '@/lib/admin/api';
+
+export default async function AdminLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const user = await fetchCurrentUser();
+
+  if (!user) {
+    redirect(`/${locale}/login`);
+  }
+
+  if (!user.is_superuser) {
+    redirect(`/${locale}/atlas`);
+  }
+
+  return <div className="mx-auto w-full max-w-6xl px-4 py-8">{children}</div>;
+}

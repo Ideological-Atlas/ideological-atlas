@@ -1,0 +1,80 @@
+{
+  "base": {
+    "contact_email": "support@ideologicalatlas.com",
+    "contact_text": "Contacta a",
+    "doubts": "¿Tienes dudas?",
+    "footer_reason": "Estás recibiendo este correo porque te registraste en Ideological Atlas. Si no fuiste tú, contacta a",
+    "help_text": "para obtener ayuda.",
+    "rights": "Ideological Atlas. Todos los derechos reservados.",
+    "subject_prefix": "Ideological Atlas",
+    "thanks": "Gracias por usar nuestra plataforma."
+  },
+  "register": {
+    "button": "Verificar Cuenta",
+    "fallback_text": "Si el botón no funciona, copia y pega el siguiente enlace en tu navegador:",
+    "intro": "Gracias por unirte a nosotros. Estamos emocionados de tenerte a bordo.",
+    "salutation": "Saludos,",
+    "subject": "Verifica tu cuenta en Ideological Atlas",
+    "team": "El equipo de Ideological Atlas",
+    "title": "¡Bienvenido a Ideological Atlas!",
+    "verify_text": "Para comenzar, por favor verifica tu dirección de correo electrónico haciendo clic en el botón de abajo:"
+  },
+  "register_google": {
+    "button": "Ir a la aplicación",
+    "intro": "Te has registrado correctamente utilizando tu cuenta de Google. Tu identidad ha sido verificada automáticamente, por lo que ya puedes acceder a todas las funcionalidades.",
+    "salutation": "Un saludo,",
+    "subject": "¡Bienvenido a Ideological Atlas!",
+    "team": "El equipo de Ideological Atlas",
+    "title": "Registro Exitoso"
+  },
+  "registration_reminder_3_days": {
+    "button": "Completar Verificación",
+    "fallback_text": "O utiliza este enlace:",
+    "intro": "Notamos que te registraste hace unos días pero aún no has verificado tu cuenta.",
+    "salutation": "Nos vemos dentro,",
+    "subject": "Recordatorio: Verifica tu cuenta",
+    "team": "El equipo de Ideological Atlas",
+    "title": "¿Olvidaste algo?",
+    "verify_text": "Es necesario verificar tu correo para acceder a todas las funcionalidades. Solo te tomará un segundo:"
+  },
+  "registration_reminder_7_days": {
+    "button": "Activar Cuenta Ahora",
+    "fallback_text": "Enlace alternativo:",
+    "intro": "Ha pasado una semana desde tu registro. Tu perfil ideológico está listo para ser explorado, pero necesitamos que confirmes tu correo.",
+    "salutation": "Atentamente,",
+    "subject": "Tu cuenta te está esperando",
+    "team": "El equipo de Ideological Atlas",
+    "title": "¡Te echamos de menos!",
+    "verify_text": "Haz clic abajo para activar tu cuenta ahora:"
+  },
+  "registration_reminder_30_days": {
+    "button": "Verificar y Salvar Cuenta",
+    "fallback_text": "Enlace directo:",
+    "intro": "Ha pasado un mes desde tu registro. Para mantener nuestra base de datos limpia, las cuentas no verificadas se eliminan periódicamente.",
+    "salutation": "Saludos,",
+    "subject": "Última oportunidad para verificar tu cuenta",
+    "team": "El equipo de Ideological Atlas",
+    "title": "Acción requerida",
+    "verify_text": "Si aún deseas acceder a Ideological Atlas, por favor verifica tu cuenta hoy mismo:"
+  },
+  "reset_password": {
+    "button": "Restablecer contraseña",
+    "expiry": "Este enlace expirará en 30 minutos.",
+    "fallback_text": "Si el botón no funciona, copia y pega el siguiente enlace en tu navegador:",
+    "ignore": "Si no has solicitado este cambio, puedes ignorar este correo con seguridad. Tu contraseña no cambiará.",
+    "intro": "Hemos recibido una solicitud para restablecer la contraseña de tu cuenta en Ideological Atlas.",
+    "salutation": "Saludos,",
+    "subject": "Restablecimiento de contraseña",
+    "team": "El equipo de Ideological Atlas",
+    "title": "Restablece tu contraseña"
+  },
+  "user_deleted_due_no_verification": {
+    "button": "Registrarse de nuevo",
+    "intro": "Como mencionamos en nuestros recordatorios anteriores, tu cuenta ha sido eliminada de nuestra base de datos debido a la falta de verificación tras 31 días.",
+    "re_register_text": "Si deseas utilizar Ideological Atlas en el futuro, por favor regístrate nuevamente y verifica tu correo.",
+    "salutation": "Saludos,",
+    "subject": "Aviso de eliminación de cuenta",
+    "team": "El equipo de Ideological Atlas",
+    "title": "Tu cuenta ha sido eliminada"
+  }
+}

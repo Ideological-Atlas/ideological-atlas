@@ -1,0 +1,224 @@
+from typing import Any
+
+from app.services.content_cache import Content, localized
+from app.services.media import media_url
+
+MAX_RULE_DEPTH = 3
+
+
+def serialize_country(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "id": int(item["id"]),
+        "name": localized(item, "name", language),
+        "code2": item.get("code2"),
+    }
+
+
+def serialize_region(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "id": int(item["id"]),
+        "name": localized(item, "name", language),
+        "country": int(item["country_id"]),
+    }
+
+
+def serialize_complexity(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "description": localized(item, "description", language),
+        "complexity": int(item.get("complexity", 0)),
+    }
+
+
+def serialize_simple_complexity(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "complexity": int(item.get("complexity", 0)),
+    }
+
+
+def serialize_simple_section(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "icon": media_url(item.get("icon")),
+    }
+
+
+def serialize_simple_axis(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "left_label": localized(item, "left_label", language),
+        "right_label": localized(item, "right_label", language),
+    }
+
+
+def serialize_conditioner(
+    item: dict[str, Any], language: str, content: Content, depth: int = 0
+) -> dict[str, Any]:
+    payload: dict[str, Any] = {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "description": localized(item, "description", language),
+        "type": item.get("type"),
+        "condition_rules": [],
+        "source_axis_uuid": item.get("source_axis_uuid"),
+        "axis_min_value": item.get("axis_min_value"),
+        "axis_max_value": item.get("axis_max_value"),
+    }
+
+    if item.get("type") != "axis_range":
+        payload["accepted_values"] = localized(item, "accepted_values", language) or []
+
+    if depth < MAX_RULE_DEPTH:
+        payload["condition_rules"] = [
+            serialize_rule(rule, language, content, depth + 1)
+            for rule in content.conditioner_rules.get(item["uuid"], [])
+        ]
+
+    return payload
+
+
+def serialize_rule(
+    rule: dict[str, Any], language: str, content: Content, depth: int = 0
+) -> dict[str, Any]:
+    conditioner = content.conditioners.get(rule.get("conditioner_uuid", ""))
+    payload: dict[str, Any] = {
+        "uuid": rule["uuid"],
+        "name": localized(rule, "name", language),
+        "description": localized(rule, "description", language),
+        "conditioner": (
+            serialize_conditioner(conditioner, language, content, depth) if conditioner else None
+        ),
+    }
+
+    if conditioner and conditioner.get("type") == "axis_range":
+        payload.pop("condition_values", None)
+    else:
+        payload["condition_values"] = localized(rule, "condition_values", language) or []
+
+    return payload
+
+
+def serialize_section(
+    item: dict[str, Any], language: str, content: Content, depth: int = 0
+) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "description": localized(item, "description", language),
+        "icon": media_url(item.get("icon")),
+        "condition_rules": [
+            serialize_rule(rule, language, content, depth)
+            for rule in content.section_rules.get(item["uuid"], [])
+        ],
+    }
+
+
+def serialize_axis(
+    item: dict[str, Any], language: str, content: Content, depth: int = 0
+) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "description": localized(item, "description", language),
+        "left_label": localized(item, "left_label", language),
+        "right_label": localized(item, "right_label", language),
+        "condition_rules": [
+            serialize_rule(rule, language, content, depth)
+            for rule in content.axis_rules.get(item["uuid"], [])
+        ],
+    }
+
+
+def serialize_tag(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "description": localized(item, "description", language),
+    }
+
+
+def serialize_religion(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return serialize_tag(item, language)
+
+
+def serialize_target_ideology(item: dict[str, Any], language: str) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "name": localized(item, "name", language),
+        "description_supporter": localized(item, "description_supporter", language),
+        "description_detractor": localized(item, "description_detractor", language),
+        "description_neutral": localized(item, "description_neutral", language),
+        "flag": media_url(item.get("flag")),
+        "background": media_url(item.get("background")),
+        "color": item.get("color"),
+    }
+
+
+def serialize_ideology_list(
+    item: dict[str, Any], language: str, content: Content
+) -> dict[str, Any]:
+    payload = serialize_target_ideology(item, language)
+    payload.update(
+        {
+            "tags": [
+                serialize_tag(content.tags[uuid], language)
+                for uuid in item.get("tag_uuids", [])
+                if uuid in content.tags
+            ],
+            "associated_countries": [
+                serialize_country(content.countries[country_id], language)
+                for country_id in item.get("country_ids", [])
+                if country_id in content.countries
+            ],
+            "associated_regions": [
+                serialize_region(content.regions[region_id], language)
+                for region_id in item.get("region_ids", [])
+                if region_id in content.regions
+            ],
+            "associated_religions": [
+                serialize_religion(content.religions[uuid], language)
+                for uuid in item.get("religion_uuids", [])
+                if uuid in content.religions
+            ],
+        }
+    )
+    return payload
+
+
+def serialize_axis_definition(item: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "axis_uuid": item["axis_uuid"],
+        "value": item.get("value"),
+        "margin_left": item.get("margin_left"),
+        "margin_right": item.get("margin_right"),
+        "is_indifferent": bool(item.get("is_indifferent", False)),
+    }
+
+
+def serialize_conditioner_definition(item: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "uuid": item["uuid"],
+        "conditioner_uuid": item["conditioner_uuid"],
+        "answer": item.get("answer", ""),
+    }
+
+
+def serialize_ideology_detail(
+    item: dict[str, Any],
+    language: str,
+    content: Content,
+    axis_definitions: list[dict[str, Any]],
+    conditioner_definitions: list[dict[str, Any]],
+) -> dict[str, Any]:
+    payload = serialize_ideology_list(item, language, content)
+    payload["axis_definitions"] = [serialize_axis_definition(entry) for entry in axis_definitions]
+    payload["conditioner_definitions"] = [
+        serialize_conditioner_definition(entry) for entry in conditioner_definitions
+    ]
+    return payload
