@@ -58,7 +58,7 @@ def render_email(template_name: str, language: str, context: dict[str, Any]) -> 
 
     html = template.render(final_context)
 
-    subject_block = template.blocks.get("subject")
+    subject_block = getattr(template, "blocks", {}).get("subject")
     if subject_block is not None:
         subject = "".join(subject_block(template.new_context(final_context))).strip()
     else:
