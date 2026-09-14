@@ -24,8 +24,14 @@ export function FeatureSplit({ title, description, imageSrc, imageAlt, quote, re
         )}
       >
         <div className="relative aspect-video w-full">
-          <Image src={imageSrc} alt={imageAlt} fill className="object-cover" priority />
-          <div className="from-background/80 absolute inset-0 bg-gradient-to-t to-transparent" />
+          <Image
+            src={imageSrc}
+            alt={imageAlt}
+            fill
+            sizes="(min-width: 1280px) 592px, (min-width: 1024px) calc((100vw - 96px) / 2), calc(100vw - 48px)"
+            className="object-cover"
+            priority
+          />
         </div>
       </motion.div>
 

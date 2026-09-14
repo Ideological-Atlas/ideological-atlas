@@ -6,9 +6,11 @@ import { FeatureSplit } from '@/components/molecules/FeatureSplit';
 import { AlgorithmSection } from '@/components/organisms/about/AlgorithmSection';
 import { ContributeSection } from '@/components/organisms/about/ContributeSection';
 import { env } from '@/env';
+import { HERO_IMAGE_SRC } from '@/lib/brand';
 
 export function AboutView() {
   const t = useTranslations('AboutPage');
+  const tCommon = useTranslations('Common');
 
   return (
     <div className="relative flex w-full flex-col overflow-hidden">
@@ -32,8 +34,8 @@ export function AboutView() {
                 <p>{t('story.content_p2')}</p>
               </>
             }
-            imageSrc={env.NEXT_PUBLIC_HERO_IMAGE_URL}
-            imageAlt="Ideological Atlas Viz"
+            imageSrc={HERO_IMAGE_SRC}
+            imageAlt={tCommon('atlas_illustration_alt')}
             quote={t('story.quote')}
           />
 
