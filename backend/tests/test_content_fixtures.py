@@ -416,6 +416,39 @@ class FixtureIntegrityTest(unittest.TestCase):
                 self.assertIsNotNone(value, f"{name} has no {field}")
                 self.assertIn(value, allowed, f"{name} has an invalid {field}: {value}")
 
+    def test_ideology_descriptions_are_detailed_and_consistent(self) -> None:
+        stances = ("neutral", "supporter", "detractor")
+        for fields in self.ideologies.values():
+            name = fields.get("name_es")
+            for language in ("es", "en"):
+                descriptions = []
+                for stance in stances:
+                    field = f"description_{stance}_{language}"
+                    description = (fields.get(field) or "").strip()
+                    descriptions.append(description)
+                    self.assertGreaterEqual(
+                        len(description),
+                        300,
+                        f"{name} has a short {field} ({len(description)} characters)",
+                    )
+                    self.assertGreaterEqual(
+                        description.count("\n\n") + 1,
+                        2,
+                        f"{name} has a single-paragraph {field}",
+                    )
+                self.assertEqual(
+                    len(set(descriptions)),
+                    len(stances),
+                    f"{name} repeats descriptions in {language}",
+                )
+
+            for stance in stances:
+                self.assertEqual(
+                    fields.get(f"description_{stance}"),
+                    fields.get(f"description_{stance}_es"),
+                    f"{name} has an outdated legacy {stance} description",
+                )
+
     def test_parents_exist_and_do_not_cycle(self) -> None:
         by_uuid = {fields["uuid"]: fields for fields in self.ideologies.values()}
         for fields in self.ideologies.values():

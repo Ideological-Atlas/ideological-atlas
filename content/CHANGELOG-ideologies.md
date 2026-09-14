@@ -18,6 +18,11 @@ Actualizado el 2026-09-14. Resume las tres fases de trabajo sobre el contenido.
 2. **Taxonomía**: campos `tipo`, `alcance`, `epoca`, `estado` y `parent_uuid` en las 126 ideologías, con filtros en la API y en la enciclopedia y edición en el panel.
 3. **Catálogo ampliado**: 150 ideologías nuevas con textos en ES/EN y perfil completo de 280 ejes, heredando del perfil afín y con valores firma propios.
 4. **Banderas**: las 200 ideologías que no tenían imagen reciben una bandera generada con `backend/scripts/generate_flags.py`; las 276 quedan con bandera enlazada por uuid.
+5. **Descripciones**: revisión editorial de los seis campos textuales de las 276 ideologías (neutral, a favor y en contra, en español e inglés). Las 66 fichas que ya tenían dos párrafos desarrollados se conservaron; los 1.260 campos restantes se ampliaron con contexto doctrinal y argumentos específicos de cada perspectiva.
+
+## Criterio de las descripciones
+
+Cada uno de los 1.656 campos textuales del catálogo debe tener al menos dos párrafos y 300 caracteres. La versión neutral explica definición, origen, instituciones y variantes; las versiones a favor y en contra desarrollan, respectivamente, los argumentos propios y las objeciones principales. Los campos genéricos `description_neutral`, `description_supporter` y `description_detractor` mantienen una copia exacta de sus equivalentes en español.
 
 ## Ideologías añadidas
 
@@ -177,4 +182,3 @@ Actualizado el 2026-09-14. Resume las tres fases de trabajo sobre el contenido.
 ## Valores corregidos en las 126 ideologías originales
 
 El detalle valor a valor está en el historial de cambios del fixture; esta fase corrigió 28 contradicciones de signo entre familias de ejes, 33 respuestas de condicionador inutilizables, 3.645 huecos de definición y bajó la indiferencia máxima del 78% al 25%.
-
