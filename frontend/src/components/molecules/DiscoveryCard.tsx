@@ -3,19 +3,20 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { clsx } from 'clsx';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import type { IdeologyList } from '@/lib/client/models/IdeologyList';
 import { Link } from '@/components/atoms/SmartLink';
 import { getAffinityBadgeStyles } from '@/lib/affinity-utils';
 
 interface DiscoveryCardProps {
   ideology: IdeologyList;
-  affinity?: number;
+  affinity?: number | null;
   isLoading: boolean;
 }
 
 export function DiscoveryCard({ ideology, affinity, isLoading }: DiscoveryCardProps) {
   const t = useTranslations('Atlas');
+  const locale = useLocale();
   const bgColor = ideology.color || '#64748b';
   const percentage = affinity ?? 0;
 
@@ -23,7 +24,7 @@ export function DiscoveryCard({ ideology, affinity, isLoading }: DiscoveryCardPr
   const bgClass = styles.colorClass.replace('text-', 'bg-');
 
   return (
-    <Link href={`/encyclopedia/${ideology.uuid}/definitions`} className="block w-full">
+    <Link prefetch={false} href={`/${locale}/encyclopedia/${ideology.uuid}/definitions`} className="block w-full">
       <motion.div
         layout
         layoutId={ideology.uuid}
@@ -65,11 +66,11 @@ export function DiscoveryCard({ ideology, affinity, isLoading }: DiscoveryCardPr
             <div className="flex justify-between text-xs font-bold tracking-wider uppercase">
               <span className="text-muted-foreground">{t('affinity_score')}</span>
               <span className={clsx(isLoading ? 'text-muted-foreground animate-pulse' : styles.colorClass)}>
-                {isLoading ? t('affinity_pending') : `${Math.round(percentage)}%`}
+                {isLoading ? t('affinity_pending') : affinity == null ? t('affinity_unavailable') : `${Math.round(percentage)}%`}
               </span>
             </div>
             <div className="bg-secondary h-2.5 w-full overflow-hidden rounded-full">
-              {!isLoading && (
+              {!isLoading && affinity != null && (
                 <motion.div
                   initial={{ width: 0 }}
                   animate={{ width: `${percentage}%` }}

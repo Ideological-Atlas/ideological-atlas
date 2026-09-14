@@ -25,7 +25,7 @@ export const useAnswersStore = create<AnswersState>()(
     }),
     {
       name: 'answers-storage',
-      storage: createJSONStorage(() => localStorage),
+      storage: typeof window === 'undefined' ? undefined : createJSONStorage(() => window.localStorage),
     },
   ),
 );

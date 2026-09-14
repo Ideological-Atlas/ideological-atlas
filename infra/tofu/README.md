@@ -5,7 +5,11 @@ Manages everything that lives in Cloudflare plus the ACM certificates:
 - CloudFront certificates (us-east-1) and API Gateway certificate (eu-west-3) with their validation
   records.
 - SES domain identity, DKIM and MAIL FROM records.
+- The optional Google site verification TXT record (`GOOGLE_SITE_VERIFICATION`).
 - DNS records for the frontend, API and media hosts pointing at the CDK outputs.
+
+The Google OAuth client itself is created in Google Auth Platform: the Google provider has no
+resource for Google Sign-In clients, so OpenTofu only publishes the client ID to AWS through SSM.
 
 ## Deployment order
 

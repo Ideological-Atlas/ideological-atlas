@@ -96,9 +96,14 @@ class AppStack(Stack):
             domain_names=[config.frontend_host, config.www_host],
             environment={
                 "NEXT_PUBLIC_API_BASE_URL": f"https://{config.api_host}",
+                "NEXT_PUBLIC_API_VERSION": config.api_version,
+                "NEXT_PUBLIC_GOOGLE_CLIENT_ID": config.google_client_id,
                 "NEXT_PUBLIC_MEDIA_BASE_URL": f"https://{config.media_host}",
+                "NEXT_PUBLIC_HERO_IMAGE_URL": config.hero_image_url,
+                "NEXT_PUBLIC_GITHUB_URL": config.github_url,
             },
         )
+        frontend.server_function.node.add_dependency(api_function)
 
         CfnOutput(
             self,
@@ -202,6 +207,9 @@ class AppStack(Stack):
             "MEDIA_BUCKET": media_bucket.bucket_name,
             "SES_CONFIGURATION_SET": f"{self.config.stack_name}-events",
             "POWERS_TOOLS_LOG_LEVEL": "INFO",
+            "CORS_ALLOWED_ORIGINS": (
+                f"https://{self.config.frontend_host},https://{self.config.www_host}"
+            ),
         }
 
         api_function = lambda_.Function(
@@ -239,7 +247,8 @@ class AppStack(Stack):
                 iam.PolicyStatement(
                     actions=["ssm:GetParametersByPath", "ssm:GetParameter"],
                     resources=[
-                        f"arn:aws:ssm:{self.region}:{self.account}:parameter{parameter_prefix}/*"
+                        f"arn:aws:ssm:{self.region}:{self.account}:parameter{parameter_prefix}",
+                        f"arn:aws:ssm:{self.region}:{self.account}:parameter{parameter_prefix}/*",
                     ],
                 )
             )

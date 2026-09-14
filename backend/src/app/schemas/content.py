@@ -54,8 +54,16 @@ class ConditionerModel(BaseModel):
     accepted_values: list[str] | None = None
     condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
     source_axis_uuid: str | None = None
-    axis_min_value: int | None = None
-    axis_max_value: int | None = None
+    axis_min_value: int | None = Field(
+        default=None,
+        description="Derived context is active when the source axis answer is greater than this.",
+    )
+    axis_max_value: int | None = Field(
+        default=None,
+        description=(
+            "Derived context is active when the source axis answer is lower than or equal to this."
+        ),
+    )
 
 
 class SectionModel(BaseModel):
@@ -122,6 +130,12 @@ class IdeologyListModel(BaseModel):
     flag: str | None = None
     background: str | None = None
     color: str | None = None
+    tipo: str = "doctrina"
+    alcance: str = "universal"
+    epoca: str = "moderna"
+    estado: str = "vigente"
+    parent_uuid: str | None = None
+    parent_name: str | None = None
     tags: list[TagModel] = Field(default_factory=list)
     associated_countries: list[CountryModel] = Field(default_factory=list)
     associated_regions: list[RegionModel] = Field(default_factory=list)

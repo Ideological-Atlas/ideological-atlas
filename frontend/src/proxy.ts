@@ -8,6 +8,21 @@ const intlMiddleware = createMiddleware({
   localePrefix: 'always',
 });
 
+const publicIntlMiddleware = createMiddleware({
+  locales: ['es', 'en'],
+  defaultLocale: 'es',
+  localePrefix: 'always',
+  localeCookie: false,
+});
+const publicPages = new Set([
+  '/',
+  '/about',
+  '/features',
+  '/contribute',
+  '/legal/terms-of-use',
+  '/legal/privacy-policy',
+]);
+
 export default function proxy(request: NextRequest) {
   const token = request.cookies.get('access_token')?.value;
 
@@ -29,6 +44,16 @@ export default function proxy(request: NextRequest) {
     return NextResponse.redirect(new URL(`/${locale}${DEFAULT_AUTH_REDIRECT}`, request.url));
   }
 
+  if (
+    /^\/(es|en)(\/|$)/.test(pathname) &&
+    publicPages.has(pathnameWithoutLocale) &&
+    ['GET', 'HEAD'].includes(request.method)
+  ) {
+    const response = publicIntlMiddleware(request);
+    response.headers.delete('set-cookie');
+    response.headers.set('Cache-Control', 'public, max-age=0, s-maxage=60');
+    return response;
+  }
   return intlMiddleware(request);
 }
 

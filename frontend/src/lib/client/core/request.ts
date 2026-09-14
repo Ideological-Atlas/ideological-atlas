@@ -311,7 +311,8 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
       if (!onCancel.isCancelled) {
         let response = await sendRequest(config, options, url, body, formData, headers, onCancel);
 
-        if (response.status === 401) {
+        if (response.status === 401 && typeof window !== 'undefined' && !options.url.startsWith('/api/token/')) {
+          await response.body?.cancel();
           if (!refreshPromise) {
             refreshPromise = (async () => {
               try {
@@ -352,7 +353,7 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
         resolve(result.body);
       }
     } catch (error) {
-      if (error instanceof ApiError) {
+      if (typeof window !== 'undefined' && error instanceof ApiError) {
         if (error.status !== 401) {
           let message = 'An error occurred';
 
@@ -375,7 +376,7 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
 
           toast.error(message);
         }
-      } else if (error instanceof Error) {
+      } else if (typeof window !== 'undefined' && error instanceof Error) {
         toast.error(error.message);
       }
 

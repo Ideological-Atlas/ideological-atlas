@@ -20,6 +20,7 @@ from app.db.keys import (
     section_key,
     tag_key,
 )
+from app.services.content_cache import Content
 
 RULE_PARTITION = "CONTENT#RULE"
 RULE_GSI = "CONTENT#RULE"
@@ -32,6 +33,9 @@ def _now() -> str:
 def bump_version() -> str:
     version = time.strftime("%Y%m%d%H%M%S", time.gmtime()) + new_uuid()[:6]
     table().put({**content_version_key(), "version": version})
+    from app.services.content_cache import invalidate_content
+
+    invalidate_content()
     return version
 
 
@@ -206,6 +210,13 @@ def put_ideology(payload: dict[str, Any], ideology_uuid: str | None = None) -> d
         "flag": payload.get("flag"),
         "background": payload.get("background"),
         "visible": bool(payload.get("visible", True)),
+        "tipo": payload.get("tipo") or "doctrina",
+        "alcance": payload.get("alcance") or "universal",
+        "epoca": payload.get("epoca") or "moderna",
+        "estado": payload.get("estado") or "vigente",
+        "parent_uuid": (
+            str(payload["parent_uuid"]).replace("-", "") if payload.get("parent_uuid") else None
+        ),
         "tag_uuids": list(payload.get("tag_uuids") or []),
         "country_ids": [int(value) for value in payload.get("country_ids") or []],
         "region_ids": [int(value) for value in payload.get("region_ids") or []],
@@ -393,7 +404,21 @@ def list_conditioner_definitions(ideology_uuid: str) -> list[dict[str, Any]]:
     return table().query_all(pk=f"IDEOLOGY#{ideology_uuid}", sk_prefix="CONDDEF#")
 
 
-def map_ideology_for_calculation(ideology_uuid: str, content: Any) -> dict[str, Any]:
+def map_ideology_for_calculation(ideology_uuid: str, content: Content) -> dict[str, Any]:
+    # The cache belongs to the immutable content version; no personal data enters it.
+    with content.prepared_lock:
+        cached = content.prepared_ideologies.get(ideology_uuid)
+        if cached is not None:
+            content.prepared_ideologies.move_to_end(ideology_uuid)
+            return cached
+        mapped = _map_ideology_for_calculation(ideology_uuid, content)
+        content.prepared_ideologies[ideology_uuid] = mapped
+        if len(content.prepared_ideologies) > 128:
+            content.prepared_ideologies.popitem(last=False)
+        return mapped
+
+
+def _map_ideology_for_calculation(ideology_uuid: str, content: Content) -> dict[str, Any]:
     from app.services.calculation import format_mapped_item
 
     mapped: dict[str, Any] = {}

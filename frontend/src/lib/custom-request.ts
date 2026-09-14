@@ -10,6 +10,7 @@ import type { OnCancel } from '@/lib/client/core/CancelablePromise';
 import type { OpenAPIConfig } from '@/lib/client/core/OpenAPI';
 import { refreshAuthTokenClean } from '@/lib/client/auth/clean-actions';
 import { useAuthStore } from '@/store/useAuthStore';
+import { toast } from 'sonner';
 
 let refreshPromise: Promise<boolean> | null = null;
 
@@ -292,6 +293,13 @@ export const catchErrorCodes = (options: ApiRequestOptions, result: ApiResult): 
   }
 };
 
+/**
+ * Request method
+ * @param config The OpenAPI configuration object
+ * @param options The request options from the service
+ * @returns CancelablePromise<T>
+ * @throws ApiError
+ */
 export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): CancelablePromise<T> => {
   return new CancelablePromise(async (resolve, reject, onCancel) => {
     try {
@@ -303,7 +311,8 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
       if (!onCancel.isCancelled) {
         let response = await sendRequest(config, options, url, body, formData, headers, onCancel);
 
-        if (response.status === 401) {
+        if (response.status === 401 && typeof window !== 'undefined' && !options.url.startsWith('/api/token/')) {
+          await response.body?.cancel();
           if (!refreshPromise) {
             refreshPromise = (async () => {
               try {
@@ -344,6 +353,33 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
         resolve(result.body);
       }
     } catch (error) {
+      if (typeof window !== 'undefined' && error instanceof ApiError) {
+        if (error.status !== 401) {
+          let message = 'An error occurred';
+
+          if (error.body) {
+            if (typeof error.body === 'string') {
+              message = error.body;
+            } else if (typeof error.body === 'object') {
+              if (error.body.detail) message = error.body.detail;
+              else if (error.body.message) message = error.body.message;
+              else {
+                const firstKey = Object.keys(error.body)[0];
+                if (firstKey) {
+                  const val = error.body[firstKey];
+                  if (Array.isArray(val)) message = `${firstKey}: ${val[0]}`;
+                  else message = `${firstKey}: ${val}`;
+                }
+              }
+            }
+          }
+
+          toast.error(message);
+        }
+      } else if (typeof window !== 'undefined' && error instanceof Error) {
+        toast.error(error.message);
+      }
+
       reject(error);
     }
   });

@@ -23,11 +23,7 @@ export function HeroSection({ title, subtitle, primaryAction, className }: HeroS
       )}
     >
       <MagneticBackground />
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="relative z-10 max-w-4xl space-y-8"
-      >
+      <motion.div initial={false} animate={{ opacity: 1, y: 0 }} className="relative z-10 max-w-4xl space-y-8">
         <h1 className="text-foreground text-5xl font-black tracking-tighter md:text-7xl">{title}</h1>
         <p className="text-muted-foreground mx-auto max-w-2xl text-xl">{subtitle}</p>
         <div className="flex justify-center gap-4">

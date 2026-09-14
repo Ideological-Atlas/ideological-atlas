@@ -476,6 +476,15 @@ class Importer:
                 "flag": to_optional_str(fields.get("flag")),
                 "background": to_optional_str(fields.get("background")),
                 "visible": True,
+                "tipo": fields.get("tipo") or "doctrina",
+                "alcance": fields.get("alcance") or "universal",
+                "epoca": fields.get("epoca") or "moderna",
+                "estado": fields.get("estado") or "vigente",
+                "parent_uuid": (
+                    str(fields.get("parent_uuid")).replace("-", "")
+                    if fields.get("parent_uuid")
+                    else None
+                ),
                 "tag_uuids": sorted(set(tag_assignments.get(identifier, []))),
                 "country_ids": sorted(set(country_assignments.get(identifier, []))),
                 "region_ids": sorted(set(region_assignments.get(identifier, []))),
@@ -549,6 +558,8 @@ class Importer:
 
         for path in sorted(self.media_dir.iterdir()):
             if not path.is_file():
+                continue
+            if path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp"}:
                 continue
             key = f"Ideology/{path.name}"
             extra = {"ContentType": "image/png" if path.suffix == ".png" else "image/jpeg"}

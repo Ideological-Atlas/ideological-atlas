@@ -33,19 +33,21 @@ make e2e-api
 ```
 
 Environment variables: `E2E_API_BASE_URL` (defaults to `http://localhost:3141`),
-`E2E_MAILPIT_URL` (defaults to `http://localhost:8025`).
+`E2E_MAILPIT_URL` (defaults to `http://localhost:8025`). `make e2e-api` forwards
+`SUPERUSER_EMAIL` and `SUPERUSER_PASSWORD` from `.env` as the admin credentials.
 
 ## UI suite
 
 ```bash
 cd e2e/ui
 pnpm install
-pnpm exec playwright install --with-deps chromium
+pnpm exec playwright install --with-deps chromium chromium-headless-shell
 pnpm test
 ```
 
 Environment variables: `E2E_BASE_URL` (defaults to `http://localhost:3000`),
 `E2E_API_BASE_URL`, `E2E_MAILPIT_URL`, `E2E_ADMIN_EMAIL`, `E2E_ADMIN_PASSWORD`.
+`make e2e-ui` forwards `SUPERUSER_EMAIL` and `SUPERUSER_PASSWORD` from `.env`.
 Set `E2E_BROWSER_CHANNEL=chrome` to drive an installed Google Chrome instead of the bundled
 Chromium build.
 

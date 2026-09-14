@@ -43,7 +43,31 @@ make seed
 The backend runs on `http://localhost:3141`, DynamoDB local on `8010`, MinIO on `9010` (console on
 `9011`) and Mailpit on `8025`. `make seed` loads the content from `content/fixtures`.
 
-Run the frontend with `pnpm dev` inside `frontend/`, pointing at `NEXT_PUBLIC_API_BASE_URL`.
+Run the frontend with `make frontend` (or `pnpm dev` inside `frontend/`), pointing at
+`NEXT_PUBLIC_API_BASE_URL`.
+
+`make credentials` prints the panel superuser credentials generated in `.env`
+(`SUPERUSER_EMAIL` / `SUPERUSER_PASSWORD`; run `make superuser` after changing them).
+
+### Google Sign-In
+
+The login button uses the Google implicit flow: the browser obtains an OAuth access token and the API
+validates it against Google, rejecting tokens that were not issued for our own client. No client
+secret is involved.
+
+1. In Google Auth Platform create (or reuse) an OAuth client of type *Web application*.
+2. Add `http://localhost:3000` to the *Authorized JavaScript origins* for local development, next to
+   the production hosts. If the consent screen is still in *Testing*, add your Google account as a
+   test user.
+3. Paste the client ID into `GOOGLE_CLIENT_ID` in `.env`. That single value feeds the API, the
+   OpenTofu SSM parameter and the frontend: `frontend/root-env.ts` loads the repository `.env` (Next
+   only reads env files from its own directory) and exposes it as `NEXT_PUBLIC_GOOGLE_CLIENT_ID`.
+4. Recreate the backend (`make dev`) and restart the frontend so both pick up the new value.
+
+The OAuth client cannot be managed with OpenTofu: the Google provider only exposes
+`google_iam_oauth_client`, which is meant for Workforce Identity Federation. OpenTofu publishes the
+client ID to the API (`/ideological-atlas/prod/google_client_id`) and can publish the Google domain
+verification TXT record when `GOOGLE_SITE_VERIFICATION` is set.
 
 ## Tests and quality
 
@@ -63,22 +87,48 @@ Deployment always runs **from the local machine**, with the credentials and toke
 (never from GitHub Actions, which only runs checks):
 
 ```bash
-./backend/scripts/build_lambda.sh
-cd frontend && pnpm run build:opennext
+make bootstrap   # only the first time, per account and region
 make deploy
 ```
 
-`make deploy` chains three steps: ACM certificate issuance and DNS validation with OpenTofu,
-`cdk deploy` of the whole AWS infrastructure, and publication of the final DNS records in Cloudflare
-pointing at CloudFront and API Gateway.
+`make deploy` builds both artifacts (the Lambda zip and the OpenNext bundle with the production
+`NEXT_PUBLIC_*` values) and then chains three steps: ACM certificate issuance and DNS validation with
+OpenTofu, `cdk deploy` of the whole AWS infrastructure, and publication of the final DNS records in
+Cloudflare pointing at CloudFront and API Gateway.
+
+The OpenNext bundle is built with the Node version pinned in `frontend/.nvmrc`: newer npm releases
+reject the flags used to install `sharp`, so the target fails early with a clear message instead of
+deploying a broken image optimizer.
 
 ### Before the first deployment
 
 1. Register the domain in Cloudflare and create an API token with `Zone:DNS:Edit` and `Zone:Zone:Read`.
-2. Fill `.env` with `AWS_ACCOUNT_ID`, `CF_API_TOKEN` and `CF_ZONE_ID`.
-3. Run `cdk bootstrap` in the account and region (`eu-west-3`).
+2. Fill `.env` with `AWS_ACCOUNT_ID`, `CF_API_TOKEN`, `CF_ZONE_ID`, `JWT_SECRET`,
+   `SUPERUSER_PASSWORD` and `GOOGLE_CLIENT_ID`.
+3. Run `make bootstrap` to create the CDK toolkit stack in the account and region (`eu-west-3`).
 4. Request SES production access in the AWS console so email can be sent to unverified recipients.
-5. Add the new domain to the authorized origins of the Google OAuth client. No GCP service is needed.
+5. Add the production hosts to the authorized JavaScript origins of the Google OAuth client.
+
+`make infra-check` runs the CDK suite and the OpenTofu format and validation checks without touching
+AWS.
+
+Commands use the `AWS_PROFILE` from `.env`, so the deployment runs against that profile's account.
+`make bootstrap` resolves the account with `aws sts get-caller-identity` when `AWS_ACCOUNT_ID` is
+left as `CHANGE-ME`. `JWT_SECRET`, `SUPERUSER_PASSWORD` and `MINIO_ROOT_PASSWORD` only need to be
+random strings (for example `openssl rand -hex 32`).
+
+### Production content
+
+The Lambda artifact only contains code, so the catalog and the flag images are imported from the
+developer machine once the stack exists:
+
+```bash
+make seed-production
+```
+
+It uploads `content/fixtures/flags` to the media bucket, imports the fixtures into the DynamoDB table
+and creates the panel superuser from `SUPERUSER_*`. While the account stays in the SES sandbox, only
+verified recipients receive email (registration and password reset messages included).
 
 ### CI
 
@@ -101,3 +151,9 @@ details.
 The API contract is also guarded by the unit tests: `backend/tests/test_api_contract.py` checks that
 every call made by the generated frontend client has a matching backend route and that the OpenAPI
 schema has no duplicate `operationId` values.
+
+## Performance
+
+The atlas uses a single structure request and batched affinity summaries. See
+[performance changes and measured results](docs/performance.md) for cache limits, API contracts,
+local benchmarks and deployment verification.

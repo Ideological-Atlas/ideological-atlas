@@ -23,7 +23,9 @@
     "tag": "Tag",
     "all": "All",
     "clear_filters": "Clear Filters",
-    "show_all": "Show All"
+    "show_all": "Show All",
+    "load_failed": "Could not load the data.",
+    "retry": "Retry"
   },
   "Navigation": {
     "home": "Home",
@@ -240,7 +242,8 @@
     "affinity_pending": "Pending...",
     "read_more": "Read more",
     "read_less": "Read less",
-    "step_label": "Go to section {index}"
+    "step_label": "Go to section {index}",
+    "affinity_unavailable": "Unavailable"
   },
   "Profile": {
     "page_title": "Profile Settings",
@@ -410,7 +413,26 @@
     "secular": "Secular",
     "location_label": "Location",
     "religion_label": "Belief",
-    "read_full_article": "Read full article"
+    "read_full_article": "Read full article",
+    "affinity_unavailable": "Unavailable",
+    "filter_tipo": "Type",
+    "filter_alcance": "Scope",
+    "filter_epoca": "Era",
+    "tipo_doctrina": "Doctrine",
+    "tipo_escuela": "School",
+    "tipo_corriente": "Current",
+    "tipo_partido": "Party",
+    "tipo_movimiento": "Movement",
+    "tipo_figura": "Political figure",
+    "tipo_régimen": "Regime",
+    "alcance_universal": "Universal",
+    "alcance_nacional": "National",
+    "alcance_regional": "Regional",
+    "alcance_sectorial": "Sectoral",
+    "epoca_clásica": "Classical",
+    "epoca_moderna": "Modern",
+    "epoca_contemporánea": "Contemporary",
+    "epoca_transhistórica": "Transhistorical"
   },
   "FeaturesPage": {
     "hero_title": "The Future of Political Analysis",

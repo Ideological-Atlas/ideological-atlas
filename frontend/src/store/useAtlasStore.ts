@@ -19,7 +19,7 @@ export const useAtlasStore = create<AtlasStore>()(
     }),
     {
       name: 'atlas-storage',
-      storage: createJSONStorage(() => localStorage),
+      storage: typeof window === 'undefined' ? undefined : createJSONStorage(() => window.localStorage),
       partialize: state => ({
         answers: state.answers,
         conditionerAnswers: state.conditionerAnswers,

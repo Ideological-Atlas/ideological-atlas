@@ -31,11 +31,11 @@ export type IdeologyConditioner = {
   readonly condition_rules: Array<Record<string, any>>;
   readonly source_axis_uuid: string | null;
   /**
-   * Condition is met if user value >= this.
+   * Derived context is active when the source axis answer is greater than this.
    */
   axis_min_value?: number | null;
   /**
-   * Condition is met if user value <= this.
+   * Derived context is active when the source axis answer is lower than or equal to this.
    */
   axis_max_value?: number | null;
 };

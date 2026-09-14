@@ -12,7 +12,7 @@ AppStack(
     app,
     f"{config.stack_name}-app",
     config=config,
-    env=cdk.Environment(account=config.account, region=config.region),
+    env=cdk.Environment(account=config.account or None, region=config.region),
     description="API, datos, medios y frontend de Ideological Atlas",
 )
 

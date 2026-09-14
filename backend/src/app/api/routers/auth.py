@@ -4,8 +4,6 @@ import httpx
 import jwt
 from fastapi import APIRouter, Depends, Request, status
 from fastapi.responses import JSONResponse
-from google.auth.transport import requests as google_requests
-from google.oauth2 import id_token as google_id_token
 
 from app.api.deps import get_client_ip, get_language
 from app.api.routing import route_methods
@@ -33,6 +31,9 @@ from app.schemas.users import (
 from app.services import email as email_service
 
 router = APIRouter(tags=["auth"])
+
+GOOGLE_TOKENINFO_URL = "https://oauth2.googleapis.com/tokeninfo"
+GOOGLE_USERINFO_URL = "https://www.googleapis.com/oauth2/v3/userinfo"
 
 
 def _token_pair(user: dict[str, Any]) -> dict[str, Any]:
@@ -156,21 +157,32 @@ def register(
     return _token_pair(user)
 
 
+def _is_verified_email(value: Any) -> bool:
+    return value is True or str(value).strip().lower() == "true"
+
+
 def _fetch_google_profile(token: str) -> dict[str, str]:
-    try:
-        info = google_id_token.verify_oauth2_token(
-            token, google_requests.Request(), settings.google_client_id
-        )
-        return {
-            "email": info.get("email", ""),
-            "given_name": info.get("given_name", ""),
-            "family_name": info.get("family_name", ""),
-        }
-    except ValueError:
-        pass
+    """Fetch the Google profile behind an OAuth access token.
+
+    The frontend signs in with the Google implicit flow, so it sends an access token. The token is
+    only accepted when it was issued for our own OAuth client and the account email is verified.
+    """
+    if not settings.google_client_id:
+        raise ValueError("Google client id is not configured.")
+
+    token_response = httpx.get(GOOGLE_TOKENINFO_URL, params={"access_token": token}, timeout=5)
+    if token_response.status_code != 200:
+        raise ValueError("Invalid Google Token.")
+
+    token_info = token_response.json()
+    audience = token_info.get("aud") or token_info.get("azp")
+    if audience != settings.google_client_id:
+        raise ValueError("Google Token belongs to another client.")
+    if not _is_verified_email(token_info.get("email_verified")):
+        raise ValueError("Google account email is not verified.")
 
     response = httpx.get(
-        "https://www.googleapis.com/oauth2/v3/userinfo",
+        GOOGLE_USERINFO_URL,
         headers={"Authorization": f"Bearer {token}"},
         timeout=5,
     )

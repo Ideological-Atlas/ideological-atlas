@@ -1,0 +1,170 @@
+{
+  "api": "http://localhost:3141",
+  "legacyApi": "http://localhost:3142",
+  "delayMs": 150,
+  "runs": 5,
+  "ideologies": 76,
+  "note": "Local HTTP comparison on the same data. Latency is simulated per request. Set BENCHMARK_LEGACY_API_BASE_URL to compare the baseline backend; no AWS billing is measured.",
+  "measurements": {
+    "legacyStructure": {
+      "median": {
+        "ms": 546,
+        "requests": 40,
+        "bytes": 324457,
+        "serverCpuMs": 90
+      },
+      "samples": [
+        {
+          "ms": 543,
+          "requests": 40,
+          "bytes": 324457,
+          "serverCpuMs": 100
+        },
+        {
+          "ms": 544,
+          "requests": 40,
+          "bytes": 324457,
+          "serverCpuMs": 90
+        },
+        {
+          "ms": 546,
+          "requests": 40,
+          "bytes": 324457,
+          "serverCpuMs": 90
+        },
+        {
+          "ms": 552,
+          "requests": 40,
+          "bytes": 324457,
+          "serverCpuMs": 90
+        },
+        {
+          "ms": 671,
+          "requests": 40,
+          "bytes": 324457,
+          "serverCpuMs": 190
+        }
+      ]
+    },
+    "bootstrap": {
+      "median": {
+        "ms": 166,
+        "requests": 1,
+        "bytes": 89322,
+        "serverCpuMs": 10
+      },
+      "samples": [
+        {
+          "ms": 165,
+          "requests": 1,
+          "bytes": 89322,
+          "serverCpuMs": 10
+        },
+        {
+          "ms": 165,
+          "requests": 1,
+          "bytes": 89322,
+          "serverCpuMs": 10
+        },
+        {
+          "ms": 166,
+          "requests": 1,
+          "bytes": 89322,
+          "serverCpuMs": 10
+        },
+        {
+          "ms": 166,
+          "requests": 1,
+          "bytes": 89322,
+          "serverCpuMs": 10
+        },
+        {
+          "ms": 166,
+          "requests": 1,
+          "bytes": 89322,
+          "serverCpuMs": 20
+        }
+      ]
+    },
+    "legacyAffinities": {
+      "median": {
+        "ms": 1961,
+        "requests": 76,
+        "bytes": 6720245,
+        "serverCpuMs": 1890
+      },
+      "samples": [
+        {
+          "ms": 1948,
+          "requests": 76,
+          "bytes": 6720245,
+          "serverCpuMs": 1890
+        },
+        {
+          "ms": 1952,
+          "requests": 76,
+          "bytes": 6720245,
+          "serverCpuMs": 1900
+        },
+        {
+          "ms": 1961,
+          "requests": 76,
+          "bytes": 6720245,
+          "serverCpuMs": 1890
+        },
+        {
+          "ms": 2026,
+          "requests": 76,
+          "bytes": 6720245,
+          "serverCpuMs": 1960
+        },
+        {
+          "ms": 2075,
+          "requests": 76,
+          "bytes": 6720245,
+          "serverCpuMs": 1950
+        }
+      ]
+    },
+    "batchAffinities": {
+      "median": {
+        "ms": 340,
+        "requests": 4,
+        "bytes": 4942,
+        "serverCpuMs": 40
+      },
+      "samples": [
+        {
+          "ms": 339,
+          "requests": 4,
+          "bytes": 4942,
+          "serverCpuMs": 30
+        },
+        {
+          "ms": 340,
+          "requests": 4,
+          "bytes": 4942,
+          "serverCpuMs": 40
+        },
+        {
+          "ms": 340,
+          "requests": 4,
+          "bytes": 4942,
+          "serverCpuMs": 40
+        },
+        {
+          "ms": 341,
+          "requests": 4,
+          "bytes": 4942,
+          "serverCpuMs": 50
+        },
+        {
+          "ms": 1968,
+          "requests": 4,
+          "bytes": 4942,
+          "serverCpuMs": 1340
+        }
+      ]
+    }
+  }
+}

@@ -23,7 +23,9 @@
     "tag": "Etiqueta",
     "all": "Todos",
     "clear_filters": "Limpiar filtros",
-    "show_all": "Mostrar todo"
+    "show_all": "Mostrar todo",
+    "load_failed": "No se han podido cargar los datos.",
+    "retry": "Reintentar"
   },
   "Navigation": {
     "home": "Inicio",
@@ -240,7 +242,8 @@
     "affinity_pending": "Pendiente...",
     "read_more": "Leer más",
     "read_less": "Leer menos",
-    "step_label": "Ir a la sección {index}"
+    "step_label": "Ir a la sección {index}",
+    "affinity_unavailable": "No disponible"
   },
   "Onboarding": {
     "tour": {
@@ -349,7 +352,26 @@
     "secular": "Laico",
     "location_label": "Ubicación",
     "religion_label": "Creencia",
-    "read_full_article": "Leer artículo completo"
+    "read_full_article": "Leer artículo completo",
+    "affinity_unavailable": "No disponible",
+    "filter_tipo": "Tipo",
+    "filter_alcance": "Alcance",
+    "filter_epoca": "Época",
+    "tipo_doctrina": "Doctrina",
+    "tipo_escuela": "Escuela",
+    "tipo_corriente": "Corriente",
+    "tipo_partido": "Partido",
+    "tipo_movimiento": "Movimiento",
+    "tipo_figura": "Figura política",
+    "tipo_régimen": "Régimen",
+    "alcance_universal": "Universal",
+    "alcance_nacional": "Nacional",
+    "alcance_regional": "Regional",
+    "alcance_sectorial": "Sectorial",
+    "epoca_clásica": "Clásica",
+    "epoca_moderna": "Moderna",
+    "epoca_contemporánea": "Contemporánea",
+    "epoca_transhistórica": "Transhistórica"
   },
   "FeaturesPage": {
     "hero_title": "El Futuro del Análisis Político",

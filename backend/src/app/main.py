@@ -1,8 +1,18 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 from mangum import Mangum
 
-from app.api.routers import admin, answers, auth, geography, ideologies, structure, users
+from app.api.routers import (
+    admin,
+    answers,
+    auth,
+    geography,
+    ideologies,
+    performance,
+    structure,
+    users,
+)
 from app.core.config import settings
 from app.core.errors import register_exception_handlers
 
@@ -21,6 +31,8 @@ app = FastAPI(
 
 register_exception_handlers(app)
 
+app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=5)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
@@ -29,7 +41,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for module in (auth, users, geography, structure, ideologies, answers, admin):
+for module in (performance, auth, users, geography, structure, ideologies, answers, admin):
     app.include_router(module.router)
 
 

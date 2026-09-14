@@ -58,5 +58,125 @@
     },
     "model": "ideology.tag",
     "pk": 8
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Socialista",
+      "name_en": "Socialista",
+      "name_es": "Socialista",
+      "uuid": "ddbcb679-51fc-59d9-b555-d8ecd3111d5e"
+    },
+    "model": "ideology.tag",
+    "pk": 9
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Liberal",
+      "name_en": "Liberal",
+      "name_es": "Liberal",
+      "uuid": "219acdad-1e66-591c-b66e-16b684fdd3e2"
+    },
+    "model": "ideology.tag",
+    "pk": 10
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Conservador",
+      "name_en": "Conservador",
+      "name_es": "Conservador",
+      "uuid": "4755f4d3-b00f-5c15-9642-5ba7aea9bed7"
+    },
+    "model": "ideology.tag",
+    "pk": 11
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Autoritario",
+      "name_en": "Autoritario",
+      "name_es": "Autoritario",
+      "uuid": "d649fe10-838d-5aa5-822d-c50dfd16cfae"
+    },
+    "model": "ideology.tag",
+    "pk": 12
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Anarquista",
+      "name_en": "Anarquista",
+      "name_es": "Anarquista",
+      "uuid": "a82a5e10-650f-5fbb-9be4-be613559ad57"
+    },
+    "model": "ideology.tag",
+    "pk": 13
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Feminista",
+      "name_en": "Feminista",
+      "name_es": "Feminista",
+      "uuid": "97fbdff7-a51a-587e-9379-8053c6041cb3"
+    },
+    "model": "ideology.tag",
+    "pk": 14
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Mon\u00e1rquico",
+      "name_en": "Mon\u00e1rquico",
+      "name_es": "Mon\u00e1rquico",
+      "uuid": "c025eef1-4354-5a00-b6f5-008da66c4233"
+    },
+    "model": "ideology.tag",
+    "pk": 15
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Republicano",
+      "name_en": "Republicano",
+      "name_es": "Republicano",
+      "uuid": "014b1c70-21d4-52de-ab8f-8d1a484d567b"
+    },
+    "model": "ideology.tag",
+    "pk": 16
   }
 ]

@@ -43,5 +43,50 @@
     },
     "model": "ideology.religion",
     "pk": 3
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Hinduismo",
+      "name_en": "Hinduismo",
+      "name_es": "Hinduismo",
+      "uuid": "cbedc393-1ca6-5184-9d02-8083f7ab40d3"
+    },
+    "model": "ideology.religion",
+    "pk": 4
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Budismo",
+      "name_en": "Budismo",
+      "name_es": "Budismo",
+      "uuid": "2f269d5f-fbb2-5da2-89fb-cb9af704b30b"
+    },
+    "model": "ideology.religion",
+    "pk": 5
+  },
+  {
+    "fields": {
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Sijismo",
+      "name_en": "Sijismo",
+      "name_es": "Sijismo",
+      "uuid": "40c83680-1bcc-5e66-8ff9-609f2a63cf94"
+    },
+    "model": "ideology.religion",
+    "pk": 6
   }
 ]

@@ -43,6 +43,10 @@ def list_ideologies(
     region: int | None = None,
     religion: str | None = None,
     tag: str | None = None,
+    tipo: str | None = None,
+    alcance: str | None = None,
+    epoca: str | None = None,
+    parent: str | None = None,
     limit: int | None = Query(default=None),
     offset: int = Query(default=0, ge=0),
 ) -> dict[str, Any]:
@@ -59,6 +63,15 @@ def list_ideologies(
     if tag:
         tag_uuid = normalize_uuid(tag)
         items = [item for item in items if tag_uuid in item.get("tag_uuids", [])]
+    for query, field in ((tipo, "tipo"), (alcance, "alcance"), (epoca, "epoca")):
+        if not query:
+            continue
+        accepted = {value.strip().lower() for value in query.split(",") if value.strip()}
+        if accepted:
+            items = [item for item in items if str(item.get(field, "")).lower() in accepted]
+    if parent:
+        parent_uuid = normalize_uuid(parent)
+        items = [item for item in items if item.get("parent_uuid") == parent_uuid]
 
     if search:
         needle = search.strip().lower()

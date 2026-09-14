@@ -27,7 +27,7 @@ export function LegalPageHeader({ title, subtitle, lastUpdated, version }: Legal
   return (
     <motion.div
       variants={headerVariants}
-      initial="hidden"
+      initial={false}
       animate="visible"
       className="border-border mb-10 flex flex-col gap-6 border-b pb-8"
     >

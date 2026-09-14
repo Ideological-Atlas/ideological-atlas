@@ -33,7 +33,7 @@ services:
         || echo "Table already exists"
 
   minio:
-    image: minio/minio:latest
+    image: quay.io/minio/minio:latest
     container_name: ideological_atlas_minio
     command: server /data --console-address ":9001"
     environment:
@@ -46,7 +46,7 @@ services:
       - minio_data:/data
 
   minio-init:
-    image: minio/mc:latest
+    image: quay.io/minio/mc:latest
     container_name: ideological_atlas_minio_init
     depends_on:
       - minio
@@ -69,6 +69,7 @@ services:
       - "${LOCAL_MAILPIT_SMTP_PORT:-1025}:1025"
 
   backend:
+    image: ideological-atlas-backend:latest
     build:
       context: .
       dockerfile: Dockerfile
@@ -85,10 +86,13 @@ services:
       ENVIRONMENT: local
       DEBUG: "true"
       AWS_REGION: "${AWS_REGION:-eu-west-3}"
+      AWS_ACCESS_KEY_ID: "${MINIO_ROOT_USER:-admin}"
+      AWS_SECRET_ACCESS_KEY: "${MINIO_ROOT_PASSWORD:-adminadmin}"
       AWS_ENDPOINT_URL: http://dynamodb:8000
+      AWS_ENDPOINT_URL_S3: http://minio:9000
       TABLE_NAME: "${TABLE_NAME:-ideological_atlas}"
       MEDIA_BUCKET: media
-      MEDIA_BASE_URL: http://localhost:${LOCAL_MINIO_PORT:-9010}
+      MEDIA_BASE_URL: http://localhost:${LOCAL_MINIO_PORT:-9010}/media
       JWT_SECRET: "${JWT_SECRET:-local-development-secret}"
       GOOGLE_CLIENT_ID: "${GOOGLE_CLIENT_ID:-local-development-client}"
       SES_FROM_EMAIL: "${SES_FROM_EMAIL:-noreply@ideologicalatlas.com}"

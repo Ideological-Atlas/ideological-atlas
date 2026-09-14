@@ -24,7 +24,7 @@ class AffinityCalculator:
         self.data_a = data_a
         self.data_b = data_b
 
-    def calculate_detailed(self) -> dict[str, Any]:
+    def calculate_detailed(self, *, include_axes: bool = True) -> dict[str, Any]:
         all_keys = set(self.data_a.keys()) | set(self.data_b.keys())
 
         hierarchy: dict[str, dict[str, Any]] = {}
@@ -78,14 +78,15 @@ class AffinityCalculator:
                     user_a_dump = self.data_a.get(axis_key)
                     user_b_dump = self.data_b.get(axis_key)
 
-                    formatted_axes.append(
-                        {
-                            "axis_uuid": axis_key,
-                            "affinity": round(score, 2) if score is not None else None,
-                            "user_a": user_a_dump.model_dump() if user_a_dump else None,
-                            "user_b": user_b_dump.model_dump() if user_b_dump else None,
-                        }
-                    )
+                    if include_axes:
+                        formatted_axes.append(
+                            {
+                                "axis_uuid": axis_key,
+                                "affinity": round(score, 2) if score is not None else None,
+                                "user_a": user_a_dump.model_dump() if user_a_dump else None,
+                                "user_b": user_b_dump.model_dump() if user_b_dump else None,
+                            }
+                        )
 
                 sec_avg = (sec_sum / sec_count) if sec_count > 0 else None
                 section_results.append(

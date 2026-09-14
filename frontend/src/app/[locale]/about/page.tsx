@@ -1,3 +1,4 @@
+import { setRequestLocale } from 'next-intl/server';
 import { getTranslations } from 'next-intl/server';
 import { AboutView } from '@/components/organisms/AboutView';
 import type { Metadata } from 'next';
@@ -11,7 +12,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
 }
 
-export default function AboutPage() {
+export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale((await params).locale);
   return (
     <div className="bg-background min-h-screen">
       <AboutView />

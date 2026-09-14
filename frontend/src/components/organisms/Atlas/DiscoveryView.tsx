@@ -1,5 +1,7 @@
 'use client';
 
+import { LoadError } from '@/components/molecules/LoadError';
+
 import { useTranslations } from 'next-intl';
 import { useDiscoveryController } from '@/hooks/controllers/useDiscoveryController';
 import { DiscoveryResultModal } from '@/components/molecules/DiscoveryResultModal';
@@ -12,13 +14,15 @@ export function DiscoveryView() {
   const t = useTranslations('Atlas');
   const { state, actions } = useDiscoveryController();
 
+  if (state.error) return <LoadError onRetry={actions.retry} />;
+
   return (
     <div className="layout-content-container mx-auto w-full max-w-[1000px] px-5 py-8 md:px-10">
       <DiscoveryResultModal
         isOpen={state.isModalOpen}
         onClose={actions.closeModal}
         winner={state.winner}
-        affinity={state.winner ? state.getRelevantScore(state.affinities[state.winner.uuid]) : 0}
+        affinity={state.winner ? (state.getRelevantScore(state.affinities[state.winner.uuid]) ?? 0) : 0}
       />
 
       <div className="mb-10">

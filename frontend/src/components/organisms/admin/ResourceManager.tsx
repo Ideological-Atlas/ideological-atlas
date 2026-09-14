@@ -161,7 +161,8 @@ export function ResourceManager({ resource, conditionerTypes }: Props) {
     const value = values[field.name];
     const inputId = `admin-field-${field.name}`;
     const fieldOptions =
-      field.name === 'type' ? typeOptions : field.optionsFrom ? (options[field.optionsFrom] ?? []) : [];
+      field.options ??
+      (field.name === 'type' ? typeOptions : field.optionsFrom ? (options[field.optionsFrom] ?? []) : []);
 
     if (field.type === 'boolean') {
       return (

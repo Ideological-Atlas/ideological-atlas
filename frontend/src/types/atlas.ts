@@ -27,6 +27,8 @@ export interface InitialServerData {
 }
 
 export interface StructureSlice {
+  contentVersion: string;
+  structureError: string | null;
   complexities: IdeologyAbstractionComplexity[];
   conditioners: Record<string, IdeologyConditioner[]>;
   sections: Record<string, IdeologySection[]>;

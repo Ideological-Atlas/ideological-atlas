@@ -1,4 +1,6 @@
 import threading
+import time
+from collections import OrderedDict
 from dataclasses import dataclass, field
 from functools import lru_cache
 from typing import Any
@@ -38,6 +40,11 @@ class Content:
     conditioner_target_rules: dict[str, list[dict[str, Any]]] = field(
         default_factory=dict, init=False
     )
+
+    prepared_ideologies: OrderedDict[str, dict[str, Any]] = field(
+        default_factory=OrderedDict, repr=False
+    )
+    prepared_lock: Any = field(default_factory=threading.Lock, repr=False)
 
     def __post_init__(self) -> None:
         self.build_rule_indexes()
@@ -171,15 +178,16 @@ class Content:
 
 _cache_lock = threading.Lock()
 _cached_content: Content | None = None
+_version_checked_at = float("-inf")
+VERSION_CHECK_SECONDS = 30
 
 
 def _load_partition(pk: str) -> list[dict[str, Any]]:
     return table().query_all(pk=pk, index_name="GSI1")
 
 
-def _load_content() -> Content:
-    version_item = table().get(**content_version_key()) or {}
-    content = Content(version=str(version_item.get("version", "0")))
+def _load_content(version: str) -> Content:
+    content = Content(version=version)
 
     for item in _load_partition("CONTENT#COMPLEXITY"):
         content.complexities[item["uuid"]] = item
@@ -207,30 +215,31 @@ def _load_content() -> Content:
 
 
 def get_content(force_reload: bool = False) -> Content:
-    global _cached_content
-
-    if force_reload:
-        with _cache_lock:
-            _cached_content = _load_content()
-        return _cached_content
-
-    version_item = table().get(**content_version_key()) or {}
-    current_version = str(version_item.get("version", "0"))
-
-    if _cached_content is not None and _cached_content.version == current_version:
-        return _cached_content
+    global _cached_content, _version_checked_at
 
     with _cache_lock:
-        if _cached_content is not None and _cached_content.version == current_version:
+        now = time.monotonic()
+        if (
+            not force_reload
+            and _cached_content is not None
+            and now - _version_checked_at < VERSION_CHECK_SECONDS
+        ):
             return _cached_content
-        _cached_content = _load_content()
-    return _cached_content
+
+        version_item = table().get(**content_version_key()) or {}
+        version = str(version_item.get("version", "0"))
+        if force_reload or _cached_content is None or _cached_content.version != version:
+            _cached_content = _load_content(version)
+        # Start the freshness window before loading, so slow reads do not extend it.
+        _version_checked_at = now
+        return _cached_content
 
 
 def invalidate_content() -> None:
-    global _cached_content
+    global _cached_content, _version_checked_at
     with _cache_lock:
         _cached_content = None
+        _version_checked_at = float("-inf")
 
 
 @lru_cache

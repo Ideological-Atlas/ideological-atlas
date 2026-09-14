@@ -6,23 +6,27 @@
   "scripts": {
     "preinstall": "npx only-allow pnpm",
     "dev": "next dev",
-    "build": "next build",
-    "build:opennext": "open-next build",
+    "build": "node scripts/prepare-icons.mjs && next build",
+    "build:opennext": "node scripts/prepare-icons.mjs && open-next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "format": "prettier --write .",
     "audit": "pnpm audit --prod --audit-level high",
     "prepare": "test -d .git && lefthook install || echo Skipping",
     "lint:fix": "eslint . --fix",
     "format:check": "prettier --check .",
     "validate": "pnpm run format && pnpm run format:check && pnpm run lint:fix && pnpm run typecheck && pnpm audit",
+    "regenerateClient:performance": "node scripts/generate-performance-client.mjs",
     "regenerateClient:local": "curl -s -H 'Accept-Language: en' http://localhost:3141/api/schema/ > swagger-temp.yaml && openapi -i swagger-temp.yaml -o src/lib/client && cp src/lib/custom-request.ts src/lib/client/core/request.ts && rm swagger-temp.yaml && pnpm validate && pnpm format"
   },
   "dependencies": {
     "@hookform/resolvers": "5.2.2",
     "@radix-ui/react-switch": "1.2.6",
     "@react-oauth/google": "0.13.4",
+    "@swc/helpers": "0.5.23",
     "@t3-oss/env-nextjs": "0.13.10",
     "canvas-confetti": "1.9.4",
     "clsx": "2.1.1",
@@ -58,6 +62,7 @@
     "@types/node": "20.19.27",
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
+    "dotenv": "17.4.2",
     "eslint": "9.39.2",
     "eslint-config-next": "16.1.1",
     "eslint-plugin-next": "0.0.0",
@@ -68,9 +73,11 @@
     "openapi-typescript-codegen": "0.30.0",
     "prettier": "3.7.4",
     "prettier-plugin-tailwindcss": "0.7.2",
+    "sharp": "0.35.4",
     "tailwindcss": "4.1.18",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.52.0"
+    "typescript-eslint": "8.52.0",
+    "vitest": "^5.0.0"
   },
   "pnpm": {
     "overrides": {

@@ -1,16 +1,15 @@
+import { setRequestLocale } from 'next-intl/server';
+import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { ApiConfigProvider } from '@/providers/ApiConfigProvider';
 import { AppLayout } from '@/providers/AppLayout';
 import { I18nProvider } from '@/providers/I18nProvider';
-import { GoogleAuthProvider } from '@/providers/GoogleAuthProvider';
 import { ThemeProvider } from '@/providers/ThemeProvider';
 import { BuyMeACoffeeWidget } from '@/components/atoms/BuyMeACoffeeWidget';
 import { ViewTransitions } from 'next-view-transitions';
 import { Toaster } from 'sonner';
 import '@/app/globals.css';
-
-export const runtime = 'edge';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -21,9 +20,16 @@ export const metadata: Metadata = {
   title: 'Ideological Atlas',
   description: 'Discover your true ideological position',
   icons: {
-    icon: '/logo.png',
+    icon: [
+      { url: '/favicon-32.png', type: 'image/png', sizes: '32x32' },
+      { url: '/logo.svg', type: 'image/svg+xml', sizes: 'any' },
+    ],
   },
 };
+
+export function generateStaticParams() {
+  return [{ locale: 'es' }, { locale: 'en' }];
+}
 
 export default async function LocaleLayout({
   children,
@@ -33,6 +39,8 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!['es', 'en'].includes(locale)) notFound();
+  setRequestLocale(locale);
 
   return (
     <ViewTransitions>
@@ -47,12 +55,10 @@ export default async function LocaleLayout({
         <body className={`${inter.variable} bg-background text-foreground overflow-x-hidden font-sans`}>
           <I18nProvider locale={locale}>
             <ApiConfigProvider>
-              <GoogleAuthProvider>
-                <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-                  <AppLayout>{children}</AppLayout>
-                  <Toaster position="top-center" richColors />
-                </ThemeProvider>
-              </GoogleAuthProvider>
+              <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+                <AppLayout>{children}</AppLayout>
+                <Toaster position="top-center" richColors />
+              </ThemeProvider>
             </ApiConfigProvider>
           </I18nProvider>
           <BuyMeACoffeeWidget />

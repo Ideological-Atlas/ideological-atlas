@@ -3,13 +3,13 @@
 import { AnimatePresence } from 'framer-motion';
 import { DiscoveryCard } from '@/components/molecules/DiscoveryCard';
 import type { IdeologyList } from '@/lib/client/models/IdeologyList';
-import type { IdeologyAffinity } from '@/lib/client/models/IdeologyAffinity';
+import type { IdeologyAffinitySummary } from '@/lib/performance-client/models/IdeologyAffinitySummary';
 
 interface DiscoveryListProps {
   ideologies: IdeologyList[];
-  affinities: Record<string, IdeologyAffinity>;
+  affinities: Record<string, IdeologyAffinitySummary | null>;
   loadingMap: Record<string, boolean>;
-  getRelevantScore: (affinity?: IdeologyAffinity) => number;
+  getRelevantScore: (affinity?: IdeologyAffinitySummary | null) => number | null;
 }
 
 export function DiscoveryList({ ideologies, affinities, loadingMap, getRelevantScore }: DiscoveryListProps) {

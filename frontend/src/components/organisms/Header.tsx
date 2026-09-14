@@ -65,14 +65,15 @@ export function Header() {
     <div className="sticky top-0 z-50 flex w-full flex-col">
       <header className="bg-background border-border flex items-center justify-between border-b border-solid px-5 py-4 whitespace-nowrap md:px-10">
         <div className="text-foreground flex items-center gap-4 md:gap-6">
-          <div className="flex items-center gap-3 md:gap-4">
-            <Link href={`/${locale}`} className="relative flex size-8 items-center justify-center">
-              <Image src="/logo.png" alt="Logo" width={32} height={32} className="object-contain" />
-            </Link>
-            <Link href={`/${locale}`} className="text-base leading-tight font-bold tracking-[-0.015em] md:text-lg">
+          <Link
+            href={`/${locale}`}
+            className="focus-visible:outline-primary flex items-center gap-3 rounded-sm outline-offset-4 hover:opacity-80 focus-visible:outline-2 active:opacity-70 md:gap-4"
+          >
+            <Image src="/logo.svg" unoptimized alt="" width={32} height={32} className="size-8 shrink-0" />
+            <span className="text-base leading-tight font-bold tracking-[-0.015em] md:text-lg">
               {tCommon('ideological_atlas')}
-            </Link>
-          </div>
+            </span>
+          </Link>
           <div className="bg-border/50 hidden h-6 w-px md:block"></div>
           <div className="hidden md:block">
             <ThemeSwitch />

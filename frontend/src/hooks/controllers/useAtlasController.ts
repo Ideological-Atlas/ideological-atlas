@@ -1,3 +1,4 @@
+import { useLocale } from 'next-intl';
 import { useEffect, useMemo, useCallback, useState } from 'react';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useAtlasStore, type AnswerUpdatePayload } from '@/store/useAtlasStore';
@@ -10,6 +11,7 @@ import type { IdeologySection } from '@/lib/client/models/IdeologySection';
 const normalizeUuid = (uuid: string) => (uuid ? uuid.replace(/-/g, '') : '');
 
 export function useAtlasController(contextSectionLabel: string) {
+  const locale = useLocale();
   const { isAuthenticated, user } = useAuthStore();
   const isVerified = user?.is_verified ?? false;
 
@@ -49,10 +51,8 @@ export function useAtlasController(contextSectionLabel: string) {
   const [incompleteSections, setIncompleteSections] = useState<IdeologySection[]>([]);
 
   useEffect(() => {
-    if (!isInitialized) {
-      fetchAllData(isAuthenticated, isVerified);
-    }
-  }, [isInitialized, isAuthenticated, isVerified, fetchAllData]);
+    fetchAllData(isAuthenticated, isVerified);
+  }, [locale, isInitialized, isAuthenticated, isVerified, fetchAllData]);
 
   const dependencyNameMap = useMemo(() => {
     const map: Record<string, string> = {};

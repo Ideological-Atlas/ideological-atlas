@@ -1,3 +1,4 @@
+import { useLocale } from 'next-intl';
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useAnswersStore } from '@/store/useAnswersStore';
@@ -5,7 +6,12 @@ import { useAtlasStore, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { AnswersService } from '@/lib/client/services/AnswersService';
 import type { CompletedAnswer } from '@/lib/client/models/CompletedAnswer';
 import type { AnswerData } from '@/types/atlas';
-import { checkVisibility } from '@/lib/domain/atlas-logic';
+import {
+  checkVisibility,
+  computeVirtualConditionerAnswers,
+  mergeConditionerAnswers,
+  type ConditionRule,
+} from '@/lib/domain/atlas-visibility';
 import type { IdeologySection } from '@/lib/client/models/IdeologySection';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
 import type { AxisBreakdown } from '@/lib/client/models/AxisBreakdown';
@@ -13,6 +19,7 @@ import type { AxisBreakdown } from '@/lib/client/models/AxisBreakdown';
 const normalizeUuid = (uuid: string) => (uuid ? uuid.replace(/-/g, '') : '');
 
 export function usePublicAtlasController(targetUuid: string, contextLabel: string) {
+  const locale = useLocale();
   const { isAuthenticated, accessToken, user } = useAuthStore();
   const isVerified = user?.is_verified ?? false;
   const { setAnonymousUuid, anonymousAnswerUuid } = useAnswersStore();
@@ -53,10 +60,8 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
   });
 
   useEffect(() => {
-    if (!isInitialized) {
-      fetchAllData(isAuthenticated, isVerified);
-    }
-  }, [isInitialized, isAuthenticated, isVerified, fetchAllData]);
+    fetchAllData(isAuthenticated, isVerified);
+  }, [locale, isInitialized, isAuthenticated, isVerified, fetchAllData]);
 
   useEffect(() => {
     if (complexities.length > 0 && !state.selectedComplexity) {
@@ -74,43 +79,13 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
   }, [myLocalAnswers, myLocalConditionerAnswers]);
 
   const combinedTargetAnswers = useMemo(() => {
-    const computedVirtuals: Record<string, string> = {};
-    const normTargetAxis: Record<string, AnswerData> = {};
-
-    Object.entries(state.theirAxisAnswers).forEach(([k, v]) => {
-      normTargetAxis[normalizeUuid(k)] = v;
-    });
-
     const allConditioners = Object.values(conditioners).flat();
-
-    allConditioners.forEach(cond => {
-      if (cond.type === TypeEnum.AXIS_RANGE && cond.source_axis_uuid) {
-        const sourceUuid = normalizeUuid(cond.source_axis_uuid);
-        const ax = normTargetAxis[sourceUuid];
-        let res = 'false';
-        if (ax) {
-          if (ax.is_indifferent) res = 'true';
-          else if (ax.value !== null) {
-            if (ax.value > (cond.axis_min_value ?? -Infinity) && ax.value <= (cond.axis_max_value ?? Infinity)) {
-              res = 'true';
-            }
-          }
-        }
-        computedVirtuals[normalizeUuid(cond.uuid)] = res;
-      }
-    });
-
-    const normTargetCond: Record<string, string> = {};
-    Object.entries(state.theirConditionerAnswers).forEach(([k, v]) => (normTargetCond[normalizeUuid(k)] = v));
-
-    return { ...normTargetCond, ...computedVirtuals };
+    const virtuals = computeVirtualConditionerAnswers(state.theirAxisAnswers, allConditioners);
+    return mergeConditionerAnswers(state.theirConditionerAnswers, virtuals);
   }, [state.theirAxisAnswers, state.theirConditionerAnswers, conditioners]);
 
   const visibilityChecker = useCallback(
-    (rules: unknown) => {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      return checkVisibility(rules as any, combinedTargetAnswers);
-    },
+    (rules: string | ConditionRule[] | undefined | null) => checkVisibility(rules, combinedTargetAnswers),
     [combinedTargetAnswers],
   );
 

@@ -2,7 +2,9 @@ locals {
   parameter_prefix = "/${var.stack_name}/prod"
 
   cdk_outputs = fileexists(var.cdk_outputs_file) ? jsondecode(file(var.cdk_outputs_file)) : {}
-  app_outputs = lookup(local.cdk_outputs, "${var.stack_name}-app", {})
+  # `lookup` cannot default to `{}` once the outputs file exists: the empty object type does not
+  # unify with the decoded objects. `try` keeps the fallback usable before the first CDK deploy.
+  app_outputs = try(local.cdk_outputs["${var.stack_name}-app"], {})
 
   frontend_domain = lookup(local.app_outputs, "FrontendDistributionDomain", "")
   frontend_id     = lookup(local.app_outputs, "FrontendDistributionId", "")
@@ -51,7 +53,7 @@ resource "cloudflare_record" "frontend_validation" {
   zone_id = var.cf_zone_id
   name    = trimsuffix(replace(each.value.resource_record_name, ".${var.domain_name}.", ""), ".")
   type    = each.value.resource_record_type
-  value   = trimsuffix(each.value.resource_record_value, ".")
+  content = trimsuffix(each.value.resource_record_value, ".")
   ttl     = 60
   proxied = false
 }
@@ -65,7 +67,7 @@ resource "cloudflare_record" "media_validation" {
   zone_id = var.cf_zone_id
   name    = trimsuffix(replace(each.value.resource_record_name, ".${var.domain_name}.", ""), ".")
   type    = each.value.resource_record_type
-  value   = trimsuffix(each.value.resource_record_value, ".")
+  content = trimsuffix(each.value.resource_record_value, ".")
   ttl     = 60
   proxied = false
 }
@@ -79,7 +81,7 @@ resource "cloudflare_record" "api_validation" {
   zone_id = var.cf_zone_id
   name    = trimsuffix(replace(each.value.resource_record_name, ".${var.domain_name}.", ""), ".")
   type    = each.value.resource_record_type
-  value   = trimsuffix(each.value.resource_record_value, ".")
+  content = trimsuffix(each.value.resource_record_value, ".")
   ttl     = 60
   proxied = false
 }
@@ -166,12 +168,14 @@ resource "aws_sesv2_email_identity_mail_from_attributes" "main" {
 }
 
 resource "cloudflare_record" "dkim" {
-  count = length(aws_sesv2_email_identity.main.dkim_signing_attributes[0].tokens)
+  # Easy DKIM always publishes three tokens for a domain identity. Using a constant keeps the
+  # resource count known before the identity exists, so the first plan and apply do not fail.
+  count = 3
 
   zone_id = var.cf_zone_id
   name    = "${aws_sesv2_email_identity.main.dkim_signing_attributes[0].tokens[count.index]}._domainkey"
   type    = "CNAME"
-  value   = "${aws_sesv2_email_identity.main.dkim_signing_attributes[0].tokens[count.index]}.dkim.amazonses.com"
+  content = "${aws_sesv2_email_identity.main.dkim_signing_attributes[0].tokens[count.index]}.dkim.amazonses.com"
   ttl     = 300
   proxied = false
 }
@@ -180,7 +184,7 @@ resource "cloudflare_record" "mail_from_mx" {
   zone_id  = var.cf_zone_id
   name     = trimsuffix(replace(var.mail_from_domain, ".${var.domain_name}", ""), ".")
   type     = "MX"
-  value    = "feedback-smtp.${var.aws_region}.amazonses.com"
+  content  = "feedback-smtp.${var.aws_region}.amazonses.com"
   priority = 10
   ttl      = 300
   proxied  = false
@@ -190,9 +194,19 @@ resource "cloudflare_record" "mail_from_spf" {
   zone_id = var.cf_zone_id
   name    = trimsuffix(replace(var.mail_from_domain, ".${var.domain_name}", ""), ".")
   type    = "TXT"
-  value   = "v=spf1 include:amazonses.com ~all"
+  content = "v=spf1 include:amazonses.com ~all"
   ttl     = 300
   proxied = false
+}
+
+resource "cloudflare_record" "google_site_verification" {
+  count = var.google_site_verification == "" ? 0 : 1
+
+  zone_id = var.cf_zone_id
+  name    = "@"
+  type    = "TXT"
+  content = var.google_site_verification
+  ttl     = 300
 }
 
 resource "cloudflare_record" "frontend" {
@@ -201,7 +215,7 @@ resource "cloudflare_record" "frontend" {
   zone_id = var.cf_zone_id
   name    = "@"
   type    = "CNAME"
-  value   = local.frontend_domain
+  content = local.frontend_domain
   ttl     = 300
   proxied = var.cloudflare_proxied
 }
@@ -212,7 +226,7 @@ resource "cloudflare_record" "www" {
   zone_id = var.cf_zone_id
   name    = "www"
   type    = "CNAME"
-  value   = local.frontend_domain
+  content = local.frontend_domain
   ttl     = 300
   proxied = var.cloudflare_proxied
 }
@@ -223,7 +237,7 @@ resource "cloudflare_record" "api" {
   zone_id = var.cf_zone_id
   name    = trimsuffix(replace(var.api_host, ".${var.domain_name}", ""), ".")
   type    = "CNAME"
-  value   = local.api_domain
+  content = local.api_domain
   ttl     = 300
   proxied = var.cloudflare_proxied
 }
@@ -234,7 +248,7 @@ resource "cloudflare_record" "media" {
   zone_id = var.cf_zone_id
   name    = trimsuffix(replace(var.media_host, ".${var.domain_name}", ""), ".")
   type    = "CNAME"
-  value   = local.media_domain
+  content = local.media_domain
   ttl     = 300
   proxied = var.cloudflare_proxied
 }

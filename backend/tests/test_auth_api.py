@@ -225,6 +225,83 @@ class GoogleLoginTestCase(BaseTestCase):
 
         self.assertEqual(response.status_code, 400)
 
+    def test_google_login_accepts_token_from_our_client(self) -> None:
+        from unittest.mock import Mock, patch
+
+        from app.api.routers import auth as auth_module
+        from app.core.config import settings
+
+        tokeninfo = Mock(status_code=200)
+        tokeninfo.json.return_value = {
+            "aud": settings.google_client_id,
+            "email_verified": "true",
+            "email": "google-audience@example.com",
+        }
+        userinfo = Mock(status_code=200)
+        userinfo.json.return_value = {
+            "email": "google-audience@example.com",
+            "given_name": "Ada",
+            "family_name": "Lovelace",
+        }
+
+        with patch.object(auth_module.httpx, "get", side_effect=[tokeninfo, userinfo]) as http_get:
+            response = self.api().post("/api/login/google/", json={"token": "access-token"})
+
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(response.json()["user"]["email"], "google-audience@example.com")
+        self.assertEqual(
+            http_get.call_args_list[0].kwargs["params"], {"access_token": "access-token"}
+        )
+
+    def test_google_login_rejects_token_from_another_client(self) -> None:
+        from unittest.mock import Mock, patch
+
+        from app.api.routers import auth as auth_module
+        from app.core.config import settings
+
+        tokeninfo = Mock(status_code=200)
+        tokeninfo.json.return_value = {
+            "aud": f"{settings.google_client_id}-another",
+            "email_verified": "true",
+            "email": "google-audience@example.com",
+        }
+
+        with patch.object(auth_module.httpx, "get", side_effect=[tokeninfo]):
+            response = self.api().post("/api/login/google/", json={"token": "access-token"})
+
+        self.assertEqual(response.status_code, 400, response.text)
+
+    def test_google_login_rejects_unverified_email(self) -> None:
+        from unittest.mock import Mock, patch
+
+        from app.api.routers import auth as auth_module
+        from app.core.config import settings
+
+        tokeninfo = Mock(status_code=200)
+        tokeninfo.json.return_value = {
+            "aud": settings.google_client_id,
+            "email_verified": "false",
+            "email": "google-audience@example.com",
+        }
+
+        with patch.object(auth_module.httpx, "get", side_effect=[tokeninfo]):
+            response = self.api().post("/api/login/google/", json={"token": "access-token"})
+
+        self.assertEqual(response.status_code, 400, response.text)
+
+    def test_google_login_rejects_expired_access_token(self) -> None:
+        from unittest.mock import Mock, patch
+
+        from app.api.routers import auth as auth_module
+
+        tokeninfo = Mock(status_code=400)
+        tokeninfo.json.return_value = {"error": "invalid_token"}
+
+        with patch.object(auth_module.httpx, "get", side_effect=[tokeninfo]):
+            response = self.api().post("/api/login/google/", json={"token": "expired"})
+
+        self.assertEqual(response.status_code, 400, response.text)
+
 
 class MeTestCase(BaseTestCase):
     def test_me_requires_authentication(self) -> None:

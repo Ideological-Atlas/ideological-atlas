@@ -12,7 +12,7 @@ export async function I18nProvider({ children, locale }: I18nProviderProps) {
     notFound();
   }
 
-  const messages = await getMessages();
+  const messages = await getMessages({ locale });
 
   return (
     <NextIntlClientProvider messages={messages} locale={locale}>

@@ -45,7 +45,7 @@ export async function loginAction(data: LoginSchema) {
       refresh: response.refresh,
     };
   } catch (error: unknown) {
-    console.error('❌ SERVER ACTION LOGIN ERROR:', error);
+    console.error('Login failed:', error instanceof ApiError ? error.status : 'network');
 
     let errorMessage = 'Login failed';
     if (error instanceof ApiError) {
@@ -74,7 +74,7 @@ export async function registerAction(data: RegisterSchema) {
       refresh: response.refresh,
     };
   } catch (error: unknown) {
-    console.error('❌ SERVER ACTION REGISTER ERROR:', error);
+    console.error('Registration failed:', error instanceof ApiError ? error.status : 'network');
     let errorBody: unknown = null;
     if (error instanceof ApiError) {
       errorBody = error.body;

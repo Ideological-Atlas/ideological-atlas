@@ -36,6 +36,27 @@ export type IdeologyList = {
    * Ideology Color Image
    */
   color?: string | null;
+  /**
+   * Kind of entry: doctrina, escuela, corriente, partido, movimiento, figura or régimen
+   */
+  tipo?: string;
+  /**
+   * Scope of the ideology: universal, nacional, regional or sectorial
+   */
+  alcance?: string;
+  /**
+   * Historical period: clásica, moderna, contemporánea or transhistórica
+   */
+  epoca?: string;
+  /**
+   * Whether the ideology is still alive (vigente) or historical
+   */
+  estado?: string;
+  /**
+   * Parent ideology this entry belongs to
+   */
+  parent_uuid?: string | null;
+  readonly parent_name?: string | null;
   readonly tags: Array<Tag>;
   readonly associated_countries: Array<Country>;
   readonly associated_regions: Array<Region>;

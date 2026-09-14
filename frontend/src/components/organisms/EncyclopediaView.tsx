@@ -1,5 +1,7 @@
 'use client';
 
+import { LoadError } from '@/components/molecules/LoadError';
+
 import { useTranslations } from 'next-intl';
 import { motion, AnimatePresence } from 'framer-motion';
 import { IdeologyDrawer } from '@/components/molecules/IdeologyDrawer';
@@ -12,6 +14,8 @@ export function EncyclopediaView() {
   const t = useTranslations('Encyclopedia');
   const { state, actions } = useEncyclopediaController();
 
+  if (state.error) return <LoadError onRetry={actions.retry} />;
+
   return (
     <div className="relative flex min-h-screen w-full flex-col">
       <AnimatePresence>
@@ -22,11 +26,7 @@ export function EncyclopediaView() {
 
       <div className="relative flex flex-col items-center justify-center px-6 py-20 text-center md:py-28">
         <MagneticBackground />
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="relative z-20 w-full max-w-4xl space-y-6"
-        >
+        <motion.div initial={false} animate={{ opacity: 1, y: 0 }} className="relative z-20 w-full max-w-4xl space-y-6">
           <h1 className="text-foreground text-4xl font-black tracking-tight md:text-6xl">{t('title')}</h1>
           <p className="text-muted-foreground text-lg md:text-xl">{t('subtitle')}</p>
 
@@ -45,6 +45,9 @@ export function EncyclopediaView() {
               region: actions.setSelectedRegion,
               religion: actions.setSelectedReligion,
               tag: actions.setSelectedTag,
+              tipo: actions.setSelectedTipo,
+              alcance: actions.setSelectedAlcance,
+              epoca: actions.setSelectedEpoca,
             }}
             onClear={actions.clearFilters}
             isCalculating={state.isCalculating}

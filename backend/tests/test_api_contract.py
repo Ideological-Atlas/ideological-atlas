@@ -52,7 +52,10 @@ class ApiContractTestCase(unittest.TestCase):
         }
 
         calls: set[tuple[str, str]] = set()
-        for service in SERVICES_DIR.glob("*.ts"):
+        for service in [
+            *SERVICES_DIR.glob("*.ts"),
+            *(SERVICES_DIR.parent.parent / "performance-client" / "services").glob("*.ts"),
+        ]:
             for method, url in CALL_PATTERN.findall(service.read_text(encoding="utf-8")):
                 calls.add((method.upper(), normalize_path(url)))
 

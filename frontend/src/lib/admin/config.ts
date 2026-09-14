@@ -1,10 +1,13 @@
 export type AdminFieldType = 'text' | 'textarea' | 'number' | 'boolean' | 'select' | 'multiselect' | 'stringlist';
 
+export type AdminOption = { value: string | number; label: string };
+
 export type AdminField = {
   name: string;
   label: string;
   type: AdminFieldType;
   optionsFrom?: AdminResourceKey;
+  options?: AdminOption[];
   optionValue?: string;
   optionLabel?: string;
   required?: boolean;
@@ -19,6 +22,7 @@ export type AdminResource = {
   idField: string;
   fields: AdminField[];
   titleField: string;
+  manager?: 'default' | 'rules';
 };
 
 export type AdminResourceKey =
@@ -26,6 +30,7 @@ export type AdminResourceKey =
   | 'sections'
   | 'axes'
   | 'conditioners'
+  | 'rules'
   | 'ideologies'
   | 'tags'
   | 'religions'
@@ -41,6 +46,34 @@ const descriptionFields: AdminField[] = [
   { name: 'description_es', label: 'Description (ES)', type: 'textarea' },
   { name: 'description_en', label: 'Description (EN)', type: 'textarea' },
 ];
+
+export const TAXONOMY_OPTIONS = {
+  tipo: [
+    { value: 'doctrina', label: 'Doctrina' },
+    { value: 'escuela', label: 'Escuela' },
+    { value: 'corriente', label: 'Corriente' },
+    { value: 'partido', label: 'Partido' },
+    { value: 'movimiento', label: 'Movimiento' },
+    { value: 'figura', label: 'Figura política' },
+    { value: 'régimen', label: 'Régimen' },
+  ],
+  alcance: [
+    { value: 'universal', label: 'Universal' },
+    { value: 'nacional', label: 'Nacional' },
+    { value: 'regional', label: 'Regional' },
+    { value: 'sectorial', label: 'Sectorial' },
+  ],
+  epoca: [
+    { value: 'clásica', label: 'Clásica' },
+    { value: 'moderna', label: 'Moderna' },
+    { value: 'contemporánea', label: 'Contemporánea' },
+    { value: 'transhistórica', label: 'Transhistórica' },
+  ],
+  estado: [
+    { value: 'vigente', label: 'Vigente' },
+    { value: 'histórica', label: 'Histórica' },
+  ],
+};
 
 export const ADMIN_RESOURCES: Record<AdminResourceKey, AdminResource> = {
   complexities: {
@@ -118,6 +151,15 @@ export const ADMIN_RESOURCES: Record<AdminResourceKey, AdminResource> = {
       { name: 'axis_max_value', label: 'Maximum value', type: 'number' },
     ],
   },
+  rules: {
+    key: 'rules',
+    label: 'Rules',
+    description: 'Conditions that gate sections, axes and other conditioners',
+    idField: 'uuid',
+    titleField: 'owner_name',
+    manager: 'rules',
+    fields: [],
+  },
   ideologies: {
     key: 'ideologies',
     label: 'Ideologies',
@@ -130,6 +172,29 @@ export const ADMIN_RESOURCES: Record<AdminResourceKey, AdminResource> = {
       { name: 'flag', label: 'Flag (S3 key)', type: 'text' },
       { name: 'background', label: 'Background (S3 key)', type: 'text' },
       { name: 'visible', label: 'Visible', type: 'boolean', defaultValue: true },
+      { name: 'tipo', label: 'Kind', type: 'select', options: TAXONOMY_OPTIONS.tipo, defaultValue: 'doctrina' },
+      {
+        name: 'alcance',
+        label: 'Scope',
+        type: 'select',
+        options: TAXONOMY_OPTIONS.alcance,
+        defaultValue: 'universal',
+      },
+      {
+        name: 'epoca',
+        label: 'Era',
+        type: 'select',
+        options: TAXONOMY_OPTIONS.epoca,
+        defaultValue: 'moderna',
+      },
+      {
+        name: 'estado',
+        label: 'Status',
+        type: 'select',
+        options: TAXONOMY_OPTIONS.estado,
+        defaultValue: 'vigente',
+      },
+      { name: 'parent_uuid', label: 'Parent ideology', type: 'select', optionsFrom: 'ideologies' },
       {
         name: 'description_supporter_es',
         label: 'Supporter description (ES)',
@@ -251,6 +316,7 @@ export const ADMIN_RESOURCE_ORDER: AdminResourceKey[] = [
   'sections',
   'axes',
   'conditioners',
+  'rules',
   'ideologies',
   'tags',
   'religions',

@@ -1768,13 +1768,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
+      "axis_max_value": -50,
       "axis_min_value": -100,
       "created": "2026-01-29T00:06:29.088Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.092Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Planificaci\u00f3n Estatal",
       "name_en": "Context: State Planning",
       "name_es": "Contexto: Planificaci\u00f3n Estatal",
@@ -1800,12 +1800,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.116Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.117Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Anarqu\u00eda",
       "name_en": "Context: Anarchy",
       "name_es": "Contexto: Anarqu\u00eda",
@@ -1830,13 +1830,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.165Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.166Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Econom\u00eda Dirigida",
       "name_en": "Context: Planned Economy",
       "name_es": "Contexto: Econom\u00eda Dirigida",
@@ -1892,13 +1892,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.179Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.180Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Persecuci\u00f3n de Minor\u00edas",
       "name_en": "Context: Minority Persecution",
       "name_es": "Contexto: Persecuci\u00f3n de Minor\u00edas",
@@ -1924,12 +1924,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.191Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.192Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Militarizaci\u00f3n",
       "name_en": "Context: Militarization",
       "name_es": "Contexto: Militarizaci\u00f3n",
@@ -1955,12 +1955,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.198Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.199Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Apertura Comercial",
       "name_en": "Context: Trade Openness",
       "name_es": "Contexto: Apertura Comercial",
@@ -2047,13 +2047,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.240Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.241Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Abolici\u00f3n del Estado",
       "name_en": "Context: State Abolition",
       "name_es": "Contexto: Abolici\u00f3n del Estado",
@@ -2110,12 +2110,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.382Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.383Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Intervencionismo",
       "name_en": "Context: Interventionism",
       "name_es": "Contexto: Intervencionismo",
@@ -2140,13 +2140,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.398Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.399Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Idioma \u00danico",
       "name_en": "Context: Single Language",
       "name_es": "Contexto: Idioma \u00danico",
@@ -2171,13 +2171,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.405Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.406Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Libertad Horaria",
       "name_en": "Context: Schedule Freedom",
       "name_es": "Contexto: Libertad Horaria",
@@ -2202,13 +2202,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.412Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.413Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Nacionalidad Restringida",
       "name_en": "Context: Restricted Citizenship",
       "name_es": "Contexto: Nacionalidad Restringida",
@@ -2296,12 +2296,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.433Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.434Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Sufragio Restringido",
       "name_en": "Context: Restricted Suffrage",
       "name_es": "Contexto: Sufragio Restringido",
@@ -2327,12 +2327,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.440Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.441Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Alcohol Libre",
       "name_en": "Context: Free Alcohol",
       "name_es": "Contexto: Alcohol Libre",
@@ -2451,12 +2451,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.489Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.490Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Plurinacionalidad",
       "name_en": "Context: Plurinationality",
       "name_es": "Contexto: Plurinacionalidad",
@@ -2513,12 +2513,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.510Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.511Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Mandato \u00danico",
       "name_en": "Context: Single Term",
       "name_es": "Contexto: Mandato \u00danico",
@@ -2543,13 +2543,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.523Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.524Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Secularismo",
       "name_en": "Context: Secularism",
       "name_es": "Contexto: Secularismo",
@@ -2575,12 +2575,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.575Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.576Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Planificaci\u00f3n Central",
       "name_en": "Context: Central Planning",
       "name_es": "Contexto: Planificaci\u00f3n Central",
@@ -2605,13 +2605,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.582Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.583Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Moneda Extranjera",
       "name_en": "Context: Foreign Currency",
       "name_es": "Contexto: Moneda Extranjera",
@@ -2637,43 +2637,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
-      "created": "2026-01-29T00:06:29.616Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.617Z",
-      "name": "Contexto: Redistribuci\u00f3n Total",
-      "name_en": "Context: Total Redistribution",
-      "name_es": "Contexto: Redistribuci\u00f3n Total",
-      "source_axis": 95,
-      "type": "axis_range",
-      "uuid": "e3e3ad63-ba51-4142-93f2-53010b4b301e"
-    },
-    "model": "ideology.ideologyconditioner",
-    "pk": 75
-  },
-  {
-    "fields": {
-      "accepted_values": [
-        "true",
-        "false"
-      ],
-      "accepted_values_en": [
-        "true",
-        "false"
-      ],
-      "accepted_values_es": [
-        "true",
-        "false"
-      ],
-      "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.628Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.629Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Federalismo",
       "name_en": "Context: Federalism",
       "name_es": "Contexto: Federalismo",
@@ -2699,12 +2668,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.757Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.758Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Abolici\u00f3n Impuesto Patrimonio",
       "name_en": "Context: Wealth Tax Abolition",
       "name_es": "Contexto: Abolici\u00f3n Impuesto Patrimonio",
@@ -2729,13 +2698,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.868Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.869Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Prohibicionismo",
       "name_en": "Context: Prohibitionism",
       "name_es": "Contexto: Prohibicionismo",
@@ -2761,12 +2730,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.901Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.902Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Monopolio Judicial",
       "name_en": "Context: Judicial Monopoly",
       "name_es": "Contexto: Monopolio Judicial",
@@ -2822,13 +2791,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:29.992Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.993Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Poder Repartido",
       "name_en": "Context: Shared Power",
       "name_es": "Contexto: Poder Repartido",
@@ -2853,13 +2822,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.034Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.035Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Monopolio Violencia",
       "name_en": "Context: Violence Monopoly",
       "name_es": "Contexto: Monopolio Violencia",
@@ -2885,12 +2854,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.042Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.043Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Polic\u00eda Estatal",
       "name_en": "Context: State Police",
       "name_es": "Contexto: Polic\u00eda Estatal",
@@ -2916,12 +2885,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.055Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.057Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Propiedad Colectiva",
       "name_en": "Context: Collective Property",
       "name_es": "Contexto: Propiedad Colectiva",
@@ -2947,12 +2916,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.093Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.094Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Militarismo",
       "name_en": "Context: Militarism",
       "name_es": "Contexto: Militarismo",
@@ -2978,12 +2947,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.112Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.113Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Ej\u00e9rcito Estatal",
       "name_en": "Context: State Army",
       "name_es": "Contexto: Ej\u00e9rcito Estatal",
@@ -3009,12 +2978,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.186Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.188Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Mercado Sanitario",
       "name_en": "Context: Health Market",
       "name_es": "Contexto: Mercado Sanitario",
@@ -3039,13 +3008,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
+      "axis_max_value": -50,
       "axis_min_value": -100,
       "created": "2026-01-29T00:06:30.212Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.214Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Sanidad Socializada",
       "name_en": "Context: Socialized Healthcare",
       "name_es": "Contexto: Sanidad Socializada",
@@ -3071,12 +3040,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.256Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.257Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Beneficencia Privada",
       "name_en": "Context: Private Charity",
       "name_es": "Contexto: Beneficencia Privada",
@@ -3102,12 +3071,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.295Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.297Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Despido Libre",
       "name_en": "Context: Free Dismissal",
       "name_es": "Contexto: Despido Libre",
@@ -3133,12 +3102,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.351Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.353Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Homeschooling",
       "name_en": "Context: Homeschooling",
       "name_es": "Contexto: Homeschooling",
@@ -3164,12 +3133,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.395Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.396Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: I+D Privado",
       "name_en": "Context: Private R&D",
       "name_es": "Contexto: I+D Privado",
@@ -3194,13 +3163,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
+      "axis_max_value": -50,
       "axis_min_value": -100,
       "created": "2026-01-29T00:06:30.418Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.420Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: I+D Estatal",
       "name_en": "Context: State R&D",
       "name_es": "Contexto: I+D Estatal",
@@ -3225,13 +3194,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.426Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.427Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Abolici\u00f3n Trabajo",
       "name_en": "Context: Work Abolition",
       "name_es": "Contexto: Abolici\u00f3n Trabajo",
@@ -3256,13 +3225,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.439Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.441Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Libertad Salarial",
       "name_en": "Context: Wage Freedom",
       "name_es": "Contexto: Libertad Salarial",
@@ -3287,13 +3256,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.447Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.448Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Prohibici\u00f3n Manifestaci\u00f3n",
       "name_en": "Context: Protest Prohibition",
       "name_es": "Contexto: Prohibici\u00f3n Manifestaci\u00f3n",
@@ -3319,12 +3288,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.470Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.471Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Mandato Revocable",
       "name_en": "Context: Revocable Term",
       "name_es": "Contexto: Mandato Revocable",
@@ -3350,43 +3319,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
-      "created": "2026-01-29T00:06:30.494Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:30.495Z",
-      "name": "Contexto: Libertad Salarial",
-      "name_en": "Context: Wage Freedom",
-      "name_es": "Contexto: Libertad Salarial",
-      "source_axis": 102,
-      "type": "axis_range",
-      "uuid": "02207e94-4fbd-4383-8474-0a26a06f695c"
-    },
-    "model": "ideology.ideologyconditioner",
-    "pk": 98
-  },
-  {
-    "fields": {
-      "accepted_values": [
-        "true",
-        "false"
-      ],
-      "accepted_values_en": [
-        "true",
-        "false"
-      ],
-      "accepted_values_es": [
-        "true",
-        "false"
-      ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.543Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.544Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Productivismo",
       "name_en": "Context: Productivism",
       "name_es": "Contexto: Productivismo",
@@ -3412,43 +3350,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
-      "created": "2026-01-29T00:06:30.556Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:30.557Z",
-      "name": "Contexto: Productivismo",
-      "name_en": "Context: Productivism",
-      "name_es": "Contexto: Productivismo",
-      "source_axis": 231,
-      "type": "axis_range",
-      "uuid": "4e064304-b3a5-4e0a-bdf3-32c8bf10e95b"
-    },
-    "model": "ideology.ideologyconditioner",
-    "pk": 100
-  },
-  {
-    "fields": {
-      "accepted_values": [
-        "true",
-        "false"
-      ],
-      "accepted_values_en": [
-        "true",
-        "false"
-      ],
-      "accepted_values_es": [
-        "true",
-        "false"
-      ],
-      "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.584Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.585Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Antropocentrismo",
       "name_en": "Context: Anthropocentrism",
       "name_es": "Contexto: Antropocentrismo",
@@ -3473,13 +3380,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.607Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.608Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Peajes Privados",
       "name_en": "Context: Private Tolls",
       "name_es": "Contexto: Peajes Privados",
@@ -3504,13 +3411,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.624Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.626Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Mercado Libre Vivienda",
       "name_en": "Context: Free Housing Market",
       "name_es": "Contexto: Mercado Libre Vivienda",
@@ -3535,13 +3442,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.670Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.671Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Cierre de Fronteras",
       "name_en": "Context: Border Closure",
       "name_es": "Contexto: Cierre de Fronteras",
@@ -3567,12 +3474,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.757Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.758Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Protecci\u00f3n del Suelo",
       "name_en": "Context: Land Protection",
       "name_es": "Contexto: Protecci\u00f3n del Suelo",
@@ -3597,13 +3504,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.770Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.771Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Deporte Perseguido",
       "name_en": "Context: Persecuted Sports",
       "name_es": "Contexto: Deporte Perseguido",
@@ -3629,12 +3536,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.793Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.794Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Anonimato Digital",
       "name_en": "Context: Digital Anonymity",
       "name_es": "Contexto: Anonimato Digital",
@@ -3660,74 +3567,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
-      "created": "2026-01-29T00:06:30.801Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:30.802Z",
-      "name": "Contexto: Democracia Directa",
-      "name_en": "Context: Direct Democracy",
-      "name_es": "Contexto: Democracia Directa",
-      "source_axis": 79,
-      "type": "axis_range",
-      "uuid": "71272978-dd0a-40ef-85dd-095eccc14901"
-    },
-    "model": "ideology.ideologyconditioner",
-    "pk": 108
-  },
-  {
-    "fields": {
-      "accepted_values": [
-        "true",
-        "false"
-      ],
-      "accepted_values_en": [
-        "true",
-        "false"
-      ],
-      "accepted_values_es": [
-        "true",
-        "false"
-      ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
-      "created": "2026-01-29T00:06:30.819Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:30.820Z",
-      "name": "Contexto: Democracia Directa",
-      "name_en": "Context: Direct Democracy",
-      "name_es": "Contexto: Democracia Directa",
-      "source_axis": 79,
-      "type": "axis_range",
-      "uuid": "0ec93267-8cb7-45e6-9928-15b022bd0c26"
-    },
-    "model": "ideology.ideologyconditioner",
-    "pk": 109
-  },
-  {
-    "fields": {
-      "accepted_values": [
-        "true",
-        "false"
-      ],
-      "accepted_values_en": [
-        "true",
-        "false"
-      ],
-      "accepted_values_es": [
-        "true",
-        "false"
-      ],
-      "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.881Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.883Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Librecambismo",
       "name_en": "Context: Free Trade",
       "name_es": "Contexto: Librecambismo",
@@ -3753,12 +3598,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.935Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.937Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Propiedad Accionistas",
       "name_en": "Context: Shareholder Property",
       "name_es": "Contexto: Propiedad Accionistas",
@@ -3784,12 +3629,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.943Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.944Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Herencias Libres",
       "name_en": "Context: Free Inheritance",
       "name_es": "Contexto: Herencias Libres",
@@ -3815,12 +3660,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.960Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.961Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Tasas Universitarias",
       "name_en": "Context: Tuition Fees",
       "name_es": "Contexto: Tasas Universitarias",
@@ -3845,13 +3690,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:30.968Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.969Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Cultura de Mercado",
       "name_en": "Context: Market Culture",
       "name_es": "Contexto: Cultura de Mercado",
@@ -3877,12 +3722,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:31.041Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.043Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Censura Ofensiva",
       "name_en": "Context: Offensive Censorship",
       "name_es": "Contexto: Censura Ofensiva",
@@ -3908,12 +3753,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:31.086Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.088Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Turismo Libre",
       "name_en": "Context: Free Tourism",
       "name_es": "Contexto: Turismo Libre",
@@ -3939,12 +3784,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": -99,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:31.133Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.134Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Transporte Libre",
       "name_en": "Context: Free Transport",
       "name_es": "Contexto: Transporte Libre",
@@ -3969,13 +3814,13 @@
         "true",
         "false"
       ],
-      "axis_max_value": 99,
-      "axis_min_value": -100,
+      "axis_max_value": 100,
+      "axis_min_value": 50,
       "created": "2026-01-29T00:06:31.184Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.185Z",
+      "modified": "2026-09-14T00:00:00.000Z",
       "name": "Contexto: Autosuficiencia H\u00eddrica",
       "name_en": "Context: Water Self-Sufficiency",
       "name_es": "Contexto: Autosuficiencia H\u00eddrica",
@@ -4153,30 +3998,6 @@
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 7
-  },
-  {
-    "fields": {
-      "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 56,
-      "created": "2026-01-29T00:06:29.243Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.246Z",
-      "name": "Regla: Abolici\u00f3n Estado -> Estructura Territorial",
-      "name_en": "Rule: State Abolition -> Territory Structure",
-      "name_es": "Regla: Abolici\u00f3n Estado -> Estructura Territorial",
-      "target_conditioner": 19,
-      "uuid": "87a95c91-e35c-4c70-ac01-b295aaf74065"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 8
   },
   {
     "fields": {
@@ -4445,102 +4266,6 @@
   {
     "fields": {
       "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 21,
-      "created": "2026-01-29T00:06:29.304Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.307Z",
-      "name": "Regla: Indep. Euskadi -> Indep. Madrid",
-      "name_en": "Rule: Basque Indep. -> Madrid Indep.",
-      "name_es": "Regla: Indep. Euskadi -> Indep. Madrid",
-      "target_conditioner": 25,
-      "uuid": "000bddb4-1c03-4a0e-a42f-fd6081cf587e"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 20
-  },
-  {
-    "fields": {
-      "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 22,
-      "created": "2026-01-29T00:06:29.308Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.311Z",
-      "name": "Regla: Indep. Galicia -> Indep. Madrid",
-      "name_en": "Rule: Galician Indep. -> Madrid Indep.",
-      "name_es": "Regla: Indep. Galicia -> Indep. Madrid",
-      "target_conditioner": 25,
-      "uuid": "bdf415f0-3a61-4296-9160-00ac2981e02a"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 21
-  },
-  {
-    "fields": {
-      "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 23,
-      "created": "2026-01-29T00:06:29.313Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.315Z",
-      "name": "Regla: Indep. Canarias -> Indep. Madrid",
-      "name_en": "Rule: Canary Indep. -> Madrid Indep.",
-      "name_es": "Regla: Indep. Canarias -> Indep. Madrid",
-      "target_conditioner": 25,
-      "uuid": "15af9f16-649d-431c-8e03-231f7a7d8696"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 22
-  },
-  {
-    "fields": {
-      "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 24,
-      "created": "2026-01-29T00:06:29.317Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.320Z",
-      "name": "Regla: Indep. Baleares -> Indep. Madrid",
-      "name_en": "Rule: Balearic Indep. -> Madrid Indep.",
-      "name_es": "Regla: Indep. Baleares -> Indep. Madrid",
-      "target_conditioner": 25,
-      "uuid": "f9557a75-1126-405e-b6e3-dba0b6cbb12f"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 23
-  },
-  {
-    "fields": {
-      "condition_values": [
         "Reino Unido"
       ],
       "condition_values_en": [],
@@ -4709,54 +4434,6 @@
   {
     "fields": {
       "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 26,
-      "created": "2026-01-29T00:06:29.356Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.359Z",
-      "name": "Regla: Indep. Escocia -> Indep. Cornualles",
-      "name_en": "Rule: Scottish Indep. -> Cornish Indep.",
-      "name_es": "Regla: Indep. Escocia -> Indep. Cornualles",
-      "target_conditioner": 29,
-      "uuid": "5a29514f-1f69-4a2b-a9ab-3b71672bfa9d"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 31
-  },
-  {
-    "fields": {
-      "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 27,
-      "created": "2026-01-29T00:06:29.360Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.363Z",
-      "name": "Regla: Indep. Gales -> Indep. Cornualles",
-      "name_en": "Rule: Welsh Indep. -> Cornish Indep.",
-      "name_es": "Regla: Indep. Gales -> Indep. Cornualles",
-      "target_conditioner": 29,
-      "uuid": "58317d66-86b6-48e7-a3e3-378635c90c38"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 32
-  },
-  {
-    "fields": {
-      "condition_values": [
         "Espa\u00f1a",
         "Reino Unido"
       ],
@@ -4851,30 +4528,6 @@
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 36
-  },
-  {
-    "fields": {
-      "condition_values": [
-        "true"
-      ],
-      "condition_values_en": [],
-      "condition_values_es": [
-        "true"
-      ],
-      "conditioner": 58,
-      "created": "2026-01-29T00:06:29.385Z",
-      "description": null,
-      "description_en": null,
-      "description_es": null,
-      "modified": "2026-01-29T00:06:29.388Z",
-      "name": "Regla: Intervencionismo -> Conflicto O.P.",
-      "name_en": "Rule: Interventionism -> Middle East Conflict",
-      "name_es": "Regla: Intervencionismo -> Conflicto O.P.",
-      "target_conditioner": 34,
-      "uuid": "639a9203-7a2a-4068-ac3b-54ff64f26422"
-    },
-    "model": "ideology.ideologyconditionerconditioner",
-    "pk": 37
   },
   {
     "fields": {
@@ -5141,5 +4794,53 @@
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 48
+  },
+  {
+    "fields": {
+      "condition_values": [
+        "Espa\u00f1a"
+      ],
+      "condition_values_en": [],
+      "condition_values_es": [
+        "Espa\u00f1a"
+      ],
+      "conditioner": 12,
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Regla: Contexto Nacional (Espa\u00f1a) -> Indep. Madrid",
+      "name_en": "Rule: National Context (Spain) -> Madrid Indep.",
+      "name_es": "Regla: Contexto Nacional (Espa\u00f1a) -> Indep. Madrid",
+      "target_conditioner": 25,
+      "uuid": "8ff74b52-2497-58eb-b43e-60c4eb55ed0f"
+    },
+    "model": "ideology.ideologyconditionerconditioner",
+    "pk": 119
+  },
+  {
+    "fields": {
+      "condition_values": [
+        "Reino Unido"
+      ],
+      "condition_values_en": [],
+      "condition_values_es": [
+        "Reino Unido"
+      ],
+      "conditioner": 12,
+      "created": "2026-09-14T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Regla: Contexto Nacional (Reino Unido) -> Indep. Cornualles",
+      "name_en": "Rule: National Context (United Kingdom) -> Cornish Indep.",
+      "name_es": "Regla: Contexto Nacional (Reino Unido) -> Indep. Cornualles",
+      "target_conditioner": 29,
+      "uuid": "688c7899-0308-569a-8a6e-cda47cc87345"
+    },
+    "model": "ideology.ideologyconditionerconditioner",
+    "pk": 120
   }
 ]

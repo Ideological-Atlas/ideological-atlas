@@ -1,7 +1,6 @@
 .env
 .env.*
 !.env-dist
-!.env.local-dist
 
 __pycache__/
 *.py[cod]
@@ -32,5 +31,6 @@ infra/tofu/terraform.tfvars.json
 backend/.dynamodb/
 backend/.mailpit/
 backend/.minio/
+backend/dist/
 
 .DS_Store

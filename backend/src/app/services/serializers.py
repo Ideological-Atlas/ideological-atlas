@@ -105,6 +105,58 @@ def serialize_rule(
     return payload
 
 
+def _rule_owner_name(
+    kind: str | None, owner_uuid: str | None, language: str, content: Content
+) -> tuple[str | None, str | None]:
+    """Returns the localized owner name and its place in the catalog."""
+    if kind == "axis":
+        axis = content.axes.get(owner_uuid or "")
+        if not axis:
+            return None, None
+        section = content.sections.get(axis.get("section_uuid") or "")
+        complexity = content.complexities.get((section or {}).get("complexity_uuid") or "")
+        context = " · ".join(
+            part
+            for part in (
+                localized(complexity, "name", language),
+                localized(section, "name", language),
+            )
+            if part
+        )
+        return localized(axis, "name", language), context or None
+
+    if kind == "section":
+        section = content.sections.get(owner_uuid or "")
+        complexity = content.complexities.get((section or {}).get("complexity_uuid") or "")
+        return localized(section, "name", language), localized(complexity, "name", language)
+
+    if kind == "conditioner":
+        conditioner = content.conditioners.get(owner_uuid or "")
+        return localized(conditioner, "name", language), None
+
+    return None, None
+
+
+def serialize_rule_row(rule: dict[str, Any], language: str, content: Content) -> dict[str, Any]:
+    """Flat representation of a rule for the admin panel."""
+    kind = rule.get("kind")
+    owner_name, owner_context = _rule_owner_name(kind, rule.get("owner_uuid"), language, content)
+    conditioner = content.conditioners.get(rule.get("conditioner_uuid") or "")
+
+    return {
+        "uuid": rule["uuid"],
+        "kind": kind,
+        "owner_uuid": rule.get("owner_uuid"),
+        "owner_name": owner_name,
+        "owner_context": owner_context,
+        "conditioner_uuid": rule.get("conditioner_uuid"),
+        "conditioner_name": localized(conditioner, "name", language),
+        "condition_values": localized(rule, "condition_values", language) or [],
+        "created": rule.get("created"),
+        "modified": rule.get("modified"),
+    }
+
+
 def serialize_section(
     item: dict[str, Any], language: str, content: Content, depth: int = 0
 ) -> dict[str, Any]:
@@ -165,8 +217,16 @@ def serialize_ideology_list(
     item: dict[str, Any], language: str, content: Content
 ) -> dict[str, Any]:
     payload = serialize_target_ideology(item, language)
+    parent_uuid = item.get("parent_uuid")
+    parent = content.ideologies.get(parent_uuid or "")
     payload.update(
         {
+            "tipo": item.get("tipo") or "doctrina",
+            "alcance": item.get("alcance") or "universal",
+            "epoca": item.get("epoca") or "moderna",
+            "estado": item.get("estado") or "vigente",
+            "parent_uuid": parent_uuid,
+            "parent_name": localized(parent, "name", language) if parent else None,
             "tags": [
                 serialize_tag(content.tags[uuid], language)
                 for uuid in item.get("tag_uuids", [])

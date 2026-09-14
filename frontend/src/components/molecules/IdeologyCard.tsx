@@ -69,7 +69,7 @@ export function IdeologyCard({ ideology, index, onClick, affinity, isLoading = f
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      transition={{ duration: 0.4, delay: index * 0.05 }}
+      transition={{ duration: 0.4, delay: Math.min(index * 0.05, 0.15) }}
       onClick={onClick}
       className="bg-card border-border group hover:border-primary/30 relative flex cursor-pointer flex-col overflow-hidden rounded-2xl border shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl"
     >
@@ -126,11 +126,11 @@ export function IdeologyCard({ ideology, index, onClick, affinity, isLoading = f
               <div
                 className={clsx(
                   'flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold shadow-lg backdrop-blur-md',
-                  affinityStyle?.solidClass,
+                  affinity == null ? 'bg-muted text-muted-foreground' : affinityStyle?.solidClass,
                 )}
               >
                 <span className="material-symbols-outlined text-[14px]">{affinityStyle?.icon}</span>
-                {Math.round(displayAffinity)}%
+                {affinity == null ? t('affinity_unavailable') : `${Math.round(displayAffinity)}%`}
               </div>
             )}
           </div>
@@ -216,6 +216,11 @@ export function IdeologyCard({ ideology, index, onClick, affinity, isLoading = f
               {tag.name}
             </div>
           ))}
+          <div className="bg-primary/10 text-primary flex items-center gap-1 rounded-md px-2 py-1 text-[10px] font-bold tracking-wide uppercase">
+            <span className="material-symbols-outlined text-[14px]">category</span>
+            {t(`tipo_${ideology.tipo}`)}
+            {ideology.parent_name ? ` · ${ideology.parent_name}` : ''}
+          </div>
           {ideology.tags.length > 2 && (
             <div className="bg-secondary/50 text-muted-foreground flex items-center rounded-md px-2 py-1 text-[10px] font-bold">
               +{ideology.tags.length - 2}

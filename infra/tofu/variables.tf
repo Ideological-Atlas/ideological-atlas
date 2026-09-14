@@ -90,3 +90,9 @@ variable "media_base_url" {
   type    = string
   default = "https://media.ideologicalatlas.com"
 }
+
+variable "google_site_verification" {
+  description = "Google site verification token published as a TXT record at the zone apex"
+  type        = string
+  default     = ""
+}

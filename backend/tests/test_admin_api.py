@@ -109,6 +109,10 @@ class AdminCrudTestCase(BaseTestCase):
                 "name_en": "Socialism",
                 "color": "#123456",
                 "country_ids": [1],
+                "tipo": "doctrina",
+                "alcance": "universal",
+                "epoca": "clásica",
+                "estado": "vigente",
             },
         )
         self.assertEqual(created.status_code, 201, created.text)
@@ -124,6 +128,11 @@ class AdminCrudTestCase(BaseTestCase):
         detail = self.client.get(f"/api/ideologies/{ideology_uuid}/")
         self.assertEqual(detail.status_code, 200)
         self.assertEqual(detail.json()["name"], "Socialismo")
+        self.assertEqual(detail.json()["tipo"], "doctrina")
+        self.assertEqual(detail.json()["alcance"], "universal")
+        self.assertEqual(detail.json()["epoca"], "clásica")
+        self.assertEqual(detail.json()["estado"], "vigente")
+        self.assertIsNone(detail.json()["parent_uuid"])
         self.assertEqual(detail.json()["axis_definitions"][0]["axis_uuid"], AXIS_UUID)
 
         removed = self.client.delete(
@@ -134,6 +143,59 @@ class AdminCrudTestCase(BaseTestCase):
 
         after = self.client.get(f"/api/ideologies/{ideology_uuid}/")
         self.assertEqual(after.json()["axis_definitions"], [])
+
+    def test_taxonomy_fields_and_filters(self) -> None:
+        # El listado público solo muestra ideologías con definiciones, así que el filtro se
+        # comprueba sobre la ideología sembrada y el linaje sobre el detalle.
+        updated = self.client.put(
+            f"/api/admin/ideologies/{IDEOLOGY_UUID}/",
+            headers=self.headers,
+            json={
+                "name_es": "Liberalismo",
+                "name_en": "Liberalism",
+                "tipo": "doctrina",
+                "alcance": "universal",
+                "epoca": "clásica",
+                "estado": "vigente",
+            },
+        )
+        self.assertEqual(updated.status_code, 200, updated.text)
+
+        by_tipo = self.client.get("/api/ideologies/?tipo=doctrina")
+        self.assertIn("Liberalismo", [item["name"] for item in by_tipo.json()["results"]])
+        by_epoca = self.client.get("/api/ideologies/?epoca=clásica")
+        self.assertIn("Liberalismo", [item["name"] for item in by_epoca.json()["results"]])
+        other_epoca = self.client.get("/api/ideologies/?epoca=contemporánea")
+        self.assertNotIn("Liberalismo", [item["name"] for item in other_epoca.json()["results"]])
+
+        parent = self.client.post(
+            "/api/admin/ideologies/",
+            headers=self.headers,
+            json={"name_es": "Familia", "name_en": "Family", "tipo": "doctrina"},
+        )
+        self.assertEqual(parent.status_code, 201, parent.text)
+        parent_uuid = parent.json()["uuid"]
+
+        child = self.client.post(
+            "/api/admin/ideologies/",
+            headers=self.headers,
+            json={
+                "name_es": "Figura",
+                "name_en": "Figure",
+                "tipo": "figura",
+                "alcance": "nacional",
+                "epoca": "contemporánea",
+                "estado": "vigente",
+                "parent_uuid": parent_uuid,
+            },
+        )
+        self.assertEqual(child.status_code, 201, child.text)
+        child_uuid = child.json()["uuid"]
+
+        detail = self.client.get(f"/api/ideologies/{child_uuid}/")
+        self.assertEqual(detail.json()["tipo"], "figura")
+        self.assertEqual(detail.json()["parent_uuid"], parent_uuid)
+        self.assertEqual(detail.json()["parent_name"], "Familia")
 
     def test_visibility_toggles_public_listing(self) -> None:
         self.client.put(
@@ -223,6 +285,56 @@ class AdminConditionerRuleTestCase(BaseTestCase):
         content = get_content(force_reload=True)
         self.assertIn(IDEOLOGY_UUID, content.ideologies)
         self.assertIn(SECTION_UUID, content.sections)
+
+    def test_rules_can_be_listed_and_deleted(self) -> None:
+        conditioner = self.client.post(
+            "/api/admin/conditioners/",
+            headers=self.headers,
+            json={
+                "name_es": "Condicionador de reglas",
+                "type": "boolean",
+                "accepted_values": ["true", "false"],
+            },
+        )
+        self.assertEqual(conditioner.status_code, 201, conditioner.text)
+        conditioner_uuid = conditioner.json()["uuid"]
+
+        created = self.client.post(
+            f"/api/admin/axes/{AXIS_UUID}/rules/",
+            headers=self.headers,
+            json={
+                "conditioner_uuid": conditioner_uuid,
+                "name": "Regla listada",
+                "condition_values": ["true"],
+            },
+        )
+        self.assertEqual(created.status_code, 201, created.text)
+        rule_uuid = created.json()["uuid"]
+
+        listed = self.client.get("/api/admin/conditions/rules/", headers=self.headers)
+        self.assertEqual(listed.status_code, 200, listed.text)
+        payload = listed.json()
+        self.assertEqual(payload["count"], 2)
+        row = next(item for item in payload["results"] if item["uuid"] == rule_uuid)
+        self.assertEqual(row["uuid"], rule_uuid)
+        self.assertEqual(row["kind"], "axis")
+        self.assertEqual(row["owner_uuid"], AXIS_UUID)
+        self.assertEqual(row["owner_name"], "Libertad")
+        self.assertEqual(row["conditioner_name"], "Condicionador de reglas")
+        self.assertEqual(row["condition_values"], ["true"])
+
+        filtered = self.client.get(
+            f"/api/admin/conditions/rules/?owner_uuid={AXIS_UUID}&kind=axis",
+            headers=self.headers,
+        )
+        self.assertEqual(filtered.json()["count"], 2)
+
+        deleted = self.client.delete(
+            f"/api/admin/conditions/rules/{rule_uuid}/?kind=axis", headers=self.headers
+        )
+        self.assertEqual(deleted.status_code, 204)
+        remaining = self.client.get("/api/admin/conditions/rules/", headers=self.headers)
+        self.assertEqual(remaining.json()["count"], 1)
 
 
 class AdminFullCrudTestCase(BaseTestCase):

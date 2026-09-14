@@ -50,6 +50,7 @@ from app.services.serializers import (
     serialize_region,
     serialize_religion,
     serialize_rule,
+    serialize_rule_row,
     serialize_section,
     serialize_tag,
 )
@@ -453,6 +454,28 @@ def delete_rule(
     content_repo.delete_rule(kind, normalize_uuid(uuid) or uuid)
     _audit(actor, "delete", f"{kind}_rule", uuid)
     return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@router.get("/conditions/rules/")
+def list_rules(
+    request: Request,
+    language: Language = Depends(get_language),
+    kind: str | None = Query(default=None, pattern="^(axis|section|conditioner)$"),
+    owner_uuid: str | None = None,
+    limit: int | None = Query(default=None),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    _actor(request, language)
+    content = get_content(force_reload=True)
+    items = list(content.rules)
+    if kind:
+        items = [item for item in items if item.get("kind") == kind]
+    if owner_uuid:
+        identifier = normalize_uuid(owner_uuid) or owner_uuid
+        items = [item for item in items if item.get("owner_uuid") == identifier]
+    payload = [serialize_rule_row(item, language.code, content) for item in items]
+    payload.sort(key=lambda row: (row["kind"] or "", row["owner_name"] or "", row["uuid"]))
+    return _page(request, payload, limit, offset)
 
 
 @router.get("/ideologies/")

@@ -56,7 +56,7 @@ const eslintConfig = [
     },
   },
   {
-    ignores: ['.next/**', 'out/**', 'build/**', 'next-env.d.ts', 'pnpm-lock.yaml'],
+    ignores: ['src/lib/performance-client/**', '.next/**', '.open-next/**', 'out/**', 'build/**', 'next-env.d.ts', 'pnpm-lock.yaml'],
   },
 ];
 

@@ -52,3 +52,22 @@ export async function deleteConditionerDefinition(ideologyUuid: string, conditio
   });
   revalidatePath('/[locale]/admin', 'layout');
 }
+
+export async function saveRule(
+  kind: 'axis' | 'section' | 'conditioner',
+  ownerUuid: string,
+  payload: Record<string, unknown>,
+) {
+  const segment = kind === 'axis' ? 'axes' : kind === 'section' ? 'sections' : 'conditioners';
+  const result = await adminFetch<Record<string, unknown>>(`/api/admin/${segment}/${ownerUuid}/rules/`, {
+    method: 'POST',
+    body: payload,
+  });
+  revalidatePath('/[locale]/admin', 'layout');
+  return result;
+}
+
+export async function deleteRule(uuid: string, kind: string) {
+  await adminFetch(`/api/admin/conditions/rules/${uuid}/?kind=${kind}`, { method: 'DELETE' });
+  revalidatePath('/[locale]/admin', 'layout');
+}

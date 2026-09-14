@@ -71,6 +71,11 @@ class IdeologyPayload(BaseModel):
     flag: str | None = None
     background: str | None = None
     visible: bool = True
+    tipo: str = "doctrina"
+    alcance: str = "universal"
+    epoca: str = "moderna"
+    estado: str = "vigente"
+    parent_uuid: str | None = None
     tag_uuids: list[str] = Field(default_factory=list)
     country_ids: list[int] = Field(default_factory=list)
     region_ids: list[int] = Field(default_factory=list)

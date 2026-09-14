@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas Ideológico · Libro / mapa</title>
+    <style>
+      /* Hallmark · component: brand preview · theme: existing Atlas
+       * pre-emit critique: P4 H4 E4 S4 R5 V4
+       */
+      :root {
+        --color-paper: #f8fafc;
+        --color-light: #ffffff;
+        --color-dark: #020617;
+        --color-ink: #0f172a;
+        --color-muted: #64748b;
+        --color-muted-dark: #94a3b8;
+        --color-rule: #e2e8f0;
+        --font-brand: ui-sans-serif, system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        overflow-x: clip;
+      }
+      body {
+        background: var(--color-paper);
+        color: var(--color-ink);
+        font-family: var(--font-brand);
+      }
+      main {
+        max-width: 1120px;
+        margin: auto;
+        padding: 48px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+        letter-spacing: -0.03em;
+        font-style: normal;
+      }
+      p {
+        margin: 0;
+        color: var(--color-muted);
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      .specimen {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        margin-top: 32px;
+      }
+      .panel {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        padding: 36px;
+        background: var(--color-light);
+      }
+      .dark {
+        background: var(--color-dark);
+        color: var(--color-paper);
+      }
+      .dark p {
+        color: var(--color-muted-dark);
+      }
+      .symbol {
+        display: block;
+        width: 144px;
+        height: 144px;
+        margin: 0 auto;
+      }
+      .wordmark {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 18px;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+        white-space: nowrap;
+      }
+      .wordmark img {
+        width: 32px;
+        height: 32px;
+        flex: none;
+      }
+      .sizes {
+        display: flex;
+        align-items: end;
+        gap: 28px;
+      }
+      figure {
+        display: grid;
+        justify-items: center;
+        align-content: end;
+        gap: 12px;
+        margin: 0;
+      }
+      figcaption {
+        font-size: 12px;
+        color: var(--color-muted);
+      }
+      .dark figcaption {
+        color: var(--color-muted-dark);
+      }
+      .note {
+        margin-top: 24px;
+        padding-top: 20px;
+        border-top: 1px solid var(--color-rule);
+      }
+      @media (max-width: 767px) {
+        main {
+          padding: 24px 16px;
+        }
+        .specimen {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .panel {
+          padding: 28px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Un atlas abierto</h1>
+      <p>Libro / mapa · Símbolo y aplicaciones de marca</p>
+      <div class="specimen">
+        <section class="panel" aria-label="Marca sobre fondo claro">
+          <img
+            class="symbol"
+            src="../../frontend/public/logo.svg"
+            alt="Símbolo de atlas abierto"
+          />
+          <div class="wordmark">
+            <img src="../../frontend/public/logo.svg" alt="" /><span
+              >Atlas Ideológico</span
+            >
+          </div>
+          <div class="wordmark" lang="en">
+            <img src="../../frontend/public/logo.svg" alt="" /><span
+              >Ideological Atlas</span
+            >
+          </div>
+          <div class="sizes" aria-label="Tamaños de uso">
+            <figure>
+              <img
+                src="../../frontend/public/favicon-32.png"
+                width="16"
+                height="16"
+                alt=""
+              />
+              <figcaption>16 px</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../../frontend/public/favicon-32.png"
+                width="32"
+                height="32"
+                alt=""
+              />
+              <figcaption>32 px</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../../frontend/public/logo-64.png"
+                width="64"
+                height="64"
+                alt=""
+              />
+              <figcaption>64 px</figcaption>
+            </figure>
+          </div>
+          <p>Verde de marca · #16A34A</p>
+        </section>
+        <section class="panel dark" aria-label="Marca sobre fondo oscuro">
+          <img
+            class="symbol"
+            src="../../frontend/public/logo.svg"
+            alt="Símbolo de atlas abierto"
+          />
+          <div class="wordmark">
+            <img src="../../frontend/public/logo.svg" alt="" /><span
+              >Atlas Ideológico</span
+            >
+          </div>
+          <div class="wordmark" lang="en">
+            <img src="../../frontend/public/logo.svg" alt="" /><span
+              >Ideological Atlas</span
+            >
+          </div>
+          <div class="sizes" aria-label="Tamaños de uso">
+            <figure>
+              <img
+                src="../../frontend/public/favicon-32.png"
+                width="16"
+                height="16"
+                alt=""
+              />
+              <figcaption>16 px</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../../frontend/public/favicon-32.png"
+                width="32"
+                height="32"
+                alt=""
+              />
+              <figcaption>32 px</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="../../frontend/public/logo-64.png"
+                width="64"
+                height="64"
+                alt=""
+              />
+              <figcaption>64 px</figcaption>
+            </figure>
+          </div>
+          <p>Fondo pizarra · #020617</p>
+        </section>
+      </div>
+      <p class="note">
+        Dos planos, un pliegue central. Original SVG y versiones PNG con fondo
+        transparente.
+      </p>
+    </main>
+  </body>
+</html>

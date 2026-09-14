@@ -20,14 +20,14 @@ export function FeaturesHero() {
           {t('version_badge')}
         </motion.div>
         <motion.h1
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           className="text-foreground text-4xl font-black tracking-tight md:text-6xl"
         >
           {t('hero_title')}
         </motion.h1>
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
           className="text-muted-foreground mx-auto max-w-2xl text-lg"

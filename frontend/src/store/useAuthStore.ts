@@ -1,3 +1,4 @@
+import { clearReadCache } from '@/lib/read-cache';
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import { logoutAction } from '@/lib/client/auth/clean-actions';
@@ -30,6 +31,7 @@ export const useAuthStore = create<AuthState>()(
         set({ accessToken: access, refreshToken: refresh });
       },
       loginSuccess: (user, access, refresh) => {
+        clearReadCache();
         set({
           isAuthenticated: true,
           user: user,
@@ -38,13 +40,14 @@ export const useAuthStore = create<AuthState>()(
         });
       },
       logout: async () => {
-        await logoutAction();
+        clearReadCache();
         set({ user: null, accessToken: null, refreshToken: null, isAuthenticated: false });
+        await logoutAction();
       },
     }),
     {
       name: 'auth-storage',
-      storage: createJSONStorage(() => localStorage),
+      storage: typeof window === 'undefined' ? undefined : createJSONStorage(() => window.localStorage),
       partialize: state => ({
         user: state.user,
         isAuthenticated: state.isAuthenticated,

@@ -1,3 +1,4 @@
+import { useLocale } from 'next-intl';
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useAtlasStore, type AnswerData, type AnswerUpdatePayload } from '@/store/useAtlasStore';
@@ -6,7 +7,13 @@ import { AnswersService } from '@/lib/client/services/AnswersService';
 import type { IdeologyDetail } from '@/lib/client/models/IdeologyDetail';
 import type { IdeologyAxisDefinitionUpsertRequest } from '@/lib/client/models/IdeologyAxisDefinitionUpsertRequest';
 import type { IdeologyConditionerDefinitionUpsertRequest } from '@/lib/client/models/IdeologyConditionerDefinitionUpsertRequest';
-import { checkVisibility, calculateGlobalCleanup } from '@/lib/domain/atlas-logic';
+import { calculateGlobalCleanup } from '@/lib/domain/atlas-logic';
+import {
+  checkVisibility,
+  computeVirtualConditionerAnswers,
+  mergeConditionerAnswers,
+  type ConditionRule,
+} from '@/lib/domain/atlas-visibility';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
 import type { IdeologySection } from '@/lib/client/models/IdeologySection';
 import type { AxisBreakdown } from '@/lib/client/models/AxisBreakdown';
@@ -14,6 +21,7 @@ import type { AxisBreakdown } from '@/lib/client/models/AxisBreakdown';
 const normalizeUuid = (uuid: string) => (uuid ? uuid.replace(/-/g, '') : '');
 
 export function useIdeologyAtlasController(ideologyUuid: string, contextSectionLabel: string) {
+  const locale = useLocale();
   const {
     complexities,
     conditioners,
@@ -54,7 +62,7 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
 
   useEffect(() => {
     fetchAllData(isAuthenticated, isVerified);
-  }, [isInitialized, fetchAllData, isAuthenticated, isVerified]);
+  }, [locale, isInitialized, fetchAllData, isAuthenticated, isVerified]);
 
   const refreshAffinity = useCallback(async () => {
     if (!ideologyUuid) return;
@@ -179,78 +187,21 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
   }, [complexities, selectedComplexity]);
 
   const combinedConditionerAnswers = useMemo(() => {
-    const computed: Record<string, string> = {};
-    const normSourceAxis: Record<string, AnswerData> = {};
-
-    Object.entries(axisAnswers).forEach(([k, v]) => {
-      normSourceAxis[normalizeUuid(k)] = v;
-    });
-
-    allConditioners.forEach(cond => {
-      if (cond.type === TypeEnum.AXIS_RANGE && cond.source_axis_uuid) {
-        const sourceUuid = normalizeUuid(cond.source_axis_uuid);
-        const axisAnswer = normSourceAxis[sourceUuid];
-        let result = 'false';
-
-        if (axisAnswer) {
-          if (axisAnswer.is_indifferent) {
-            result = 'true';
-          } else if (axisAnswer.value !== null) {
-            const val = axisAnswer.value;
-            const min = cond.axis_min_value ?? -Infinity;
-            const max = cond.axis_max_value ?? Infinity;
-            if (val > min && val <= max) result = 'true';
-          }
-        }
-        computed[normalizeUuid(cond.uuid)] = result;
-      }
-    });
-
-    const normCond: Record<string, string> = {};
-    Object.entries(conditionerAnswers).forEach(([k, v]) => {
-      normCond[normalizeUuid(k)] = v;
-    });
-
-    return { ...normCond, ...computed };
+    const virtuals = computeVirtualConditionerAnswers(axisAnswers, allConditioners);
+    return mergeConditionerAnswers(conditionerAnswers, virtuals);
   }, [allConditioners, axisAnswers, conditionerAnswers]);
 
   const visibilityChecker = useCallback(
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    (rulesInput: any) => checkVisibility(rulesInput, combinedConditionerAnswers),
+    (rulesInput: string | ConditionRule[] | undefined | null) =>
+      checkVisibility(rulesInput, combinedConditionerAnswers),
     [combinedConditionerAnswers],
   );
 
   const myVisibilityChecker = useMemo(() => {
-    const computedVirtuals: Record<string, string> = {};
-    const normMyAxis: Record<string, AnswerData> = {};
+    const virtuals = computeVirtualConditionerAnswers(myUserAnswers, allConditioners);
+    const combined = mergeConditionerAnswers(myUserCondAnswers, virtuals);
 
-    Object.entries(myUserAnswers).forEach(([k, v]) => {
-      normMyAxis[normalizeUuid(k)] = v;
-    });
-
-    allConditioners.forEach(cond => {
-      if (cond.type === TypeEnum.AXIS_RANGE && cond.source_axis_uuid) {
-        const sourceUuid = normalizeUuid(cond.source_axis_uuid);
-        const ax = normMyAxis[sourceUuid];
-        let res = 'false';
-        if (ax) {
-          if (ax.is_indifferent) res = 'true';
-          else if (ax.value !== null) {
-            if (ax.value > (cond.axis_min_value ?? -Infinity) && ax.value <= (cond.axis_max_value ?? Infinity)) {
-              res = 'true';
-            }
-          }
-        }
-        computedVirtuals[normalizeUuid(cond.uuid)] = res;
-      }
-    });
-
-    const normMyCond: Record<string, string> = {};
-    Object.entries(myUserCondAnswers).forEach(([k, v]) => (normMyCond[normalizeUuid(k)] = v));
-    const combined = { ...normMyCond, ...computedVirtuals };
-
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    return (rules: any) => checkVisibility(rules, combined);
+    return (rules: string | ConditionRule[] | undefined | null) => checkVisibility(rules, combined);
   }, [allConditioners, myUserAnswers, myUserCondAnswers]);
 
   const displaySections: IdeologySection[] = useMemo(() => {

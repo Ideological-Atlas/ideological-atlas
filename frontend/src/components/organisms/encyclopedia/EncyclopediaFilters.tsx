@@ -11,6 +11,10 @@ import type { Religion } from '@/lib/client/models/Religion';
 import type { Tag } from '@/lib/client/models/Tag';
 import type { SortOption } from '@/hooks/controllers/useEncyclopediaController';
 
+const TIPOS = ['doctrina', 'escuela', 'corriente', 'partido', 'movimiento', 'figura', 'régimen'] as const;
+const ALCANCES = ['universal', 'nacional', 'regional', 'sectorial'] as const;
+const EPOCAS = ['clásica', 'moderna', 'contemporánea', 'transhistórica'] as const;
+
 interface EncyclopediaFiltersProps {
   search: string;
   onSearchChange: (value: string) => void;
@@ -30,12 +34,18 @@ interface EncyclopediaFiltersProps {
     region: number | null;
     religion: string | null;
     tag: string | null;
+    tipo: string | null;
+    alcance: string | null;
+    epoca: string | null;
   };
   onFilterChange: {
     country: (val: number | null) => void;
     region: (val: number | null) => void;
     religion: (val: string | null) => void;
     tag: (val: string | null) => void;
+    tipo: (val: string | null) => void;
+    alcance: (val: string | null) => void;
+    epoca: (val: string | null) => void;
   };
   onClear: () => void;
   isCalculating: boolean;
@@ -144,6 +154,33 @@ export function EncyclopediaFilters({
               onChange={val => {
                 const tag = options.tags.find(x => x.name === val);
                 onFilterChange.tag(tag ? tag.uuid : null);
+              }}
+            />
+            <Dropdown
+              label={t('filter_tipo')}
+              value={filters.tipo ? t(`tipo_${filters.tipo}`) : tCommon('all')}
+              options={[tCommon('all'), ...TIPOS.map(tipo => t(`tipo_${tipo}`))]}
+              onChange={val => {
+                const tipo = TIPOS.find(value => t(`tipo_${value}`) === val);
+                onFilterChange.tipo(tipo ?? null);
+              }}
+            />
+            <Dropdown
+              label={t('filter_alcance')}
+              value={filters.alcance ? t(`alcance_${filters.alcance}`) : tCommon('all')}
+              options={[tCommon('all'), ...ALCANCES.map(alcance => t(`alcance_${alcance}`))]}
+              onChange={val => {
+                const alcance = ALCANCES.find(value => t(`alcance_${value}`) === val);
+                onFilterChange.alcance(alcance ?? null);
+              }}
+            />
+            <Dropdown
+              label={t('filter_epoca')}
+              value={filters.epoca ? t(`epoca_${filters.epoca}`) : tCommon('all')}
+              options={[tCommon('all'), ...EPOCAS.map(epoca => t(`epoca_${epoca}`))]}
+              onChange={val => {
+                const epoca = EPOCAS.find(value => t(`epoca_${value}`) === val);
+                onFilterChange.epoca(epoca ?? null);
               }}
             />
             <div className="flex justify-end lg:col-span-4">

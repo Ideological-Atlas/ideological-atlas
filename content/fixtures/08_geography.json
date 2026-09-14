@@ -124,5 +124,215 @@
     },
     "model": "core.region",
     "pk": 5
+  },
+  {
+    "fields": {
+      "code2": "AR",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Argentina",
+      "name_en": "Argentina",
+      "name_es": "Argentina",
+      "uuid": "aa817eb2-fe25-5425-9ced-451469d3cd4a"
+    },
+    "model": "core.country",
+    "pk": 5
+  },
+  {
+    "fields": {
+      "code2": "VE",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Venezuela",
+      "name_en": "Venezuela",
+      "name_es": "Venezuela",
+      "uuid": "f62be564-1493-520b-89e5-d8d67ffffad7"
+    },
+    "model": "core.country",
+    "pk": 6
+  },
+  {
+    "fields": {
+      "code2": "CL",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Chile",
+      "name_en": "Chile",
+      "name_es": "Chile",
+      "uuid": "c103ecbf-3aad-50c7-974b-b3533197ec89"
+    },
+    "model": "core.country",
+    "pk": 7
+  },
+  {
+    "fields": {
+      "code2": "PE",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Per\u00fa",
+      "name_en": "Per\u00fa",
+      "name_es": "Per\u00fa",
+      "uuid": "c9de820b-abd5-503e-a2ee-e879e78a0a88"
+    },
+    "model": "core.country",
+    "pk": 8
+  },
+  {
+    "fields": {
+      "code2": "TR",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Turqu\u00eda",
+      "name_en": "Turqu\u00eda",
+      "name_es": "Turqu\u00eda",
+      "uuid": "2e916d8b-b96a-57a2-90b3-2f527a88d4b7"
+    },
+    "model": "core.country",
+    "pk": 9
+  },
+  {
+    "fields": {
+      "code2": "RU",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Rusia",
+      "name_en": "Rusia",
+      "name_es": "Rusia",
+      "uuid": "e7ac5383-f20b-5f64-b927-a247b2005751"
+    },
+    "model": "core.country",
+    "pk": 10
+  },
+  {
+    "fields": {
+      "code2": "PT",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Portugal",
+      "name_en": "Portugal",
+      "name_es": "Portugal",
+      "uuid": "40be0b92-264a-506b-b747-ad2ee07712d3"
+    },
+    "model": "core.country",
+    "pk": 11
+  },
+  {
+    "fields": {
+      "code2": "IT",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Italia",
+      "name_en": "Italia",
+      "name_es": "Italia",
+      "uuid": "9a84407e-7b00-59ab-9a6d-87dc10435aee"
+    },
+    "model": "core.country",
+    "pk": 12
+  },
+  {
+    "fields": {
+      "code2": "DE",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Alemania",
+      "name_en": "Alemania",
+      "name_es": "Alemania",
+      "uuid": "d273b152-ea56-5601-8bff-82870b40fee5"
+    },
+    "model": "core.country",
+    "pk": 13
+  },
+  {
+    "fields": {
+      "code2": "BE",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "B\u00e9lgica",
+      "name_en": "B\u00e9lgica",
+      "name_es": "B\u00e9lgica",
+      "uuid": "50f02c8b-87e7-5428-8cae-f45fffbf0b86"
+    },
+    "model": "core.country",
+    "pk": 14
+  },
+  {
+    "fields": {
+      "code2": "HR",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Croacia",
+      "name_en": "Croacia",
+      "name_es": "Croacia",
+      "uuid": "ffc09e39-d915-5a6c-a372-f0a73a83f0d7"
+    },
+    "model": "core.country",
+    "pk": 15
+  },
+  {
+    "fields": {
+      "code2": "BR",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Brasil",
+      "name_en": "Brasil",
+      "name_es": "Brasil",
+      "uuid": "c64713c8-9f9f-5d0c-b39c-0a53e541b927"
+    },
+    "model": "core.country",
+    "pk": 16
+  },
+  {
+    "fields": {
+      "code2": "IN",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "India",
+      "name_en": "India",
+      "name_es": "India",
+      "uuid": "36aa9db6-6475-515e-8feb-82a0e28ef65c"
+    },
+    "model": "core.country",
+    "pk": 17
+  },
+  {
+    "fields": {
+      "code2": "MM",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Birmania",
+      "name_en": "Birmania",
+      "name_es": "Birmania",
+      "uuid": "8326817f-4fd1-525d-8fa3-3861b3a9959f"
+    },
+    "model": "core.country",
+    "pk": 18
+  },
+  {
+    "fields": {
+      "code2": "IR",
+      "created": "2026-09-14T00:00:00.000Z",
+      "flag": "",
+      "modified": "2026-09-14T00:00:00.000Z",
+      "name": "Ir\u00e1n",
+      "name_en": "Ir\u00e1n",
+      "name_es": "Ir\u00e1n",
+      "uuid": "2f3690f9-b283-5c8e-802f-3c1ec59a7ce9"
+    },
+    "model": "core.country",
+    "pk": 19
   }
 ]
