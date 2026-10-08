@@ -220,8 +220,8 @@ class AppStack(Stack):
             architecture=lambda_.Architecture.ARM_64,
             handler="app.main.handler",
             code=lambda_.Code.from_asset(self.config.backend_artifact),
-            memory_size=1024,
-            timeout=Duration.seconds(15),
+            memory_size=2048,
+            timeout=Duration.seconds(29),
             environment=common_environment,
             log_retention=logs.RetentionDays.TWO_WEEKS,
         )

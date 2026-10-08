@@ -159,7 +159,8 @@ class AppStackTestCase(unittest.TestCase):
                 "FunctionName": "ideological-atlas-api",
                 "Handler": "app.main.handler",
                 "Architectures": ["arm64"],
-                "MemorySize": 1024,
+                "MemorySize": 2048,
+                "Timeout": 29,
             },
         )
         self.template.has_resource_properties(
