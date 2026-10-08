@@ -20,6 +20,19 @@ const thatcherProfiles = connectedCatalogue.profiles.filter(
 );
 const apiBase = process.env.E2E_API_URL ?? "http://localhost:3141";
 
+// A local preview can exercise the deployed API without changing its production CORS policy.
+test.beforeEach(async ({ page, baseURL }) => {
+  if (baseURL?.includes("localhost") && apiBase.startsWith("https://")) {
+    await page.route(`${apiBase}/**`, async (route) => {
+      const response = await route.fetch();
+      await route.fulfill({
+        response,
+        headers: { ...response.headers(), "access-control-allow-origin": "*" },
+      });
+    });
+  }
+});
+
 for (const locale of ["es", "en"]) {
   test(`graphical profile comparison without answers ${locale}`, async ({
     page,
@@ -421,7 +434,7 @@ test("not enough answers, explicit failure and retry", async ({ page }) => {
           contentType: "application/json",
           body: '{"detail":"Temporary failure"}',
         })
-      : route.continue();
+      : route.fallback();
   });
   await page.goto("/es/atlas/discovery");
   await page.getByRole("button", { name: "Reintentar" }).click();
@@ -679,7 +692,11 @@ test("confetti celebrates once using the combined category palette", async ({
     const postMessage = Worker.prototype.postMessage;
     Worker.prototype.postMessage = function (message, transfer) {
       if (message?.options?.colors) recorded.push(...message.options.colors);
-      return postMessage.call(this, message, Array.isArray(transfer) ? { transfer } : transfer);
+      return postMessage.call(
+        this,
+        message,
+        Array.isArray(transfer) ? { transfer } : transfer,
+      );
     };
     const descriptor = Object.getOwnPropertyDescriptor(
       CanvasRenderingContext2D.prototype,
@@ -733,7 +750,7 @@ test("confetti celebrates once using the combined category palette", async ({
   await expect(page.locator("canvas")).toHaveCount(0);
 });
 
-test("discovery reports live comparison progress before the results arrive", async ({
+test("discovery stays visibly active during a slow comparison without inventing percentages", async ({
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
@@ -757,21 +774,23 @@ test("discovery reports live comparison progress before the results arrive", asy
     );
   }, binary);
   await page.route("**/api/affinities/discovery/", async (route) => {
-    await new Promise((resolve) => setTimeout(resolve, 2500));
-    await route.continue();
+    await new Promise((resolve) => setTimeout(resolve, 18000));
+    await route.fallback();
   });
   await page.goto("/es/atlas/discovery");
   const progress = page.getByTestId("discovery-progress");
   await expect(progress).toBeVisible();
   await expect(progress.getByRole("progressbar")).toBeVisible();
-  await expect(progress).toContainText("Reuniendo tus respuestas");
-  await expect
-    .poll(async () =>
-      Number(
-        await progress.getByRole("progressbar").getAttribute("aria-valuenow"),
-      ),
-    )
-    .toBeGreaterThan(10);
+  await expect(progress.getByRole("progressbar")).not.toHaveAttribute(
+    "aria-valuenow",
+  );
+  await expect(progress).not.toContainText("%");
+  await expect(progress.getByTestId("discovery-elapsed")).toContainText(
+    "Comparando",
+  );
+  await expect(progress).toContainText("Seguimos esperando", {
+    timeout: 20_000,
+  });
   await expect(progress).toContainText("entidades publicadas");
   await expect(page.getByTestId("affinity-card").first()).toBeVisible({
     timeout: 30_000,
@@ -1056,4 +1075,72 @@ test("readable green links and buttons at compact widths in both themes", async 
     }
     await page.close();
   }
+});
+
+test("the reported comparison URL recovers from a stalled request", async ({
+  page,
+}) => {
+  const profile = "4a47476e10f25b9d9069b976c69605f8";
+  const endpoint = `**/api/profiles/${profile}/comparison/`;
+  await page.clock.install();
+  await page.route(endpoint, () => {});
+  const requested = page.waitForRequest((request) =>
+    request.url().includes(`/api/profiles/${profile}/comparison/`),
+  );
+  await page.goto(
+    `/es/profiles/${profile}?level=d0ba1cd5638445c98f676cbd504956c6`,
+  );
+  await requested;
+  await page.clock.fastForward(91_000);
+  await expect(
+    page.getByRole("button", { name: "Reintentar", exact: true }),
+  ).toBeVisible();
+  await page.unroute(endpoint);
+  await page.getByRole("button", { name: "Reintentar", exact: true }).click();
+  await expect(page.getByTestId("comparison-workspace")).toBeVisible({
+    timeout: 60_000,
+  });
+  await expect(
+    page.getByText("signal is aborted without reason", { exact: true }),
+  ).toHaveCount(0);
+});
+
+test("cancelled level changes do not produce an error toast or block the comparator", async ({
+  page,
+}) => {
+  const profile = "4a47476e10f25b9d9069b976c69605f8";
+  await page.goto(
+    `/es/profiles/${profile}?level=d0ba1cd5638445c98f676cbd504956c6`,
+  );
+  await expect(page.getByTestId("comparison-workspace")).toBeVisible({
+    timeout: 60_000,
+  });
+  let delayed = false;
+  await page.route(`**/api/profiles/${profile}/comparison/`, async (route) => {
+    if (!delayed) {
+      delayed = true;
+      await new Promise((resolve) => setTimeout(resolve, 3000));
+    }
+    await route.fallback();
+  });
+  const levels = page
+    .getByRole("navigation", { name: "Nivel de comparación" })
+    .getByRole("button");
+  const requested = page.waitForRequest((request) =>
+    request.url().includes(`/api/profiles/${profile}/comparison/`),
+  );
+  await levels.nth(1).click();
+  await requested;
+  await levels.nth(2).click();
+  await expect(page.getByTestId("comparison-workspace")).toBeVisible();
+  await expect(levels.nth(2)).toHaveClass(/border-primary/);
+  await expect(page.getByTestId("comparison-axis").first()).toBeVisible({
+    timeout: 60_000,
+  });
+  await expect(
+    page.getByText("signal is aborted without reason", { exact: true }),
+  ).toHaveCount(0);
+  await expect(
+    page.locator("[data-sonner-toast][data-type=error]"),
+  ).toHaveCount(0);
 });

@@ -12,6 +12,8 @@ import { useConfetti } from '@/hooks/useConfetti';
 export const DISCOVERY_CATEGORIES = ['pensamiento', 'movimiento', 'organizacion', 'figura', 'regimen'] as const;
 export type DiscoveryCategory = (typeof DISCOVERY_CATEGORIES)[number];
 
+const REMOTE_SOURCE = {};
+
 export function useComparisonSource() {
   const answers = useAtlasStore(s => s.answers);
   const conditioners = useAtlasStore(s => s.conditionerAnswers);
@@ -24,7 +26,7 @@ export function useComparisonSource() {
   const source = useMemo(
     () =>
       remote
-        ? {}
+        ? REMOTE_SOURCE
         : {
             answers: {
               axis: Object.entries(answers).map(([uuid, answer]) => ({

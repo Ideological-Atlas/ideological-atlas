@@ -9,6 +9,7 @@ import { useComparisonSource } from './useDiscoveryController';
 import { useAtlasStore, type AnswerData, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { useAuthStore } from '@/store/useAuthStore';
 import { ApiError } from '@/lib/client/core/ApiError';
+import { requestScope } from '@/lib/catalog';
 
 export function useProfileComparisonController(uuid: string, level?: string) {
   const locale = useLocale();
@@ -24,7 +25,7 @@ export function useProfileComparisonController(uuid: string, level?: string) {
     data?: ProfileComparisonResponse;
     error?: boolean;
   }>();
-  const scope = JSON.stringify([uuid, locale, remote]);
+  const scope = JSON.stringify([uuid, requestScope(locale), remote]);
   const key = JSON.stringify([scope, level, fingerprint, attempt]);
   useEffect(() => {
     if (!hydrated) return;

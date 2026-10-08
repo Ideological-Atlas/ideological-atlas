@@ -145,6 +145,7 @@ class NextJsSite(Construct):
         self.revalidation_queue = sqs.Queue(
             self,
             "RevalidationQueue",
+            fifo=True,
             visibility_timeout=Duration.minutes(5),
             retention_period=Duration.days(4),
         )

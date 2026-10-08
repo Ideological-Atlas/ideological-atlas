@@ -161,7 +161,9 @@
     "comparison_sources": "Sources and method",
     "justification_loading": "Loading the justification…",
     "sources_pending": "No verified sources for this axis yet.",
-    "sources_empty": "This entry does not have verified documentary sources yet."
+    "sources_empty": "This entry does not have verified documentary sources yet.",
+    "progress_waiting": "Waiting for the results from the server.",
+    "progress_slow": "The first catalogue load can take a few seconds. We are still waiting for the results; you do not need to reload."
   },
   "Common": {
     "atlas_illustration_alt": "An open atlas with a layered paper landscape and connected routes, illustrating the exploration of ideas.",

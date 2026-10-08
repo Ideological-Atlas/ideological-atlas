@@ -327,6 +327,7 @@ class AppStackTestCase(unittest.TestCase):
 
     def test_frontend_revalidation_queue_and_event_source(self) -> None:
         self.template.resource_count_is("AWS::SQS::Queue", 1)
+        self.template.has_resource_properties("AWS::SQS::Queue", {"FifoQueue": True})
         self.template.resource_count_is("AWS::Lambda::EventSourceMapping", 1)
 
     def test_server_function_environment(self) -> None:

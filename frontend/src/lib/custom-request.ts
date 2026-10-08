@@ -208,8 +208,9 @@ export const sendRequest = async (
   formData: FormData | undefined,
   headers: Headers,
   onCancel: OnCancel,
+  controller = new AbortController(),
 ): Promise<Response> => {
-  const controller = new AbortController();
+  controller.signal.throwIfAborted();
 
   const request: RequestInit = {
     headers,
@@ -238,23 +239,11 @@ export const getResponseHeader = (response: Response, responseHeader?: string): 
 };
 
 export const getResponseBody = async (response: Response): Promise<any> => {
-  if (response.status !== 204) {
-    try {
-      const contentType = response.headers.get('Content-Type');
-      if (contentType) {
-        const jsonTypes = ['application/json', 'application/problem+json'];
-        const isJSON = jsonTypes.some(type => contentType.toLowerCase().startsWith(type));
-        if (isJSON) {
-          return await response.json();
-        } else {
-          return await response.text();
-        }
-      }
-    } catch (error) {
-      console.error(error);
-    }
-  }
-  return undefined;
+  if (response.status === 204) return undefined;
+  const contentType = response.headers.get('Content-Type');
+  if (!contentType) return undefined;
+  const isJSON = contentType.toLowerCase().includes('/json') || contentType.toLowerCase().includes('+json');
+  return isJSON ? response.json() : response.text();
 };
 
 export const catchErrorCodes = (options: ApiRequestOptions, result: ApiResult): void => {
@@ -302,6 +291,21 @@ export const catchErrorCodes = (options: ApiRequestOptions, result: ApiResult): 
  */
 export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): CancelablePromise<T> => {
   return new CancelablePromise(async (resolve, reject, onCancel) => {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => {
+      const language = (config.HEADERS as Record<string, string> | undefined)?.['Accept-Language'];
+      const error = new Error(
+        language === 'es'
+          ? 'La solicitud está tardando demasiado. Vuelve a intentarlo.'
+          : 'The request is taking too long. Please try again.',
+      );
+      reject(error);
+      controller.abort(error);
+    }, 90_000);
+    onCancel(() => {
+      clearTimeout(timeout);
+      controller.abort();
+    });
     try {
       const url = getUrl(config, options);
       const formData = getFormData(options);
@@ -309,7 +313,7 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
       const headers = await getHeaders(config, options);
 
       if (!onCancel.isCancelled) {
-        let response = await sendRequest(config, options, url, body, formData, headers, onCancel);
+        let response = await sendRequest(config, options, url, body, formData, headers, onCancel, controller);
 
         if (response.status === 401 && typeof window !== 'undefined' && !options.url.startsWith('/api/token/')) {
           await response.body?.cancel();
@@ -329,9 +333,11 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
 
           const success = await refreshPromise;
 
+          if (onCancel.isCancelled) return;
+          controller.signal.throwIfAborted();
           if (success) {
             const newHeaders = await getHeaders(config, options);
-            response = await sendRequest(config, options, url, body, formData, newHeaders, onCancel);
+            response = await sendRequest(config, options, url, body, formData, newHeaders, onCancel, controller);
           } else {
             useAuthStore.getState().logout();
           }
@@ -353,6 +359,7 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
         resolve(result.body);
       }
     } catch (error) {
+      if (onCancel.isCancelled) return;
       if (typeof window !== 'undefined' && error instanceof ApiError) {
         if (error.status !== 401) {
           let message = 'An error occurred';
@@ -381,6 +388,8 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
       }
 
       reject(error);
+    } finally {
+      clearTimeout(timeout);
     }
   });
 };

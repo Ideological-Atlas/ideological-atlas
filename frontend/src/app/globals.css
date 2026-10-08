@@ -402,3 +402,12 @@
     max-width: 90vw !important;
   }
 }
+
+@keyframes comparison-progress {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(400%);
+  }
+}

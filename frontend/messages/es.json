@@ -161,7 +161,9 @@
     "comparison_sources": "Fuentes y método",
     "justification_loading": "Cargando la justificación…",
     "sources_pending": "Sin fuentes verificadas todavía para este eje.",
-    "sources_empty": "Esta ficha todavía no tiene fuentes documentales verificadas."
+    "sources_empty": "Esta ficha todavía no tiene fuentes documentales verificadas.",
+    "progress_waiting": "Esperando los resultados del servidor.",
+    "progress_slow": "La carga inicial del catálogo puede tardar unos segundos. Seguimos esperando los resultados; no necesitas recargar."
   },
   "Common": {
     "atlas_illustration_alt": "Atlas abierto con un paisaje de papel en relieve y distintas rutas conectadas, una ilustración de la exploración de ideas.",
