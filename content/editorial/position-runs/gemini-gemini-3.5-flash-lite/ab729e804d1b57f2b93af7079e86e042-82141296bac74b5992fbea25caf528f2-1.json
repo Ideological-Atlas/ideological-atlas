@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existen declaraciones ni medidas explícitas en los textos analizados que aborden la prohibición de lobbies o el cabildeo absoluto. La organización se centra estrictamente en la lucha contra la despoblación y el desarrollo de infraestructuras territoriales, por lo que su posición sobre este eje se infiere como neutral debido a la total ausencia de referencias programáticas sobre la materia.",
+      "justification_en": "There are no explicit statements or measures in the analyzed texts addressing the ban on lobbies or absolute lobbying. The organization focuses strictly on fighting depopulation and territorial infrastructure development, so its position on this axis is inferred as neutral due to the complete lack of programmatic references on the matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los documentos y fuentes provistas no recogen ninguna postura específica sobre si la financiación de los partidos políticos deba ser exclusivamente pública o exclusivamente privada. Al tratarse de una plataforma ciudadana convertida en partido de ámbito territorial, el debate sobre modelos de financiación general no forma parte de su documentación oficial.",
+      "justification_en": "The documents and sources provided do not record any specific stance on whether the funding of political parties should be exclusively public or exclusively private. As a citizen platform turned into a territorial party, the debate on general financing models is not part of its official documentation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "57b69480b90949e5b73cea87a0c12808": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía una posición centrista y moderada en materia fiscal, apoyando la progresividad tributaria pero sin llegar a propuestas de fuerte intervención en patrimonios elevados. Su programa de 1986 incluía reformas tributarias orientadas a la equidad, pero también buscaba incentivar el ahorro y la inversión privada, rechazando tanto la carga excesiva sobre el patrimonio como la eliminación total de tributos sobre el ahorro. Esta postura se reflejó en su crítica a la presión fiscal del PSOE y su defensa de un sistema justo pero eficiente, evitando extremos ideológicos.",
+      "justification_en": "The CDS held a centrist and moderate position on fiscal policy, supporting progressive taxation without advocating strong intervention on high patrimonies. Its 1986 platform included tax reforms aimed at equity, while also seeking to incentivize private saving and investment, rejecting both excessive burdens on patrimony and the total abolition of taxes on savings. This was reflected in its criticism of PSOE fiscal pressure and its defense of a fair but efficient system, avoiding ideological extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "680a0821816d400bba7b0f6b1c6e84a8": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una actitud proeuropea y de alineamiento con las normas comunitarias, especialmente durante su participación en el Grupo Liberal y Reformista en el Parlamento Europeo. Adolfo Suárez impulsó una mayor integración europea como contrapeso al influencia estadounidense, y el partido apoyó la armonización regulatoria con la UE como marco para la estabilidad y el crecimiento. Aunque defendía cierta autonomía nacional, su voto y sus alianzas en Europa reflejan una preferencia por el shadowing regulatorio frente a modelos de desregulación competitiva al estilo de Singapur.",
+      "justification_en": "The CDS maintained a pro-European stance and alignment with community norms, especially during its participation in the Liberal Democratic and Reformist Group in the European Parliament. Adolfo Suárez pushed for greater European integration as a counterweight to U.S. influence, and the party supported regulatory harmonization with the EU as a framework for stability and growth. While defending some national autonomy, its votes and alliances in Europe show a preference for regulatory shadowing over competitive deregulation models like Singapore-on-Thames.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "844a27f801744ad1af2c6b59747d9738": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la adopción del euro como moneda común, considerando que la integración monetaria europea era un paso necesario para la estabilidad y el fortalecimiento de la posición internacional de España. Adolfo Suárez, como defensor de la integración europea, veía en la moneda única un instrumento de cohesión económica y política. Aunque respetaba el debate sobre la soberanía monetaria, el partido no defendió su mantenimiento como prioridad, sino que lo subordinó a los beneficios del marco europeo común.",
+      "justification_en": "The CDS supported the adoption of the euro as a common currency, viewing European monetary integration as a necessary step for stability and strengthening Spain’s international position. Adolfo Suárez, as a defender of European integration, saw the single currency as an instrument of economic and political cohesion. While respecting the debate on monetary sovereignty, the party did not defend its maintenance as a priority, but subordinated it to the benefits of the common European framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a0690f4426924101ad13eeb9d9d5a259": {
+      "value": 35,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía la propiedad privada como eje central de su ideología liberal y centrista, considerando que era fundamental para la iniciativa individual y el desarrollo económico. Sin embargo, también aceptaba intervenciones estatales puntuales en casos de interés general o corrección de fallos de mercado, especialmente en políticas sociales y de cohesión territorial. Esta posición lo aleja del extremo de propiedad inviolable, pero tampoco lo acerca al colectivismo, situándolo en una defensa moderada de lo privado con correcciones públicas limitadas.",
+      "justification_en": "The CDS defended private property as a central axis of its liberal and centrist ideology, considering it fundamental for individual initiative and economic development. However, it also accepted punctual state interventions in cases of general interest or market failure correction, especially in social and territorial cohesion policies. This position moves it away from the inviolable private property extreme, but also does not bring it close to collectivism, situating it in a moderate defense of private property with limited public corrections.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a2276a7e8cdd4879b085f84e296c63ed": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante su periodo de actividad, el CDS no enfrentó crisis bancarias sistémicas que requirieran una posición definida sobre rescates o bail-ins. Su ideología liberal inclinaba hacia la responsabilidad privada y la disciplina de mercado, pero su participación en gobiernos de coalición y su preocupación por la estabilidad social lo llevaban a rechazar soluciones puramente drásticas. En ausencia de evidencia explícita, se infiere una preferencia leve por mecanismos de apoyo público condicionado, frente a la imposición total de pérdidas a acreedores internos.",
+      "justification_en": "During its period of activity, the CDS did not face systemic banking crises requiring a defined position on bailouts or bail-ins. Its liberal ideology inclined toward private responsibility and market discipline, but its participation in coalition governments and concern for social stability led it to reject purely drastic solutions. In the absence of explicit evidence, a slight preference for conditioned public support mechanisms is inferred, as opposed to the total imposition of losses on internal creditors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c1f2c1749cae41c1974b128a6fbab671": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS favorecía un modelo de competencia fiscal entre territorios, especialmente evidente en su apoyo a regímenes económicos especiales como el de Canarias, donde gobernó entre 1987 y 1991. Adolfo Suárez y el partido veían en la diferenciación fiscal una herramienta para atraer inversión y corregir desequilibrios territoriales, sin llegar a defender una competencia ilimitada. Aunque respetaban el marco de coordinación estatal, su praxis en autonomía y su defensa de incentivos locales reflejan una preferencia por la competencia regional sobre la armonización centralizada rígida.",
+      "justification_en": "The CDS favored a model of fiscal competition between territories, especially evident in its support for special economic regimes such as that of the Canary Islands, where it governed between 1987 and 1991. Adolfo Suárez and the party viewed fiscal differentiation as a tool to attract investment and correct territorial imbalances, without advocating unlimited competition. While respecting the state coordination framework, their practice in autonomy and defense of local incentives reflect a preference for regional competition over rigid centralized harmonization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c776916a17234198ab458881f269499b": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía el papel del Banco Central como institución responsable de la emisión de moneda y la política monetaria, considerando que su independencia y monopolio eran esenciales para mantener la estabilidad financiera y controlar la inflación. Aunque apoyaba la innovación financiera dentro del marco regulado, no hubo defensa pública de sistemas de banca libre o emisión privada de dinero fuera del control institucional. Su alineamiento con posiciones liberales moderadas lo lleva a rechazar la desmonopolización del emisión monetaria.",
+      "justification_en": "The CDS defended the role of the Central Bank as the institution responsible for money issuance and monetary policy, considering its independence and monopoly essential for maintaining financial stability and controlling inflation. While supporting financial innovation within the regulated framework, there was no public defense of free banking systems or private money issuance outside institutional control. Its alignment with moderate liberal positions leads it to reject the demonopolization of money issuance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "d2920ef142a2491db709c3df8125c120": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyaba la existencia de un salario mínimo interprofesional (SMI) como piso de protección social, especialmente en su fase inicial y durante los años ochenta, cuando buscaba atraer votantes descontentos con el PSOE por su falta de atención a los sectores modestos. Sin embargo, también defendía la flexibilidad salarial mediante convenios sectoriales y la negociación colectiva, rechazando una rigidez excesiva que pudiera dañar el empleo. Esta posición lo sitúa en defensa del SMI, pero con apertura a ajustes mediante diálogo social.",
+      "justification_en": "The CDS supported the existence of an interprofessional minimum wage (SMI) as a social protection floor, especially in its early phase and during the eighties, when it sought to attract voters dissatisfied with the PSOE for its lack of attention to modest sectors. However, it also defended wage flexibility through sectoral agreements and collective bargaining, rejecting excessive rigidity that could harm employment. This position places it in favor of the SMI, but open to adjustments through social dialogue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

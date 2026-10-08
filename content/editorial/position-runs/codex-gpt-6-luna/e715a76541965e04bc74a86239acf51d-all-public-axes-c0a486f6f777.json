@@ -1,0 +1,267 @@
+{
+  "profile_uuid": "0a628692192d54aea2484c6614343c75",
+  "entity_uuid": "e715a76541965e04bc74a86239acf51d",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 18,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El Instituto defiende el gobierno limitado y la reducción del Estado, pero el material no concreta si una prestación debería condicionarse al trabajo. Esa orientación permite inferir una preferencia débil por limitar condiciones estatales, con incertidumbre amplia.",
+      "justification_en": "The institute supports limited government and a smaller state, but the material does not specify whether benefits should depend on work. That outlook permits only a weak inference toward limiting state conditions, with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 46,
+      "margin_left": 25,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "El material no menciona ayudas por nacimiento. Su defensa de los mercados libres y del gobierno limitado permite inferir oposición a crear subsidios públicos específicos, aunque no demuestra una postura expresa sobre esta ayuda concreta.",
+      "justification_en": "The material does not mention birth grants. Its support for free markets and limited government supports an inference against creating specific public subsidies, though it does not establish an express position on this particular benefit.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "No consta una postura del Instituto sobre la regla británica de actualización de pensiones ni sobre una alternativa ligada solo a precios. Su defensa de limitar el Estado no resuelve cómo actualizar una prestación ya existente, por lo que no permite una inferencia direccional fiable.",
+      "justification_en": "The material gives no Cato position on the British pension uprating rule or on a prices-only alternative. Its support for limited government does not determine how an existing benefit should be uprated, so it provides no reliable directional inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 57,
+      "margin_left": 28,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "El Instituto propone privatizar programas públicos como la Seguridad Social y reducir el papel gubernamental. Esto permite inferir oposición a aumentos públicos de pensiones por encima de los precios, aunque no documenta una preferencia expresa por la congelación nominal.",
+      "justification_en": "The institute advocates privatizing public programmes such as Social Security and reducing the government’s role. This supports an inference against public pension increases above prices, though it does not document an express preference for a nominal freeze.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 68,
+      "margin_left": 20,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "El Instituto defiende los mercados libres y la desregulación. Aplicados a servicios turísticos, esos principios apuntan a dejar más garantías al contrato entre proveedor y cliente que a imponer garantías legales reforzadas, aunque el material no aborda el sector turístico.",
+      "justification_en": "The institute supports free markets and deregulation. Applied to tourism services, those principles point toward relying more on contracts between providers and customers than on stronger statutory guarantees, though the material does not address tourism specifically.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -31,
+      "margin_left": 28,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "El Instituto declara su apoyo a las libertades civiles, pero el material no describe su postura sobre una protección legal específica para la violencia contra las mujeres. Esa defensa de libertades permite inferir cierta cautela ante regímenes diferenciados, sin establecer una posición directa.",
+      "justification_en": "The institute states support for civil liberties, but the material does not describe its position on specific legal protections for violence against women. That commitment permits some inference of caution toward differentiated legal regimes, without establishing a direct position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 43,
+      "margin_left": 31,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "El Instituto apoya las libertades civiles y la protección de garantías constitucionales. Estos rasgos permiten inferir preferencia por la autorización judicial y las garantías procesales antes del desalojo, aunque no consta una postura específica sobre viviendas ocupadas.",
+      "justification_en": "The institute supports civil liberties and constitutional protections. These commitments permit an inference in favour of prior judicial authorisation and procedural safeguards before eviction, though no specific position on occupied housing is provided.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 69,
+      "margin_left": 20,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "El material atribuye al Instituto apoyo a la desmilitarización de la policía, lo que respalda limitar medios policiales de dispersión como proyectiles de impacto y agentes químicos. La fuente no detalla una prohibición total, por eso queda margen hacia ambos polos.",
+      "justification_en": "The material attributes support for police demilitarisation to the institute, which supports restricting dispersal equipment such as impact projectiles and chemical agents. The source does not specify a total ban, so uncertainty remains toward both poles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 26,
+      "margin_left": 34,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El Instituto defiende las libertades civiles y garantías constitucionales, pero no formula aquí una posición sobre la responsabilidad civil personal de agentes públicos. Esos principios permiten una inclinación limitada hacia la rendición de cuentas por actuaciones ilícitas, con incertidumbre considerable.",
+      "justification_en": "The institute supports civil liberties and constitutional protections, but states no position here on personal civil liability for public officers. Those principles permit a limited inference toward accountability for unlawful acts, with considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 38,
+      "margin_left": 40,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El Instituto se describe como no partidista y sus académicos no se alinean de forma consistente con los grandes partidos. El material no indica cómo debería elegirse el poder ejecutivo; esa identidad permite solo una débil inclinación hacia el mandato electoral, sin preferencia institucional explícita.",
+      "justification_en": "The institute is described as nonpartisan, and its scholars are not consistently aligned with the major parties. The material does not say how the executive should be selected; that identity supports only a weak inference toward an electoral mandate, with no explicit institutional preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Instituto_Catón",
+        "https://en.wikipedia.org/wiki/Cato_Institute"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 52,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "El material no recoge una postura del Instituto sobre la edad mínima para votar. Su defensa general de las libertades civiles no determina si conviene reducir o elevar ese umbral, de modo que no hay base suficiente para una inferencia direccional.",
+      "justification_en": "The material gives no Cato position on the minimum voting age. Its general support for civil liberties does not determine whether that threshold should be lowered or raised, so there is not enough basis for a directional inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -54,
+      "margin_left": 22,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La defensa del gobierno limitado y la reducción del gasto estatal apunta a recortar gasto público durante una recesión antes que ampliarlo. El material no especifica una respuesta presupuestaria anticíclica concreta, por lo que la orientación económica no fija una postura extrema.",
+      "justification_en": "Support for limited government and reduced public spending points toward cutting expenditure during a recession rather than expanding it. The material does not specify a particular countercyclical budget response, so this economic outlook does not establish an extreme position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 63,
+      "margin_left": 23,
+      "margin_right": 21,
+      "provenance": "family",
+      "justification_es": "El Instituto promueve mercados libres y defiende reducir o abolir la mayoría de los impuestos. Aplicado a los ingresos por alquiler, esto apunta a una tributación baja o nula, aunque el material no menciona expresamente ese tipo de ingreso.",
+      "justification_en": "The institute promotes free markets and supports lowering or abolishing most taxes. Applied to rental income, this points toward low or no taxation, although the material does not expressly mention this type of income.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 72,
+      "margin_left": 18,
+      "margin_right": 16,
+      "provenance": "family",
+      "justification_es": "El Instituto aboga por reducir o abolir la mayoría de los impuestos y por mercados libres. Estos principios respaldan una tributación empresarial muy baja, aunque la fuente no establece que el Instituto exija exención completa de los beneficios empresariales.",
+      "justification_en": "The institute advocates lowering or abolishing most taxes and supports free markets. These principles support very low business taxation, although the source does not establish that Cato demands a complete exemption for corporate profits.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material describe una política exterior no intervencionista, pero no aborda el Sáhara Occidental ni permite deducir una preferencia entre soberanía marroquí y un referéndum con opción de independencia. La orientación general no determina esta disputa concreta.",
+      "justification_en": "The material describes a non-interventionist foreign policy, but does not address Western Sahara or establish a preference between Moroccan sovereignty and a referendum including independence. The general outlook does not determine this specific dispute.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 62,
+      "margin_left": 22,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La defensa de mercados libres y de un gobierno limitado permite inferir que el Instituto preferiría financiación privada para el deporte frente a una financiación pública amplia. El material no trata la política deportiva de forma específica, por lo que persiste cierta incertidumbre.",
+      "justification_en": "Support for free markets and limited government supports an inference that the institute would prefer private sports funding to extensive public funding. The material does not address sports policy specifically, so some uncertainty remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -8,
+      "margin_left": 45,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El Instituto apoya políticas migratorias liberales y fronteras abiertas, pero el material no señala su postura sobre la nacionalidad por nacimiento frente a la nacionalidad por ascendencia. La apertura migratoria permite una leve inclinación hacia la primera, sin resolver la cuestión jurídica.",
+      "justification_en": "The institute supports liberal immigration policies and open borders, but the material does not state its position on citizenship by birth versus descent. Openness to immigration permits a slight inference toward the former, without resolving this question of citizenship law.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El Instituto es estadounidense y el material no registra una postura suya sobre priorizar una lengua regional o estatal en la enseñanza. Su defensa de las libertades civiles no permite trasladar una preferencia lingüística a un contexto educativo distinto.",
+      "justification_en": "The institute is American, and the material records no position on prioritising a regional or state language in education. Its support for civil liberties does not establish a language preference in a distinct educational context.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 53,
+      "margin_left": 27,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "El Instituto defiende mercados libres, la privatización de programas públicos y se opone a la Ley de Cuidado de Salud Asequible. Esos rasgos apuntan a mayor participación de pagos privados en sanidad, aunque no documentan apoyo específico a un copago amplio para pacientes.",
+      "justification_en": "The institute supports free markets and privatising public programmes, and opposes the Affordable Care Act. These positions point toward a larger role for private healthcare payments, though they do not document specific support for broad patient co-payments.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -68,
+      "margin_left": 20,
+      "margin_right": 22,
+      "provenance": "documented",
+      "justification_es": "El material afirma que el Instituto defiende una fuerte protección de las libertades civiles y menciona apoyos a derechos de grupos minoritarios, incluida la liberalización de drogas y políticas migratorias liberales. Esto respalda la igualdad jurídica, aunque no describe todos los casos posibles.",
+      "justification_en": "The material says the institute supports strong protection of civil liberties and notes support for minority rights, including drug liberalisation and liberal immigration policies. This supports legal equality, although it does not describe every possible case.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -29,
+      "margin_left": 31,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El Instituto defiende ampliamente las libertades civiles, pero el material no indica una postura sobre el cambio registral de género ni sobre requisitos médicos. Ese principio permite inferir cierta preferencia por reducir barreras estatales, sin constituir una posición documentada sobre esta cuestión.",
+      "justification_en": "The institute broadly supports civil liberties, but the material gives no position on gender changes in civil registration or medical requirements. That principle permits some inference in favour of reducing state barriers, without constituting a documented position on this issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -42,
+      "margin_left": 35,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La defensa de los mercados libres y la autonomía individual permite inferir que el Instituto favorecería la libertad del proveedor para elegir clientela. Su apoyo a las libertades civiles podría respaldar también garantías contra la discriminación, así que el material no fija con claridad cómo resolvería ese conflicto.",
+      "justification_en": "Support for free markets and individual autonomy permits an inference that the institute would favour providers’ freedom to select customers. Its support for civil liberties could also support protection against discrimination, so the material does not clearly settle how it would resolve this tension.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cato_Institute",
+        "https://es.wikipedia.org/wiki/Instituto_Catón"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de modernización económica y liberalización durante su participación en gobiernos estatales, como el respaldo a las medidas de control presupuestario y liberalización del Gobierno de José María Aznar, lo que indica una preferencia por la libertad de transporte frente a restricciones estrictas. Sin embargo, su identidad nacionalista catalana y su enfoque en la autonomía política sugieren una apertura a regulaciones que protejan intereses regionales, lo que explica un valor positivo pero no extremo. El margen refleja incertidumbre sobre la posición exacta en temas de transporte específicos, ya que el material no detalla su postura directa sobre prohibiciones de vehículos de combustión.",
+      "justification_en": "Democratic Convergence of Catalonia supported economic modernization and liberalization policies during its participation in state governments, such as backing the budgetary control and liberalization measures of José María Aznar’s administration, indicating a preference for transport freedom over strict restrictions. However, its Catalan nationalist identity and focus on political autonomy suggest openness to regulations protecting regional interests, explaining a positive but not extreme value. The margin reflects uncertainty about its exact stance on transport-specific issues, as the material does not detail its direct position on combustion vehicle bans.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

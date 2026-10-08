@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1478761e077c4fc68be980c2101772fc": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó la ampliación de la financiación autonómica durante los gobiernos socialistas y populares, colaborando con el PSOE y el PP para desarrollar el Estado autonómico y la incorporación al euro, lo que indica una postura favorable a mayores recursos para instituciones como la ESA en el contexto de políticas de desarrollo y cooperación.",
+      "justification_en": "Democratic Convergence of Catalonia supported the expansion of autonomous financing under both socialist and popular governments, collaborating with PSOE and PP to develop the autonomic state and euro adoption, indicating a favorable stance toward increased resources for institutions like ESA in the context of development and cooperation policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

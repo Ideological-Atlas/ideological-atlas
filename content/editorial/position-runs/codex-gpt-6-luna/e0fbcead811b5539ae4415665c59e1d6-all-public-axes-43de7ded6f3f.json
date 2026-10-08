@@ -1,0 +1,296 @@
+{
+  "profile_uuid": "f2734500a672506eb8c476d318c8db31",
+  "entity_uuid": "e0fbcead811b5539ae4415665c59e1d6",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material identifica a JSE como una organización juvenil socialista española, pero no recoge una postura sobre permitir la secesión ni sobre penalizarla. La afiliación política no basta para inferir una preferencia concreta; por ello, la posición queda cerca del centro y el margen es amplio en ambos sentidos.",
+      "justification_en": "The material identifies JSE as a Spanish socialist youth organisation, but gives no position on permitting secession or criminalising it. Political affiliation alone does not establish a specific preference, so the position remains near the centre with broad uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -34,
+      "margin_left": 22,
+      "margin_right": 31,
+      "provenance": "documented",
+      "justification_es": "La organización reivindica la forma republicana de gobierno para España, lo que indica rechazo a mantener una Corona incluso con funciones simbólicas. Esa postura apunta hacia el polo negativo, aunque no equivale a defender una monarquía absolutista; por eso el margen es amplio hacia ambos polos.",
+      "justification_en": "The organisation advocates a republican form of government for Spain, indicating opposition to retaining the Crown even in a symbolic role. This points toward the negative pole, although it does not amount to support for absolutist monarchy; uncertainty therefore remains on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no describe propuestas de JSE sobre el uso de fuerzas militares en las fronteras ni sobre su gestión civil. Su vinculación con el socialismo no determina por sí sola cuál de esas opciones apoyaría, así que la posición queda centrada y conserva un margen amplio a ambos lados.",
+      "justification_en": "The material describes no JSE proposals on using military forces at borders or on civil border management. Its socialist affiliation alone does not establish which option it would support, so the position remains centred with broad uncertainty on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No se aporta una postura de JSE sobre regularizaciones de inmigrantes ni sobre la deportación de personas en situación irregular. La identidad socialista de la organización no acredita una política migratoria concreta; por eso se mantiene una posición central con incertidumbre amplia.",
+      "justification_en": "No JSE position is supplied on regularising immigrants or deporting people with irregular status. The organisation's socialist identity does not document a specific migration policy, so the position stays central with wide uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen la organización y su relación con el PSOE, pero no indican si favorece la nacionalidad por nacimiento territorial o por ascendencia. La familia política no permite resolver esa cuestión concreta, de modo que la posición queda en el centro con amplio margen.",
+      "justification_en": "The sources describe the organisation and its relationship with the PSOE, but do not say whether it favours citizenship by territorial birth or descent. Its political family does not settle this specific question, so the position is central with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no recoge propuestas de JSE sobre retirar las concertinas y los muros de Ceuta y Melilla ni sobre reforzar esas barreras. La adscripción socialista no basta para atribuirle una postura concreta sobre estas medidas fronterizas, por lo que se mantiene el centro con amplia incertidumbre.",
+      "justification_en": "The material gives no JSE proposals on removing the concertina wire and walls at Ceuta and Melilla or reinforcing those barriers. Socialist affiliation is not enough to assign a specific view on these border measures, so the position remains central with wide uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "No se documenta que JSE defienda fronteras abiertas a la inmigración ni un cierre total. Aunque la organización pertenece a la familia socialista, ese rasgo general no permite identificar su postura concreta en este eje; por ello la posición central tiene un margen amplio.",
+      "justification_en": "There is no documentation that JSE supports open immigration borders or total closure. Although the organisation belongs to the socialist family, that broad trait does not identify its specific position on this axis, so the central position has a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes no informan si JSE apoya procesar solicitudes de asilo en terceros países o exclusivamente en territorio nacional. Su vinculación con el PSOE no constituye evidencia suficiente para atribuirle una preferencia concreta, así que la posición permanece centrada y abierta a revisión.",
+      "justification_en": "The sources do not say whether JSE supports processing asylum claims in third countries or exclusively on national soil. Its relationship with the PSOE is not sufficient evidence for a specific preference, so the position remains centred and open to revision.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "http://www.jse.org"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -63,
+      "margin_left": 15,
+      "margin_right": 19,
+      "provenance": "documented",
+      "justification_es": "La web oficial comunica el rechazo de JSE a un proyecto que reconoce al concebido no nacido como miembro de la unidad familiar y recoge su apoyo a reducir la edad de voto. Estos indicios sostienen una orientación social progresista, aunque no describen todas sus posiciones sociales.",
+      "justification_en": "The official website reports JSE's opposition to a bill recognising the unborn as a family unit member and records its support for lowering the voting age. These examples support a socially progressive orientation, though they do not establish all of its positions on social issues.",
+      "sources": [
+        "http://www.jse.org"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -61,
+      "margin_left": 18,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "JSE se define como organización juvenil socialista vinculada al PSOE, una familia política que tradicionalmente favorece la intervención pública en la economía. El material no aporta una propuesta económica propia de JSE, así que la inclinación intervencionista es una inferencia con margen apreciable.",
+      "justification_en": "JSE is identified as a socialist youth organisation linked to the PSOE, a political family traditionally associated with public economic intervention. The material gives no JSE-specific economic proposal, so the interventionist leaning is an inference with a meaningful margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -27,
+      "margin_left": 29,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La organización se vincula a un partido y mantiene autonomía orgánica y política, una estructura compatible con la acción política organizada y no con la acracia. Sin embargo, esa relación institucional no demuestra una preferencia por dirigir centralmente la sociedad, por lo que el margen es amplio.",
+      "justification_en": "The organisation is linked to a party while retaining organisational and political autonomy, a structure compatible with organised political action rather than acracy. This institutional relationship does not demonstrate a preference for centrally directing society, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No hay información sobre si JSE prioriza el derecho al olvido o la conservación de registros públicos inmutables. La trayectoria socialista y juvenil descrita no permite inferir una posición concreta sobre privacidad digital, así que se adopta el centro con amplio margen en ambos sentidos.",
+      "justification_en": "There is no information on whether JSE prioritises the right to be forgotten or the preservation of immutable public records. Its described socialist and youth profile does not establish a specific position on digital privacy, so the answer remains central with broad uncertainty both ways.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material no atribuye a JSE una postura sobre regulación preventiva de la inteligencia artificial ni sobre dejar su desarrollo al mercado. La identidad socialista no resuelve por sí sola ese debate tecnológico, así que la posición se mantiene neutral y con un margen amplio.",
+      "justification_en": "The material assigns JSE no position on preventive artificial intelligence regulation or leaving its development to the market. Socialist identity alone does not resolve this technology debate, so the position remains neutral with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No se documentan propuestas de JSE sobre exigir una nube nacional ni sobre permitir el flujo global de datos. La afiliación partidaria y la orientación socialista no bastan para establecer su preferencia en soberanía digital, por lo que la posición central conserva amplia incertidumbre.",
+      "justification_en": "No JSE proposals are documented on requiring a national cloud or allowing global data flows. Party affiliation and socialist orientation do not establish its preference on digital sovereignty, so the central position retains broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si JSE apoya exigir identidad digital para usar redes sociales o preservar el anonimato en línea. Sus rasgos organizativos no determinan esa elección entre control e intimidad digital, así que la posición queda en el centro con un margen amplio.",
+      "justification_en": "The sources do not indicate whether JSE supports requiring digital identity for social networks or preserving online anonymity. Its organisational traits do not determine this choice between control and digital privacy, so the position remains central with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no presenta una postura de JSE sobre selección académica temprana ni sobre educación comprensiva igualitaria. Su carácter juvenil socialista puede orientar una hipótesis favorable a la igualdad educativa, pero no la acredita; por eso la respuesta queda cerca del centro y con margen amplio.",
+      "justification_en": "The material gives no JSE position on early academic selection or egalitarian comprehensive education. Its socialist youth character may suggest a leaning toward educational equality, but does not document it; the answer therefore remains near the centre with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No se aportan declaraciones de JSE sobre un currículo único centralizado o sobre la libertad curricular total de los centros. La vinculación con una tradición socialista no permite resolver por sí sola esta cuestión educativa, así que se mantiene una posición central con incertidumbre amplia.",
+      "justification_en": "No JSE statements are supplied on a single centralised curriculum or total curricular freedom for schools. Its connection to a socialist tradition does not resolve this education question on its own, so the position stays central with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes no especifican si JSE apoya la escolarización estatal obligatoria o la educación libre en el hogar. Su orientación política general no prueba una postura sobre esta elección educativa, por lo que se asigna el centro y se deja amplio margen a ambos lados.",
+      "justification_en": "The sources do not specify whether JSE supports compulsory state schooling or free home education. Its broad political orientation does not prove a position on this educational choice, so the answer is centred with wide margins on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no trata la lengua vehicular de la enseñanza ni permite saber si JSE priorizaría una lengua regional o la estatal. La organización es española, pero ese dato no acredita una preferencia lingüística concreta; por ello la posición queda centrada con margen amplio.",
+      "justification_en": "The material does not address the language of instruction or show whether JSE would prioritise a regional or the state language. The organisation is Spanish, but that fact does not document a specific language preference, so the position remains central with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No se recoge una postura de JSE sobre universidad gratuita universal o tasas universitarias de mercado. La identidad socialista puede sugerir afinidad con servicios públicos accesibles, pero el material no lo demuestra para esta política, así que la posición central conserva amplia incertidumbre.",
+      "justification_en": "No JSE position is given on universal free university or market tuition fees. Socialist identity may suggest affinity with accessible public services, but the material does not establish this policy preference, so the central position retains broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si JSE defiende una educación estrictamente laica o la educación religiosa obligatoria. Su vínculo con el socialismo no basta para atribuirle una política educativa concreta, por lo que la respuesta queda centrada y mantiene amplio margen de incertidumbre.",
+      "justification_en": "The sources do not indicate whether JSE supports strictly secular education or compulsory religious education. Its socialist connection is not enough to assign a specific education policy, so the answer remains central with a broad uncertainty margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La alineación internacional de JSE con organizaciones socialistas juveniles muestra vínculos transnacionales, pero no establece qué valores deberían priorizarse en la educación. Sin una postura expresa sobre patriotismo o ciudadanía global, la posición queda en el centro con margen amplio.",
+      "justification_en": "JSE's international alignment with socialist youth organisations shows transnational ties, but does not establish which values education should prioritise. Without an expressed position on patriotism or global citizenship, the answer remains central with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no informa sobre el estatus benéfico de las escuelas privadas de élite ni sobre subvencionarlas directamente. La tradición socialista puede sugerir reservas ante privilegios educativos, pero eso no demuestra una propuesta de JSE en este asunto; el margen es amplio.",
+      "justification_en": "The material says nothing about charitable status for elite private schools or direct subsidies for them. Socialist tradition may suggest reservations about educational privilege, but it does not document a JSE proposal on this matter, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "https://www.wikidata.org/wiki/Q3752198"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No se documenta que JSE proponga eliminar progresivamente la escuela concertada ni establecer un cheque escolar universal. Su adscripción socialista puede inclinar hacia una mayor centralidad de la educación pública, pero el material no concreta esa política y el margen permanece amplio.",
+      "justification_en": "There is no documentation that JSE proposes gradually eliminating state-subsidised private schools or establishing a universal school voucher. Its socialist affiliation may suggest greater emphasis on public education, but the material does not specify this policy and uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria no ha expresado una posición clara sobre la identidad digital obligatoria en redes sociales ni el anonimato absoluto en su material ideológico o programático disponible. Su enfoque histórico se centra en el nacionalismo canario, la autonomía dentro de España y políticas progresistas en temas sociales, pero no aborda específicamente la regulación de la identidad en entornos digitales. Por falta de declaraciones explícitas, se infiere una posición neutral basada en su carácter de partido pragmático y de consenso, que tiende a evitar posiciones extremas en asuntos no relacionados con su eje principal de autonomía insular.",
+      "justification_en": "The Canarian Coalition has not expressed a clear position on mandatory digital identity for social networks versus absolute online anonymity in its available ideological or programmatic material. Its historical focus lies in Canarian nationalism, autonomy within Spain, and progressive social policies, but it does not specifically address digital identity regulation. Due to the absence of explicit statements, a neutral position is inferred based on its character as a pragmatic, consensus-oriented party that tends to avoid extreme stances on issues outside its main axis of insular autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

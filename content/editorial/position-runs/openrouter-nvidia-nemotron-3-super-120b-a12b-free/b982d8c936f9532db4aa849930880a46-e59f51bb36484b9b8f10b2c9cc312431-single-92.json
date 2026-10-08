@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 90,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido defendió consistentemente la primacía del orden civil sobre lo religioso, apoyando la secularización del Estado y las leyes civiles durante la transición democrática y en gobiernos de coalición con PSOE y PP, tal como se refleja en su papel en la financiación autonómica y reformas estatales sin vinculación a normas religiosas.",
+      "justification_en": "The party consistently upheld civil law over religious jurisdiction, supporting state secularization and civil legislation during the democratic transition and in coalition governments with PSOE and PP, evident in its role in autonomic financing and state reforms without religious ties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

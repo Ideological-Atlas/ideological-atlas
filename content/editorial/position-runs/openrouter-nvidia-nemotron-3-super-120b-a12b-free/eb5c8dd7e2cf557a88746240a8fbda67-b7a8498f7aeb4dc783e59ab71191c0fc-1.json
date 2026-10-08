@@ -1,0 +1,48 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la independencia del País Vasco y la creación de un Estado vasco dentro del marco de la Unión Europea, lo que implica una posición favorable a un referéndum que incluya la independencia como opción legítima para el pueblo vasco, alineándose con su objetivo de alcanzar la libertad nacional y social.",
+      "justification_en": "Eusko Alkartasuna supports Basque independence and the creation of a Basque state within the European Union framework, indicating a favorable stance toward a referendum that includes independence as a legitimate option for the Basque people, aligned with its goal of achieving national and social freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y ha apoyado acuerdos por la paz como el Pacto de Ajuria Enea, buscando alcanzar sus objetivos mediante medios democráticos y institucionales dentro de la Unión Europea, lo que refleja una preferencia por la cooperación internacional y el diálogo frente al aislamiento.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and has supported peace agreements such as the Pact of Ajuria Enea, seeking to achieve its goals through democratic and institutional means within the European Union, reflecting a preference for international cooperation and dialogue over isolation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna busca alcanzar la libertad nacional y social para el País Vasco dentro del marco de la Unión Europea, apoyando una salida blanda mediante acuerdos y negociaciones, como la creación de un Estado vasco integrado en la UE, en lugar de una salida inmediata y unilateral.",
+      "justification_en": "Eusko Alkartasuna seeks to achieve national and social freedom for the Basque Country within the framework of the European Union, supporting a soft exit through agreements and negotiations, such as the creation of a Basque state integrated into the EU, rather than an immediate and unilateral exit.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+"""Spanish democratic-period regimes, split by government stage."""
+
+from __future__ import annotations
+
+ROWS: list[tuple] = [
+    (
+        "Transición española",
+        "Spanish transition to democracy",
+        1975,
+        1982,
+        "centro",
+        "institution",
+        "Transición española",
+        "Spanish transition to democracy",
+    ),
+    (
+        "España durante el gobierno de Felipe González",
+        "Spain under Felipe González",
+        1982,
+        1996,
+        "socialista",
+        "institution",
+        "Gobiernos de Felipe González",
+        "Felipe González",
+    ),
+    (
+        "España durante el gobierno de José María Aznar",
+        "Spain under José María Aznar",
+        1996,
+        2004,
+        "popular",
+        "institution",
+        "Gobierno de José María Aznar",
+        "José María Aznar",
+    ),
+    (
+        "España durante el gobierno de José Luis Rodríguez Zapatero",
+        "Spain under José Luis Rodríguez Zapatero",
+        2004,
+        2011,
+        "socialista",
+        "institution",
+        "Gobierno de José Luis Rodríguez Zapatero",
+        "José Luis Rodríguez Zapatero",
+    ),
+    (
+        "España durante el gobierno de Mariano Rajoy",
+        "Spain under Mariano Rajoy",
+        2011,
+        2018,
+        "popular",
+        "institution",
+        "Gobierno de Mariano Rajoy",
+        "Mariano Rajoy",
+    ),
+    (
+        "España durante el gobierno de Pedro Sánchez",
+        "Spain under Pedro Sánchez",
+        2018,
+        None,
+        "socialista",
+        "institution",
+        "Gobierno de Pedro Sánchez",
+        "Pedro Sánchez",
+    ),
+]

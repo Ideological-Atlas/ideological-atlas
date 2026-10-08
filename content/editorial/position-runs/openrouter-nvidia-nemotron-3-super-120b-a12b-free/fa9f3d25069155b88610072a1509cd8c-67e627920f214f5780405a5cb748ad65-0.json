@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve la democracia participativa y la superación del capitalismo, lo que sugiere una preferencia por mecanismos de resolución colectiva y social de conflictos habitacionales antes que por desalojos administrativos rápidos. Su enfoque en derechos sociales y lucha contra el patriarcado respalda garantías procesales en desalojos.",
+      "justification_en": "Sortu promotes participatory democracy and overcoming capitalism, suggesting a preference for collective and social resolution of housing conflicts over quick administrative evictions. Its focus on social rights and anti-patriarchal struggle supports procedural guarantees in evictions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza explícitamente cualquier tipo de violencia política, incluyendo la de ETA, y defiende exclusivamente vías pacíficas y políticas para alcanzar sus objetivos. Esta postura implica una fuerte oposición al uso de proyectiles de impacto y agentes químicos contra manifestaciones.",
+      "justification_en": "Sortu explicitly rejects any kind of political violence, including that of ETA, and defends exclusively peaceful and political means to achieve its goals. This implies strong opposition to the use of impact projectiles and chemical agents against demonstrations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu apuesta por la democracia participativa y la movilización social como herramientas políticas, lo que indica una preferencia por modelos de policía cercana y desarmada que fomenten la confianza y la participación ciudadana frente a una fuerza policial altamente armada y letal.",
+      "justification_en": "Sortu bets on participatory democracy and social mobilization as political tools, indicating a preference for community-based and unarmed police models that foster trust and citizen participation over a heavily armed and lethal routine police force.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu enfatiza la lucha ideológica y de masas, rechazando la violencia como método político. Su compromiso con la proporcionalidad y la defensa de derechos colectivos sugiere una postura favorable al principio de proporcionalidad estricta y en contra de la doctrina del castillo aplicada a la propiedad.",
+      "justification_en": "Sortu emphasizes ideological and mass struggle, rejecting violence as a political method. Its commitment to proportionality and defense of collective rights suggests a favorable stance toward the principle of strict proportionality and against the castle doctrine applied to property.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu busca superar el sistema capitalista y construir una sociedad basada en la democracia participativa, lo que implica una crítica a las formas de gestión privada motivadas por el lucro, incluyendo las cárceles privadas. Su enfoque socialista favorece la gestión pública y comunitaria de instituciones como el sistema penitenciario.",
+      "justification_en": "Sortu seeks to overcome the capitalist system and build a society based on participatory democracy, implying criticism of privately managed systems motivated by profit, including private prisons. Its socialist approach favors public and communal management of institutions like the penitentiary system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu apunta a transformar el modelo de seguridad hacia uno basado en la participación ciudadana y la democracia directa, desconfiando de monopolios estatales coercitivos. Prefiere formas de seguridad comunitaria y autogestionadas frente a un monopolio policial estatal exclusivamente represivo.",
+      "justification_en": "Sortu aims to transform the security model toward one based on citizen participation and direct democracy, distrusting coercive state monopolies. It prefers community-based and self-managed forms of security over an exclusively repressive state police monopoly.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu valora la autonomía cultural, la libertad individual y los derechos colectivos en el marco de una sociedad vasca libre y socialista. La vigilancia biométrica masiva choca con su visión de una sociedad basada en la confianza, la participación y el respeto a la intimidad, favoreciendo el anonimato en lo público como forma de libertad.",
+      "justification_en": "Sortu values cultural autonomy, individual freedom, and collective rights within the framework of a free and socialist Basque society. Mass biometric surveillance clashes with its vision of a society based on trust, participation, and respect for privacy, favoring anonymity in public space as a form of liberty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza claramente las prácticas de identificación preventiva y perfilado, asociadas a políticas de seguridad coercitivas y discriminatorias. Su compromiso con las libertades públicas y la democracia participativa implica una defensa del derecho a negarse a la identificación como forma de protección frente al poder estatal.",
+      "justification_en": "Sortu clearly rejects preventive identification and profiling practices, associated with coercive and discriminatory security policies. Its commitment to public liberties and participatory democracy implies a defense of the right to refuse identification as a form of protection against state power.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

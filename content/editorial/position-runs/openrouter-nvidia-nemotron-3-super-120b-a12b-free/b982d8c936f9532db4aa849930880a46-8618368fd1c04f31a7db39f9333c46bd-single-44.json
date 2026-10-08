@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó políticas de liberalización económica y control presupuestario durante los gobiernos de Felipe González y José María Aznar, colaborando en la adopción del euro y acordando medidas como la supresión del servicio militar obligatorio y el traspaso de competencias, lo que refleja una posición moderada a favor de la estabilidad financiera sin llegar a extremos de reserva fraccionaria o coeficiente del 100%.",
+      "justification_en": "The entity supported economic liberalization and budgetary control during the governments of Felipe González and José María Aznar, collaborating in the adoption of the euro and agreeing on measures such as the abolition of compulsory military service and the transfer of competences, reflecting a moderate stance in favor of financial stability without reaching extremes of fractional reserve or 100% reserve ratio.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

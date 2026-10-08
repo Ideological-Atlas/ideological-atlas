@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": -25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía de Canarias dentro de España, apoyando la Constitución y la monarquía, y rechazando la independencia. Aunque no se opuso explícitamente a los trasvases en el material proporcionado, su enfoque en la gestión de recursos insulares y su defensa de la descentralización política sugieren una preferencia por soluciones adaptadas a las necesidades específicas de las islas, como la desalación, en lugar de depender de trasferimientos externos. Esto refleja una postura que valora la autosuficiencia hídrica como medio de garantizar el autogobierno, aunque sin cerrarse a la solidaridad hídrica en casos de necesidad. El margen refleja incertidumbre debido a la ausencia de declaraciones directas sobre trasvases en el material.",
+      "justification_en": "The Canarian Coalition supports Canarian autonomy within Spain, upholding the Constitution and monarchy while rejecting independence. Although it did not explicitly oppose water transfers in the provided material, its emphasis on insular resource management and political decentralization suggests a preference for solutions tailored to island needs, such as desalination, rather than reliance on external transfers. This reflects a stance valuing water self-sufficiency as a means to ensure self-government, without ruling out water solidarity in cases of need. The margin reflects uncertainty due to the absence of direct statements on water transfers in the material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

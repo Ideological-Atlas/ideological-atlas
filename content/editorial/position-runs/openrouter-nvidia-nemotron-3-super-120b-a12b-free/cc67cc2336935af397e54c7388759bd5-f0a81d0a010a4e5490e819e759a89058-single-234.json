@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas de desarrollo económico y ha gobernado en coalición con el Partido Popular, favoreciendo un marco de libre empresa y regulación mínima en sectores como el turismo y el comercio, lo que indica una inclinación hacia la libertad comercial telefónica frente a restricciones como la prohibición del telemarketing. Aunque no hay declaraciones explícitas sobre telemarketing, su historial de gobierno con el PP y su defensa de la autonomía económica de Canarias sugieren una postura favorable a la iniciativa privada y a la actividad comercial sin intervenciones estatales excesivas.",
+      "justification_en": "The Canarian Coalition has supported economic development policies and governed in coalition with the People's Party, favoring a framework of free enterprise and minimal regulation in sectors such as tourism and commerce, indicating an inclination toward commercial telephone freedom over restrictions like telemarketing bans. While there are no explicit statements on telemarketing, its history of governing with the PP and its defense of Canarias' economic autonomy suggest a posture favorable to private initiative and commercial activity without excessive state intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

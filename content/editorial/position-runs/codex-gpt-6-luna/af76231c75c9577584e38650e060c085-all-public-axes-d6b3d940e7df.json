@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "8147e4b67f00596089a5c883267b20bb",
+  "entity_uuid": "af76231c75c9577584e38650e060c085",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La información disponible describe una campaña sobre anticoncepción, salud de las mujeres y planificación familiar, pero no documenta una postura sobre desalojos de viviendas ocupadas. Ese foco no permite inferir una preferencia concreta en este eje; la incertidumbre es amplia hacia ambos polos.",
+      "justification_en": "The available information describes a campaign concerning contraception, women’s health and family planning, but documents no position on evictions from occupied housing. That focus does not support a specific inference on this axis, so uncertainty is broad toward both poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anticoncepción",
+        "https://www.wikidata.org/wiki/Q122224"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "El material se centra en el acceso a métodos anticonceptivos y sus efectos sobre la salud y la planificación familiar; no aborda el uso policial de medios para dispersar manifestaciones. No hay un rasgo documentado que permita inclinar la posición, por lo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The material focuses on access to contraceptive methods and their effects on health and family planning; it does not address police equipment for dispersing demonstrations. No documented trait supports an inclination on this issue, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anticoncepción",
+        "https://www.wikidata.org/wiki/Q122224"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 0,
+      "margin_left": 76,
+      "margin_right": 76,
+      "provenance": "family",
+      "justification_es": "La campaña descrita reclama información y acceso a la anticoncepción, pero el material no indica cómo propone seleccionar el poder ejecutivo. Su carácter de movimiento de reforma social no basta para deducir una preferencia entre designación técnica y elección; queda amplia incertidumbre hacia ambos polos.",
+      "justification_en": "The campaign described advocates information about and access to contraception, but the material does not say how it would select the executive. Its character as a social reform movement is insufficient to infer a preference between technical appointment and election, leaving broad uncertainty toward both poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anticoncepción",
+        "https://www.wikidata.org/wiki/Q122224"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 76,
+      "margin_right": 76,
+      "provenance": "family",
+      "justification_es": "La defensa de la salud de las mujeres y la planificación familiar no establece una postura sobre la edad mínima para votar. El material tampoco vincula la campaña con una propuesta de participación electoral juvenil; por ello no permite inclinar la posición y deja amplia incertidumbre a ambos lados.",
+      "justification_en": "Advocacy for women’s health and family planning does not establish a position on the minimum voting age. The material also does not connect the campaign with a proposal for youth electoral participation, so it supports no inclination and leaves broad uncertainty toward both poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anticoncepción",
+        "https://www.wikidata.org/wiki/Q122224"
+      ]
+    }
+  }
+}

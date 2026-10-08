@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "89e7702e669549b4a05999afa5d8f6a5": {
+      "value": 7,
+      "margin_left": 36,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La organización se presenta como un partido electoral y se describe como inspirado en Agrupación Nacional, pero el material no documenta una postura explícita sobre monarquía o república. Esos rasgos permiten solo una inclinación débil hacia la república; la falta de una declaración directa deja un margen amplio en ambos sentidos.",
+      "justification_en": "The organisation is described as an electoral party modelled on the National Rally, but the material documents no explicit position on monarchy or republic. Those traits support only a weak inference toward the republican pole; the absence of a direct statement leaves substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

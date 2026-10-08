@@ -1,0 +1,44 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La formación reunió a diversas corrientes de ideología moderada, conservadora, democristiana y liberal, lo que situaba sus posturas sobre asuntos sociales en una posición templada o ligeramente inclinada hacia el conservadurismo social, si bien impulsó la democratización y la Constitución vigente durante la transición. El margen responde a la coexistencia de familias con sensibilidades divergentes en el seno del partido.",
+      "justification_en": "The coalition brought together various moderate, conservative, Christian democratic, and liberal currents, placing its social stances in a temperate or slightly conservative position, despite having promoted democratization and the constitution during the transition. The margin reflects the coexistence of families with differing sensibilities within the party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -10,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El partido agrupaba a liberales y socialdemócratas que propugnaban una economía de mercado, integrando también corrientes con matices moderados de intervención estatal heredados en parte de su procedencia del sector moderado del régimen anterior. El margen abarca las tensiones internas entre las facciones más librecambistas y las de corte socialdemócrata.",
+      "justification_en": "The party grouped liberals and social democrats who advocated for a market economy, while also integrating currents with moderate state intervention nuances partly inherited from their background in the previous regime's moderate sector. The margin covers internal tensions between free-market factions and social-democratic factions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como fuerza gobernante central durante la transición, la organización defendió firmemente el papel del Estado institucional, el orden constitucional y la estructura gubernamental frente a posturas radicales de distinto signo. El margen recoge la diversidad de procedencias de sus miembros, desde independientes hasta antiguos altos cargos del régimen anterior.",
+      "justification_en": "As the central governing force during the transition, the organization strongly defended the role of the institutional state, the constitutional order, and the governmental structure against radical stances of various kinds. The margin captures the diverse backgrounds of its members, ranging from independents to former high-ranking officials of the previous regime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre"
+      ]
+    }
+  }
+}

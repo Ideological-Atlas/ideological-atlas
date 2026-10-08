@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "18ab393629a74375b4aa351cd8ce9a9d": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya la aplicación del artículo 155 en Cataluña, lo que indica una postura alineada con la defensa de la unidad estatal y el orden constitucional, más que con una defensa basada en derechos humanos o principios democráticos frente a acciones estatales. Sin embargo, también defiende la autonomía canaria dentro de España y participa en gobiernos que han impulsado políticas sociales progresistas, como la ley de eutanasia o la ley del 'sólo sí es sí', lo que impide ubicarla en el extremo comercial. Su posición refleja un equilibrio entre lealtad al Estado y defensa de intereses regionales, sin primar explícitamente los derechos humanos en su diplomacia externa.",
+      "justification_en": "The Canarian Coalition supported the application of Article 155 in Catalonia, indicating a stance aligned with the defense of state unity and constitutional order, rather than a defense based on human rights or democratic principles against state actions. However, it also defends Canarian autonomy within Spain and has participated in governments that enacted progressive social policies, such as the euthanasia law or the 'only yes means yes' law, preventing placement at the commercial extreme. Its position reflects a balance between loyalty to the State and defense of regional interests, without explicitly prioritizing human rights in its foreign diplomacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

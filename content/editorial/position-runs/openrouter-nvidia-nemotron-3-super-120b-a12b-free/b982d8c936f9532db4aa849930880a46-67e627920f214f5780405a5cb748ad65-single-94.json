@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una tendencia a apoyar medidas de orden y seguridad que favorecían la autoridad estatal, como su respaldo a la supresión del servicio militar obligatorio y su colaboración con gobiernos centralistas tanto socialistas como del PP, lo que indica una preferencia por la proporcionalidad estricta sobre la defensa letal de la propiedad. Sin embargo, su carácter transversal y su origen en movimientos de base también reflejan cierta apertura a posiciones comunitaristas que podrían alinearse con la Doctrina del Castillo en contextos locales, lo que justifica un valor negativo moderado y un margen ampliado hacia la izquierda debido a la ambigüedad en su discurso explícito sobre defensa de la morada.",
+      "justification_en": "The party showed a tendency to support security measures favoring state authority, such as backing the abolition of compulsory military service and cooperating with both socialist and PP central governments, indicating a preference for strict proportionality over lethal defense of property. However, its transversal character and grassroots origins also reflect some openness to communitarian positions that could align with the Castle Doctrine in local contexts, justifying a moderately negative value and a left-expanded margin due to ambiguity in its explicit discourse on home defense.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

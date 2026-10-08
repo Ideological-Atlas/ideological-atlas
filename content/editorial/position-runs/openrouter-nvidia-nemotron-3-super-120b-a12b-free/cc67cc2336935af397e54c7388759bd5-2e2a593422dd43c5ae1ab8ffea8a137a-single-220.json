@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3d3f8cb0b16944888d7d839a46f2ccfe": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se opuso inicialmente a leyes progresistas como el matrimonio homosexual y la interrupción voluntaria del embarazo, lo que indica una posición conservadora en temas sociales. Sin embargo, en años recientes ha apoyado iniciativas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', mostrando una evolución hacia posturas más avanzadas. Esta transición sugiere que, aunque no es un partido de izquierda radical, tampoco defiende el pago íntegro de préstamos universitarios como principio ideológico, sino que busca un equilibrio entre responsabilidad fiscal y justicia social, inclinándose ligeramente hacia medidas de alivio económico en educación sin abrazar la condonación total.",
+      "justification_en": "Initially opposed progressive laws such as same-sex marriage and voluntary pregnancy termination, indicating a conservative stance on social issues. However, in recent years it has supported progressive initiatives like the euthanasia law and the 'only yes means yes' law, showing an evolution toward more advanced positions. This transition suggests that, while not a radical left-wing party, it does not defend full repayment of student loans as an ideological principle, but rather seeks a balance between fiscal responsibility and social justice, leaning slightly toward economic relief measures in education without embracing total debt forgiveness.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

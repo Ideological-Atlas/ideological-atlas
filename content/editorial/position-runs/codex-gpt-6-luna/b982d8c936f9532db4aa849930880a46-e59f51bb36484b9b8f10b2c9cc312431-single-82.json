@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 22,
+      "margin_left": 25,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El nacionalismo catalán y la defensa final de la independencia apuntan, por inferencia, a priorizar la capacidad de decisión política propia y la autoridad territorial; el material no documenta una postura del partido sobre la persecución global de crímenes. La inferencia es débil y deja un margen amplio, especialmente hacia la soberanía estatal.",
+      "justification_en": "Catalan nationalism and the party’s eventual support for independence suggest, by inference, a preference for political self-determination and territorial authority; the material does not document its position on the global prosecution of crimes. This inference is weak, so uncertainty remains broad, especially toward state sovereignty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

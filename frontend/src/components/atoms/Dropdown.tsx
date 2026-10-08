@@ -12,6 +12,7 @@ interface DropdownProps<T extends string | number> {
   onChange: (value: T) => void;
   label?: string;
   suffix?: string;
+  className?: string;
   onOpenChange?: (isOpen: boolean) => void;
   align?: 'start' | 'end';
   variant?: 'default' | 'other';
@@ -23,6 +24,7 @@ export function Dropdown<T extends string | number>({
   onChange,
   label,
   suffix = '',
+  className,
   onOpenChange,
   align = 'start',
   variant = 'default',
@@ -60,6 +62,7 @@ export function Dropdown<T extends string | number>({
           'flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 transition-colors',
           'bg-secondary/50 border-border hover:bg-secondary',
           isOpen ? `${activeRing} ring-2` : '',
+          className,
         )}
       >
         <div className="flex min-w-0 flex-1 flex-col items-start overflow-hidden">

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una mayor autonomía para las Islas Canarias dentro de España, apoyando la descentralización política y el derecho de autogobierno, pero sin romper la unidad nacional ni la Constitución. Esto refleja una preferencia por mecanismos de financiación que equilibren solidaridad territorial con cierto grado de autonomía fiscal, sin llegar al modelo foral del Concierto económico. Su postura se alinea con una posición intermedia que favorece más autonomía que la media española, pero sin exigir un concierto pleno.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy for the Canary Islands within Spain, supporting political decentralization and self-government, while upholding national unity and the Constitution. This reflects a preference for funding mechanisms that balance territorial solidarity with a degree of fiscal autonomy, without adopting the full foral model of the Economic Agreement. Its stance aligns with an intermediate position favoring more autonomy than the Spanish average, but without demanding a full fiscal pact.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

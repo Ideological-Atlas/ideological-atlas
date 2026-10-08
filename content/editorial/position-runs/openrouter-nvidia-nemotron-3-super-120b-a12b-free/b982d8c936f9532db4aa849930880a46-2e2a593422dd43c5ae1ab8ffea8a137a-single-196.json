@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad no expresó una posición clara sobre la herencia básica universal frente a la herencia privada familiar exclusiva en su ideología declarada ni en sus programas políticos documentados. Su enfoque se centró en el nacionalismo catalán, el liberalismo económico y la gobernabilidad, sin abordar específicamente la redistribución de herencias como eje político. Por lo tanto, se infiere una posición neutral basada en su carácter transversal y su intento de agrupar sectores desde izquierda a derecha, sin evidencia documental que respalde un sesgo hacia cualquiera de los dos polos.",
+      "justification_en": "The entity did not express a clear position on universal basic inheritance versus exclusive private family inheritance in its declared ideology or documented political programs. Its focus was on Catalan nationalism, economic liberalism, and governability, without specifically addressing inheritance redistribution as a political axis. Therefore, a neutral position is inferred based on its transversal character and its attempt to gather sectors from left to right, without documentary evidence supporting a bias toward either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

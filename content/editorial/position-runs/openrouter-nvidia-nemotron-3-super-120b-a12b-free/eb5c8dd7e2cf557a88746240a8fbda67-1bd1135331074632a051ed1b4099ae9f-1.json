@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 45,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y apoya políticas laborales que protegen los derechos de los trabajadores, como se refleja en su participación en gobiernos de coalición donde asumió carteras de Justicia, Empleo y Seguridad Social, promoviendo medidas de regulación y protección laboral. Su ideología socialdemócrata inclina su posición hacia un modelo laboral más rígido que flexible, aunque no alcanza posturas extremas debido a su enfoque pragmático y de diálogo dentro del marco europeo.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and supports labor policies that protect workers' rights, as reflected in its participation in coalition governments where it held portfolios in Justice, Employment and Social Security, promoting regulatory and protective labor measures. Its social-democratic ideology inclines its position toward a more rigid labor model than a flexible one, although it does not reach extreme positions due to its pragmatic approach and dialogue within the European framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -70,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna tiene una clara proclividad hacia el apoyo a la sindicación y los derechos de los trabajadores, evidenciado por su ideología socialdemócrata, su histórica defensa de los derechos laborales y su participación en gobiernos donde asumió responsabilidades en áreas como Empleo y Seguridad Social. El partido promueve la negociación colectiva y la protección sindical como pilares de su política social, lo que lo posiciona fuertemente en contra de cualquier prohibición a la sindicación.",
+      "justification_en": "Eusko Alkartasuna has a clear inclination toward supporting unionization and workers' rights, evidenced by its social-democratic ideology, its historical defense of labor rights, and its participation in governments where it held responsibilities in areas such as Employment and Social Security. The party promotes collective bargaining and union protection as pillars of its social policy, positioning it strongly against any prohibition of unionization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

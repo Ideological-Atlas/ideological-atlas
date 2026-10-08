@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió políticas de modernización económica y eficiencia en la administración pública, apoyando reformas que redujeran el gasto estatal sin eliminar el funcionariado, como se refleja en su defensa de una mayor independencia en política exterior y medidas económicas para mejorar la situación de los pobres, lo que indica una posición moderada a favor de un Estado eficiente pero no intervencionista en el empleo estatal.",
+      "justification_en": "The CDS supported economic modernization and administrative efficiency, advocating reforms that reduced state spending without abolishing the civil service, as seen in its push for greater foreign policy independence and economic measures to improve the lot of the poor, indicating a moderate stance favoring an efficient state without full employment guarantees.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS promovió una apertura progresiva hacia la integración europea y una política exterior más independiente, como se evidencia en su ingreso a la Internacional Liberal y su defensa de una mayor autonomía en asuntos internacionales, lo que refleja una posición favorable a la apertura total, aunque con matices de prudencia en temas económicos y sociales.",
+      "justification_en": "The CDS promoted progressive openness toward European integration and a more independent foreign policy, as evidenced by its membership in the Liberal International and its advocacy for greater autonomy in international affairs, reflecting a favorable stance toward total openness, albeit with nuances of prudence in economic and social matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

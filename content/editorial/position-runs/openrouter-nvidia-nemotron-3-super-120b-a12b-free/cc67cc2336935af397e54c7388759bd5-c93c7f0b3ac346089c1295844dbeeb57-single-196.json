@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la unidad de España y la Constitución, rechazando la independencia, lo que indica una preferencia por el marco estatal español sobre la soberanía absoluta de las islas. Sin embargo, promueve una mayor autonomía y autogobierno dentro de España, lo que muestra una apertura a la descentralización y al control de recursos, sin llegar a exigir una nube nacional obligatoria. Esta posición equilibrada se refleja en su defensa de más competencias sin romper el marco constitucional español.",
+      "justification_en": "The Canarian Coalition defends the unity of Spain and the Constitution, rejecting independence, indicating a preference for the Spanish state framework over absolute island sovereignty. However, it promotes greater autonomy and self-government within Spain, showing openness to decentralization and resource control without demanding a mandatory national cloud. This balanced stance is reflected in its defense of more competencies without breaking the Spanish constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

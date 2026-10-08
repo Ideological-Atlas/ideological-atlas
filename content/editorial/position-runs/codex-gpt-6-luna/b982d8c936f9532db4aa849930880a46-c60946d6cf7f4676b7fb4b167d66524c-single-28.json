@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "89e7702e669549b4a05999afa5d8f6a5": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material la describe como una formación nacionalista catalana y transversal, pero no documenta una postura sobre monarquía o república. Esos rasgos no permiten inferir con seguridad una preferencia concreta, así que la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The material describes the party as Catalan nationalist and broad-based, but does not document a position on monarchy or republic. Those traits do not reliably imply a specific preference, so the position is centred and the margin is wide in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

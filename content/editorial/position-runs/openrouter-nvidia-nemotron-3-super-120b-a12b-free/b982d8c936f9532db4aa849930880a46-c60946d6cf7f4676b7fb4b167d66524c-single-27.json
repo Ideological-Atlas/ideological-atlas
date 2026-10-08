@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9789892db3a04570a9aa349ebbc1f043": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó la ampliación de competencias de la Generalidad y colaboró con gobiernos estatales tanto socialistas como del PP para estabilizar las instituciones, sin advocate la abolición del estado ni un estado mínimo, sino un estado autonómico reforzado dentro de España, lo que refleja una posición moderadamente a favor de un estado presente pero no omnipresente.",
+      "justification_en": "Democratic Convergence of Catalonia supported the expansion of the Generalitat's powers and collaborated with both socialist and PP state governments to stabilize institutions, without advocating state abolition or a minimal state, but rather a strengthened autonomous state within Spain, reflecting a moderately pro-state position short of omnipresence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

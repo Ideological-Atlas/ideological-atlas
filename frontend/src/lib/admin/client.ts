@@ -9,10 +9,19 @@ export type AdminPage = {
 
 export type AdminOption = { value: string | number; label: string };
 
-export async function adminRequest<T>(path: string, init?: { method?: string; body?: unknown }): Promise<T> {
-  const response = await fetch(`/api/admin/${path}`, {
+export async function adminRequest<T>(
+  path: string,
+  init?: { method?: string; body?: unknown; language?: string },
+): Promise<T> {
+  // Next canonicalizes trailing slashes with a redirect. Request the canonical
+  // URL directly so method, body and locale do not depend on redirect handling.
+  const canonicalPath = path.replace(/\/(?=\?|$)/, '');
+  const response = await fetch(`/api/admin/${canonicalPath}`, {
     method: init?.method ?? 'GET',
-    headers: { 'Content-Type': 'application/json' },
+    headers: {
+      'Content-Type': 'application/json',
+      ...(init?.language ? { 'Accept-Language': init.language } : {}),
+    },
     body: init?.body === undefined ? undefined : JSON.stringify(init.body),
   });
 

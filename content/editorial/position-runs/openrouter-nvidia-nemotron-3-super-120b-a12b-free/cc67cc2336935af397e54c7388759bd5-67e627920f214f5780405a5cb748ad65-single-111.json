@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": 63,
+      "margin_left": 11,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido una postura de orden y seguridad pública alineada con las fuerzas estatales, apoyando medidas como la aplicación del artículo 155 en Cataluña y colaborando con el Partido Popular en materia de gobernabilidad, lo que indica una preferencia por una policía más presente y activa frente a modelos desarmados de proximidad. No hay evidencia de que haya promovido desarme policial o modelos comunitarios desarmados como prioridad.",
+      "justification_en": "Canarian Coalition has maintained a stance aligned with state security forces, supporting measures such as the application of article 155 in Catalonia and cooperating with the People's Party on governability, indicating a preference for a more present and active police model over unarmed community policing. There is no evidence it has promoted police disarmament or unarmed community models as a priority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

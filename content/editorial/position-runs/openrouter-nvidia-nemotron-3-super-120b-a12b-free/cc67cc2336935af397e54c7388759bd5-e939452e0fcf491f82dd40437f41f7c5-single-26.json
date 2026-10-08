@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El material indica que Coalición Canaria inicialmente se opuso a leyes como la del matrimonio homosexual y la interrupción voluntaria del embarazo, lo que sugiere una postura restrictiva frente al aborto. Sin embargo, en el presente ha tomado posiciones progresistas en otros temas sociales, lo que refleja una evolución hacia posturas más flexibles. Esta contradicción temporal y la falta de una declaración explícita y actual sobre el aborto libre sin restricción justifican un valor negativo moderado, pero no extremo, con márgenes asimétricos debido a la ambigüedad documental sobre su posición actual.",
+      "justification_en": "The material states that Coalición Canaria initially opposed laws such as same-sex marriage and voluntary interruption of pregnancy, suggesting a restrictive stance on abortion. However, it has since taken progressive positions on other social issues, indicating evolution toward more flexible views. The lack of an explicit, current statement on unrestricted abortion justifies a moderately negative value, not extreme, with asymmetric margins due to documentary ambiguity about its present position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

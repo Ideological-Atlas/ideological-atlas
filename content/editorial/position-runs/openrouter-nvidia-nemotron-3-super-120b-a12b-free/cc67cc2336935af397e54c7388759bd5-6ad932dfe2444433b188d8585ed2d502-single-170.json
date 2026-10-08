@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "590542c635d6473f8e833133cb814a01": {
+      "value": -25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha manifestado públicamente una posición a favor de equiparar los derechos de los animales a los humanos ni ha impulsado iniciativas legislativas antiespecistas. Su enfoque ha sido más bien pragmático y centrado en temas autonómicos, sociales y económicos, sin destacar en debates sobre derechos animales. Por ello, se sitúa cercana al antropocentrismo, aunque sin una postura extrema, ya que no ha rechazado explícitamente avances en bienestar animal cuando han formado parte de acuerdos de gobierno o normativas estatales adoptadas por la comunidad autónoma.",
+      "justification_en": "Canarian Coalition has not publicly advocated for granting animals rights comparable to humans nor promoted anti-speciesist legislative initiatives. Its focus has been pragmatic, centered on autonomy, social, and economic issues, without standing out in animal rights debates. Therefore, it leans toward anthropocentrism, though not in an extreme way, as it has not explicitly rejected animal welfare advancements when they were part of government agreements or state laws adopted by the autonomous community.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó políticas de vivienda que favorecieron la propiedad privada y el acceso a la vivienda en propiedad mediante ayudas y bonificaciones fiscales, especialmente durante los gobiernos de Jordi Pujol, aunque mantuvo un parque de vivienda pública en alquiler social para colectivos vulnerables, lo que refleja una posición moderada a favor de la propiedad sin excluir el alquiler social.",
+      "justification_en": "CiU supported housing policies that promoted private ownership and access to ownership housing through subsidies and tax benefits, particularly under Jordi Pujol’s governments, while maintaining a public housing stock for social rent for vulnerable groups, reflecting a moderate stance favoring ownership without excluding social rent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de CiU se impulsaron inversiones en infraestructuras públicas como carreteras, puertos y transporte ferroviario, con un papel destacado de la administración pública en su planificación y financiación, aunque se permitieron algunas colaboraciones con el sector privado en proyectos concretos sin llegar a modelos de peaje generalizado o privatización integral.",
+      "justification_en": "During CiU’s governments, public investment in infrastructure such as roads, ports and rail transport was promoted, with a prominent role of public administration in planning and financing, although limited private sector collaboration was allowed in specific projects without adopting generalized tolls or full privatization models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió una política de suelo que facilitó el desarrollo urbanístico mediante la simplificación de trámites y la disponibilidad de suelo para vivienda y actividad económica, especialmente en áreas metropolitanas, sin llegar a una liberalización total, pero priorizando el crecimiento económico sobre la protección estricta del suelo, lo que la posiciona a favor de una mayor flexibilidad en su uso.",
+      "justification_en": "CiU advocated a land policy that facilitated urban development by streamlining procedures and making land available for housing and economic activity, particularly in metropolitan areas, without total liberalization, but prioritizing economic growth over strict land protection, positioning it in favor of greater flexibility in land use.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU mostró un claro apoyo al desarrollo de la Alta Velocidad ferroviaria, especialmente el corredor mediterráneo y su conexión con la red europea, considerando el AVE un eje estratégico para el desarrollo económico y la cohesión territorial, aunque también mantuvo inversiones en cercanías y media distancia, lo que indica una preferencia clara pero no exclusiva por el AVE radial.",
+      "justification_en": "CiU showed clear support for the development of high-speed rail, particularly the Mediterranean corridor and its connection to the European network, considering the AVE a strategic axis for economic development and territorial cohesion, while also maintaining investment in commuter and medium-distance trains, indicating a clear but not exclusive preference for radial AVE.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó la finalización de proyectos ferroviarios estratégicos como el AVE y las mejoras en la red de cercanías, considerándolos esenciales para el desarrollo de Cataluña y su integración en corredores europeos, rechazando la cancelación de grandes proyectos ferroviarios como vía de ahorro o desaceleración del crecimiento, lo que refleja una posición a favor de su completamiento.",
+      "justification_en": "CiU supported the completion of strategic rail projects such as the AVE and improvements to the commuter network, considering them essential for Catalonia’s development and integration into European corridors, rejecting the cancellation of major rail projects as a means of saving or slowing growth, reflecting a position in favor of their completion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió un modelo de urbanismo que combinaba la planificación estatal en áreas estratégicas como suelo industrial, vivienda protegida y movilidad, con espacios de iniciativa privada y participación municipal, rechazando tanto el urbanismo totalmente libre como la planificación absoluta, lo que indica una posición ligeramente favorable a la planificación estatal en contextos específicos.",
+      "justification_en": "CiU advocated an urbanism model that combined state planning in strategic areas such as industrial land, protected housing and mobility, with spaces for private initiative and municipal participation, rejecting both totally free urbanism and absolute planning, indicating a slight favor toward state planning in specific contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

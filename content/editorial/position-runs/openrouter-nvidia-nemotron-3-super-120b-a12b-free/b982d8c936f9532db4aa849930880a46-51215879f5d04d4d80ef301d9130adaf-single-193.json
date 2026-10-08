@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de cooperación con gobiernos estatales tanto socialistas como del PP para desarrollar el Estado autonómico y participar en la financiación autonómica, lo que indica una apuesta por la integración en el marco español y el desarrollo de servicios públicos, sin romper con el sector turístico. Aunque defendía el autogobierno, no hubo propuestas para desmantelar el turismo, sino para gestionarlo dentro de un modelo de desarrollo económico basado en la autonomía financiera y la colaboración interadministrativa.",
+      "justification_en": "The party supported cooperation with both socialist and PP state governments to develop the autonomic state and participate in autonomic financing, indicating a bet on integration within the Spanish framework and public service development, without dismantling tourism. While advocating self-government, there were no proposals to dismantle tourism, but rather to manage it within an economic development model based on financial autonomy and inter-administrative collaboration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

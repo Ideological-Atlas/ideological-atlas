@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual provisto no contiene menciones detalladas ni resoluciones específicas sobre la posición exacta de los gobiernos de la época respecto al futuro político del Sáhara Occidental y la disyuntiva entre autonomía y referéndum de autodeterminación. Por esta ausencia directa en los textos analizados, se atribuye la neutralidad metodológica aplicando la procedencia de familia política y época, reflejando la falta de datos concretos en el corpus.",
+      "justification_en": "The provided factual material does not contain detailed mentions or specific resolutions regarding the exact position of the governments of the era regarding the political future of Western Sahara and the dilemma between autonomy and a self-determination referendum. Due to this direct absence in the analyzed texts, methodological neutrality is attributed by applying political family provenance, reflecting the lack of concrete data in the corpus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante este período se produjo la integración de España en la Comunidad Europea, lo que implicó una apertura internacional activa y la superación del aislamiento heredado del franquismo, alineándose con las dinámicas de cooperación exterior del entorno occidental europeo. El margen de incertidumbre responde a que el foco principal de la gestión estuvo en la modernización interna y la consolidación democrática más que en la intervención global militar o diplomática extensiva.",
+      "justification_en": "During this period, Spain's integration into the European Community took place, implying active international openness and overcoming the isolation inherited from Francoism, aligning with European western external cooperation dynamics. The uncertainty margin responds to the fact that the main focus of the administration was internal modernization and democratic consolidation rather than extensive global military or diplomatic intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 90,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La actuación de los gobiernos socialistas se caracterizó por la integración y plena incorporación de España en la entonces Comunidad Europea, apostando firmemente por la permanencia y el desarrollo comunitario en sintonía con los socios europeos occidentales, lejos de cualquier planteamiento de salida. El margen estrecho refleja el consenso gubernamental proeuropeo claramente documentado en el material disponible sobre la política exterior y de Estado.",
+      "justification_en": "The action of the socialist governments was characterized by the integration and full incorporation of Spain into the then European Community, firmly betting on community permanence and development in tune with Western European partners, far from any exit proposal. The narrow margin reflects the pro-European governmental consensus clearly documented in the available material regarding foreign and state policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas de desarrollo turístico y urbanístico en las Islas Canarias, favoreciendo la flexibilidad normativa para impulsar el crecimiento económico frente a restricciones estrictas. Aunque reconoce la necesidad de protección ambiental, su enfoque ha priorizado la amnistía y regulación adaptativa sobre la demolición sistemática, especialmente en zonas consolidadas. Esto se refleja en su respaldo a planes de ordenación que permiten la continuidad de usos existentes bajo condiciones reguladas, alineándose con una postura de amnistía urbanística costera moderada.",
+      "justification_en": "The Canarian Coalition has supported tourism and urban development policies in the Canary Islands, favoring regulatory flexibility to boost economic growth over strict limitations. While acknowledging environmental protection needs, its approach has prioritized amnesty and adaptive regulation over systematic demolition, especially in consolidated areas. This is reflected in its support for territorial planning plans that allow the continuation of existing uses under regulated conditions, aligning with a moderate stance on coastal urban amnesty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

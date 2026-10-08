@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, lo que indica una preferencia por la intervención estatal en la economía para corregir desigualdades y promover la sostenibilidad, rechazando el laissez-faire absoluto. Su participación en gobiernos de coalición con políticas de gasto público y regulación ambiental respalda esta posición.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecological and feminist organisation, indicating a preference for state intervention in the economy to correct inequalities and promote sustainability, rejecting absolute laissez-faire. Its participation in coalition governments with public spending and environmental regulation policies supports this stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "0b41f11d15234bc999b24985739d5b57": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como partido de izquierdas y miembro de coaliciones progresistas como Sumar, Més-Compromís apoya públicamente las pensiones públicas de reparto como pilar del estado de bienestar, rechazando los modelos de capitalización individual que aumentan la desigualdad y la precariedad en la vejez.",
+      "justification_en": "As a left-wing party and member of progressive coalitions like Sumar, Més-Compromís publicly supports public pay-as-you-go pensions as a pillar of the welfare state, rejecting individual capitalisation models that increase inequality and precariousness in old age.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís defiende una mayor solidaridad territorial entre las comunidades autónomas, especialmente en materia de financiación y servicios públicos, rechazando modelos de concierto económico que privilegian el autogobierno fiscal sobre la igualdad de derechos, en línea con su visión progresista y valencianista de cohesión social.",
+      "justification_en": "Més-Compromís advocates for greater territorial solidarity between autonomous communities, especially in financing and public services, rejecting economic agreement models that privilege fiscal self-government over equality of rights, in line with its progressive and Valencianist vision of social cohesion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://www.wikidata.org/wiki/Q108047697"
+      ]
+    },
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoya firmemente la progresividad fiscal como herramienta de redistribución de la riqueza y financiación de servicios públicos, considerando esencial los impuestos directos progresivos para alcanzar la igualdad y la justicia social, en contraste con la flat tax que beneficia a los más ricos.",
+      "justification_en": "The party strongly supports fiscal progressivity as a tool for wealth redistribution and funding of public services, considering direct progressive taxes essential to achieve equality and social justice, in contrast to flat tax which benefits the wealthy.",
+      "sources": [
+        "https://mes.compromis.net/",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 20,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís no ha tomado una posición explícita sobre el patrón oro ni sobre la naturaleza del dinero fiduciario, pero su enfoque en políticas sociales, ecológicas y de gasto público sugiere una tolerancia hacia la expansión monetaria cuando sirve a objetivos de bienestar y transición ecológica, sin adherirse a visiones deflacionarias estrictas.",
+      "justification_en": "Més-Compromís has not taken an explicit position on the gold standard versus fiat money, but its focus on social, ecological and public spending policies suggests a tolerance for monetary expansion when it serves welfare and ecological transition goals, without adhering to strict deflationary views.",
+      "sources": [
+        "https://mes.compromis.net/",
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    },
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque valora la protección de la economía valenciana y sostenible, Més-Compromís no defiende el proteccionismo total ni el aislamiento económico; participa en coaliciones que apoyan el comercio justo y regulado, rechazando tanto el autarquía como el librecambismo global sin condiciones sociales y ecológicas.",
+      "justification_en": "While it values the protection of a sustainable Valencian economy, Més-Compromís does not defend total protectionism or economic isolation; it participates in coalitions that support fair and regulated trade, rejecting both autarky and unconditional global free trade.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido no ha expresado una opinión clara sobre el coeficiente de reserva bancaria, pero su apoyo a políticas de inversión pública, crédito para la transición ecológica y banca pública sugiere una predisposición hacia sistemas financieros que permiten la creación de dinero para fines sociales, en lugar de la reserva del 100%.",
+      "justification_en": "The party has not expressed a clear opinion on the bank reserve coefficient, but its support for public investment policies, credit for ecological transition and public banking suggests a predisposition toward financial systems that allow money creation for social purposes, rather than 100% reserve.",
+      "sources": [
+        "https://mes.compromis.net/",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se posiciona claramente a favor de la protección laboral y contra el despido libre, considerando esencial la estabilidad en el empleo como derecho fundamental, especialmente en sectores vulnerables, y apoyando medidas que dificulten los despidos arbitrarios o motivados por causas económicas sin alternativas.",
+      "justification_en": "Més-Compromís clearly positions itself in favour of labour protection and against free dismissal, considering job stability as a fundamental right, especially in vulnerable sectors, and supporting measures that make dismissals difficult when arbitrary or motivated by economic causes without alternatives.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

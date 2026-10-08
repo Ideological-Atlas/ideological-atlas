@@ -1,0 +1,285 @@
+{
+  "profile_uuid": "6de13280e12a53bca5256b3912b34a87",
+  "entity_uuid": "de311705d4bc5006b6ee5adb1e12c0d2",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su objetivo documentado era instaurar una república socialista española, pero eso no establece una postura sobre permitir la secesión ni sobre penalizarla. La tradición marxista-leninista puede combinar centralismo estatal con posiciones distintas sobre autodeterminación, por lo que no se puede inferir una preferencia concreta.",
+      "justification_en": "Its documented goal was to establish a Spanish socialist republic, but that does not establish a position on allowing secession or criminalising it. Marxist-Leninist traditions can combine state centralism with differing views on self-determination, so a specific preference cannot be inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -82,
+      "margin_left": 8,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La organización pretendía formar un Estado republicano español, una orientación incompatible con conservar una monarquía, sea absolutista o simbólica. La república documentada sitúa su posición más allá del polo favorable a la monarquía; queda cierta incertidumbre porque las fuentes no detallan un programa constitucional completo.",
+      "justification_en": "The group sought to form a Spanish republican state, an orientation incompatible with retaining a monarchy, whether absolutist or symbolic. Its documented republican aim places it beyond the monarchist pole; some uncertainty remains because the sources do not give a full constitutional programme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen una organización clandestina marxista-leninista y antiimperialista, pero no indican cómo concebía la vigilancia o defensa de fronteras. El internacionalismo de su familia política podría favorecer controles menos militarizados, aunque no permite establecer una política fronteriza concreta.",
+      "justification_en": "The sources describe a clandestine Marxist-Leninist and anti-imperialist organisation, but do not say how it viewed border surveillance or defence. The internationalism associated with its political family could favour less militarised controls, though it does not establish a specific border policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -12,
+      "margin_left": 32,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "No consta una postura de GRAPO sobre regularización migratoria o deportación. Su orientación marxista-leninista e internacionalista permite imaginar simpatía por la solidaridad entre trabajadores, pero no determina cómo traducirla en reglas de residencia; la preferencia queda muy incierta.",
+      "justification_en": "No GRAPO position on migrant regularisation or deportation is documented. Its Marxist-Leninist and internationalist orientation could suggest sympathy for worker solidarity, but does not determine how that would translate into residence rules; the preference remains highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no aborda criterios de nacionalidad ni ciudadanía por nacimiento. La defensa de una república española no permite deducir si la organización habría preferido ciudadanía territorial o por ascendencia, y su internacionalismo tampoco resuelve esa cuestión jurídica.",
+      "justification_en": "The material does not address nationality rules or citizenship by birth. Advocacy of a Spanish republic does not reveal whether the group would have preferred territorial citizenship or descent-based citizenship, and its internationalism does not settle that legal question.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -15,
+      "margin_left": 32,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "No hay una declaración sobre las barreras de Ceuta y Melilla. El antiimperialismo y la orientación internacionalista documentados podrían inclinar hacia una menor militarización de las fronteras, pero son indicios generales y no acreditan una postura sobre muros o concertinas.",
+      "justification_en": "There is no statement about the barriers at Ceuta and Melilla. The documented anti-imperialism and internationalist outlook could point towards less militarised borders, but these are broad clues and do not establish a position on walls or razor wire.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -18,
+      "margin_left": 35,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no atribuyen a GRAPO una política migratoria de fronteras abiertas o cerradas. Su internacionalismo marxista puede sugerir menor apego a restricciones nacionales, pero no basta para inferir apertura general a la inmigración ni un régimen fronterizo definido.",
+      "justification_en": "The sources do not attribute an open- or closed-border migration policy to GRAPO. Its Marxist internationalism may suggest less attachment to national restrictions, but it is insufficient to infer general openness to immigration or a defined border regime.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "No consta una posición sobre dónde tramitar solicitudes de asilo. El carácter internacionalista de su ideología no aclara si apoyaría procedimientos en terceros países o exigiría que se desarrollaran en territorio nacional; la evidencia disponible no permite escoger entre ambos modelos.",
+      "justification_en": "No position on where asylum claims should be processed is documented. The internationalist character of its ideology does not clarify whether it would support procedures in third countries or require them on national territory; the available evidence cannot distinguish between the models.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -18,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Las fuentes documentan una ideología marxista-leninista-maoísta, pero no un programa sobre costumbres, familia o derechos sociales. Esa tradición suele asociarse con transformación social, lo que inclina débilmente hacia el progresismo; no permite afirmar una postura concreta de GRAPO.",
+      "justification_en": "The sources document a Marxist-Leninist-Maoist ideology, but no programme on customs, family or social rights. That tradition is often associated with social transformation, which weakly points towards progressivism; it does not establish a specific GRAPO position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 86,
+      "margin_left": 10,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La ideología marxista-leninista-maoísta y el objetivo declarado de instaurar un Estado socialista respaldan una economía dirigida e intervención estatal extensa, en oposición al libre mercado. Las fuentes no detallan el diseño económico concreto, por lo que queda margen sobre el grado y los instrumentos de intervención.",
+      "justification_en": "The Marxist-Leninist-Maoist ideology and stated aim of establishing a socialist state support a directed economy and extensive state intervention, opposed to the free market. The sources do not detail the economic design, leaving some uncertainty about the degree and instruments of intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -78,
+      "margin_left": 12,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "GRAPO se vinculaba con un partido marxista-leninista reconstituido y buscaba crear un Estado socialista, rasgos de una tradición organizada y centralista. Eso hace más plausible el dirigismo que la acracia, aunque las fuentes no describen cómo habría organizado la autoridad estatal.",
+      "justification_en": "GRAPO was linked to a reconstituted Marxist-Leninist party and sought a socialist state, traits of an organised and centralist tradition. This makes dirigisme more plausible than acracy, though the sources do not describe how it would have structured state authority.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no contiene propuestas sobre privacidad, eliminación de datos o registros públicos. La clandestinidad de la organización describe su modo de operar frente a las autoridades, pero no permite inferir una política general sobre el derecho al olvido o la conservación de historiales.",
+      "justification_en": "The material contains no proposals on privacy, data erasure or public records. The organisation's clandestine status describes how it operated in relation to authorities, but does not support an inference about a general right to be forgotten or the retention of histories.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "No hay información sobre inteligencia artificial ni regulación tecnológica. La orientación marxista-leninista puede asociarse con una intervención estatal amplia, pero no determina qué reglas aplicaría a una tecnología que las fuentes no mencionan; no cabe atribuirle una preferencia concreta.",
+      "justification_en": "There is no information about artificial intelligence or technology regulation. A Marxist-Leninist outlook can be associated with broad state intervention, but does not determine what rules it would apply to a technology the sources do not mention; no specific preference can be attributed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -20,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan de almacenamiento de datos ni de soberanía digital. El antiimperialismo documentado podría sugerir rechazo a la dependencia de poderes globales, mientras que el internacionalismo apunta en otra dirección; ninguno de esos rasgos establece una política concreta de nube nacional.",
+      "justification_en": "The sources do not address data storage or digital sovereignty. The documented anti-imperialism could suggest opposition to dependence on global powers, while internationalism points another way; neither trait establishes a specific national-cloud policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 45,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La organización era clandestina, pero eso no equivale a defender el anonimato digital como derecho para toda la población. Su experiencia de operar en secreto permite inferir cierta afinidad con proteger identidades frente a la vigilancia, aunque las fuentes no abordan redes sociales ni identificación obligatoria.",
+      "justification_en": "The organisation was clandestine, but that is not the same as defending digital anonymity as a right for the whole population. Its experience of operating in secret permits an inference of some affinity with protecting identities from surveillance, though the sources do not address social media or mandatory identification.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 35,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No hay un programa educativo documentado que compare selección temprana con enseñanza comprensiva. La aspiración socialista y la crítica de las jerarquías de clase asociadas a esa familia política permiten inferir una inclinación hacia mayor igualdad educativa, pero no una propuesta específica de organización escolar.",
+      "justification_en": "No documented education programme compares early selection with comprehensive schooling. The socialist aim and critique of class hierarchies associated with that political family permit an inference towards greater educational equality, but not a specific school structure proposal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": -38,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Las fuentes no explican cómo habría organizado el currículo escolar. Su vínculo con el marxismo-leninismo y su objetivo de crear un Estado socialista hacen plausible un sistema educativo coordinado desde el Estado, pero no prueban que defendiera un currículo único centralizado.",
+      "justification_en": "The sources do not explain how the group would have organised the school curriculum. Its Marxist-Leninist affiliation and aim of creating a socialist state make state-coordinated education plausible, but do not prove that it supported a single centralised curriculum.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": -42,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "No consta una posición sobre escolarización obligatoria o educación en el hogar. Su proyecto de Estado socialista y la tradición política centralista de la que procedía podrían favorecer una educación pública organizada, pero no bastan para establecer su postura sobre la obligación de asistir.",
+      "justification_en": "No position on compulsory schooling or home education is documented. Its socialist-state project and the centralist political tradition from which it emerged could favour organised public education, but are insufficient to establish its view on compulsory attendance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 8,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Aunque aspiraba a una república española, el material no define una política lingüística ni una lengua de enseñanza preferente. La orientación republicana estatal podría favorecer la lengua común, pero el marxismo internacionalista no resuelve la relación entre lenguas regionales y estatales.",
+      "justification_en": "Although it sought a Spanish republic, the material defines no language policy or preferred language of instruction. A state-wide republican outlook could favour a common language, but Marxist internationalism does not settle the relationship between regional and state languages.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 58,
+      "margin_left": 18,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "No se documenta una propuesta sobre tasas universitarias. El objetivo de un Estado socialista y la oposición a las jerarquías económicas hacen más plausible una universidad gratuita o ampliamente financiada por el Estado que matrículas de mercado, aunque la política educativa concreta no aparece en las fuentes.",
+      "justification_en": "No proposal on university fees is documented. The aim of a socialist state and opposition to economic hierarchies make free or extensively state-funded university more plausible than market tuition, although the sources do not provide a specific education policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": -45,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Las fuentes no declaran una política educativa religiosa. La ideología marxista-leninista se asocia históricamente con el materialismo y la separación entre religión y Estado, por lo que cabe inferir una inclinación laica; no se documenta si habría excluido toda enseñanza religiosa.",
+      "justification_en": "The sources do not state a religious education policy. Marxist-Leninist ideology is historically associated with materialism and separation of religion from the state, supporting an inference towards secular education; they do not show whether all religious teaching would have been excluded.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 38,
+      "margin_left": 22,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "GRAPO combinaba el objetivo de una república española con una ideología marxista-leninista y antiimperialista. La tradición internacionalista de esta familia política sugiere más afinidad con valores globales que con el patriotismo nacional, aunque no hay una propuesta educativa explícita sobre valores cívicos.",
+      "justification_en": "GRAPO combined the aim of a Spanish republic with a Marxist-Leninist and anti-imperialist ideology. The internationalist tradition of this political family suggests greater affinity with global values than national patriotism, though there is no explicit education proposal on civic values.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": -55,
+      "margin_left": 25,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan las escuelas privadas británicas ni su estatus benéfico. La aspiración socialista y la oposición a las jerarquías de clase hacen más plausible reducir privilegios educativos de élite que subvencionarlos, aunque el contexto de esa institución no corresponde directamente al caso español.",
+      "justification_en": "The sources do not mention British private schools or their charitable status. The socialist aim and opposition to class hierarchies make reducing elite educational privileges more plausible than subsidising them, although that institution's context does not map directly onto Spain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -62,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "No hay una postura documentada sobre escuelas concertadas o vales escolares. Su proyecto socialista y su rechazo de las jerarquías económicas permiten inferir preferencia por una provisión educativa pública e igualitaria frente a ampliar la financiación privada, pero no prueban una propuesta concreta de eliminación gradual.",
+      "justification_en": "No documented position on state-subsidised private schools or school vouchers is available. Its socialist project and rejection of economic hierarchies permit an inference favouring equal public provision over expanded private funding, but do not prove a specific proposal for gradual abolition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Desde su fundación tras la crisis, el partido ha defendido tradicionalmente el derecho a la autodeterminación y la celebración de referéndums para resolver conflictos territoriales soberanistas, posicionándose claramente hacia la opción de consulta e independencia frente a la integración bajo soberanía exterior. El margen de incertidumbre responde a los matices tácticos adoptados en diferentes momentos de negociación institucional y alianzas electorales con fuerzas de carácter estatal, aunque su núcleo programático sobre este asunto se mantiene firme.",
+      "justification_en": "Since its post-crisis foundation, the party has traditionally defended the right to self-determination and referendums to resolve sovereignty conflicts, clearly leaning towards consultation options regarding independence rather than integration under external sovereignty. The margin reflects tactical nuances during institutional negotiations and electoral alliances with statewide forces, although its core programmatic stance on this matter remains firm.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La formación muestra una postura centrada en la crítica a las intervenciones militares y alianzas atlantistas, habiendo exigido históricamente la salida de la OTAN y denunciando lo que consideran injerencias imperialistas en la política internacional. Al mismo tiempo, emiten comunicados y participan en redes internacionales sobre conflictos globales, lo que refleja un posicionamiento activo en la geopolítica exterior más que un aislamiento estricto. El amplio margen se debe a la combinación de su retórica antimilitarista con su constante participación en debates y posicionamientos sobre crisis globales.",
+      "justification_en": "The political formation shows a stance centered on criticizing military interventions and Atlanticist alliances, having historically demanded withdrawal from NATO and denouncing what they consider imperialist interference in international affairs. At the same time, they issue statements and participate in international networks regarding global conflicts, reflecting active positioning in foreign geopolitics rather than strict isolation. The wide margin is due to the combination of their anti-militarist rhetoric with constant involvement in global debates.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "En sus documentos fundacionales y programas iniciales tras la crisis, el partido cuestionó duramente las políticas de austeridad impuestas desde las instituciones europeas, planteando debates profundos sobre el encaje de España en la arquitectura de la Unión Europea. No obstante, su evolución institucional y su posterior participación en el gobierno estatal les llevaron a modular sus planteamientos hacia una postura reformista y de negociación dentro del marco europeo en lugar de promover una ruptura inmediata o salida abrupta. El margen contempla las distintas sensibilidades internas y la evolución táctica experimentada a lo largo de los años.",
+      "justification_en": "In its foundational documents and initial programs after the crisis, the party heavily questioned austerity policies imposed by European institutions, raising deep debates about Spain's fit within the European Union architecture. However, institutional evolution and subsequent participation in government led them to moderate their approach toward a reformist stance through negotiation within the European framework rather than advocating an immediate rupture or abrupt exit. The margin covers internal sensitivities and tactical evolution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad evaluada centró su trayectoria en el nacionalismo vasco radical, la separación de España y Francia y la implantación de un régimen de corte socialista, sin que sus manifiestos históricos documenten pronunciamientos formales sobre la restricción o la libre explotación de organismos modificados genéticamente en el ámbito agrario. Al carecer de fuentes específicas sobre esta materia tecnológica, se adopta una posición neutral derivada del perfil ideológico general y la falta de posicionamiento explícito en sus textos programáticos.",
+      "justification_en": "The evaluated entity focused its trajectory on radical Basque nationalism, separation from Spain and France, and the establishment of a socialist regime, without historical manifestos documenting formal statements on the restriction or free exploitation of genetically modified organisms in agriculture. Lacking specific sources on this technological matter, a neutral position is adopted, derived from its general ideological profile and the absence of explicit stances in its programmatic texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": -52,
+      "margin_left": 18,
+      "margin_right": 22,
+      "provenance": "documented",
+      "justification_es": "Los documentos y antecedentes de la organización reflejan la defensa de un modelo de corte socialista y revolucionario para un futuro Estado vasco, lo que se alinea de manera indirecta con principios de soberanía económica y control territorial soberano frente a los mercados capitalistas exteriores. El margen de incertidumbre responde a que sus textos priorizaron la confrontación política y militar frente a un debate sectorial detallado sobre autarquía agrícola o dependencia alimentaria internacional.",
+      "justification_en": "The organization's documents and background reflect the defense of a socialist and revolutionary model for a future Basque state, which aligns indirectly with principles of economic sovereignty and sovereign territorial control against external capitalist markets. The margin of uncertainty reflects that their texts prioritized political and military confrontation over a detailed sectoral debate on agricultural autarky or international food dependence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Durante su existencia como grupo armado y clandestino, la organización no abordó cuestiones relativas a políticas fiscales sobre el consumo de carne ni sobre la implantación de tasas climáticas o subvenciones alimentarias públicas. Su actividad se circunscribió al conflicto político nacionalista, por lo que cualquier asignación en este eje carece de soporte directo en los registros históricos y se asienta únicamente en la indeterminación.",
+      "justification_en": "During its existence as an armed and clandestine group, the organization did not address issues regarding fiscal policies on meat consumption, climate taxes, or public food subsidies. Its activity was limited to the nationalist political conflict, so any assignment on this axis lacks direct support in historical records and relies solely on indeterminacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": -25,
+      "margin_left": 30,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Si bien la organización proclamaba un ideario socialista y anticapitalista, el material disponible no expone propuestas concretas sobre la fijación estatal de precios agrarios mínimos u otras medidas de intervención en la cadena alimentaria comercial. El margen amplio refleja la extrapolación indirecta a partir de su discurso general de control público de la economía, a pesar de la ausencia de directrices explícitas sobre agricultura.",
+      "justification_en": "Although the organization proclaimed a socialist and anti-capitalist ideology, the available material does not set forth concrete proposals on state-fixed minimum agricultural prices or other intervention measures in the commercial food chain. The wide margin reflects indirect extrapolation from its general discourse of public control of the economy, despite the absence of explicit guidelines on agriculture.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los archivos históricos de la entidad no contienen directrices ni debates sobre la concesión, condicionamiento ambiental o supresión de ayudas públicas a la actividad agrícola, dado que sus prioridades estratégicas giraban en torno a la lucha armada y la independencia territorial. La posición neutral con amplio margen se debe a la total ausencia de referencias sobre políticas agrarias medioambientales en sus comunicados.",
+      "justification_en": "The entity's historical archives contain no guidelines or debates regarding the granting, environmental conditioning, or suppression of public aid to agricultural activity, given that its strategic priorities revolved around armed struggle and territorial independence. The neutral position with a wide margin is due to the total absence of references to environmental agricultural policies in its communiqués.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "732dcd75cbc44895bdf4527f1addd333": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La temática de la carne cultivada en laboratorio o la prohibición de alimentos sintéticos resulta ajena al marco temporal y doctrinal de la organización, que cesó su actividad y se disolvió antes de que dichos debates tecnológicos adquirieran relevancia pública institucional. La puntuación refleja neutralidad absoluta y el margen cubre la total falta de datos empíricos al respecto.",
+      "justification_en": "The topic of lab-grown meat or the prohibition of synthetic foods is alien to the organization's temporal and doctrinal framework, which ceased activity and dissolved before such technological debates acquired institutional public relevance. The score reflects absolute neutrality and the margin covers the total lack of empirical data in this regard.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "95d193fac3c74f90b017e7fa7191835f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existen documentos en la historia de la organización terrorista y separatista que traten sobre la gestión de recursos hídricos, regadíos ilegales o amnistías agrícolas en los territorios de actuación. La asignación neutral con máxima amplitud de margen responde a la carencia absoluta de posicionamientos sectoriales sobre esta temática medioambiental e hidráulica.",
+      "justification_en": "There are no documents in the history of the terrorist and separatist organization dealing with the management of water resources, illegal irrigation, or agricultural amnesties in the territories of operation. The neutral assignment with maximum margin breadth responds to the absolute lack of sectoral stances on this environmental and hydraulic issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "abf430f76f114d9aa69cac1efe7531b1": {
+      "value": -15,
+      "margin_left": 35,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "A pesar de que el grupo no emitió resoluciones formales sobre la ganadería industrial o la prohibición de macrogranjas, su discurso anticapitalista y de defensa del medio rural tradicional vasco podría alinearse con una cierta crítica al modelo agroindustrial intensivo. No obstante, al no haber constancia de pronunciamientos específicos en sus comunicados, el margen de incertidumbre es elevado y se sitúa cerca de la neutralidad.",
+      "justification_en": "Although the group did not issue formal resolutions on industrial livestock farming or the prohibition of mega-farms, its anti-capitalist discourse and defense of the traditional Basque rural environment could align with a certain critique of the intensive agro-industrial model. However, since there is no record of specific statements in its communiqués, the margin of uncertainty is high and sits close to neutrality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

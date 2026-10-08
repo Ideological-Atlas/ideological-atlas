@@ -15,6 +15,7 @@ async function proxy(request: NextRequest, path: string[]): Promise<NextResponse
     method: request.method,
     headers: {
       'Content-Type': 'application/json',
+      'Accept-Language': request.headers.get('accept-language') ?? 'es',
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
     },
     body: hasBody ? await request.text() : undefined,
@@ -24,7 +25,13 @@ async function proxy(request: NextRequest, path: string[]): Promise<NextResponse
   const body = await response.text();
   return new NextResponse(body, {
     status: response.status,
-    headers: { 'Content-Type': response.headers.get('content-type') ?? 'application/json' },
+    headers: {
+      'Content-Type': response.headers.get('content-type') ?? 'application/json',
+      'Cache-Control': 'private, no-store',
+      ...(response.headers.get('content-disposition')
+        ? { 'Content-Disposition': response.headers.get('content-disposition')! }
+        : {}),
+    },
   });
 }
 

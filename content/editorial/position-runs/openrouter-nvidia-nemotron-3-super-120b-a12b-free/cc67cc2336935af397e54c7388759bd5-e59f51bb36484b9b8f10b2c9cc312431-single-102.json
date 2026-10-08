@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía dentro del marco constitucional español y apoya la aplicación del artículo 155 en Cataluña, lo que indica una preferencia por el orden jurídico estatal y la uniformidad legislativa sobre normas consuetudinarias o diferenciales. Su estructura como federación de partidos y su defensa de la descentralización política no implican un rechazo al codificación legislativa, sino una búsqueda de mayor autonomía dentro del sistema estatal de derecho escrito.",
+      "justification_en": "The Canarian Coalition defends autonomy within the Spanish constitutional framework and supported the application of Article 155 in Catalonia, indicating a preference for state legal order and legislative uniformity over customary or differential norms. Its federal party structure and advocacy for political decentralization do not imply rejection of codified law, but rather a search for greater autonomy within the state's written law system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

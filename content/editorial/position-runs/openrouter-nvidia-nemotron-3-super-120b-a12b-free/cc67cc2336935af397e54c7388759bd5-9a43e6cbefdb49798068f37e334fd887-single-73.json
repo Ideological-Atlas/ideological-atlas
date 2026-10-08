@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria no muestra una posición clara sobre persecución fiscal extraterritorial o competencia fiscal desenfrenada en el material proporcionado. Su ideología se centra en el autonomismo, progresismo y defensa de la autonomía dentro de España, sin referencias explícitas a políticas fiscales internacionales o paraísos fiscales. Sin embargo, su defensa de más competencias y autonomía financiera para Canarias sugiere una preferencia moderada por mayor capacidad de gestión tributaria insular, lo que se aleja de posturas extremas de persecución fiscal universal. El margen refleja incertidumbre debido a la ausencia de declaraciones directas sobre el eje.",
+      "justification_en": "The Canarian Coalition does not show a clear position on extraterritorial fiscal persecution or unfettered fiscal competition in the provided material. Its ideology centers on autonomism, progressivism, and defending autonomy within Spain, without explicit references to international fiscal policies or tax havens. However, its advocacy for greater financial autonomy and competences for the Canary Islands suggests a moderate preference for enhanced insular fiscal capacity, distancing it from extreme universal fiscal persecution stances. The margin reflects uncertainty due to the lack of direct statements on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

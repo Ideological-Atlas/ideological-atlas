@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó políticas de moderación fiscal durante el gobierno de Jordi Pujol, evitando tanto aumentos significativos de impuestos como exenciones amplias, favoreciendo un equilibrio para atraer inversión y mantener servicios públicos, como se observa en su colaboración con gobiernos estatales de distinto signo sin exigir reformas tributarias extremas.",
+      "justification_en": "CiU supported fiscal moderation under Jordi Pujol, avoiding both significant tax increases and broad exemptions, favoring balance to attract investment and maintain public services, as seen in its cooperation with governments of different signs without demanding extreme tax reforms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió un sistema de cotizaciones sociales vinculadas a los ingresos reales, especialmente en políticas laborales y de bienestar impulsadas durante sus gobiernos, rechazando cuotas fijas que no tengan en cuenta la capacidad contributiva, alineándose con modelos progresivos de protección social.",
+      "justification_en": "CiU supported social contributions linked to real income, especially in labor and welfare policies during its governments, rejecting flat fees that do not consider contributory capacity, aligning with progressive models of social protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una postura de neutralidad fiscal general, rechazando impuestos punitivos como herramientas de ingeniería social, priorizando la estabilidad económica y la predictibilidad para empresas y ciudadanos, aunque aceptó medidas puntuales de ajuste en contextos de crisis sin convertirlas en norma ideológica.",
+      "justification_en": "CiU maintained a general stance of fiscal neutrality, rejecting punitive taxes as tools of social engineering, prioritizing economic stability and predictability for businesses and citizens, although accepting punctual adjustment measures in crisis contexts without turning them into ideological norms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU rechazó claramente la fiscalidad confiscatoria y voluntaria, defendiendo un sistema tributario obligatorio y progresivo necesario para financiar el Estado de bienestar y las autonomías, considerando esencial la contribución colectiva mediante impuestos justos pero no excesivos, como base del contrato social en Cataluña y España.",
+      "justification_en": "CiU clearly rejected both confiscatory and voluntary taxation, defending an obligatory and progressive tax system necessary to fund the welfare state and autonomy, considering collective contribution through fair but not excessive taxes essential, as the basis of the social contract in Catalonia and Spain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

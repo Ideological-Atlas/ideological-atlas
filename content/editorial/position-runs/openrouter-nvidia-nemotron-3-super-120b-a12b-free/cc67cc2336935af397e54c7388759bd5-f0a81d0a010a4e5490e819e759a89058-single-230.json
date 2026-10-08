@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya medidas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una postura favorable a la regulación social y los derechos individuales, alineándose con una visión que favorece el acceso y la reparabilidad frente al cierre tecnológico. Sin embargo, su defensa de la autonomía institucional y el pacto con el PP en múltiples ayuntamientos muestra una disposición a acuerdos que pueden incluir protecciones de propiedad intelectual cuando sirven a intereses regionales. Esta dualidad sitúa su posición ligeramente a favor del derecho a reparar, pero con reservas pragmáticas.",
+      "justification_en": "The Canarian Coalition supports progressive measures such as the euthanasia law and the 'only yes means yes' law, indicating a favorable stance toward social regulation and individual rights, aligning with a vision that favors accessibility and repairability over technological closure. However, its defense of institutional autonomy and pacts with the PP in multiple municipalities shows a willingness to accept agreements that may include intellectual property protections when they serve regional interests. This duality places its position slightly in favor of the right to repair, but with pragmatic reservations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

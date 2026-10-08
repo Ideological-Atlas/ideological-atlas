@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 60,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en CiU, Convergència Democràtica de Catalunya apoyó políticas de liberalización económica y control presupuestario, como las medidas del gobierno de José María Aznar que facilitaron la adopción del euro, mostrando una tendencia a favor de la disciplina fiscal y la reforma estructural, lo que se aleja de intervenciones estatales en el consumo como subvenciones a la carne. Sin embargo, su carácter transversal y su origen en un pacto democrático amplio impiden ubicarlo en una posición extrema a favor del mercado puro, justificando un valor moderadamente positivo con margen amplio a la izquierda por su historial de negociación con gobiernos socialistas y su base social diversa.",
+      "justification_en": "During its time in CiU, Democratic Convergence of Catalonia supported economic liberalization and budgetary control policies, such as those under José María Aznar’s government that facilitated euro adoption, indicating a preference for fiscal discipline and structural reform rather than state intervention in consumption like meat subsidies. However, its transversal character and origins in a broad democratic pact prevent an extreme free-market stance, justifying a moderately positive value with a wide left margin due to its history of negotiating with socialist governments and its diverse social base.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

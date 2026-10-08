@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b718705fd9d141bba2305147a410e471": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya la aplicación del artículo 155 en Cataluña, lo que indica una postura restrictiva hacia expresiones que considera contrarias al orden constitucional y la unidad de España. Aunque defiende la autonomía canaria, su defensa de medidas coercitivas contra el independentismo catalán revela una preferencia por la protección frente al discurso ofensivo o subversivo frente a una libertad de expresión irrestricta. Esta posición se basa en su defensa de la Constitución y la monarquía, rechazando el derecho a la autodeterminación cuando amenaza la unidad del Estado.",
+      "justification_en": "Canarian Coalition supported the application of Article 155 in Catalonia, indicating a restrictive stance toward expressions deemed contrary to constitutional order and Spanish unity. While defending Canarian autonomy, its backing of coercive measures against Catalan separatism reveals a preference for protection against offensive or subversive speech over unrestricted freedom of expression. This position is grounded in its defense of the Constitution and the monarchy, rejecting self-determination when it threatens state unity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

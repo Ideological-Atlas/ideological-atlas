@@ -54,6 +54,28 @@ class AffinityCalculatorTestCase(unittest.TestCase):
 
         self.assertEqual(result["total"], 51.0)
 
+    def test_strict_comparison_excludes_indifferent_axes(self) -> None:
+        result = AffinityCalculator(
+            {"axis_1": axis_item(50)}, {"axis_1": axis_item(is_indifferent=True)}
+        ).calculate_detailed(strict_comparison=True)
+
+        self.assertIsNone(result["total"])
+
+    def test_strict_comparison_does_not_apply_conditioner_modifiers(self) -> None:
+        data_a = {
+            "axis": axis_item(50),
+            "context": CalculationItem(type="conditioner", value="yes", complexity_uuid=COMPLEXITY),
+        }
+        data_b = {
+            "axis": axis_item(50),
+            "context": CalculationItem(type="conditioner", value="yes", complexity_uuid=COMPLEXITY),
+        }
+
+        result = AffinityCalculator(data_a, data_b).calculate_detailed(strict_comparison=True)
+
+        self.assertEqual(result["total"], 100.0)
+        self.assertEqual(result["complexities"][0]["conditioner_modifier"], 0.0)
+
     def test_gap_logic_min2_greater_max1(self) -> None:
         result = AffinityCalculator(
             {"axis_1": axis_item(10)}, {"axis_1": axis_item(40)}

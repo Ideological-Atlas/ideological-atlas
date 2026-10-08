@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "07be9b5c04ff5133bb46abac26a25e5e",
+  "entity_uuid": "dc4c3c3ee4a75fa8ae9c08109ece7086",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 58,
+      "margin_left": 30,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La reivindicación del uso social de viviendas vacías y la crítica de las dificultades de acceso a la vivienda apuntan a proteger a quienes necesitan apoyo, sin condicionar esa ayuda al empleo. El material no expone una postura específica sobre prestaciones laborales, por lo que la inferencia es amplia.",
+      "justification_en": "The call for social use of empty homes and criticism of barriers to housing access point towards supporting people in need without making assistance conditional on employment. The material states no specific position on work requirements for benefits, so this inference remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 4,
+      "margin_left": 45,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material describe reivindicaciones de vivienda y autogestión, pero no una postura sobre ayudas por nacimiento. La diversidad ideológica atribuida al movimiento no permite deducir una preferencia concreta en esta cuestión, así que la posición queda cerca del centro y con mucha incertidumbre.",
+      "justification_en": "The material describes housing claims and self-management, but gives no position on birth incentives. The movement's stated ideological diversity does not support a specific preference on this question, so the position stays close to the centre with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 1,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes se ocupan de la vivienda, la ocupación y los centros sociales, no de la regla británica para actualizar las pensiones. No hay un rasgo documentado que permita inferir una preferencia concreta sobre esa fórmula, por lo que la posición se mantiene neutral y muy incierta.",
+      "justification_en": "The sources concern housing, squatting and social centres, not the British pension uprating rule. No documented feature supports a specific preference about that formula, so the position remains neutral with high uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Squatting",
+        "https://es.wikipedia.org/wiki/Movimiento_okupa"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -32,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La crítica a la especulación y a las dificultades económicas para acceder a la vivienda encaja con una orientación favorable a sostener el bienestar material, lo que sugiere aumentos de pensiones por encima de los precios antes que una congelación nominal. El material no trata directamente las pensiones.",
+      "justification_en": "Criticism of speculation and of the economic barriers to housing access fits an orientation towards sustaining material welfare, suggesting pension increases above prices rather than a nominal freeze. The material does not directly discuss pensions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -27,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La denuncia de las dificultades económicas y la defensa del uso social de la vivienda son compatibles con confiar en garantías legales para proteger a las personas frente a desequilibrios de poder. No consta una postura específica del movimiento sobre contratos turísticos, así que la inferencia es limitada.",
+      "justification_en": "The movement's criticism of economic hardship and defence of social use of housing are compatible with legal safeguards protecting people from unequal bargaining power. The material states no specific position on tourism contracts, so the inference is limited.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 18,
+      "margin_left": 43,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La descripción presenta un movimiento heterogéneo centrado en vivienda, protesta y autogestión; no aborda la violencia de pareja ni sus respuestas jurídicas. No se puede atribuirle una preferencia declarada sobre protección específica para las mujeres, por lo que la inclinación es débil y tentativa.",
+      "justification_en": "The description presents a diverse movement focused on housing, protest and self-management; it does not address intimate partner violence or legal responses to it. No declared preference for specific protection for women can be attributed, so this slight inclination is tentative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 62,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La ocupación se defiende como acción política y respuesta a la falta de vivienda, mientras que el material describe presión de las autoridades y precariedad. Ese contexto favorece inferir garantías procesales antes del desalojo, aunque no documenta una propuesta concreta sobre el procedimiento.",
+      "justification_en": "Squatting is described as political action and a response to housing need, while the material notes pressure from authorities and precarious conditions. This context supports an inference in favour of procedural safeguards before eviction, though no specific procedure is proposed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 64,
+      "margin_left": 22,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "El material vincula la okupación con protesta política y social, y menciona enfrentamientos con la policía en las experiencias que influyeron en el movimiento. Esa tradición de acción directa permite inferir rechazo a medios policiales de dispersión lesivos, sin que conste una declaración específica sobre ellos.",
+      "justification_en": "The material links squatting to political and social protest and mentions clashes with police in experiences that influenced the movement. This tradition of direct action supports an inference against harmful crowd-control weapons, though no specific statement on them is provided.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 52,
+      "margin_left": 29,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La crítica del poder de las autoridades y la práctica de acción directa son compatibles con exigir responsabilidad por actuaciones ilícitas de agentes públicos. El material no establece una posición sobre demandas civiles individuales, por lo que la ubicación se infiere de esa tradición de oposición y tiene margen apreciable.",
+      "justification_en": "Criticism of authorities and the practice of direct action are compatible with holding public officers accountable for unlawful conduct. The material gives no position on individual civil claims, so this placement is inferred from that oppositional tradition and retains a sizeable margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 38,
+      "margin_left": 35,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "La autogestión de centros sociales y la organización colectiva sugieren preferencia por formas de decisión participativas y con mandato de las personas afectadas. Sin embargo, el material no especifica cómo debería seleccionarse el poder ejecutivo, y la diversidad de corrientes impide una inferencia más firme.",
+      "justification_en": "Self-managed social centres and collective organisation suggest a preference for participatory decision-making with a mandate from those affected. However, the material does not specify how the executive should be selected, and the movement's diversity prevents a firmer inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 24,
+      "margin_left": 39,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La organización colectiva y la crítica política del movimiento son compatibles con ampliar la participación cívica, lo que inclina débilmente hacia reducir la edad mínima para votar. Las fuentes no mencionan el sufragio juvenil ni una propuesta sobre la edad electoral, así que la incertidumbre es amplia.",
+      "justification_en": "The movement's collective organisation and political criticism are compatible with broader civic participation, giving a slight inclination towards lowering the voting age. The sources do not mention youth suffrage or a proposal on electoral age, so uncertainty is substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 56,
+      "margin_left": 27,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La defensa de centros sociales, actividades culturales y soluciones colectivas a la falta de vivienda encaja con un papel público activo para responder a necesidades sociales, lo que sugiere expansión del gasto ante una recesión. No consta una postura presupuestaria explícita del movimiento.",
+      "justification_en": "The defence of social centres, cultural activities and collective responses to housing need fits an active public role in meeting social needs, suggesting fiscal expansion during a recession. The material provides no explicit budgetary position for the movement.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 49,
+      "margin_left": 31,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La denuncia de la especulación inmobiliaria y la defensa del uso social de inmuebles vacíos sugieren una orientación favorable a gravar más los ingresos derivados del alquiler. No se propone una política tributaria concreta y las corrientes del movimiento son diversas, por lo que la inferencia conserva incertidumbre.",
+      "justification_en": "Criticism of property speculation and support for social use of empty buildings suggest an inclination towards higher taxation of rental income. No specific tax policy is proposed, and the movement includes diverse currents, so the inference remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 42,
+      "margin_left": 35,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "La crítica del orden económico y de la especulación, junto con la presencia de corrientes anarquistas, autonomistas o socialistas, hace más plausible apoyar una tributación empresarial que una exención. Las fuentes no declaran una política sobre beneficios empresariales, de modo que esta posición es solo inferida.",
+      "justification_en": "Criticism of the economic order and speculation, alongside anarchist, autonomist or socialist currents, makes support for corporate taxation more plausible than exemption. The sources state no policy on business profits, so this position is inferred rather than declared.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Squatting",
+        "https://es.wikipedia.org/wiki/Movimiento_okupa"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material trata de vivienda, ocupación y organización social, sin referencias al Sáhara Occidental ni a su estatus político. La orientación diversa del movimiento tampoco permite derivar una preferencia sobre soberanía o referéndum, por lo que la posición queda neutral y muy incierta.",
+      "justification_en": "The material concerns housing, squatting and social organisation, with no reference to Western Sahara or its political status. The movement's diverse orientation also gives no basis for inferring a preference on sovereignty or a referendum, so the position is neutral and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Squatting",
+        "https://es.wikipedia.org/wiki/Movimiento_okupa"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -43,
+      "margin_left": 32,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La creación de centros sociales y culturales autogestionados muestra una defensa de espacios de uso colectivo y actividades accesibles, compatible con financiación pública amplia para el deporte. Las fuentes no mencionan financiación deportiva y el movimiento no tiene una postura única sobre este ámbito.",
+      "justification_en": "The creation of self-managed social and cultural centres shows support for collectively used spaces and accessible activities, compatible with broad public funding for sport. The sources do not mention sports funding, and the movement has no single stated position on this area.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen reivindicaciones de vivienda y prácticas de ocupación en varios países, pero no una posición sobre nacionalidad por nacimiento o ascendencia. No hay una base documentada para inferir una preferencia del movimiento en política de ciudadanía, así que la respuesta permanece neutral.",
+      "justification_en": "The sources describe housing claims and squatting practices across several countries, but no position on citizenship by birth or ancestry. There is no documented basis for inferring a movement preference on citizenship policy, so the answer remains neutral.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Squatting",
+        "https://es.wikipedia.org/wiki/Movimiento_okupa"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La descripción sitúa prácticas del movimiento en distintos contextos y menciona lenguas ibéricas para el término, pero no una política educativa o lingüística. Esos datos no bastan para inferir si priorizaría la lengua regional o la estatal, de modo que la posición es neutral.",
+      "justification_en": "The description places the movement in different contexts and mentions Iberian languages for the term, but says nothing about education or language policy. Those facts do not establish whether it would prioritise a regional or state language, so the position is neutral.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -57,
+      "margin_left": 25,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "La vivienda se presenta como una necesidad y el movimiento critica las dificultades económicas para acceder a ella. Esa orientación de bienestar hace más plausible defender atención sanitaria sin copago directo que trasladar ampliamente el coste al paciente, aunque la sanidad no aparece en las fuentes.",
+      "justification_en": "Housing is presented as a need, and the movement criticises economic barriers to accessing it. This welfare orientation makes support for healthcare without direct co-payments more plausible than broadly shifting costs to patients, although healthcare is not discussed in the sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -62,
+      "margin_left": 23,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La acción colectiva y la defensa del derecho a la vivienda frente a la exclusión económica apuntan a una orientación inclusiva, más próxima a garantizar igualdad jurídica que a restringir derechos por pertenencia a una minoría. Las fuentes no desarrollan una política general de igualdad, por lo que queda margen de duda.",
+      "justification_en": "Collective action and the defence of housing rights against economic exclusion point towards an inclusive orientation, closer to guaranteeing legal equality than restricting rights based on minority membership. The sources do not set out a general equality policy, so some uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -29,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La autogestión y la crítica de la autoridad institucional son compatibles con dar peso a la autonomía personal en decisiones civiles, lo que sugiere una preferencia débil por la declaración sin diagnóstico. El material no aborda el reconocimiento de género, así que la posición no es declarada.",
+      "justification_en": "Self-management and criticism of institutional authority are compatible with giving weight to personal autonomy in civil decisions, suggesting a slight preference for self-declaration without diagnosis. The material does not address gender recognition, so this is not a declared position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 53,
+      "margin_left": 28,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La defensa del uso social de espacios y de centros abiertos para actividades políticas y culturales es compatible con exigir trato no discriminatorio en servicios abiertos al público. Las fuentes no expresan una posición específica sobre proveedores ni detallan una política antidiscriminatoria general, por lo que la inferencia mantiene incertidumbre.",
+      "justification_en": "The defence of socially used spaces and centres open to political and cultural activities is compatible with requiring non-discriminatory treatment in public services. The sources state no specific position on providers or general anti-discrimination policy, so the inference retains uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_okupa",
+        "https://en.wikipedia.org/wiki/Squatting"
+      ]
+    }
+  }
+}

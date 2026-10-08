@@ -1,0 +1,43 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": -62,
+      "margin_left": 20,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Podemos ha defendido el derecho a la autodeterminación de los pueblos y ha mostrado apoyo explícito a un referéndum de independencia en Cataluña, lo que se alinea con una postura favorable a que el Sáhara Occidental decida su futuro mediante referéndum, incluyendo la opción independentista.",
+      "justification_en": "Podemos has defended the right to self-determination of peoples and has explicitly supported an independence referendum in Catalonia, aligning with a stance favoring a Western Sahara referendum that includes independence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Podemos se opone a la OTAN y a las intervenciones militares, como se refleja en sus declaraciones contra la agresión imperialista de EE.UU. contra Venezuela e Irán, mostrando una clara preferencia por el aislacionismo o no intervencionismo, aunque no llega a un aislacionismo estricto.",
+      "justification_en": "Podemos opposes NATO and military interventions, as reflected in its statements against US imperialist aggression on Venezuela and Iran, showing a clear preference for isolationism or non-interventionism, though not strict isolationism.",
+      "sources": [
+        "https://podemos.info/",
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 33,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Podemos no ha propuesto una salida inmediata de la UE, sino que ha criticado las políticas de austeridad europeas y ha defendido una transformación democrática de la UE, lo que se acerca a una salida blanda o a una reforma negociada, aunque no se ha posicionado explícitamente por una salida.",
+      "justification_en": "Podemos has not proposed an immediate EU exit, but has criticized European austerity policies and defended a democratic transformation of the EU, approaching a soft exit or negotiated reform, though not explicitly opting for exit.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    }
+  }
+}

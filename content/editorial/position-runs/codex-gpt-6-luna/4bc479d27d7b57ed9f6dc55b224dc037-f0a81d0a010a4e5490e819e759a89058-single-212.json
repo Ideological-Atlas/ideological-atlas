@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a Democracia Nacional como un partido de extrema derecha y nacionalista, pero no documenta ninguna postura sobre el sistema de medidas. Ese perfil político no permite inferir una preferencia concreta entre la imposición del sistema imperial y el uso exclusivo del métrico; por ello, la posición queda indeterminada y el margen es amplio en ambas direcciones.",
+      "justification_en": "The available information describes National Democracy as a far-right, nationalist party but documents no position on measurement systems. That political profile does not support a concrete inference between requiring the Imperial system and using only the metric system, so the position remains undetermined and the uncertainty is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

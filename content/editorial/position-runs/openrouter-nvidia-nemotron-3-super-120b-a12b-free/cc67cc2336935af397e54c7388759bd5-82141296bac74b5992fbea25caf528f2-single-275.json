@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria accedió al gobierno autonómico en 1993 mediante una moción de censura y ha mantenido la presidencia de Canarias mediante elecciones democráticas y pactos parlamentarios, lo que refleja una selección basada en el mandato electoral más que en la designación técnica. Su permanencia en el poder se debe a la legitimidad obtenida en las urnas y a acuerdos políticos tras las elecciones, no a la imposición de perfiles técnicos. La evidencia muestra que sus líderes, como Manuel Hermoso, Paulino Rivero y Fernando Clavijo Batlle, fueron elegidos mediante procesos electorales y ratificados por el Parlamento de Canarias tras ganar escaños o negociar apoyos.",
+      "justification_en": "The Canarian Coalition came to power in 1993 via a motion of no confidence and has maintained control through democratic elections and parliamentary pacts, indicating a reliance on electoral mandate over technical appointment. Its longevity stems from electoral legitimacy and post-election agreements, not technical imposition. Leaders such as Manuel Hermoso, Paulino Rivero, and Fernando Clavijo Batlle attained office through electoral processes and were confirmed by the Parliament of the Canary Islands after winning seats or negotiating support.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

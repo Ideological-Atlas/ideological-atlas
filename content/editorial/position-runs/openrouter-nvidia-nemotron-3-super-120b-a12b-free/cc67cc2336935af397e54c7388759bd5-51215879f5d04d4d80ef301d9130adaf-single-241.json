@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba8a3d16021d41418022873bfd4af197": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la libre circulación de personas dentro de la Unión Europea y ha promovido acuerdos que facilitan el movimiento de ciudadanos europeos hacia Canarias, especialmente en el contexto del turismo y la residencia. Su alineación con el Partido Demócrata Europeo y su apoyo a la integración europea indican una postura favorable a la libre circulación, aunque reconoce la necesidad de ciertos controles por razones de seguridad y gestión de recursos, lo que impide una posición absoluta.",
+      "justification_en": "The Canarian Coalition supports free movement of people within the European Union and has promoted agreements facilitating the movement of European citizens to the Canary Islands, particularly in the context of tourism and residence. Its alignment with the European Democratic Party and support for European integration indicate a favorable stance toward free movement, although it acknowledges the need for certain controls for security and resource management reasons, preventing an absolute position.",
+      "sources": [
+        "http://www.coalicioncanaria.org",
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

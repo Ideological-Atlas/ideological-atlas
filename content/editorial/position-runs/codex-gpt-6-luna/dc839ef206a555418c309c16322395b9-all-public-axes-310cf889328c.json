@@ -1,0 +1,276 @@
+{
+  "profile_uuid": "29ee868f5e8c544bbafc0b5b30fe3f99",
+  "entity_uuid": "dc839ef206a555418c309c16322395b9",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH documenta su defensa del derecho a la vivienda y su organización apartidista, pero el material no aborda la lengua de enseñanza. Esos rasgos no permiten inferir una preferencia lingüística concreta, por lo que la incertidumbre es amplia en ambas direcciones.",
+      "justification_en": "The PAH documents its defence of the right to housing and its non-partisan organisation, but the material does not address the language of instruction. Those traits do not establish a concrete language preference, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 0,
+      "margin_left": 77,
+      "margin_right": 79,
+      "provenance": "family",
+      "justification_es": "La PAH reclama apoyo para personas con dificultades de vivienda y pide medidas públicas sobre ese problema, pero no trata las subvenciones médicas. Su labor solidaria no permite determinar una postura sanitaria concreta; la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The PAH calls for support for people facing housing difficulties and public measures on that issue, but it does not discuss medical subsidies. Its mutual aid work does not establish a specific healthcare position, leaving broad uncertainty on both sides.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 79,
+      "margin_right": 79,
+      "provenance": "family",
+      "justification_es": "El material describe campañas de vivienda y métodos de resistencia no violenta, sin referencias a vacunación ni a decisiones médicas. La orientación solidaria de la organización no basta para inferir una postura concreta sobre este asunto; el margen es amplio en ambas direcciones.",
+      "justification_en": "The material describes housing campaigns and non-violent resistance, with no reference to vaccination or medical decisions. The organisation’s mutual aid orientation is not enough to infer a concrete position on this issue, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -19,
+      "margin_left": 62,
+      "margin_right": 74,
+      "provenance": "family",
+      "justification_es": "La PAH organiza apoyo mutuo y reclama protección para quienes afrontan dificultades de vivienda, lo que sugiere cierta afinidad con servicios accesibles para todos. No hay una posición sobre aseguramiento sanitario, así que la inferencia es débil y el margen amplio.",
+      "justification_en": "The PAH organises mutual aid and calls for protection for people facing housing difficulties, suggesting some affinity with services accessible to everyone. It states no position on health insurance, so this inference is weak and the uncertainty remains broad.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 76,
+      "margin_right": 80,
+      "provenance": "family",
+      "justification_es": "La organización ofrece asesoramiento y apoyo mutuo sobre vivienda, pero el material no menciona copagos ni financiación de la atención sanitaria. Su labor de ayuda no permite fijar una preferencia sobre pagos médicos, por lo que la incertidumbre es amplia.",
+      "justification_en": "The organisation provides housing advice and mutual support, but the material does not mention co-payments or healthcare funding. Its support work does not establish a preference on medical charges, so uncertainty remains broad.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -24,
+      "margin_left": 58,
+      "margin_right": 70,
+      "provenance": "family",
+      "justification_es": "La PAH reclama acción de las administraciones para garantizar la vivienda y plantea medidas de apoyo social. Eso puede sugerir apertura a la provisión pública, pero sus campañas no tratan la gestión sanitaria; la inferencia es débil y admite alternativas amplias.",
+      "justification_en": "The PAH calls for public authorities to act to guarantee housing and proposes social support measures. This may suggest openness to public provision, but its campaigns do not address healthcare management, so the inference is weak and alternatives remain plausible.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH se define como horizontal y asamblearia, pero esos principios describen su organización interna, no la distribución territorial de competencias sanitarias. El material no permite inferir una preferencia sobre centralización, por lo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The PAH describes itself as horizontal and assembly-based, but those principles concern its internal organisation, not the territorial distribution of healthcare powers. The material does not establish a preference on centralisation, leaving broad uncertainty on both sides.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH pide medidas públicas para abordar los desahucios, pero no propone un modelo de financiación sanitaria ni se pronuncia sobre impuestos o seguros sociales. Sus objetivos de vivienda no resuelven esta cuestión, así que la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The PAH calls for public measures to address evictions, but proposes no healthcare funding model and takes no position on taxes or social insurance. Its housing goals do not settle this question, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 79,
+      "margin_right": 79,
+      "provenance": "family",
+      "justification_es": "El material trata el derecho a la vivienda, el apoyo mutuo y la resistencia a los desahucios, sin mencionar terapias alternativas ni criterios de evidencia médica. No hay base para atribuir una preferencia concreta, por lo que el margen es amplio en ambas direcciones.",
+      "justification_en": "The material concerns housing rights, mutual aid and resistance to evictions, without mentioning alternative therapies or standards of medical evidence. There is no basis for assigning a concrete preference, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH cuestiona prácticas bancarias y reclama cambios en las reglas hipotecarias, pero no aborda patentes ni propiedad intelectual médica. Su crítica a los acreedores no permite trasladar una postura a este ámbito, de modo que la incertidumbre sigue siendo amplia.",
+      "justification_en": "The PAH criticises banking practices and calls for changes to mortgage rules, but does not address patents or medical intellectual property. Its criticism of creditors cannot establish a position in this field, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -26,
+      "margin_left": 57,
+      "margin_right": 69,
+      "provenance": "family",
+      "justification_es": "La PAH reclama intervención pública para garantizar el derecho a la vivienda y apoyo a familias afectadas. Ese enfoque sugiere cierta preferencia por la responsabilidad pública, pero no define quién debe gestionar la sanidad; la inferencia es limitada y el margen amplio.",
+      "justification_en": "The PAH calls for public action to guarantee housing rights and support affected families. This approach suggests some preference for public responsibility, but does not define who should manage healthcare; the inference is limited and uncertainty broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "La PAH promueve cambios legales y se declara apartidista, pero el material no trata jurisdicción religiosa ni la relación entre religión y ley civil. No se puede deducir una posición concreta de sus campañas de vivienda, por lo que la incertidumbre es amplia.",
+      "justification_en": "The PAH promotes legal changes and describes itself as non-partisan, but the material does not address religious jurisdiction or the relationship between religion and civil law. Its housing campaigns do not establish a concrete position, leaving broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": 0,
+      "margin_left": 77,
+      "margin_right": 77,
+      "provenance": "family",
+      "justification_es": "La PAH reclama cambios en el marco legal hipotecario, pero no aborda la primacía del derecho internacional o nacional. Su defensa de derechos sociales no identifica qué nivel jurídico debería prevalecer, así que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The PAH calls for changes to the mortgage legal framework, but does not address the primacy of international or national law. Its defence of social rights does not identify which legal level should prevail, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 0,
+      "margin_left": 79,
+      "margin_right": 79,
+      "provenance": "family",
+      "justification_es": "La información describe la acción de la PAH en materia de vivienda, sin referencias a la pena capital ni a la política penal. Su carácter no violento informa sobre sus métodos de protesta, pero no permite inferir una postura sobre las penas; el margen es amplio.",
+      "justification_en": "The information describes the PAH’s housing work, with no reference to capital punishment or criminal policy. Its non-violent character describes its protest methods but does not establish a position on sentencing, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH actúa en España y busca modificar normas hipotecarias, pero no se pronuncia sobre persecución judicial global ni soberanía estatal. La defensa de derechos sociales no basta para determinar esta postura, de modo que la incertidumbre es amplia.",
+      "justification_en": "The PAH operates in Spain and seeks changes to mortgage rules, but takes no position on global judicial prosecution or state sovereignty. Its defence of social rights is not enough to determine this stance, leaving broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 79,
+      "margin_right": 79,
+      "provenance": "family",
+      "justification_es": "El material recoge reivindicaciones sobre vivienda y modificaciones legales, pero no especifica preferencias sobre jurados o jueces profesionales. La participación asamblearia de la PAH describe su propia toma de decisiones, no el diseño de los tribunales; el margen es amplio.",
+      "justification_en": "The material records housing demands and proposed legal changes, but gives no preference on juries or professional judges. The PAH’s assembly-based participation describes its own decision-making, not court design, so uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH reclama modificar normas hipotecarias, sin indicar cómo deberían relacionarse los precedentes del tribunal superior y la libertad interpretativa judicial. Sus reivindicaciones no permiten decidir este asunto institucional, por lo que la incertidumbre es amplia.",
+      "justification_en": "The PAH calls for mortgage rules to be changed, without stating how higher court precedent should relate to judicial interpretive freedom. Its demands do not resolve this institutional question, so uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La organización actúa ante procedimientos de ejecución hipotecaria y pide cambios legales, pero no propone arbitraje privado ni una estructura judicial concreta. Sus campañas no determinan quién debe resolver disputas, por lo que la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The organisation responds to foreclosure proceedings and calls for legal changes, but proposes neither private arbitration nor a specific judicial structure. Its campaigns do not determine who should resolve disputes, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 0,
+      "margin_left": 77,
+      "margin_right": 77,
+      "provenance": "family",
+      "justification_es": "La PAH propone cambios en la legislación hipotecaria española, pero no compara la codificación legislativa con el derecho consuetudinario. El hecho de reclamar reformas no revela una preferencia general por uno de esos sistemas, así que el margen es amplio.",
+      "justification_en": "The PAH proposes changes to Spanish mortgage law, but does not compare legislative codification with customary law. Calling for reforms does not reveal a general preference between these systems, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 0,
+      "margin_left": 79,
+      "margin_right": 79,
+      "provenance": "family",
+      "justification_es": "El material no aborda prisión, duración de las penas ni reinserción. La defensa de la vivienda y la resistencia no violenta son rasgos documentados de la PAH, pero no permiten deducir una postura penal concreta; la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The material does not address prison, sentence length or reintegration. Housing advocacy and non-violent resistance are documented traits of the PAH, but do not establish a criminal justice position, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH organiza movilizaciones y acciones colectivas sobre vivienda, pero el material no trata quién debe tener legitimación para iniciar procesos penales. Su práctica de participación ciudadana no basta para inferir esta postura procesal; el margen es amplio.",
+      "justification_en": "The PAH organises housing demonstrations and collective action, but the material does not address who should have standing to initiate criminal proceedings. Its civic participation does not establish this procedural position, so uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -76,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La PAH convoca movilizaciones y organiza resistencia civil no violenta para frenar desahucios; también defiende la protesta pública como vía de presión. Esto respalda claramente la protección de manifestaciones, aunque no acredita una posición absoluta sobre cualquier restricción legal.",
+      "justification_en": "The PAH organises demonstrations and non-violent civil resistance to stop evictions, and uses public protest to apply pressure. This clearly supports protecting demonstrations, though it does not establish an absolute position on every possible legal restriction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH es horizontal y asamblearia en su propia organización, pero no expresa una postura sobre el gobierno de los jueces ni sobre la composición de su órgano de gobierno. No cabe trasladar directamente su estructura interna a esa cuestión; el margen es amplio.",
+      "justification_en": "The PAH is horizontal and assembly-based in its own organisation, but expresses no position on judicial governance or the composition of its governing body. Its internal structure cannot be directly transferred to that question, so uncertainty is broad.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 0,
+      "margin_left": 78,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La PAH usa asambleas para decidir y coordinar su actividad, pero no aborda la selección de jueces ni propone su elección popular o designación parlamentaria. La participación interna no permite inferir una postura judicial concreta; la incertidumbre es amplia.",
+      "justification_en": "The PAH uses assemblies to decide and coordinate its work, but does not address judicial selection or advocate popular election or parliamentary appointment. Internal participation does not establish a concrete judicial position, so uncertainty is broad.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    }
+  }
+}

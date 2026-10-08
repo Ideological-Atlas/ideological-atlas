@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y apoya políticas de bienestar y cohesión social, lo que indica una inclinación hacia mecanismos de redistribución como la renta universal, aunque sin pronunciamientos explícitos a favor de su implementación total. Su participación en gobiernos de coalición con partidos progresistas y su defensa de derechos sociales respaldan una posición moderadamente favorable a intervenciones estatales en materia de ingresos.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and supports welfare and social cohesion policies, indicating an inclination toward redistribution mechanisms like universal basic income, though without explicit endorsements of full implementation. Its participation in coalition governments with progressive parties and its defense of social rights support a moderately favorable stance toward state intervention in income matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": -10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido socialdemócrata, Eusko Alkartasuna acepta la propiedad privada pero defiende su regulación en interés del bien común y la cohesión social, rechazando tanto la absoluta libertad de propiedad como su abolición. Su ideología busca un equilibrio entre iniciativa privada y responsabilidad social, lo que lo sitúa cerca del centro pero con una ligera inclinación hacia límites a la propiedad privada absoluta.",
+      "justification_en": "As a social-democratic party, Eusko Alkartasuna accepts private property but advocates its regulation in the interest of the common good and social cohesion, rejecting both absolute property rights and abolition. Its ideology seeks a balance between private initiative and social responsibility, placing it near the center with a slight inclination toward limits on absolute private property.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la intervención estatal en el mercado laboral para garantizar derechos trabajadores, salarios justos y condiciones dignas, especialmente mediante la negociación colectiva y políticas activas de empleo. Esto refleja una preferencia por salarios estipulados o acordados sobre un mercado totalmente libre, sin llegar a apoyar un control absoluto de los salarios por parte del Estado.",
+      "justification_en": "Eusko Alkartasuna supports state intervention in the labor market to guarantee workers' rights, fair wages, and decent conditions, especially through collective bargaining and active employment policies. This reflects a preference for stipulated or agreed wages over a completely free labor market, without advocating absolute state control of wages.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende la libertad sindical y el derecho a la organización, pero no apoya la sindicación obligada. Su historial muestra apoyo a los sindicatos como actores legítimos en el diálogo social, dentro de un marco democrático y voluntario. Por tanto, rechaza tanto la imposición sindical como su abolición, situándose en favor de la libertad sindical con un leve sesgo contrario a la obligatoriedad.",
+      "justification_en": "Eusko Alkartasuna defends trade union freedom and the right to organize, but does not support forced unionization. Its record shows support for unions as legitimate actors in social dialogue, within a democratic and voluntary framework. Therefore, it rejects both imposed unionism and abolition, favoring union freedom with a slight bias against compulsion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Aunque Eusko Alkartasuna apoya políticas sociales y servicios públicos fuertes, no defiende la subsidiarización total de todos los bienes y servicios. Su enfoque es selectivo, priorizando áreas como educación, sanidad y vivienda, dentro de un modelo de estado de bienestar sostenible. Por eso, rechaza tanto el extremo de 'todo subsidiado' como el de 'nada subsidiado', posicionándose moderadamente cerca del centro pero con una tendencia a apoyar subsidios estratégicos.",
+      "justification_en": "Although Eusko Alkartasuna supports strong social policies and public services, it does not advocate total subsidization of all goods and services. Its approach is selective, prioritizing areas such as education, health, and housing within a sustainable welfare state model. Thus, it rejects both extremes, positioning itself moderately near the center but with a tendency to support strategic subsidies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya un papel activo del Estado en la política económica y monetaria, incluyendo la regulación financiera y la coordinación dentro de marcos como la Unión Europea, para asegurar estabilidad, equidad y alineación con objetivos sociales. Aunque no defiende la eliminación del mercado financiero, sí respalda un cierto grado de control público sobre el sistema monetario, rechazando posturas de banca totalmente libre o desregulada.",
+      "justification_en": "Eusko Alkartasuna supports an active role for the State in economic and monetary policy, including financial regulation and coordination within frameworks like the European Union, to ensure stability, equity, and alignment with social objectives. While it does not advocate eliminating financial markets, it supports a degree of public control over the monetary system, rejecting positions of entirely free or deregulated banking.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna critica el laissez-faire y defiende una economía con fuerte intervención pública para corregir desigualdades, garantizar bienestar social y dirigir el desarrollo hacia objetivos nacionales y ecológicos. Su participación en gobiernos de coalición y su programa destacan la planificación estratégica, la inversión pública y la regulación sectorial, situándolo claramente del lado de una economía dirigida, aunque sin abolir el mercado.",
+      "justification_en": "Eusko Alkartasuna criticizes laissez-faire and advocates for an economy with strong public intervention to correct inequalities, ensure social welfare, and steer development toward national and ecological goals. Its participation in coalition governments and its platform emphasize strategic planning, public investment, and sectoral regulation, placing it clearly on the side of a planned economy, without abolishing the market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende un sistema progresivo de impuestos para financiar el estado de bienestar y políticas de igualdad, rechazando la abolición tributaria. Sin embargo, no apoya una redistribución total, sino una equilibrada que preserve incentivos económicos y justicia fiscal. Su posición refleja un compromiso con la justicia redistributiva dentro de un marco democrático y sostenible, alejado tanto del extremismo fiscal como de la eliminación de impuestos.",
+      "justification_en": "Eusko Alkartasuna defends a progressive tax system to fund the welfare state and equality policies, rejecting tax abolition. However, it does not support total redistribution, but rather a balanced approach that preserves economic incentives and fiscal justice. Its stance reflects a commitment to redistributive justice within a democratic and sustainable framework, distant from both fiscal extremism and tax elimination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

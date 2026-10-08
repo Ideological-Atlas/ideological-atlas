@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria recibe financiación pública como partido político representado en instituciones autonómicas y estatales, tal como establece la ley española de financiación de partidos. No hay evidencia de que dependa exclusivamente de financiación privada ni de que rechace los fondos públicos. Su estructura como federación con representación institucional implica acceso a subvenciones públicas, lo que la posiciona claramente hacia el polo de financiación exclusivamente pública, aunque no se puede afirmar que la excluya totalmente por posibles aportaciones privadas no documentadas en las fuentes.",
+      "justification_en": "The Canarian Coalition receives public funding as a political party represented in regional and national institutions, as established by Spanish party financing law. There is no evidence that it relies exclusively on private financing or rejects public funds. Its structure as a federation with institutional representation implies access to public subsidies, positioning it clearly toward the pole of exclusively public funding, although it cannot be affirmed that it totally excludes private contributions due to lack of documentation on such possible inputs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

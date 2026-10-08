@@ -50,6 +50,18 @@ ignore = ["RUF012", "B008"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["N802", "N803"]
+# Editorial scripts include bilingual prose and SVG data with typographic punctuation.
+"scripts/*" = ["E501", "RUF001"]
+"tests/test_position_justification_chunks.py" = ["E501"]
+# Curated catalogue text is prose data: the long Spanish/English strings are the content.
+"scripts/curated/*" = ["E501"]
+# Position justifications are prose data with typographic dashes and quotes.
+"scripts/rewrite_position_justifications.py" = ["E501", "RUF001"]
+"scripts/generate_position_justifications.py" = ["E501", "RUF001"]
+"scripts/generate_context_assessments.py" = ["E501"]
+"scripts/repair_position_justifications.py" = ["E501"]
+# Perspective prose is intentionally kept inline with the generated catalogue text.
+"scripts/complete_entity_perspectives.py" = ["E501"]
 
 [tool.mypy]
 python_version = "3.14"

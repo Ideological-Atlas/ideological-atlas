@@ -1,3 +1,6 @@
+import logging
+import threading
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
@@ -7,6 +10,7 @@ from app.api.routers import (
     admin,
     answers,
     auth,
+    connected,
     geography,
     ideologies,
     performance,
@@ -15,6 +19,28 @@ from app.api.routers import (
 )
 from app.core.config import settings
 from app.core.errors import register_exception_handlers
+from app.services.content_cache import ensure_profiles, get_content
+
+logger = logging.getLogger(__name__)
+
+
+def warm_content_cache() -> None:
+    """Load the catalogue and the heavy profile partition in the background.
+
+    The profile partition holds every documented axis, so its first read is
+    slow. Warming it at boot keeps the first comparison or entity detail from
+    paying that cost while the encyclopedia list, which only needs entities,
+    stays instant either way.
+    """
+    try:
+        ensure_profiles(get_content())
+        logger.info("Content cache warmed")
+    except Exception:  # pragma: no cover - never break startup on a warm-up
+        logger.warning("Content cache warm-up failed", exc_info=True)
+
+
+if settings.environment == "local":
+    threading.Thread(target=warm_content_cache, name="content-warmup", daemon=True).start()
 
 app = FastAPI(
     title=f"{settings.project_name} API",
@@ -41,7 +67,17 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-for module in (performance, auth, users, geography, structure, ideologies, answers, admin):
+for module in (
+    connected,
+    performance,
+    auth,
+    users,
+    geography,
+    structure,
+    ideologies,
+    answers,
+    admin,
+):
     app.include_router(module.router)
 
 

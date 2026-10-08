@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1acb371bc65643bca00336183130df8c": {
+      "value": 10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo analizado, Convergència i Unió mantuvo una posición moderada en materia sanitaria, favoreciendo un modelo mixto con fuerte componente público pero sin llegar a defender una sanidad 100% pública. Su gestión en la Generalitat de Cataluña priorizó la universalidad y el acceso equitativo, sin eliminar totalmente la participación privada, lo que sitúa su postura ligeramente a favor de lo público pero con apertura a lo mixto.",
+      "justification_en": "Throughout the period, Convergència i Unió maintained a moderate position on healthcare, favouring a mixed model with a strong public component but without advocating for 100% public healthcare. Its governance in Catalonia prioritised universality and equitable access without fully eliminating private participation, placing its stance slightly in favour of public healthcare but open to mixed models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mostró una sensibilidad medioambiental moderada, impulsando políticas de protección del territorio y sostenibilidad urbana sin llegar al ecologismo radical. Su enfoque buscaba equilibrar desarrollo económico y conservación, especialmente en áreas como la gestión de parques naturales y la planificación territorial, rechazando tanto el productivismo ilimitado como las posturas más radicales en defensa del medio ambiente.",
+      "justification_en": "Convergència i Unió showed moderate environmental sensitivity, promoting territorial protection and urban sustainability policies without reaching radical environmentalism. Its approach sought to balance economic development and conservation, particularly in natural park management and territorial planning, rejecting both unlimited productivism and the most radical environmentalist positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La formación defendió claramente la igualdad jurídica de las minorías, especialmente en lo concerniente a los derechos lingüísticos y culturales de los catalanes dentro del Estado español. Su lucha por el reconocimiento nacional y lingüístico de Cataluña refleja un compromiso con la no discriminación por identidad, aunque su foco principal fue la colectividad catalana más que otras minorías, lo que explica que no alcance el extremo máximo.",
+      "justification_en": "The formation clearly defended the legal equality of minorities, especially regarding linguistic and cultural rights of Catalans within the Spanish State. Its struggle for national and linguistic recognition of Catalonia reflects a commitment to non-discrimination based on identity, although its primary focus was the Catalan community rather than other minorities, which explains why it does not reach the extreme maximum.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mantuvo una posición conservadora en materia de aborto, favoreciendo restricciones legales pero sin apoyar una prohibición total. Durante los gobiernos de Pujol y Mas, no se promovieron reformas para liberalizar el aborto, y el partido se alineó con posturas que permitían la interrupción del embarazo solo en casos específicos, lo que sitúa su valor en el lado restrictivo pero no absoluto.",
+      "justification_en": "Convergència i Unió maintained a conservative position on abortion, favouring legal restrictions but not supporting a total ban. During the governments of Pujol and Mas, no reforms were promoted to liberalise abortion, and the party aligned with positions allowing pregnancy termination only in specific cases, placing its value on the restrictive side but not absolute.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido fue un firme defensor de la protección lingüística activa del catalán, impulsando su uso en educación, administración y medios públicos. Su objetivo fue normalizar y fortalecer la lengua frente al castellano, rechazando cualquier imposición de un idioma único obligatorio. Esta defensa del catalán como lengua propia y cooficial fue central en su identidad nacionalista, aunque sin llegar a posturas de exclusión absoluta del castellano.",
+      "justification_en": "The party was a strong defender of active linguistic protection for Catalan, promoting its use in education, administration and public media. Its goal was to normalise and strengthen the language vis-à-vis Spanish, rejecting any imposition of a mandatory single language. This defence of Catalan as a native and co-official language was central to its nationalist identity, although without reaching absolute exclusion of Spanish.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendió claramente la libertad de culto, opuesto a cualquier imposición de un culto concreto obligatorio. Su ideología, influenciada por corrientes liberales y democristianas, respetaba la pluralidad religiosa y la separación institucional entre Iglesia y Estado. Esta postura fue coherente con su modelo de autonomía basado en derechos civiles y libertades individuales, incluyendo la religiosa.",
+      "justification_en": "Convergència i Unió clearly defended freedom of worship, opposed to any imposition of a mandatory specific worship. Its ideology, influenced by liberal and Christian democratic currents, respected religious plurality and the institutional separation between Church and State. This stance was consistent with its autonomy model based on civil rights and individual freedoms, including religious freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La formación apoyó un sistema de pensiones públicas garantizado, pero con énfasis en la sostenibilidad económica y la responsabilidad individual complementaria. No defendió la eliminación de las pensiones públicas, pero tampoco un modelo totalmente desvinculado de la capacidad de cotización, lo que sitúa su posición a favor de lo garantizado pero con matices de reforma y ajuste al gasto público.",
+      "justification_en": "The formation supported a guaranteed public pension system, but with emphasis on economic sustainability and individual responsibility as a complement. It did not advocate for the elimination of public pensions, nor for a model completely detached from contribution capacity, placing its position in favour of guarantees but with nuances of reform and adjustment to public spending.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió adoptó una postura de multiculturalismo moderado, favoreciendo la convivencia de identidades dentro de Cataluña sin promover el asimilacionismo forzado. Su nacionalismo buscaba incluir a quienes aceptaban el proyecto catalán, independientemente de su origen, pero sin llegar a un pluralismo cultural ilimitado. Esto refleja un equilibrio entre apertura identitaria y cohesión nacional percibida.",
+      "justification_en": "Convergència i Unió adopted a moderate multiculturalist stance, favouring coexistence of identities within Catalonia without promoting forced assimilation. Its nationalism aimed to include those who accepted the Catalan project, regardless of origin, but without reaching unlimited cultural pluralism. This reflects a balance between identity openness and perceived national cohesion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

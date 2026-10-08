@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas de protección ambiental moderada, como la defensa de espacios naturales y la promoción de energías renovables en su programa electoral, pero sin llegar a considerar la contaminación mínima como delito mayor ni abrazar el productivismo sin restricciones. Su enfoque equilibrado entre desarrollo sostenible y preservación del entorno insular refleja una posición intermedia cercana al centro-izquierda en este eje.",
+      "justification_en": "The Canarian Coalition supports moderate environmental protection policies, such as defending natural spaces and promoting renewable energies in its electoral program, but without considering minimal pollution a major crime or embracing unrestricted productivism. Its balanced approach between sustainable development and preservation of the insular environment reflects an intermediate position close to center-left on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

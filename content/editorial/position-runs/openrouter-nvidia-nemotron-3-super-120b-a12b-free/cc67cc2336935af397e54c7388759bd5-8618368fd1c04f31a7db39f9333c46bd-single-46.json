@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de autonomía dentro de España y la Unión Europea, apoyando la integración en mercados comunes y la cooperación transfronteriza, lo que refleja una posición favorable al libre cambio moderado, aunque con protección de intereses insulares específicos. No apoya el proteccionismo total ni el libre cambio absoluto.",
+      "justification_en": "The party advocates for autonomy within Spain and the European Union, supporting integration into common markets and cross-border cooperation, reflecting a moderate free-trade stance, while protecting specific insular interests. It does not endorse total protectionism nor absolute free trade.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

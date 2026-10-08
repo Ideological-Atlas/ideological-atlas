@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": 58,
+      "margin_left": 19,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "Su identificación documentada como partido de extrema derecha y nacionalismo identitario permite inferir afinidad con el polo contrario a las políticas de diversidad e inclusión, aunque no consta una postura específica sobre la Equality Act. El margen es amplio porque la posición concreta no está documentada.",
+      "justification_en": "Its documented identification as a far-right, identitarian nationalist party supports an inference of affinity with opposition to diversity and inclusion policies, although no specific position on the Equality Act is provided. The margin is broad because its concrete stance is not documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

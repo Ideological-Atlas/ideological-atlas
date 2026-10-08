@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende políticas de vivienda social orientadas al acceso y la equidad, favoreciendo modelos que permitan la adquisición protegida bajo control público, como se desprende de su enfoque socialdemócrata y su participación en gobiernos que impulsaron políticas de vivienda con carácter social y de acceso regulado, sin privatización total.",
+      "justification_en": "Eusko Alkartasuna supports social housing policies aimed at access and equity, favoring models that allow protected ownership under public control, as inferred from its social-democratic approach and participation in governments that promoted socially oriented housing policies with regulated access, without full privatization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido ha apoyado consistentemente la gestión pública de infraestructuras, especialmente en el ámbito del transporte y los servicios básicos, oponiéndose a la privatización y los peajes como medios de financiación, alineado con su ideología socialdemócrata y su defensa de servicios públicos universales y equitativos.",
+      "justification_en": "The party has consistently supported public management of infrastructure, especially in transport and basic services, opposing privatization and tolls as financing mechanisms, aligned with its social-democratic ideology and defense of universal and equitable public services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna respeta el derecho a la propiedad y el uso productivo del suelo, pero dentro de un marco de planificación y protección ambiental, rechazando tanto la liberalización total como la rigidez estatal extrema, buscando un equilibrio que permita desarrollo sostenible sin especulación descontrolada.",
+      "justification_en": "Eusko Alkartasuna respects property rights and productive land use, but within a framework of planning and environmental protection, rejecting both total liberalization and extreme state rigidity, seeking a balance that allows sustainable development without uncontrolled speculation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque reconoce la importancia de las conexiones de alta velocidad para la integración europea, Eusko Alkartasuna ha priorizado históricamente el fortalecimiento de los servicios de cercanías y media distancia como eje de cohesión territorial y acceso equitativo, especialmente en su participación en gobiernos vascos que mejoraron redes locales.",
+      "justification_en": "Although it recognizes the importance of high-speed connections for European integration, Eusko Alkartasuna has historically prioritized strengthening commuter and medium-distance services as a axis of territorial cohesion and equitable access, especially in its participation in Basque governments that improved local networks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoya el desarrollo ferroviario sostenible y útil, pero ha mostrado escepticismo frente a proyectos de gran escala poco ajustados a necesidades reales o con alto impacto ambiental, favoreciendo la evaluación rigurosa y la adaptación a demandas sociales sobre la finalización automática de grandes infraestructuras.",
+      "justification_en": "The party supports sustainable and useful rail development, but has shown skepticism toward large-scale projects poorly adjusted to real needs or with high environmental impact, favoring rigorous evaluation and adaptation to social demands over automatic completion of major infrastructures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -35,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende una planificación urbana guiada por principios de equidad, sostenibilidad y participación ciudadana, rechazando tanto el urbanismo libre sin regulación como el control estatal absoluto, apostando por un modelo intermedio que garantice derecho a la vivienda y espacios públicos de calidad.",
+      "justification_en": "Eusko Alkartasuna defends urban planning guided by equity, sustainability, and citizen participation, rejecting both unregulated free urbanism and absolute state control, advocating for an intermediate model that ensures the right to housing and quality public spaces.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

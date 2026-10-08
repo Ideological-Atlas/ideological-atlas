@@ -1,0 +1,46 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la posición de Convergència i Unió respecto a la abolición o liberalización del turismo. Su ideología se centra en el nacionalismo catalán, con corrientes liberales y democristianas, pero no se menciona ninguna postura específica sobre políticas turísticas como la abolición o el libre mercado turístico. Por ello, se infiere una posición neutra basada en la ausencia de evidencia documental y la naturaleza centrista y pragmática de su enfoque político general, que priorizaba la gobernabilidad y el consenso sobre cuestiones ideológicas extremas.",
+      "justification_en": "There is no information in the provided material about Convergència i Unió's position on the abolition or liberalization of tourism. Its ideology centers on Catalan nationalism with liberal and Christian democratic currents, but no specific stance on tourism policies such as abolition or free market tourism is mentioned. Therefore, a neutral position is inferred based on the lack of documentary evidence and the centrist, pragmatic nature of its general political approach, which prioritized governability and consensus over ideological extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mostró una tendencia a favorecer marcos legales y acuerdos institucionales en su política, como se evidencia en su apoyo a sucesivos gobiernos estatales mediante pactos (como el Pacto del Majestic con el PP) y su rol en la construcción del Estado de las Autonomías. Esto sugiere una preferencia por garantías pactadas por contrato y negociación política, aunque sin descartar completamente refuerzos legales, especialmente en materia de financiación autonómica y estatutaria. El margen refleja incertidumbre porque, aunque su práctica fue pactista, también impulsó reformas estatutarias que buscaban mayor protección legal para Cataluña, lo que crea una tensión entre ambas polos.",
+      "justification_en": "Convergència i Unió showed a tendency to favor legal frameworks and institutional agreements in its policy, as evidenced by its support for successive state governments through pacts (such as the Majestic Pact with the PP) and its role in building the State of Autonomies. This suggests a preference for contractually agreed guarantees and political negotiation, without completely ruling out legal reinforcements, especially regarding autonomous financing and statutory matters. The margin reflects uncertainty because, although its practice was pact-based, it also promoted statutory reforms seeking greater legal protection for Catalonia, creating a tension between the two poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union",
+        "https://www.wikidata.org/wiki/Q150398"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 70,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mantuvo una postura claramente a favor de desarrollar Cataluña como un centro de servicios, especialmente durante los gobiernos de Jordi Pujol y Artur Mas, cuando impulsó políticas de modernización económica, atracción de inversiones y fortalecimiento de sectores como el turismo, las tecnologías y los servicios públicos. No hay evidencia de que haya apoyado el desmantelamiento de la industria turística para reindustrializar; al contrario, el turismo fue un pilar importante de su modelo económico. El margen izquierdo refleja cierta incertidumbre por su ocasional crítica a la dependencia excesiva del turismo sin valor añadido, pero su apuesta general fue claramente por el fortalecimiento del sector servicios, no por su desmantelamiento.",
+      "justification_en": "Convergència i Unió maintained a clear stance in favor of developing Catalonia as a service-oriented economy, especially during the governments of Jordi Pujol and Artur Mas, when it promoted economic modernization policies, investment attraction, and strengthening of sectors such as tourism, technology, and public services. There is no evidence that it supported dismantling the tourism industry to reindustrialize; on the contrary, tourism was a key pillar of its economic model. The left margin reflects some uncertainty due to its occasional criticism of excessive dependence on low-value-added tourism, but its overall bet was clearly on strengthening the service sector, not dismantling it.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

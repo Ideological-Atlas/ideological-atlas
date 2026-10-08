@@ -1,0 +1,103 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido de carácter regionalista y conservador, centrado en el desarrollo de la Comunidad Foral y con una trayectoria proclive al crecimiento económico y la iniciativa sectorial, muestra una preferencia moderada por el impulso al desarrollo urbanístico e industrial frente a posturas de preservación estricta del suelo.",
+      "justification_en": "As a regionalist and conservative party focused on the development of the Foral Community and with a trajectory inclined toward economic growth and sectoral initiative, it shows a moderate preference for promoting urban and industrial development over strict land preservation positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Enmarcado en una ideología de centroderecha y derecha, prioriza el desarrollo económico y la actividad industrial de la región, situándose lejos de enfoques punitivos severos en materia medioambiental.",
+      "justification_en": "Framed within a center-right and right-wing ideology, it prioritizes economic development and regional industrial activity, remaining far from severe punitive approaches in environmental matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas no recogen una postura sectorial específica o doctrinal sobre la energía nuclear, por lo que se deduce una posición neutral alineada con las líneas generales de su familia política conservadora.",
+      "justification_en": "The provided sources do not record a specific or doctrinal sectoral stance on nuclear energy, thus a neutral position aligned with the general lines of its conservative political family is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Su adscripción a la centroderecha y su defensa de las tradiciones rurales y cinegéticas se asocian a una visión antropocéntrica donde los animales desempeñan un papel ligado a la propiedad y al aprovechamiento tradicional.",
+      "justification_en": "Its center-right affiliation and defense of rural and hunting traditions are associated with an anthropocentric view where animals play a role linked to property and traditional use.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Defiende una perspectiva favorable a la movilidad convencional y a las infraestructuras de transporte terrestre, distanciándose de restricciones severas a los vehículos de combustión debido a su base social en zonas urbanas y rurales.",
+      "justification_en": "It defends a perspective favorable to conventional mobility and land transport infrastructure, distancing itself from severe restrictions on combustion vehicles due to its social base in urban and rural areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Como fuerza de carácter regionalista y conservador, apoya la iniciativa empresarial y el crecimiento económico sostenido, alejándose por completo de propuestas de decrecimiento económico.",
+      "justification_en": "As a regionalist and conservative force, it supports business initiative and sustained economic growth, moving completely away from proposals for economic degrowth.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido muestra un fuerte arraigo en el ámbito rural navarro, defendiendo de manera clara las tradiciones locales, entre las cuales la actividad cinegética ocupa un lugar destacado.",
+      "justification_en": "The party shows deep roots in the Navarrese rural environment, clearly defending local traditions, among which hunting holds a prominent place.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 35,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Aunque prioriza la gestión de los recursos hídricos propios de la comunidad foral, históricamente se ha alineado con políticas de carácter general de su espectro político favorable a la solidaridad interterritorial en infraestructuras hidráulicas.",
+      "justification_en": "Although it prioritizes the management of the foral community's own water resources, it has historically aligned with general policies of its political spectrum favoring interterritorial solidarity in water infrastructure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro"
+      ]
+    }
+  }
+}

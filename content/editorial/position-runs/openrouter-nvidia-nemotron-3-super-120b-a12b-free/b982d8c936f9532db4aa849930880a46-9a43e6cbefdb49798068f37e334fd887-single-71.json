@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una tendencia progresista en fiscalidad durante su etapa de gobierno con el PSOE, apoyando medidas de financiación autonómica basadas en capacidad contributiva y desarrollo del Estado del bienestar, lo que indica una posición favorable a la progresividad en la tributación. Sin embargo, también colaboró con gobiernos del PP que impulsaron políticas de control presupuestario y liberalización económica, lo que genera incertidumbre sobre su posición exacta en el eje. La evidencia documentada apoya una posición moderadamente progresista, pero no extrema, por lo que se asigna un valor positivo dentro del rango izquierdo del eje, con márgenes asimétricos que reflejan mayor incertidumbre hacia la derecha debido a sus acuerdos con el PP en materia de disciplina fiscal.",
+      "justification_en": "The party demonstrated a progressive tendency in fiscal policy during its period in government with the PSOE, supporting autonomy financing measures based on contributory capacity and welfare state development, indicating a favorable stance toward tax progressivity. However, it also collaborated with PP governments that promoted budgetary control and economic liberalization policies, creating uncertainty about its exact position on the axis. Documented evidence supports a moderately progressive stance, but not extreme, so a positive value is assigned within the left range of the axis, with asymmetric margins reflecting greater uncertainty toward the right due to its agreements with the PP on fiscal discipline.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

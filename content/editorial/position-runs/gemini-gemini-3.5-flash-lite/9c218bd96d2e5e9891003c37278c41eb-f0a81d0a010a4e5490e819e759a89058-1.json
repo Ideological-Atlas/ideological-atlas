@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad se centró exclusivamente en la lucha armada y el separatismo, sin pronunciarse sobre la regulación o prohibición de la publicidad de alimentos nocivos. Esta posición neutral se deduce por la total ausencia de posturas políticas relativas al comercio alimentario o la salud pública comercial en sus documentos históricos.",
+      "justification_en": "The entity focused exclusively on armed struggle and separatism, without expressing views on the regulation or ban of harmful food advertising. This neutral stance is inferred from the complete absence of political positions regarding food commerce or commercial public health in its historical documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes disponibles no recogen ninguna mención ni posicionamiento ideológico respecto a las cajas de botín en videojuegos o la libertad comercial de los mecanismos de azar. Su ideario socialista y abertzale no abordó este tipo de cuestiones económicas digitales, por lo que se asigna una postura neutral basada en la falta de datos directos.",
+      "justification_en": "Available sources do not record any mention or ideological stance regarding loot boxes in video games or the commercial freedom of gambling mechanisms. Its socialist and abertzale ideology did not address such digital economic issues, thus a neutral position is assigned based on the lack of direct data.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

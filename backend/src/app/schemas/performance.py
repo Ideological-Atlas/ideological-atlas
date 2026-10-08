@@ -5,6 +5,7 @@ from app.schemas.answers import (
     CompletedAnswerRequest,
     ConditionerAnswerReadModel,
 )
+from app.schemas.connected import CategoryAvailability, DiscoveryLevel, ProfileAffinity
 from app.schemas.content import AxisModel, ComplexityModel, ConditionerModel, SectionModel
 
 
@@ -49,4 +50,27 @@ class IdeologyAffinitySummary(BaseModel):
 class AffinityBatchResponse(BaseModel):
     version: str
     results: list[IdeologyAffinitySummary]
+    errors: dict[str, str]
+
+
+class DiscoveryAffinityRequest(BaseModel):
+    source_answer_uuid: str | None = None
+    answers: CompletedAnswerRequest | None = None
+    complexity_uuid: str | None = None
+
+    @model_validator(mode="after")
+    def exclusive_source(self):
+        if self.source_answer_uuid is not None and self.answers is not None:
+            raise ValueError("Choose either a saved source or inline answers.")
+        return self
+
+
+class DiscoveryAffinityResponse(BaseModel):
+    version: str
+    complexity: DiscoveryLevel | None
+    levels: list[DiscoveryLevel]
+    categories: dict[str, list[ProfileAffinity]]
+    thematic: dict[str, list[ProfileAffinity]]
+    category_states: dict[str, str]
+    category_availability: dict[str, CategoryAvailability]
     errors: dict[str, str]

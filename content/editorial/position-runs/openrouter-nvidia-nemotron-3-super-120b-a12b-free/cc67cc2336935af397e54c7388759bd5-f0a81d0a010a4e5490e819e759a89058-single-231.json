@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado medidas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una apertura a regulaciones en materia de salud pública y derechos sociales. Sin embargo, también ha mantenido posiciones tradicionales en temas como el matrimonio homosexual en sus inicios, lo que sugiere no una postura absolutamente liberal ni prohibicionista. Esta dualidad refleja un enfoque pragmático que prioriza el interés canario sobre doctrinas ideológicas rígidas, lo que sitúa su posición ligeramente a favor de regulaciones moderadas pero con reservas hacia intervenciones estatales amplias en la expresión comercial.",
+      "justification_en": "Canarian Coalition has supported progressive measures such as the euthanasia law and the 'only yes means yes' law, indicating openness to public health and social rights regulations. However, it initially opposed same-sex marriage, suggesting it does not hold an absolutist liberal or prohibitionist stance. This duality reflects a pragmatic approach prioritizing Canarian interests over rigid ideological doctrines, placing its position slightly in favor of moderate regulation but with reservations toward broad state intervention in commercial speech.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

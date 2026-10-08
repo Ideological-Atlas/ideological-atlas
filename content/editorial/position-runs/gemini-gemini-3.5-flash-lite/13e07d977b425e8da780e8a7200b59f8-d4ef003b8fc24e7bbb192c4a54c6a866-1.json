@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "A partir de su adscripción a la izquierda política y su programa de fortalecimiento de los servicios públicos y derechos sociales, se infiere una defensa general de la sanidad pública y el acceso universal a los medicamentos frente a la liberalización extrema o la privatización absoluta del sector farmacéutico, integrándose dentro de las posiciones habituales de su familia política en Europa.",
+      "justification_en": "Based on its affiliation with the political left and its program to strengthen public services and social rights, a general defense of public healthcare and universal access to medicines is inferred against extreme liberalization or the absolute privatization of the pharmaceutical sector, fitting within the usual positions of its political family in Europe.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La coalición se define por un programa de defensa y refuerzo de los servicios públicos, los derechos sociales y la protección del estado del bienestar frente a los procesos de privatización sanitaria, apostando firmemente por el modelo de titularidad y gestión pública frente a los seguros privados.",
+      "justification_en": "The coalition is defined by a program of defense and reinforcement of public services, social rights, and the protection of the welfare state against healthcare privatization processes, strongly committing to the model of public ownership and management versus private insurance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    }
+  }
+}

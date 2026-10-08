@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Durante su participación en gobiernos estatales desde los años ochenta hasta los dos mil, CDC apoyó políticas de defensa alineadas con la OTAN y España, incluyendo contribuciones a misiones internacionales como las en los Balcanes y Afganistán, sin promover una postura de neutralidad estricta ni opposition a intervenciones externas. Su colaboración con gobiernos socialistas y populares incluyó respaldo a decisiones de política exterior y defensa que implicaron despliegues militares en conflictos externos, lo que refleja una posición pro-intervencionista dentro del marco constitucional español. El margen izquierdo refleja incertidumbre sobre la intensidad exacta del apoyo en ciertos periodos, mientras el derecho reconoce que nunca abogó por intervenciones unilaterales fuera del consenso internacional.",
+      "justification_en": "Throughout its participation in state governments from the eighties to the two thousands, CDC supported defense policies aligned with NATO and Spain, including contributions to international missions such as those in the Balkans and Afghanistan, without advocating strict neutrality or opposing external interventions. Its collaboration with socialist and popular governments included backing foreign and defense policy decisions involving military deployments in external conflicts, reflecting a pro-interventionist stance within the Spanish constitutional framework. The left margin reflects uncertainty about the exact intensity of support in certain periods, while the right margin acknowledges it never advocated unilateral interventions outside international consensus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

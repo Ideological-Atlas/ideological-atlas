@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya el desarrollo económico sostenible de las islas, incluyendo la utilización responsable de recursos naturales, pero rechaza la explotación minera sin regulación ambiental ni control insular. Su postura favorece la autonomía para gestionar los recursos con criterios de sostenibilidad y respeto al entorno, lo que implica una regulación estricta pero no una prohibición total de nuevas actividades extractivas. Esto se refleja en su defensa de un modelo de desarrollo equilibrado entre progreso y protección ambiental, sin apostar por la apertura ilimitada ni por el veto absoluto a nuevos proyectos.",
+      "justification_en": "The Canarian Coalition supports sustainable economic development of the islands, including responsible use of natural resources, but opposes unregulated mining exploitation without environmental oversight or insular control. Its stance favors autonomy to manage resources with sustainability criteria and environmental respect, implying strict regulation but not a total ban on new extractive activities. This reflects its defense of a balanced development model between progress and environmental protection, neither advocating unlimited openness nor an absolute veto on new projects.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

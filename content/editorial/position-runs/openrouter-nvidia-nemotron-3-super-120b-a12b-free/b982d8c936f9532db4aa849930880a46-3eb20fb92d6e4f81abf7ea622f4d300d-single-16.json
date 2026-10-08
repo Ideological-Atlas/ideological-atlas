@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de diálogo social y concertación con sindicatos durante su etapa en CiU, favoreciendo mecanismos de negociación colectiva sin imponer sindicación obligada ni abolir sindicatos, manteniendo una posición moderada a favor de los derechos sindicales dentro del marco democrático.",
+      "justification_en": "The party supported social dialogue and concertation with unions during its CiU phase, favoring collective bargaining mechanisms without imposing forced unionization or abolishing unions, maintaining a moderate stance in favor of union rights within the democratic framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

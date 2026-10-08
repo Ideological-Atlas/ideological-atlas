@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se define como una organización nacionalista, autonomista, progresista y de estructura federal que defiende la autonomía de las islas dentro de España, la Constitución y la monarquía, rechazando la independencia. Su apoyo a la unidad de España y a la monarquía, junto con su postura progresista en temas sociales como la eutanasia o la ley del 'sólo sí es sí', indica una posición moderada que favorece la defensa nacional dentro del marco constitucional, sin alinearse con el desarme nuclear unilateral ni con una renovación agresiva del Trident. La evidencia no menciona una postura explícita sobre armas nucleares, pero su alineación con el Estado español y su rechazo a posturas rupturistas sugiere una inclinación leve hacia la mantenimiento de capacidades de defensa acordes con la política estatal, sin extremos.",
+      "justification_en": "The Canarian Coalition defines itself as a nationalist, autonomist, progressive, and federal organization that defends Canarian autonomy within Spain, the Constitution, and the monarchy, rejecting independence. Its support for Spanish unity and the monarchy, combined with progressive stances on social issues like euthanasia or the 'only yes means yes' law, indicates a moderate position favoring national defense within the constitutional framework, without aligning with unilateral nuclear disarmament or aggressive Trident renewal. While no explicit stance on nuclear weapons is mentioned, its alignment with the Spanish state and rejection of rupture-oriented positions suggests a slight lean toward maintaining defense capabilities in line with state policy, without extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

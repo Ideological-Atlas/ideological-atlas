@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoyó la aplicación del artículo 155 en Cataluña, lo que indica una postura favorable a medidas centrionales en situaciones de conflicto autonómico, alineándose más con el enfoque de reinserción prioritaria que con la prisión permanente revisable. Aunque defiende la autonomía canaria dentro de España, su apoyo a la intervención estatal en otra comunidad refleja una preferencia por la unidad y el orden constitucional sobre la absolución total de responsabilidades penales en contextos de desobediencia institucional.",
+      "justification_en": "The Canarian Coalition supported the application of Article 155 in Catalonia, indicating a favorable stance toward centralizing measures in autonomous conflicts, aligning more with the priority reintegration approach than with reviewable permanent imprisonment. While advocating for Canarian autonomy within Spain, its backing of state intervention in another community reflects a preference for unity and constitutional order over complete absolution of criminal responsibility in contexts of institutional disobedience.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://www.wikidata.org/wiki/Q1104327",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

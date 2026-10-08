@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -12,
+      "margin_left": 34,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material describe a Democracia Nacional como un partido de extrema derecha y nacionalista identitario, y señala su vínculo con Agrupación Nacional; no documenta una postura sobre el despido. Ese marco permite inferir, con mucha cautela, cierta prioridad a proteger a los trabajadores nacionales, pero no una preferencia concreta por prohibir o facilitar el despido. La incertidumbre es amplia en ambas direcciones.",
+      "justification_en": "The material describes National Democracy as a far-right, identity-nationalist party linked to the National Rally; it does not document a position on dismissal. That political family allows a very cautious inference of some priority for protecting national workers, but not a specific preference for prohibiting or easing dismissal. Uncertainty is wide in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

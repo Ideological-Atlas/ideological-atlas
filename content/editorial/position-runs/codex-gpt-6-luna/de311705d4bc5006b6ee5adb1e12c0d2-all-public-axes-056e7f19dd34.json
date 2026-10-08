@@ -1,0 +1,293 @@
+{
+  "profile_uuid": "6de13280e12a53bca5256b3912b34a87",
+  "entity_uuid": "de311705d4bc5006b6ee5adb1e12c0d2",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -18,
+      "margin_left": 29,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La organización recurrió a la violencia política para impulsar un cambio revolucionario, pero eso no permite conocer una doctrina sobre castigo proporcional o reparación del daño. Su marco marxista-leninista hace algo más plausible una concepción punitiva de la justicia; la falta de una postura explícita deja amplio margen de incertidumbre.",
+      "justification_en": "The group used political violence to pursue revolutionary change, but that does not establish a doctrine on proportional punishment or reparation of harm. Its Marxist-Leninist framework makes a punitive conception of justice somewhat more plausible; the absence of an explicit position leaves substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 41,
+      "margin_left": 35,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material identifica a GRAPO con el marxismo-leninismo y la lucha armada, pero no describe su modelo de justicia ni la duración de los cargos judiciales. La centralidad de un proyecto revolucionario dirigido políticamente sugiere cierta preferencia por autoridades sujetas a control, aunque trasladar esa característica a la judicatura es incierto.",
+      "justification_en": "The material identifies GRAPO with Marxism-Leninism and armed struggle, but does not describe its model of justice or the duration of judicial appointments. The centrality of a politically directed revolutionary project suggests some preference for authorities subject to control, although applying that inference to the judiciary is uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "1acb371bc65643bca00336183130df8c": {
+      "value": -72,
+      "margin_left": 18,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "GRAPO perseguía la formación de un Estado socialista y se definía por una ideología marxista-leninista, rasgos que hacen más probable una provisión sanitaria pública que una sanidad enteramente privada. El material no incluye una propuesta sanitaria concreta, por lo que queda incertidumbre sobre el alcance del sistema que habría defendido.",
+      "justification_en": "GRAPO sought the formation of a socialist state and was identified with Marxism-Leninism, traits that make public healthcare more plausible than an entirely private system. The material contains no specific healthcare proposal, so the scope of the system it would have supported remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 24,
+      "margin_left": 39,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen un proyecto marxista-leninista centrado en transformar el Estado y la economía, pero no expresan una posición sobre límites ecológicos o producción. La tradición revolucionaria permite inferir cierta prioridad del desarrollo material sobre el ecologismo radical; sin referencias ambientales directas, esa inclinación es débil.",
+      "justification_en": "The sources describe a Marxist-Leninist project focused on transforming the state and economy, but express no position on ecological limits or production. The revolutionary tradition permits a weak inference that material development would take priority over radical environmentalism; direct environmental evidence is absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -31,
+      "margin_left": 42,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material caracteriza a GRAPO como comunista y republicano, pero no aporta declaraciones sobre derechos de minorías. La igualdad formal encaja algo mejor con ese marco que la restricción jurídica por pertenencia a un grupo; no hay base para atribuirle una política concreta sobre minorías, de modo que la incertidumbre es amplia.",
+      "justification_en": "The material characterises GRAPO as communist and republican, but provides no statements on minority rights. Formal equality fits that framework somewhat better than legal restrictions based on group membership; there is no basis for attributing a specific minority policy, so uncertainty is substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": -19,
+      "margin_left": 43,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes disponibles no mencionan el aborto ni una política reproductiva de GRAPO. Su orientación comunista y revolucionaria permite una inclinación leve hacia una posición permisiva, pero esa inferencia no equivale a una postura documentada del grupo y deja considerable incertidumbre en ambos sentidos.",
+      "justification_en": "The available sources do not mention abortion or a reproductive policy held by GRAPO. Its communist and revolutionary orientation permits a slight inference toward a permissive position, but that inference is not a documented group stance and leaves considerable uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -12,
+      "margin_left": 39,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La descripción de GRAPO como grupo republicano español no establece su postura ante las lenguas cooficiales ni la protección lingüística. La tradición republicana plural puede inclinar débilmente hacia la protección activa, pero no hay en el material una propuesta lingüística atribuible a la organización.",
+      "justification_en": "Describing GRAPO as a Spanish republican group does not establish its position on co-official languages or language protection. A plural republican tradition may weakly favour active protection, but the material contains no language proposal attributable to the organisation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -58,
+      "margin_left": 24,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material sitúa a GRAPO en el marxismo-leninismo y no menciona una religión oficial ni una exigencia de culto. La tradición comunista secular hace más probable la libertad de culto que la imposición de una religión concreta, aunque no consta una declaración específica del grupo sobre libertad religiosa.",
+      "justification_en": "The material places GRAPO within Marxism-Leninism and mentions neither an official religion nor compulsory worship. The secular communist tradition makes freedom of worship more plausible than imposing a specific religion, although no specific group statement on religious liberty is provided.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -76,
+      "margin_left": 17,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La aspiración a instaurar un Estado socialista y la ideología comunista hacen más probable una garantía pública de ingresos en la vejez que la supresión de las pensiones. No se proporciona un programa social detallado de GRAPO, por lo que la orientación general no determina el diseño ni la cobertura de esa garantía.",
+      "justification_en": "The aim of establishing a socialist state and the group’s communist ideology make a public old-age income guarantee more plausible than abolishing pensions. No detailed GRAPO social programme is provided, so this general orientation does not determine the design or coverage of such a guarantee.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -22,
+      "margin_left": 43,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes presentan a GRAPO como grupo republicano y comunista, sin explicar su postura sobre inmigración, diversidad cultural o asimilación. Ese marco hace ligeramente más plausible el pluralismo que la asimilación obligatoria, pero no permite atribuir una política multicultural concreta a la organización.",
+      "justification_en": "The sources present GRAPO as republican and communist, without explaining its position on immigration, cultural diversity, or assimilation. That framework makes pluralism slightly more plausible than compulsory assimilation, but does not support attributing a specific multicultural policy to the organisation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -79,
+      "margin_left": 15,
+      "margin_right": 21,
+      "provenance": "family",
+      "justification_es": "GRAPO era anticapitalista y aspiraba a un Estado socialista, posiciones que hacen mucho más probable la intervención pública en un mercado esencial como el de la vivienda que su plena liberalización. Ninguna fuente citada concreta su política de alquileres, así que la inclinación económica no permite precisar el grado de control.",
+      "justification_en": "GRAPO was anti-capitalist and sought a socialist state, positions that make public intervention in an essential market such as housing much more plausible than full liberalisation. No cited source specifies its rental policy, so its economic orientation cannot establish the degree of rent control.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": -47,
+      "margin_left": 32,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El rechazo del capitalismo hace algo más probable que GRAPO favoreciera el acceso de usuarios y trabajadores a reparar bienes frente a una protección máxima de la propiedad intelectual. El material no trata sobre patentes, hardware ni derechos de reparación, por lo que la inclinación se infiere únicamente de su orientación anticapitalista.",
+      "justification_en": "Opposition to capitalism makes it somewhat more plausible that GRAPO would favour users’ and workers’ ability to repair goods over maximal intellectual property protection. The material does not discuss patents, hardware, or repair rights, so this position is inferred only from its anti-capitalist orientation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 7,
+      "margin_left": 49,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no relacionan a GRAPO con el sistema imperial, el sistema métrico ni una política oficial de unidades. Su ideología y su oposición al capitalismo no permiten deducir una preferencia fiable en este asunto cotidiano; por ello, la posición queda cerca del centro y mantiene incertidumbre amplia a ambos lados.",
+      "justification_en": "The sources do not connect GRAPO with imperial or metric units or with an official measurement policy. Its ideology and opposition to capitalism do not support a reliable inference on this everyday issue; the position therefore remains near the centre, with broad uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": -32,
+      "margin_left": 39,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "El material no informa de una postura de GRAPO sobre las casas de apuestas o el juego. Su marco comunista, favorable en términos generales a una mayor dirección social de la economía, permite inferir una regulación más estricta antes que libertad comercial absoluta, pero no una prohibición específica.",
+      "justification_en": "The material gives no GRAPO position on betting shops or gambling. Its communist framework, broadly favouring greater social direction of the economy, permits an inference toward stricter regulation rather than absolute commercial freedom, but does not establish support for a specific ban.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": -38,
+      "margin_left": 40,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La orientación anticapitalista de GRAPO sugiere cierta preferencia por proteger a consumidores frente a prácticas comerciales que trasladan costes y riesgos al público. No hay material sobre garantías de productos ni obligaciones de fabricantes, por lo que la posición favorable a una mayor protección es solo una inferencia general.",
+      "justification_en": "GRAPO’s anti-capitalist orientation suggests some preference for protecting consumers from commercial practices that shift costs and risks onto the public. There is no material on product warranties or manufacturer obligations, so support for stronger protection is only a general inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": -18,
+      "margin_left": 41,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan llamadas comerciales ni telemarketing. La orientación anticapitalista permite una inclinación leve hacia limitar prácticas comerciales intrusivas, pero no documenta que GRAPO defendiera prohibiciones de publicidad telefónica; por ello, la posición tiene incertidumbre amplia y se mantiene moderada.",
+      "justification_en": "The sources do not mention commercial calls or telemarketing. The group’s anti-capitalist orientation permits a slight inference toward limiting intrusive commercial practices, but does not document support for banning telephone advertising; the position is therefore moderate and uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": -42,
+      "margin_left": 34,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La aspiración a un Estado socialista hace más probable que GRAPO aceptara obligaciones públicas de información y regulación empresarial que una confianza plena en la autorregulación comercial. Ninguna fuente aborda el etiquetado nutricional, así que la preferencia por exigirlo es una inferencia y no una propuesta atribuible al grupo.",
+      "justification_en": "The aim of a socialist state makes it more plausible that GRAPO would accept public information requirements and business regulation than rely entirely on commercial self-regulation. No source addresses nutritional labelling, so support for requiring it is an inference rather than a policy attributable to the group.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": -46,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El anticapitalismo de GRAPO hace algo más probable que rechazara modelos empresariales basados en reducir deliberadamente la vida útil de los productos y favoreciera sanciones o límites. El material no menciona obsolescencia programada ni derecho penal, de modo que no permite afirmar que defendiera criminalizarla.",
+      "justification_en": "GRAPO’s anti-capitalism makes it somewhat more plausible that it would oppose business models based on deliberately shortening product lifespans and favour sanctions or limits. The material does not mention planned obsolescence or criminal law, so it cannot establish support for criminalising it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -34,
+      "margin_left": 38,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El marco anticapitalista de GRAPO permite inferir cierta disposición a restringir la publicidad comercial para proteger intereses colectivos frente a los empresariales. Las fuentes no tratan de alimentación, salud pública ni expresión comercial, por lo que esa inclinación no equivale a una postura explícita sobre anuncios de alimentos nocivos.",
+      "justification_en": "GRAPO’s anti-capitalist framework permits an inference that it might restrict commercial advertising to protect collective interests against business interests. The sources do not address food, public health, or commercial speech, so this inclination is not an explicit position on advertising harmful foods.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -39,
+      "margin_left": 36,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no ofrece una posición sobre videojuegos, cajas de botín o apuestas. La inclinación comunista hacia mayor control social de actividades comerciales permite preferir regulación o prohibición frente a libertad absoluta, pero no prueba que GRAPO hubiera apoyado una prohibición específica de estas prácticas.",
+      "justification_en": "The material offers no position on video games, loot boxes, or gambling. A communist inclination toward greater social control of commercial activity permits a preference for regulation or prohibition over absolute freedom, but does not show that GRAPO would have supported a specific ban on these practices.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": 34,
+      "margin_left": 39,
+      "margin_right": 31,
+      "provenance": "documented",
+      "justification_es": "GRAPO se oponía firmemente a la pertenencia española a la OTAN, lo que muestra rechazo a una alianza militar concreta y desplaza la posición hacia el aislacionismo. Como esa oposición no demuestra rechazo a toda cooperación o alianza internacional, la distancia respecto al extremo es limitada y conserva incertidumbre hacia ambos lados.",
+      "justification_en": "GRAPO strongly opposed Spain’s membership in NATO, showing rejection of a specific military alliance and shifting its position toward isolationism. Since this opposition does not demonstrate rejection of all international cooperation or alliances, the distance from the extreme is limited and uncertainty remains on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 29,
+      "margin_left": 42,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "GRAPO organizó lucha armada y el material indica que el partido al que servía aspiraba a crear un ejército revolucionario. Eso hace más plausible una concepción militarizada del Estado que su desarme, aunque la actividad clandestina del grupo no establece qué fuerzas armadas habría defendido un futuro gobierno.",
+      "justification_en": "GRAPO organised armed struggle, and the material says the party it served aimed to create a revolutionary army. This makes a militarised state more plausible than disarmament, although the group’s clandestine activity does not establish what armed forces a future government would have supported.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": -21,
+      "margin_left": 40,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El partido asociado a GRAPO llamó a formar el núcleo de un ejército revolucionario, pero eso no equivale a defender formación militar obligatoria para la población civil. La organización pudo favorecer preparación armada para sus militantes; no hay evidencia de una política general de conscripción, por lo que la posición es débil e incierta.",
+      "justification_en": "The party associated with GRAPO called for forming the nucleus of a revolutionary army, but that is not equivalent to supporting compulsory military training for civilians. The group may have favoured armed preparation for its militants; there is no evidence of a general conscription policy, so the position is weak and uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -38,
+      "margin_left": 36,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La lucha armada de GRAPO y su propósito de transformar el Estado por la fuerza hacen poco probable que su orientación favoreciera la neutralidad estricta en todos los conflictos externos. Sin embargo, la oposición a la OTAN no demuestra apoyo a intervenir militarmente fuera de España, así que la inclinación hacia la intervención es limitada.",
+      "justification_en": "GRAPO’s armed struggle and its aim of transforming the state by force make strict neutrality in all external conflicts seem less consistent with its orientation. However, opposition to NATO does not establish support for military intervention abroad, so the inclination toward intervention is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    }
+  }
+}

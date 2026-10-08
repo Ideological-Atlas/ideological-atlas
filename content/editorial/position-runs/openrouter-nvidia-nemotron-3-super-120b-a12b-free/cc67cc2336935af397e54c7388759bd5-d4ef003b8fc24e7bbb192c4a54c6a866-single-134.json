@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido históricamente un modelo mixto en la gestión sanitaria canaria, favoreciendo la sanidad pública pero sin excluir fórmulas de colaboración con lo privado, como conciertos y gestión de servicios específicos. En su programa electoral y declaraciones institucionales, ha defendido la sanidad pública como pilar del bienestar, pero ha aceptado fórmulas mixtas bajo control público, especialmente en áreas como diagnósticos por imagen o apoyo a la dependencia, siempre dentro del marco del Servicio Canario de la Salud. Esta posición refleja un apoyo a la gestión pública predominante, pero con apertura a fórmulas concertadas que no suponen privatización total.",
+      "justification_en": "Canarian Coalition has historically maintained a mixed model in Canarian healthcare management, favoring public health but not excluding private collaboration formulas, such as agreements and management of specific services. In its electoral programs and institutional statements, it has defended public health as a pillar of welfare, but has accepted mixed formulas under public control, especially in areas like medical imaging or dependency support, always within the framework of the Canarian Health Service. This position reflects support for predominant public management, but with openness to concerted formulas that do not amount to total privatization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

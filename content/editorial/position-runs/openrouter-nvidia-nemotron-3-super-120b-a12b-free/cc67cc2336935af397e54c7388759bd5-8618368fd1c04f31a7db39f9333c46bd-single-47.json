@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "844a27f801744ad1af2c6b59747d9738": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria defiende la unidad de España y la Constitución, lo que implica aceptar el euro como moneda común, pero su enfoque en la autonomía y la defensa de las especificidades canarias sugiere una postura equilibrada sin inclinación clara hacia soberanía monetaria nacional ni adopción explícita de moneda extranjera, por lo que se sitúa en el centro con alta incertidumbre.",
+      "justification_en": "The Canarian Coalition defends the unity of Spain and the Constitution, implying acceptance of the euro as a common currency, but its focus on autonomy and defense of Canarian specificities suggests a balanced stance without clear inclination toward national monetary sovereignty or explicit adoption of foreign currency, thus placing it at the center with high uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

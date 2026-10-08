@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende una mayor autonomía dentro de España y ha apoyado políticas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una preferencia por políticas de redistribución moderada frente a la abolición total de impuestos. No hay evidencia de que defienda la eliminación del sistema tributario ni una redistribución total. La posición refleja un equilibrio entre autonomía fiscal y responsabilidad social dentro del marco constitucional español.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy within Spain and has supported progressive policies such as the euthanasia law and the 'only yes means yes' law, indicating a preference for moderate redistribution over total tax abolition. There is no evidence it advocates for eliminating the tax system or total redistribution. The position reflects a balance between fiscal autonomy and social responsibility within the Spanish constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

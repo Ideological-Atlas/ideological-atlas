@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import { EncyclopediaView } from '@/components/organisms/EncyclopediaView';
+import { ConnectedEncyclopedia } from '@/components/organisms/Connected/ConnectedEncyclopedia';
 import type { Metadata } from 'next';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default function EncyclopediaPage() {
   return (
     <div className="bg-background min-h-screen">
-      <EncyclopediaView />
+      <ConnectedEncyclopedia />
     </div>
   );
 }

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 14,
+      "margin_left": 28,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido nacionalista catalán, pero no documenta una postura sobre trasvases, desalación ni gestión de cuencas. Su ámbito catalán permite inferir solo una leve inclinación hacia decisiones de gestión territorial propia; ese vínculo es indirecto y deja amplia incertidumbre, especialmente sobre su política hídrica concreta.",
+      "justification_en": "The material describes CDC as a Catalan nationalist party but documents no position on water transfers, desalination, or basin management. Its Catalan scope supports only a slight inference in favour of locally controlled territorial decisions; that link is indirect and leaves substantial uncertainty, especially about its specific water policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

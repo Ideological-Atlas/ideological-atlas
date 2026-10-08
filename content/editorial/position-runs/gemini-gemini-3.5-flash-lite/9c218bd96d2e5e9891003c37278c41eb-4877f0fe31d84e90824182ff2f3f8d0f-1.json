@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organizacion defendio posturas asociadas a la izquierda revolucionaria y al socialismo, abogando por la intervencion estatal y la proteccion social frente al modelo capitalista, aunque su actividad principal estuvo centrada en el nacionalismo separatista y la lucha armada. Por ello se situa en el polo de la intervencion social, con cierto margen debido a que su corpus ideologico priorizo la independencia politica por encima de la definicion de politicas economicas detalladas.",
+      "justification_en": "The organization defended positions associated with revolutionary left-wing politics and socialism, advocating for state intervention and social protection against the capitalist model, although its primary activity focused on separatist nationalism and armed struggle. Therefore, it is placed near the social intervention pole, with some margin because its ideological corpus prioritized political independence over detailed economic policy design.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

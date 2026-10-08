@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -32,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante esta etapa histórica en el Estado español, caracterizada por la consolidación del sistema democrático tras la transición, los gabinetes liderados por el Partido Socialista Obrero Español mantuvieron un marco laboral de carácter fuertemente regulado e institucionalizado, heredero de la tradición del socialismo moderado y con un fuerte papel de los grandes sindicatos, alejándose por completo de cualquier noción de flexibilidad total o desregulación extrema propia de economías hiperflexibles contemporáneas. El margen de incertidumbre responde a que, paralelamente a dicha regulación estatutaria, se impulsaron procesos de reconversión industrial y ajustes económicos condicionados por el contexto de crisis internacional que implicaron tensiones con las organizaciones sindicales tradicionales.",
+      "justification_en": "During this historical stage in the Spanish state, characterized by the consolidation of the democratic system following the transition, the cabinets led by the Spanish Socialist Workers' Party maintained a heavily regulated and institutionalized labor framework, inheriting the tradition of moderate socialism and a strong role for major trade unions, completely moving away from any notion of total flexibility or extreme deregulation typical of contemporary hyper-flexible economies. The uncertainty margin accounts for the fact that, alongside this statutory regulation, the administration also promoted industrial restructuring processes and economic adjustments driven by an international crisis context that generated friction with traditional trade union organizations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -78,
+      "margin_left": 10,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El movimiento socialista y la Unión General de Trabajadores mantuvieron un vínculo histórico estrecho con los gabinetes de esta época, promoviendo el derecho de libre asociación y fortaleciendo el papel de los sindicatos frente a cualquier prohibición o restricción severa de la actividad colectiva, la cual había sido característica del régimen dictatorial anterior ya superado. La posición no alcanza el extremo absoluto debido a que la acción de gobierno priorizó la concertación social institucionalizada y la estabilidad macroeconómica en lugar de modelos de afiliación coactiva o impuesta a los trabajadores.",
+      "justification_en": "The socialist movement and the General Union of Workers maintained a close historical link with the cabinets of this era, promoting the right to free association and strengthening the role of trade unions against any prohibition or severe restriction of collective activity, which had been characteristic of the previous dictatorial regime that had been overcome. The position does not reach the absolute extreme because government action prioritized institutionalized social pacts and macroeconomic stability rather than models of forced or imposed worker affiliation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

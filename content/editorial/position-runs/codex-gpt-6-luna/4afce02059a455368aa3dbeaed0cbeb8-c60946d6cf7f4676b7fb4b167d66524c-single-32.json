@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "cf0ae23d924151a588f7d40256292632",
+  "entity_uuid": "4afce02059a455368aa3dbeaed0cbeb8",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La fuente documenta su trayectoria como dirigente sindical de la UGT, pero no recoge una postura suya sobre la monarquía ni permite deducirla con seguridad de ese cargo. Por ello, la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The source documents his career as a UGT trade union leader, but gives no position of his on monarchy and does not allow one to be inferred reliably from that role. The position is therefore centred, with broad uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Pepe_Álvarez"
+      ]
+    }
+  }
+}

@@ -53,7 +53,7 @@ export function AtlasSidebar({ state, actions, loading, onDiscoveryClick, onRest
             <Button
               onClick={onDiscoveryClick}
               variant="primary"
-              disabled={loading.isStructureLoading || state.selectedProgress < 100}
+              disabled={loading.isStructureLoading}
               className="shadow-primary/20 w-full shadow-lg"
             >
               <span className="material-symbols-outlined mr-2">explore</span>

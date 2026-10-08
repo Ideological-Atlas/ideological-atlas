@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 15,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se sitúa en una posición moderada respecto a los modelos de regulación laboral, combinando una defensa del marco estatutario general vigente en España con un perfil de centro que tiende a favorecer la flexibilidad y la adaptación a las peculiaridades económicas insulares y del sector turístico. Su naturaleza como federación policlasista y transversal genera cierto margen de incertidumbre en función de los pactos de gobierno que suscriba.",
+      "justification_en": "The Canarian Coalition occupies a moderate position regarding labor regulation models, combining support for the general statutory framework in Spain with a center profile inclined towards flexibility adapted to insular economic particularities. Its cross-class nature generates some margin of uncertainty depending on its government alliances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -20,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad se encuadra dentro de la normalidad institucional democrática y constitucional española, lo que implica el reconocimiento y respeto de los derechos sindicales legalmente establecidos. No propugna la prohibición de la sindicación ni tampoco esquemas de afiliación forzosa, situándose en una posición de moderación sindical propia de su ideario autonomista y de centro.",
+      "justification_en": "The entity operates within the framework of democratic and constitutional normality in Spain, implying full respect for legally established union rights. It neither advocates for the prohibition of unionization nor for forced affiliation schemes, adopting a moderate stance typical of its autonomist and centrist ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://www.wikidata.org/wiki/Q1104327"
+      ]
+    }
+  }
+}

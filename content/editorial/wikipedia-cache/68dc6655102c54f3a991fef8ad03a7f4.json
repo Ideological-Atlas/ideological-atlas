@@ -1,0 +1,30 @@
+{
+  "uuid": "68dc6655102c54f3a991fef8ad03a7f4",
+  "language": "en",
+  "title": "Nelson Mandela",
+  "expected": "person",
+  "checked": "2026-09-14",
+  "status": "verified",
+  "wikidata_id": "Q8023",
+  "wikipedia_urls": {
+    "en": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+    "es": "https://es.wikipedia.org/wiki/Nelson_Mandela"
+  },
+  "canonical_title": "Nelson Mandela",
+  "canonical_url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+  "descriptions": {
+    "es": {
+      "language": "es",
+      "value": "político y activista sudafricano, presidente de Sudáfrica"
+    },
+    "en": {
+      "language": "en",
+      "value": "President of South Africa and anti-apartheid activist (1918–2013)"
+    }
+  },
+  "pageimage": "Nelson_Mandela_1994.jpg",
+  "revision": 1374505001,
+  "classes": [
+    "Q5"
+  ]
+}

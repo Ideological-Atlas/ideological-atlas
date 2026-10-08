@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó un modelo de economía de mercado con regulación estatal limitada y defendió la iniciativa privada como motor del desarrollo, posicionándose claramente a favor de la libertad de cabildeo frente a intereses económicos organizados, sin prohibir su actividad pero sin promover un acceso absoluto e ilimitado, tal como refleja su participación en la Internacional Liberal y su defensa de políticas económicas abiertas durante los ochenta.",
+      "justification_en": "The CDS supported a market economy with limited state regulation and defended private initiative as the engine of development, clearly favoring lobbying freedom over organized economic interests, without banning such activity but not advocating absolute and unlimited access, as reflected in its membership in Liberal International and its defense of open economic policies during the eighties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -20,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS recibió financiación pública como partido político con representación institucional, pero también buscó activamente aportes privados y alianzas con sectores empresariales, especialmente tras su giro a la derecha a finales de los ochenta, lo que indica una preferencia por un sistema mixto con tendencia ligera hacia lo privado, sin llegar a exclusividad en ninguno de los dos extremos.",
+      "justification_en": "The CDS received public funding as a political party with institutional representation, but also actively sought private contributions and alliances with business sectors, especially after its rightward turn in the late eighties, indicating a preference for a mixed system with a slight tendency toward private funding, without exclusivity in either extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos socialistas de Felipe González (1982-1996), el partido colaboró en el desarrollo del Estado autonómico y las bases de la financiación autonómica, lo que refleja una tendencia hacia la intervención pública en áreas clave, aunque sin llegar a defender una sanidad totalmente socializada. En la etapa del PP (1996-2004), apoyó medidas de control presupuestario y liberalizadoras que facilitaron la adopción del euro, indicando una apertura a reformas de mercado. Esta dualidad de apoyo a gobiernos de izquierda y derecha, con énfasis en la gestión autonómica y el equilibrio presupuestario, sitúa al partido en una posición moderadamente inclinada hacia la izquierda en el eje de sanidad, pero con significativa ambigüedad debido a su carácter transversal y pragmático.",
+      "justification_en": "During Felipe González's socialist governments (1982-1996), the party collaborated in developing the autonomous state and the foundations of autonomous financing, reflecting a tendency toward public intervention in key areas, though without advocating a fully socialized healthcare system. During the PP era (1996-2004), it supported budgetary control and liberalizing measures that facilitated euro adoption, indicating openness to market reforms. This duality of supporting both left and right-wing governments, with emphasis on autonomous management and budgetary balance, places the party in a moderately left-leaning position on the healthcare axis, but with significant ambiguity due to its transversal and pragmatic character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

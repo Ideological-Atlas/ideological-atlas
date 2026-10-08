@@ -187,6 +187,11 @@ class PerformanceApiTestCase(BaseTestCase):
         from app.services.content_cache import get_content
 
         map_ideology_for_calculation(IDEOLOGY_UUID, get_content())
+        from app.services.content_cache import ensure_profiles
+
+        warm = get_content()
+        ensure_profiles(warm)
+        self.assertTrue(warm.ideologies)  # legacy definitions are lazy too
         with (
             patch.object(DynamoTable, "get", side_effect=AssertionError("unexpected read")),
             patch.object(DynamoTable, "query", side_effect=AssertionError("unexpected query")),

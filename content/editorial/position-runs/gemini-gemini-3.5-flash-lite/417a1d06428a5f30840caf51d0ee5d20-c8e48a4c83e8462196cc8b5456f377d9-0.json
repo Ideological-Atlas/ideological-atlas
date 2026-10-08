@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Podemos se sitúa claramente en el ámbito del progresismo social, defendiendo políticas de ampliación de derechos civiles, oposición a leyes restrictivas como las del aborto y apoyo a reivindicaciones feministas y LGTBI desde su fundación tras el movimiento de indignados. El margen refleja su firmeza en estas materias aunque conviva con debates internos propios de coaliciones amplias.",
+      "justification_en": "Podemos is situated firmly within social progressivism, advocating for the expansion of civil rights, opposition to restrictive laws such as those on abortion, and support for feminist and LGTBI demands since its foundation following the indignados movement. The margin reflects its steadfastness in these areas while accommodating internal debates typical of broad coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 78,
+      "margin_left": 7,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "La entidad aboga firmemente por el intervencionismo estatal y la oposición a las políticas de austeridad, proponiendo la defensa de los servicios públicos, la aplicación de preceptos constitucionales de subordinación de la riqueza al interés general y la creación de un parque de vivienda pública. El margen responde a la intensidad de su programa económico intervencionista.",
+      "justification_en": "The entity strongly advocates for state interventionism and opposition to austerity policies, proposing the defense of public services, the application of constitutional precepts subordinating wealth to the general interest, and the creation of public housing. The margin accounts for the intensity of its interventionist economic program.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "En cuanto al eje de estructuración institucional y dirigismo, Podemos defiende la participación ciudadana y mecanismos de democracia directa, combinados con un fuerte aparato organizativo jerárquico y una clara apuesta por la acción desde las instituciones del Estado. El margen se debe a la tensión interna entre la cultura asamblearia de sus orígenes y la centralización de sus sucesivas direcciones.",
+      "justification_en": "Regarding institutional structuring and dirigisme, Podemos defends citizen participation and direct democracy mechanisms, combined with a strong hierarchical organizational apparatus and a clear commitment to action through state institutions. The margin is due to the internal tension between the assembly-based culture of its origins and the centralization of its successive leaderships.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

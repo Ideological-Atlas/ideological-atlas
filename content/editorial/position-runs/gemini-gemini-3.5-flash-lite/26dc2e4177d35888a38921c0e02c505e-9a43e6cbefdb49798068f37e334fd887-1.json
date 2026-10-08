@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -95,
+      "margin_left": 3,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como partido de ideología comunista fundado para superar el sistema capitalista, la organización defiende una intervención estatal profunda en la economía y una tributación elevada sobre los beneficios empresariales para financiar políticas sociales y transformar la estructura económica. Esta postura contrasta radicalmente con cualquier forma de exención o rebaja fiscal a las grandes corporaciones. El margen se debe a la integración en coaliciones amplias donde matizan ocasionalmente su discurso económico pero manteniendo siempre el núcleo anticapitalista.",
+      "justification_en": "As a communist political party founded to overcome the capitalist system, the organization advocates for deep state intervention in the economy and high taxation on corporate profits to finance social policies and transform the economic structure. This stance radically contrasts with any form of tax exemption or reduction for large corporations. The margin is due to its integration into broad coalitions where they occasionally nuance their economic discourse while always maintaining the anti-capitalist core.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Los estatutos y principios programáticos de la formación defienden la justicia social y la progresividad fiscal absoluta, rechazando modelos de cuota fija o igualitaria que penalizan a las rentas más bajas. En su lugar, promueven contribuciones ajustadas estrictamente a los ingresos reales de los contribuyentes. El margen refleja la adaptación táctica de sus propuestas en programas electorales compartidos con otras fuerzas de izquierda en el ámbito parlamentario.",
+      "justification_en": "The statutes and programmatic principles of the organization advocate for social justice and absolute fiscal progressivity, rejecting fixed or egalitarian fee models that penalize lower incomes. Instead, they promote contributions strictly adjusted to the real income of taxpayers. The margin reflects the tactical adaptation of their proposals in shared electoral programs with other left-wing forces in the parliamentary arena.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -85,
+      "margin_left": 8,
+      "margin_right": 7,
+      "provenance": "documented",
+      "justification_es": "La trayectoria ideológica del partido incluye la defensa de medidas de intervención y regulación económica orientadas a corregir desigualdades y desincentivar conductas contrarias al interés público mediante herramientas fiscales, lo que se alinea con el uso de tributos correctivos o intervencionistas. El margen responde a que el peso principal de su discurso se centra en la fiscalidad general de redistribución de la riqueza más que en el detalle técnico de la ingeniería fiscal pigouviana.",
+      "justification_en": "The ideological trajectory of the party includes the defense of economic intervention and regulation measures aimed at correcting inequalities and discouraging behaviors contrary to the public interest through fiscal tools, which aligns with the use of corrective or interventionist taxes. The margin is due to the fact that the main weight of their discourse focuses on general wealth redistribution taxation rather than the technical detail of Pigouvian fiscal engineering.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El modelo defendido por la organización rechaza por completo cualquier dependencia de la caridad o de la fiscalidad voluntaria, exigiendo obligaciones fiscales coactivas, obligatorias y fuertemente progresivas para sostener el sector público y los servicios sociales. El margen estrecho contempla la existencia de debates internos sobre los umbrales máximos de imposición en contextos de alianzas electorales plurales.",
+      "justification_en": "The model defended by the organization completely rejects any reliance on charity or voluntary taxation, demanding coercive, mandatory, and strongly progressive tax obligations to sustain the public sector and social services. The narrow margin allows for internal debates regarding maximum taxation thresholds in contexts of plural electoral alliances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza la violencia de ETA y apuesta por vías exclusivamente pacíficas y políticas para alcanzar sus objetivos, lo que indica una preferencia por la responsabilidad civil individual de agentes públicos cuando actúan fuera de la legalidad, rechazando la impunidad amplia. Su compromiso con la lucha institucional y la democracia participativa sugiere que apoya mecanismos de rendición de cuentas para funcionarios que cometen actos ilícitos.",
+      "justification_en": "Sortu rejects ETA violence and advocates exclusively peaceful and political means to achieve its goals, indicating a preference for individual civil liability of public officers when acting illegally, opposing broad immunity. Its commitment to institutional struggle and participatory democracy suggests support for accountability mechanisms for public officials who commit illicit acts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu se define como heredero de la izquierda abertzale que históricamente ha tenido vínculos con estructuras armadas como ETA, aunque rechaza públicamente la violencia tras su fundación. Su origen y base social reflejan una tradición donde la distinción entre defensa e interior no ha sido estricta, lo que sugiere una tendencia hacia la militarización de la policía civil como herramienta legítima en contextos de conflicto, incluso si actualmente promueve vías pacíficas.",
+      "justification_en": "Sortu presents itself as heir to the abertzale left, which historically had links to armed structures like ETA, although it publicly rejects violence after its founding. Its origins and social base reflect a tradition where the defense-interior distinction has not been strict, suggesting a tendency toward militarization of civil police as a legitimate tool in conflict contexts, even if it currently promotes peaceful means.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende un modelo de sociedad basado en la democracia participativa, la igualdad y los derechos fundamentales, lo que inclina su posición hacia la protección de la privacidad y frente a la recolección masiva de datos biométricos. Aunque no hay declaraciones explícitas sobre bases de datos de ADN, su ideología feminista, socialista y libertaria sugiere escepticismo frente a vigilancia estatal invasiva, favoreciendo límites a la recolección de datos sin condena.",
+      "justification_en": "Sortu advocates for a society based on participatory democracy, equality, and fundamental rights, which inclines its position toward protecting privacy and opposing mass biometric data collection. Although there are no explicit statements on DNA databases, its feminist, socialist, and libertarian ideology suggests skepticism toward invasive state surveillance, favoring limits on data collection without conviction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

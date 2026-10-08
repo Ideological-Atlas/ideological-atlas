@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 0,
+      "margin_left": 24,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "CDC se definía como nacionalista catalana y liberal, y se articulaba como una formación transversal capaz de reunir sectores desde la izquierda hasta la derecha. El material no concreta posiciones propias sobre cuestiones sociales que permitan ubicarla con seguridad en este eje; esos rasgos documentados sugieren una orientación social difícil de determinar, por lo que el margen es amplio a ambos lados.",
+      "justification_en": "CDC was described as Catalan nationalist and liberal, and as a broad, cross-spectrum formation bringing together sectors from left to right. The material gives no specific social-policy positions that would securely place the party on this axis; those documented traits suggest that its social orientation is difficult to determine, so the uncertainty margin is broad on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a Democracia Nacional como un partido de extrema derecha y nacionalista identitario, pero no documenta una postura sobre los pisos turísticos ni aporta un rasgo de su familia política que permita inferirla. Por ello, no hay base para inclinar la posición hacia ninguno de los dos polos y la incertidumbre es máxima en ambas direcciones.",
+      "justification_en": "The available information describes National Democracy as a far-right, identitarian nationalist party, but documents no position on tourist apartments and offers no feature of its political family from which to infer one. There is therefore no basis for leaning toward either pole, and uncertainty is maximal in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

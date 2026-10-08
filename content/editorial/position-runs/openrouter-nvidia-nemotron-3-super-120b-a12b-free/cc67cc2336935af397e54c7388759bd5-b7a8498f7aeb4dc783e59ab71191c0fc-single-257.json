@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado la aplicación del artículo 155 en Cataluña, lo que indica una postura favorable a la unidad estatal y contraria a movimientos independentistas. Aunque defiende la autonomía de Canarias dentro de España, no apoya la autodeterminación ni la independencia, lo que sitúa su posición más cercana a la autonomía bajo soberanía marroquí que a un referéndum que incluya la independencia.",
+      "justification_en": "The Canarian Coalition supported the application of Article 155 in Catalonia, indicating a pro-unity stance and opposition to independence movements. While it advocates for Canarian autonomy within Spain, it does not support self-determination or independence, placing its position closer to autonomy under Moroccan sovereignty than to a referendum including independence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://www.wikidata.org/wiki/Q1104327"
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -78,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como izquierda abertzale y socialista, apoyando la independencia y los intereses de los trabajadores vascos. Su ideología se alineó con modelos laborales protegidos y colectivistas, rechazando la flexibilización neoliberal. Esto indica una fuerte preferencia por el modelo laboral rígido frente a la total flexibilidad.",
+      "justification_en": "Herri Batasuna defined itself as left-wing abertzale and socialist, supporting independence and the interests of Basque workers. Its ideology aligned with protected and collectivist labor models, rejecting neoliberal flexibilization. This indicates a strong preference for the rigid labor model over total flexibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna tenía fuertes vínculos con movimientos sindicales abertzales y apoyaba la organización de los trabajadores como herramienta de transformación social. Su ideología promovía la sindicación como derecho y medio de lucha, rechazando cualquier prohibición. Esto refleja una clara posición a favor de la sindicación y en contra de su prohibición total.",
+      "justification_en": "Herri Batasuna had strong ties to abertzale labor movements and supported worker organization as a tool for social transformation. Its ideology promoted unionization as a right and means of struggle, rejecting any prohibition. This reflects a clear position in favor of unionization and against its total prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna",
+        "https://www.wikidata.org/wiki/Q2748435"
+      ]
+    }
+  }
+}

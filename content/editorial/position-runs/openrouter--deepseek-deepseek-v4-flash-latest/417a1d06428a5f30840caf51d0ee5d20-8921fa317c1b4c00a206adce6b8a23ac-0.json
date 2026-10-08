@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": -56,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "El partido defiende la participación ciudadana y la democracia directa como mecanismos de decisión, pero no ha cuestionado la existencia de elecciones representativas. Su énfasis en la participación y la consulta popular lo aleja del extremo izquierdo, aunque su retórica contra el régimen del 78 y su defensa de la soberanía popular lo sitúan claramente en la izquierda de este eje.",
+      "justification_en": "The party advocates citizen participation and direct democracy as decision-making mechanisms, but has not questioned the existence of representative elections. Its emphasis on participation and popular consultation distances it from the far left, although its rhetoric against the '78 regime and its defense of popular sovereignty place it clearly on the left of this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": -34,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Podemos aboga por una intervención pública fuerte en la economía para garantizar servicios públicos y revertir recortes, pero no defiende una planificación estatal absoluta ni la abolición del mercado. Su programa incluye nacionalizaciones selectivas y regulación, lo que lo sitúa en la izquierda moderada de este eje, con margen hacia posiciones más estatistas por su retórica anti-austeridad.",
+      "justification_en": "Podemos advocates strong public intervention in the economy to guarantee public services and reverse cuts, but does not defend absolute state planning or the abolition of the market. Its program includes selective nationalizations and regulation, placing it on the moderate left of this axis, with margin towards more statist positions due to its anti-austerity rhetoric.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": -22,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Podemos ha defendido la planificación de infraestructuras públicas y la protección de los servicios públicos, pero no propone un modelo de planificación centralizada de toda la infraestructura. Su enfoque en la participación ciudadana y la descentralización sugiere una posición intermedia, con ligera inclinación a la izquierda.",
+      "justification_en": "Podemos has defended the planning of public infrastructure and the protection of public services, but does not propose a model of centralized planning of all infrastructure. Its focus on citizen participation and decentralization suggests an intermediate position, with a slight leftward inclination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+      "value": 21,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende el Estado constitucionalista y el respeto a la legalidad, aunque ha criticado aspectos de la Constitución española y ha propuesto reformas. No promueve un estado sin leyes, sino una profundización democrática, por lo que se sitúa ligeramente a la derecha del centro de este eje.",
+      "justification_en": "Podemos defends the constitutionalist state and respect for legality, although it has criticized aspects of the Spanish Constitution and proposed reforms. It does not promote a lawless state, but a deepening of democracy, so it is placed slightly to the right of the center of this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": -18,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos ha defendido el derecho a decidir en Cataluña y ha mostrado apoyo a referendos de autodeterminación, lo que lo inclina hacia el secesionismo promovido, aunque no lo promueve activamente como partido. Su postura es más de respeto a la autodeterminación que de impulso secesionista, pero claramente a la izquierda en este eje.",
+      "justification_en": "Podemos has defended the right to decide in Catalonia and has shown support for self-determination referendums, which leans it towards promoted secessionism, although it does not actively promote it as a party. Its stance is more about respecting self-determination than promoting secession, but clearly on the left of this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": 12,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Podemos no aboga por un estado policial ni por la abolición de las fuerzas de seguridad. Defiende la reforma de las fuerzas de seguridad y la garantía de derechos, lo que lo sitúa cerca del centro, ligeramente hacia la derecha por su aceptación del orden constitucional.",
+      "justification_en": "Podemos does not advocate a police state nor the abolition of security forces. It defends the reform of security forces and the guarantee of rights, placing it near the center, slightly to the right due to its acceptance of the constitutional order.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

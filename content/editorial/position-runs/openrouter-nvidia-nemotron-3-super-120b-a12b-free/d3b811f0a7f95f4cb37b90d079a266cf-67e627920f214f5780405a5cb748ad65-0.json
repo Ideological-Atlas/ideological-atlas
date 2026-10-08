@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de orden público que equilibraban la eficacia en la recuperación de viviendas ocupadas con el respeto a garantías judiciales básicas, sin llegar a promover desalojos administrativos rápidos ni exigir autorización judicial previa en todos los casos, como se refleja en su enfoque durante los gobiernos locales donde participó, especialmente en la segunda mitad de los años ochenta",
+      "justification_en": "The CDS supported public order policies that balanced efficiency in recovering occupied housing with respect for basic judicial guarantees, without promoting rapid administrative evictions or requiring prior judicial authorization in all cases, as reflected in its approach during local governments where it participated, especially in the second half of the nineteen eighties",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró reticencia hacia el uso de fuerza letal o químicos en manifestaciones, favoreciendo la negociación y la desescalada, especialmente tras los episodios de tensión social de finales de los años ochenta, cuando priorizó el diálogo sobre la represión directa, aunque no llegó a prohibir explícitamente estos medios en su programa",
+      "justification_en": "The CDS showed reluctance toward the use of lethal force or chemical agents in demonstrations, favoring negotiation and de-escalation, especially after the social tension episodes of the late nineteen eighties, when it prioritized dialogue over direct repression, although it did not explicitly prohibit these means in its program",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía una policía urbana con capacidad de respuesta adecuada pero no excesivamente armada, apoyando la presencia estatal en espacios públicos sin llegar a endorsar una fuerza rutinariamente letal ni promover una desarme total de la policía de proximidad, como se desprende de sus propuestas de seguridad urbana durante los años noventa",
+      "justification_en": "The CDS advocated for an urban police with adequate response capability but not excessively armed, supporting state presence in public spaces without endorsing a routinely lethal force nor promoting total disarmament of community police, as seen in its urban security proposals during the nineteen nineties",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS rechazó la doctrina del castillo como principio jurídico general, defendiendo siempre la proporcionalidad en el uso de la fuerza y el deber de retirada cuando fuera posible, alineándose con el enfoque del Estado de derecho vigente en la democracia española tras la transición, sin apoyar excepciones amplias a la defensa legítima",
+      "justification_en": "The CDS rejected the castle doctrine as a general legal principle, always defending proportionality in the use of force and the duty to retreat when possible, aligning with the rule of law approach in Spanish democracy after the transition, without supporting broad exceptions to legitimate defense",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS no se opuso de forma ideológica a la gestión privada de servicios penitenciarios en casos específicos, siempre que estuviera bajo estricta supervisión pública y con fines de reinserción, pero tampoco promovió activamente las cárceles privadas con fines de lucro, manteniendo una posición pragmática durante los años noventa",
+      "justification_en": "The CDS did not ideologically oppose private management of penitentiary services in specific cases, as long as it was under strict public supervision and aimed at rehabilitation, but it also did not actively promote for-profit private prisons, maintaining a pragmatic stance during the nineteen nineties",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS aceptó la colaboración con agencias de seguridad privadas en complemento de las fuerzas públicas, especialmente en vigilancia de eventos y protección de instalaciones, pero siempre subordinada al monopolio estatal de la coerción y sin apoyar su sustitución, como se vio en sus propuestas de seguridad urbana durante los años ochenta y noventa",
+      "justification_en": "The CDS accepted collaboration with private security agencies as a complement to public forces, especially in event surveillance and facility protection, but always subordinate to the state monopoly on coercion and without supporting its replacement, as seen in its urban security proposals during the nineteen eighties and nineties",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró preocupación por el riesgo de vigilancia biométrica masiva en espacios públicos, defendiendo el derecho al anonimato relativo y limitaciones al uso de tecnologías de identificación sin causa justificada, especialmente tras los debates sobre identidad y privacidad de mediados de los años noventa",
+      "justification_en": "The CDS showed concern about the risk of mass biometric surveillance in public spaces, defending the right to relative anonymity and limitations on the use of identification technologies without justified cause, especially after the debates on identity and privacy of the mid nineteen nineties",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": -10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó el derecho a negar la identificación en ausencia de sospecha razonable, criticando los registros preventivos arbitrarios, pero aceptó la identificación preventiva en contextos de amenaza concreta o investigación judicial, manteniendo un equilibrio entre seguridad pública y libertades individuales durante su presencia institucional",
+      "justification_en": "The CDS supported the right to refuse identification in the absence of reasonable suspicion, criticizing arbitrary preventive registries, but accepted preventive identification in contexts of concrete threat or judicial investigation, maintaining a balance between public security and individual freedoms during its institutional presence",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

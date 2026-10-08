@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un control fronterizo civil y administrativo, alineado con su postura progresista, europeísta y de defensa de la autonomía dentro del Estado de derecho español. Su apoyo a políticas de integración europea y cooperación institucional refleja una preferencia por la gestión civil de las fronteras, sin indicios de apoyo a su militarización. La evidencia proviene de su ideología declarada y su participación en gobiernos que han mantenido enfoques no militarizados en asuntos de fronteras y migración.",
+      "justification_en": "Canarian Coalition supports civil and administrative border control, consistent with its progressive, Europeanist stance and defense of autonomy within the Spanish rule of law. Its backing of European integration and institutional cooperation reflects a preference for civil management of borders, without evidence of supporting militarization. The evidence comes from its declared ideology and participation in governments maintaining non-militarized approaches to borders and migration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

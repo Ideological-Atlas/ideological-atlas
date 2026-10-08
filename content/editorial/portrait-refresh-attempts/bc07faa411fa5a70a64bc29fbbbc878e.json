@@ -1,0 +1,9 @@
+{
+  "id": "bc07faa411fa5a70a64bc29fbbbc878e",
+  "name": "Albert Rivera",
+  "reference": "content/fixtures/connected-media/bc07faa411fa5a70a64bc29fbbbc878e-original.jpg",
+  "prompt": "Use case: identity-preserve. Create one refined editorial portrait of Albert Rivera for an educational political encyclopedia, using the supplied photograph strictly as identity reference. Preserve actual face shape, hairline, hairstyle, eyes, nose, mouth, age, expression, beard, glasses and clothing. Highly recognizable black-and-white portrait, realistic proportions, fine pencil and ink shading and grayscale tonal modelling. Isolated head and shoulders only. Square composition, centered bust, whole hair visible, generous 6% margin above and beside head, shoulders tapering at bottom. Detailed face clearly readable at thumbnail size. Output transparent PNG with genuine alpha channel for ALL background pixels. Keep face, clothing, white highlights and grayscale subject fully opaque. No scenery, hands, microphones, other people, text, border, watermark, coloured pixels or checkerboard pattern. Neutral documentary treatment.",
+  "tool": "built-in image_gen",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-cf4a09d8-0b92-46b0-81d0-66d5e57ce000.png",
+  "status": "generated"
+}

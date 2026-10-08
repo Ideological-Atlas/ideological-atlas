@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido de carácter conservador y regionalista que ha mantenido históricamente alianzas y sintonía con las derechas españolas, la formación defiende posturas de corte liberal-conservador en el ámbito económico y socioeconómico, inclinándose moderadamente hacia la flexibilidad de mercado y la iniciativa empresarial en lugar de modelos intervencionistas estrictos. Se ha estimado este valor debido a su adscripción al centroderecha, situándose el margen ante la ausencia de discursos detallados y exclusivos sobre la regulación específica del estatuto laboral frente a la gig economy en los textos aportados.",
+      "justification_en": "As a conservative and regionalist party that has historically maintained alliances and affinity with the Spanish right, the organization defends liberal-conservative stances in the economic and socioeconomic fields, leaning moderately towards market flexibility and business initiative rather than strict interventionist models. This value has been estimated due to its affiliation with the center-right, while the margin accounts for the absence of detailed and exclusive discourse on the specific regulation of labor statutes versus the gig economy in the provided texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": 15,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Enmarcado dentro de una ideología conservadora y de centro-derecha, el partido no promueve modelos de sindicación forzosa, orientándose más bien hacia la defensa de posturas liberales y de moderación en las organizaciones colectivas, aunque tampoco propugna la prohibición total de la sindicación por enmarcarse en un contexto democrático constitucional. El margen de incertidumbre responde a que el núcleo principal de su discurso programático e histórico gira en torno a la identidad foral y el regionalismo navarro en lugar de desarrollar extensas doctrinas sobre el asociacionismo sindical obrero.",
+      "justification_en": "Framed within a conservative and center-right ideology, the party does not promote forced unionization models, leaning instead towards the defense of liberal stances and moderation in collective organizations, while not advocating for the total prohibition of unionization either, given its constitutional democratic context. The margin of uncertainty reflects the fact that the main core of its programmatic and historical discourse revolves around regional identity and Navarrese regionalism rather than developing extensive doctrines on labor union associationism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

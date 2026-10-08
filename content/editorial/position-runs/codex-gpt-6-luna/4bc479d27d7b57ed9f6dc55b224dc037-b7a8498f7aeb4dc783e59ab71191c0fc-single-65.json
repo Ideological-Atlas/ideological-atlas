@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "18ab393629a74375b4aa351cd8ce9a9d": {
+      "value": 8,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La caracterización del partido como nacionalista identitario y su vínculo con Agrupación Nacional apuntan débilmente a priorizar el interés nacional, lo que sugiere una inclinación comercial moderada. Las fuentes no documentan una postura concreta sobre derechos humanos, democracia o diplomacia económica, por lo que la inferencia es incierta.",
+      "justification_en": "The party’s description as identitarian nationalist and its link to National Rally weakly suggest prioritising national interest, pointing to a modest commercial tilt. The sources document no specific position on human rights, democracy, or economic diplomacy, so this family-based inference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

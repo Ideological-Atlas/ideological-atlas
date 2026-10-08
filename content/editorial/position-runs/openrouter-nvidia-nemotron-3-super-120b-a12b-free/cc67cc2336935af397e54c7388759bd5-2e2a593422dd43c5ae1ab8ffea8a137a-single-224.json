@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un salario mínimo universal y ha apoyado medidas progresistas en materia laboral, como la ley del 'sólo sí es sí' y la ley de eutanasia, lo que indica una preferencia por políticas de igualdad y derechos sociales universales. Su ideología progresista y su defensa de la autonomía dentro de un marco de solidaridad con otras regiones españolas respaldan una posición favorable al salario mínimo universal frente a reducciones segmentadas por edad.",
+      "justification_en": "Canarian Coalition supports a universal minimum wage and has backed progressive labour measures such as the 'only yes means yes' law and the euthanasia law, indicating a preference for equality-focused and universal social policies. Its progressive ideology and defence of autonomy within a framework of solidarity with other Spanish regions support a position favouring a universal minimum wage over age-based reductions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

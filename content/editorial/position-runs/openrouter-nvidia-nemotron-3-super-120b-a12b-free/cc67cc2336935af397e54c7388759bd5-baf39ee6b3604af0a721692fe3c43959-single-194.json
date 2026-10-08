@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8e043d8b655c4e7bb91900e6e04158e3": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha defendido históricamente la protección del patrimonio cultural y natural de las islas como parte de su identidad nacionalista y autonomista, priorizando la conservación frente a proyectos de modernización que amenacen el entorno, aunque acepta desarrollos sostenibles compatibles con el territorio. La evidencia muestra su postura equilibrada pero inclinada hacia la preservación del patrimonio frente a la demolición libre.",
+      "justification_en": "The Canarian Coalition has historically defended the protection of the islands' cultural and natural heritage as part of its nationalist and autonomist identity, prioritizing conservation over modernization projects that threaten the environment, while accepting sustainable developments compatible with the territory. The evidence shows a balanced but preservation-leaning stance toward heritage over unrestricted demolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

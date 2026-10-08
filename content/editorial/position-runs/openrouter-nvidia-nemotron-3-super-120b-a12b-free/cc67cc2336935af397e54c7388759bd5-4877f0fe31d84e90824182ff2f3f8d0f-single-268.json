@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado medidas progresistas en materia de derechos sociales, como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una posición favorable a mejoras en prestaciones sociales, incluyendo pensiones, por encima de la mera congelación nominal. Sin embargo, su carácter centrista y su enfoque en la autonomía y la gestión de recursos insulares, sin un enfoque explícitamente de izquierda en política económica, limita su compromiso con aumentos reales significativos por encima de los precios. Esto sitúa su posición en un terreno moderadamente progresista, pero no extremo, en el eje de actualización de pensiones.",
+      "justification_en": "Canarian Coalition has supported progressive social measures such as the euthanasia law and the 'only yes means yes' law, indicating a favorable stance toward improving social benefits, including pensions, above nominal freezing. However, its centrist character and focus on autonomy and insular resource management, without an explicitly left-wing economic stance, limit its commitment to significant real increases above inflation. This places its position in a moderately progressive range, but not extreme, on the pension uprating axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

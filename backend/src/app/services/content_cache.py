@@ -32,7 +32,11 @@ class Content:
     religions: dict[str, dict[str, Any]] = field(default_factory=dict)
     countries: dict[int, dict[str, Any]] = field(default_factory=dict)
     regions: dict[int, dict[str, Any]] = field(default_factory=dict)
-    ideologies: dict[str, dict[str, Any]] = field(default_factory=dict)
+    relations: list[dict[str, Any]] = field(default_factory=list)
+    entities: dict[str, dict[str, Any]] = field(default_factory=dict)
+    profiles: dict[str, dict[str, Any]] = field(default_factory=dict)
+    sources: dict[str, dict[str, Any]] = field(default_factory=dict)
+    entity_relations: dict[str, dict[str, Any]] = field(default_factory=dict)
     rules: list[dict[str, Any]] = field(default_factory=list)
     section_rules: dict[str, list[dict[str, Any]]] = field(default_factory=dict, init=False)
     axis_rules: dict[str, list[dict[str, Any]]] = field(default_factory=dict, init=False)
@@ -45,6 +49,27 @@ class Content:
         default_factory=OrderedDict, repr=False
     )
     prepared_lock: Any = field(default_factory=threading.Lock, repr=False)
+    # The legacy ideology definitions are ~79k rows. Loading them on every cold
+    # start made the connected catalogue wait minutes, so they are fetched the
+    # first time the questionnaire or the panel actually asks for them.
+    _ideologies: dict[str, dict[str, Any]] = field(default_factory=dict, repr=False)
+    _ideologies_loaded: bool = field(default=False, repr=False)
+    _ideologies_lock: Any = field(default_factory=threading.Lock, repr=False)
+    _profiles_loaded: bool = field(default=False, repr=False)
+    _profiles_lock: Any = field(default_factory=threading.Lock, repr=False)
+
+    @property
+    def ideologies(self) -> dict[str, dict[str, Any]]:
+        if self._ideologies:
+            self._ideologies_loaded = True
+            return self._ideologies
+        if not self._ideologies_loaded:
+            with self._ideologies_lock:
+                if not self._ideologies_loaded:
+                    for item in _load_partition("CONTENT#IDEOLOGY"):
+                        self._ideologies[item["uuid"]] = item
+                    self._ideologies_loaded = True
+        return self._ideologies
 
     def __post_init__(self) -> None:
         self.build_rule_indexes()
@@ -56,6 +81,8 @@ class Content:
         self.conditioner_target_rules = {}
 
         for rule in self.rules:
+            if not rule.get("active", True):
+                continue
             kind = rule.get("kind")
             if kind == "section":
                 self.section_rules.setdefault(rule["owner_uuid"], []).append(rule)
@@ -81,7 +108,11 @@ class Content:
         return sorted(items, key=lambda item: item.get("created", ""))
 
     def axes_of(self, section_uuid: str) -> list[dict[str, Any]]:
-        items = [item for item in self.axes.values() if item.get("section_uuid") == section_uuid]
+        items = [
+            item
+            for item in self.axes.values()
+            if item.get("section_uuid") == section_uuid and item.get("visible", True)
+        ]
         return sorted(items, key=lambda item: item.get("created", ""))
 
     def conditioners_of(self, complexity_uuid: str) -> list[dict[str, Any]]:
@@ -107,7 +138,11 @@ class Content:
             relevant.update(new_ids)
             pool = set(new_ids)
 
-        conditioners = [self.conditioners[uuid] for uuid in relevant if uuid in self.conditioners]
+        conditioners = [
+            self.conditioners[uuid]
+            for uuid in relevant
+            if uuid in self.conditioners and self.conditioners[uuid].get("visible", True)
+        ]
         return sorted(conditioners, key=lambda item: item.get("created", ""))
 
     def axis_definition_complexity(self, axis_uuid: str) -> tuple[str | None, str | None]:
@@ -205,13 +240,52 @@ def _load_content(version: str) -> Content:
         content.countries[int(item["id"])] = item
     for item in _load_partition("CONTENT#REGION"):
         content.regions[int(item["id"])] = item
-    for item in _load_partition("CONTENT#IDEOLOGY"):
-        content.ideologies[item["uuid"]] = item
+    content.relations = _load_partition("CONTENT#RELATION")
+    for kind, collection in (
+        ("ENTITY", content.entities),
+        ("SOURCE", content.sources),
+        ("ENTITYRELATION", content.entity_relations),
+    ):
+        for item in _load_partition(f"CONTENT#{kind}"):
+            collection[item["uuid"]] = item
 
     content.rules = _load_partition("CONTENT#RULE")
     content.build_rule_indexes()
     content.rebuild_conditioner_complexities()
     return content
+
+
+def ensure_profiles(content: Content) -> dict[str, dict[str, Any]]:
+    """Load the profile partition on first use.
+
+    A published profile carries every documented axis, so the partition is the
+    heaviest read of the catalogue. The encyclopedia only needs entities, and
+    the comparison loads profiles when it actually compares them.
+    """
+    if not content._profiles_loaded:
+        if content.profiles:
+            content._profiles_loaded = True
+            return content.profiles
+        with content._profiles_lock:
+            if not content._profiles_loaded:
+                for item in _load_partition("CONTENT#PROFILE"):
+                    content.profiles[item["uuid"]] = item
+                content._profiles_loaded = True
+    return content.profiles
+
+
+_profile_items: dict[str, dict[str, Any] | None] = {}
+
+
+def get_profile(profile_uuid: str) -> dict[str, Any] | None:
+    """Read one profile directly; the entity item keeps the pointer.
+
+    The entity detail and the single-profile comparison only need the requested
+    profile, so they must not pay for the whole profile partition.
+    """
+    if profile_uuid not in _profile_items:
+        _profile_items[profile_uuid] = table().get(pk=f"PROFILE#{profile_uuid}", sk="META")
+    return _profile_items[profile_uuid]
 
 
 def get_content(force_reload: bool = False) -> Content:
@@ -240,6 +314,7 @@ def invalidate_content() -> None:
     with _cache_lock:
         _cached_content = None
         _version_checked_at = float("-inf")
+        _profile_items.clear()
 
 
 @lru_cache

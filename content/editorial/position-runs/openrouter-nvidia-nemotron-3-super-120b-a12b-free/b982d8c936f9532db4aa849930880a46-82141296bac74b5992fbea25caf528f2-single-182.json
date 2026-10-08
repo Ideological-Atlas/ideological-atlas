@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras y de control presupuestario del Gobierno de José María Aznar que permitieron la incorporación de España en la primera fase de adopción del euro, así como colaboró con gobiernos socialistas y del PP para formar gobierno, indicando una postura favorable a la libertad de cabildeo y alianzas pragmáticas con grupos de presión económicos e institucionales.",
+      "justification_en": "The party supported liberalizing and budget control measures of José María Aznar's government that enabled Spain's entry into the euro's first phase, and collaborated with socialist and PP governments to form government, indicating a favorable stance toward lobbying freedom and pragmatic alliances with economic and institutional pressure groups.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

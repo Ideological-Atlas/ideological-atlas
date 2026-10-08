@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 12,
+      "margin_left": 27,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como nacionalista catalana y liberal, y señala su apoyo a medidas liberalizadoras y de control presupuestario. Esos rasgos permiten inferir una inclinación débil hacia el polo de los servicios, pero no documentan una postura concreta sobre turismo o reindustrialización; por ello, la incertidumbre es amplia.",
+      "justification_en": "The material describes CDC as Catalan nationalist and liberal, and notes its support for liberalising measures and budgetary control. These traits allow a weak inference towards the services pole, but do not document a specific position on tourism or reindustrialisation; uncertainty is therefore wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

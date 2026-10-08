@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b661dacb304439e885940ed3a39f699": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definía como organización de izquierda abertzale y socialista, con objetivos de transformación social y económica que incluían la redistribución de la riqueza y la crítica a la acumulación patrimonial. Su ideología apoyaba medidas fiscales progresivas y redistributivas, lo que indica una posición cercana a la confiscación total de herencias como herramienta de igualdad, aunque sin evidencia explícita de apoyo a la abolición absoluta de la herencia privada.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale and socialist organization, aiming for social and economic transformation through wealth redistribution and criticism of patrimonial accumulation. Its ideology supported progressive and redistributive fiscal measures, indicating a position close to total inheritance confiscation as a tool for equality, though without explicit evidence of supporting the absolute abolition of private inheritance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Como partido de izquierda con raíces en el movimiento obrero y nacionalista vasco, Herri Batasuna apoyaba el control estatal sobre la economía y la transparencia fiscal como medios para luchar contra el fraude y el capitalismo. Su alianza con movimientos que denunciaban la evasión fiscal y su enfoque en la justicia social indican una preferencia por la trazabilidad fiscal total, aunque sin pronunciamientos explícitos sobre la eliminación del dinero físico.",
+      "justification_en": "As a left-wing party with roots in the labor movement and Basque nationalism, Herri Batasuna supported state control over the economy and fiscal transparency as tools to combat fraud and capitalism. Its alliances with movements denouncing tax evasion and its focus on social justice indicate a preference for total fiscal traceability, though without explicit pronouncements on eliminating physical money.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía una política fiscal progresiva y redistributiva, crítica con las rentas pasivas y la especulación inmobiliaria. Aunque no hay registros explícitos sobre su posición en el impuesto al alquiler, su ideología socialista y abertzale, orientada a gravar las rentas no trabajadas, sugiere apoyo a un gravamen elevado sobre los ingresos por alquiler como medio de redistribución y control del mercado inmobiliario.",
+      "justification_en": "Herri Batasuna defended a progressive and redistributive fiscal policy, critical of passive income and real estate speculation. Although there are no explicit records of its stance on rental taxation, its socialist and abertzale ideology, oriented toward taxing unearned income, suggests support for a high levy on rental income as a means of redistribution and real estate market control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "59cc433959e443a09d05011242661886": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna era independentista y rechazaba los fueros y el concierto económico como formas de privilegios que perpetuaban la desigualdad dentro del Estado español. Su objetivo era la construcción de un Estado vasco unitario y socialista, lo que implica una defensa de la igualdad fiscal jacobina y la eliminación de regímenes especiales como el concierto, alineándose claramente con el polo izquierdo del eje.",
+      "justification_en": "Herri Batasuna was pro-independence and rejected the fueros and the economic agreement as forms of privilege perpetuating inequality within the Spanish State. Its goal was the construction of a unitary and socialist Basque State, implying support for jacobin fiscal equality and the abolition of special regimes like the agreement, clearly aligning with the left pole of this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna criticaba los paraísos fiscales y la evasión de impuestos como instrumentos del capitalismo y el imperialismo. Su ideología de izquierda y su apoyo a la justicia fiscal global lo llevan a rechazar la competencia fiscal desenfrenada y a favor de medidas que limiten los paraísos fiscales, aunque sin evidencia de apoyo explícito a un modelo universal tipo FATCA.",
+      "justification_en": "Herri Batasuna criticized tax havens and tax evasion as instruments of capitalism and imperialism. Its left-wing ideology and support for global fiscal justice lead it to reject unbridled fiscal competition and favor measures limiting tax havens, though without explicit evidence of support for a universal FATCA-type model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización se opuso a los privilegios fiscales para extranjeros y élites, considerando que el régimen de 'Non-Dom' o similares beneficiaba a las clases acomodadas y atentaba contra la igualdad. Su ideología socialista y abertzale la lleva a rechazar cualquier régimen que permita la exención fiscal basada en la residencia, aunque no hay documentos que muestren una posición explícita sobre la abolición total del estatus.",
+      "justification_en": "The organization opposed fiscal privileges for foreigners and elites, considering that the 'Non-Dom' regime or similar benefited the wealthy and undermined equality. Its socialist and abertzale ideology leads it to reject any regime allowing tax exemption based on residence, though no documents show an explicit position on the total abolition of the status.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": -55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna apoyaba reformas fiscales que gravaran la riqueza inmobiliaria y la propiedad no productiva, influenciada por sus raíces en la izquierda socialista y su crítica al capitalismo. Aunque no hay evidencia de apoyo explícito al georgismo, su posición frente a la especulación inmobiliaria y la renta de la tierra sugiere una simpatía por impuestos que graven el valor de la propiedad, por lo que se sitúa cerca del polo izquierdo pero sin llegar al extremo.",
+      "justification_en": "Herri Batasuna supported fiscal reforms that taxed real estate wealth and non-productive property, influenced by its socialist left-wing roots and criticism of capitalism. Although there is no explicit evidence of support for Georgism, its stance against real estate speculation and land rent suggests sympathy for taxes on property value, placing it near the left pole but not at the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna rechazaba los impuestos regresivos y apoyaba la progresividad fiscal como herramienta de justicia social. El impuesto de capitación (Poll Tax) es un ejemplo paradigmático de regresividad, por lo que la organización se opuso claramente a dicho modelo. Su apoyo a impuestos progresivos sobre el valor catastral, como el Council Tax reevaluado, refleja su ideología de redistribución y equidad, situándola fuertemente en el polo izquierdo.",
+      "justification_en": "Herri Batasuna rejected regressive taxes and supported fiscal progressivity as a tool for social justice. The Poll Tax is a paradigmatic example of regressivity, so the organization clearly opposed this model. Its support for progressive taxes on cadastral value, such as the revalued Council Tax, reflects its ideology of redistribution and equity, placing it firmly on the left pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó medidas económicas para mejorar la situación de los pobres y una mayor equidad en la distribución del ingreso, como parte de su estrategia electoral en 1986, pero no propuso un ingreso mínimo vital perpetuo ni rechazó totalmente las ayudas económicas individuales, manteniendo una posición centrista y moderada en política social.",
+      "justification_en": "The CDS supported economic measures to improve the lot of the poor and advocated for a more equitable distribution of income as part of its 1986 electoral strategy, but did not propose a perpetual minimum vital income nor completely reject individual economic aid, maintaining a centrist and moderate stance on social policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

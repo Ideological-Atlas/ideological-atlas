@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una postura moderada respecto a la pena de muerte, alineada con su ideología liberal y su participación en gobiernos estatales que apoyaron su abolición progresiva en España, sin llegar a posiciones abolicionistas radicales ni defensivas de su aplicación extensiva.",
+      "justification_en": "The party maintained a moderate stance on the death penalty, aligned with its liberal ideology and participation in state governments that supported its progressive abolition in Spain, without taking either radically abolitionist positions or defending its extensive use.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

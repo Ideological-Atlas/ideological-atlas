@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Teruel Existe se define fundamentalmente como una plataforma regionalista orientada a combatir la despoblación y mejorar infraestructuras y servicios públicos en el territorio, sin centrar su discurso político ni su actividad institucional en debates de política económica general como el modelo laboral o la flexibilidad de la contratación, lo que impide situarlo de manera directa en este eje ideológico y justifica una posición neutral con amplio margen.",
+      "justification_en": "Teruel Existe is primarily defined as a regionalist platform focused on fighting depopulation and improving infrastructure and public services in the territory, without centering its political discourse or institutional activity on general economic policy debates such as labor models or employment flexibility, preventing a direct placement on this ideological axis and justifying a neutral position with a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La organización no ha desarrollado posturas públicas ni iniciativas legislativas específicas relativas a la obligatoriedad o prohibición absoluta de la sindicación de los trabajadores, dado que su eje prioritario de actuación gira estrictamente en torno a las reivindicaciones territoriales de la España vaciada, lo que obliga a adoptar una posición intermedia de indeterminación con un amplio margen de incertidumbre.",
+      "justification_en": "The organization has not developed public stances or specific legislative initiatives regarding the mandatory nature or absolute prohibition of worker unionization, given that its primary axis of action revolves strictly around territorial demands of the empty Spain, making it necessary to adopt an intermediate position of indetermination with a wide uncertainty margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad no expresa una posición clara sobre el futuro político del Sáhara Occidental en el material proporcionado, por lo que se infiere una postura neutral basada en su enfoque progresista y de izquierdas, que tiende a priorizar derechos humanos y autodeterminación en contextos de conflicto, pero sin compromiso explícito en este asunto específico.",
+      "justification_en": "The entity does not express a clear position on the political future of Western Sahara in the provided material, so a neutral stance is inferred based on its progressive and left-wing focus, which tends to prioritize human rights and self-determination in conflict contexts, but without explicit commitment on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como organización política de izquierdas, ecologista y feminista, con participación en gobiernos progresistas y coaliciones como Sumar, lo que refleja una preferencia por la cooperación internacional, el multilateralismo multilateral y participación activa en asuntos globales, especialmente en materia de derechos humanos, medio ambiente y justicia social, lo que la aleja del aislacionismo estricto.",
+      "justification_en": "The entity defines itself as a left-wing, ecologist and feminist political organization, with participation in progressive governments and coalitions such as Sumar, reflecting a preference for international cooperation, multilateralism and active engagement in global affairs, particularly in human rights, environment and social justice, distancing it from strict isolationism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": -80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad forma parte de la coalición Sumar, que apoya la profundización de la integración europea, y ha tenido representación en el Parlamento Europeo mediante listas europeas progresistas, lo que indica un claro rechazo a la salida inmediata de la UE y una preferencia por mantener y mejorar la pertenencia a la Unión Europea mediante acuerdos y negociaciones.",
+      "justification_en": "The entity is part of the Sumar coalition, which supports deepening European integration, and has had representation in the European Parliament through progressive European lists, indicating a clear rejection of immediate EU exit and a preference for maintaining and improving EU membership through agreements and negotiations.",
+      "sources": [
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

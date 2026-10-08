@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 15,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante la etapa de gobierno del Partido Socialista Obrero Español, el sistema político e institucional español adoptó el modelo propio de las democracias occidentales homologables de la Comunidad Europea, donde la actividad de los grupos de interés o lobbies no se encontraba prohibida ni vetada de forma total, sino integrada en el cauce del pluralismo parlamentario y la toma de decisiones administrativa. El margen responde a la ausencia de una regulación estricta o un estatuto específico de transparencia para dichos grupos durante este período histórico concreto.",
+      "justification_en": "During the government period of the Spanish Socialist Workers' Party, the Spanish political and institutional system adopted the model typical of Western democracies comparable to those of the European Community, where the activity of interest groups or lobbies was neither prohibited nor totally vetoed, but integrated into the channel of parliamentary pluralism and administrative decision-making. The margin responds to the absence of strict regulation or a specific transparency statute for such groups during this specific historical period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -35,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El modelo de financiación de los partidos políticos implantado e impulsado de manera progresiva en la democracia española combinaba las subvenciones estatales procedentes del presupuesto público con aportaciones de carácter privado, inclinándose notablemente hacia el sostenimiento público para garantizar el funcionamiento operativo de las formaciones con representación parlamentaria. El margen refleja las diversas normativas sobre partidos y campañas electorales aprobadas en el transcurso del período gubernamental.",
+      "justification_en": "The model of party funding implemented and progressively promoted in Spanish democracy combined state subsidies from the public budget with contributions of a private nature, leaning notably towards public support to guarantee the operational functioning of formations with parliamentary representation. The margin reflects the various regulations on parties and electoral campaigns approved during the course of the governmental period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    }
+  }
+}

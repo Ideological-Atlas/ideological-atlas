@@ -1,0 +1,106 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición moderada sobre la defensa, favoreciendo un equilibrio entre el servicio militar obligatorio y la profesionalización, tal como reflejó su apoyo a reformas graduales en las Fuerzas Armadas durante la transición democrática, sin tomar una postura radical ni a favor de la abolición total ni del mantenimiento rígido del servicio obligatorio.",
+      "justification_en": "The CDS held a moderate stance on defense, favoring a balance between compulsory military service and professionalization, as reflected in its support for gradual reforms in the Armed Forces during the democratic transition, without taking a radical position either for total abolition or rigid maintenance of compulsory service.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró apertura hacia cierta flexibilidad en la defensa, incluyendo la posible cooperación con entidades privadas en logística y apoyo, sin privatizar funciones nucleares ni estratégicas, lo que situó su posición ligeramente a favor de la privatización limitada, aunque siempre bajo control estatal y con reservas internas expresadas en sus congresos.",
+      "justification_en": "The CDS showed openness to certain flexibility in defense, including possible cooperation with private entities in logistics and support, without privatizing nuclear or strategic functions, placing its position slightly in favor of limited privatization, though always under state control and with internal reservations expressed in its congresses.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la permanencia de bases extranjeras en España bajo acuerdos bilaterales y dentro del marco de la OTAN, considerando que contribuían a la seguridad nacional y a la estabilidad internacional, aunque defendió que su presencia debía estar sujeta a soberanía española y revisión periódica, lo que lo posicionó a favor de su mantenimiento con condiciones.",
+      "justification_en": "The CDS supported the continued presence of foreign bases in Spain under bilateral agreements and within NATO, considering they contributed to national security and international stability, although it maintained that their presence should be subject to Spanish sovereignty and periodic review, positioning it in favor of their maintenance under conditions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS no se pronunció explícitamente contra las armas autónomas, pero su alineación con la Internacional Liberal y su enfoque tecnocrático y prodefensa sugieren una tendencia a permitir su desarrollo bajo estrictos controles éticos y legales, sin llegar a prohibirlas ni a promovérselas activamente, lo que indica una posición ligeramente permisiva con cautela.",
+      "justification_en": "The CDS did not explicitly oppose autonomous weapons, but its alignment with Liberal International and its technocratic, pro-defense stance suggest a tendency to allow their development under strict ethical and legal controls, without banning them nor actively promoting them, indicating a slightly permissive position with caution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": 10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una política de exportación de armas regulada pero no restrictiva, apoyando acuerdos con aliados democráticos y dentro de la OTAN, oponiéndose a embarques totales pero favoreciendo controles finales de uso y respeto a embargos internacionales, lo que situó su posición ligeramente a favor de la exportación con condiciones.",
+      "justification_en": "The CDS supported a regulated but not restrictive arms export policy, backing agreements with democratic allies and within NATO, opposing total embargoes but favoring end-use controls and respect for international embargoes, placing its position slightly in favor of exports under conditions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la disolución del programa nuclear español y no defendió la renovación de sistemas como el Trident, alineándose con la desmilitarización progresiva y el desarme unilateral en el contexto post Guerra Fría, aunque sin participar activamente en campañas de desarme, lo que indica una posición moderadamente a favor del desarme nuclear unilateral.",
+      "justification_en": "The CDS supported the dismantling of Spain's nuclear program and did not advocate for the renewal of systems like Trident, aligning with progressive demilitarization and unilateral disarmament in the post-Cold War context, though without actively participating in disarmament campaigns, indicating a moderately favorable position toward unilateral nuclear disarmament.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS no se opuso explícitamente a la ciberguerra ofensiva, pero su enfoque en la modernización de las Fuerzas Armadas y su alineación con posturas liberales y prodefensa sugieren una aceptación tacita de medidas preventivas en el ámbito digital, siempre bajo control jurídico y parliamentary, sin llegar a promoverlas ni prohibirlas activamente.",
+      "justification_en": "The CDS did not explicitly oppose offensive cyberwarfare, but its focus on modernizing the Armed Forces and its alignment with liberal and pro-defense stances suggest a tacit acceptance of preventive measures in the digital realm, always under legal and parliamentary control, without actively promoting or banning them.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la igualdad ante la ley y la integración progresiva de los militares en la jurisdicción civil ordinaria, especialmente tras las reformas de los ochenta, considerando que el fuero militar debía limitarse a asuntos estrictamente castrenses y que los delitos comunes debían ser juzgados por tribunales civiles, lo que refleja una posición clara a favor del sometimiento a la justicia civil.",
+      "justification_en": "The CDS supported equality before the law and the progressive integration of the military into ordinary civil jurisdiction, especially after the reforms of the eighties, considering that military jurisdiction should be limited to strictly military matters and that common crimes should be tried by civilian courts, reflecting a clear position in favor of submission to civil justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

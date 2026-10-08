@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -12,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización progresista y de carácter autonomista, centrada en la gestión de los recursos insulares y la mejora de los servicios públicos propios del sector público autonómico, sin cuestionar la existencia del empleo funcionarial ni proponer medidas de desmantelamiento administrativo. Su posición se sitúa en una moderación reformista que no alcanza los extremos de una intervención estatal absoluta para lograr el pleno empleo ni la supresión del cuerpo funcionarial. El margen de incertidumbre responde a que sus programas económicos y de administración pública combinan pragmatismo de gestión con flexibilidad según los pactos de gobierno.",
+      "justification_en": "Coalición Canaria defines itself as a progressive and autonomist organization focused on managing insular resources and improving public services within the regional public sector, without questioning the existence of civil service employment or proposing administrative dismantling measures. Its position lies in reformist moderation that does not reach the extremes of absolute state intervention to achieve full employment nor the abolition of the civil service. The margin of uncertainty reflects that its economic and public administration programs combine management pragmatism with flexibility depending on government pacts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 22,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La formación muestra una clara vocación europea y aboga por el aprovechamiento de la economía de las islas mediante un régimen económico y fiscal especial, integrándose en estructuras internacionales como el Partido Demócrata Europeo. Esto refleja una tendencia favorable a la apertura comercial y exterior, diferenciándose de posturas autárquicas, aunque manteniendo la protección de los intereses específicos del archipiélago frente a la insularidad. El margen refleja las diversas sensibilidades de su espectro centrista y regionalista en materia de intercambios y tratados.",
+      "justification_en": "The political formation shows a clear European vocation and advocates for leveraging the islands' economy through a special economic and fiscal regime, integrating into international structures such the European Democratic Party. This reflects a favorable tendency towards commercial and external openness, differing from autarkic stances while protecting the specific interests of the archipelago due to insularity. The margin reflects the diverse sensibilities within its centrist and regionalist spectrum regarding trade and agreements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

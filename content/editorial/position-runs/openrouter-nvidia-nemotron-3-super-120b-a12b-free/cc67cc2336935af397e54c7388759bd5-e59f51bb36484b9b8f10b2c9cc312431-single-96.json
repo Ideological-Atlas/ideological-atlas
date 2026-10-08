@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la Constitución española y la monarquía, lo que implica un respaldo al sistema judicial existente, cuyos jueces de carrera acceden mediante oposición y gozan de estabilidad hasta la jubilación, aunque no es un mandato vitalicio absoluto como en algunos sistemas históricos. No hay evidencia de que el partido haya propuesto reformas para hacer el mandato judicial revocable o temporal, por lo que su posición se inclina hacia la estabilidad judicial, pero sin llegar al extremo de defender una inamovilidad total.",
+      "justification_en": "The Canarian Coalition defends the Spanish Constitution and the monarchy, implying support for the existing judicial system, where career judges gain tenure through competitive exams and serve until retirement, though not an absolute life tenure as in some historical systems. There is no evidence the party has proposed making judicial mandates revocable or temporary, so its stance leans toward judicial stability without endorsing total irremovability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya defendió consistentemente la descentralización de la gestión sanitaria como parte de su modelo de autogobierno catalán, apoyando transferencias de competencias en salud a la Generalidad y colaborando con gobiernos estatales para ampliar el modelo autonómico, aunque sin llegar a defender una descentralización total que eliminara toda coordinación estatal básica.",
+      "justification_en": "Democratic Convergence of Catalonia consistently advocated for decentralization of healthcare management as part of its Catalan self-government model, supporting health competency transfers to the Generalitat and cooperating with central governments to expand the autonomous model, though without endorsing total decentralization that would eliminate all basic state coordination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

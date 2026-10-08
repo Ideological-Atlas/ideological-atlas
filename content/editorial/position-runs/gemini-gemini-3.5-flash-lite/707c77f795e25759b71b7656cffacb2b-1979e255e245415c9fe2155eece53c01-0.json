@@ -1,0 +1,101 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0825f4c5d64c4169a8ad0963de195c04": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Durante la etapa de los gabinetes presididos por el Partido Socialista Obrero Español, la política espacial no constituyó un eje prioritario de debate público ni de desarrollo nacional autónomo, alineándose de manera general con los marcos institucionales europeos de carácter predominantemente público en lugar de abogar por una privatización radical del sector. Se asigna este valor moderado debido a la ausencia de iniciativas comerciales privadas en este ámbito durante dicho periodo histórico y a la integración en estructuras europeas.",
+      "justification_en": "During the period of the cabinets led by the Spanish Socialist Workers' Party, space policy was not a priority of public debate or autonomous national development, aligning generally with European institutional frameworks of a predominantly public character rather than advocating for radical sector privatization. This moderate value is assigned due to the absence of private commercial initiatives in this field during that historical period and the integration into European structures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "1478761e077c4fc68be980c2101772fc": {
+      "value": 45,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Con la integración de España en la entonces Comunidad Europea, los sucesivos ejecutivos socialistas apostaron decididamente por la homologación internacional y la participación en las estructuras comunitarias y científicas del continente, lo que implicaba respaldar y financiar las iniciativas europeas conjuntas en lugar de plantear ninguna ruptura o salida de las mismas. El margen refleja la prioridad otorgada a la modernización económica frente a los grandes programas científicos supranacionales.",
+      "justification_en": "With Spain's integration into the then European Community, successive socialist executives resolutely opted for international homologation and participation in the continent's community and scientific structures, which implied supporting and funding joint European initiatives rather than proposing any break or exit from them. The margin reflects the priority given to economic modernization over major supranational scientific programs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "497bc368c3724091b1fccccc3f35c56d": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Las fuentes biográficas e históricas sobre los gabinetes socialistas no recogen debates explícitos ni legislación pionera en materia de ingeniería genética avanzada o transhumanismo, centrándose los esfuerzos reformistas en la universalización de la sanidad básica, la educación y las pensiones dentro de un reformismo moderado. Por tanto, se adopta una posición neutral al carecer de elementos documentales específicos sobre esta temática tecnológica.",
+      "justification_en": "Biographical and historical sources on the socialist cabinets do not record explicit debates or pioneering legislation regarding advanced genetic engineering or transhumanism, with reform efforts focusing on the universalization of basic health care, education, and pensions within moderate reformism. Therefore, a neutral position is adopted due to the lack of specific documentary elements on this technological topic.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "5dcc5a403a5b4c76a8ea620624d52360": {
+      "value": 15,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Los gobiernos del periodo se caracterizaron por un programa de modernización económica y reconversión industrial bajo restricciones presupuestarias severas para superar la crisis heredada, lo que limitó el despliegue de políticas de investigación e innovación de alto riesgo y orientó los recursos hacia la homologación institucional básica. El margen contempla la existencia de planes sectoriales condicionados por las exigencias de estabilidad macroeconómica.",
+      "justification_en": "The governments of the period were characterized by an economic modernization program and industrial reconversion under severe budgetary restrictions to overcome the inherited crisis, which limited the deployment of high-risk research and innovation policies and directed resources toward basic institutional homologation. The margin contemplates the existence of sectoral plans conditioned by macroeconomic stability requirements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "6003d063f3f34d7abf49be13bedd70c5": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Durante la etapa de consolidación democrática y apertura exterior, la movilidad de la fuerza laboral y científica se enmarcó en los flujos naturales hacia y desde el entorno europeo occidental, sin que se instrumentasen planes estatales masivos y coercitivos de retorno forzoso de talento, priorizándose la integración general en los mercados comunitarios. El margen abarca la variabilidad de las políticas de becas y retorno académico impulsadas tímidamente en el periodo.",
+      "justification_en": "During the stage of democratic consolidation and external opening, the mobility of the labor and scientific force was framed within natural flows to and from the Western European environment, without implementing massive and coercive state plans for the forced return of talent, prioritizing general integration into community markets. The margin covers the variability of scholarship policies and academic return timidly promoted in the period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "70a4b3341a624cc29fb919e4e195c67f": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La inteligencia artificial y los debates asociados a su aceleración o regulación estricta no formaban parte de la agenda política ni del debate legislativo de los ejecutivos socialistas, volcados en la consolidación institucional, la integración europea y la superación de la crisis económica y del terrorismo. El margen refleja la total ausencia de referencias históricas directas a este ámbito tecnológico en las fuentes analizadas.",
+      "justification_en": "Artificial intelligence and debates associated with its acceleration or strict regulation were not part of the political agenda or legislative debate of the socialist executives, who were focused on institutional consolidation, European integration, and overcoming the economic crisis and terrorism. The margin reflects the total absence of direct historical references to this technological field in the analyzed sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "8a3da6af9fb5435098820f5a5aac49b3": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El programa de gobierno del Partido Socialista Obrero Español apostó por la reconversión industrial y la intervención pública en sectores estratégicos limitados, como la red eléctrica de alta tensión, reflejando una preferencia por la dirección estatal y la modernización planificada de las estructuras productivas frente a la desregulación absoluta o la privatización total de la I+D. El margen contempla las limitaciones presupuestarias reales a las que se enfrentó la administración pública en esos años.",
+      "justification_en": "The government program of the Spanish Socialist Workers' Party opted for industrial reconversion and public intervention in limited strategic sectors, such as the high-voltage electricity grid, reflecting a preference for state direction and planned modernization of productive structures over absolute deregulation or total privatization of R&D. The margin contemplates the real budgetary limitations faced by the public administration in those years.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "ab3555a7e66f401ca2600729d12b8caa": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "En el marco de la integración en la Comunidad Europea y la adopción de los estándares jurídicos occidentales, los gabinetes socialistas alinearon la normativa española de propiedad industrial e intelectual con los criterios comunitarios vigentes, orientados a la protección de patentes. El margen de incertidumbre se debe a que la política científica interna no priorizó el debate sobre el acceso abierto en la agenda legislativa de la época.",
+      "justification_en": "Within the framework of integration into the European Community and the adoption of Western legal standards, the socialist cabinets aligned Spanish industrial and intellectual property regulations with current community criteria oriented toward patent protection. The margin of uncertainty is due to the fact that internal scientific policy did not prioritize the debate on open access in the legislative agenda of the time.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

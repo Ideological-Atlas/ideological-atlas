@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1f2c1749cae41c1974b128a6fbab671": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía financiera de las islas dentro de España, apoyando la descentralización fiscal y la capacidad de gestionar recursos propios, como se evidencia en su historial de negociación por mayores competencias tributarias y su oposición a la centralización excesiva, aunque siempre dentro del marco constitucional y de solidaridad con el Estado español, lo que indica una preferencia por la competencia fiscal regional sin llegar a posturas extremas de ruptura financiera.",
+      "justification_en": "The Canarian Coalition advocates for financial autonomy of the islands within Spain, supporting fiscal decentralization and the capacity to manage own resources, as shown by its historical negotiation for greater fiscal competencies and opposition to excessive centralization, while remaining within the constitutional framework and in solidarity with the Spanish State, indicating a preference for regional fiscal competition without adopting extreme positions of financial rupture.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

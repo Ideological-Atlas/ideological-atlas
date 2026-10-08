@@ -1,0 +1,294 @@
+{
+  "profile_uuid": "34ebde24fca154a3b159fd74daf2e9b6",
+  "entity_uuid": "e56bbb032d115126b320d9aee4e0a6d1",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 18,
+      "margin_left": 24,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su presidencia gallega y el galleguismo culturalista apuntan a cierta apertura a otras lenguas, pero el material no documenta una postura sobre la lengua obligatoria de enseñanza. La inferencia es tentativa y deja margen hacia ambos polos.",
+      "justification_en": "His Galician presidency and culturalist Galicianism suggest some openness to other languages, but the material does not document a position on the language required in education. This is a tentative inference, with uncertainty on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 24,
+      "margin_left": 34,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su trayectoria en la derecha reformista y en un partido conservador permite inferir una preferencia moderada por combinar responsabilidad pública y provisión plural. No consta una postura suya sobre subvencionar especialidades médicas, así que la inferencia es amplia.",
+      "justification_en": "His career in the reformist right and in a conservative party supports a moderate inference in favour of combining public responsibility with plural provision. No position on subsidising medical specialties is documented, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 22,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "Su perfil de político conservador permite inferir cierta inclinación hacia la libertad de elección individual, aunque el material no recoge una postura sobre la vacunación obligatoria. La posición concreta queda incierta y admite alternativas a ambos lados.",
+      "justification_en": "His conservative political profile permits an inference of some inclination toward individual choice, though the material gives no position on mandatory vaccination. The specific view remains uncertain, with plausible alternatives on either side.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 29,
+      "margin_left": 35,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "Su adscripción a la derecha conservadora permite inferir una preferencia limitada por la elección individual frente a obligaciones universales. No hay en el material una declaración sobre aseguramiento sanitario, por lo que la inferencia es débil y abierta.",
+      "justification_en": "His affiliation with the conservative right supports a limited inference in favour of individual choice over universal mandates. The material contains no statement on health insurance, so this inference is weak and open to revision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 28,
+      "margin_left": 34,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su perfil conservador permite inferir cierta aceptación de que el paciente contribuya al coste, pero no hay información sobre copagos en su trayectoria descrita. La distancia respecto a ambos polos es incierta y el margen permanece amplio.",
+      "justification_en": "His conservative profile permits some inference that he might accept patient contributions to costs, but his documented career gives no information about co-payments. The distance from either pole is uncertain, so the margin remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": 31,
+      "margin_left": 32,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Su orientación conservadora permite inferir una inclinación moderada hacia proveedores no exclusivamente estatales. El material no describe sus preferencias sobre gestión sanitaria, de modo que esta lectura política general no determina una posición concreta.",
+      "justification_en": "His conservative orientation supports a moderate inference in favour of providers beyond exclusive state management. The material does not describe his healthcare preferences, so this broad political reading cannot establish a specific position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 35,
+      "margin_left": 33,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "Su presidencia de Galicia y su galleguismo culturalista muestran experiencia política regional, lo que permite inferir cierta aceptación de la gestión descentralizada. No consta que aplicara esa preferencia a la sanidad, por lo que el margen es considerable.",
+      "justification_en": "His presidency of Galicia and culturalist Galicianism show regional political experience, supporting some inference in favour of decentralised management. The material does not show that he applied this preference to healthcare, leaving considerable uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": 18,
+      "margin_left": 32,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "Su perfil conservador permite una inferencia leve hacia esquemas contributivos de seguro social, pero las fuentes aportadas no describen su postura sobre la financiación sanitaria. La evidencia no permite precisar cuánto se apartaría de ninguno de los polos.",
+      "justification_en": "His conservative profile permits a slight inference toward contributory social insurance, but the supplied material does not describe his view of healthcare funding. The evidence cannot establish how far he would depart from either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 65,
+      "margin_left": 19,
+      "margin_right": 17,
+      "provenance": "family",
+      "justification_es": "Su carrera como catedrático y jurista hace razonable inferir confianza en instituciones profesionales y conocimiento especializado. El material no trata terapias alternativas ni políticas médicas, así que la inclinación hacia evidencia científica no equivale a una postura declarada.",
+      "justification_en": "His career as a professor and legal scholar makes confidence in professional institutions and specialist knowledge a reasonable inference. The material says nothing about alternative therapies or medical policy, so this inclination toward scientific evidence is not a declared position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 27,
+      "margin_left": 34,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Su orientación conservadora permite inferir cierto respeto por la propiedad privada, incluidas las patentes, pero el material no recoge opiniones sobre propiedad intelectual médica. La posición es tentativa y deja un margen amplio ante la falta de evidencia directa.",
+      "justification_en": "His conservative orientation permits some inference in favour of private property, including patents, but the material records no view on medical intellectual property. The position is tentative and leaves a broad margin because direct evidence is absent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 33,
+      "margin_left": 31,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "Su pertenencia a la derecha conservadora permite inferir apertura moderada a proveedores privados, sin sostener una privatización completa. Las fuentes aportadas no documentan sus propuestas de gestión sanitaria, por lo que la incertidumbre sigue siendo amplia.",
+      "justification_en": "His place in the conservative right supports a moderate inference of openness to private providers, without establishing support for full privatisation. The supplied sources do not document healthcare management proposals, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 61,
+      "margin_left": 18,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "Su labor como catedrático de Derecho Político y constitucional y su participación en la redacción de la Constitución apuntan a un marco jurídico civil e institucional. No se documenta una postura específica sobre jurisdicción religiosa, por lo que queda un margen moderado.",
+      "justification_en": "His work as a professor of political and constitutional law and his role in drafting the Constitution point toward a civil, institutional legal framework. No specific view on religious jurisdiction is documented, leaving a moderate margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": 24,
+      "margin_left": 30,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "Su actividad como eurodiputado indica participación en instituciones europeas, lo que permite inferir cierta aceptación de marcos jurídicos supranacionales. El material no aclara su postura sobre la primacía legal frente al derecho nacional, así que la inferencia es limitada.",
+      "justification_en": "His service as a member of the European Parliament indicates participation in European institutions and permits some inference of acceptance of supranational legal frameworks. The material does not clarify his view on their precedence over national law, so the inference is limited.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": -58,
+      "margin_left": 18,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "Las fuentes indican que autorizó ejecuciones de presos políticos bajo el franquismo y que no expresó arrepentimiento público por un caso destacado. Ese historial apunta a una disposición punitiva, pero no prueba que defendiera aplicar ampliamente la pena de muerte en democracia.",
+      "justification_en": "The sources state that he authorised executions of political prisoners under Franco and did not publicly express regret for a prominent case. This record suggests a punitive disposition, but does not prove that he supported broad use of capital punishment in a democracy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manuel_Fraga",
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 29,
+      "margin_left": 31,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "Su trayectoria en un régimen autoritario permite inferir prioridad por la autoridad estatal y la no injerencia, pero el material no recoge posiciones suyas sobre persecución judicial internacional. La relación entre ese contexto y esta cuestión concreta es incierta.",
+      "justification_en": "His career within an authoritarian regime permits an inference of priority for state authority and non-interference, but the material gives no position on international judicial prosecution. The link between that context and this specific question is uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 39,
+      "margin_left": 30,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "Su formación jurídica y su carrera como catedrático permiten inferir confianza en el conocimiento técnico y en jueces profesionales. No hay evidencia de que defendiera excluir al jurado popular, por lo que la inclinación es moderada y deja margen amplio.",
+      "justification_en": "His legal training and professorial career permit an inference of confidence in specialist knowledge and professional judges. There is no evidence that he advocated excluding popular juries, so the inclination is moderate and the margin remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": -24,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Su participación en el aparato estatal y su perfil de jurista permiten inferir alguna preferencia por la coherencia institucional y doctrinal. El material no recoge opiniones sobre la independencia judicial o la función vinculante del Tribunal Supremo, así que la postura es incierta.",
+      "justification_en": "His participation in state institutions and his legal background permit some inference in favour of institutional and doctrinal consistency. The material gives no view on judicial independence or binding Supreme Court precedent, so the position remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 61,
+      "margin_left": 22,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "Su trayectoria ligada a altos cargos estatales y a la elaboración constitucional permite inferir preferencia por instituciones judiciales públicas y centralizadas. No consta una postura suya sobre el arbitraje privado competitivo, por lo que el margen es moderado.",
+      "justification_en": "His career in senior state office and constitutional drafting permits an inference in favour of public, centralised judicial institutions. The material records no view on competitive private arbitration, leaving a moderate margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 69,
+      "margin_left": 20,
+      "margin_right": 16,
+      "provenance": "family",
+      "justification_es": "Su formación y docencia en Derecho Político y constitucional dentro de la tradición jurídica española hacen plausible una preferencia por leyes codificadas. El material no documenta que comparara ambos sistemas ni que expresara una posición sobre ellos.",
+      "justification_en": "His training and teaching in political and constitutional law within the Spanish legal tradition make a preference for codified law plausible. The material does not document a comparison of the two systems or any expressed position on them.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": -53,
+      "margin_left": 24,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La autorización de ejecuciones políticas y la represión ocurrida durante su etapa en Gobernación sugieren una orientación punitiva y de orden público. No hay evidencia concreta sobre cadena perpetua ni sobre prioridades de reinserción, por lo que el margen es amplio.",
+      "justification_en": "The authorisation of political executions and repression during his tenure in the Interior Ministry suggest a punitive, law-and-order orientation. There is no specific evidence on life imprisonment or rehabilitation priorities, so the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 44,
+      "margin_left": 29,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Su carrera en instituciones estatales y su perfil conservador permiten inferir preferencia por canales formales de persecución penal antes que por una acusación ciudadana irrestricta. Las fuentes no tratan esta cuestión procesal, así que la inferencia conserva bastante incertidumbre.",
+      "justification_en": "His career in state institutions and conservative profile permit an inference in favour of formal prosecution channels over unrestricted citizen accusation. The sources do not address this procedural question, so the inference retains substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": 71,
+      "margin_left": 14,
+      "margin_right": 13,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa como ministro de Gobernación aumentó la represión; se le atribuye la frase «La calle es mía» y se produjeron detenciones de opositores y los sucesos de Vitoria. Ese historial muestra una fuerte restricción de la protesta, aunque no acredita apoyo a una prohibición total.",
+      "justification_en": "During his time as Interior Minister, repression increased; he is associated with the phrase “The street is mine,” and opposition leaders were detained amid the Vitoria events. This record shows severe restriction of protest, though it does not establish support for a total ban.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -19,
+      "margin_left": 34,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su participación en gobiernos autoritarios permite inferir tolerancia a la influencia política sobre instituciones estatales, lo que inclina ligeramente hacia el control político. Sin embargo, el material no trata el gobierno judicial ni distingue control democrático de interferencia autoritaria.",
+      "justification_en": "His participation in authoritarian governments permits an inference of tolerance for political influence over state institutions, slightly favouring political control. However, the material does not discuss judicial governance or distinguish democratic oversight from authoritarian interference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 48,
+      "margin_left": 29,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Su carrera en cargos estatales y su perfil de jurista hacen plausible una preferencia por procedimientos institucionales de designación antes que por la elección popular directa de jueces. No consta que defendiera un método concreto, de modo que la inferencia es moderada.",
+      "justification_en": "His state offices and legal background make a preference for institutional appointment procedures over direct popular election of judges plausible. The material does not show that he advocated a specific method, so the inference is moderate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    }
+  }
+}

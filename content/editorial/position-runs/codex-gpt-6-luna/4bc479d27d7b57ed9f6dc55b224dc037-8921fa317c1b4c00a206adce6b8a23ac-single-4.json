@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": -28,
+      "margin_left": 30,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo identitario y su caracterización como partido de extrema derecha permiten inferir una preferencia por un Estado nacional con autoridad, más próxima al polo estatal que a la anarquía. La información disponible no concreta cuánto control económico o planificación estatal defiende; por eso el margen es amplio en ambas direcciones.",
+      "justification_en": "Its identitarian nationalism and its description as a far-right party support an inference of preference for an authoritative national state, closer to the state pole than to anarchy. The available information does not specify how much economic control or state planning it supports, so the margin is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

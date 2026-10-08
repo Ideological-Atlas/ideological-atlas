@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de intervención estatal moderada en urbanismo durante su etapa en el gobierno de la Generalidad, particularmente en la planificación de infraestructuras y vivienda protegida, sin llegar a modelos de planificación absoluta. La evidencia muestra su participación en acuerdos como el Pacto del Majestic, que incluía traspasos de competencias y desarrollo de financiación autonómica, indicando una preferencia por marcos coordinados pero no centralizados. El margen refleja incertidumbre sobre la intensidad exacta de su intervención en distintos periodos, especialmente tras los años noventa.",
+      "justification_en": "Democratic Convergence of Catalonia supported moderate state intervention in urban planning during its time in government, particularly in infrastructure and social housing, without adopting absolute state planning models. Evidence shows its participation in agreements like the Majestic Pact, which included competence transfers and autonomous financing development, indicating a preference for coordinated frameworks rather than centralization. The margin reflects uncertainty about the exact intensity of its intervention across different periods, especially after the 1990s.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

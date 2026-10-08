@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna, como organización de la izquierda abertzale con orientación socialista y compromiso con los derechos laborales, se opuso a la precarización del trabajo y apoyó medidas que limitaran formas de explotación laboral, incluyendo prácticas no remuneradas. Su ideología proclive a la protección de los trabajadores y su participación en movimientos sociales vascos favorecen una posición cercana a la prohibición de contratos de prácticas no remunerados, aunque sin evidencia explícita de su postura específica sobre este tema, lo que justifica un margen de incertidumbre.",
+      "justification_en": "As a Basque nationalist organization with socialist orientation and commitment to labor rights, Herri Batasuna opposed labor precarity and supported measures limiting exploitative work practices, including unpaid internships. Its ideology favoring worker protection and involvement in Basque social movements indicate a position close to banning unpaid internship contracts, though without explicit evidence on this specific issue, justifying an uncertainty margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

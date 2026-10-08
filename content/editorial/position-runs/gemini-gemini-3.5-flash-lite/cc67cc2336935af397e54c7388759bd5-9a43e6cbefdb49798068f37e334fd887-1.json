@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 15,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se sitúa en un espectro centrista y reformista en materia fiscal, combinando la defensa de un régimen económico y fiscal específico insular con posturas moderadas en el ámbito empresarial y tributario. La organización tiende a evitar presiones fiscales excesivas sobre el tejido productivo regional, favoreciendo incentivos que atraigan inversión privada. El margen de incertidumbre responde a la variabilidad de sus pactos de gobierno con formaciones tanto de izquierda como de derecha a lo largo de su historia autonómica.",
+      "justification_en": "Coalición Canaria is positioned within a centrist and reformist spectrum on fiscal matters, combining the defense of a specific insular economic and fiscal regime with moderate stances in the business and tax spheres. The organization tends to avoid excessive tax pressures on the regional productive fabric, favoring incentives that attract private investment. The margin of uncertainty reflects the variability of its government alliances with both left-wing and right-wing formations throughout its regional history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como federación de carácter regionalista y centrista, la entidad no ha destacado históricamente por cuestionar los sistemas generales de cotización social contributiva de los trabajadores autónomos y por cuenta propia. Sus propuestas se centran en la singularidad del archipiélago y la compensación de costes de insularidad más que en rupturas profundas con los modelos de cotización general del Estado español. El margen amplio se debe a que la documentación aportada no detalla medidas concretas sobre los tramos de cotización de autónomos.",
+      "justification_en": "As a regionalist and centrist federation, the entity has not historically stood out for questioning the general systems of contributory social security for the self-employed. Its proposals focus on the singularity of the archipelago and the compensation of insular costs rather than deep ruptures with the general contribution models of the Spanish State. The broad margin is due to the fact that the provided documentation does not detail specific measures regarding self-employed contribution brackets.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El partido no destaca por el uso de la fiscalidad como instrumento punitivo de ingeniería social, manteniendo una postura de neutralidad moderada enfocada en la gestión autonómica y la defensa de los intereses insulares frente al Estado. No existen iniciativas prominentes de su autoría que promuevan impuestos conductuales severos más allá de la normativa general transferida o pactada. El margen refleja la falta de debate ideológico profundo sobre esta materia específica en los textos oficiales de la organización.",
+      "justification_en": "The party does not stand out for using taxation as a punitive tool of social engineering, maintaining a position of moderate neutrality focused on regional management and the defense of insular interests against the State. There are no prominent initiatives of its own promoting severe behavioral taxes beyond general transferred or agreed regulations. The margin reflects the lack of deep ideological debate on this specific matter in the official texts of the organization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza política institucional y de gobierno, Coalición Canaria asume el marco impositivo general del Estado y el régimen fiscal autonómico, rechazando de plano cualquier planteamiento de fiscalidad voluntaria o dependiente de donaciones caritativas al Estado. Su enfoque presupuestario exige una financiación pública solvente para garantizar los servicios esenciales y las especificidades de la región ultraperiférica. El margen acotado responde a la firmeza de su integración en el sistema de administraciones públicas españolas.",
+      "justification_en": "As an institutional and governing political force, the Canarian Coalition assumes the general tax framework of the State and the autonomous fiscal regime, outright rejecting any approach of voluntary taxation or reliance on charitable donations to the State. Its budgetary approach demands solvent public financing to guarantee essential services and the specificities of the outermost region. The narrow margin responds to the firmness of its integration into the Spanish public administration system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

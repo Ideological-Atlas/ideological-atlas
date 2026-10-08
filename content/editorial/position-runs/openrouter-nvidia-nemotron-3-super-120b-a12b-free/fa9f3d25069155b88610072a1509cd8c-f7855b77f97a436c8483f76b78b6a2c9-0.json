@@ -1,0 +1,71 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve alianzas políticas y sociales, formando parte de las coaliciones Euskal Herria Bildu y Euskal Herria Bai, y busca alianzas que sitúen el soberanismo y el independentismo en el carril principal de la sociedad vasca, lo que indica una orientación clara hacia la promoción de alianzas frente al aislacionismo absoluto.",
+      "justification_en": "Sortu promotes political and social alliances, being part of the Euskal Herria Bildu and Euskal Herria Bai coalitions, and seeks alliances that place sovereignty and independence on the main track of Basque society, indicating a clear orientation toward promoting alliances over absolute isolationism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza categóricamente la violencia, incluyendo la de ETA, y establece como vía política la lucha de masas, institucional e ideológica, descartando el uso de la violencia como forma de hacer política, lo que refleja una posición cercana al Estado desarmado en su enfoque político y de seguridad.",
+      "justification_en": "Sortu categorically rejects violence, including that of ETA, and establishes mass, institutional, and ideological struggle as its political path, discarding violence as a means of politics, reflecting a position close to a disarmed state in its political and security approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza toda forma de violencia política, incluida la armada, y se basa exclusivamente en vías pacíficas y democráticas como la lucha de masas, institucional e ideológica, lo que indica una oposición radical a cualquier formación militar civil obligatoria, alineándose con la abolición de dicha formación.",
+      "justification_en": "Sortu rejects all forms of political violence, including armed struggle, and bases itself exclusively on peaceful and democratic means such as mass, institutional, and ideological struggle, indicating a radical opposition to any mandatory civil military training, aligning with the abolition of such training.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza la violencia y la intervención armada, promoviendo exclusivamente vías pacíficas y políticas para alcanzar sus objetivos, lo que refleja una posición de neutralidad estricta en conflictos externos, al descartar cualquier acción militar ofensiva como medio de lucha política.",
+      "justification_en": "Sortu rejects violence and armed intervention, promoting exclusively peaceful and political means to achieve its goals, reflecting a position of strict neutrality in external conflicts, by discarding any offensive military action as a means of political struggle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu busca construir un Estado vasco dentro del marco europeo, rechazando tanto la sumisión a potencias exteriores como el expansionismo manifiesto, pues su objetivo es la independencia mediante vías democráticas y pacíficas dentro de un marco cooperativo europeo, lo que posiciona al partido en un punto intermedio cercano a la autonomía sin alinearse con ninguno de los extremos.",
+      "justification_en": "Sortu seeks to build a Basque state within the European framework, rejecting both subjugation to foreign powers and manifest expansionism, as its goal is independence through democratic and peaceful means within a cooperative European framework, positioning the party at an intermediate point close to autonomy without aligning with either extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

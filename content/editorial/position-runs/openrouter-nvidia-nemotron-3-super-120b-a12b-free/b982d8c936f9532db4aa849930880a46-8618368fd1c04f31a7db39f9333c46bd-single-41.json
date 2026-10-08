@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "844a27f801744ad1af2c6b59747d9738": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la adopción del euro durante los gobiernos de Felipe González y José María Aznar, colaborando en la fase inicial de la moneda única europea. Esto indica una posición favorable a la adopción de moneda común, aunque con cierto matiz de cautela o condicionalidad en su enfoque, sin llegar a un apoyo incondicional.",
+      "justification_en": "The party supported the adoption of the euro during the governments of Felipe González and José María Aznar, collaborating in the initial phase of the single European currency. This indicates a favorable stance toward adopting a common currency, albeit with some nuance of caution or conditionality in its approach, without reaching unconditional support.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la autonomía de Canarias dentro de España, apoya la Constitución y la monarquía, y rechaza la independencia, lo que indica un enfoque en valores nacionales vinculados a la identidad canaria y española. Sin embargo, también promueve una vocación europea y solidaridad con otras regiones, lo que muestra apertura a valores globales. Esta combinación sitúa su posición hacia lo nacional pero sin excluir lo global, justificando un valor negativo moderado.",
+      "justification_en": "The Canarian Coalition defends Canarian autonomy within Spain, supports the Constitution and monarchy, and rejects independence, indicating a focus on national values tied to Canarian and Spanish identity. However, it also promotes a European vocation and solidarity with other regions, showing openness to global values. This combination places its position toward the national but without excluding the global, justifying a moderately negative value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

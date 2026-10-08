@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": -78,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política unitaria del valencianismo progresista, de izquierdas, ecologista y feminista, lo que implica una fuerte inclinación hacia políticas ambientales restrictivas. Su participación en la coalición Compromís, que incluye a VerdsEquo (partido ecologista), y su defensa de políticas sostenibles en materia de vivienda y territorio, respaldan una posición favorable a regulaciones estrictas en actividades extractivas como la pesca de arrastre. Aunque no hay una mención explícita a la pesca de arrastre en el material, su ideología ecologista y su alineación con partidos verdes permiten inferir una oposición significativa a prácticas destructivas para los ecosistemas marinos.",
+      "justification_en": "Més-Compromís defines itself as a unitary organization of progressive Valencianism, left-wing, ecologist and feminist, implying a strong inclination toward restrictive environmental policies. Its participation in the Compromís coalition, which includes VerdsEquo (an ecologist party), and its advocacy for sustainable policies in housing and territory, support a favorable stance toward strict regulations on extractive activities like bottom trawling. Although there is no explicit mention of bottom trawling in the material, its ecologist ideology and alignment with green parties allow inferring significant opposition to destructive marine practices.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8f21106db8834539b73c15079af0508a": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de desarrollo económico basado en la competitividad y la atracción de inversiones, especialmente en sectores como el turismo y los servicios, sin renunciar a políticas sociales y de cohesión territorial. Aunque apoya medidas de sostenibilidad y adaptación al cambio climático, su enfoque prioritario ha sido el impulso del crecimiento económico mediante incentivos fiscales y mejoras infrastructurales, lo que sitúa su posición más cerca del crecimiento sin restricciones que del decrecimiento planificado.",
+      "justification_en": "The Canarian Coalition supports an economic model based on competitiveness and investment attraction, particularly in tourism and services, without abandoning social and territorial cohesion policies. While it endorses sustainability and climate change adaptation measures, its priority has been boosting economic growth through tax incentives and infrastructure improvements, placing its stance closer to unrestricted growth than to planned degrowth.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a2276a7e8cdd4879b085f84e296c63ed": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas de estabilidad financiera dentro del marco español, como la aplicación del artículo 155 en Cataluña, lo que indica una preferencia por soluciones estructurales y de coordinación estatal frente a la quiebra interna aislada. Su postura refleja confianza en mecanismos de solidaridad interterritorial y respaldo institucional, sin oponerse frontalmente a los rescates públicos cuando se enmarcan en la unidad de España y el respeto a la Constitución.",
+      "justification_en": "The Canarian Coalition has supported financial stability measures within the Spanish framework, such as the application of article 155 in Catalonia, indicating a preference for structural and state-coordinated solutions over isolated internal bank failure. Its stance reflects confidence in interterritorial solidarity mechanisms and institutional backing, without outright opposition to public bailouts when framed within Spain's unity and constitutional respect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

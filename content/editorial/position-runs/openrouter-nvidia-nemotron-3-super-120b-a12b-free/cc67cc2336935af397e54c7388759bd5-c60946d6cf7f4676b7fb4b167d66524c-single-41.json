@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a3cde7ad50e64154a2b042d47d0368d1": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido el poder en el gobierno autonómico de Canarias de forma ininterrumpida desde 1993 hasta 2019, recuperándolo nuevamente en 2023, lo que indica una prolongada permanencia en el cargo sin límite establecido por norma interna o explícita en sus estatutos consultados. Esta continuidad sugiere una posición favorable a la posibilidad de ejercer múltiples mandatos, aunque sin declararse explícitamente a favor de la eliminación de límites, lo que justifica un valor positivo pero no extremo.",
+      "justification_en": "Canarian Coalition has held power in the Canary Islands' autonomous government uninterrupted from 1993 to 2019, regaining it in 2023, indicating a prolonged tenure without internal or statutory term limits evident in consulted sources. This continuity suggests a favorable stance toward multiple terms, though without an explicit declaration to abolish limits, justifying a positive but not extreme value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

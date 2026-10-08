@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado la aplicación del artículo 155 en Cataluña, lo que indica una disposición a respaldar medidas centrales de intervención en asuntos internos españoles, aunque siempre dentro del marco constitucional y sin promover intervenciones militares externas. Su defensa de la unidad de España y la monarquía sugiere una postura que no favorece la intervención militar directa en conflictos externos, pero tampoco adopta una neutralidad estricta, pues participa activamente en la política estatal y apoya acciones que refuerzan la cohesión nacional.",
+      "justification_en": "The Canarian Coalition supported the application of Article 155 in Catalonia, indicating a willingness to endorse central intervention measures in internal Spanish affairs, always within the constitutional framework and without promoting external military interventions. Its defense of Spanish unity and the monarchy suggests a stance that does not favor direct military intervention in external conflicts, but neither does it adopt strict neutrality, as it actively participates in state politics and supports actions that reinforce national cohesion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

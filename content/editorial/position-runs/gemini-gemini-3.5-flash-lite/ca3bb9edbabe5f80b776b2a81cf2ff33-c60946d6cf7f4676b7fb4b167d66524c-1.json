@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 12,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "El período se caracterizó por la jefatura de un presidente del Gobierno al frente de gabinetes ejecutivos, operando dentro del marco de una democracia parlamentaria con descentralización autonómica, donde el poder ejecutivo central compartía funciones con otras administraciones e instituciones, aunque consolidando mayorías absolutas en el Congreso de los Diputados durante la segunda etapa del mandato. El margen refleja la dualidad entre la fuerte autoridad del líder político y la estructura institucional de poderes repartidos propia del régimen constitucional.",
+      "justification_en": "The period was characterized by a prime minister leading executive cabinets operating within a parliamentary democracy framework with decentralized regions, where central executive power was shared with other administrations, despite consolidating absolute majorities in the Congress of Deputies during the second term. The margin reflects the duality between the strong authority of the political leader and the institutional structure of distributed powers inherent to the constitutional regime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 78,
+      "margin_left": 6,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes del período se mantuvo el marco constitucional de aconfesionalidad del Estado propio de la democracia parlamentaria española, sin subordinación política al papado de Roma en la toma de decisiones estatales y en la gestión de las políticas públicas y exteriores, orientándose estas hacia alianzas internacionales seculares. El margen responde al consenso constitucional sobre las relaciones entre la Iglesia y el Estado que delimitaba claramente la esfera política.",
+      "justification_en": "During the cabinets of this period, the constitutional framework of state non-confessionalism inherent to Spanish parliamentary democracy was maintained, with no political subordination to the Papacy of Rome in state decision-making and in the management of public and foreign policies, which were oriented toward secular international alliances. The margin corresponds to the constitutional consensus on church-state relations that clearly delineated the political sphere.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 85,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La legislación y la acción del gobierno se rigieron estrictamente por el marco constitucional español vigente, el cual no contempla la autodeterminación ni el secesionismo, persiguiendo y combatiendo además la violencia terrorista de grupos armados de carácter separatista como el grupo vasco vinculado al independentismo radical. El margen se debe a la firmeza institucional frente a cualquier vía rupturista o contraria al ordenamiento constitucional.",
+      "justification_en": "Legislation and government action were strictly governed by the current Spanish constitutional framework, which does not contemplate self-determination or secessionism, while also prosecuting and combating terrorist violence from armed separatist groups such as the Basque group linked to radical independence. The margin is due to institutional firmness against any breakaway path contrary to the constitutional order.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 92,
+      "margin_left": 4,
+      "margin_right": 4,
+      "provenance": "documented",
+      "justification_es": "El régimen operó bajo la monarquía parlamentaria establecida por la Constitución, donde el jefe del Estado ejerce funciones estrictamente moderadoras y simbólicas, sin poder ejecutivo propio ni facultades de gobierno absoluto, recayendo la dirección política en el presidente del Gobierno y su gabinete. El margen estrecho se fundamenta en la claridad del diseño institucional y constitucional democrático.",
+      "justification_en": "The regime operated under the parliamentary monarchy established by the Constitution, where the head of state exercises strictly moderating and symbolic functions, without executive power or absolute government faculties, with political leadership resting on the prime minister and his cabinet. The narrow margin is based on the clarity of the democratic institutional and constitutional design.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

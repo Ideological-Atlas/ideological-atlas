@@ -1,0 +1,44 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -58,
+      "margin_left": 12,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Los gabinetes presididos por el líder socialista impulsaron la modernización de la sociedad española, buscando la equiparación con los entornos europeos democráticos avanzados. Su programa abogó por derechos sociales y la universalización de servicios públicos fundamentales como la sanidad, la educación y las pensiones, lo que sitúa la gestión en un claro progresismo social con un margen de incertidumbre moderado debido a la necesidad de moderación económica.",
+      "justification_en": "The cabinets led by the socialist leader promoted the modernization of Spanish society, seeking to match advanced democratic European environments. Their program advocated for social rights and the universalization of fundamental public services such as healthcare, education, and pensions, placing the administration in clear social progressivism with a moderate margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 14,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "A pesar de definirse bajo un proyecto de reforma social y no de transformación radical de la economía, el Ejecutivo socialista tuvo que lidiar con desequilibrios presupuestarios y reconversiones industriales del sector público. Aunque se promovió la apertura y la integración exterior en la Comunidad Europea, también se intervino en áreas estratégicas y de empleo, lo que arroja una posición equilibrada con leve tendencia al intervencionismo.",
+      "justification_en": "Despite being defined under a project of social reform rather than radical economic transformation, the socialist Executive had to deal with budget imbalances and industrial reconversions in the public sector. Although opening and foreign integration into the European Community were promoted, intervention also occurred in strategic and employment areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -42,
+      "margin_left": 14,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El período se caracterizó por una fuerte consolidación institucional y el lema de un gobierno que ejerce su autoridad y capacidad de decisión para lograr que el Estado funcione con eficacia. La acción política se apoyó en mayorías parlamentarias sólidas y en la estructuración de la administración pública centralizada y autonómica.",
+      "justification_en": "The period was characterized by strong institutional consolidation and the motto of a government that exercises its authority and decision-making capacity to make the state function efficiently. Political action relied on solid parliamentary majorities and the structuring of the centralized and regional public administration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a Democracia Nacional como un partido de extrema derecha y nacionalismo identitario, pero no recoge propuestas sobre el salario mínimo juvenil. Ese perfil general no permite inferir una preferencia fiable entre reducir el mínimo para jóvenes y mantenerlo igual para todos; por ello, la posición queda centrada y con amplio margen de incertidumbre.",
+      "justification_en": "The available information describes National Democracy as a far-right, identitarian nationalist party, but gives no proposals on the youth minimum wage. That broad profile does not support a reliable inference between lowering the minimum for young people and keeping it the same for everyone; the position is therefore centred, with wide uncertainty margins.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha expresado una posición clara ni documentada sobre la vivienda pública en propiedad versus solo en alquiler social. Su ideología se centra en el autonomismo, el progresismo y la defensa de la autonomía dentro de España, sin abordar específicamente modelos de tenencia de vivienda pública. Aunque apoya políticas sociales progresistas, no hay menciones explícitas a favor o en contra del Derecho a comprar o del alquiler social exclusivo en su programa o declaraciones institucionales.",
+      "justification_en": "Canarian Coalition has not expressed a clear or documented position on public housing ownership versus social rent only. Its ideology focuses on autonomism, progressivism, and defending autonomy within Spain, without specifically addressing public housing tenure models. Although it supports progressive social policies, there are no explicit endorsements or oppositions to the Right to Buy or exclusive social rent in its program or institutional declarations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

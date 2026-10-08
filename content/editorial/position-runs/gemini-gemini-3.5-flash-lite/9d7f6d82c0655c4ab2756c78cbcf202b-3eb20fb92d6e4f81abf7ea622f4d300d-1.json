@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "735f1ff703385951b1b8509bc34db2e2",
+  "entity_uuid": "9d7f6d82c0655c4ab2756c78cbcf202b",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -42,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Compromís se define como una coalición de izquierdas y progresista que defiende la intervención pública y la superación de las carencias del modelo económico mediante políticas sociales y de empleo público, alejándose de posturas liberales radicales pero sin situarse en la estatización total de la economía. El margen de incertidumbre refleja la diversidad de sensibilidades de los partidos que la integran respecto a la gestión del funcionariado y el sector público.",
+      "justification_en": "Compromís defines itself as a left-wing and progressive coalition that advocates for public intervention and addressing economic shortcomings through social policies and public employment, avoiding radical liberal positions while not supporting total state-run economies. The margin reflects the internal diversity among the constituent parties regarding public sector management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://en.wikipedia.org/wiki/Coalició_Compromís"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 15,
+      "margin_left": 18,
+      "margin_right": 14,
+      "provenance": "documented",
+      "justification_es": "Como fuerza de carácter europeísta y ecologista, la coalición participa en redes transnacionales y defiende la cooperación internacional y el intercambio comercial regulado bajo criterios de sostenibilidad, distanciándose de posturas autárquicas o proteccionistas cerradas. El margen cubre las diferentes matizaciones sobre la globalización económica que sostienen sus formaciones asociadas.",
+      "justification_en": "As a pro-European and ecologist force, the coalition participates in transnational networks and defends international cooperation and regulated trade under sustainability criteria, distancing itself from closed autarkic positions. The margin covers differing nuances regarding economic globalization among its member formations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://compromis.net"
+      ]
+    }
+  }
+}

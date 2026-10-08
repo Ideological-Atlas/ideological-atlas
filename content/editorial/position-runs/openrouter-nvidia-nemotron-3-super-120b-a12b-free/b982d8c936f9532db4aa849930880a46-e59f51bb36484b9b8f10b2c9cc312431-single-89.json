@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya defendió el control democrático sobre las instituciones judiciales, apoyando reformas que aumentaran la influencia del poder ejecutivo y legislativo en la nombramiento de jueces, alineándose con su visión de un Estado de derecho subordinado al mandato popular y la autonomía catalana. Esto se refleja en su participación en acuerdos como el Pacto del Majestic, donde se negoció la supresión del servicio militar obligatorio y el traspaso de competencias, priorizando la voluntad política sobre el autogobierno judicial corporativo.",
+      "justification_en": "Democratic Convergence of Catalonia advocated for democratic control over judicial institutions, supporting reforms that increased executive and legislative influence in judicial appointments, aligning with its vision of a rule of law subordinate to popular mandate and Catalan autonomy. This is reflected in its participation in agreements such as the Majestic Pact, where the abolition of compulsory military service and transfer of competencies were negotiated, prioritizing political will over corporate judicial self-government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

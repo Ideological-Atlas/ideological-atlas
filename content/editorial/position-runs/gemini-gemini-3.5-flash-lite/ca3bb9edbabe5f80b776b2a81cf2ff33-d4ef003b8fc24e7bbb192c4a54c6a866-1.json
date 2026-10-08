@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual proporcionado no aborda de manera directa la posición de los gabinetes ejecutivos de José María Aznar respecto a las patentes farmacéuticas perpetuas o la abolición de la propiedad intelectual médica. Dado que las fuentes disponibles en la documentación se centran exclusivamente en la liberalización económica general, la privatización de empresas estatales y la política exterior, no existen elementos empíricos específicos en el texto para situar a esta entidad en este eje concreto, por lo que se asigna una posición neutral con máxima incertidumbre.",
+      "justification_en": "The provided factual material does not directly address the position of José María Aznar's executive cabinets regarding perpetual pharmaceutical patents or the abolition of medical intellectual property. Since the available sources in the documentation focus exclusively on general economic liberalization, the privatization of state-owned enterprises, and foreign policy, there are no specific empirical elements in the text to place this entity on this specific axis, leading to a neutral position with maximum uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 45,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de José María Aznar se impulsó una política económica caracterizada por la liberalización del mercado, la desregulación económica y la privatización de diversas empresas estatales. Aunque el material factual detalla estas medidas de corte liberalizador y de reducción del sector público a nivel general, no especifica de forma directa reformas radicales hacia un modelo privado integral de seguros sanitarios, lo que justifica una inclinación hacia la privatización pero con un margen de incertidumbre moderado debido a la falta de datos sobre el sistema de salud.",
+      "justification_en": "During José María Aznar's governments, an economic policy characterized by market liberalization, economic deregulation, and the privatization of several state-owned companies was promoted. Although the factual material details these liberalizing measures and the reduction of the public sector at a general level, it does not directly specify radical reforms toward a comprehensive private health insurance model, which justifies an inclination towards privatization but with a moderate margin of uncertainty due to the lack of data on the health system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define explícitamente como una organización política de izquierdas, progresista, ecologista y feminista, lo que indica un fuerte compromiso con el progresismo social. Su participación en gobiernos de coalición con medidas sociales y su alianza con partidos como Sumar refuerzan esta posición. El margen refleja cierta variabilidad en la aplicación práctica de estos principios según los contextos electorales y de gobierno.",
+      "justification_en": "Més-Compromís explicitly defines itself as a left-wing, progressive, ecologist and feminist organisation, indicating a strong commitment to social progressivism. Its participation in coalition governments with social measures and alliances with parties like Sumar reinforce this stance. The margin reflects some variability in the practical application of these principles across electoral and governmental contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se posiciona claramente en contra del libre mercado y a favor del intervencionismo estatal, especialmente en áreas como la vivienda, la educación y la transición ecológica. Su programa incluye propuestas de regulación económica, intervención pública en servicios esenciales y redistribución de la riqueza, lo que la sitúa firmemente en el eje del intervencionismo. El margen admite que en algunas cuestiones específicas pueda haber matices hacia la flexibilidad económica.",
+      "justification_en": "The entity clearly positions itself against the free market and in favor of state interventionism, particularly in areas such as housing, education and ecological transition. Its programme includes economic regulation proposals, public intervention in essential services and wealth redistribution, placing it firmly on the interventionism side. The margin allows for possible nuances toward economic flexibility in certain specific issues.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís defiende un papel activo del Estado en la planificación y gestión de políticas públicas, especialmente en materia territorial, lingüística y ecológica, lo que indica una tendencia al dirigismo. Su apoyo a políticas de cohesión social, planificación urbana y gestión pública de recursos naturales refleja una preferencia por la coordinación centralizada frente a la desregulación o la acracia. El margen a la derecha es mayor debido a ciertos elementos descentralizadores en su estructura federal y su respeto a la autonomía municipal.",
+      "justification_en": "Més-Compromís advocates for an active role of the State in planning and managing public policies, especially in territorial, linguistic and ecological matters, indicating a dirigist tendency. Its support for social cohesion policies, urban planning and public management of natural resources reflects a preference for centralised coordination over deregulation or acracy. The larger right margin reflects some decentralising elements in its federal structure and respect for municipal autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://www.wikidata.org/wiki/Q108047697"
+      ]
+    }
+  }
+}

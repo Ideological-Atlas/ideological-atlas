@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La organización terrorista y separatista vasca no presenta en los textos aportados posturas declaradas sobre la regulación o prohibición general de los grupos de presión o lobbies institucionales, centrando sus objetivos en la ruptura territorial y la instauración de un estado socialista mediante la lucha armada y la acción directa. La ausencia de fuentes específicas sobre este ámbito económico e institucional obliga a situar la posición en el punto neutral del eje con total indeterminación.",
+      "justification_en": "The Basque terrorist and separatist organization does not present in the provided texts declared positions regarding the regulation or general prohibition of institutional lobbying groups, focusing its objectives on territorial rupture and the establishment of a socialist state through armed struggle and direct action. The lack of specific sources on this economic and institutional field forces positioning at the neutral point of the axis with total indeterminacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual disponible detalla las vías de financiación de la organización clandestina, basadas principalmente en la extorsión económica, atracos, secuestros y la recaudación en locales afines, pero no aporta declaraciones ni doctrina formal en torno al modelo ideal de financiación pública o privada de los partidos políticos en un marco democrático o institucional convencional. Por ello, la estimación se sitúa de manera neutral debido a la total ausencia de referencias directas sobre la materia.",
+      "justification_en": "The available factual material details the clandestine organization's funding methods, based mainly on economic extortion, robberies, kidnappings, and collections in sympathetic venues, but does not provide statements or formal doctrine regarding the ideal model of public or private funding for political parties within a democratic or conventional institutional framework. Therefore, the estimate is placed neutrally due to the total absence of direct references on the matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

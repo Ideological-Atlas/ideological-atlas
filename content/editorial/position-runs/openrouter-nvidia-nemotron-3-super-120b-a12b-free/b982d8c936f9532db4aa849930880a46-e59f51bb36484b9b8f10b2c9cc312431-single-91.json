@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c5173a970598432e970201482da92929": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición favorable a las libertades públicas durante su trayectoria, especialmente en la transición democrática y en sus años de gobierno, apoyando el derecho a manifestarse como parte de su compromiso con las libertades civiles y el pluralismo, aunque con ciertas limitaciones en contextos de tensión política o judicial, lo que impide una posición más negativa.",
+      "justification_en": "The party maintained a favorable stance toward public freedoms throughout its trajectory, especially during the democratic transition and its years in government, supporting the right to demonstrate as part of its commitment to civil liberties and pluralism, although with certain limitations in contexts of political or judicial tension, which prevents a more negative position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

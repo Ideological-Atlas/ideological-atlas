@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, y forma parte de la coalición Compromís, que históricamente ha defendido la educación pública y la reducción de la concertada. Su participación en gobiernos autonómicos valencianos entre 2015 y 2023 incluyó políticas orientadas a fortalecer la escuela pública y limitar el concierto educativo, alineándose con la eliminación progresiva de la escuela concertada.",
+      "justification_en": "Més-Compromís defines itself as a progressive, left-wing, ecologist and feminist organization, and is the leading force in the Compromís coalition, which has historically defended public education and reduced state-subsidized private schooling. Its participation in the Valencian regional government from 2015 to 2023 included policies strengthening public education and limiting the concertado system, aligning with the progressive elimination of state-subsidized private schools.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -70,
+      "margin_left": 5,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís surge del valencianismo progresista y defiende la normalización del valenciano en la educación y la administración. Su ideología incluye el impulso del valenciano como lengua vehicular en escuelas y servicios públicos, apoyando clases en otro idioma (valenciano) como obligatorias en el ámbito valenciano, frente a la imposición exclusiva del castellano.",
+      "justification_en": "Més-Compromís originates from progressive Valencian nationalism and defends the normalization of Valencian in education and administration. Its ideology includes promoting Valencian as a vehicular language in schools and public services, supporting mandatory classes in another language (Valencian) within the Valencian Community, as opposed to sole use of the national language (Spanish).",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

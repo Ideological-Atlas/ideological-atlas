@@ -1,0 +1,182 @@
+{
+  "profile_uuid": "f2734500a672506eb8c476d318c8db31",
+  "entity_uuid": "e0fbcead811b5539ae4415665c59e1d6",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "La vinculación con organizaciones socialistas internacionales apunta a cooperación transnacional, pero el material no describe una postura sobre subordinación a potencias extranjeras ni sobre expansión. La autonomía respecto al PSOE tampoco resuelve esa cuestión; por ello la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The links with international socialist organisations suggest transnational cooperation, but the material gives no position on subordination to foreign powers or expansionism. Autonomy from the PSOE does not resolve that question, so the position stays centred and uncertainty is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "http://www.jse.org"
+      ]
+    },
+    "0d689625877e46cd926b144c36c5a2c4": {
+      "value": 35,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La adscripción socialista y la reivindicación republicana hacen algo más plausible una orientación favorable a políticas de memoria democrática que a su derogación, pero el material no documenta una postura de JSE sobre esas leyes ni sobre justicia transicional. La inferencia es moderada y conserva incertidumbre amplia.",
+      "justification_en": "Its socialist affiliation and republican demand make support for democratic memory policies somewhat more plausible than their repeal, but the material documents no JSE position on these laws or transitional justice. This is a moderate inference, with substantial uncertainty retained.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "19f5eb37671b4f3299c998ee0c1d8e87": {
+      "value": -30,
+      "margin_left": 40,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La organización se define por su vínculo con el socialismo y la autonomía política juvenil, rasgos compatibles con una mayor atención a la autonomía individual, pero el material no menciona el suicidio asistido. La inclinación hacia permitirlo es tentativa y el margen es amplio, especialmente ante la falta de una postura explícita.",
+      "justification_en": "The organisation is linked to socialism and has political autonomy as a youth body, traits compatible with greater attention to individual autonomy, but the material says nothing about assisted suicide. A tilt toward allowing it is tentative, with broad uncertainty given the absence of an explicit position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "275ff59315eb4b38996a4f9080dbe84a": {
+      "value": 25,
+      "margin_left": 45,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material histórico señala que la organización combatió el alcoholismo juvenil entre la clase obrera. Eso sugiere preocupación por los daños del consumo, pero no acredita apoyo a prohibir el alcohol ni define su postura actual sobre el mercado. La inclinación hacia más regulación es leve y el margen permanece amplio.",
+      "justification_en": "The historical material says the organisation campaigned against youth alcoholism among the working class. This suggests concern about harms from consumption, but does not establish support for banning alcohol or define its current view of the market. The tilt toward more regulation is slight and uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "29e096cb836946f2a8dae8a96f21a8d6": {
+      "value": 20,
+      "margin_left": 50,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La adscripción socialista puede hacer más probable una lectura centrada en la desigualdad y la protección frente a la explotación, lo que inclina débilmente hacia el abolicionismo. Sin embargo, el material no recoge una posición de JSE sobre prostitución o trabajo sexual, por lo que la incertidumbre es considerable.",
+      "justification_en": "Its socialist affiliation may make an emphasis on inequality and protection from exploitation more likely, which weakly favours abolitionism. However, the material gives no JSE position on prostitution or sex work, so uncertainty is substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "54f69821d7b14fdabb5b0827311932ec": {
+      "value": 45,
+      "margin_left": 35,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su pertenencia al espacio socialista europeo y su alineamiento internacional hacen más plausible la continuidad en marcos europeos de derechos que la salida del Convenio. El material no menciona directamente el CEDH ni concreta el grado de adhesión, así que la inclinación favorable es inferida y mantiene un margen relevante.",
+      "justification_en": "Its place in European socialism and its international alignment make continued participation in European rights frameworks more plausible than leaving the Convention. The material does not mention the ECHR directly or specify the degree of adherence, so this favourable tilt is inferred and retains meaningful uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "55f56177b14347ee8ccf7169711b2c27": {
+      "value": 35,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La tradición socialista ofrece una base para preferir límites a la mercantilización cuando se considera que existen desigualdad o explotación, lo que inclina hacia tratar el cuerpo como ajeno al comercio. El material no aborda venta de órganos, gestación subrogada ni dignidad corporal, así que la inferencia es amplia y provisional.",
+      "justification_en": "The socialist tradition provides some basis for favouring limits on commodification where inequality or exploitation is at issue, tilting toward keeping the body outside commerce. The material does not discuss organ sales, surrogacy or bodily dignity, so this inference remains broad and provisional.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": -30,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Por su vinculación con el socialismo y la participación en redes juveniles internacionales, cabe inferir cierta preferencia por un acceso abierto y equitativo a las comunicaciones. No hay en el material una postura sobre neutralidad de la red, priorización de tráfico o filtrado, por lo que el margen es amplio.",
+      "justification_en": "Its socialist affiliation and participation in international youth networks permit a limited inference in favour of open and equitable access to communications. The material states no position on net neutrality, traffic prioritisation or filtering, so uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Socialist_Youth_of_Spain",
+        "http://www.jse.org"
+      ]
+    },
+    "8a1d4c64f7e848faae399aacdf959b87": {
+      "value": -20,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La tradición de izquierdas permite inferir cierta cautela ante la vigilancia estatal extensa y una inclinación por proteger libertades civiles. El material no trata el cifrado, el anonimato digital ni las puertas traseras; por ello esta orientación es débil y la incertidumbre resulta amplia en ambos sentidos.",
+      "justification_en": "A left-wing tradition permits a limited inference of caution toward extensive state surveillance and some preference for civil liberties. The material does not address encryption, digital anonymity or backdoors, so this orientation is weak and uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -40,
+      "margin_left": 35,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La identidad socialista y la autonomía política juvenil hacen más plausible una posición favorable a la autodeterminación personal que a exigir diagnóstico médico para el cambio registral. El material no contiene una postura sobre identidad de género ni sobre los requisitos civiles, por lo que la inferencia conserva incertidumbre considerable.",
+      "justification_en": "Its socialist identity and political autonomy as a youth organisation make support for personal self-determination more plausible than requiring medical diagnosis for legal gender changes. The material contains no position on gender identity or civil registration requirements, so substantial uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España",
+        "http://www.jse.org"
+      ]
+    },
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": 45,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La tradición socialista sitúa la acción política en instituciones colectivas y hace más plausible respaldar un papel estatal predominante en el uso de la fuerza que un derecho individual amplio a portar armas. No hay referencias de JSE a armas o violencia estatal en el material, así que la orientación es inferida.",
+      "justification_en": "The socialist tradition places political action in collective institutions and makes a predominant state role in the use of force more plausible than a broad individual right to bear arms. The material contains no JSE statements about weapons or state violence, so this position is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 55,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La orientación socialista, junto con el énfasis en igualdad de oportunidades que aparece en la información oficial aportada, favorece inferir un deber legal de trato no discriminatorio en servicios abiertos al público. El material no formula una política concreta sobre selección de clientela, por lo que queda un margen moderado.",
+      "justification_en": "Its socialist orientation, together with the emphasis on equal opportunity in the supplied official material, supports an inference in favour of a legal duty of non-discriminatory treatment in public services. The material gives no specific policy on client selection, so a moderate margin remains.",
+      "sources": [
+        "http://www.jse.org",
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": 25,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La adscripción socialista puede inclinar hacia proteger a las personas frente al discurso ofensivo, mediante límites legales, antes que sostener una libertad de expresión completamente irrestricta. El material no trata la regulación del discurso ni define qué límites aceptaría JSE, de modo que la inclinación es leve y la incertidumbre amplia.",
+      "justification_en": "Its socialist affiliation may tilt toward protecting people from offensive speech through legal limits rather than endorsing completely unrestricted expression. The material does not address speech regulation or specify which limits JSE would accept, so the tilt is slight and uncertainty broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 20,
+      "margin_left": 45,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La preocupación histórica de la organización por el alcoholismo juvenil y su orientación socialista permiten inferir cierta preferencia por regular productos con riesgos para la salud. El material no ofrece una postura sobre tabaco ni respalda su prohibición, por lo que la inclinación es pequeña y el margen amplio.",
+      "justification_en": "The organisation's historical concern about youth alcoholism and its socialist orientation permit a limited inference in favour of regulating products that pose health risks. The material gives no position on tobacco and does not support banning it, so the tilt is small and uncertainty broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": -20,
+      "margin_left": 45,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La tradición socialista puede favorecer enfoques que prioricen salud pública y reducción de daños frente al castigo estricto, lo que inclina levemente hacia la legalización. No obstante, el material no menciona sustancias, despenalización ni mercados comerciales; por ello la postura concreta sigue siendo incierta.",
+      "justification_en": "The socialist tradition may favour approaches that prioritise public health and harm reduction over strict punishment, giving a slight tilt toward legalisation. The material does not mention substances, decriminalisation or commercial markets, so the specific position remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juventudes_Socialistas_de_España"
+      ]
+    }
+  }
+}

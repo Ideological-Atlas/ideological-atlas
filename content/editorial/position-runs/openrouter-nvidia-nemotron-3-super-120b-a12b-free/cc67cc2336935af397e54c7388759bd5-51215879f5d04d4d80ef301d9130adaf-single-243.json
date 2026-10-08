@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b4e840ea48ea454d940b0641e931e455": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía y el autogobierno dentro de España, lo que incluye una gestión descentralizada de los recursos naturales y territoriales. Aunque no se opone explícitamente al libre acceso, su enfoque en la protección del entorno canario y la regulación sostenible sugiere una preferencia por medidas que equilibren el uso público con la conservación, como posibles limitaciones en zonas sensibles. Esto se refleja en su defensa de competencias exclusivas en medio ambiente y ordenación del territorio, orientadas a preservar los valores naturales de las islas frente a presiones de masificación.",
+      "justification_en": "The Canarian Coalition advocates for autonomy and self-government within Spain, including decentralized management of natural and territorial resources. While not explicitly opposing free access, its focus on protecting the Canarian environment and promoting sustainability suggests a preference for measures balancing public use with conservation, such as possible limits in sensitive areas. This is reflected in its defense of exclusive competences in environmental and territorial planning, aimed at preserving natural values against mass tourism pressures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

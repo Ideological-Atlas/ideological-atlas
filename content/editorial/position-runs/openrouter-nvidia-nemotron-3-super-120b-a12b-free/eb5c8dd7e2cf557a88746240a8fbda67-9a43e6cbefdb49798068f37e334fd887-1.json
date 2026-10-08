@@ -1,0 +1,61 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y apoya políticas de redistribución y justicia social, lo que implica una preferencia por una tributación progresiva sobre los beneficios empresariales. Aunque no propone la exención total, tampoco defiende una carga fiscal confiscatoria, situándose en una posición intermedia pero inclinada hacia el gravamen elevado como herramienta de cohesión social y financiación de servicios públicos. El margen refleja cierta variabilidad en sus propuestas concretas según las coaliciones en las que ha participado.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and supports redistributive policies and social justice, implying a preference for progressive taxation on corporate profits. While it does not advocate total exemption, it also does not support confiscatory taxation, placing itself in an intermediate but leaning toward high taxation as a tool for social cohesion and public funding. The margin reflects some variability in its concrete proposals depending on the coalitions it has joined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoya un modelo de contribuciones sociales basado en la capacidad económica, vinculado a ingresos reales y sin tope máximo, coherente con su ideología socialdemócrata y su defensa de un Estado del bienestar robusto. Esto contrasta con una cuota fija simbólica, que reduciría la progresividad y la recaudación para servicios públicos. El margen izquierdo es mayor debido a la claridad de su posición en programas electorales y declaraciones sobre justicia fiscal, mientras que el derecho refleja menor certeza sobre posibles matices en coaliciones de gobierno.",
+      "justification_en": "The party supports a social contributions model based on economic capacity, linked to real income without a cap, consistent with its social-democratic ideology and defense of a strong welfare state. This contrasts with a symbolic flat fee, which would reduce progressivity and public revenue. The left margin is larger due to the clarity of its position in electoral programs and declarations on fiscal justice, while the right reflects lesser certainty about possible nuances in coalition governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha mostrado apertura a medidas fiscales orientadas a objetivos sociales y ambientales, como tasas sobre la contaminación o incentivos al comportamiento sostenible, lo que indica una aceptación moderada de impuestos pigouvianos como herramienta de ingeniería social fiscal. Sin embargo, evita enfoques punitivos extremos y prioriza la neutralidad en estructuras tributarias generales, especialmente en materias como el IRPF o el IVA. El margen derecho es mayor debido a la falta de pronunciamientos explícitos en contra de la neutralidad fiscal en áreas no sectoriales.",
+      "justification_en": "Eusko Alkartasuna has shown openness to fiscally oriented measures with social and environmental goals, such as pollution taxes or incentives for sustainable behavior, indicating moderate acceptance of Pigouvian taxes as a tool of fiscal social engineering. However, it avoids punitive extremes and prioritizes neutrality in general tax structures, especially regarding income or consumption taxes. The right margin is larger due to the lack of explicit statements against fiscal neutrality in non-sectoral areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido rechaza claramente una fiscalidad confiscatoria del 100% marginal, incompatible con su defensa de la iniciativa económica dentro de un marco de justicia social y autonomía vasca. Tampoco apoya una fiscalidad exclusivamente voluntaria basada en donaciones, que consideraría insuficiente para financiar los servicios públicos y el Estado del bienestar que defiende. Su posición se sitúa claramente hacia la izquierda del eje, favoreciendo una fiscalidad progresiva y necesaria para la redistribución, pero no extremo. El margen izquierdo refleja cierta apertura a debates sobre límites razonables de la progresividad, mientras el derecho es menor por la claridad de su rechazo a la voluntaridad total.",
+      "justification_en": "The party clearly rejects a confiscatory 100% marginal tax rate, incompatible with its defense of economic initiative within a framework of social justice and Basque autonomy. It also does not support a purely voluntary tax system based on donations, which it would consider insufficient to fund public services and the welfare state it advocates. Its position is clearly toward the left of the axis, favoring a progressive and necessary tax system for redistribution, but not extreme. The left margin reflects some openness to debate on reasonable limits of progressivity, while the right is smaller due to the clarity of its rejection of total voluntariness.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

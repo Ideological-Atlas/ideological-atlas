@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu establece como objetivo la superación del sistema capitalista y la construcción de una sociedad basada en la democracia participativa, lo que implica una postura crítica hacia el gasto público orientado a sostener estructuras capitalistas. Sus ponencias proponen romper con el actual sistema 'capitalista y patriarcal' y construir una sociedad totalmente diferente, lo que sugiere una preferencia por reducir el gasto público vinculado a dicho modelo, aunque sin especificar detalles presupuestarios concretos. El margen izquierdo refleja cierta incertidumbre sobre si esta reducción se aplicaría de forma universal o selectiva, mientras que el derecho permite espacio para interpretar que ciertas inversiones públicas en áreas como feminismo, euskara o participación ciudadana podrían aumentar.",
+      "justification_en": "Sortu aims to overcome the capitalist system and build a society based on participatory democracy, indicating a critical stance toward public spending that sustains capitalist structures. Its platform calls for breaking with the 'capitalist and patriarchal' system and constructing a completely different society, suggesting a preference to reduce public spending tied to that model, though without specifying concrete budgetary details. The left margin reflects uncertainty about whether such spending cuts would be universal or selective, while the right margin allows for the possibility that certain public investments in areas like feminism, the Basque language, or citizen participation could increase.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

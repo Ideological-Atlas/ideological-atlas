@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": -40,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y ha apoyado medidas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una orientación hacia políticas sociales que benefician a colectivos más jóvenes. Sin embargo, su estructura federal y su defensa de la autonomía no implican necesariamente una prioridad presupuestaria exclusiva a juventud sobre pensionistas, sino un enfoque equilibrado dentro de su ideología centrista y progresista. La evidencia muestra apoyo a políticas sociales amplias sin especificar una asignación presupuestaria clara entre estos dos grupos.",
+      "justification_en": "Canarian Coalition defines itself as progressive and has supported measures such as the euthanasia law and the 'only yes means yes' law, indicating an orientation toward social policies that benefit younger groups. However, its federal structure and defense of autonomy do not necessarily imply an exclusive budgetary priority for youth over pensioners, but rather a balanced approach within its centrist and progressive ideology. The evidence shows support for broad social policies without specifying a clear budget allocation between these two groups.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve una sociedad basada en la democracia participativa y la superación del capitalismo, lo que implica una crítica al modelo de educación concertada como parte de un sistema desigual. Su programa apunta a una educación pública, laica y euskaldún, alineada con su visión de igualdad y justicia social, lo que sitúa su posición hacia la eliminación progresiva de la escuela concertada. No hay evidencia de que apoye el cheque escolar universal como mecanismo de igualdad público-privada.",
+      "justification_en": "Sortu advocates for a society based on participatory democracy and overcoming capitalism, which implies criticism of the state-subsidized private school model as part of an unequal system. Its program points toward public, secular, and Basque-language education, aligned with its vision of equality and social justice, placing its position toward progressive elimination of state-subsidized private schools. There is no evidence it supports the universal school voucher as a mechanism for public-private equality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu tiene como objetivo explícito la construcción de una Euskal Herria euskaldún, es decir, donde el euskera sea la lengua común y vehículo de la vida pública y educativa. Sus ponencias y materiales destacan la normalización del euskera en todos los ámbitos, incluyendo la educación, como pilar de su proyecto nacional y social. Esto implica un fuerte apoyo a clases en otro idioma (euskera) obligadas, especialmente en el contexto del sistema educativo vasco.",
+      "justification_en": "Sortu has the explicit objective of building an euskaldún Euskal Herria, meaning a society where Basque is the common language and vehicle of public and educational life. Its statements and materials emphasize the normalization of Basque in all areas, including education, as a pillar of its national and social project. This implies strong support for mandatory classes in another language (Basque), especially within the Basque educational context.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

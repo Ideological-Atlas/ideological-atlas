@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos tanto socialistas como del PP en materia económica y de reformas estructurales, mostrando una actitud pragmática hacia la regulación de actividades comerciales como el telemarketing, sin evidencia de una posición clara a favor de su prohibición ni de una defensa absoluta de su libertad, lo que indica una postura moderada a favor de la libertad comercial telefónica dentro de un marco de responsabilidad y ordenamiento.",
+      "justification_en": "The party supported both socialist and PP governments on economic and structural reforms, showing a pragmatic attitude toward regulating commercial activities like telemarketing, without clear evidence favoring its prohibition nor an absolute defense of its freedom, indicating a moderate stance in favor of telephone commercial freedom within a framework of responsibility and order.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

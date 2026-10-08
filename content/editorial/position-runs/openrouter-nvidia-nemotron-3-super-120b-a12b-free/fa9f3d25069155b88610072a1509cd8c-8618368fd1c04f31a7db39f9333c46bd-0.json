@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu se define como socialista y busca superar el sistema capitalista mediante la democracia participativa, lo que indica una clara preferencia por la planificación centralizada sobre el laissez-faire. Sus ponencias establecen como objetivo la ruptura con el sistema capitalista y la construcción de una sociedad basada en la democracia participativa, lo que implica un papel activo del Estado en la organización económica.",
+      "justification_en": "Sortu defines itself as socialist and aims to overcome the capitalist system through participatory democracy, indicating a clear preference for centralized planning over laissez-faire. Its statutes establish the goal of breaking with the capitalist system and building a society based on participatory democracy, implying an active role of the State in economic organization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "0b41f11d15234bc999b24985739d5b57": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu apoya un sistema de pensiones públicas y de reparto como parte de su proyecto socialista y de justicia social. Su ideología se alinea con la izquierda abertzale, que históricamente ha defendido la protección social pública y la solidaridad intergeneracional mediante financiación pública, en contraste con la privatización y la capitalización individual.",
+      "justification_en": "Sortu supports a public pay-as-you-go pension system as part of its socialist project and social justice agenda. Its ideology aligns with the abertzale left, which has historically defended public social protection and intergenerational solidarity through public financing, in contrast to privatization and individual capitalization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende un modelo de mayor solidaridad territorial y redistribución de recursos, coherente con su proyecto socialista y su crítica al sistema capitalista. Su participación en coaliciones como Euskal Herria Bildu y su enfoque en la construcción de un Estado vasco socialista sugieren una preferencia por una caja única de solidaridad territorial sobre el concierto económico, que implica mayor autonomía fiscal y menos redistribución.",
+      "justification_en": "Sortu advocates for a model of greater territorial solidarity and redistribution of resources, consistent with its socialist project and critique of the capitalist system. Its participation in coalitions like Euskal Herria Bildu and its focus on building a socialist Basque State suggest a preference for a single territorial solidarity fund over an economic agreement, which implies greater fiscal autonomy and less redistribution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu apoya una fiscalidad progresiva como herramienta para reducir desigualdades y financiar su proyecto socialista, feminista y de democracia participativa. Su ideología se opone al sistema capitalista y patriarcal, lo que incluye una crítica a los impuestos planos que benefician a los más ricos, favoreciendo así los impuestos directos progresivos.",
+      "justification_en": "Sortu supports progressive taxation as a tool to reduce inequalities and finance its socialist, feminist, and participatory democracy project. Its ideology opposes the capitalist and patriarchal system, which includes criticism of flat taxes that benefit the wealthy, thus favoring progressive direct taxes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu no ha tomado una posición explícita sobre el patrón oro ni sobre el dinero fiduciario en sus documentos públicos. Su enfoque se centra en la independencia, el socialismo, el feminismo y la democracia participativa, sin referencias a sistemas monetarios específicos. Por lo tanto, se infiere una postura neutra o ligeramente expansiva basada en su crítica al capitalismo financiero, pero sin evidencia directa que respalde una posición fuerte en cualquiera de los extremos.",
+      "justification_en": "Sortu has not taken an explicit position on the gold standard versus fiat money in its public documents. Its focus is on independence, socialism, feminism, and participatory democracy, without reference to specific monetary systems. Therefore, a neutral or slightly expansive stance is inferred based on its critique of financial capitalism, but without direct evidence supporting a strong position at either extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu critica el capitalismo global y su impacto en las sociedades vascas, abogando por una Europa más humana y menos dominada por intereses capitalistas. Aunque no defiende el autarquía total, su énfasis en la soberanía, la democracia participativa y la construcción de un Estado vasco dentro de un marco europeo sugiere una preferencia por el proteccionismo selectivo y la regulación del comercio global, más cercanos al polo de autarquía que al librecambismo global.",
+      "justification_en": "Sortu critiques global capitalism and its impact on Basque societies, advocating for a Europe that is more human and less dominated by capitalist interests. While it does not defend total autarky, its emphasis on sovereignty, participatory democracy, and the construction of a Basque State within a European framework suggests a preference for selective protectionism and regulation of global trade, closer to the autarchy pole than to global free trade.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu no ha expresado una posición explícita sobre la reserva fraccionaria bancaria ni sobre el coeficiente de caja del 100%. Su crítica al sistema capitalista y su apuesta por la democracia participativa sugieren una escepticismo hacia las instituciones financieras tradicionales, pero sin una propuesta clara de reforma bancaria. Por lo tanto, se sitúa en una posición moderadamente crítica de la reserva fraccionaria, sin llegar a respaldar el dinero seguro como alternativa explícita.",
+      "justification_en": "Sortu has not expressed an explicit position on fractional reserve banking versus a 100% reserve ratio. Its critique of the capitalist system and its advocacy for participatory democracy suggest skepticism toward traditional financial institutions, but without a clear proposal for banking reform. Therefore, it is placed in a moderately critical position of fractional reserve banking, without endorsing sound money as an explicit alternative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza explícitamente la violencia política, incluido el terrorismo de ETA, y apuesta por la lucha de masas, institucional e ideológica como vías legítimas para el cambio. Esto implica una fuerte oposición al despido libre y una preferencia por la protección laboral, la estabilidad en el empleo y los derechos de los trabajadores, alineándose con su proyecto feminista, socialista y de democracia participativa que valora la dignidad y los derechos sociales.",
+      "justification_en": "Sortu explicitly rejects political violence, including ETA terrorism, and bets on mass, institutional, and ideological struggle as legitimate paths for change. This implies a strong opposition to free dismissal and a preference for job protection, employment stability, and workers' rights, aligned with its feminist, socialist, and participatory democracy project that values dignity and social rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    }
+  }
+}

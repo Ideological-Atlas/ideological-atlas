@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende una mayor autonomía para las Islas Canarias dentro de España, apoyando políticas de descentralización y mayor financiación para las islas, como la compensación por su distancia al continente y la capacidad de gravar ciertos impuestos propios. Sin embargo, rechaza la independencia y afirma su lealtad a la Constitución española y la monarquía, lo que indica una posición intermedia entre el intervencionismo económico para corregir desequilibrios territoriales y la defensa de la unidad del Estado. Esto se refleja en su apoyo a medidas que aumentan los recursos públicos para Canarias sin oponerse al marco general de gasto público español.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy for the Canary Islands within Spain, supporting decentralization policies and increased funding for the islands, such as compensation for their distance from the mainland and the ability to levy certain regional taxes. However, it rejects independence and affirms loyalty to the Spanish Constitution and monarchy, indicating an intermediate position between economic interventionism to correct territorial imbalances and defense of the State’s unity. This is reflected in its support for measures increasing public resources for the Canaries without opposing the general framework of Spanish public spending.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

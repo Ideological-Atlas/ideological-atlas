@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -42,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El gobierno socialista liderado por Felipe González impulsó un proyecto político orientado hacia la modernización de las estructuras sociales y económicas del país, destacando la universalización de la sanidad, la educación y los sistemas de pensiones, así como la consolidación de derechos y libertades democráticas tras la transición. Aunque se adoptó una postura de socialismo moderado centrada en la homologación con las democracias europeas occidentales y en la gestión pragmática frente a las crisis económicas, el conjunto de reformas sociales sitúa a la entidad en el espectro progresista. El margen de incertidumbre responde al equilibrio entre las reformas de bienestar social y el carácter reformista moderado del programa.",
+      "justification_en": "The socialist government led by Felipe González promoted a political project aimed at modernizing the country's social and economic structures, emphasizing the universalization of healthcare, education, and pension systems, as well as the consolidation of democratic rights and freedoms after the transition. Although a stance of moderate socialism centered on European alignment and pragmatic management was adopted, the set of social reforms places the entity in the progressive spectrum. The margin reflects the balance between welfare reforms and the moderate reformist nature of the program.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

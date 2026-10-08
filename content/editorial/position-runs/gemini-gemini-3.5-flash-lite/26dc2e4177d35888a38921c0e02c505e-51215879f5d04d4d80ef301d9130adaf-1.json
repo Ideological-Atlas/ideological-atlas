@@ -1,0 +1,46 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material proporcionado y las fuentes autorizadas no abordan cuestiones específicas sobre la abolición o la libertad del turismo en la doctrina o la historia de la organización. Por pertenecer a la familia comunista y revolucionaria, se deduce una ausencia de posturas directas sobre este sector económico específico en su documentación histórica general, lo que genera una alta incertidumbre reflejada en los márgenes amplios.",
+      "justification_en": "The provided material and authorized sources do not address specific questions regarding the abolition or freedom of tourism in the doctrine or history of the organization. Belonging to the communist and revolutionary family, an absence of direct stances on this specific economic sector is inferred from its general historical documentation, resulting in high uncertainty reflected in the wide margins.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los textos de referencia y los estatutos de la formación se centran en la transformación revolucionaria, la superación del sistema capitalista y los derechos sociales generales, sin detallar normativas técnicas sobre la protección al consumidor en servicios turísticos o garantías contractuales en este ámbito. El margen refleja la falta de debate interno documentado sobre esta materia concreta.",
+      "justification_en": "The reference texts and the statutes of the organization focus on revolutionary transformation, overcoming the capitalist system, and general social rights, without detailing technical regulations on consumer protection in tourism services or contractual guarantees in this field. The margin reflects the lack of documented internal debate on this specific matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": -35,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Como organización de ideología comunista volcada en el movimiento obrero y la superación del capitalismo, la formación tradicionalmente prioriza la centralidad del sector industrial y productivo frente a los modelos basados puramente en la terciarización económica. El margen simétrico moderado responde a que, aunque se defiende la soberanía productiva, los textos históricos y los programas no detallan un plan de desmantelamiento turístico específico.",
+      "justification_en": "As an organization of communist ideology focused on the labor movement and overcoming capitalism, the party traditionally prioritizes the centrality of the industrial and productive sector over models based purely on economic tertiary activities. The moderate symmetric margin responds to the fact that, although productive sovereignty is defended, historical texts and programs do not detail a specific tourism dismantling plan.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain",
+        "http://www.pce.es"
+      ]
+    }
+  }
+}

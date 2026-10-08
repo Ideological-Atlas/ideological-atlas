@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas de desarme como la supresión del servicio militar obligatorio en acuerdos con el PP y colaboró con gobiernos socialistas y conservadores sin promover una agenda militarista. Su enfoque fue político y autonómico, no beligerante, aunque aceptó el marco del Estado español. La evidencia muestra una preferencia por lo civil sobre lo militar, sin llegar a posiciones pacifistas absolutas.",
+      "justification_en": "The party supported disarmament measures such as the abolition of compulsory military service in agreements with the PP and cooperated with socialist and conservative governments without promoting a militarist agenda. Its focus was political and autonomic, not belligerent, though it accepted the framework of the Spanish state. The evidence shows a preference for the civil over the military, without reaching absolute pacifist positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

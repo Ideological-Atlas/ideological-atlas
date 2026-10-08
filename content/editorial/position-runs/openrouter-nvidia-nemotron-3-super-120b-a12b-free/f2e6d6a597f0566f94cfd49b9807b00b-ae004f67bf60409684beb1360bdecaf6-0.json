@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define explícitamente como una organización política de izquierdas, progresista, ecologista y feminista, lo que la posiciona claramente en el polo progresista del eje. Su participación en coaliciones como Compromís y Sumar, así como su presencia en gobiernos progresistas de la Generalidad Valenciana entre 2015 y 2023, refuerzan esta orientación. La evidencia documental confirma su ideología progresista sin ambigüedad en las fuentes consultadas.",
+      "justification_en": "Més-Compromís explicitly defines itself as a left-wing, progressive, ecological, and feminist political organization, placing it clearly on the progressive pole of the axis. Its participation in coalitions such as Compromís and Sumar, as well as its presence in progressive governments of the Valencian Generalitat between 2015 and 2023, reinforces this orientation. The documentary evidence confirms its progressive ideology without ambiguity in the consulted sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

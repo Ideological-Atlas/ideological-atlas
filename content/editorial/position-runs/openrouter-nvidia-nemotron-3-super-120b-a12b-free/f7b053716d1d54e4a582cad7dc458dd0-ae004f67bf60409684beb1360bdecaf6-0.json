@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definía como una coalición de izquierda abertzale, socialista y independentista, con objetivos de transformación social y ruptura con el orden constitucional español, lo que la sitúa claramente en el extremo progresista del eje. Su rechazo a participar en instituciones como el Parlamento español o vasco, salvo en ayuntamientos, refleja una postura radical de cambio estructural más que de reforma dentro del sistema. Esta posición se mantiene a lo largo de su trayectoria desde 1978 hasta 2001, con coherencia ideológica en sus declaraciones y acciones.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale, socialist, and independentist coalition, aiming for social transformation and rupture with the Spanish constitutional order, placing it firmly at the progressive end of the axis. Its refusal to participate in institutions such as the Spanish or Basque Parliaments, except in town halls, reflects a radical stance for structural change rather than reform within the system. This position remained consistent from 1978 to 2001, with ideological coherence in its declarations and actions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

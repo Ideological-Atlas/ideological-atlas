@@ -1,0 +1,68 @@
+{
+  "profile_uuid": "c0952b2fbcd45f0b9309c70a44eb26cf",
+  "entity_uuid": "a89a9df654025ce3adbbb476450b9579",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende explícitamente posturas antimilitaristas y aboga por el desarme total, manifestando de forma específica su rechazo absoluto a la OTAN y a estructuras militares supranacionales. El margen de incertidumbre responde a que su enfoque programático principal prioriza el conflicto social y la independencia territorial antes que el debate detallado sobre armamento nuclear específico. Fuentes permitidas: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "justification_en": "The entity explicitly defends antimilitarist stances and advocates for total disarmament, specifically expressing absolute rejection of NATO and supranational military structures. The margin of uncertainty reflects that its primary programmatic focus prioritizes social conflict and territorial independence over detailed debate on specific nuclear weaponry. Allowed sources: https://en.wikipedia.org/wiki/Popular_Unity_Candidacy",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -85,
+      "margin_left": 8,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "La organización rechaza de manera frontal el militarismo y no reconoce a las fuerzas armadas estatales ni a la monarquía española, apostando por modelos de resolución política ajenos a la coerción armada tradicional del Estado. El margen se debe a la existencia de corrientes internas anticapitalistas diversas que debaten sobre la autodefensa popular en contextos de confrontación. Fuentes permitidas: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "justification_en": "The organization frontally rejects militarism and does not recognize state armed forces or the Spanish monarchy, opting for political resolution models outside the traditional armed coercion of the state. The margin is due to the existence of diverse internal anti-capitalist currents debating popular self-defense in confrontation contexts. Allowed sources: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://www.wikidata.org/wiki/Q130761"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -95,
+      "margin_left": 4,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La formación se opone firmemente a la participación en organizaciones militares internacionales y defiende la salida de la Unión Europea y de la OTAN, encuadrándose en el rechazo radical al intervencionismo exterior. El pequeño margen refleja la claridad de sus postulados internacionalistas basados en la solidaridad antimperialista. Fuentes permitidas: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "justification_en": "The party strongly opposes participation in international military organizations and advocates leaving the European Union and NATO, fitting within the radical rejection of foreign interventionism. The small margin reflects the clarity of its internationalist tenets based on anti-imperialist solidarity. Allowed sources: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El movimiento promueve de manera activa la desobediencia civil institucional y social, negando la legitimidad del Estado español y de sus leyes para avanzar hacia la autodeterminación. El margen contempla que la aplicación práctica de la desobediencia varía según las tácticas asamblearias cambiantes de cada ciclo político. Fuentes permitidas: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "justification_en": "The movement actively promotes institutional and social civil disobedience, denying the legitimacy of the Spanish state and its laws to advance towards self-determination. The margin considers that the practical application of disobedience varies according to changing assembly tactics of each political cycle. Allowed sources: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Dado que la organización aboga por la salida de la Unión Europea y rechaza cualquier estructura militar supranacional u oligárquica, descarta por completo la integración en un ejército europeo federal. El margen abarca la diversidad de matices sobre cómo una hipotética república catalana organizaría su propia seguridad sin subordinación exterior. Fuentes permitidas: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "justification_en": "Given that the organization advocates leaving the European Union and rejects any supranational or oligarchic military structure, it completely rules out integration into a federal European army. The margin covers the diversity of nuances on how a hypothetical Catalan republic would organize its own security without external subordination. Allowed sources: https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "http://www.cup.cat"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material proporcionado y las fuentes oficiales del partido regionalista no abordan de forma explícita ni detallada la postura de la entidad sobre la responsabilidad civil individual de los agentes públicos frente a la inmunidad amplia, por lo que su ubicación en este eje se infiere de manera neutral a partir de su órbita conservadora y constitucionalista sin evidencia directa.",
+      "justification_en": "The provided material and official sources of the regionalist party do not explicitly or detailedly address the entity's stance on the individual civil liability of public officers versus broad immunity, therefore its placement on this axis is inferred neutrally from its conservative and constitutionalist orbit without direct evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes documentales adjuntas y el sitio web institucional no contienen menciones sobre la disyuntiva entre la militarización de la policía civil y la desmilitarización estricta, lo que obliga a adoptar una postura neutral basada en su pertenencia general a la familia política de centroderecha española.",
+      "justification_en": "The attached documentary sources and the institutional website do not contain mentions regarding the dilemma between the militarization of civil police and strict demilitarization, which forces a neutral stance based on its general belonging to the Spanish center-right political family.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union",
+        "https://www.upn.org/"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existe información explícita en los textos aportados ni en los enlaces institucionales acerca de la creación de bases de datos de ADN universales ni sobre la destrucción de muestras de personas no condenadas, asignando por tanto un valor equidistante y de carácter indeterminado.",
+      "justification_en": "There is no explicit information in the provided texts or institutional links regarding the creation of universal DNA databases or the destruction of samples from non-convicted individuals, thus assigning an equidistant and indeterminate value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.wikidata.org/wiki/Q1432791"
+      ]
+    }
+  }
+}

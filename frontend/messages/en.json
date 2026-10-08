@@ -1,4 +1,168 @@
 {
+  "Connected": {
+    "perspectives": "Perspectives on this entity",
+    "perspective_missing": "This perspective does not yet have its own text for this entity.",
+    "comparison_details": "Why this position",
+    "comparison_options": "Comparison options",
+    "save_failed": "Your answer could not be saved. Please try again; the comparison profile has not been changed.",
+    "profile_stage": "Profile stage",
+    "profile_progress_help": "The profile bar shows documented axes; yours shows active numerical answers. Neither is an affinity percentage.",
+    "title": "Discover your affinities",
+    "discovery_label": "Affinity atlas",
+    "results_label": "Comparable results",
+    "highlights_title": "One closest match per category",
+    "highlights_intro": "A quick view of the closest entity on each scale. Open a comparison to inspect the axes and sources.",
+    "intro": "The same answers can bring you closer to a political thought, a movement, an organisation, a figure or a historical regime. Explore each affinity and inspect the evidence behind it.",
+    "affinity": "Affinity",
+    "category_pensamiento": "Political thought",
+    "category_movimiento": "Movement",
+    "category_organizacion": "Organisation",
+    "category_figura": "Political figure",
+    "category_regimen": "Historical regime",
+    "icon_pensamiento": "auto_stories",
+    "icon_movimiento": "groups",
+    "icon_organizacion": "account_balance",
+    "icon_figura": "person",
+    "icon_regimen": "history_edu",
+    "coverage": "{count}/{total} comparable questions · {coverage}% coverage",
+    "tie": "Tied at rank {rank}",
+    "compare": "View comparison",
+    "general_profile": "General profile",
+    "top_match": "Closest match",
+    "more_ties": "+{count} more",
+    "view_ranking": "View ranking ({count})",
+    "tied_with": "Also in first place",
+    "rankings": "Rankings by category",
+    "categories": "Categories",
+    "category_participants": "{entities, plural, one {# entity} other {# entities}} · {eligible}/{published} comparable general profiles",
+    "export_catalogue": "Export catalogue fixtures",
+    "coverage_audit": "Editorial coverage by level",
+    "coverage_audit_help": "Conservative check against all public axes in each level, including conditional axes. Requires two distinct entities with general profiles; it does not replace source review or guarantee coverage for every context.",
+    "thematic": "Thematic affinities",
+    "thematic_description": "These comparisons only cover the stated subject. They are separate from general affinities.",
+    "level": "Comparison level",
+    "choose_level": "Choose a level",
+    "level_rule": "The same level for all five categories. Three numerical answers are required — or all questions if the level has fewer — with at least 70% coverage.",
+    "start_title": "More answers are needed",
+    "start_description": "Answer the questionnaire to compare your positions. Start with Binary Ideology and progress at your own pace.",
+    "answer": "Answer the questionnaire",
+    "edit_answers": "Review my answers",
+    "state_available": "Results available.",
+    "state_insufficient_answers": "You need more numerical answers at this level. Continue the questionnaire or choose a level you have answered.",
+    "state_insufficient_coverage": "Documented profiles in this category do not cover enough of your answers at this level.",
+    "state_no_published_profiles": "This category has no published profiles with sufficient evidence yet.",
+    "partial_error": "Some profiles could not be compared. The remaining results are available.",
+    "retry": "Retry",
+    "calculating": "Calculating affinities",
+    "interpretation": "Affinity summarises agreement on comparable questions. It does not assign an identity or imply support for a person, organisation or every action of a regime. Percentages depend on the level, coverage and documented estimates.",
+    "wikipedia": "Read on Wikipedia",
+    "new_tab": "new tab",
+    "image_credits": "Image credits and licence",
+    "silhouette_pending": "Silhouette awaiting review",
+    "image_original": "File and provenance",
+    "license": "Licence",
+    "sources": "Documentary sources",
+    "profiles": "Profiles and stages",
+    "no_profiles": "There is no documented comparison profile for this entity yet. Its legacy values are not used as evidence.",
+    "relations": "Related entities",
+    "open_entity": "Open full entry",
+    "open_entity_short": "Entry",
+    "open_atlas": "Atlas",
+    "quick_actions": "Entity actions",
+    "choose_stage": "Choose a stage",
+    "atlas_unavailable": "There is no published stage to open in the Atlas.",
+    "aliases": "Also known as",
+    "scope_general": "General profile",
+    "scope_thematic": "Thematic profile",
+    "loading": "Loading…",
+    "relation_current_of_outgoing": "Current of",
+    "relation_current_of_incoming": "Includes the current",
+    "relation_influenced_by_outgoing": "Influenced by",
+    "relation_influenced_by_incoming": "Influenced",
+    "relation_led_by_outgoing": "Led by",
+    "relation_led_by_incoming": "Led",
+    "relation_advocated_by_outgoing": "Advocated by",
+    "relation_advocated_by_incoming": "Advocated",
+    "relation_member_of_outgoing": "Member of",
+    "relation_member_of_incoming": "Members include",
+    "relation_governed_by_outgoing": "Governed by",
+    "relation_governed_by_incoming": "Governed",
+    "comparison": "Your comparison with this profile",
+    "axis_comparison": "Axis-by-axis comparison",
+    "axis_comparison_help": "The documented position is above your answer. Side markers show the margins. You can inspect every axis even when there is not enough coverage for an overall affinity.",
+    "questionnaire_order": "Questionnaire order",
+    "only_comparable": "Show comparable axes only",
+    "no_comparable_axes": "No comparable axes in this selection. Clear the filter to inspect the available positions.",
+    "excluded_reason": "Excluded from affinity: {reason}.",
+    "position_indifferent": "You indicated indifference",
+    "position_inactive": "Inactive according to your context answers",
+    "position_outside_scope": "Outside this profile's thematic scope",
+    "order": "Sort by",
+    "matches": "Closest matches",
+    "differences": "Largest differences",
+    "my_value": "Your position",
+    "profile_value": "Documented position",
+    "exclusions": "Excluded questions",
+    "position_unanswered": "No numerical answer from you",
+    "position_open": "Open question",
+    "position_not_applicable": "Not applicable",
+    "position_no_evidence": "Insufficient evidence",
+    "documented_positions": "Documented positions",
+    "positions_description": "This profile has {count} evidence-backed numerical positions. Answer questions within its scope to see a comparison.",
+    "encyclopedia": "Political encyclopedia",
+    "encyclopedia_intro": "Explore political thoughts, movements, organisations, figures and regimes. Each entity has its own identity; positions are documented by stage.",
+    "filters": "Catalogue filters",
+    "search": "Search the atlas",
+    "search_placeholder": "Name, alias or concept…",
+    "type": "Type",
+    "all": "All",
+    "tradition": "Tradition",
+    "topic": "Topic",
+    "place": "Place",
+    "periodStart": "From year",
+    "periodEnd": "To year",
+    "clear_filters": "Clear filters",
+    "entity_count": "{count, plural, one {# entity} other {# entities}}",
+    "quick_view": "Quick view",
+    "close": "Close",
+    "no_results": "No entities match these filters.",
+    "pages": "Catalogue pages",
+    "previous": "Previous",
+    "next": "Next",
+    "editorial": "Connected atlas editor",
+    "editorial_intro": "Manage identities, stages, positions and their sources. Publication validates references and requires evidence for every numerical value.",
+    "entities": "Entities",
+    "editor_profiles": "Profiles",
+    "editor_relations": "Relations",
+    "editor_sources": "Sources",
+    "new_record": "New record",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "editor_json": "Editorial content (JSON)",
+    "editor_select": "Select a record to edit.",
+    "search_records": "Search records",
+    "editor_error": "Could not save. Check fields and references.",
+    "publication": "Review status",
+    "progress_title": "Comparing your answers",
+    "progress_label": "Comparison progress",
+    "progress_working": "Comparing…",
+    "progress_stage_answers": "Gathering your answers and comparison level",
+    "progress_stage_compare": "Comparing against {count, plural, one {# published entry} other {# published entries}} across five categories",
+    "progress_stage_score": "Calculating scores, coverage and ranking",
+    "progress_answers": "{count, plural, one {# numeric answer included} other {# numeric answers included}}. The comparison runs on the server and results appear as soon as it finishes.",
+    "celebration_title": "Comparison complete",
+    "celebration_description": "{count, plural, one {# comparable profile} other {# comparable profiles}} across {categories, plural, one {one category} other {# categories}}. These are the closest positions to your answers.",
+    "celebration_palette": "The confetti uses the palette of the leading result in every category.",
+    "celebration_reduced": "Reduced motion is enabled: the celebration is shown without animation.",
+    "progress_stage_compare_unknown": "Comparing against the published catalogue entries in five categories",
+    "celebration_tied": "{count, plural, one {One more position is tied for first place; it is listed in the category ranking.} other {# more positions are tied for first place; they are listed in the category ranking.}}",
+    "comparison_why": "Justification",
+    "comparison_sources": "Sources and method",
+    "justification_loading": "Loading the justification…",
+    "sources_pending": "No verified sources for this axis yet.",
+    "sources_empty": "This entry does not have verified documentary sources yet."
+  },
   "Common": {
     "atlas_illustration_alt": "An open atlas with a layered paper landscape and connected routes, illustrating the exploration of ideas.",
     "atlas_illustration_link": "Learn about the Ideological Atlas project",
@@ -39,29 +203,55 @@
   },
   "Hero": {
     "title": "Discover your true ideological position",
-    "subtitle": "A modern, precise, and detailed political spectrum test based on real data."
-  },
-  "Features": {
-    "title": "Analyze your political thought",
-    "subtitle": "Our algorithm evaluates multiple dimensions to offer precise results.",
-    "cards": {
-      "spectrum": {
-        "title": "Multidimensional Spectrum",
-        "description": "Beyond left and right. We analyze economic, social, and cultural axes."
-      },
-      "exploration": {
-        "title": "Deep Exploration",
-        "description": "Understand historical and philosophical influences of your ideology."
-      },
-      "analysis": {
-        "title": "Data Analysis",
-        "description": "Compare results with global and regional trends."
+    "subtitle": "A modern, precise, and detailed political spectrum test based on real data.",
+    "book": {
+      "label": "Interactive three-dimensional political atlas",
+      "hint": "Drag to rotate · Turn the pages",
+      "stillHint": "Explore the ideas that shape politics",
+      "instructions": "Drag to rotate the book or tap its edges to turn a page. Keyboard: left and right change pages; hold Shift to rotate the book. Up and down tilt it, plus and minus adjust the zoom, and Home resets the view.",
+      "navigation": "Atlas pages",
+      "previous": "Previous page",
+      "next": "Next page",
+      "zoomIn": "Zoom in on the book",
+      "zoomOut": "Zoom out of the book",
+      "reset": "Reset the view",
+      "pauseAnimation": "Pause animation",
+      "resumeAnimation": "Resume animation",
+      "loading": "Opening the atlas…",
+      "fallback": "The interactive view is unavailable. You can still explore the website.",
+      "retry": "Try again",
+      "chapters": {
+        "landscapes": "Political ideologies",
+        "connections": "International relations",
+        "society": "Society and the state"
       }
     }
   },
+  "Features": {
+    "label": "The journey",
+    "title": "Your political position is a map, not a line.",
+    "subtitle": "Answer contextual questions, understand what each axis measures, and compare your stance with the ideas that shape politics.",
+    "steps_label": "Atlas journey",
+    "steps": {
+      "respond": {
+        "title": "Answer with nuance",
+        "description": "Place your ideas across different axes, levels of depth, and conditioners."
+      },
+      "understand": {
+        "title": "Understand what you are measuring",
+        "description": "Explore definitions, influences, and context before drawing conclusions."
+      },
+      "compare": {
+        "title": "Compare your stance",
+        "description": "Discover affinities with political thought, movements, organisations, figures, and historical regimes."
+      }
+    },
+    "start_link": "Start the Atlas",
+    "explore_link": "Explore the encyclopedia"
+  },
   "CTA": {
-    "title": "Ready to map your ideology?",
-    "text": "Join thousands of users who have already mapped their ideology."
+    "title": "Start with your own answers",
+    "text": "Complete the Atlas at your own pace, then come back to explore your affinities."
   },
   "Auth": {
     "login_title": "Sign In",
@@ -144,6 +334,7 @@
     "description_already_verified": "Account was already verified."
   },
   "Atlas": {
+    "draft_answer": "Your answer (not saved)",
     "public_profile_title": "Ideological Profile",
     "public_profile_description": "View detailed ideological profile and comparison.",
     "complexity_level": "Complexity Level",
@@ -152,7 +343,7 @@
     "header_description": "Explore the different dimensions",
     "context_section": "Context",
     "progress_label": "Progress: {name}",
-    "discover_ideology_btn": "Discover my Ideology",
+    "discover_ideology_btn": "Discover my affinities",
     "share_button": "Share",
     "you_label": "You",
     "your_answer_label": "Your Answer",
@@ -160,7 +351,7 @@
     "anonymous_user": "Anonymous User",
     "sign_in_to_compare": "Sign in to save",
     "discovery_lock_title": "Save Progress",
-    "discovery_lock_desc": "To save your ideology permanently, create an account.",
+    "discovery_lock_desc": "To save your affinities permanently, create an account.",
     "discovery_lock_login": "Login / Register",
     "discovery_lock_cancel": "Continue Anonymous",
     "welcome_modal": {
@@ -191,6 +382,11 @@
     "no": "No",
     "numeric_placeholder": "Numeric value",
     "text_placeholder": "Type answer...",
+    "ideology_justification_label": "Why this ideology takes this stance",
+    "context_justification_label": "Why this answer",
+    "context_why": "Justification",
+    "context_sources": "Sources and method",
+    "context_sources_pending": "No verified sources for this question yet.",
     "margin_label": "Margin",
     "indifferent_label": "Mark indifferent",
     "reset_label": "Reset",
@@ -233,19 +429,31 @@
     "ideology_definition_label": "Ideology Definition",
     "back_to_encyclopedia": "Back to Encyclopedia",
     "admin_mode_label": "Admin Mode",
-    "discovery_title": "Affinity Analysis",
-    "discovery_subtitle": "Calculating compatibility.",
+    "discovery_title": "Discover your affinities",
+    "discovery_subtitle": "We compare your answers with political thought, movements, organisations, figures and historical regimes at the same level of abstraction.",
     "calculating_affinity": "Calculating...",
     "affinity_score": "Affinity",
-    "discovery_modal_title": "Ideology Found!",
-    "discovery_modal_subtitle": "Based on your answers:",
+    "discovery_modal_title": "Your affinities",
+    "discovery_modal_subtitle": "These are the entities closest to your answers:",
     "view_comparison": "Compare",
     "close_modal": "Close",
     "affinity_pending": "Pending...",
     "read_more": "Read more",
     "read_less": "Read less",
     "step_label": "Go to section {index}",
-    "affinity_unavailable": "Unavailable"
+    "jump_to_step": "Go to a specific step",
+    "step_option": "Step {index}",
+    "affinity_unavailable": "Unavailable",
+    "discovery_category_pensamiento": "Political thought",
+    "discovery_category_movimiento": "Movement",
+    "discovery_category_organizacion": "Organisation",
+    "discovery_category_figura": "Political figure",
+    "discovery_category_regimen": "Historical regime",
+    "discovery_category_unavailable": "There are not enough comparable answers at this level.",
+    "discovery_all_affinities": "All your affinities",
+    "discovery_comparable_axes": "comparable axes",
+    "discovery_coverage": "coverage",
+    "discovery_provisional": "profile under review"
   },
   "Profile": {
     "page_title": "Profile Settings",
@@ -412,21 +620,30 @@
     "sort_affinity_desc": "Highest Affinity",
     "sort_affinity_asc": "Lowest Affinity",
     "affinity_loading": "Calculating...",
+    "pagination_label": "Ideology pagination",
+    "pagination_previous": "Previous",
+    "pagination_next": "Next",
+    "pagination_page": "Page {page} of {totalPages}",
+    "pagination_range": "Showing {firstItem}-{lastItem} of {total}",
     "secular": "Secular",
     "location_label": "Location",
     "religion_label": "Belief",
     "read_full_article": "Read full article",
+    "read_wikipedia": "Read on Wikipedia",
+    "relations": "Relationships",
+    "entity_type_pensamiento": "Political thought",
+    "entity_type_movimiento": "Movement",
+    "entity_type_organizacion": "Organisation",
+    "entity_type_figura": "Political figure",
+    "entity_type_regimen": "Historical regime",
     "affinity_unavailable": "Unavailable",
     "filter_tipo": "Type",
     "filter_alcance": "Scope",
     "filter_epoca": "Era",
-    "tipo_doctrina": "Doctrine",
-    "tipo_escuela": "School",
-    "tipo_corriente": "Current",
-    "tipo_partido": "Party",
+    "tipo_pensamiento": "Political thought",
     "tipo_movimiento": "Movement",
     "tipo_figura": "Political figure",
-    "tipo_régimen": "Regime",
+    "tipo_regimen": "Historical regime",
     "alcance_universal": "Universal",
     "alcance_nacional": "National",
     "alcance_regional": "Regional",
@@ -437,52 +654,72 @@
     "epoca_transhistórica": "Transhistorical"
   },
   "FeaturesPage": {
-    "hero_title": "The Future of Political Analysis",
-    "hero_subtitle": "An ever-evolving platform to map human ideological complexity.",
-    "current_title": "Current Features",
-    "roadmap_title": "Roadmap",
-    "roadmap_subtitle": "What we are building for the future.",
-    "coming_soon": "Coming Soon",
-    "help_wanted_title": "We need your help",
-    "help_wanted_desc": "This is an ambitious open-source project. If you are a developer, designer, or researcher, your help is welcome.",
-    "contact_us": "Contact Us",
-    "cards": {
-      "multidimensional": {
-        "title": "Multidimensional Analysis",
-        "desc": "Beyond left and right. Analyze ideologies through multiple axes and complexity levels."
-      },
-      "contextual": {
-        "title": "Dynamic Context",
-        "desc": "Questions adapt to your previous answers to drill down where it matters most."
-      },
-      "privacy": {
-        "title": "Privacy First",
-        "desc": "Your data is yours. Anonymous analysis or private profile, you decide."
+    "hero_kicker": "Political exploration in context",
+    "hero_title": "A political map for a reality that is not linear",
+    "hero_subtitle": "Answer at your own pace, explore multiple dimensions and compare your positions with political thought, movements, organisations, figures and historical regimes.",
+    "hero_primary_cta": "Explore the Atlas",
+    "hero_secondary_cta": "Open the encyclopedia",
+    "hero_stat_levels": "complexity levels",
+    "hero_stat_categories": "comparison categories",
+    "hero_stat_axes": "axes in the catalogue",
+    "hero_diagram_label": "Atlas capabilities map",
+    "hero_diagram_title": "Your position is not an isolated point",
+    "hero_diagram_caption": "Axes, context, entities and sources connected.",
+    "diagram_nodes": {
+      "axes": "Multiple axes",
+      "context": "Personal context",
+      "affinities": "Affinities",
+      "sources": "Sources and method"
+    },
+    "workflow_kicker": "The journey",
+    "current_title": "From questionnaire to context",
+    "current_subtitle": "The Atlas turns your answers into a route of exploration: first you locate yourself, then you discover which ideas are nearby, and finally you can inspect why.",
+    "comparison_title": "An affinity you can inspect",
+    "comparison_desc": "The result does not end with a percentage. The comparison combines your answer with the documented position and lets you inspect every axis.",
+    "comparison_points": {
+      "axes": "Documented position and your answer, axis by axis",
+      "sources": "Visible justifications, margins and sources",
+      "scope": "A comparison adjusted to level and context"
+    },
+    "workflow": {
+      "steps": {
+        "answer": {
+          "title": "Answer with context",
+          "desc": "Move through levels and let conditional questions refine your route."
+        },
+        "map": {
+          "title": "Locate yourself on many axes",
+          "desc": "Your position is not reduced to left and right: it is drawn across several dimensions."
+        },
+        "discover": {
+          "title": "Discover affinities",
+          "desc": "Compare your answers with distinct political categories at the same level of abstraction."
+        },
+        "understand": {
+          "title": "Inspect every match",
+          "desc": "Read the explanation, margin and sources behind each position."
+        }
       }
     },
-    "upcoming": {
-      "dashboard": {
-        "title": "Analytical Dashboard",
-        "desc": "Advanced visualizations of your trends over time."
-      },
-      "countries": {
-        "title": "Regional Adaptation",
-        "desc": "Specific political contexts by country and region."
-      },
-      "community": {
-        "title": "Community",
-        "desc": "Debate and compare stances with other users respectfully."
-      },
-      "ai": {
-        "title": "AI Insights",
-        "desc": "Deep analysis of ideological patterns assisted by AI."
-      },
-      "mobile": {
-        "title": "Mobile App",
-        "desc": "Take the Atlas with you on iOS and Android."
-      }
+    "catalogue_kicker": "The connected encyclopedia",
+    "catalogue_title": "An atlas of related ideas",
+    "catalogue_subtitle": "Explore entities with their own identity, stages, perspectives, relationships and comparable profiles. Politics appears as a network of ideas, not a flat list.",
+    "catalogue_categories": {
+      "thought": "Political thought",
+      "movement": "Movements",
+      "organisation": "Organisations",
+      "figure": "Political figures",
+      "regime": "Historical regimes"
     },
-    "version_badge": "Ideological Atlas v0.1.0"
+    "catalogue_cta": "Explore the encyclopedia",
+    "trust_title": "Open about the state of knowledge",
+    "trust_desc": "The catalogue grows and its positions are reviewed. The interface distinguishes what is documented, provisional and still in need of more evidence.",
+    "trust_points": {
+      "privacy": "Start anonymously and decide whether you want to save or share your profile.",
+      "method": "Comparisons show their limits, coverage, sources and method.",
+      "open": "The project remains open to review, research and contributions."
+    },
+    "trust_cta": "Learn about the project"
   },
   "AboutPage": {
     "hero": {
@@ -500,20 +737,22 @@
       "title": "Affinity Algorithm",
       "subtitle": "How we calculate ideological matching",
       "indifference_title": "Indifference Logic",
-      "indifference_desc": "Indifference defines flexibility. If both users are indifferent, affinity is total (100%). If only one is, a partial score of 51% applies.",
+      "indifference_desc": "Indifference represents flexibility. If both profiles are indifferent, the axis contributes 100%. If only one is, it contributes 51%. The absence of a numerical value is also treated as indifference; strict comparison excludes those axes.",
       "indifference_formula_both": "Both: 100%",
       "indifference_formula_one": "Only one: 51%",
       "quadratic_title": "Quadratic Calculation",
-      "quadratic_desc": "Based on range overlap. If there is contact (Overlap), it scales from 50 to 100. If there is separation (Gap), it decays from 50 to 0 quadratically.",
+      "quadratic_desc": "The calculation compares the ranges defined by each position and its margins. With a gap, affinity starts at 50 and falls quadratically to 0 using a maximum gap of 200. When the ranges touch, it starts at 100 and falls towards 50 according to position distance and contact margin.",
+      "quadratic_formula_overlap": "Overlap: A = 50 + 50(1 − r_contact)²",
+      "quadratic_formula_gap": "Gap: A = 50(1 − r_gap)²",
       "modifiers_title": "Context Modifiers",
-      "modifiers_desc": "Conditioners adjust the base level score. Match (+5), Indifference (+2.5), or Divergence (-5). Limits of +15 / -20.",
-      "modifiers_formula_base": "Base ± Modifiers",
+      "modifiers_desc": "Shared conditioners adjust the base level affinity: match (+5), match with indifference (+2.5), or mismatch (-5). They are ignored when one side is missing and are not applied in strict comparison. Limits: +15 / -20.",
+      "modifiers_formula_base": "Final affinity = Base + Modifier",
+      "modifiers_formula_cap": "Limits: +15 / -20",
       "aggregation_title": "Aggregation Flow",
-      "aggregation_desc": "Calculation ascends from individual axes to total affinity.",
+      "aggregation_desc": "Each level averages its valid axes, and total affinity averages the calculated levels. Sections only organise the result; they do not add another weighting step.",
       "step_axis": "Axis",
-      "step_section": "Section",
-      "step_complexity": "Level",
-      "step_global": "Total"
+      "step_complexity": "Level affinity",
+      "step_global": "Total affinity"
     },
     "contribute": {
       "title": "Contribute to the Atlas",
@@ -602,6 +841,14 @@
       "slider_margin": {
         "title": "Margins",
         "desc": "Tolerance."
+      },
+      "ideology_justification_intro": {
+        "title": "Ideological reasoning",
+        "desc": "When you explore a specific ideology, you will see not only its position on each axis but also an explanation of why it takes that stance."
+      },
+      "ideology_justification": {
+        "title": "Why it takes this stance",
+        "desc": "This block explains the relationship between the ideology's answer, the question and its underlying principles. Your answer remains separate so that the comparison is clear."
       },
       "conditioners": {
         "title": "Conditioners",

@@ -1,0 +1,69 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como organización política unitaria del valencianismo progresista, de izquierdas, ecologista y feminista, lo que implica una postura crítica frente a la carrera armamentista y favorable al desarme progresivo, sin llegar al unilateralismo total, como se desprende de su enfoque en políticas de paz y cooperación internacional dentro de su marco ideológico de izquierdas.",
+      "justification_en": "The entity defines itself as a unitary organization of progressive Valencianism, left-wing, ecologist and feminist, implying a critical stance toward the arms race and favorability toward progressive disarmament, without reaching total unilateralism, as inferred from its focus on peace policies and international cooperation within its left-wing ideological framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -70,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad promueve políticas de paz, desarme y cooperación internacional, alineándose con el pacifismo institucional, como se observa en su participación en coaliciones de izquierdas que priorizan la resolución pacífica de conflictos y la reducción del gasto militar, sin llegar al desarme total del Estado, pero claramente orientada hacia la desmilitarización progresiva.",
+      "justification_en": "The entity promotes policies of peace, disarmament, and international cooperation, aligning with institutional pacifism, as observed in its participation in left-wing coalitions that prioritize peaceful conflict resolution and reduced military spending, without reaching total state disarmament, but clearly oriented toward progressive demilitarization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad rechaza el intervencionismo militar extranjero y aboga por la no alineación en conflictos externos, priorizando la soberanía popular y la cooperación internacional basada en el derecho y la paz, como se refleja en su apoyo a multilateralismos institucionales y su crítica a las intervenciones unilaterales, sin abrazar un aislamiento total.",
+      "justification_en": "The entity rejects foreign military intervention and advocates for non-alignment in external conflicts, prioritizing popular sovereignty and international cooperation based on law and peace, as reflected in its support for institutional multilateralism and criticism of unilateral interventions, without embracing total isolation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad reconoce el derecho a la desobediencia civil como herramienta legítima de protesta frente a leyes injustas, especialmente en luchas ambientales, feministas y por los derechos lingüísticos, sin llegar a la absoluta desobediencia, pero defendiendo la objeción de conciencia en movimientos sociales, como se desprende de su historial en protestas y acciones directas no violentas.",
+      "justification_en": "The entity recognizes the right to civil disobedience as a legitimate tool of protest against unjust laws, especially in environmental, feminist, and linguistic rights struggles, without reaching absolute disobedience, but defending conscientious objection in social movements, as inferred from its history of protests and nonviolent direct action.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya una mayor integración europea en materia de defensa y seguridad, favoreciendo la cooperación estructurada y la soberanía compartida en marcos como la PESC, sin renunciar completamente a la autonomía nacional, pero claramente inclinada hacia la integración en estructuras militares europeas como paso hacia la paz y la estabilidad continental.",
+      "justification_en": "The entity supports greater European integration in defense and security, favoring structured cooperation and shared sovereignty in frameworks like the CSDP, without fully renouncing national autonomy, but clearly inclined toward integration into European military structures as a step toward continental peace and stability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    }
+  }
+}

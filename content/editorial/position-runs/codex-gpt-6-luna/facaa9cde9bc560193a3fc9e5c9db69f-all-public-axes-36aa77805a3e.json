@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "61de8a7324c150338d520e2c392e843a",
+  "entity_uuid": "facaa9cde9bc560193a3fc9e5c9db69f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "16548ee343e24526a30ec8d41370ed34": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material describe movilizaciones contra la guerra organizadas principalmente por entidades pacifistas, pero no documenta posiciones sobre libertad de culto o imposición religiosa. La ausencia de una conexión clara con ese rasgo pacifista deja amplia incertidumbre a ambos lados.",
+      "justification_en": "The material describes anti-war demonstrations organised mainly by peace groups, but documents no positions on freedom of worship or religious compulsion. The lack of a clear connection to that peace-oriented character leaves substantial uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "3e1bd581ac1744a895f0ffabe8e56134": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las protestas se centraron en oponerse a la guerra de Irak y no expresaron una postura sobre relaciones extramatrimoniales. Su carácter de movilización pacifista no permite inferir una preferencia concreta en esta cuestión, por lo que la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The protests focused on opposition to the Iraq War and expressed no position on extramarital relationships. Their character as a peace mobilisation does not support a specific inference on this issue, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "4ae12ef9ed4244b98482bc26e0e01f77": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La información aportada identifica movilizaciones contra la guerra, sin documentar posiciones sobre orientación sexual ni su persecución penal. El rasgo pacifista del movimiento no basta para establecer una preferencia concreta aquí, y deja incertidumbre amplia a ambos lados.",
+      "justification_en": "The supplied information identifies anti-war demonstrations without documenting positions on sexual orientation or its criminal persecution. The movement's peace-oriented character is insufficient to establish a specific preference here, leaving broad uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material documenta oposición a una guerra y la participación de organizaciones pacifistas, pero no menciona protección legal frente a la violencia de pareja. No hay un vínculo suficiente para atribuir una postura concreta, así que la incertidumbre se mantiene amplia en ambos sentidos.",
+      "justification_en": "The material documents opposition to a war and the participation of peace organisations, but says nothing about legal protection from intimate partner violence. There is not enough connection to attribute a specific position, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas contra la guerra coordinadas internacionalmente, pero no informan sobre leyes de igualdad, diversidad o inclusión. La identidad pacifista documentada no permite deducir una postura concreta sobre esas normas, de modo que el margen es amplio a ambos lados.",
+      "justification_en": "The sources describe internationally coordinated anti-war protests but provide no information about equality, diversity, or inclusion laws. The documented peace-oriented identity does not establish a specific position on those laws, so the margin is broad on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "e6af563515124b20b1858039240091ad": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material caracteriza al movimiento por su oposición a la guerra, no por sus ideas sobre formas de familia o reconocimiento multiparental. Ese rasgo documentado no permite inferir una preferencia fiable en esta materia, por lo que persiste amplia incertidumbre en ambos lados.",
+      "justification_en": "The material characterises the movement by its opposition to war, not by views on family forms or multiparent recognition. That documented trait does not support a reliable inference on this matter, leaving substantial uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 41,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "Las movilizaciones masivas contra la guerra no aportan información sobre procedimientos de desalojo ni garantías judiciales en disputas de vivienda. El carácter de protesta pública no basta para inferir una postura sobre esta política, así que la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The mass anti-war mobilisations provide no information about eviction procedures or judicial safeguards in housing disputes. The fact that the entity engaged in public protest is insufficient to infer a position on this policy, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -8,
+      "margin_left": 32,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "El movimiento se manifestó públicamente contra la guerra, pero la información no indica qué medios policiales defendía para controlar manifestaciones. Esa práctica acredita movilización callejera, no una posición sobre proyectiles o agentes químicos; por ello la inclinación es mínima y la duda mayor hacia el polo permisivo.",
+      "justification_en": "The movement demonstrated publicly against the war, but the information does not say what police methods it supported for controlling demonstrations. Public mobilisation establishes street protest, not a position on impact projectiles or chemical agents; the slight inclination is therefore tentative, with greater uncertainty toward authorisation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas pacifistas, pero no expresan preferencias sobre armamento policial o policía comunitaria desarmada. La oposición a la guerra no determina por sí sola la organización policial interna, por lo que no cabe una inferencia firme y la incertidumbre sigue amplia.",
+      "justification_en": "The sources describe peace protests but express no preferences on police armament or unarmed community policing. Opposition to war does not by itself determine domestic police organisation, so no firm inference is justified and uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material trata de oposición a una intervención militar y no de defensa letal de la propiedad ni de deber de retirada. La orientación pacifista documentada no resuelve cómo valorar la fuerza en defensa doméstica, así que la posición queda indeterminada con dudas amplias.",
+      "justification_en": "The material concerns opposition to a military intervention, not lethal defence of property or a duty to retreat. The documented peace-oriented stance does not resolve how force in home defence should be judged, so the position remains undetermined with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La descripción del movimiento no aborda cárceles privadas, gestión penitenciaria ni lucro en prisión. Aunque documenta organizaciones pacifistas y protestas contra la guerra, ese rasgo no permite asignar una postura concreta sobre el sistema carcelario, con incertidumbre amplia en ambos polos.",
+      "justification_en": "The movement's description does not address private prisons, prison management, or profit in incarceration. Although it documents peace organisations and anti-war demonstrations, that trait cannot establish a specific position on the prison system, leaving broad uncertainty at both poles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material identifica un movimiento de protesta y organizaciones contrarias a la guerra, pero no debate seguridad privada ni monopolio policial estatal. La movilización política documentada no basta para inferir cómo organizaría la seguridad ciudadana, por lo que el margen de duda es amplio.",
+      "justification_en": "The material identifies a protest movement and organisations opposed to war, but does not discuss private security or a state police monopoly. The documented political mobilisation is insufficient to infer how it would organise public safety, so the uncertainty margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes no atribuyen al movimiento posiciones sobre vigilancia biométrica o anonimato en espacios públicos. Su carácter de protesta internacional contra la guerra no aporta evidencia concreta para esta cuestión, de modo que la ubicación neutral refleja únicamente la falta de información y conserva amplia incertidumbre.",
+      "justification_en": "The sources attribute no positions to the movement on biometric surveillance or anonymity in public spaces. Its character as an international anti-war protest provides no concrete evidence on this issue, so the neutral placement reflects only missing information and retains broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material registra manifestaciones contra la guerra, pero no menciona identificación preventiva, perfilado ni derecho a negarse a identificarse. La participación en protestas no acredita una postura concreta sobre estas facultades policiales, por lo que la incertidumbre permanece amplia en ambos sentidos.",
+      "justification_en": "The material records anti-war demonstrations but does not mention preventive identification, profiling, or a right to refuse identification. Participation in protests does not establish a specific position on these police powers, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La información aportada no trata de responsabilidad civil de agentes públicos ni de inmunidad frente a demandas. El rasgo documentado de oposición a la guerra no determina una posición sobre rendición de cuentas individual de funcionarios, por lo que no puede precisarse más allá de una ubicación neutral incierta.",
+      "justification_en": "The supplied information does not address civil liability for public officers or immunity from lawsuits. The documented opposition to war does not determine a position on individual official accountability, so the placement can be no more specific than an uncertain neutral position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -6,
+      "margin_left": 36,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las movilizaciones se opusieron a una guerra y fueron organizadas principalmente por entidades pacifistas, lo que sugiere cierta cautela ante la fuerza militar. Sin embargo, no documentan preferencias sobre militarización policial o separación entre defensa e interior; la inclinación es leve y el margen amplio.",
+      "justification_en": "The demonstrations opposed a war and were organised mainly by peace groups, suggesting some caution toward military force. However, they document no preferences on police militarisation or separation of defence from domestic affairs; the inclination is slight and the margin broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La descripción no aborda bases de datos de ADN, conservación de muestras ni derechos de personas no condenadas. La identidad pacifista del movimiento no ofrece un fundamento concreto para deducir su postura en política forense, por lo que hay incertidumbre amplia a ambos lados.",
+      "justification_en": "The description does not address DNA databases, sample retention, or the rights of people not convicted. The movement's peace-oriented identity provides no concrete basis for inferring its stance on forensic policy, leaving broad uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material se refiere a protestas internacionales contra la guerra y no a cinturones verdes, vivienda o desarrollo urbanístico. Ese rasgo no permite inferir preferencias sobre conservación del suelo frente a construcción, de modo que la ubicación neutral mantiene una incertidumbre amplia.",
+      "justification_en": "The material concerns international protests against war, not green belts, housing, or urban development. That trait does not support an inference about land conservation versus construction, so the neutral placement retains broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen oposición a la guerra, pero no contienen propuestas sobre contaminación, delitos ambientales o crecimiento productivo. El pacifismo documentado no equivale a una política ecológica concreta; por ello la posición queda indeterminada y con amplio margen en ambos sentidos.",
+      "justification_en": "The sources describe opposition to war but contain no proposals on pollution, environmental offences, or productive growth. The documented peace orientation is not equivalent to a specific environmental policy, so the position remains undetermined with broad margins in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no informa de posiciones sobre energía nuclear, centrales o prohibiciones energéticas. La oposición a la invasión de Irak y la participación de grupos pacifistas no permiten decidir esta política energética, así que la incertidumbre es amplia a ambos lados de la escala.",
+      "justification_en": "The material provides no positions on nuclear energy, power stations, or energy bans. Opposition to the invasion of Iraq and participation by peace groups do not determine this energy policy, so uncertainty is broad on both sides of the scale.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las protestas y organizaciones descritas se ocupaban de la guerra, sin expresar posiciones sobre derechos animales, especismo o uso de animales como recursos. El rasgo pacifista no basta para inferir una postura en esta cuestión, por lo que se conserva amplia incertidumbre en ambos polos.",
+      "justification_en": "The described protests and organisations concerned war and expressed no positions on animal rights, speciesism, or the use of animals as resources. The peace-oriented trait is insufficient to infer a stance on this issue, so substantial uncertainty remains at both poles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La información se centra en movilizaciones contra la guerra y no trata de vehículos de combustión, transporte o restricciones ambientales. Ese rasgo no permite deducir una preferencia sobre libertad de transporte frente a prohibiciones, así que la incertidumbre documental es amplia.",
+      "justification_en": "The information focuses on anti-war mobilisation and does not discuss combustion vehicles, transport, or environmental restrictions. That trait cannot establish a preference between transport freedom and bans, so documentary uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material no ofrece propuestas económicas sobre decrecimiento, planificación o crecimiento sin restricciones. La oposición a una guerra es el rasgo documentado del movimiento, pero no permite inferir una posición general sobre producción y crecimiento, por lo que persiste amplia incertidumbre en ambos sentidos.",
+      "justification_en": "The material offers no economic proposals on degrowth, planning, or unrestricted growth. Opposition to a war is the movement's documented trait, but it does not support an inference about production and growth generally, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas contra la guerra y no expresan una postura sobre caza recreativa o tradiciones cinegéticas. El carácter pacifista documentado no es evidencia suficiente para asignar una posición sobre esta práctica, de modo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The sources describe anti-war protests and express no position on recreational hunting or hunting traditions. The documented peace-oriented character is insufficient evidence to assign a stance on this practice, so uncertainty remains broad on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    }
+  }
+}

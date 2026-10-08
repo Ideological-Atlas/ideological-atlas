@@ -13,6 +13,7 @@ from app.db.keys import (
     conditioner_key,
     content_gsi,
     country_key,
+    entity_relation_key,
     ideology_axis_definition_key,
     ideology_conditioner_definition_key,
     ideology_key,
@@ -34,7 +35,22 @@ FIXTURE_FILES = {
     "religions": "09_religions.json",
     "tags": "10_tags.json",
     "associations": "11_associations.json",
+    "relations": "12_entity_relations.json",
 }
+
+ENTITY_TYPE_BY_LEGACY_TYPE = {
+    "doctrina": "pensamiento",
+    "escuela": "pensamiento",
+    "corriente": "pensamiento",
+    "partido": "organizacion",
+    "movimiento": "movimiento",
+    "figura": "figura",
+    "régimen": "regimen",
+}
+
+
+def _entity_type(value: Any) -> str:
+    return ENTITY_TYPE_BY_LEGACY_TYPE.get(str(value or "doctrina"), "pensamiento")
 
 
 def to_bool(value: Any, default: bool = False) -> bool:
@@ -112,9 +128,27 @@ class Importer:
         self.counters[entity] = self.counters.get(entity, 0) + 1
 
     def run(self) -> dict[str, int]:
+        connected_path = self.fixtures_dir / "13_connected_catalogue.json"
+        connected = None
+        if connected_path.exists():
+            from app.schemas.connected import ConnectedCatalogue
+
+            connected = ConnectedCatalogue.model_validate_json(connected_path.read_text())
         complexities = load_fixture(self.fixtures_dir, "complexities")
         sections = load_fixture(self.fixtures_dir, "sections")
         axes = load_fixture(self.fixtures_dir, "axes")
+        if connected:
+            known_axes = {
+                row["fields"]["uuid"].replace("-", "")
+                for row in axes
+                if row["model"] == "ideology.ideologyaxis"
+            }
+            for profile in connected.profiles:
+                referenced = {position.axis_uuid for position in profile.positions} | set(
+                    profile.scope_axis_uuids
+                )
+                if not referenced <= known_axes:
+                    raise ValueError(f"Unknown question in profile {profile.uuid}")
         conditioners = load_fixture(self.fixtures_dir, "conditioners")
         ideologies = load_fixture(self.fixtures_dir, "ideologies")
         axis_definitions = load_fixture(self.fixtures_dir, "axis_definitions")
@@ -123,6 +157,7 @@ class Importer:
         religions = load_fixture(self.fixtures_dir, "religions")
         tags = load_fixture(self.fixtures_dir, "tags")
         associations = load_fixture(self.fixtures_dir, "associations")
+        relations = load_fixture(self.fixtures_dir, "relations")
 
         complexity_map = self._import_complexities(complexities)
         section_map = self._import_sections(sections, complexity_map)
@@ -144,12 +179,110 @@ class Importer:
             axis_definitions,
             conditioner_definitions,
         )
+        self._import_relations(relations)
+        if connected:
+            profiles_by_entity: dict[str, list[str]] = {}
+            published_by_entity: dict[str, list[str]] = {}
+            for profile in connected.profiles:
+                profiles_by_entity.setdefault(profile.entity_uuid, []).append(profile.uuid)
+                if profile.status == "published":
+                    published_by_entity.setdefault(profile.entity_uuid, []).append(profile.uuid)
+            for kind, records in (
+                ("ENTITY", connected.entities),
+                ("PROFILE", connected.profiles),
+                ("SOURCE", connected.sources),
+                ("ENTITYRELATION", connected.relations),
+            ):
+                for record in records:
+                    item = {
+                        "pk": f"{kind}#{record.uuid}",
+                        "sk": "META",
+                        **content_gsi(kind, record.uuid),
+                        **record.model_dump(),
+                    }
+                    if kind == "ENTITY":
+                        # Keep the profile pointer on the entity so the detail view
+                        # never has to read the whole profile partition.
+                        item["profile_uuids"] = sorted(profiles_by_entity.get(record.uuid, []))
+                        # The cards decide between a single stage and a stage
+                        # picker before any request, so the published count
+                        # travels with the entity.
+                        item["published_profile_uuids"] = sorted(
+                            published_by_entity.get(record.uuid, [])
+                        )
+                    self.add(item)
+                    self.bump(kind.lower())
+        self._import_justifications()
 
         self.flush()
         from app.repositories.content import bump_version
 
         bump_version()
         return self.counters
+
+    def _import_justifications(self) -> None:
+        """Import detailed position justifications and their verified sources.
+
+        They are stored one item per profile and section (never in the profile
+        item) and are read on demand by the public endpoint.
+        """
+        path = self.fixtures_dir / "14_position_justifications.json"
+        if not path.exists():
+            return
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        for source in payload.get("sources", []):
+            item = {
+                "pk": f"SOURCE#{source['uuid']}",
+                "sk": "META",
+                **content_gsi("SOURCE", source["uuid"]),
+                **source,
+            }
+            self.add(item)
+            self.bump("source")
+        for profile in payload.get("profiles", []):
+            for section in profile.get("sections", []):
+                axes = section.get("axes", {})
+                source_ids = sorted(
+                    {source_id for row in axes.values() for source_id in row.get("source_ids", [])}
+                )
+                self.add(
+                    {
+                        "pk": f"JUSTIFICATION#{profile['profile_uuid']}",
+                        "sk": f"SECTION#{section['section_uuid']}",
+                        "profile_uuid": profile["profile_uuid"],
+                        "entity_uuid": profile.get("entity_uuid", ""),
+                        "section_uuid": section["section_uuid"],
+                        "axes": axes,
+                        "source_ids": source_ids,
+                        "model": payload.get("model", ""),
+                        "generated_at": payload.get("generated_at", ""),
+                    }
+                )
+                self.bump("justification")
+
+    def _import_relations(self, entries: list[dict[str, Any]]) -> None:
+        for entry in entries:
+            if entry.get("model") != "ideology.entityrelation":
+                continue
+            fields = entry["fields"]
+            relation_uuid = str(fields.get("uuid") or entry.get("pk") or "").replace("-", "")
+            source_uuid = str(fields.get("source") or "").replace("-", "")
+            target_uuid = str(fields.get("target") or "").replace("-", "")
+            if not relation_uuid or not source_uuid or not target_uuid:
+                continue
+            self.add(
+                {
+                    **entity_relation_key(relation_uuid),
+                    "uuid": relation_uuid,
+                    "source_uuid": source_uuid,
+                    "target_uuid": target_uuid,
+                    "relation_type": fields.get("relation_type") or "related_to",
+                    "evidence_status": fields.get("evidence_status") or "legacy",
+                    "created": fields.get("created"),
+                    "modified": fields.get("modified"),
+                }
+            )
+            self.bump("relations")
 
     def _import_complexities(self, entries: list[dict[str, Any]]) -> dict[Any, str]:
         mapping: dict[Any, str] = {}
@@ -227,6 +360,7 @@ class Importer:
                 "right_label_es": fields.get("right_label_es") or fields.get("right_label"),
                 "right_label_en": fields.get("right_label_en") or fields.get("right_label"),
                 "section_uuid": section_map.get(fields.get("section")),
+                "visible": to_bool(fields.get("visible"), True),
                 "created": fields.get("created"),
                 "modified": fields.get("modified"),
             }
@@ -267,6 +401,7 @@ class Importer:
                 "accepted_values_es": accepted_es,
                 "accepted_values_en": accepted_en,
                 "type": conditioner_type,
+                "visible": fields.get("visible", True),
                 "source_axis_uuid": axis_map.get(fields.get("source_axis")),
                 "axis_min_value": to_optional_int(fields.get("axis_min_value")),
                 "axis_max_value": to_optional_int(fields.get("axis_max_value")),
@@ -388,6 +523,8 @@ class Importer:
                     "gsi1sk": f"{kind}#{identifier}",
                     "uuid": identifier,
                     "kind": kind,
+                    "active": fields.get("active", True),
+                    "editorial_note": fields.get("editorial_note"),
                     "owner_uuid": owner_uuid,
                     "conditioner_uuid": conditioner_uuid,
                     "name_es": fields.get("name_es") or fields.get("name"),
@@ -477,6 +614,20 @@ class Importer:
                 "background": to_optional_str(fields.get("background")),
                 "visible": True,
                 "tipo": fields.get("tipo") or "doctrina",
+                "entity_type": fields.get("entity_type") or _entity_type(fields.get("tipo")),
+                "stage_label_es": fields.get("stage_label_es") or fields.get("epoca"),
+                "stage_label_en": fields.get("stage_label_en") or fields.get("epoca"),
+                "period_start": to_optional_int(fields.get("period_start")),
+                "period_end": to_optional_int(fields.get("period_end")),
+                "profile_status": fields.get("profile_status") or "borrador",
+                "wikidata_id": to_optional_str(fields.get("wikidata_id")),
+                "wikipedia_urls": fields.get("wikipedia_urls") or {},
+                "image_alt_es": fields.get("image_alt_es") or fields.get("name_es"),
+                "image_alt_en": fields.get("image_alt_en") or fields.get("name_en"),
+                "image_source": to_optional_str(fields.get("image_source")),
+                "image_credit": to_optional_str(fields.get("image_credit")),
+                "image_license": to_optional_str(fields.get("image_license")),
+                "image_is_editorial": to_bool(fields.get("image_is_editorial"), True),
                 "alcance": fields.get("alcance") or "universal",
                 "epoca": fields.get("epoca") or "moderna",
                 "estado": fields.get("estado") or "vigente",
@@ -517,6 +668,8 @@ class Importer:
                     None if is_indifferent else to_optional_int(fields.get("margin_right"))
                 ),
                 "is_indifferent": is_indifferent,
+                "justification_es": fields.get("justification_es"),
+                "justification_en": fields.get("justification_en"),
                 "created": fields.get("created"),
                 "modified": fields.get("modified"),
             }
@@ -536,6 +689,8 @@ class Importer:
                 "ideology_uuid": ideology_uuid,
                 "conditioner_uuid": conditioner_uuid,
                 "answer": fields.get("answer") or "",
+                "justification_es": fields.get("justification_es"),
+                "justification_en": fields.get("justification_en"),
                 "created": fields.get("created"),
                 "modified": fields.get("modified"),
             }
@@ -543,7 +698,7 @@ class Importer:
             self.bump("conditioner_definitions")
 
     def upload_flags(self) -> int:
-        if self.skip_media or not self.media_dir.exists():
+        if self.skip_media:
             return 0
 
         import boto3
@@ -556,20 +711,59 @@ class Importer:
         client = boto3.client("s3", region_name=settings.aws_region)
         uploaded = 0
 
-        for path in sorted(self.media_dir.iterdir()):
+        manifest_path = self.fixtures_dir / "media-manifest.json"
+        manifest_paths: dict[str, str] = {}
+        if manifest_path.exists():
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            for entry in manifest:
+                path_name = Path(str(entry.get("path") or "")).name
+                entity_uuid = str(entry.get("uuid") or "").replace("-", "")
+                if path_name and entity_uuid:
+                    manifest_paths[path_name] = entity_uuid
+
+        connected_path = self.fixtures_dir / "13_connected_catalogue.json"
+        legacy_files = (
+            sorted(self.media_dir.iterdir())
+            if self.media_dir.exists() and not connected_path.exists()
+            else []
+        )
+        for path in legacy_files:
             if not path.is_file():
                 continue
             if path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp"}:
+                continue
+            entity_uuid = manifest_paths.get(path.name, path.stem)
+            if manifest_paths and path.name not in manifest_paths:
+                logger.warning("Skipping media file missing from manifest: %s", path.name)
                 continue
             key = f"Ideology/{path.name}"
             extra = {"ContentType": "image/png" if path.suffix == ".png" else "image/jpeg"}
             client.upload_file(str(path), bucket, key, ExtraArgs=extra)
             uploaded += 1
 
-            item = table().get(**ideology_key(path.stem))
+            item = table().get(**ideology_key(entity_uuid))
             if item:
-                table().update(**ideology_key(path.stem), values={"flag": key})
+                table().update(**ideology_key(entity_uuid), values={"flag": key})
 
+        if connected_path.exists():
+            import mimetypes
+
+            catalogue = json.loads(connected_path.read_text())
+            files: set[str] = set()
+            for record in [*catalogue["entities"], *catalogue["profiles"]]:
+                media = record.get("media")
+                if media:
+                    files.update(
+                        path for path in [media["path"], media.get("original_path")] if path
+                    )
+            for key in sorted(files):
+                filename = Path(key).name
+                path = self.fixtures_dir / "connected-media" / filename
+                if not path.is_file():
+                    raise ValueError(f"Missing connected media: {filename}")
+                content_type = mimetypes.guess_type(filename)[0] or "application/octet-stream"
+                client.upload_file(str(path), bucket, key, ExtraArgs={"ContentType": content_type})
+                uploaded += 1
         return uploaded
 
 

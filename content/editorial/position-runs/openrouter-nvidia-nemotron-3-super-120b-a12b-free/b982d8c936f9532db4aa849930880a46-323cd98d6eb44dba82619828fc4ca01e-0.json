@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no proporciona información sobre la posición de Convergència Democràtica de Catalunya respecto a proyectos ferroviarios como HS2 ni sobre su postura frente a la finalización o cancelación de grandes infraestructuras de transporte. Por lo tanto, no se puede determinar una posición documentada en este eje, y se infiere una posición neutral basada en la falta de evidencia específica sobre el tema en las fuentes proporcionadas.",
+      "justification_en": "The material does not provide information about Convergència Democràtica de Catalunya's position on railway projects such as HS2 or its stance regarding the completion or cancellation of major transport infrastructure. Therefore, no documented position can be determined on this axis, and a neutral stance is inferred based on the absence of specific evidence on the topic in the provided sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democr%C3%A0tica_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

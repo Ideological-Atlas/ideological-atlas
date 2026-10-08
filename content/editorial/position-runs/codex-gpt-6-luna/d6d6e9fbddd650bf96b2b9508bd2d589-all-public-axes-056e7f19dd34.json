@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "fbe96037fc025c018d0e176b091e8274",
+  "entity_uuid": "d6d6e9fbddd650bf96b2b9508bd2d589",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -54,
+      "margin_left": 13,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "El uso de secuestros, torturas y asesinatos extrajudiciales muestra una respuesta punitiva y violenta contra los objetivos; no acredita castigo proporcional ni reparación. La incertidumbre es mayor sobre cualquier preferencia formal de justicia.",
+      "justification_en": "The use of kidnappings, torture, and extrajudicial killings shows a punitive, violent response against targets; it does not establish proportional punishment or reparation. There is greater uncertainty about any formal justice preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material describe una estructura parapolicial vinculada a funcionarios estatales y procesos judiciales, pero no una postura sobre la duración o revocabilidad de los mandatos judiciales. Esa relación con el Estado no permite inferir una preferencia concreta.",
+      "justification_en": "The material describes a paramilitary structure linked to state officials and judicial proceedings, but gives no position on the duration or revocability of judicial tenure. That state connection does not support a concrete inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "1acb371bc65643bca00336183130df8c": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen violencia política, objetivos relacionados con ETA y vínculos con funcionarios, sin datos sobre la organización de la sanidad. Ninguno de esos rasgos documentados permite inferir una preferencia entre provisión pública y privada.",
+      "justification_en": "The sources describe political violence, targets related to ETA, and links to officials, without information about healthcare provision. None of these documented traits supports an inference between public and private healthcare.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La actividad descrita se centra en operaciones contra ETA y nacionalistas vascos, no en producción, conservación ambiental ni política ecológica. El material no ofrece un rasgo documentado que permita situar a la organización en este eje.",
+      "justification_en": "The activity described centres on operations against ETA and Basque nationalists, not production, environmental protection, or ecological policy. The material provides no documented trait that would place the organisation on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 17,
+      "margin_left": 27,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Los ataques se dirigieron principalmente contra ETA y nacionalistas vascos, e incluyeron víctimas sin vínculos conocidos con organizaciones violentas. Esto sugiere débilmente tolerancia a restringir derechos por pertenencia política o nacional, pero no documenta una política de igualdad jurídica.",
+      "justification_en": "Attacks mainly targeted ETA and Basque nationalists and included victims with no known links to violent organisations. This weakly suggests tolerance for restricting rights on political or national grounds, but does not document a policy on legal equality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes permitidas no atribuyen a la organización una postura sobre el aborto ni describen actividad relacionada con derechos reproductivos. Sus acciones contra ETA y el nacionalismo vasco no permiten inferir una preferencia en este asunto.",
+      "justification_en": "The permitted sources attribute no position on abortion to the organisation and describe no activity related to reproductive rights. Its actions against ETA and Basque nationalism do not support an inference on this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": 19,
+      "margin_left": 27,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La campaña se dirigió también contra nacionalistas vascos, pero las fuentes no identifican medidas sobre el euskera ni una política lingüística. El objetivo de debilitar el nacionalismo permite solo una inferencia débil hacia menor protección activa de lenguas minoritarias.",
+      "justification_en": "The campaign also targeted Basque nationalists, but the sources identify no measures concerning Basque or any language policy. The aim of weakening nationalism allows only a weak inference towards less active protection of minority languages.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no menciona religión, instituciones religiosas ni restricciones al culto. Los vínculos estatales y la actividad antiterrorista documentados no permiten deducir una posición sobre libertad religiosa u obligatoriedad de un culto.",
+      "justification_en": "The material mentions no religion, religious institutions, or restrictions on worship. The documented state links and counterterrorist activity do not support an inference about religious freedom or mandatory worship.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen pensiones, protección social ni propuestas económicas de la organización. Su carácter parapolicial y sus objetivos contra ETA no aportan evidencia para inferir apoyo a pensiones garantizadas o su eliminación.",
+      "justification_en": "The sources describe no pensions, social protection, or economic proposals by the organisation. Its paramilitary character and targets related to ETA provide no evidence for inferring support for guaranteed pensions or their abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": 21,
+      "margin_left": 27,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La campaña contra el nacionalismo vasco sugiere débilmente una orientación hacia la homogeneidad nacional frente al pluralismo cultural. Sin embargo, las fuentes no documentan propuestas sobre inmigración, integración o asimilación cultural.",
+      "justification_en": "The campaign against Basque nationalism weakly suggests an orientation towards national homogeneity over cultural pluralism. However, the sources document no proposals on immigration, integration, or cultural assimilation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No se describen políticas de vivienda, alquiler ni regulación económica. La financiación atribuida a funcionarios y la actividad parapolicial no permiten inferir una postura sobre controles de precios o libertad del mercado inmobiliario.",
+      "justification_en": "No housing, rent, or economic policies are described. The funding attributed to officials and the paramilitary activity do not support an inference about price controls or freedom in the property market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no aportan información sobre reparación de productos, índices, piezas o propiedad intelectual. La organización de operaciones clandestinas no guarda una relación documentada con estas decisiones de consumo y tecnología.",
+      "justification_en": "The sources provide no information about product repair, parts, indexes, or intellectual property. The organisation of clandestine operations has no documented connection to these consumer and technology choices.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no trata de sistemas de medida, estándares técnicos ni preferencias sobre unidades. La actividad de los grupos contra ETA no ofrece un rasgo documentado que permita inferir apoyo al sistema imperial o al métrico.",
+      "justification_en": "The material does not address measurement systems, technical standards, or preferences about units. The groups’ activity against ETA offers no documented trait from which to infer support for imperial or metric measurements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No hay información sobre apuestas, establecimientos de juego ni regulación comercial. Los vínculos con funcionarios y la campaña contra ETA no permiten deducir una posición sobre la prohibición de casas de apuestas.",
+      "justification_en": "There is no information about betting, gambling venues, or commercial regulation. Links to officials and the campaign against ETA do not support an inference about banning betting shops.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan productos de consumo, garantías contractuales ni protección del comprador. El carácter clandestino y parapolicial de la organización no permite inferir una postura sobre garantías vitalicias o mínimas.",
+      "justification_en": "The sources mention no consumer products, contractual warranties, or buyer protections. The organisation’s clandestine and paramilitary character does not support an inference about lifetime or minimal warranties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no ofrece información sobre llamadas comerciales, privacidad telefónica o telemarketing. La actividad política y policial descrita no proporciona una base documentada para situar a la organización en este eje.",
+      "justification_en": "The material provides no information about commercial calls, telephone privacy, or telemarketing. The political and police activity described offers no documented basis for placing the organisation on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No se describen alimentos, salud pública nutricional ni obligaciones de etiquetado. Los rasgos documentados de la organización no permiten inferir una preferencia por información nutricional obligatoria o voluntaria.",
+      "justification_en": "No food, public nutrition policy, or labelling requirements are described. The organisation’s documented traits do not support an inference between mandatory and voluntary nutritional information.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan de diseño industrial, fabricación, durabilidad o prácticas empresariales. La actividad clandestina contra ETA no aporta evidencia sobre criminalizar la obsolescencia programada o proteger la libertad de fabricación.",
+      "justification_en": "The sources do not address industrial design, manufacturing, durability, or business practices. Clandestine activity against ETA provides no evidence about criminalising planned obsolescence or protecting manufacturing freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No hay datos sobre publicidad, alimentos nocivos o límites a la expresión comercial. La campaña violenta y los vínculos estatales documentados no permiten inferir una postura en materia de regulación publicitaria.",
+      "justification_en": "There is no information about advertising, harmful foods, or limits on commercial speech. The documented violent campaign and state links do not support an inference on advertising regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan videojuegos, cajas de botín ni regulación del azar. Las operaciones parapoliciales documentadas no permiten inferir una preferencia sobre prohibiciones comerciales de mecanismos de juego.",
+      "justification_en": "The sources mention no video games, loot boxes, or gambling regulation. The documented paramilitary operations do not support an inference about commercial bans on gambling mechanisms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -13,
+      "margin_left": 25,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Las operaciones en territorio francés buscaban presionar al Gobierno francés, lo que muestra actividad transfronteriza, pero no una preferencia por alianzas promovidas ni por el aislacionismo. Esa evidencia permite solo una inclinación débil hacia la cooperación.",
+      "justification_en": "Operations on French territory sought to pressure the French government, showing cross-border activity but no preference for promoted alliances or isolationism. That evidence allows only a weak inclination towards cooperation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 46,
+      "margin_left": 18,
+      "margin_right": 23,
+      "provenance": "documented",
+      "justification_es": "La organización recurrió a escuadrones de la muerte y contó con vínculos de altos cargos y policías, lo que documenta una orientación hacia la coerción armada estatal o parapolicial. La incertidumbre concierne a si apoyaba una militarización general del Estado.",
+      "justification_en": "The organisation used death squads and had links to senior officials and police, documenting an orientation towards state or paramilitary armed coercion. Uncertainty remains over whether it supported general militarisation of the state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": -11,
+      "margin_left": 31,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La participación de funcionarios y policías, junto con el recurso a la fuerza, sugiere una débil afinidad con instrumentos militares o coercitivos. Las fuentes no dicen nada sobre formación militar civil obligatoria ni sobre abolirla.",
+      "justification_en": "The involvement of officials and police, together with the use of force, suggests a weak affinity with military or coercive instruments. The sources say nothing about mandatory civilian military training or abolishing it.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -42,
+      "margin_left": 18,
+      "margin_right": 24,
+      "provenance": "documented",
+      "justification_es": "Los grupos ejecutaron ataques, secuestros y torturas en España y Francia como parte de una campaña contra ETA y para presionar al Gobierno francés. Esa actividad acredita intervención violenta fuera del territorio propio, aunque no una doctrina general de intervención militar.",
+      "justification_en": "The groups carried out attacks, kidnappings, and torture in Spain and France as part of a campaign against ETA and to pressure the French government. This documents violent intervention beyond their own territory, though not a general doctrine of military intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    }
+  }
+}

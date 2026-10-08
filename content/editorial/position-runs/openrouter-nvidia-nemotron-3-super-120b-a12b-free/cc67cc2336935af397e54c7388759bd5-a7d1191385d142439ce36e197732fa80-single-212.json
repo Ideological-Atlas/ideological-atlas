@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado políticas de intervención estatal para proteger sectores estratégicos como el turismo y la agricultura, especialmente durante crisis económicas, priorizando el mantenimiento del empleo frente a la eliminación de empresas ineficientes. Aunque no ha rechazado totalmente la competencia de mercado, su enfoque ha favorecido estabilidad social sobre ajustes estructurales duros. Esto refleja una posición moderadamente centrada pero con inclinación hacia el rescate de industrias en dificultades.",
+      "justification_en": "The Canarian Coalition has supported state intervention to protect strategic sectors such as tourism and agriculture, especially during economic crises, prioritizing job preservation over letting inefficient firms fail. While not opposing market competition entirely, its approach has favored social stability over harsh structural adjustments. This reflects a moderately centrist position with a leaning toward rescuing industries in difficulty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

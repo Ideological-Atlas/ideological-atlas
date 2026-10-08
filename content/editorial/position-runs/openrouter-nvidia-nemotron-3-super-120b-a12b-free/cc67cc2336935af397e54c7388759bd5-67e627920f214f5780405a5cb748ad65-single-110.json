@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía dentro de España y apoya medidas como la aplicación del artículo 155 en Cataluña, lo que indica una disposición a aceptar mecanismos de identificación preventiva en contextos de conflicto territorial. Sin embargo, su compromiso con el diálogo y el pacto político sugiere que no apoya medidas absolutas ni extensivas de perfilado. La posición refleja una preferencia moderada por herramientas de identificación preventiva cuando se justifican por razones de orden constitucional o institucional, pero sin llegar a extremos.",
+      "justification_en": "Canarian Coalition supports autonomy within Spain and endorsed the application of article 155 in Catalonia, indicating acceptance of preventive identification measures in territorial conflicts. However, its commitment to dialogue and political pacts suggests it does not endorse absolute or extensive profiling. The position reflects a moderate preference for preventive identification tools when justified by constitutional or institutional reasons, without reaching extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

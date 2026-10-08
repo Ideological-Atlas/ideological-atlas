@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": 19,
+      "margin_left": 39,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material la identifica como partido de extrema derecha y señala su modelo en Agrupación Nacional, pero no documenta una postura sobre el impuesto único sobre la tierra ni sobre la tributación de la propiedad. La leve inclinación hacia la propiedad con menos cargas fiscales es una inferencia de esa familia política, no una posición declarada; la incertidumbre es amplia.",
+      "justification_en": "The material identifies it as a far-right party modelled on the National Rally, but documents no position on a single land tax or property taxation. The slight lean toward property with fewer tax burdens is an inference from that political family, not a stated position; uncertainty is substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

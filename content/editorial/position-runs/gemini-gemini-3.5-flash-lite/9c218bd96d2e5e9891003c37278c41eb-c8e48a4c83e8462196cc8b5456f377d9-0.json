@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -35,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización se proclamaba abertzale y defensora de ciertos elementos rupturistas respecto al régimen anterior, lo que la alineaba con corrientes de izquierda radical y discursos de cambio social, aunque su enfoque primordial era el nacionalismo y la lucha armada. Este posicionamiento moderadamente progresista en lo social se deriva de su adscripción a la izquierda abertzale y revolucionaria.",
+      "justification_en": "The organization proclaimed itself abertzale and defensive of certain rupturist elements regarding the previous regime, aligning it with radical left currents and social change discourses, although its primary focus was nationalism and armed struggle. This moderately progressive stance on social issues stems from its adherence to the abertzale and revolutionary left.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Defendía un Estado de corte socialista y anticapitalista, lo que implica una fuerte regulación y control de la economía frente al libre mercado. Su ideario económico rechazaba el capitalismo liberal y proponía la colectivización y el control estatal o comunitario de los recursos en el territorio pretendido.",
+      "justification_en": "It defended a socialist and anti-capitalist state, which implies strong regulation and control of the economy against the free market. Its economic ideology rejected liberal capitalism and proposed collectivization and state or community control of resources in the desired territory.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Funcionaba con una estructura clandestina y jerarquizada, caracterizada por la disciplina interna y la subordinación de la militancia a la dirección de la organización armada. Esto refleja un marcado dirigismo en su organización interna y en su concepción de la lucha política y militar.",
+      "justification_en": "It operated with a clandestine and hierarchical structure, characterized by internal discipline and the subordination of militancy to the leadership of the armed organization. This reflects a marked dirigisme in its internal organization and in its conception of political and military struggle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

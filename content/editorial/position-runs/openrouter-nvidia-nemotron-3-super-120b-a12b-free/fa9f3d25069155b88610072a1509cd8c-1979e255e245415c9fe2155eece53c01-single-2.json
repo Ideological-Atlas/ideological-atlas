@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ab3555a7e66f401ca2600729d12b8caa": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu se adscribe a la izquierda abertzale, cuyo programa incluye objetivos como la superación del sistema capitalista y patriarcal mediante la democracia participativa, lo que sugiere una postura crítica hacia formas de propiedad intelectual que refuercen dicho sistema. Sus ponencias proponen construir una sociedad basada en la democracia participativa y romper con el sistema capitalista, lo que implica una preferencia por modelos de acceso abierto al conocimiento como parte de una transformación social más amplia, aunque sin pronunciamientos explícitos sobre patentes o ciencia abierta.",
+      "justification_en": "Sortu adheres to the abertzale left, whose program includes overcoming the capitalist and patriarchal system through participatory democracy, suggesting a critical stance toward intellectual property regimes that reinforce that system. Its foundations propose building a society based on participatory democracy and breaking with capitalism, implying a preference for open access to knowledge as part of broader social transformation, though without explicit statements on patents or open science.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

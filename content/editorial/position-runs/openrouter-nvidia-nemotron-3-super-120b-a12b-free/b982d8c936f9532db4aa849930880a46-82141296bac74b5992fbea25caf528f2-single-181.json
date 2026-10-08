@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante su existencia, Convergència Democràtica de Catalunya operó dentro del sistema español de financiación de partidos, que combina financiación pública y privada. El partido recibió financiación pública derivada de sus resultados electorales, como es habitual en España, pero también contó con ingresos privados, incluyendo cuotas de militantes y donaciones. Esto se refleja en su actividad durante las décadas de gobierno de la Generalidad, donde mantuvo una estructura partidista sostenida por ambas fuentes. No hay evidencia de que el partido haya defendido públicamente una posición de financiación exclusivamente pública o exclusivamente privada, sino que se adaptó al marco legal existente, que permite ambas vías. El margen izquierdo refleja cierta incertidumbre sobre el peso relativo de la financiación pública en sus primeras décadas, mientras el derecho refleja dudas sobre la influencia de donaciones privadas en etapas posteriores, especialmente tras el caso Palau.",
+      "justification_en": "Throughout its existence, Democratic Convergence of Catalonia operated within the Spanish party funding system, which combines public and private financing. The party received public funding derived from its electoral results, as is standard in Spain, but also had private income, including membership fees and donations. This is reflected in its activity during the decades of governing the Generalitat, where it maintained a party structure sustained by both sources. There is no evidence that the party publicly advocated for exclusively public or exclusively private funding; rather, it adapted to the existing legal framework, which allows both avenues. The left margin reflects some uncertainty about the relative weight of public funding in its early decades, while the right margin reflects doubts about the influence of private donations in later stages, especially following the Palau case.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

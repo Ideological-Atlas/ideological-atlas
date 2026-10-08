@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b661dacb304439e885940ed3a39f699": {
+      "value": -63,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se opuso inicialmente a leyes progresistas como el matrimonio homosexual y la interrupción voluntaria del embarazo, pero en la actualidad ha apoyado medidas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una evolución hacia posiciones más progresistas en temas sociales. Sin embargo, su defensa de la autonomía dentro de España, su rechazo a la independencia y su alineación con fuerzas centristas y liberales sugieren una posición moderada en materia de redistribución económica, no favorable a la confiscación total de herencias pero tampoco partidaria de su eliminación total. Esto sitúa su posición en el eje ligeramente hacia la izquierda del centro, reflejando una preferencia por cierta progresividad fiscal sin llegar al extremo.",
+      "justification_en": "Initially opposed to progressive laws such as same-sex marriage and voluntary pregnancy termination, the party has more recently supported measures like the euthanasia law and the 'only yes means yes' law, indicating a shift toward more progressive social policies. However, its defense of autonomy within Spain, rejection of independence, and alignment with centrist and liberal forces suggest a moderate stance on economic redistribution—not favoring total inheritance confiscation nor complete abolition. This places its position slightly left of center on the axis, reflecting a preference for some fiscal progressiveness without reaching the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

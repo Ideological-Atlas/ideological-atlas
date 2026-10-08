@@ -3,6 +3,7 @@ import { DriveStep } from 'driver.js';
 interface TutorialCallbacks {
   onToggleHeader: (action: 'expand' | 'collapse') => void;
   onSimulateAction: (type: 'move' | 'margin') => void;
+  simulateActions: boolean;
 }
 
 export const getTutorialSteps = (t: (key: string) => string, callbacks: TutorialCallbacks): DriveStep[] => {
@@ -118,7 +119,9 @@ export const getTutorialSteps = (t: (key: string) => string, callbacks: Tutorial
         align: 'center',
       },
       onHighlightStarted: () => {
-        setTimeout(() => callbacks.onSimulateAction('move'), 500);
+        if (callbacks.simulateActions) {
+          setTimeout(() => callbacks.onSimulateAction('move'), 500);
+        }
       },
     },
     {
@@ -130,9 +133,30 @@ export const getTutorialSteps = (t: (key: string) => string, callbacks: Tutorial
         align: 'center',
       },
       onHighlightStarted: () => {
-        setTimeout(() => callbacks.onSimulateAction('margin'), 500);
+        if (callbacks.simulateActions) {
+          setTimeout(() => callbacks.onSimulateAction('margin'), 500);
+        }
       },
     },
+    {
+      popover: {
+        title: t('tour.ideology_justification_intro.title'),
+        description: t('tour.ideology_justification_intro.desc'),
+      },
+    },
+    ...(callbacks.simulateActions
+      ? []
+      : [
+          {
+            element: '#atlas-ideology-justification',
+            popover: {
+              title: t('tour.ideology_justification.title'),
+              description: t('tour.ideology_justification.desc'),
+              side: 'top' as const,
+              align: 'center' as const,
+            },
+          },
+        ]),
     {
       element: '#atlas-progress-card',
       popover: {

@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "2b6afa9e79d359d8be5cb8f092f59aea",
+  "entity_uuid": "dea9942693085c8c91ab579bf4a183f5",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": -3,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La información describe la unidad cultural andaluza y corrientes autonomistas, pero no una postura sobre trasvases, cuencas o desalación; la diversidad del movimiento no permite atribuirle una política hídrica común. La posición queda casi neutral por falta de evidencia específica, con incertidumbre amplia en ambos sentidos.",
+      "justification_en": "The material describes Andalusian cultural unity and autonomist currents, but gives no position on water transfers, river basins, or desalination; the movement’s diversity does not support assigning it a shared water policy. The position stays near the midpoint because specific evidence is lacking, with broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": -2,
+      "margin_left": 47,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "Las fuentes tratan de identidad nacional, autonomía y corrientes políticas, sin pronunciarse sobre conscripción ni sobre un ejército profesional voluntario. No se puede derivar una preferencia militar común de esos rasgos; la posición queda cerca del centro y mantiene incertidumbre amplia a ambos lados.",
+      "justification_en": "The sources discuss national identity, autonomy, and political currents, without taking a position on conscription or a voluntary professional army. A shared military preference cannot be inferred from those traits; the position stays near the midpoint with broad uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": 2,
+      "margin_left": 48,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material no aborda empresas militares privadas ni el monopolio estatal de la defensa. La defensa de Andalucía como nación no basta para inferir cómo organizaría el movimiento las fuerzas armadas; por eso la posición es casi neutral y el margen amplio recoge la falta de evidencia concreta.",
+      "justification_en": "The material does not address private military companies or a state monopoly on defence. Advocating Andalusia as a nation is not enough to infer how the movement would organise armed forces, so the position is nearly neutral and the broad margin reflects the lack of specific evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 19,
+      "margin_left": 37,
+      "margin_right": 51,
+      "provenance": "family",
+      "justification_es": "Las corrientes independentistas citadas defienden la separación de España, lo que permite inferir cierta sensibilidad hacia la soberanía política propia, pero no una propuesta sobre bases extranjeras. Esa afinidad indirecta inclina débilmente hacia expulsar fuerzas externas; la incertidumbre sigue siendo alta porque el asunto no se trata.",
+      "justification_en": "The cited independence currents advocate separation from Spain, which suggests some concern for political sovereignty, but does not establish a position on foreign bases. This indirect affinity weakly favours removing external forces; uncertainty remains high because the issue is not addressed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": 1,
+      "margin_left": 49,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No hay en el material una postura sobre armas autónomas, inteligencia artificial militar ni su prohibición. La identidad nacional y el autonomismo no determinan esa cuestión; la posición queda casi neutral y los márgenes amplios reflejan que no hay evidencia específica para situar al movimiento en ninguno de los polos.",
+      "justification_en": "The material offers no position on autonomous weapons, military artificial intelligence, or a ban on them. National identity and autonomism do not settle this issue; the position stays nearly neutral, and the broad margins reflect the absence of specific evidence placing the movement at either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": 3,
+      "margin_left": 48,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan exportaciones de armas ni embargos. Aunque algunas corrientes se describen como de izquierda y la tradición histórica incluye socialismo agrario, esos rasgos no establecen una política de comercio militar; se mantiene una posición casi central con incertidumbre amplia.",
+      "justification_en": "The sources do not mention arms exports or embargoes. Although some currents are described as left-wing and the historical tradition includes agrarian socialism, those traits do not establish an arms-trade policy; the position remains close to the midpoint with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 2,
+      "margin_left": 48,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El programa nuclear británico Trident no aparece en el material, que se centra en la identidad andaluza y en su encaje político dentro de España. No hay base para atribuir una posición sobre renovación o desarme unilateral; la respuesta queda casi neutral y con amplia incertidumbre.",
+      "justification_en": "The British Trident nuclear programme does not appear in the material, which focuses on Andalusian identity and its political status within Spain. There is no basis for assigning a position on renewal or unilateral disarmament; the response stays nearly neutral with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": -1,
+      "margin_left": 47,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura sobre ciberguerra ofensiva, ataques preventivos o ciberdefensa pasiva. Las demandas de reconocimiento nacional no informan por sí mismas sobre doctrina cibernética; por falta de una señal pertinente, la posición queda en el centro con márgenes amplios.",
+      "justification_en": "No position is documented on offensive cyberwarfare, pre-emptive attacks, or passive cyberdefence. Demands for national recognition do not by themselves indicate a cyber doctrine; without a relevant signal, the position remains near the midpoint with broad margins.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": 4,
+      "margin_left": 47,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no menciona justicia militar, fuero ni la jurisdicción civil aplicable a las fuerzas armadas. La reivindicación de autonomía política no permite deducir una excepción judicial militar; al no haber una postura declarada ni un indicio claro, la posición es casi neutral y muy incierta.",
+      "justification_en": "The material does not mention military justice, military jurisdiction, or the civil courts’ authority over the armed forces. Advocacy of political autonomy does not imply a military judicial exception; without a declared position or clear indication, the result is nearly neutral and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 1,
+      "margin_left": 49,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No aparece ninguna propuesta sobre disuasión nuclear ni sobre desarme unilateral. La orientación autonomista y la existencia de corrientes de izquierda no bastan para decidir una cuestión estratégica de este tipo; la ubicación casi central y los márgenes amplios reflejan esa falta de evidencia.",
+      "justification_en": "No proposal on nuclear deterrence or unilateral disarmament appears in the material. Autonomist orientation and the presence of left-wing currents are not enough to decide this strategic question; the near-centre placement and broad margins reflect that lack of evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -8,
+      "margin_left": 42,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La tradición descrita incluye socialismo agrario y una búsqueda de regeneración social, pero no expresa una doctrina de defensa pacifista ni militarista. Esos rasgos permiten solo una inclinación muy débil hacia limitar el militarismo; la incertidumbre es amplia porque faltan propuestas sobre defensa.",
+      "justification_en": "The tradition described includes agrarian socialism and a drive for social regeneration, but states no pacifist or militarist defence doctrine. Those traits support only a very weak inclination towards limiting militarism; uncertainty is broad because defence proposals are absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -6,
+      "margin_left": 44,
+      "margin_right": 51,
+      "provenance": "family",
+      "justification_es": "El movimiento se centra en el reconocimiento de Andalucía, su autonomía y, para algunas corrientes, su independencia; no propone intervenciones internacionales. Ese enfoque interno permite una inclinación leve hacia la no alineación, aunque no prueba una política exterior neutral y deja dudas amplias.",
+      "justification_en": "The movement focuses on recognition for Andalusia, its autonomy, and, for some currents, independence; it proposes no international interventions. This inward focus permits a slight inclination towards non-alignment, though it does not establish a neutral foreign policy and leaves broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 14,
+      "margin_left": 43,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "La reivindicación de autonomía o separación expresa resistencia a que el poder central determine por completo el estatus político andaluz, pero no trata la obediencia militar ni la objeción de conciencia. Esa afinidad general inclina moderadamente hacia el derecho a desobedecer, con incertidumbre considerable.",
+      "justification_en": "Advocacy of autonomy or separation resists the central government determining Andalusia’s political status entirely, but says nothing about military obedience or conscientious objection. This general affinity moderately favours a right to disobey, with considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 31,
+      "margin_left": 43,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El movimiento defiende que Andalucía constituye una nación; algunas formaciones citadas promueven la independencia, mientras la tradición también incluye propuestas federales. Esa combinación inclina hacia conservar soberanía militar propia frente a un ejército federal europeo, pero la cuestión no está expresamente documentada y el margen es amplio.",
+      "justification_en": "The movement maintains that Andalusia is a nation; some cited organisations advocate independence, while the tradition also includes federal proposals. This combination favours retaining military sovereignty over joining a European federal army, but the issue is not expressly documented and the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 23,
+      "margin_left": 42,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La historia aportada describe asambleas, partidos y representación parlamentaria, formas ligadas a la participación y al mandato político; no propone seleccionar el poder ejecutivo por cualificación técnica. Esto inclina hacia la selección electoral, aunque no se expone una posición explícita sobre el método y persiste incertidumbre.",
+      "justification_en": "The account describes assemblies, parties, and parliamentary representation, all linked to political participation and electoral mandates; it does not propose choosing the executive by technical qualification. This favours electoral selection, although no explicit position on the method is stated and uncertainty remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 1,
+      "margin_left": 48,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material no trata la edad mínima para votar ni propone ampliarla o reducirla. La participación en partidos y elecciones acredita actividad política, pero no permite inferir una preferencia sobre la edad electoral; por ello la posición queda casi neutral y los márgenes son amplios.",
+      "justification_en": "The material does not discuss the minimum voting age or propose raising or lowering it. Participation in parties and elections shows political activity, but does not allow an inference about voting age; the position therefore stays nearly neutral with broad margins.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -2,
+      "margin_left": 48,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "La existencia de partidos y representación parlamentaria no aclara si el movimiento prefiere listas abiertas o cerradas. Ninguna de las propuestas históricas citadas aborda la selección individual de candidaturas; la posición se mantiene casi en el centro, con incertidumbre amplia en ambas direcciones.",
+      "justification_en": "The existence of parties and parliamentary representation does not show whether the movement prefers open or closed lists. None of the cited historical proposals addresses individual candidate selection; the position remains near the midpoint, with broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": -4,
+      "margin_left": 48,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen identidad, autonomía, reforma agraria y actividad partidista, pero no reglas de transparencia sobre agendas o reuniones oficiales. La orientación de reforma social no basta para atribuir publicidad total; sin evidencia directa, la posición es casi neutral y el margen amplio.",
+      "justification_en": "The sources describe identity, autonomy, agrarian reform, and party activity, but no transparency rules for agendas or official meetings. A social reform orientation is not enough to infer total publicity; without direct evidence, the position is nearly neutral and the margin broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 3,
+      "margin_left": 49,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura sobre voto obligatorio, sanciones por abstención o abstención activa. La movilización política y la representación electoral del movimiento no implican que defienda imponer el voto; la posición permanece casi central y con incertidumbre amplia.",
+      "justification_en": "No position is documented on compulsory voting, penalties for abstention, or active abstention. The movement’s political mobilisation and electoral representation do not imply support for compulsory voting; the position remains near the centre with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": -1,
+      "margin_left": 48,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material no aborda sanciones políticas por corrupción ni la posibilidad de que personas condenadas vuelvan a ocupar cargos. La defensa de identidad nacional y las propuestas de reforma social no establecen una postura sobre reinserción política; se conserva una ubicación central con amplio margen.",
+      "justification_en": "The material does not address political penalties for corruption or whether convicted people may return to office. Advocacy of national identity and social reform does not establish a view on political reintegration; the placement remains central with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": -2,
+      "margin_left": 49,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La Cámara de los Lores pertenece al sistema británico y no figura en las propuestas sobre Andalucía descritas. La defensa de una nación andaluza no permite inferir si el movimiento favorece abolir una cámara alta designada; no hay señal pertinente y la incertidumbre es amplia.",
+      "justification_en": "The House of Lords belongs to the British system and does not appear in the proposals about Andalusia described here. Advocacy of an Andalusian nation does not indicate whether the movement favours abolishing an appointed upper chamber; there is no relevant signal and uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -1,
+      "margin_left": 48,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "No se mencionan aforamientos, inmunidad judicial de cargos públicos ni propuestas para ampliarlos o eliminarlos. Las reivindicaciones nacionales y las reformas sociales citadas no resuelven esta cuestión institucional; por falta de evidencia, la ubicación queda casi neutral y el margen amplio.",
+      "justification_en": "The material mentions no special judicial immunity for officeholders and no proposal to expand or eliminate it. The national claims and social reforms described do not settle this institutional question; in the absence of evidence, the position stays nearly neutral with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -1,
+      "margin_left": 49,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la regulación de lobbies ni la libertad de cabildeo. Que el movimiento actúe mediante partidos y asambleas no permite concluir si prohibiría los grupos de presión; al no existir una posición documentada, el resultado es central y los márgenes son amplios.",
+      "justification_en": "The sources do not discuss lobby regulation or freedom to lobby. The movement’s activity through parties and assemblies does not show whether it would ban pressure groups; since no position is documented, the result is central and the margins are broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -3,
+      "margin_left": 48,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material menciona partidos y representación electoral, pero no cómo se financian ni si el movimiento prefiere fondos públicos o privados. Su orientación histórica de izquierda no basta para establecer un modelo exclusivo; la posición queda cerca del centro y refleja esa falta de evidencia específica.",
+      "justification_en": "The material mentions parties and electoral representation, but not how they are funded or whether the movement prefers public or private money. Its historical left-wing orientation is not enough to establish an exclusive model; the position stays near the midpoint because specific evidence is lacking.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    }
+  }
+}

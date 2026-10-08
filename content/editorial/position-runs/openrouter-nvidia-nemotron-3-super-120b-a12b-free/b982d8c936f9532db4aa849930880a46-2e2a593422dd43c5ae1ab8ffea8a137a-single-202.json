@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0de03c224ff346f4b5a15582d2b9180f": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya se opuso históricamente al servicio militar obligatorio, apoyando su supresión como parte del Pacto del Majestic con el PP, lo que refleja una preferencia por la libertad civil sobre obligaciones estatales impuestas a la juventud. Su ideología liberal y nacionalista priorizó la autonomía individual y los derechos civiles, especialmente en sus fases posteriores, aunque mantuvo un compromiso con el cohesión social a través de políticas autonómicas y de bienestar dentro del marco constitucional español, lo que evita una posición extrema hacia la libertad total.",
+      "justification_en": "Democratic Convergence of Catalonia historically opposed compulsory military service, supporting its abolition as part of the Majestic Pact with the PP, reflecting a preference for civil liberty over state-imposed youth obligations. Its liberal and nationalist ideology prioritized individual autonomy and civil rights, especially in later stages, though it maintained a commitment to social cohesion through autonomous and welfare policies within the Spanish constitutional framework, preventing an extreme stance toward total liberty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0d689625877e46cd926b144c36c5a2c4": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se opuso inicialmente a leyes progresistas como el matrimonio homosexual y la interrupción voluntaria del embarazo, pero en la actualidad apoya medidas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una postura moderada y progresista en materia de memoria y derechos, sin ser estrictamente favorable a la justicia transicional ni a la derogación de leyes de memoria. Su enfoque equilibrado refleja una posición levemente inclinada hacia la justicia transicional, pero con reservas derivadas de su apoyo al artículo 155 en Cataluña, lo que genera incertidumbre hacia ambos polos.",
+      "justification_en": "The Canarian Coalition initially opposed progressive laws such as same-sex marriage and voluntary pregnancy interruption, but currently supports measures like the euthanasia law and the 'only yes means yes' law, indicating a moderate and progressive stance on memory and rights, without being strictly in favor of transitional justice or repeal of memory laws. Its balanced approach reflects a slight inclination toward transitional justice, but with reservations due to its support for Article 155 in Catalonia, creating uncertainty toward both poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

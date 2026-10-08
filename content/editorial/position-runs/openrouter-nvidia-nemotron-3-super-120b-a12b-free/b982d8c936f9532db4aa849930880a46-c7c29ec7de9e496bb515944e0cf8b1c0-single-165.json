@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya (CDC) se posicionó históricamente a favor de políticas de autonomía y diálogo respecto a las fronteras de Ceuta y Melilla, alineándose con posturas nacionalistas catalanas que priorizan la negociación y el reconocimiento de identidades sobre el refuerzo de barreras físicas. Su enfoque en la construcción de puentes y la descentralización del poder, especialmente durante su etapa de gobierno en la Generalidad, refleja una preferencia por la retirada de elementos disuasorios como concertinas y muros en favor de soluciones basadas en la cooperación y los derechos humanos. Esta posición se mantuvo consistente incluso en sus últimas fases, cuando el partido evolucionó hacia el independentismo, manteniendo un enfoque en la autodeterminación y el diálogo plutôt que en la confrontación o el endurecimiento de fronteras.",
+      "justification_en": "Democratic Convergence of Catalonia (CDC) historically favored autonomy-oriented and dialogic policies regarding the borders of Ceuta and Melilla, aligning with Catalan nationalist positions that prioritize negotiation and identity recognition over the reinforcement of physical barriers. Its emphasis on building bridges and decentralizing power, especially during its time governing the Generalitat, reflects a preference for removing deterrent elements like concertina wire and walls in favor of solutions based on cooperation and human rights. This stance remained consistent even in its later phases, as the party evolved toward independence, maintaining a focus on self-determination and dialogue rather than confrontation or border hardening.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

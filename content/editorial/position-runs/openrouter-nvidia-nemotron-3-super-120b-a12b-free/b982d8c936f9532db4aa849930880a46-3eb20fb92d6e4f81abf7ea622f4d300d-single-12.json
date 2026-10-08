@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democrática de Cataluña apoyó políticas de cooperación con el Estado español y participación en gobiernos de coalición a nivel nacional, como los gobiernos socialistas de Felipe González (1982-1996) y el PP de José María Aznar (1996-2004), favoreciendo acuerdos que impulsaron la financiación autonómica y la adopción del euro, lo que refleja una apertura hacia la integración económica y política con España y Europa, aunque siempre dentro de un marco de defensa de la autonomía catalana. La evidencia muestra un posicionamiento favorable a la apertura total en asuntos económicos y estatales, pero con límites derivados de su nacionalismo catalán, lo que justifica un valor positivo pero no extremo.",
+      "justification_en": "Democratic Convergence of Catalonia supported cooperation with the Spanish state and participation in national coalition governments, such as Felipe González’s socialist governments (1982-1996) and José María Aznar’s PP (1996-2004), favoring agreements that advanced autonomous financing and euro adoption, reflecting openness to economic and political integration with Spain and Europe, while always defending Catalan autonomy. The evidence shows a favorable stance toward total openness in economic and state affairs, but with limits derived from Catalan nationalism, justifying a positive but not extreme value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

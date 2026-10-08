@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1acb371bc65643bca00336183130df8c": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El material indica que Convergència Democràtica de Catalunya apoyó medidas liberalizadoras y de control presupuestario durante el gobierno de José María Aznar, lo que refleja una inclinación hacia reformas que aumentan la eficiencia y la participación privada en la sanidad, sin llegar a defender una privatización total. Esta posición se sitúa entre lo público y lo privado, favoreciendo un modelo mixto con tendencia moderada hacia lo privado. El margen refleja incertidumbre sobre la intensidad exacta de su apoyo a reformas sanitarias específicas, ya que el material no detalla su postura en este sector concreto.",
+      "justification_en": "The material states that Convergència Democràtica de Catalunya supported liberalizing and budget control measures under José María Aznar’s government, indicating a tendency toward reforms increasing efficiency and private participation in healthcare, without advocating full privatization. This positions the party between public and private, favoring a mixed model with a moderate lean toward private involvement. The margin reflects uncertainty about the exact intensity of their support for specific healthcare reforms, as the material does not detail their stance on this sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

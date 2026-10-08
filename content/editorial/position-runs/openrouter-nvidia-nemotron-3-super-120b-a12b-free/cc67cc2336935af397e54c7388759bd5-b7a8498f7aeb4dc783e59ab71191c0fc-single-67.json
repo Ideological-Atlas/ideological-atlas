@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7955726e03094657b980a2ab8e27b756": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existe información en el material proporcionado sobre la posición de Coalición Canaria respecto a las Islas Malvinas/Falklands ni su relación con reclamaciones territoriales a Argentina. La entidad se centra en asuntos autonómicos canarios, su relación con España y Europa, sin mencionar conflictos de soberanía en el Atlántico Sur.",
+      "justification_en": "There is no information in the provided material about Coalición Canaria's position on the Falkland Islands/Malvinas or territorial claims against Argentina. The entity focuses on Canarian autonomy, its relationship with Spain and Europe, without referencing sovereignty disputes in the South Atlantic.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

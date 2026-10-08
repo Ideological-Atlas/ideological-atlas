@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y no menciona una postura explícita sobre patentes farmacéuticas. Su ideología socialdemócrata sugiere una preferencia moderada por regulaciones que equilibren innovación y acceso, sin llegar a apoyar la abolición total de la propiedad intelectual. Por tanto, se sitúa ligeramente a favor de las patentes perpetuas, pero con apertura a reformas.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and does not explicitly state a position on medical patents. Its social-democratic ideology suggests a moderate preference for regulations balancing innovation and access, without supporting the total abolition of intellectual property. Therefore, it leans slightly in favor of perpetual patents, but with openness to reform.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna participa en gobiernos de coalición donde ha asumido consejerías de servicios públicos como Educación, Justicia y Ordenación del Territorio, y se define como socialdemócrata. Su historial de gestión pública y su alineación con políticas de bienestar estatal indican una clara preferencia por la exclusividad de la gestión pública frente a la privatización total de la sanidad.",
+      "justification_en": "Eusko Alkartasuna has participated in coalition governments where it held public service portfolios such as Education, Justice and Territorial Planning, and defines itself as social-democratic. Its record of public management and alignment with welfare-state policies indicate a clear preference for public management exclusivity over total privatization of healthcare.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

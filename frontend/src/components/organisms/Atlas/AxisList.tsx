@@ -11,6 +11,7 @@ import { useAuthStore } from '@/store/useAuthStore';
 interface AxisListProps {
   axes: IdeologyAxis[];
   answers: Record<string, AnswerData>;
+  ideologyJustifications?: Record<string, string>;
   myAnswers?: Record<string, AnswerData>;
   axisAffinityMap?: Record<string, { affinity: number | null; my_answer: AnswerData | null }>;
   targetUsername?: string;
@@ -40,6 +41,7 @@ const itemVariants: Variants = {
 export function AxisList({
   axes,
   answers,
+  ideologyJustifications = {},
   myAnswers,
   axisAffinityMap,
   targetUsername,
@@ -119,6 +121,7 @@ export function AxisList({
                 onDelete={onDeleteAnswer}
                 answerData={primaryAnswer}
                 otherAnswerData={secondaryAnswer}
+                ideologyJustification={ideologyJustifications[axis.uuid]}
                 affinity={affinityValue ?? undefined}
                 viewerUsername={viewerUsername}
                 targetUsername={targetUsername}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": -22,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo identitario permite inferir cierta preferencia por una gestión sanitaria más uniforme desde el Estado que por la descentralización total, aunque el material no documenta una postura específica del partido sobre sanidad. El margen es amplio porque esta inferencia ideológica no equivale a una propuesta sanitaria explícita.",
+      "justification_en": "Its identitarian nationalism supports an inference of some preference for more uniform state-level healthcare management over total decentralisation, although the material does not document a specific party position on healthcare. The margin is broad because this ideological inference is not an explicit healthcare proposal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

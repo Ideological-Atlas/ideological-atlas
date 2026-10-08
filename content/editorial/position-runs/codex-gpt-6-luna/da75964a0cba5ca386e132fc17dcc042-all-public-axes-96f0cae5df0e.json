@@ -1,0 +1,287 @@
+{
+  "profile_uuid": "6f353b1ed0a956d7a037103288b797ae",
+  "entity_uuid": "da75964a0cba5ca386e132fc17dcc042",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": -24,
+      "margin_left": 18,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su apoyo como alcalde al dinamismo cultural de Madrid apunta a valorar la promoción pública de la cultura, pero las fuentes no documentan una preferencia por ayudas culturales universales dirigidas específicamente a jóvenes. La inferencia es moderada y deja abierta la opción de no distinguir por edad.",
+      "justification_en": "His support as mayor for Madrid’s cultural vitality suggests valuing public promotion of culture, but the sources do not document a preference for universal cultural benefits aimed specifically at young people. The inference is moderate and leaves open the option of making no age distinction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material no recoge una postura sobre cómo repartir el presupuesto entre jóvenes y pensionistas. Su trayectoria socialista permite inferir atención a necesidades sociales, pero no cuál de estos grupos habría priorizado; por eso la posición queda centrada y con incertidumbre amplia.",
+      "justification_en": "The material records no position on how to allocate budgets between young people and pensioners. His socialist career suggests concern for social needs, but not which of these groups he would have prioritised; the position therefore remains centred with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -43,
+      "margin_left": 21,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "Su trayectoria en el socialismo y su apoyo a la movilización universitaria son compatibles con proteger a quienes trabajan y se forman frente a prácticas laborales abusivas. Las fuentes no mencionan contratos de prácticas no remunerados ni voluntariado empresarial, así que la inferencia tiene límites considerables.",
+      "justification_en": "His socialist career and support for university mobilisation are consistent with protecting people who work and train from abusive labour practices. The sources do not mention unpaid internship contracts or corporate volunteering, so this inference has considerable limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": -18,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su identificación socialista permite una inclinación limitada hacia la vivienda pública, pero no aclara si habría favorecido que sus residentes pudieran comprarla o que permaneciera en alquiler social. Ninguna fuente aporta una política suya sobre propiedad de vivienda pública.",
+      "justification_en": "His socialist affiliation allows a limited inclination toward public housing, but does not establish whether he would have favoured allowing residents to buy it or keeping it in social rent. No source provides a policy of his on ownership of public housing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -31,
+      "margin_left": 24,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Como alcalde impulsó mejoras urbanas y de transporte, lo que encaja con una intervención pública activa en infraestructuras. Sin embargo, el material no especifica quién debía financiarlas o gestionarlas, por lo que no acredita una preferencia por propiedad pública total frente a peajes y gestión privada.",
+      "justification_en": "As mayor, he promoted urban and transport improvements, consistent with active public involvement in infrastructure. However, the material does not specify who should finance or manage them, so it does not establish a preference for wholly public ownership over tolls and private management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 47,
+      "margin_left": 27,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "La transformación administrativa y social de Madrid durante su alcaldía, junto con la reorganización de sus distritos, apunta a confiar en la planificación urbana pública. Las fuentes no describen su postura sobre liberalizar el suelo ni justifican una protección estatal absoluta.",
+      "justification_en": "The administrative and social transformation of Madrid during his mayoralty, along with the reorganisation of its districts, suggests confidence in public urban planning. The sources do not describe his position on land liberalisation or support absolute state protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 34,
+      "margin_left": 30,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Las fuentes atribuyen a su alcaldía incentivos para usar autobuses y otros transportes colectivos, lo que da una señal favorable al transporte cotidiano de la ciudad. No comparan trenes de cercanías con alta velocidad radial, así que la aplicación a esta disyuntiva es indirecta.",
+      "justification_en": "The sources credit his mayoralty with incentives to use buses and other mass transport, indicating support for everyday city transport. They do not compare commuter rail with radial high speed, so applying that evidence to this choice is indirect.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no menciona HS2 ni una posición sobre completar o cancelar grandes proyectos ferroviarios. Su impulso a mejoras de transporte en Madrid no permite trasladar una preferencia concreta a un proyecto de otro país; la postura queda indeterminada.",
+      "justification_en": "The material does not mention HS2 or a position on completing or cancelling major railway projects. His promotion of transport improvements in Madrid does not establish a specific preference about a project in another country, so the position remains undetermined.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": 42,
+      "margin_left": 25,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La reorganización de los distritos y las mejoras administrativas de Madrid muestran una alcaldía dispuesta a orientar el desarrollo urbano desde las instituciones. No prueban que defendiera una planificación estatal absoluta; por ello la inclinación es clara pero no extrema.",
+      "justification_en": "The reorganisation of Madrid’s districts and administrative improvements show a mayoralty willing to guide urban development through public institutions. They do not prove that he supported absolute state planning, so the inclination is clear but not extreme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -42,
+      "margin_left": 30,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "Su trayectoria marxista y socialista hace más plausible que aceptara ayudas económicas públicas que una postura de ausencia total de asistencia estatal. Las fuentes no documentan que defendiera una renta universal, de modo que la cercanía a ese polo es limitada y no equivale a atribuirle esa propuesta.",
+      "justification_en": "His Marxist and socialist career makes acceptance of public economic aid more plausible than a position of no state assistance. The sources do not document support for a universal income, so the inclination toward that pole is limited and does not attribute that proposal to him.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 36,
+      "margin_left": 31,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material lo presenta como socialista y señala que reafirmó la línea marxista y revolucionaria de su partido. Eso lo aleja de una defensa de la propiedad privada absoluta, pero no documenta que quisiera abolirla; queda una distancia amplia respecto del extremo positivo.",
+      "justification_en": "The material identifies him as a socialist and says he reaffirmed his party’s Marxist and revolutionary line. This places him away from absolute private property, but does not document that he wanted to abolish it; substantial distance from the positive extreme remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": -46,
+      "margin_left": 29,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "Su compromiso con una formación socialista de línea marxista permite inferir más simpatía por la regulación laboral que por un mercado de trabajo sin límites. Las fuentes no indican que propusiera fijar salarios, así que la posición se mantiene lejos de una regulación salarial extrema.",
+      "justification_en": "His commitment to a socialist party with a Marxist line supports an inference of greater sympathy for labour regulation than for an unrestricted labour market. The sources do not say that he proposed stipulated wages, so the position stays well short of extreme wage controls.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": -39,
+      "margin_left": 33,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Su trayectoria socialista y su alianza política con fuerzas de izquierda son más compatibles con reconocer un papel a los sindicatos que con abolirlos. No hay evidencia de que defendiera la afiliación obligatoria, por lo que la inclinación hacia el polo sindical es moderada.",
+      "justification_en": "His socialist career and political alliance with left wing forces are more consistent with recognising a role for unions than abolishing them. There is no evidence that he supported compulsory membership, so the inclination toward the union pole is moderate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -41,
+      "margin_left": 30,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "Su orientación socialista hace más probable que aceptara subvenciones públicas en determinados ámbitos que una eliminación completa de ellas. Nada en las fuentes sostiene que quisiera subvencionarlo todo; la posición refleja una inferencia general y conserva incertidumbre hacia ambos extremos.",
+      "justification_en": "His socialist orientation makes acceptance of public subsidies in some areas more plausible than eliminating them altogether. Nothing in the sources supports subsidising everything; this position reflects a general inference and retains uncertainty toward both extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": -35,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su socialismo permite inferir mayor disposición hacia instituciones económicas públicas que hacia la banca libre o las criptomonedas. Sin embargo, las fuentes no recogen una postura suya sobre moneda, bancos centrales o criptoactivos, por lo que la conclusión es débil y amplia en sus márgenes.",
+      "justification_en": "His socialism permits an inference of greater openness to public economic institutions than to free banking or cryptocurrency. However, the sources record no position on money, central banks, or crypto assets, so the conclusion is weak with broad margins.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": -48,
+      "margin_left": 30,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La línea marxista y revolucionaria que reafirmó su partido respalda una inclinación hacia mayor dirección económica pública frente al libre mercado. El material no acredita que defendiera una economía completamente planificada, de modo que no corresponde situarlo en el extremo.",
+      "justification_en": "The Marxist and revolutionary line reaffirmed by his party supports an inclination toward greater public direction of the economy over free markets. The material does not establish that he favoured a fully planned economy, so the extreme is not warranted.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -51,
+      "margin_left": 27,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su identidad socialista y marxista hace más verosímil que aceptara la redistribución mediante políticas públicas que la abolición de los impuestos. No hay evidencia de que defendiera una redistribución total; la distancia a ese extremo refleja la falta de una propuesta fiscal concreta.",
+      "justification_en": "His socialist and Marxist identity makes acceptance of redistribution through public policy more plausible than abolishing taxes. There is no evidence that he supported total redistribution; the distance from that extreme reflects the absence of a specific tax proposal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -37,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "Su orientación socialista y su carrera institucional son compatibles con un papel relevante del empleo y los servicios públicos. Las fuentes no muestran que promoviera el pleno empleo estatal ni que tratara la abolición del funcionariado, por lo que la inclinación es cauta.",
+      "justification_en": "His socialist orientation and institutional career are consistent with a substantial role for public employment and services. The sources do not show that he promoted state full employment or the abolition of the civil service, so the inclination is cautious.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 39,
+      "margin_left": 26,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Creó una asociación por la unidad funcional de Europa con un ideario que incluía el europeísmo, lo que respalda una orientación hacia la cooperación y la apertura exterior frente a la autarquía. Esa adhesión no demuestra que defendiera una apertura sin límites, por lo que el margen hacia ese extremo es mayor.",
+      "justification_en": "He founded an association for the functional unity of Europe whose ideas included Europeanism, supporting an orientation toward cooperation and external openness rather than autarky. This commitment does not prove that he favoured unrestricted openness, so uncertainty toward that extreme is greater.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan cultivos transgénicos ni permiten inferir de su trayectoria socialista o municipal una postura concreta sobre biotecnología agrícola. Sin una posición documentada o una conexión política suficientemente específica, no hay base para inclinar el eje hacia la prohibición o la libertad de cultivo.",
+      "justification_en": "The sources do not address genetically modified crops, and his socialist or municipal career does not establish a specific position on agricultural biotechnology. Without a documented position or a sufficiently specific political connection, there is no basis to favour either a ban or freedom to cultivate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": -12,
+      "margin_left": 36,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su europeísmo documentado sugiere apertura a la cooperación entre países, pero no establece cómo conciliaba esa apertura con la producción y autonomía alimentarias. No hay datos sobre comercio agrícola o soberanía alimentaria; la leve inclinación hacia la soberanía es solo una inferencia débil de su socialismo.",
+      "justification_en": "His documented Europeanism suggests openness to cooperation among countries, but does not establish how he balanced that openness with food production and autonomy. There is no evidence on agricultural trade or food sovereignty; the slight inclination toward sovereignty is only a weak inference from his socialism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no menciona impuestos sobre la carne, consumo cárnico ni subvenciones alimentarias. Su orientación socialista no permite decidir entre gravar ese consumo por razones climáticas o fomentarlo con ayudas; ambas opciones quedan sin respaldo específico.",
+      "justification_en": "The material does not mention meat taxes, meat consumption, or food subsidies. His socialist orientation does not determine whether he would tax that consumption for climate reasons or encourage it through subsidies; neither option has specific support.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván",
+        "https://en.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": -34,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Su línea socialista hace algo más plausible que aceptara regular precios para proteger a productores que dejar toda la cadena alimentaria al mercado. Las fuentes no documentan propuestas sobre precios agrícolas mínimos, así que la preferencia es inferida y no debe leerse como política declarada.",
+      "justification_en": "His socialist line makes acceptance of price regulation to protect producers somewhat more plausible than leaving the entire food chain to the market. The sources do not document proposals for minimum agricultural prices, so this preference is inferred and should not be read as a stated policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": -29,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Su orientación socialista permite una inclinación limitada hacia el apoyo público al sector agrícola frente a eliminar todas las subvenciones. No hay información sobre ayudas agrarias ni sobre condiciones medioambientales en ellas, de modo que este juicio es una inferencia general con incertidumbre amplia.",
+      "justification_en": "His socialist orientation permits a limited inclination toward public support for agriculture rather than eliminating all subsidies. There is no information about farm aid or environmental conditions attached to it, so this is a general inference with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Enrique_Tierno_Galván"
+      ]
+    }
+  }
+}

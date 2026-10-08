@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "81523b0ed56c5220ae55a2ae2a1b50a6",
+  "entity_uuid": "dd16131467705fd48389da8fb88c5cc5",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "El carácter de sindicato de clase y la defensa de los jornaleros apuntan a priorizar derechos laborales, pero el material no recoge una postura sobre efectivo, vigilancia fiscal, secreto bancario o criptoanarquismo. La incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "Its class-union character and defence of day labourers point to prioritising workers’ rights, but the material gives no position on cash, tax surveillance, bank secrecy, or crypto-anarchism. Uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -27,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La defensa de trabajadores rurales sin tierra y la tradición marxista del sindicato hacen algo más plausible una tributación progresiva que una exención general de los ingresos por alquiler. No consta una propuesta del SOC sobre alquileres, por lo que la incertidumbre sigue siendo considerable.",
+      "justification_en": "The defence of landless rural workers and the union’s Marxist legacy make progressive taxation somewhat more plausible than a general exemption for rental income. No SOC proposal on rental taxation is documented, so uncertainty remains considerable.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "59cc433959e443a09d05011242661886": {
+      "value": -19,
+      "margin_left": 31,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo andaluz expresa una reivindicación territorial, pero no se documenta que reclame concierto fiscal ni que defienda eliminar fueros o cupos. La preferencia por igualdad fiscal centralizada es, por tanto, una inferencia débil y la duda es mayor hacia el polo confederal.",
+      "justification_en": "Its Andalusian nationalism expresses a territorial claim, but the material does not say it seeks a fiscal agreement system or the abolition of regional privileges or quotas. Any preference for centralised fiscal equality is therefore a weak inference, with greater uncertainty toward the confederal pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -16,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La orientación de clase y la defensa de trabajadores rurales hacen más compatible una fiscalidad que exija contribuciones que el derecho a competir mediante paraísos fiscales. El sindicato no presenta una postura documentada sobre persecución fiscal extraterritorial, así que la posición concreta es incierta.",
+      "justification_en": "Its class orientation and defence of rural workers are more compatible with requiring tax contributions than with a right to compete through tax havens. The union has no documented position on extraterritorial tax enforcement, so its specific stance is uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -18,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La defensa de jornaleros y la orientación sindical de clase ofrecen una base débil para preferir reglas fiscales comunes antes que privilegios tributarios para residentes extranjeros. No hay información sobre regímenes de domicilio fiscal, por lo que la inferencia es amplia e incierta.",
+      "justification_en": "The defence of day labourers and the union’s class orientation offer a weak basis for preferring common tax rules over tax privileges for foreign residents. No information addresses non-dom regimes, so this inference is broad and uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": -31,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La organización de jornaleros sin tierra y las ocupaciones de fincas reflejan una crítica a la concentración de la propiedad agraria, lo que inclina débilmente hacia gravar la tierra antes que eximir de cargas a la propiedad. No consta apoyo específico al georgismo ni a un impuesto único.",
+      "justification_en": "Organising landless day labourers and occupying estates reflect criticism of concentrated agricultural ownership, which weakly favours taxing land over freeing property from tax burdens. No specific support for Georgism or a single land tax is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": -39,
+      "margin_left": 27,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa de los trabajadores rurales y la crítica a la desigualdad laboral son más compatibles con una contribución vinculada a la capacidad económica que con una capitación uniforme. El material no trata impuestos sobre la propiedad ni propone una fórmula concreta, así que persiste incertidumbre.",
+      "justification_en": "Defending rural workers and criticising labour inequality are more compatible with contributions linked to economic capacity than with a uniform poll tax. The material does not address property taxes or propose a specific formula, so uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -58,
+      "margin_left": 22,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La orientación de clase, el legado marxista y la defensa colectiva de los trabajadores hacen más plausible que el sindicato favorezca gravar los beneficios empresariales antes que eximirlos. No se aporta una propuesta tributaria explícita del SOC, por lo que el grado de gravamen no puede precisarse.",
+      "justification_en": "The union’s class orientation, Marxist legacy, and collective defence of workers make support for taxing corporate profits more plausible than exempting them. No explicit SOC tax proposal is provided, so the preferred tax level cannot be specified.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -29,
+      "margin_left": 29,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Un sindicato de clase que defiende a trabajadores temporales probablemente preferiría cotizaciones relacionadas con los ingresos a una cuota fija que pese igual sobre todos. Sin embargo, no consta posición del SOC sobre topes, cotizaciones o financiación de la protección social.",
+      "justification_en": "A class union defending temporary workers would probably favour contributions related to income over a fixed fee that weighs equally on everyone. However, no SOC position on caps, contributions, or social-protection funding is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -49,
+      "margin_left": 27,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La autodefinición ecologista del SOC hace más plausible que acepte impuestos para desincentivar daños ambientales que una neutralidad fiscal estricta. El material no indica qué instrumentos fiscales propone ni cómo pondera sus efectos, por lo que la inclinación es moderada.",
+      "justification_en": "The SOC’s self-description as ecologist makes acceptance of taxes that discourage environmental harm more plausible than strict fiscal neutrality. The material does not say which tax instruments it supports or how it weighs their effects, so the inclination is moderate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -43,
+      "margin_left": 28,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La orientación de clase, la herencia marxista y la defensa de trabajadores sin tierra sugieren apoyo a una fiscalidad redistributiva frente a depender de donaciones voluntarias. No hay evidencia de que el SOC proponga tipos marginales confiscatorios ni de que rechace la tributación obligatoria.",
+      "justification_en": "The union’s class orientation, Marxist legacy, and defence of landless workers suggest support for redistributive taxation over reliance on voluntary donations. There is no evidence that the SOC proposes confiscatory marginal rates or rejects compulsory taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": 58,
+      "margin_left": 24,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "El SOC se define como ecologista y defiende a comunidades rurales, rasgos que favorecen límites fuertes a la minería extractiva cuando amenaza el entorno. No se documenta una demanda de prohibir toda nueva minería, así que la posición queda lejos de ese extremo.",
+      "justification_en": "The SOC describes itself as ecologist and defends rural communities, traits that favour strong limits on extraction when it threatens the environment. No demand for a total ban on new mining is documented, so the position remains short of that extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": -47,
+      "margin_left": 28,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "El legado marxista del sindicato y su orientación de clase hacen más probable el apoyo al control público de sectores estratégicos que la privatización completa de infraestructuras críticas. El material no formula una política sobre energía o telecomunicaciones, por lo que la inferencia es limitada.",
+      "justification_en": "The union’s Marxist legacy and class orientation make support for public control of strategic sectors more likely than full privatisation of critical infrastructure. The material states no policy on energy or telecommunications, so this remains a limited inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": -53,
+      "margin_left": 24,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El SOC defiende el empleo y los intereses de jornaleros con trabajo estacional, por lo que es más plausible que priorice sostener puestos e ingresos que dejar caer empresas ineficientes. No se documenta su postura específica ante rescates empresariales ni qué condiciones exigiría.",
+      "justification_en": "The SOC defends employment and the interests of workers in seasonal jobs, making it more plausible that it would prioritise sustaining jobs and incomes over letting inefficient firms fail. Its specific position on business bailouts and any conditions it would require are not documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": -46,
+      "margin_left": 29,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La defensa del empleo rural, el arraigo territorial y la crítica a la concentración de la tierra hacen más plausible una intervención pública que proteja la producción y el trabajo locales frente a la deslocalización libre. El SOC no expone una política industrial o de sustitución de importaciones.",
+      "justification_en": "Defending rural employment, territorial roots, and criticising land concentration make public intervention to protect local production and work more plausible than free offshoring. The SOC does not set out an industrial policy or an import-substitution programme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": -61,
+      "margin_left": 20,
+      "margin_right": 27,
+      "provenance": "documented",
+      "justification_es": "El SOC se define expresamente como ecologista, lo que respalda políticas industriales que reduzcan el daño ambiental frente a una neutralidad tecnológica de mercado. El material no concreta obligaciones para la industria ni una tecnología preferida, así que queda incertidumbre sobre la intensidad de esa intervención.",
+      "justification_en": "The SOC explicitly describes itself as ecologist, supporting industrial policies that reduce environmental harm over market technological neutrality. The material specifies neither industrial obligations nor preferred technologies, leaving uncertainty about the intensity of such intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": -24,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La tradición de acción directa y el carácter unitario y de clase sugieren simpatía por formas de organización económica colectiva, pero no prueban apoyo a imponer cooperativas industriales. El sindicato se centra en el trabajo agrario y no formula una postura sobre propiedad corporativa.",
+      "justification_en": "Its direct-action tradition and unitary class character suggest sympathy for collective forms of economic organisation, but do not establish support for mandatory industrial cooperatives. The union focuses on agricultural work and states no position on corporate ownership.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": -9,
+      "margin_left": 42,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El nacionalismo andaluz puede ser compatible con cierta soberanía económica, mientras que el internacionalismo apunta a cooperación transfronteriza. Ningún dato conecta al sindicato con la producción de semiconductores ni con cadenas tecnológicas, por lo que no puede fijarse una preferencia clara.",
+      "justification_en": "Andalusian nationalism may be compatible with some economic sovereignty, while internationalism points toward cross-border cooperation. Nothing connects the union to semiconductor production or technology supply chains, so no clear preference can be established.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": -18,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La defensa de los jornaleros podría llevar a preocuparse por el desplazamiento laboral causado por la automatización y, con ello, favorecer gravámenes específicos. Pero el material no aborda robots, automatización ni productividad, así que la inclinación es débil y muy incierta.",
+      "justification_en": "Defending day labourers could lead the union to worry about job displacement caused by automation and favour specific levies. But the material does not address robots, automation, or productivity, so any inclination is weak and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 14,
+      "margin_left": 43,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El internacionalismo del SOC hace algo más plausible la cooperación y la alineación de estándares comunes que la divergencia regulatoria. Su participación en el movimiento antiglobalización complica esa inferencia, y no consta posición sobre estándares industriales europeos.",
+      "justification_en": "The SOC’s internationalism makes cooperation and alignment with common standards somewhat more plausible than regulatory divergence. Its participation in the anti-globalisation movement complicates that inference, and no position on European industrial standards is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -67,
+      "margin_left": 20,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La acción sindical de clase, la defensa de los trabajadores sin tierra y el legado marxista apuntan a posiciones igualitarias y de cambio social, más próximas al polo progresista que al conservador. El material no describe todas sus posturas sociales, por lo que la certeza no es completa.",
+      "justification_en": "Class-based union action, defending landless workers, and a Marxist legacy point to egalitarian and socially transformative positions, closer to the progressive than the conservative pole. The material does not describe all its social positions, so certainty is incomplete.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "135e6a9fa5ed4d83988b3c057e1904f3": {
+      "value": -13,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El nacionalismo andaluz y la solidaridad con movimientos de distintos países sugieren cierta atención a vínculos con América Latina, pero el internacionalismo del SOC no establece prioridades entre esa región y Europa. No hay una preferencia explícita en el material.",
+      "justification_en": "Andalusian nationalism and solidarity with movements in different countries suggest some attention to ties with Latin America, but the SOC’s internationalism does not establish priorities between that region and Europe. The material states no explicit preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "18ab393629a74375b4aa351cd8ce9a9d": {
+      "value": -74,
+      "margin_left": 16,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El sindicato ha mostrado solidaridad política con las causas saharaui y palestina, se movilizó contra la guerra de Irak y apoyó la solidaridad con Cuba frente al bloqueo estadounidense. Estas actuaciones respaldan una diplomacia guiada por causas políticas y de solidaridad más que por el comercio.",
+      "justification_en": "The union has expressed political solidarity with Sahrawi and Palestinian causes, mobilised against the Iraq War, and supported solidarity with Cuba over the United States embargo. These actions support diplomacy guided by political causes and solidarity rather than commerce.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "21ff2f4953e84da3b4572b01aab74e74": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El SOC es un movimiento andaluz e internacionalista, pero el material no trata de la relación especial entre Estados Unidos y el Reino Unido ni de la política estratégica británica. Sus rasgos no permiten inferir una preferencia concreta en este eje.",
+      "justification_en": "The SOC is an Andalusian and internationalist movement, but the material does not address the special relationship between the United States and the United Kingdom or British strategic policy. Its documented traits do not support a specific preference on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    }
+  }
+}

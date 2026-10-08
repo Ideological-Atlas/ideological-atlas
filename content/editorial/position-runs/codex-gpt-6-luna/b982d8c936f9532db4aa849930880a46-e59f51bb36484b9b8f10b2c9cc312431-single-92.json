@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 32,
+      "margin_left": 28,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como una formación nacionalista catalana y liberal, rasgo que permite inferir una inclinación hacia la ley civil frente a la jurisdicción religiosa. No aporta una postura explícita sobre la autoridad religiosa en el derecho, y su alianza con un partido democristiano deja abierta la intensidad de esa inclinación.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party, which supports an inference leaning toward civil law over religious jurisdiction. It gives no explicit position on religious authority in law, and the party’s alliance with a Christian democratic party leaves the strength of that inclination uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

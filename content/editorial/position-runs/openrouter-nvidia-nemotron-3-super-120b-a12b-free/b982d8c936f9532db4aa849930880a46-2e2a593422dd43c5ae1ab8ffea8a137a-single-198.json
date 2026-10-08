@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3d3f8cb0b16944888d7d839a46f2ccfe": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CDC mostró una postura progresista en políticas sociales durante su etapa de gobierno, apoyando medidas de cohesión social y gasto público en educación y sanidad, lo que sugiere una inclinación hacia políticas de alivio económico para colectivos vulnerables, aunque sin pronunciamientos explícitos sobre condonación de deuda estudiantil. Su ideología liberal y transversal permitió alianzas con partidos de izquierda como el PSC, especialmente en los años noventa y dosmiles, favoreciendo enfoques de gasto público sobre carga individual.",
+      "justification_en": "CDC demonstrated a progressive stance on social policies during its time in government, supporting social cohesion measures and public spending on education and health, suggesting an inclination toward economic relief for vulnerable groups, though without explicit statements on student debt forgiveness. Its liberal and transversal ideology allowed alliances with left-wing parties like PSC, especially in the 1990s and 2000s, favoring public spending over individual financial burden.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

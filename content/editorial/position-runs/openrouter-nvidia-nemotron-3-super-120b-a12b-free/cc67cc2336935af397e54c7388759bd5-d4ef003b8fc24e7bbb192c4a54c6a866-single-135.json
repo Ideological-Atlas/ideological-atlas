@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una mayor autonomía financiera para Canarias dentro del Estado español, apoyando la financiación mediante impuestos generales gestionados con mayor competencia insular, como se refleja en su lucha por un sistema fiscal propio y compensaciones por la lejanía al continente. No apoya un modelo de seguros sociales tipo Bismarck, sino una financiación pública progresiva y solidaria. La incertidumbre proviene de matices en su discurso económico mixto entre progresismo y pragmatismo de gobierno.",
+      "justification_en": "The Canarian Coalition advocates for greater financial autonomy for the Canary Islands within the Spanish State, supporting financing through general taxes with increased insular competence, as seen in its push for a fiscal system of its own and compensation for distance from the mainland. It does not support a Bismarck-style social insurance model, favoring instead a progressive and solidarity-based public financing. Uncertainty arises from nuances in its economically mixed discourse between progressivism and governmental pragmatism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

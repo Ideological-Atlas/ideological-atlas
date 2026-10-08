@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu plantea en sus ponencias la construcción de una Euskal Herria socialista y la superación del sistema capitalista mediante la democracia participativa, lo que indica una fuerte inclinación hacia políticas redistributivas y de protección social. Su adhesión a la izquierda abertzale y su rechazo al sistema capitalista y patriarcal respaldan una posición próxima al polo izquierdo del eje, aunque sin evidencia explícita de un respaldo absoluto al Ingreso Mínimo Vital perpetuo como política específica.",
+      "justification_en": "Sortu's political foundations advocate for a socialist Euskal Herria and the overcoming of the capitalist system through participatory democracy, indicating a strong leaning toward redistributive and social protection policies. Its alignment with the abertzale left and rejection of the capitalist and patriarchal system support a position close to the left pole of the axis, though without explicit evidence of an absolute endorsement of a perpetual Minimum Vital Income as a specific policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

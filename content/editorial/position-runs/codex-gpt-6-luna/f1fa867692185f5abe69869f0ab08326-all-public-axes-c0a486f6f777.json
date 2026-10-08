@@ -1,0 +1,253 @@
+{
+  "profile_uuid": "88dbccf7ea6256ed97d238007121f720",
+  "entity_uuid": "f1fa867692185f5abe69869f0ab08326",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material describe reformas estatales y un régimen de partido único, pero no informa de prestaciones sociales sujetas a empleo ni de ayudas incondicionales. La posición cercana al centro es una inferencia débil y el margen amplio refleja esa falta de datos concretos.",
+      "justification_en": "The material describes state reforms and a one-party regime, but says nothing about benefits conditioned on employment or unconditional support. The near-centre position is a weak inference, and the wide margins reflect the lack of specific evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen reformas políticas, educativas y sociales, sin documentar incentivos públicos por nacimiento ni una política demográfica de ese tipo. La posición central es una inferencia prudente y los márgenes amplios representan la incertidumbre.",
+      "justification_en": "The sources describe political, educational and social reforms, without documenting public birth incentives or a demographic policy of that kind. The central position is a cautious inference, and the wide margins represent uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no describe pensiones ni una regla de actualización comparable a la británica. La ubicación central solo expresa que no hay base para inferir preferencia por una actualización más generosa o limitada; los márgenes son amplios por falta de evidencia.",
+      "justification_en": "The material does not describe pensions or an uprating rule comparable to the British system. The central position reflects the absence of grounds to infer a preference for more generous or more limited uprating; the margins are wide because evidence is lacking.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se aporta información sobre pensiones, precios ni congelaciones nominales. Por tanto, la posición central es una inferencia de baja confianza a partir de un expediente centrado en reformas institucionales, y el margen amplio reconoce que la política concreta es desconocida.",
+      "justification_en": "No information is provided about pensions, prices or nominal freezes. The central position is therefore a low-confidence inference from material focused on institutional reforms, and the wide margins acknowledge that the specific policy is unknown.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las reformas descritas transformaron el Estado y el derecho civil, pero no especifican garantías para consumidores ni regulación de servicios turísticos. La ubicación central es una inferencia cauta, con margen amplio porque no consta una postura sobre contratos o protección legal.",
+      "justification_en": "The described reforms transformed the state and civil law, but do not specify consumer guarantees or regulation of tourism services. The central position is cautious inference, with wide margins because no stance on contracts or legal protection is documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material menciona reformas del estatus de las mujeres, pero no una legislación específica sobre violencia de pareja. Esa orientación reformista permite inferir atención a la posición jurídica femenina, no una protección concreta; por ello la incertidumbre es mayor hacia ambos polos.",
+      "justification_en": "The material mentions reforms to women’s status, but no specific law on intimate partner violence. That reformist orientation suggests attention to women’s legal position, not a particular protection policy; uncertainty therefore remains substantial toward both poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -34,
+      "margin_left": 22,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La consolidación de un régimen de partido único y la represión de opositores apuntan a un poder ejecutivo con escasa prioridad por garantías procesales frente a decisiones administrativas. La inferencia favorece el desalojo rápido, aunque las fuentes no describen procedimientos de vivienda.",
+      "justification_en": "The consolidation of a one-party regime and suppression of opponents suggest an executive that gave limited priority to procedural safeguards against administrative decisions. This inference favours rapid eviction, although the sources do not describe housing procedures.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -62,
+      "margin_left": 18,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "El régimen suprimió a sus opositores al consolidar el sistema de partido único, indicio de que privilegiaba el control político sobre la libertad de protesta. Inferiría mayor disposición a permitir medios coercitivos de dispersión, aunque no se detallan equipos policiales.",
+      "justification_en": "The regime suppressed opponents as it consolidated one-party rule, suggesting that political control took priority over protest freedom. This supports an inference of greater willingness to permit coercive dispersal methods, although specific police equipment is not described.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -57,
+      "margin_left": 20,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La concentración del poder y la supresión de la oposición son rasgos de un régimen autoritario, compatibles con una protección amplia de los agentes estatales frente a demandas individuales. No consta una norma sobre responsabilidad civil, así que el margen conserva incertidumbre considerable.",
+      "justification_en": "Concentrated power and suppression of opposition are features of an authoritarian regime, consistent with broad protection for state officers against individual claims. No civil liability rule is documented, so the margins retain considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -39,
+      "margin_left": 20,
+      "margin_right": 24,
+      "provenance": "documented",
+      "justification_es": "Atatürk fue presidente y el régimen se consolidó como sistema de partido único, mientras se suprimía a los adversarios políticos. Ese contexto respalda una selección ejecutiva menos dependiente de competencia electoral efectiva, aunque la república mantuviera instituciones presidenciales.",
+      "justification_en": "Atatürk served as president and the regime consolidated one-party rule while suppressing political opponents. This context supports an executive selection process less dependent on effective electoral competition, although the republic retained presidential institutions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican la edad mínima para votar ni reformas electorales de edad. La posición central es una inferencia prudente desde material que trata principalmente de secularización y construcción estatal; los márgenes amplios reflejan la ausencia de evidencia directa.",
+      "justification_en": "The sources do not give a minimum voting age or describe age-related electoral reforms. The central position is a cautious inference from material focused mainly on secularisation and state building; the wide margins reflect the lack of direct evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 18,
+      "margin_left": 34,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La descripción indica que Atatürk condujo reformas para convertir Turquía en una nación en proceso de industrialización. Esto permite inferir cierta disposición a la acción económica estatal ante dificultades, sin documentar una respuesta presupuestaria concreta a una recesión.",
+      "justification_en": "The description says Atatürk led reforms that turned Turkey into an industrialising nation. This permits an inference of some willingness for state economic action during hardship, without documenting a specific fiscal response to recession.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material no informa sobre impuestos al alquiler ni sobre el tratamiento fiscal de la propiedad residencial. La posición central es una inferencia débil desde una agenda de modernización estatal; el margen amplio reconoce que no se puede deducir un nivel de gravamen.",
+      "justification_en": "The material gives no information about rental taxation or the tax treatment of residential property. The central position is a weak inference from a state modernisation agenda; the wide margins recognise that no tax level can be inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La industrialización aparece como objetivo general, pero no se detallan impuestos a los beneficios empresariales ni el equilibrio entre inversión privada e ingresos públicos. La posición central es cauta y los márgenes reflejan la falta de una política tributaria documentada.",
+      "justification_en": "Industrialisation appears as a general objective, but corporate profit taxes and the balance between private investment and public revenue are not detailed. The central position is cautious, and the margins reflect the absence of documented tax policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen nacionalismo turco y la creación de un Estado soberano, pero no expresan una posición sobre el Sáhara Occidental ni sobre soberanía marroquí. La ubicación central evita trasladar automáticamente ese nacionalismo a un conflicto distinto; los márgenes son amplios.",
+      "justification_en": "The sources describe Turkish nationalism and the creation of a sovereign state, but express no position on Western Sahara or Moroccan sovereignty. The central position avoids automatically transferring that nationalism to a different conflict; the margins are wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no aborda el deporte, sus instituciones ni su financiación. La modernización e industrialización del país no bastan para deducir si el régimen prefería subvenciones deportivas amplias o financiación privada, por lo que la posición central tiene márgenes considerables.",
+      "justification_en": "The material does not address sport, its institutions or its funding. The country’s modernisation and industrialisation are not enough to infer whether the regime preferred broad sports subsidies or private funding, so the central position has considerable margins.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 27,
+      "margin_left": 32,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "El proyecto descrito construyó un Estado nación secular y nacionalista, lo que permite inferir cierta preferencia por vincular la ciudadanía a la pertenencia nacional más que solo al nacimiento territorial. Las fuentes no especifican la ley de nacionalidad, así que persiste incertidumbre amplia.",
+      "justification_en": "The described project built a secular, nationalist nation-state, allowing an inference of some preference for linking citizenship to national belonging rather than territorial birth alone. The sources do not specify nationality law, so substantial uncertainty remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 78,
+      "margin_left": 13,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Las reformas incluyeron la sustitución del alfabeto y cambios en la educación dentro de un proyecto de Estado nacional moderno y secular. Ese impulso centralizador respalda priorizar la lengua estatal en la enseñanza, aunque el material no detalla todas las reglas lingüísticas escolares.",
+      "justification_en": "The reforms included replacing the alphabet and changing education as part of a modern, secular national-state project. This centralising drive supports prioritising the state language in education, although the material does not detail every school language rule.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen el sistema sanitario, los pagos directos de pacientes ni el alcance de la provisión pública. Las reformas generales del Estado no permiten asignar una preferencia concreta sobre copagos; la posición central y el margen amplio reflejan esa carencia.",
+      "justification_en": "The sources do not describe the health system, direct patient payments or the scope of public provision. General state reforms do not establish a concrete preference on co-payments; the central position and wide margins reflect this gap.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 88,
+      "margin_left": 7,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "El material en inglés informa de expulsiones, huidas y masacres a gran escala que afectaron a armenios y griegos, además de describir un nacionalismo estatal. Esto respalda una posición muy favorable a restringir derechos por pertenencia minoritaria, con margen limitado por la falta de detalle jurídico.",
+      "justification_en": "The English material reports expulsions, flight and large-scale massacres affecting Armenians and Greeks, alongside state nationalism. This supports a strong position toward restricting rights on minority grounds, with limited margins because legal details are sparse.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las reformas del estatus de las mujeres y la sustitución del derecho religioso por el civil no informan sobre identidad de género ni sobre cambios registrales. La posición central es una inferencia cautelosa, con márgenes amplios porque esta cuestión no aparece en el material.",
+      "justification_en": "Reforms to women’s status and replacement of religious law with civil law do not address gender identity or civil registration changes. The central position is cautious inference, with wide margins because this issue does not appear in the material.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material describe una campaña secularizadora y la represión de opositores, pero no reglas contra la discriminación en servicios abiertos al público. Esos rasgos no determinan por sí solos autonomía de proveedores o deberes de trato igualitario; por eso la posición queda centrada.",
+      "justification_en": "The material describes a secularising campaign and suppression of opponents, but no rules against discrimination in publicly offered services. Those features alone do not determine provider autonomy or equal-treatment duties, so the position remains centred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk"
+      ]
+    }
+  }
+}

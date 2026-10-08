@@ -1,0 +1,46 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una postura moderada en temas sociales, con sectores internos progresistas y conservadores. En sus inicios buscó atraer a exmilitantes de la UCD de diversa ideología, apoyando políticas sociales como la mayor intervención estatal en servicios públicos, pero sin romper con el consenso constitucional. Su alianza con el PP en 1989 para gobernar Madrid refleja un desplazamiento hacia el conservadurismo social, aunque siempre mantuvo un discurso de centro. Esto genera incertidumbre sobre su posición exacta, mayor hacia la derecha por el giro de finales de los ochenta.",
+      "justification_en": "The CDS held a moderate stance on social issues, with internal progressive and conservative factions. Initially, it sought to attract former UCD members of diverse ideologies, supporting social policies like greater state involvement in public services, but without breaking constitutional consensus. Its 1989 alliance with the PP to govern Madrid reflects a shift toward social conservatism, though it maintained a centrist discourse. This creates uncertainty about its exact position, leaning right due to the late-eighties shift.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un modelo económico de libre mercado con intervención estatal limitada para corregir desigualdades, especialmente en sus primeros años bajo la influencia de Suárez. Abogaba por medidas económicas que mejoraran la situación de los más pobres, pero sin abandonar los principios de mercado. Su ingreso en la Internacional Liberal y su defensa de una política económica moderada lo sitúan ligeramente a favor del libre mercado, aunque con aceptación de intervenciones puntuales para cohesión social, lo que genera margen hacia el intervencionismo.",
+      "justification_en": "The CDS advocated a free-market economic model with limited state intervention to correct inequalities, especially in its early years under Suárez’s influence. It supported economic measures to improve the situation of the poor, but without abandoning market principles. Its membership in the Liberal International and defense of a moderate economic policy place it slightly in favor of free markets, though with acceptance of punctual interventions for social cohesion, generating margin toward interventionism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -10,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS no defendía ni el dirigismo estatal extremo ni la ausencia total de orden (acracia). Apoyaba un Estado fuerte en la provisión de servicios sociales y en la corrección de desigualdades, pero dentro del marco constitucional y democrático. Su defensa de un mayor papel del Estado en servicios públicos y su participación en gobiernos autonómicos como Canarias indican una preferencia por el dirigismo moderado, aunque rechazaba el control totalitario. Esto genera más incertidumbre hacia la izquierda por su énfasis en la acción estatal para equidad.",
+      "justification_en": "The CDS did not defend extreme state dirigism nor total absence of order (acracy). It supported a strong State in providing social services and correcting inequalities, but within the constitutional and democratic framework. Its advocacy for a greater State role in public services and participation in autonomous governments like the Canary Islands indicates a preference for moderate dirigism, though it rejected totalitarian control. This generates more uncertainty toward the left due to its emphasis on state action for equity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

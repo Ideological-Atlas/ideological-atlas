@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de desarrollo que equilibra el uso del territorio con la protección ambiental, apoyando la autonomía insular en la gestión del suelo sin promover una liberalización total ni una protección estatal absoluta. Su enfoque se centra en competencias transferidas para ordenar el territorio según las necesidades canarias, lo que implica cierta flexibilidad pero dentro de un marco de ordenación y sostenibilidad, como se refleja en sus políticas de ordenación del territorio y turismo responsable.",
+      "justification_en": "The Canarian Coalition supports a development model that balances land use with environmental protection, advocating for insular autonomy in land management without endorsing total liberalization or absolute state protection. Its approach focuses on transferred competencies to order the territory according to Canarian needs, implying flexibility within a framework of planning and sustainability, as seen in its territorial planning and responsible tourism policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

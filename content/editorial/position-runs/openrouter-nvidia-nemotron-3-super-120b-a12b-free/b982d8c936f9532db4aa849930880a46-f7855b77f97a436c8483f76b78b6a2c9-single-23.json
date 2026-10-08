@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7c738298c96d479791596691304f13d3": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en la coalición CiU, el partido apoyó la supresión del servicio militar obligatorio en España, como se acordó en el Pacto del Majestic con el PP y se consolidó tras la reforma constitucional de 1992. Este respaldo a la abolición del servicio militar se mantuvo de forma consistente desde los años noventa hasta su disolución, reflejando una posición favorable a la eliminación de la formación militar civil obligatoria.",
+      "justification_en": "During its time in the CiU coalition, the party supported the abolition of compulsory military service in Spain, as agreed in the Majestic Pact with the PP and consolidated after the 1992 constitutional reform. This support for ending conscription was maintained consistently from the 1990s until its dissolution, reflecting a favorable stance toward abolishing compulsory civil military training.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

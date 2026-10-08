@@ -1,0 +1,68 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La federación se fundó precisamente como un espacio de confluencia y coalición electoral entre diversas fuerzas de izquierda para concurrir de manera conjunta a las citas electorales, participando posteriormente en plataformas amplias como Unidas Podemos y Sumar. Este comportamiento demuestra una clara preferencia por las alianzas frente al aislamiento solitario. El margen se debe a que en determinados periodos históricos se debatió intensamente sobre la conveniencia de pactar con otras formaciones como el Partido Socialista Obrero Español.",
+      "justification_en": "The federation was founded precisely as a space for electoral convergence and coalition among various left-wing forces to run together in elections, later participating in broad platforms such as Unidas Podemos and Sumar. This behavior demonstrates a clear preference for alliances over isolation. The margin accounts for historical periods involving intense internal debate over the advisability of pacts with other forces such as the Spanish Socialist Workers' Party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como parte de su ideario socialista, pacifista y ecologista, la formación ha mostrado históricamente una postura crítica hacia la estructura y el gasto militar, situándose en contra de enfoques fuertemente militarizados. El margen refleja que, aunque la organización promueve la reducción del presupuesto de defensa, no aboga explícitamente por la disolución total e inmediata de toda fuerza de seguridad pública.",
+      "justification_en": "As part of its socialist, pacifist, and ecologist ideology, the formation has historically shown a critical stance toward military structure and spending, opposing heavily militarized approaches. The margin reflects that while the organization promotes reducing the defense budget, it does not explicitly advocate for the complete and immediate dissolution of all public security forces.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 75,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Los antecedentes de la coalición están profundamente vinculados a los movimientos antimilitaristas contrarios a la pertenencia a la Alianza Atlántica y al despliegue militar, promoviendo una visión pacifista que rechaza la instrucción militar obligatoria. El margen se debe a que la evolución institucional ha matizado la oposición frontal hacia posturas de gestión democrática del ámbito de la seguridad.",
+      "justification_en": "The background of the coalition is deeply linked to antimilitarist movements opposing membership in the Atlantic Alliance and military deployment, promoting a pacifist vision that rejects mandatory military training. The margin is due to the fact that institutional evolution has nuanced frontal opposition toward positions of democratic management within the security sphere.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 85,
+      "margin_left": 6,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Nacida al calor de las masivas movilizaciones de la izquierda contrarias a la permanencia en la Organización del Tratado del Atlántico Norte, la organización ha defendido tradicionalmente la no injerencia y el rechazo a intervenciones militares exteriores. El margen responde a la consistencia histórica de su discurso pacifista frente a conflictos internacionales armados.",
+      "justification_en": "Born in the heat of massive left-wing mobilizations opposing membership in the North Atlantic Treaty Organization, the organization has traditionally defended non-interference and the rejection of foreign military interventions. The margin responds to the historical consistency of its pacifist discourse regarding armed international conflicts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": -80,
+      "margin_left": 7,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "La postura ideológica de la federación rechaza firmemente cualquier forma de subordinación a intereses geopolíticos extranjeros o bloques militares hegemónicos, abogando por la soberanía nacional y el internacionalismo solidario. El margen se establece para contemplar las alianzas multilaterales dentro de marcos de cooperación soberana que la formación apoya a nivel europeo.",
+      "justification_en": "The ideological stance of the federation firmly rejects any form of subordination to foreign geopolitical interests or hegemonic military blocs, advocating for national sovereignty and solidarity-based internationalism. The margin is established to account for multilateral alliances within frameworks of sovereign cooperation supported by the formation at the European level.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    }
+  }
+}

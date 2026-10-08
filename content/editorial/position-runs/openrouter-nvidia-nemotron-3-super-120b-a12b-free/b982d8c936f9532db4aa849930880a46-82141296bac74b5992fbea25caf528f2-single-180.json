@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una estructura interna con fuertes mecanismos de disciplina partidista, especialmente durante su etapa en la federación CiU, donde las decisiones estratégicas se tomaban de forma centralizada y los candidatos respondían a las directivas del partido. Sin embargo, en sus orígenes como movimiento político y en etapas de congresos internos, hubo espacios de debate y participación de bases, lo que impide una posición más extrema hacia la disciplina absoluta. La evidencia muestra tanto centralización como momentos de apertura interna.",
+      "justification_en": "The party displayed strong internal party discipline mechanisms, particularly during its CiU federation phase, where strategic decisions were centralized and candidates followed party directives. Yet, in its origins as a political movement and during internal congresses, there were spaces for debate and grassroots participation, preventing a more extreme position toward absolute discipline. Evidence shows both centralization and moments of internal openness.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

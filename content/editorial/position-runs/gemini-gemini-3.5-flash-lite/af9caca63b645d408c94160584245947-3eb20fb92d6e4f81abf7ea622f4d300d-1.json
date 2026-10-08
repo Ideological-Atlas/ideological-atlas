@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad es un partido regionalista y conservador enfocado en la defensa del régimen foral y la identidad propia de Navarra frente al nacionalismo vasco, sin que el material factual proporcione pronunciamientos específicos ni posturas doctrinales detalladas sobre el pleno empleo estatal o la abolición del funcionariado. El margen amplio refleja la ausencia de debate programático directo sobre este eje económico institucional en los documentos analizados.",
+      "justification_en": "The entity is a regionalist and conservative party focused on defending the Foral regime and Navarre's identity against Basque nationalism, without the factual material providing specific pronouncements or detailed doctrinal stances on state full employment or the abolition of the civil service. The wide margin reflects the absence of direct programmatic debate on this institutional economic axis in the analyzed documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes documentales disponibles y el material factual se centran de forma exclusiva en la configuración territorial, el navarrismo, las alianzas electorales con el centroderecha y la defensa del autogobierno foral, sin abordar directrices explícitas sobre autarquía o apertura total en materia comercial o económica global. El margen cubre la total indeterminación de la entidad en este ámbito concreto dentro del periodo estudiado.",
+      "justification_en": "The available documentary sources and factual material focus exclusively on territorial configuration, Navarrese regionalism, electoral alliances with the center-right, and the defense of foral self-government, without addressing explicit guidelines on autarky or total openness in global trade or economic matters. The margin covers the total indetermination of the entity in this specific area within the studied period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

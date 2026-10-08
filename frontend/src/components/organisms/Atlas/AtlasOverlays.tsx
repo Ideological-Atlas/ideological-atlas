@@ -17,7 +17,7 @@ export function AtlasOverlays({ state, actions }: AtlasOverlaysProps) {
   return (
     <>
       <UnverifiedWarningModal />
-      <AtlasOnboarding />
+      <AtlasOnboarding mode="atlas" />
 
       <ShareModal isOpen={state.isShareModalOpen} onClose={actions.closeShareModal} shareUrl={state.shareUrl} />
 

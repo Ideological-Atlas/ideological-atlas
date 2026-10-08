@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "618e7935baa84c618e1598382ee85409": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas de control presupuestario y liberalización económica durante los gobiernos de Felipe González y José María Aznar, colaborando en la adopción del euro y en acuerdos como el Pacto del Majestic, lo que indica una preferencia por la flexibilidad en la política de desempleo frente a prestaciones indefinidas estatales, aunque mantuvo un rol transversal que incluía sectores de izquierda y derecha, lo que evita una posición más extrema.",
+      "justification_en": "The party supported budgetary control and economic liberalization measures during the governments of Felipe González and José María Aznar, collaborating in the adoption of the euro and in agreements such as the Majestic Pact, indicating a preference for flexibility in unemployment policy over indefinite state unemployment benefits, although its transversal character including left and right sectors prevents a more extreme position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

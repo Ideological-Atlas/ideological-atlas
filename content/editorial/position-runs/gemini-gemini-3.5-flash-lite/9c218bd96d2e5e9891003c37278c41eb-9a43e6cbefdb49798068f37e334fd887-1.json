@@ -1,0 +1,56 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización se proclamaba de carácter socialista y revolucionario, buscando la instauración de un Estado socialista, lo que implica una postura claramente favorable a la intervención estatal y al gravamen elevado de los beneficios corporativos dentro de su proyecto político y económico. El margen refleja que su programa principal se centraba en la ruptura territorial e independentista más que en el detalle de la política fiscal técnica, aunque su discurso oficial era anticapitalista.",
+      "justification_en": "The organization proclaimed itself socialist and revolutionary, seeking the establishment of a socialist state, which implies a clear stance in favor of state intervention and high taxation of corporate profits within its political and economic project. The margin reflects that its main program focused on territorial and independence breakdown rather than technical fiscal policy details, although its official discourse was anti-capitalist.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Dado su alineamiento ideológico con el socialismo radical y el nacionalismo vasco de izquierda, la entidad se adscribe teóricamente a modelos de contribución basados en la capacidad económica y la redistribución, rechazando cuotas fijas que penalicen a las rentas más bajas. El margen abarca la incertidumbre derivada de que la organización priorizó la lucha armada y el separatismo sobre la articulación de un sistema tributario detallado.",
+      "justification_en": "Given its ideological alignment with radical socialism and left-wing Basque nationalism, the entity theoretically adheres to contribution models based on economic capacity and redistribution, rejecting fixed fees that penalize lower incomes. The margin covers the uncertainty stemming from the organization prioritizing armed struggle and separatism over detailing a tax system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/Wikitext"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como movimiento de corte revolucionario e intervencionista, la organización se inclina de manera natural hacia el uso de palancas fiscales y coactivas para moldear la sociedad conforme a sus dogmas ideológicos, alejándose de cualquier neutralidad fiscal estricta. El margen es amplio porque el grupo no desarrolló una doctrina fiscal académica propia, sino que operaba bajo consignas de transformación anticapitalista radical.",
+      "justification_en": "As a revolutionary and interventionist movement, the organization naturally leans towards using fiscal and coercive levers to shape society according to its ideological dogmas, moving away from strict fiscal neutrality. The margin is wide because the group did not develop its own academic fiscal doctrine, operating instead under slogans of radical anti-capitalist transformation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización rechazaba el marco tributario legal del Estado español al que combatía, financiándose mediante métodos coercitivos y exacciones forzosas como el autodenominado impuesto revolucionario a empresarios, lo cual se opone radicalmente a la tributación voluntaria y presupone una recaudación basada en la coacción armada. El margen se debe a que su financiación combinaba extorsión sistemática con otras actividades ilícitas como secuestros y atracos.",
+      "justification_en": "The organization rejected the legal tax framework of the Spanish State it fought against, financing itself through coercive methods and forced extractions such as the self-styled revolutionary tax on businessmen, which radically opposes voluntary taxation and assumes collection based on armed coercion. The margin is due to its financing combining systematic extortion with other illicit activities like kidnappings and robberies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

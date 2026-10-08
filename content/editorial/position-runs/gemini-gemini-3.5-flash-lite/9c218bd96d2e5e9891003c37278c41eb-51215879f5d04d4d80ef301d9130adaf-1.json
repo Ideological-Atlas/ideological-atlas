@@ -1,0 +1,48 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "La entidad analizada fue una organización armada y separatista vasca cuyo objetivo central era la independencia y la creación de un Estado socialista, sin pronunciarse de manera relevante sobre el sector turístico o su abolición. El margen refleja la total ausencia de posicionamientos específicos documentados en el material sobre esta materia concreta.",
+      "justification_en": "The analyzed entity was an armed Basque separatist organization whose main goal was independence and the creation of a socialist state, without making relevant statements regarding the tourism sector or its abolition. The margin reflects the total absence of specific documented positions in the material on this concrete subject.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "Los documentos históricos y descriptivos aportados no contienen información alguna acerca de la protección al consumidor en servicios turísticos ni sobre las modalidades contractuales o legales aplicables al sector. El margen amplio se debe a que la organización se centró en la lucha armada y el nacionalismo, obviando este debate.",
+      "justification_en": "The historical and descriptive documents provided do not contain any information regarding consumer protection in tourism services or about the contractual or legal modalities applicable to the sector. The wide margin is due to the fact that the organization focused on armed struggle and nationalism, ignoring this debate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "La trayectoria de la organización se enmarca en la agitación política y el enfrentamiento armado por la soberanía territorial y el socialismo, careciendo de programas económicos detallados sobre la industria turística o la disyuntiva entre reindustrialización y servicios. El margen abarca la incertidumbre derivada de la falta de fuentes sobre este asunto.",
+      "justification_en": "The organization's trajectory is framed within political agitation and armed conflict for territorial sovereignty and socialism, lacking detailed economic programs on the tourism industry or the dilemma between re-industrialization and services. The margin covers the uncertainty arising from the lack of sources on this matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

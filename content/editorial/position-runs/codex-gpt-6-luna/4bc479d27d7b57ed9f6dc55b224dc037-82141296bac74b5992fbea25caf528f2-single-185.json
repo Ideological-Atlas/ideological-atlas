@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La información disponible identifica a Democracia Nacional como un partido de extrema derecha y señala su vínculo con la Agrupación Nacional francesa, pero no documenta una postura sobre financiación pública o privada de los partidos. Esa adscripción política no basta para deducir una preferencia concreta; por ello, la posición queda centrada y el margen es amplio en ambas direcciones.",
+      "justification_en": "The available information identifies National Democracy as a far-right party and notes its link to France’s National Rally, but it does not document a position on public or private party funding. That political affiliation is not enough to infer a specific preference, so the position is centred, with broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

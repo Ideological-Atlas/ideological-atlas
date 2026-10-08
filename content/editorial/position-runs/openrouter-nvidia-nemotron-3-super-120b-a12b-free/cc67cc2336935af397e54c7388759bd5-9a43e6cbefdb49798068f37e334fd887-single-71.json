@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una mayor autonomía dentro de España y apoya políticas fiscales que permitan a Canarias gestionar sus propios recursos, como la capacidad de gravar ciertos impuestos para compensar su lejanía del continente, lo que indica una postura intermedia entre trazabilidad y privacidad, favoreciendo cierto control fiscal pero sin llegar a posiciones extremas de secreto total.",
+      "justification_en": "The party supports greater fiscal autonomy for the Canary Islands within Spain, advocating for the ability to levy certain taxes to compensate for geographic remoteness, reflecting a moderate stance that favors some fiscal oversight without endorsing absolute financial privacy or complete traceability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

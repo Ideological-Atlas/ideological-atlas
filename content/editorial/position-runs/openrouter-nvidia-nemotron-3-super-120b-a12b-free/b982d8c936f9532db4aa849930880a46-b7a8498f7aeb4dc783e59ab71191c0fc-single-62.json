@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "18ab393629a74375b4aa351cd8ce9a9d": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos socialistas y del PP para estabilizar España y facilitar la financiación autonómica, priorizando acuerdos pragmáticos sobre confrontación ideológica, aunque mantuvo un discurso de defensa de derechos y democracia dentro del marco español. Esto refleja una inclinición hacia la diplomacia comercial sin descartar elementos de valores.",
+      "justification_en": "The party supported both socialist and PP governments to stabilize Spain and facilitate autonomous financing, prioritizing pragmatic agreements over ideological confrontation, while maintaining a discourse on rights and democracy within the Spanish framework. This reflects a leaning toward commercial diplomacy without discarding elements of values diplomacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

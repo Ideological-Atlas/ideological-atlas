@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria no ha promovido ni apoyado iniciativas para prohibir los lobbies ni ha defendido una libertad absoluta de cabildeo. Su posición refleja un enfoque pragmático dentro del sistema político español, donde participa en negociaciones institucionales y acuerdos de gobierno sin oponerse formalmente al lobbing ni abogar por su eliminación total. Esto se observa en su práctica de pactos con otros partidos a cambio de recursos para las islas, lo que implica aceptación de formas legales de influencia política. La evidencia no muestra un compromiso ideológico claro en ninguno de los extremos.",
+      "justification_en": "The Canarian Coalition has neither promoted nor supported initiatives to ban lobbying nor defended absolute freedom of lobbying. Its position reflects a pragmatic approach within the Spanish political system, where it engages in institutional negotiations and government agreements without formally opposing lobbying or advocating for its total abolition. This is evident in its practice of forming pacts with other parties in exchange for resources for the islands, implying acceptance of legal forms of political influence. The evidence does not show a clear ideological commitment to either extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

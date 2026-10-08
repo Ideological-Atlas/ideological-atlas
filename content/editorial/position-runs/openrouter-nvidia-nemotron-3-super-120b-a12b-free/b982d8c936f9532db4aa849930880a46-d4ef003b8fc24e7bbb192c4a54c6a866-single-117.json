@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El material muestra que CDC apoyó políticas de financiación autonómica y colaboración con gobiernos tanto socialistas como del PP, incluyendo medidas de control presupuestario y liberalización económica que facilitaron la adopción del euro. Esto indica una postura favorable a la intervención pública estructurada pero no universal en sectores como la sanidad, priorizando acuerdos políticos y equilibrios presupuestarios sobre una subvención total a todas las especialidades médicas. El apoyo al Pacto del Majestic y la financiación autonómica refleja un enfoque negociado y condicionado, no una defensa absoluta de subvenciones universales ni su eliminación total.",
+      "justification_en": "The material shows CDC supported autonomy financing and collaborated with both socialist and PP governments, including budgetary control and economic liberalization measures that facilitated euro adoption. This indicates a favorable stance toward structured public intervention but not universal in sectors like health, prioritizing political agreements and budgetary balance over total subsidy for all medical specialties. Support for the Majestic Pact and autonomy financing reflects a negotiated, conditional approach, not an absolute defense of universal subsidies nor their total elimination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

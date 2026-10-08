@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como ecologista y progresista, con presencia en coaliciones que incluyen partidos verdes y ecologistas como VerdsEquo, lo que indica una postura crítica frente a la minería extractiva sin límites y una inclinación hacia su regulación o restricción, aunque no se menciona una prohibición total explícita en el material proporcionado.",
+      "justification_en": "The entity defines itself as ecological and progressive, participating in coalitions with green and ecological parties such as VerdsEquo, indicating a critical stance toward unrestricted extractive mining and a tendency toward regulation or restriction, though no explicit total ban is mentioned in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad se posiciona como de izquierdas, feminista y progresista, con participación en gobiernos autonómicos que han impulsado políticas públicas en energía y servicios, lo que sugiere una simpatía por la intervención pública en sectores estratégicos, aunque sin evidencia explícita de defensa de nacionalización total en el material proporcionado.",
+      "justification_en": "The entity positions itself as left-wing, feminist, and progressive, with participation in regional governments that have promoted public policies in energy and services, suggesting sympathy for public intervention in strategic sectors, though no explicit evidence of advocating total nationalization is found in the provided material.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    },
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido de izquierdas y ecológico con responsabilidad gubernamental en la Generalidad Valenciana entre 2015 y 2023, ha apoyado medidas de estabilidad laboral y protección del empleo frente a reestructuraciones empresariales, lo que indica una preferencia por el rescate de industrias en dificultades para mantener el empleo, sin llegar a posturas absolutas.",
+      "justification_en": "As a left-wing and ecological party with governmental responsibility in the Valencian Regional Government from 2015 to 2023, it has supported measures for job stability and protection against corporate restructuring, indicating a preference for rescuing struggling industries to maintain employment, without adopting absolute positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Su ideología progresista, ecologista y de izquierdas, junto con su participación en coaliciones que promueven políticas industriales sostenibles y su crítica a la dependencia de modelos externos, indica una preferencia por políticas que fomenten la reindustrialización con enfoque en sostenibilidad, aunque sin evidencia de defensa de sustitución de importaciones forzosa.",
+      "justification_en": "Its progressive, ecological, and left-wing ideology, along with participation in coalitions promoting sustainable industrial policies and criticism of external dependency models, indicates a preference for policies fostering sustainable reindustrialization, though no evidence supports forced import substitution.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    },
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se define explícitamente como ecologista y forma parte de coaliciones con partidos verdes como VerdsEquo, impulsando políticas de transición ecológica en los gobiernos donde ha participado, lo que muestra un claro apoyo a la industria verde obligatoria como medio para alcanzar objetivos ambientales, sin evidencia de defensa de la neutralidad tecnológica de mercado.",
+      "justification_en": "The entity explicitly defines itself as ecological and is part of coalitions with green parties such as VerdsEquo, promoting ecological transition policies in the governments it has joined, showing clear support for mandatory green industry as a means to achieve environmental goals, with no evidence of supporting market technological neutrality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque valora la economía social y cooperativa como parte de su progresismo y ecologismo, no hay evidencia en el material de que defienda la obligatoriedad de las cooperativas industriales; su enfoque es más bien de fomento y apoyo dentro de un marco mixto, lo que coloca su posición en el lado izquierdo pero alejada del extremo.",
+      "justification_en": "Although it values the social and cooperative economy as part of its progressivism and ecology, there is no evidence in the material that it advocates for mandatory industrial cooperatives; its approach is rather one of promotion and support within a mixed framework, placing its position on the left but away from the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Su énfasis en la soberanía alimentaria, energética y tecnológica dentro de un marco de autogobierno valenciano y críticas a la dependencia externa, sugieren una simpatía por mayor control estratégico en sectores como los semiconductores, aunque sin evidencia explícita de defensa de fundiciones nacionales como postura oficial.",
+      "justification_en": "Its emphasis on food, energy, and technological sovereignty within a Valencian self-government framework and criticism of external dependency suggest sympathy for greater strategic control in sectors like semiconductors, though no explicit evidence supports national foundries as an official stance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    },
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Como partido ecologista y de izquierdas que ha impulsado medidas para reducir la automatización destructiva del empleo y promover una transición justa, tiende a gravar tecnologías que desplacen trabajadores sin compensación social, aunque no se menciona explícitamente un impuesto específico a la robotización en el material proporcionado.",
+      "justification_en": "As an ecological and left-wing party that has promoted measures to reduce job-displacing automation and foster a just transition, it tends to tax technologies that displace workers without social compensation, though no explicit mention of a specific tax on robotization appears in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

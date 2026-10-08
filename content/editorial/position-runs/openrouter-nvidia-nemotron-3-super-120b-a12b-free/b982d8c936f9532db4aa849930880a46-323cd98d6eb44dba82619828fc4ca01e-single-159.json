@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en la federación CiU, Convergència Democràtica de Catalunya apoyó políticas de vivienda que priorizaron la protección social y el acceso mediante alquiler regulado, especialmente en el contexto de la descentralización de competencias en materia de vivienda a la Generalitat de Cataluña. Aunque no se opuso explícitamente a la propiedad, su enfoque en la vivienda pública se inclinó hacia el alquiler social como mecanismo de cohesión y redistribución, particularmente durante los gobiernos de Jordi Pujol y en la fase inicial de la autonomía. Esta posición se refleja en su colaboración con gobiernos socialistas estatales en materia de vivienda protegida y en su participación en pactos que reforzaron el sector del alquiler social como herramienta de política territorial.",
+      "justification_en": "During its time in the CiU federation, Democratic Convergence of Catalonia supported housing policies that prioritized social protection and access through regulated rental, especially in the context of decentralized housing powers to the Generalitat of Catalonia. While it did not explicitly oppose ownership, its approach to public housing leaned toward social rental as a mechanism for cohesion and redistribution, particularly under Jordi Pujol’s leadership and in the early phase of autonomy. This is reflected in its cooperation with Socialist governments on protected housing and in its participation in pacts that strengthened the social rental sector as a tool of territorial policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -5,11 +5,16 @@ import { motion, AnimatePresence, type Variants } from 'framer-motion';
 import { Skeleton } from '@/components/atoms/Skeleton';
 import { ConditionerCard } from '@/components/molecules/ConditionerCard';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
+import type { Source } from '@/lib/client/models/Source';
 
 interface ConditionerListProps {
   conditioners: IdeologyConditioner[];
   answers: Record<string, string>;
+  ideologyJustifications?: Record<string, string>;
   otherAnswers?: Record<string, string>;
+  otherJustifications?: Record<string, string>;
+  otherSourceIds?: Record<string, string[]>;
+  otherSources?: Source[];
   onSaveAnswer?: (uuid: string, value: string) => void;
   onResetAnswer?: (uuid: string) => void;
   isLoading: boolean;
@@ -36,7 +41,11 @@ const itemVariants: Variants = {
 export function ConditionerList({
   conditioners,
   answers,
+  ideologyJustifications = {},
   otherAnswers,
+  otherJustifications = {},
+  otherSourceIds = {},
+  otherSources,
   onSaveAnswer,
   onResetAnswer,
   isLoading,
@@ -46,6 +55,10 @@ export function ConditionerList({
   targetUsername,
 }: ConditionerListProps) {
   const t = useTranslations('Atlas');
+  const firstJustifiedConditionerUuid = conditioners.find(
+    conditioner =>
+      ideologyJustifications[conditioner.uuid] && (otherAnswers?.[conditioner.uuid] || answers[conditioner.uuid]),
+  )?.uuid;
 
   if (isLoading) {
     return (
@@ -110,7 +123,14 @@ export function ConditionerList({
                 onSave={onSaveAnswer}
                 onReset={onResetAnswer}
                 answer={answers[cond.uuid]}
+                ideologyJustification={ideologyJustifications[cond.uuid]}
+                justificationId={
+                  cond.uuid === firstJustifiedConditionerUuid ? 'atlas-ideology-justification' : undefined
+                }
                 otherAnswer={otherAnswers ? otherAnswers[cond.uuid] : undefined}
+                otherJustification={otherJustifications[cond.uuid]}
+                otherSourceIds={otherSourceIds[cond.uuid]}
+                otherSources={otherSources}
                 targetUsername={targetUsername}
                 dependencyNames={names}
                 readOnly={readOnly}

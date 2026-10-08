@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -35,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Como partido de centroderecha y conservador con posturas alineadas tradicionalmente al espectro popular y liberal-conservador, la entidad defiende los marcos generales de la propiedad y del mercado, por lo que no apoya la abolición de la propiedad intelectual médica. Se atribuye esta posición por su adscripción a la familia política de centroderecha, existiendo un margen de incertidumbre dado que el material factual aportado no detalla declaraciones específicas sobre patentes farmacéuticas.",
+      "justification_en": "As a centre-right and conservative party traditionally aligned with the popular and liberal-conservative political spectrum, the entity defends general frameworks of property and the market, thus not supporting the abolition of medical intellectual property. This position is inferred from its centre-right political family, with a margin of uncertainty given that the provided factual material does not detail specific statements regarding pharmaceutical patents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Enmarcado en una trayectoria de ideología conservadora y regionalista de derechas que históricamente ha cogobernado y colaborado con fuerzas proclives a la colaboración público-privada en la gestión de servicios, la entidad se inclina moderadamente hacia la apertura de modelos mixtos sin llegar necesariamente a la privatización absoluta. El margen amplio refleja que el material factual no aborda de forma directa las fórmulas específicas de gestión sanitaria.",
+      "justification_en": "Framed within a conservative and right-wing regionalist ideology that has historically co-governed and collaborated with forces in favor of public-private partnerships in service management, the entity leans moderately towards opening mixed models without necessarily reaching absolute privatization. The wide margin reflects that the factual material does not directly address specific healthcare management formulas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La información disponible describe al partido como de extrema derecha y nacionalista identitario, pero no documenta una postura sobre la gestión sanitaria ni la provisión estatal o privada. Esos rasgos no permiten inferir con seguridad una preferencia concreta; la posición central refleja esa falta de evidencia y el margen amplio, la incertidumbre en ambas direcciones.",
+      "justification_en": "The available information describes the party as far right and identitarian nationalist, but documents no position on healthcare management or state versus private provision. Those traits do not support a confident inference about a specific preference; the central position reflects the lack of evidence, and the wide margins reflect uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

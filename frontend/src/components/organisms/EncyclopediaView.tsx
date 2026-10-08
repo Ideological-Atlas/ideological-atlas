@@ -37,7 +37,6 @@ export function EncyclopediaView() {
             onSortChange={actions.setSortBy}
             showFilters={state.showFilters}
             onToggleFilters={() => actions.setShowFilters(!state.showFilters)}
-            canCalculateAffinity={state.canCalculateAffinity}
             options={state.options}
             filters={state.filters}
             onFilterChange={{
@@ -65,6 +64,10 @@ export function EncyclopediaView() {
             canCalculateAffinity={state.canCalculateAffinity}
             onSelect={actions.setSelectedIdeology}
             onClearFilters={actions.clearFilters}
+            total={state.total}
+            page={state.page}
+            pageSize={state.pageSize}
+            onPageChange={actions.setPage}
           />
         </div>
       </div>

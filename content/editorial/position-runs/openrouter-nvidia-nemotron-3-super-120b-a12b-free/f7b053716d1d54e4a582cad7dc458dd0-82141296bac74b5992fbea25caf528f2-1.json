@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna rechazó participar en instituciones estatales españolas como el Congreso y el Parlamento Vasco cuando obtuvo escaños, considerando que su presencia legitimaba un sistema que no reconocía. Esta postura refleja una desconfianza estructural hacia los canales de influencia institucional y una preferencia por la acción fuera de los marcos de negociación formal, lo que se alinea con una visión crítica del lobbismo como herramienta del sistema que se opone. Sin embargo, sí mantuvo presencia en ayuntamientos, lo que indica cierta disposición al engagement institucional limitado, por lo que no se llega a una prohibición total absoluta.",
+      "justification_en": "Herri Batasuna refused to take up seats in Spanish state institutions such as the Congress and the Basque Parliament when elected, viewing participation as legitimizing a system it did not recognize. This reflects a structural distrust of institutional influence channels and a preference for action outside formal negotiation frameworks, aligning with a critical view of lobbying as a tool of the opposed system. However, it did maintain presence in town halls, indicating some willingness for limited institutional engagement, so a total lobbying ban is not implied.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herri_Batasuna",
+        "https://es.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como un partido de izquierda abertzale y socialista, con una estructura basada en la militancia y el apoyo popular más que en grandes donaciones privadas. Su financiación provenía principalmente de cuotas de militantes, actividades autogestivas y redes de apoyo vinculadas a su movimiento, lo que indica una dependencia fuerte de fuentes no mercantiles. Aunque no se prohíbe explícitamente la financiación privada en su ideología, la práctica y el contexto de la izquierda abertzale de la época favorecieron un modelo mayormente público o autónomo, lo que sitúa su posición cercana al extremo de financiación exclusivamente pública.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale and socialist party, with a structure based on militancy and popular support rather than large private donations. Its funding came mainly from member dues, self-managed activities, and support networks tied to its movement, indicating strong reliance on non-commercial sources. While it did not explicitly prohibit private financing, its practice and the context of the Basque left at the time favored a largely public or autonomous model, placing its position close to the extreme of exclusively public funding.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herri_Batasuna",
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://www.wikidata.org/wiki/Q2748435"
+      ]
+    }
+  }
+}

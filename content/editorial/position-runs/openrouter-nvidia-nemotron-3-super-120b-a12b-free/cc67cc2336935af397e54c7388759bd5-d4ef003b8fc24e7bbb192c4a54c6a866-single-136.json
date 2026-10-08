@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado políticas progresistas en materia sanitaria, incluyendo la defensa de la sanidad pública y el acceso universal a servicios médicos, lo que indica una inclinación hacia la favorecimiento de subvenciones en especialidades médicas para garantizar la equidad en el sistema de salud canario, aunque sin llegar a posturas maximalistas debido a su carácter pragmático y de pacto.",
+      "justification_en": "The Canarian Coalition has supported progressive health policies, including defense of public healthcare and universal access to medical services, indicating a leaning toward favoring subsidies in medical specialties to ensure equity in the Canarian health system, though not reaching maximalist positions due to its pragmatic and agreement-oriented character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

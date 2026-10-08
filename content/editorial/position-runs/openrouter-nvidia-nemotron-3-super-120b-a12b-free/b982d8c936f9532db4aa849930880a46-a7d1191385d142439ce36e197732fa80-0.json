@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El partido no se posicionó explícitamente respecto a la divergencia regulatoria post-Brexit ni a la alineación dinámica con estándares UE, ya que su actividad política se centró en el nacionalismo catalán y la gobernanza autonómica, sin evidencia documental que relacione su ideología o acciones con la regulación post-Brexit. Su trayectoria refleja preocupaciones internas de Cataluña y España, no asuntos de estándares industriales europeos post-Brexit.",
+      "justification_en": "The party did not explicitly position itself on post-Brexit regulatory divergence or dynamic alignment with EU industrial standards, as its political activity focused on Catalan nationalism and autonomous governance, with no documentary evidence linking its ideology or actions to post-Brexit regulation. Its trajectory reflects internal Catalan and Spanish concerns, not European industrial standards post-Brexit.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

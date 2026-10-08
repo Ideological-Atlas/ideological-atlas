@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7d0d7ab599474607a5af1249f482a2b1": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y ha apoyado leyes laborales protectoras, como la ley del 'sólo sí es sí' y la ley de eutanasia, lo que indica una postura favorable a regulaciones que limitan la precariedad laboral, aunque sin llegar a prohibir totalmente los contratos de cero horas. Su ideología federal y autonomista no se centra en la flexibilidad contractual absoluta, sino en un equilibrio entre derechos sociales y autonomía insular.",
+      "justification_en": "The Canarian Coalition defines itself as progressive and has supported protective labor laws such as the 'only yes means yes' law and the euthanasia law, indicating a favorable stance toward regulations limiting labor precarity, though not advocating a total ban on zero-hour contracts. Its federal and autonomist ideology does not prioritize absolute contractual flexibility, but rather a balance between social rights and insular autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

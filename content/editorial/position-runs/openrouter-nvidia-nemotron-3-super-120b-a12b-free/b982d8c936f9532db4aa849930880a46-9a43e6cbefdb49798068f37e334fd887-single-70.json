@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas fiscales progresistas durante su etapa de gobierno con el PSOE, colaborando en el desarrollo del Estado autonómico y la financiación autonómica, lo que indica una postura crítica hacia regímenes fiscales favorables a residentes extranjeros. Su alineación con el liberalismo catalán y su eventual giro hacia el independentismo no implicaron defensa de paraísos fiscales, sino más bien un enfoque en la autonomía fiscal catalana dentro del marco constitucional español, lo que sitúa su posición closer a la abolición del Non-Dom que a su expansión.",
+      "justification_en": "Democratic Convergence of Catalonia supported progressive fiscal policies during its period in government with the PSOE, collaborating in the development of the autonomous state and autonomous financing, indicating a critical stance toward tax regimes favorable to foreign residents. Its alignment with Catalan liberalism and eventual shift toward independence did not involve defending tax havens, but rather emphasizing Catalan fiscal autonomy within the Spanish constitutional framework, placing its position closer to the abolition of Non-Dom status than to its expansion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

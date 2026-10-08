@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya mantuvo una posición consistentemente favorable a la integración europea y apoyó activamente el desarrollo del Estado autonómico dentro de España, colaborando tanto con gobiernos socialistas como populares para avanzar en la construcción de Europa y la cooperación institucional. Su participación en pactos como el del Majestic con el PP y su apoyo a medidas que facilitaron la adopción del euro reflejan una inclinación hacia la soberanía compartida y la integración supranacional, aunque sin renunciar a la autonomía catalana ni a la defensa de sus intereses institucionales. Esta postura se sitúa claramente en el eje a favor de la integración europea, aunque con margen para afirmar que no abrazó posiciones federalistas máximas ni rechazó totalmente la dimensión nacional de la defensa.",
+      "justification_en": "Democratic Convergence of Catalonia consistently favored European integration and supported the development of the autonomous state within Spain, collaborating with both socialist and popular governments to advance European construction and institutional cooperation. Its participation in pacts such as the Majestic Pact with the PP and its support for measures that facilitated the adoption of the euro reflect an inclination toward shared sovereignty and supranational integration, without renouncing Catalan autonomy or the defense of its institutional interests. This position clearly leans toward favoring European integration on the axis, albeit with margin to assert that it did not embrace maximalist federalist positions nor totally reject the national dimension of defense.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

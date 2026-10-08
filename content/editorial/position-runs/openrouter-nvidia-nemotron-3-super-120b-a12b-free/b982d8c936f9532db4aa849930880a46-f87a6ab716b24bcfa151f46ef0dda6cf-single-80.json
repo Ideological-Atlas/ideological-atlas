@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad no manifestó una posición clara preferencia por la neutralidad absoluta de la red ni por la priorización de tráfico y filtrado de contenidos en su historial político documentado. Su enfoque se centró en el nacionalismo catalán, el liberalismo económico y la gobernabilidad autonómica, sin pronunciamientos específicos sobre regulación de internet o gestión de tráfico de datos. La ausencia de referencias en el material proporcionado impide asignar una posición definida, por lo que se infiere una postura neutral basada en su carácter transversal y pragmático.",
+      "justification_en": "The entity did not express a clear preference for absolute net neutrality versus traffic prioritization and content filtering in its documented political history. Its focus was on Catalan nationalism, economic liberalism, and autonomous governance, without specific pronouncements on internet regulation or data traffic management. The absence of references in the provided material prevents assigning a defined position, so a neutral stance is inferred based on its cross-cutting and pragmatic character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

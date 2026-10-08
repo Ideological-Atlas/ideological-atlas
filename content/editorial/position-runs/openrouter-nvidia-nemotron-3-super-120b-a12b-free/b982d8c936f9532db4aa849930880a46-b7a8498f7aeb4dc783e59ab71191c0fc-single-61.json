@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "86c4699c5b4849bf9529511262db3ccd": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa de gobierno en la Generalidad de Cataluña (1980-2003 y 2010-2015), el partido mantuvo una posición de cooperación con los gobiernos estatales tanto socialistas como del PP, apoyando medidas de financiación autonómica y presupuestarias que implicaban cierta apertura a acuerdos interadministrativos y colaborativos, lo que sugiere una inclinación moderada hacia la cooperación más allá del exclusivo enfoque nacional, sin llegar a priorizar claramente la ayuda exterior como objetivo central.",
+      "justification_en": "During its period in government in Catalonia (1980-2003 and 2010-2015), the party maintained a position of cooperation with both socialist and PP-led central governments, supporting measures on autonomous financing and budgetary policies that implied openness to interadministrative agreements, suggesting a moderate inclination toward cooperation beyond an exclusive national focus, without clearly prioritizing foreign aid as a central objective.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

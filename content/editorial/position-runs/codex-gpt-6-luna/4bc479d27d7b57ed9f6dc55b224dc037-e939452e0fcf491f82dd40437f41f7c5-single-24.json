@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 32,
+      "margin_left": 30,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La entidad está descrita como un partido de extrema derecha y nacionalismo identitario, rasgos que permiten inferir una inclinación moderada hacia una posición restrictiva del aborto. Las fuentes disponibles no documentan una postura específica del partido sobre esta cuestión, por lo que la inferencia es incierta y el margen se amplía hacia ambos polos, especialmente hacia la prohibición total.",
+      "justification_en": "The party is described as far right and identitarian nationalist, traits that support inferring a moderate leaning toward abortion restrictions. The available sources do not document a specific party position on this issue, so the inference is uncertain and the margin is broad on both sides, especially toward a total ban.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

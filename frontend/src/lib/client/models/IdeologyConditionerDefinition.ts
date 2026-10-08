@@ -6,4 +6,5 @@ export type IdeologyConditionerDefinition = {
   readonly uuid: string;
   readonly conditioner_uuid: string;
   answer: string;
+  justification?: string | null;
 };

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos socialistas que desarrollaron el Estado autonómico y acordó con el PP medidas liberalizadoras y de control presupuestario, como el traspaso de competencias y la financiación autonómica, sin proponerse la abolición de impuestos ni la redistribución total, sino un equilibrio entre intervención estatal y responsabilidad fiscal.",
+      "justification_en": "The party supported socialist governments that developed the autonomous state and agreed with the PP on liberalizing measures and budget control, such as competence transfers and autonomous financing, without advocating total redistribution or tax abolition, but seeking a balance between state intervention and fiscal responsibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

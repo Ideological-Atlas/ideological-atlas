@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 17,
+      "margin_left": 38,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La información disponible identifica a Democracia Nacional como un partido de extrema derecha y nacionalismo identitario, pero no documenta una postura sobre la vacunación obligatoria. Ese perfil permite inferir, con cautela, una inclinación débil hacia la elección médica individual; no es una posición declarada por el partido. La falta de evidencia específica deja amplio margen de incertidumbre en ambos sentidos.",
+      "justification_en": "The available information identifies National Democracy as a far-right, identitarian nationalist party, but documents no position on mandatory vaccination. That profile supports a cautious inference of a weak leaning toward individual medical choice; it is not a position stated by the party. The lack of specific evidence leaves a wide margin of uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

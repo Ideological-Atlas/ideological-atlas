@@ -1,0 +1,56 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -12,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Unión de Centro Democrático agrupaba diversas familias políticas como liberales, democristianos y socialdemócratas que operaron en el centro político durante la transición, implementando reformas fiscales moderadas pero sin adoptar posturas extremas de gravamen elevado ni tampoco una exención tributaria total para los beneficios empresariales. El margen de incertidumbre responde al equilibrio interno entre sus sectores reformistas y los independientes de origen moderado procedentes del régimen anterior.",
+      "justification_en": "The Union of the Democratic Centre brought together various political families such as liberals, Christian democrats, and social democrats operating in the political center during the transition, implementing moderate fiscal reforms without adopting extreme heavy taxation or total exemption for corporate profits. The uncertainty margin reflects the internal balance between its reformist factions and independent members of moderate origin from the previous regime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -5,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como gran coalición de centro durante la transición, la Unión de Centro Democrático no articuló una doctrina formal en torno a las modalidades técnicas de cotización de ingresos o cuotas fijas universales, situándose en una posición intermedia propia de la socialdemocracia moderada y el liberalismo de su época. El margen refleja la disparidad de criterios entre las distintas familias políticas que componían la organización.",
+      "justification_en": "As a major center coalition during the transition, the Union of the Democratic Centre did not articulate a formal doctrine regarding technical contribution modalities or universal fixed fees, placing itself in an intermediate position typical of the moderate social democracy and liberalism of its time. The margin reflects the diversity of criteria among the different political families making up the organization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 10,
+      "margin_left": 18,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Los sectores liberales y tecnócratas integrados en la Unión de Centro Democrático propugnaban una gestión económica orientada a la estabilidad y la racionalización fiscal, alejándose de intervenciones punitivas extremas de ingeniería social a través de tributos pigouvianos. El margen contempla la presencia de corrientes socialdemócratas internas que admitían ciertos matices de intervención estatal.",
+      "justification_en": "The liberal and technocratic sectors integrated into the Union of the Democratic Centre advocated for economic management aimed at stability and fiscal rationalization, moving away from extreme punitive interventions of social engineering through Pigouvian taxes. The margin accounts for the presence of internal social-democratic currents that admitted certain nuances of state intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Unión de Centro Democrático consolidó el Estado moderno de derecho y la hacienda pública constitucional en España, defendiendo los impuestos obligatorios ordinarios y rechazando cualquier aproximación a modelos de fiscalidad voluntaria o confiscatoria extrema. El margen abarca la diversidad ideológica desde sus miembros liberales hasta los democristianos y socialdemócratas.",
+      "justification_en": "The Union of the Democratic Centre consolidated the modern state of law and the constitutional public treasury in Spain, defending ordinary compulsory taxes and rejecting any approach to models of voluntary taxation or extreme confiscation. The margin covers the ideological diversity ranging from its liberal members to Christian democrats and social democrats.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre"
+      ]
+    }
+  }
+}

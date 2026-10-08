@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas económicas moderadas que buscaban equilibrar protección social con flexibilidad laboral, como se refleja en su defensa de medidas para mejorar el lot de los pobres sin romper con el Estatuto de los Trabajadores, priorizando la concertación social sobre la desregulación total durante su auge en los ochenta.",
+      "justification_en": "The CDS backed moderate economic policies aiming to balance social protection with labor flexibility, advocating measures to improve the lot of the poor without abolishing the Workers' Statute, favoring social concertation over total deregulation during its peak in the eighties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición favorable a la sindicación libre y al diálogo social, rechazando tanto la imposición forzada como la prohibición total, como se desprende de su participación en gobiernos autonómicos donde respaldó negociaciones colectivas y su afiliación a la Internacional Liberal, históricamente pro-sindical en marco democrático.",
+      "justification_en": "The CDS upheld a favorable stance toward free unionization and social dialogue, rejecting both forced imposition and total prohibition, evident in its role in autonomous governments supporting collective bargaining and its affiliation with Liberal International, historically pro-union within democratic frameworks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

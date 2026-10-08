@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la posición de Convergència i Unió respecto al futuro político del Sáhara Occidental. La entidad se centró en asuntos catalanes y su relación con España, sin mención explícita a este tema en las fuentes consultadas.",
+      "justification_en": "The provided material contains no information about Convergència i Unió's stance on the political future of Western Sahara. The entity focused on Catalan affairs and its relationship with Spain, with no explicit mention of this topic in the consulted sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mostró una posición de cautela y preferencia por la cooperación dentro del marco estatal español, evitando posturas intervencionistas en asuntos externos y priorizando la estabilidad autonómica y los pactos de gobernabilidad con gobiernos centrales de diverso signo, lo que indica una tendencia al aislamiento relativo en política exterior en comparación con una intervención activa.",
+      "justification_en": "Convergence and Union showed a cautious position, favoring cooperation within the Spanish state framework and avoiding interventionist stances in external affairs, prioritizing autonomic stability and governability pacts with central governments of various signs, indicating a tendency toward relative isolation in foreign policy compared to active intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa final, especialmente bajo la presidencia de Artur Mas, Convergència i Unió impulsó claramente un proceso hacia la independencia de Cataluña, incluyendo la convocatoria de elecciones anticipadas en 2012 y el apoyo a la autodeterminación, lo que refleja una posición favorable a una ruptura clara con la Unión Europea si fuera necesario para alcanzar ese objetivo, aunque siempre dentro de un marco negociado y gradual según sus declaraciones públicas.",
+      "justification_en": "In its final stage, especially under Artur Mas's presidency, Convergence and Union clearly pushed for a process toward Catalan independence, including the call for snap elections in 2012 and support for self-determination, reflecting a favorable stance toward a clear break with the European Union if necessary to achieve that goal, though always within a negotiated and gradual framework according to its public statements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

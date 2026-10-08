@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1bc6112cc7dc4569a8173035aaffd57e": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendió políticas económicas moderadas durante el periodo de Jordi Pujol, favoreciendo el crecimiento empresarial y la atracción de inversiones sin intervenir directamente en los salarios ejecutivos. Su enfoque fue de colaboración con el tejido productivo y de pactos con gobiernos estatales, lo que indica una preferencia por la flexibilidad en la retribución plutôt que por topes salariales impuestos. Esto se refleja en su apoyo a acuerdos como el del Majestic con el PP, orientados a la estabilidad económica mediante consenso, no mediante regulación salarial restrictiva.",
+      "justification_en": "During Jordi Pujol's leadership, Convergència i Unió pursued moderate economic policies, supporting business growth and investment without direct intervention in executive compensation. Their approach emphasized collaboration with the productive sector and pacts with state governments, indicating a preference for flexibility in remuneration rather than imposed salary caps. This is reflected in their support for agreements like the Majestic pact with the PP, aimed at economic stability through consensus, not restrictive wage regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "5a0bb53fd8c1444ba70d76c90ae5de2e": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Unión Democrática de Cataluña (UDC), partido democristiano miembro de la federación, históricamente ha apoyado medidas de igualdad de género y representación equilibrada en instituciones. Aunque no hay registros explícitos de CiU defendiendo cuotas legales en consejos de administración, su línea democristiana y su participación en gobiernos de coalición con sensibilidad progresista sugieren una inclinación hacen plausible un apoyo a acciones positivas en materia de género, sin llegar a posturas maximalistas. Esto sitúa a la coalición ligeramente a favor de medidas correctivas, pero con cautela institucional.",
+      "justification_en": "The Democratic Union of Catalonia (UDC), the Christian democratic party within the federation, has historically supported gender equality measures and balanced representation in institutions. While there are no explicit records of CiU advocating legal gender quotas on corporate boards, its Christian democratic tradition and participation in progressive-leaning coalition governments suggest a sympathy for positive gender actions, without maximalist postures. This places the coalition slightly in favor of corrective measures, but with institutional caution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de CiU, se mantuvo un modelo de protección social vinculado al empleo y a la cotización, especialmente en prestaciones contributivas como desempleo y pensiones. Aunque se desarrollaron políticas activas de inserción laboral, no se eliminó la condicionalidad en ayudas básicas, y se mantuvo la lógica de que el acceso a ciertas prestaciones estuviera vinculado a la disponibilidad para trabajar o a la historia laboral. Esto refleja una preferencia por prestaciones condicionadas al trabajo, aunque con flexibilidades en tiempos de crisis o reestructuración sectorial.",
+      "justification_en": "During CiU governments, a model of social protection linked to employment and contributions was maintained, especially in contributory benefits like unemployment and pensions. While active labor insertion policies were developed, conditionality in basic aid was not eliminated, and the logic of linking access to certain benefits to work availability or employment history was preserved. This reflects a preference for benefits conditioned on work, although with flexibilizations during crises or sectoral restructuring.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "7d0d7ab599474607a5af1249f482a2b1": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU no promovió iniciativas para prohibir los contratos de cero horas, ni apareció en debates públicos apoyando dicha medida. Su enfoque laboral fue de flexibilidad dentro del marco legal español, favoreciendo la negociación colectiva y la adaptación empresarial a las fluctuaciones del mercado. Aunque defendió la seguridad jurídica y los derechos de los trabajadores, no se opuso explícitamente a formas contractuales atípicas siempre que estuvieran dentro del marco legal, lo que indica una posición próxima a la flexibilidad contractual total, pero sin llegar a extremos deregulacionistas.",
+      "justification_en": "CiU did not promote initiatives to ban zero-hour contracts, nor did it publicly support such measures. Its labor approach was one of flexibility within the Spanish legal framework, favoring collective bargaining and business adaptation to market fluctuations. While it defended legal security and workers' rights, it did not explicitly oppose atypical contractual forms as long as they remained within the legal framework, indicating a position close to total contractual flexibility, but without reaching deregulatory extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "916d62330d3046939f84497d096be5ba": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió siempre respaldó el derecho a huelga como elemento legítimo de las relaciones laborales, incluso durante periodos de tensión con sindicatos. Aunque pidió responsabilidad en su ejercicio y evitó confrontaciones innecesarias, nunca apoyó restricciones legales al derecho de huelga, ni participó en iniciativas para limitarlo. Su tradición de diálogo social y su rol en la construcción del Estado de las Autonomías incluyeron el respeto a las acciones colectivas de los trabajadores como parte legítima del pluralismo social.",
+      "justification_en": "Convergència i Unió always supported the right to strike as a legitimate element of labor relations, even during periods of tension with unions. Although it urged responsibility in its exercise and avoided unnecessary confrontations, it never supported legal restrictions on the right to strike, nor participated in initiatives to limit it. Its tradition of social dialogue and its role in building the State of Autonomies included respect for workers' collective actions as a legitimate part of social pluralism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "944c195c7b474edc8050f61506cb6d8f": {
+      "value": -25,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de CiU, se impulsaron políticas de conciliación laboral y familiar, incluyendo jornadas reducidas en sectores públicos y acuerdos de flexibilidad negociados colectivamente. Aunque no se promovió una reducción generalizada de la jornada máxima por ley, sí se favorecieron acuerdos empresa por empresa o sector por sector que permitieran menor tiempo de trabajo efectivo sin pérdida de salario, especialmente en administración pública y servicios. Esto refleja una preferencia moderada por reducir la jornada laboral máxima mediante vías negociadas, no impositivas.",
+      "justification_en": "During CiU governments, work-life balance policies were promoted, including reduced working hours in the public sector and collectively negotiated flexibility agreements. Although a general reduction of the maximum workweek by law was not promoted, company-by-company or sector-by-sector agreements favoring reduced effective working hours without wage loss were supported, especially in public administration and services. This reflects a moderate preference for reducing the maximum workweek through negotiated, not imposed, means.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU nunca apoyó modelos de cogestión obrera ni participación directa de los trabajadores en la gestión empresarial. Su enfoque fue de colaboración entre factores productivos mediante el diálogo social, pero manteniendo la propiedad y el control empresarial en manos de los accionistas o dueños. Incluso en empresas públicas o mixtas, defendió una gestión técnica y eficiente, no democrática. Esto indica una clara preferencia por la propiedad exclusiva de los accionistas, aunque temperada por el respeto a los derechos laborales y al diálogo social.",
+      "justification_en": "CiU never supported worker co-determination models or direct worker participation in business management. Its approach was collaboration between productive factors through social dialogue, but maintaining ownership and business control in the hands of shareholders or owners. Even in public or mixed enterprises, it advocated technical and efficient management, not democratic governance. This indicates a clear preference for exclusive shareholder ownership, although tempered by respect for labor rights and social dialogue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "e8a2e2a0de5c490399e5d78f289c51d4": {
+      "value": -35,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendió sistemáticamente la negociación colectiva sectorial como instrumento clave de las relaciones laborales en Cataluña. Durante sus gobiernos, se impulsaron y renovaron numerosos convenios colectivos sectoriales, especialmente en industria, construcción y servicios. Aunque también reconocía espacio para la negociación empresarial en asuntos específicos, su modelo de relaciones laborales priorizaba el acuerdo sectorial como norma general, lo que refleja una posición claramente a favor de la negociación colectiva obligatoria a nivel sectorial.",
+      "justification_en": "Convergència i Unió systematically defended sectoral collective bargaining as a key instrument of labor relations in Catalonia. During its governments, numerous sectoral collective agreements were promoted and renewed, especially in industry, construction, and services. Although it also recognized space for company-level bargaining on specific issues, its labor relations model prioritized sectoral agreement as the general rule, reflecting a clear preference for mandatory sectoral collective bargaining.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

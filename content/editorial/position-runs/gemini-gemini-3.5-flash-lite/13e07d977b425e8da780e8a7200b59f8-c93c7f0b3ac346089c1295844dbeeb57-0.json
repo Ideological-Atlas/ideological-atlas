@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": -10,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La coalición carece de menciones explícitas en sus fuentes sobre el derecho al olvido informático o los registros públicos inmutables, por lo que su posición se deduce de su pertenencia a la familia de la izquierda transformadora y progresista española, que suele mostrar sensibilidad hacia los derechos digitales de la ciudadanía. El margen amplio refleja la ausencia de pronunciamientos directos en los documentos oficiales sobre este asunto técnico.",
+      "justification_en": "The political alliance lacks explicit statements in its sources regarding the right to be forgotten or immutable public records, so its stance is inferred from its membership in the progressive and transformative left political family in Spain, which typically emphasizes citizen digital rights. The wide margin reflects the lack of direct declarations on this technical matter in official texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -15,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "No existen declaraciones concretas en la documentación oficial de la coalición sobre la regulación preventiva de la inteligencia artificial frente al enfoque de libre mercado. Sin embargo, por pertenecer al espacio político progresista e integrarse en el ejecutivo gubernamental junto a fuerzas socialdemócratas, se infiere una tendencia hacia la protección social y el control normativo preventivo ante los riesgos tecnológicos. El margen muestra la moderada incertidumbre al no tratarse de un eje central en su programa público.",
+      "justification_en": "There are no specific statements in the coalition's official documents regarding preventive artificial intelligence regulation versus a free-market approach. However, given its membership in the progressive political space and its participation in the government alongside social democrats, a general tendency toward social protection and preventive regulatory control over technological risks is inferred. The margin shows moderate uncertainty as this is not a central axis in its public program.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Las fuentes no abordan de manera directa la disyuntiva entre la soberanía de datos con nubes nacionales obligatorias y el flujo libre internacional de información. Al tratarse de una plataforma de izquierdas enfocada en la soberanía económica y la intervención pública, se ubica ligeramente hacia el control estatal de los recursos digitales, con un margen amplio debido a la escasez de directrices programáticas exactas sobre esta infraestructura técnica.",
+      "justification_en": "Sources do not directly address the dilemma between data sovereignty with mandatory national clouds and the global free flow of information. As a left-wing platform focused on economic sovereignty and public intervention, it leans slightly toward state control over digital resources, with a wide margin due to the scarcity of exact programmatic guidelines regarding this technical infrastructure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 10,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Los textos de la coalición no contienen referencias específicas sobre la imposición de una identidad digital obligatoria en redes sociales ni sobre la defensa del anonimato en internet. Por afinidad con movimientos de defensa de libertades civiles y derechos digitales propios de la izquierda contemporánea, se le atribuye una posición neutral con leve inclinación hacia la protección de las garantías ciudadanas en la red, manteniendo un margen elevado por la ausencia de debate interno documentado.",
+      "justification_en": "The coalition's texts do not contain specific references regarding the imposition of mandatory digital identity on social networks or the defense of online anonymity. Due to affinity with civil liberties and digital rights movements typical of contemporary the left, a neutral position with a slight inclination toward protecting citizen guarantees on the network is attributed, maintaining a high margin due to the lack of documented internal debate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    }
+  }
+}

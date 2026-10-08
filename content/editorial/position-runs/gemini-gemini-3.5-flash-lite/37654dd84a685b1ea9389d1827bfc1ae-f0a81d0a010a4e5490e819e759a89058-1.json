@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como federación de partidos de marcada orientación socialista, ecologista y anticapitalista, Izquierda Unida defiende la intervención pública estricta frente a los intereses comerciales privados, lo cual incluye explícitamente restricciones y prohibiciones en sectores de consumo nocivos, tal como se comprueba con la gestión de su ministerio de Consumo en el gobierno. El margen de incertidumbre responde a que en los textos analizados no se detalla una norma específica sobre la publicidad alimentaria concreta, aunque su doctrina general es firmemente intervencionista.",
+      "justification_en": "As a federation of socialist, ecologist, and anti-capitalist parties, United Left strongly advocates for strict public intervention against private commercial interests, which explicitly includes regulations and bans in harmful consumption sectors, as demonstrated by their management of the Consumer Affairs ministry in government. The margin reflects that the provided texts do not detail a specific policy on food advertising, although their general doctrine remains firmly interventionist.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -80,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Desde su fundación como coalición de izquierdas opuesta a las dinámicas del libre mercado y centrada en la protección social, la formación sostiene posturas contrarias a la desregulación de actividades mercantiles con potencial adictivo o perjudicial. Su enfoque programático aboga por la protección del consumidor y el control público férreo frente a la libertad comercial absoluta. El margen de incertidumbre contempla la escasez de menciones textuales directas sobre las mecánicas de juego en videojuegos en los documentos.",
+      "justification_en": "Since its foundation as a left-wing coalition opposed to free-market dynamics and focused on social protection, the organization holds stances contrary to the deregulation of commercial activities with addictive or harmful potential. Their programmatic approach calls for consumer protection and strict public control rather than absolute commercial freedom. The margin accounts for the scarcity of direct textual mentions regarding video game monetization mechanics in the documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    }
+  }
+}

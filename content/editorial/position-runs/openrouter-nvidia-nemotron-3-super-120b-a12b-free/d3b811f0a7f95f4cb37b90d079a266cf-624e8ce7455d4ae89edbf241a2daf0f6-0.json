@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16548ee343e24526a30ec8d41370ed34": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía la libertad de culto como parte de su ideología liberal y centrista, sin imponer religión forzada, tal como se desprende de su compromiso con los principios democráticos y la separación Iglesia-Estado durante la transición española, aunque no se pronunció explícitamente contra toda forma de influencia religiosa en lo público.",
+      "justification_en": "The CDS defended freedom of worship as part of its liberal and centrist ideology, without imposing forced religion, as derived from its commitment to democratic principles and church-state separation during Spain's transition, although it did not explicitly oppose all forms of religious influence in public life.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "3e1bd581ac1744a895f0ffabe8e56134": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición progresista en materia de costumbres, favorables a una mayor libertad sexual dentro del marco del liberalismo social europeo, aunque sin llegar a posturas radicales, como se infiere de su alineación con la Internacional Liberal y su enfoque en derechos individuales durante los ochenta.",
+      "justification_en": "The CDS held a progressive stance on customs, favorable to greater sexual freedom within the framework of European social liberalism, though not reaching radical positions, as inferred from its alignment with Liberal International and its focus on individual rights during the eighties.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "4ae12ef9ed4244b98482bc26e0e01f77": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS no apoyó la persecución penal de orientaciones sexuales y se situó en defensa de libertades individuales, coherente con su pertenencia a la Internacional Liberal, que históricamente ha rechazado la criminalización de la homosexualidad, aunque no hubo declaraciones explícitas del partido sobre este tema en los documentos proporcionados.",
+      "justification_en": "The CDS did not support criminal persecution of sexual orientations and stood in defense of individual liberties, consistent with its membership in Liberal International, which has historically opposed the criminalization of homosexuality, although the party made no explicit statements on this issue in the provided documents.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS no mostró un posicionamiento claro sobre protección específica contra la violencia de pareja, pero su ideología liberal y centrista tiende a favorecer igualdad jurídica sin distinción de sexo, aunque en la práctica de los ochenta no se conoce una iniciativa destacada del partido en este ámbito.",
+      "justification_en": "The CDS did not show a clear position on specific legal protection against intimate partner violence, but its liberal and centrist ideology tends to favor equal legal treatment regardless of sex, although in the practice of the eighties no notable initiative by the party is known in this area.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyaba principios de igualdad y no discriminación alineados con la Internacional Liberal, por lo que se opuso a la abolición de leyes de diversidad e inclusión, aunque en los ochenta el marco normativo actual como la 'Equality Act' no existía, por lo que su apoyo fue a los principios subyacentes de igualdad de trato.",
+      "justification_en": "The CDS supported equality and non-discrimination principles aligned with Liberal International, thus opposing the abolition of diversity and inclusion laws, although in the eighties the current regulatory framework such as the 'Equality Act' did not exist, so its support was for the underlying principles of equal treatment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "e6af563515124b20b1858039240091ad": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció la familia tradicional como núcleo social estable, sin llegar a prohibir otras formas de convivencia, pero sin promover activamente el reconocimiento legal de familias multiparentales, coherente con su ideología centrista y su cautela ante cambios sociales rápidos durante los ochenta y noventa.",
+      "justification_en": "The CDS favored the traditional family as a stable social core, without banning other forms of cohabitation, but without actively promoting legal recognition of multi-parent families, consistent with its centrist ideology and caution toward rapid social change during the eighties and nineties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

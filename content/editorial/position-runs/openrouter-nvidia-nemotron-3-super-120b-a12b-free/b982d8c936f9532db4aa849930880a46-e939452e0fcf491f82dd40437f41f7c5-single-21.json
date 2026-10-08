@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 5,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña mantuvo una postura moderada y pragmática sobre el aborto durante su existencia, evitando posiciones extremas. Aunque formaba parte de un espectro político amplio que incluía sectores progresistas y conservadores, el partido no promovió ni apoyó públicamente la prohibición total ni el aborto libre sin restricciones como eje central de su agenda. Su enfoque se centró en el nacionalismo catalán y la gobernabilidad, dejando temas sociales como el aborto a la discreción de sus miembros o a acuerdos de coalición, lo que sugiere una posición cercana al centro pero con ligera inclinación hacia la permisividad regulada. El margen refleja la falta de declaraciones unívocas del partido sobre el tema y la diversidad interna de opiniones.",
+      "justification_en": "Democratic Convergence of Catalonia maintained a moderate and pragmatic stance on abortion throughout its existence, avoiding extreme positions. Although it belonged to a broad political spectrum that included both progressive and conservative sectors, the party did not publicly promote or support either total abortion ban or unrestricted free abortion as a central part of its agenda. Its focus remained on Catalan nationalism and governability, leaving social issues like abortion to individual discretion or coalition agreements, suggesting a position near the center with a slight tilt toward regulated permissiveness. The margin reflects the lack of unambiguous party statements on the issue and internal diversity of opinion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

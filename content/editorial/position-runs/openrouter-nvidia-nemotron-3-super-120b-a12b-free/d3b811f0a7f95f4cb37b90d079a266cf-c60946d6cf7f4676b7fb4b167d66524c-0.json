@@ -1,0 +1,106 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "56212bbac9db4d8b92787c3754ffdeda": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El CDS no tenía una posición definida sobre secesión, ya que su ideología centrista y liberal se centraba en la unidad de España y la reforma autonómica dentro del marco constitucional, sin pronunciarse claramente sobre procesos secesionistas duros o blandos.",
+      "justification_en": "The CDS had no defined stance on secession, as its centrist and liberal ideology focused on Spanish unity and autonomic reform within the constitutional framework, without clearly positioning itself on hard or soft secessionist processes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "621a6e51d245420884770100767239ea": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un Estado autonómico pero con fuertes coordenadas centralistas, especialmente evidente en su apoyo a la acción del Gobierno central durante la presidencia de Adolfo Suárez y su reticencia a profundizar en modelos federales o confederalistas, pese a reconocer las realidades territoriales.",
+      "justification_en": "The CDS advocated an autonomic state but with strong centralist tendencies, particularly evident in its support for central government action during Adolfo Suárez's presidency and its reluctance to deepen federal or confederal models, despite acknowledging territorial realities.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "7646245f74f245988e8da7136c8fd836": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS era claramente a favor de la separación Iglesia-Estado y de un Estado laico, heredando la tradición reformista de la UCD y apoyando políticas públicas sin influencia religiosa, como se refleja en su adhesión a la Internacional Liberal y su enfoque en derechos civiles y libertades individuales.",
+      "justification_en": "The CDS clearly supported the separation of Church and State and a secular state, inheriting the reformist tradition of the UCD and advocating public policies without religious influence, as reflected in its membership in Liberal International and its focus on civil rights and individual freedoms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "7e4c620a61334a348a2438248264fa22": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS reconocía la diversidad cultural de España y apoyaba el modelo autonómico, pero sin abrazar plenamente el plurinacionalismo; su enfoque era más bien de unidad en la diversidad dentro de un Estado soberano común, priorizando la cohesión nacional sobre el reconocimiento de nacionalidades como sujetos políticos plenos.",
+      "justification_en": "The CDS recognized Spain's cultural diversity and supported the autonomic model, but without fully embracing plurinationalism; its approach was more unity in diversity within a common sovereign State, prioritizing national cohesion over the full political recognition of nationalities.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "89e7702e669549b4a05999afa5d8f6a5": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS fue fundado por Adolfo Suárez, quien jugó un papel clave en la consolidación de la monarquía parlamentaria en España tras la transición democrática, y el partido mantuvo una postura favorable a la monarquía como forma de Estado estable y legitimadora del sistema democrático.",
+      "justification_en": "The CDS was founded by Adolfo Suárez, who played a key role in consolidating Spain's parliamentary monarchy after the democratic transition, and the party maintained a favorable stance toward the monarchy as a stable and legitimizing form of State within the democratic system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "9789892db3a04570a9aa349ebbc1f043": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un Estado activo en la provisión de servicios sociales y en la corrección de desigualdades, pero sin llegar a un modelo omnipresente; su liberalismo progresista permitía intervención estatal limitada y focalizada, especialmente en educación, sanidad y protección social, siempre dentro de un marco de economía de mercado.",
+      "justification_en": "The CDS advocated an active State in providing social services and correcting inequalities, but not an omnipresent one; its progressive liberalism allowed for limited and focused State intervention, especially in education, health, and social protection, always within a market economy framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a3cde7ad50e64154a2b042d47d0368d1": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "No hay evidencia documental en el material proporcionado que indique una postura clara del CDS sobre la duración de los mandatos electivos, por lo que se considera una posición neutra inferida por su lugar dentro del liberalismo democrático europeo, sin compromiso explícito con mandatos ilimitados ni únicos.",
+      "justification_en": "There is no documented evidence in the provided material indicating a clear CDS stance on the length of elective mandates, so a neutral position is inferred from its placement within European democratic liberalism, without explicit commitment to either unlimited or single terms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "aafefdc35a504a6095ae2acc3a3badf7": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El CDS nunca planteó la expulsión del monarca ni cuestionó la legitimidad de la monarquía; su posición era de respeto institucional hacia la Corona como símbolo de unidad nacional, por lo que no se puede atribuir ni una posición a favor de la expulsión inmediata ni de esperar al retiro como una opción activa del partido.",
+      "justification_en": "The CDS never proposed the expulsion of the monarch nor questioned the legitimacy of the monarchy; its stance was one of institutional respect toward the Crown as a symbol of national unity, so neither an immediate expulsion nor waiting for retirement can be attributed as active party positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

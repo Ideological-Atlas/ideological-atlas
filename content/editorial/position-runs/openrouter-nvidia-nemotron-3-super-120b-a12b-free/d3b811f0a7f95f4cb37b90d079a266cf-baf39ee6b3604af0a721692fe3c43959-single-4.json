@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bc6d2247901e47b3a9ee15265fa600cd": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de mayor intervención estatal en servicios sociales y distribución equitativa del ingreso, como se menciona en el material en inglés donde se señala su defensa de un mayor papel del Estado en la provisión de servicios sociales y una distribución más equitativa del ingreso. Esto indica una preferencia por soluciones estatales sobre la exclusiva privatización, aunque sin llegar a posiciones extremas debido a su carácter centrista y liberal. El margen refleja incertidumbre sobre la consistencia de esta posición a lo largo de su trayectoria, especialmente tras el giro a la derecha a finales de los ochenta.",
+      "justification_en": "The CDS advocated for a greater role of the state in providing social services and ensuring a more equitable distribution of income, as stated in the English material. This indicates a preference for state-led solutions over exclusively private sports clubs, though not in an extreme manner due to its centrist and liberal orientation. The margin reflects uncertainty about the consistency of this stance over time, particularly after its rightward shift in the late 1980s.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

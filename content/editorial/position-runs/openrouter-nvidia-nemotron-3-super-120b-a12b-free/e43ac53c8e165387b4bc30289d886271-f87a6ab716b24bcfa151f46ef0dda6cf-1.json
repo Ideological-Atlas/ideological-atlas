@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió, integrada por CDC (liberal) y UDC (democristiana), apoyó reformas sociales progresivas durante la Transición y gobiernos posteriores, incluyendo medidas de igualdad y derechos civiles, lo que sugiere una postura favorable a la autodeclaración de género sin requerir diagnóstico médico, aunque sin evidencia explícita de su posición específica en este tema.",
+      "justification_en": "Convergència i Unió, composed of CDC (liberal) and UDC (Christian democratic), supported progressive social reforms during the Transition and later governments, including equality and civil rights measures, suggesting a favorable stance toward self-declaration of gender without medical diagnosis, though no explicit evidence exists on its specific position on this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La coalición apoyó gobiernos de centro-derecha como el de Aznar mediante pactos como el del Majestic, pero siempre desde una perspectiva de defensa de las autonomías y limitación del poder central, lo que indica una preferencia por equilibrar derechos individuales con competencias autonómicas más que por un monopolio estatal absoluto de la violencia, aunque sin evidencia explícita sobre porte de armas.",
+      "justification_en": "The coalition supported centre-right governments such as Aznar's through pacts like the Majestic Pact, but always from a perspective of defending autonomy and limiting central power, indicating a preference for balancing individual rights with autonomous competencies rather than an absolute state monopoly on violence, though no explicit evidence exists on gun ownership.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU defendió públicamente el Estatut de Autonomía de 2006 y luchó contra cualquier forma de discriminación lingüística o cultural en servicios públicos, impulsando el uso del catalán en educación y administración, lo que refleja un deber legal de trato no discriminatorio como principio central de su política autonómica.",
+      "justification_en": "CiU publicly defended the 2006 Statute of Autonomy and opposed any form of linguistic or cultural discrimination in public services, promoting the use of Catalan in education and administration, reflecting a legal duty of non-discriminatory treatment as a core principle of its autonomous policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de Pujol y Mas, CiU apoyó leyes de concordia y convivencia en Cataluña que limitaban expresiones ofensivas contra símbolos o instituciones, especialmente en contextos de tensión nacionalista, mostrando una preferencia por proteger el discurso público de expresiones ofensivas sin llegar a la censura total, pero con ciertos límites legales.",
+      "justification_en": "During the governments of Pujol and Mas, CiU supported coexistence laws in Catalonia that restricted offensive expressions against symbols or institutions, especially in nationalist tensions, showing a preference for protecting public discourse from offensive expressions without total censorship, but with certain legal limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "CiU respaldó las leyes antitabaco impulsadas por gobiernos estatales y autonómicos, incluyendo restricciones en espacios públicos y lugares de trabajo, alineándose con tendencias europeas de salud pública, lo que indica una postura restrictiva frente al consumo de tabaco, aunque sin llegar a prohibirlo totalmente, favoreciendo la regulación sobre el libre mercado.",
+      "justification_en": "CiU supported antitobacco laws promoted by state and autonomic governments, including restrictions in public spaces and workplaces, aligning with European public health trends, indicating a restrictive stance toward tobacco consumption, though not advocating total prohibition, favouring regulation over a free market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": 60,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una postura firme contra las drogas ilegales, apoyando políticas de prevención y sanción, especialmente durante los gobiernos de Pujol, alineándose con su visión de orden social y salud pública, lo que refleja una tendencia al prohibicionismo punitivo estricto, aunque sin pronunciamientos a favor de la legalización comercial de sustancias.",
+      "justification_en": "CiU maintained a firm stance against illegal drugs, supporting prevention and sanction policies, especially during Pujol's governments, aligning with its vision of social order and public health, reflecting a tendency toward strict punitive prohibitionism, although without pronouncements in favour of the commercial legalisation of substances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

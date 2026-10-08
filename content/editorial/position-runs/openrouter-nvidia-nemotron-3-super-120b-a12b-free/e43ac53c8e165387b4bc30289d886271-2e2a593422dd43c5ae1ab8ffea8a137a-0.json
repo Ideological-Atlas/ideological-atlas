@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0de03c224ff346f4b5a15582d2b9180f": {
+      "value": 60,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo de gobierno de Jordi Pujol, CiU apoyó políticas de cohesión social y participación cívica, favoreciendo medidas que impulsaban la integración juvenil mediante programas de formación y acceso a servicios públicos, sin llegar a defender un servicio social obligatorio, pero priorizando la solidaridad intergeneracional sobre la absoluta libertad civil individualista. Esto posiciona al partido cercano al centro-derecha del eje, con mayor inclinación hacia la responsabilidad social que hacia la libertad total sin condiciones.",
+      "justification_en": "Under Jordi Pujol's leadership, CiU supported social cohesion policies and civic participation, favoring measures that promoted youth integration through training programs and access to public services, without advocating mandatory social service, but prioritizing intergenerational solidarity over individualist civil liberty. This places the party in the center-right of the axis, with a stronger inclination toward social responsibility than toward total liberty without conditions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una posición intermedia respecto a la herencia, influenciada por la democristiana UDC, que favorece cierta protección familiar en la transmisión de bienes, pero sin llegar a defender la exclusividad absoluta de la herencia privada familiar. Simultáneamente, su vertiente liberal y nacionalista rechazó modelos de herencia básica universal, considerando que la autonomía económica y el mérito individual eran pilares del desarrollo social, lo que sitúa su posición ligeramente hacia la izquierda del eje, pero alejada de ambos extremos.",
+      "justification_en": "CiU maintained an intermediate position on inheritance, influenced by the Christian democratic UDC, which favors some family protection in the transmission of goods, but without defending absolute exclusivity of private family inheritance. Simultaneously, its liberal and nationalist wing rejected universal basic inheritance models, considering economic autonomy and individual merit as pillars of social development, placing its position slightly left of center but distant from both extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU defendía la igualdad de oportunidades en el acceso al trabajo, oponiéndose a la discriminación salarial por edad y apoyando la aplicación uniforme del salario mínimo interprofesional, especialmente durante los gobiernos de Pujol y Mas, cuando se impulsaron reformas laborales orientadas a la inclusión juvenil sin crear tramos salariales reducidos. Esto refleja una preferencia por un salario mínimo universal, aunque con matices de flexibilidad negociada en convenios sectoriales, lo que posiciona al partido ligeramente a favor del mismo salario para jóvenes y adultos.",
+      "justification_en": "CiU defended equal opportunities in labor access, opposing wage discrimination by age and supporting the uniform application of the interprofessional minimum wage, especially during the governments of Pujol and Mas, when labor reforms were promoted aimed at youth inclusion without creating reduced wage brackets. This reflects a preference for a universal minimum wage, albeit with nuances of negotiated flexibility in sectoral agreements, positioning the party slightly in favor of the same wage for youth and adults.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "3d3f8cb0b16944888d7d839a46f2ccfe": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU nunca defendió la condonación total de la deuda estudiantil, considerando que el esfuerzo individual y la responsabilidad financiera eran principios importantes, pero tampoco apoyó el pago íntegro como obligación absoluta, favoreciendo en su lugar sistemas de financiación mixtos con ayudas públicas, becas y préstamos blandos, especialmente durante la expansión universitaria de los años noventa y dos mil, lo que sitúa su posición ligeramente a favor de alivios parciales frente al pago riguroso.",
+      "justification_en": "CiU never defended total student debt forgiveness, considering individual effort and financial responsibility as important principles, but also did not support full payment as an absolute obligation, favoring instead mixed financing systems with public aid, scholarships and soft loans, especially during the university expansion of the nineties and two thousands, placing its position slightly in favor of partial reliefs versus rigorous payment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "6dd2a5bcaef84653a406748ee411208c": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó ampliamente programas de movilidad educativa como Erasmus, considerando que la exposición internacional era clave para el desarrollo personal y profesional de los jóvenes, y promovió becas y convenios para facilitar el acceso, especialmente desde los años noventa. Aunque no llegó a defender la financiación total pública como derecho universal, su apoyo fue activo y constante, posicionándose claramente a favor de la movilidad financiada, pero reconociendo la necesidad de cofinanciación o esfuerzo personal en algunos casos, lo que justifica un valor positivo pero no extremo.",
+      "justification_en": "CiU widely supported educational mobility programs like Erasmus, considering international exposure key to personal and professional development of youth, and promoted scholarships and agreements to facilitate access, especially from the nineties. Although it did not defend total public financing as a universal right, its support was active and constant, positioning itself clearly in favor of financed mobility, while recognizing the need for co-financing or personal effort in some cases, justifying a positive but not extreme value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "818e7026f4e043fb8099abde10e77227": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU impulsó políticas de acceso a la vivienda joven mediante ayudas públicas y avales parciales, especialmente en periodos de tensión inmobiliaria, pero nunca llegó a defender el aval público al 100% como derecho absoluto, favoreciendo en su lugar modelos mixtos de apoyo estatal y esfuerzo familiar o ahorro previo. Su enfoque buscaba equilibrar la intervención pública con la responsabilidad individual, lo que sitúa su posición ligeramente a favor de los avales públicos, pero con importantes reservas frente a la intervención total.",
+      "justification_en": "CiU promoted youth housing access policies through public aid and partial guarantees, especially in periods of housing tension, but never defended 100% public guarantees as an absolute right, favoring instead mixed models of state support and family effort or prior savings. Its approach sought to balance public intervention with individual responsibility, placing its position slightly in favor of public guarantees, but with significant reservations toward total intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU defendió activamente políticas culturales para jóvenes, incluyendo el apoyo a iniciativas como el Bono Cultural Joven, considerando que el acceso a la cultura era un derecho y un motor de cohesión social, especialmente durante los gobiernos de Pujol y Mas, cuando se aumentó el gasto en creación artística y acceso a festivales, museos y formación. Aunque no llegó a plantearlo como un bono universal incondicional, su respaldo fue claro y sostenido, posicionándose a favor de la intervención pública en cultura juvenil frente a la ausencia de subvenciones.",
+      "justification_en": "CiU actively supported cultural policies for youth, including backing initiatives like the Youth Cultural Bonus, considering access to culture as a right and a driver of social cohesion, especially during the governments of Pujol and Mas, when spending on artistic creation and access to festivals, museums and training increased. Although it did not propose it as an unconditional universal bonus, its support was clear and sustained, positioning itself in favor of public intervention in youth culture versus the absence of age-based subsidies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 10,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo un enfoque equilibrado en política presupuestaria, reconociendo las necesidades de ambos grupos etarios, pero con una ligera inclinación hacia la juventud durante periodos de reforma educativa y de acceso al trabajo, especialmente en los gobiernos de Pujol y Mas, cuando se impulsaron becas, formación profesional y políticas de emancipación. Sin embargo, también protegió las pensiones y el gasto en dependencia, considerando esencial la cohesión intergeneracional, lo que resulta en una posición casi central pero con un leve sesgo hacia la juventud.",
+      "justification_en": "CiU maintained a balanced approach in budgetary policy, recognizing the needs of both age groups, but with a slight inclination toward youth during periods of educational reform and labor access, especially in the governments of Pujol and Mas, when scholarships, vocational training and emancipation policies were promoted. However, it also protected pensions and dependency spending, considering intergenerational cohesion essential, resulting in a nearly central position but with a slight bias toward youth.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

@@ -16,7 +16,7 @@ os.environ["JWT_SECRET"] = "testing-secret"
 os.environ["GOOGLE_CLIENT_ID"] = "testing-client-id"
 os.environ["BASE_SITE_URL"] = "http://localhost:3000"
 os.environ["SES_USE_LOCAL_SMTP"] = "false"
-os.environ["CORS_ALLOWED_ORIGINS"] = "http://localhost:3000"
+os.environ["CORS_ALLOWED_ORIGINS"] = "http://localhost:3000,http://localhost:3031"
 
 from moto import mock_aws
 
@@ -201,6 +201,13 @@ def seed_content() -> None:
             "flag": None,
             "background": None,
             "visible": True,
+            "entity_type": "pensamiento",
+            "stage_label_es": "Moderna",
+            "stage_label_en": "Modern",
+            "profile_status": "revisado",
+            "wikipedia_urls": {"es": "https://es.wikipedia.org/wiki/Liberalismo"},
+            "image_alt_es": "Liberalismo",
+            "image_alt_en": "Liberalism",
             "tag_uuids": [],
             "country_ids": [1],
             "region_ids": [],

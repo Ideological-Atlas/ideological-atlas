@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16548ee343e24526a30ec8d41370ed34": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como progresista, de izquierdas, ecologista y feminista, lo que indica una fuerte inclinación hacia la libertad de culto y el respeto a la diversidad religiosa. Su participación en coaliciones como Compromís y Sumar, que promueven políticas inclusivas y laicistas, respalda esta posición. No hay evidencia de apoyo a la religión forzada en su programa o declaraciones públicas.",
+      "justification_en": "The entity defines itself as progressive, left-wing, ecological, and feminist, indicating a strong inclination toward freedom of worship and respect for religious diversity. Its participation in coalitions such as Compromís and Sumar, which promote inclusive and secular policies, supports this stance. There is no evidence of support for forced religion in its program or public declarations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "3e1bd581ac1744a895f0ffabe8e56134": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se autodefine como feminista y progresista, lo que implica un fuerte apoyo a la autonomía corporal y los derechos sexuales. Su participación en gobiernos que han impulsado leyes de igualdad y su alineación con partidos como Sumar, que defienden la libertad sexual, respaldan esta posición. No hay registros de posturas restrictivas sobre relaciones extramatrimoniales en su documentación pública.",
+      "justification_en": "The entity defines itself as feminist and progressive, implying strong support for bodily autonomy and sexual rights. Its participation in governments that have promoted equality laws and its alignment with parties like Sumar, which defend sexual freedom, supports this stance. There are no records of restrictive positions on extramarital relations in its public documentation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "4ae12ef9ed4244b98482bc26e0e01f77": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como feminista y progresista, y su participación en coaliciones que impulsan leyes de igualdad de género y derechos LGBTIQ+ indica un claro apoyo a la orientación sexual libre. Su presencia en gobiernos que han aprobado leyes contra la LGTBIfobia y su alineación con partidos como Sumar, que defienden plenamente los derechos LGBTIQ+, respaldan esta posición extrema.",
+      "justification_en": "The entity defines itself as feminist and progressive, and its participation in coalitions promoting gender equality and LGBTIQ+ rights indicates clear support for free sexual orientation. Its presence in governments that have passed anti-LGBTIQ+ discrimination laws and its alignment with parties like Sumar, which fully defend LGBTIQ+ rights, supports this extreme stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como feminista y progresista, lo que sugiere una preferencia por un régimen jurídico igualitario independientemente del sexo en materia de violencia de pareja. Su participación en gobiernos que han impulsado leyes de violencia de género con enfoque integral, pero sin excluir enfoques específicos, indica una posición intermedia hacia la igualdad jurídica, aunque con apertura a medidas específicas de protección.",
+      "justification_en": "The entity defines itself as feminist and progressive, suggesting a preference for a legally equal regime regardless of sex in intimate partner violence. Its participation in governments that have promoted gender violence laws with an integral approach, but without excluding specific approaches, indicates an intermediate position toward legal equality, although open to specific protective measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como progresista, de izquierdas y feminista, lo que implica un fuerte apoyo a políticas de diversidad, inclusión y igualdad. Su participación en coaliciones como Sumar, que defienden explícitamente el cumplimiento de leyes como la Equality Act y se oponen a políticas 'anti-woke', respalda esta posición. No hay evidencia de apoyo a la abolición de leyes de diversidad e inclusión en su programa o declaraciones.",
+      "justification_en": "The entity defines itself as progressive, left-wing, and feminist, implying strong support for diversity, inclusion, and equality policies. Its participation in coalitions like Sumar, which explicitly defend compliance with laws such as the Equality Act and oppose 'anti-woke' policies, supports this stance. There is no evidence of support for abolishing diversity and inclusion laws in its program or declarations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "e6af563515124b20b1858039240091ad": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como progresista y feminista, lo que indica apertura a formas familiares diversas, aunque no hay declaraciones explícitas sobre el reconocimiento legal del poliamor. Su alineación con partidos de izquierda que defienden derechos LGBTIQ+ y su participación en gobiernos que han avanzado en derechos familiares sugieren una posición favorable a la flexibilidad familiar, pero sin llegar al extremo de endorsar explícitamente el poliamor legal.",
+      "justification_en": "The entity defines itself as progressive and feminist, indicating openness to diverse family forms, although there are no explicit statements on legal recognition of polyamory. Its alignment with left-wing parties defending LGBTIQ+ rights and its participation in governments that have advanced family rights suggest a favorable position toward family flexibility, but without reaching the extreme of explicitly endorsing legal polyamory.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

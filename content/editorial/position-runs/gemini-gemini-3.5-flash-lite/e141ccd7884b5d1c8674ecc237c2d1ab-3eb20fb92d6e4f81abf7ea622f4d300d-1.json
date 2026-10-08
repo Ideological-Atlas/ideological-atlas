@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -48,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El Bloque Nacionalista Galego se define como un frente político de izquierda que propugna un fuerte papel del sector público, la intervención estatal y la protección social en Galicia, lo que le sitúa en una posición claramente favorable a las políticas de empleo público e intervención estatal frente a la desregulación o la reducción de la administración. El margen de incertidumbre responde a que sus programas combinan la defensa de los servicios públicos con el nacionalismo político transversal, sin adoptar un modelo económico comunista estricto en su totalidad actual.",
+      "justification_en": "The Galician Nationalist Bloc defines itself as a left-wing political front that advocates for a strong public sector, state intervention, and social protection in Galicia, placing it in a position clearly favorable to public employment policies and state intervention over deregulation or the reduction of the administration. The margin of uncertainty reflects that its programs combine the defense of public services with cross-cutting political nationalism without adopting a strictly communist economic model in its entirety today.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -15,
+      "margin_left": 18,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Como formación nacionalista de izquierda, prioriza la soberanía y la defensa de los sectores productivos locales gallegos, manteniendo tradicionalmente una postura crítica hacia la globalización neoliberal y los tratados de libre comercio desregulados, aunque participa de las instituciones europeas y del marco de apertura general de la economía de mercado. El margen refleja que, si bien defiende la protección de la economía y la cultura propias frente al exterior, no defiende una autarquía económica cerrada y autárquica de carácter radical.",
+      "justification_en": "As a left-wing nationalist formation, it prioritizes sovereignty and the defense of local Galician productive sectors, traditionally maintaining a critical stance toward neoliberal globalization and deregulated free trade agreements, although it participates in European institutions and the general framework of open market economies. The margin reflects that, while it defends the protection of its own economy and culture against external pressures, it does not advocate for a closed and radical economic autarky.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    }
+  }
+}

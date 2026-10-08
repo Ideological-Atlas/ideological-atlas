@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó consistentemente gobiernos que priorizaron la negociación y el diálogo sobre la confrontación militar, como los socialistas de Felipe González y los acuerdos con el PP sobre la supresión del servicio militar obligatorio. Su participación en el Pacto del Majestic y su defensa de la financiación autonómica mediante vías institucionales reflejan una preferencia por el desarme simbólico y la resolución pacífica de conflictos, sin abrazar el pacifismo absoluto pero rechazando claramente el militarismo expansivo.",
+      "justification_en": "The party consistently supported governments that prioritized negotiation and dialogue over military confrontation, such as Felipe González’s socialists and agreements with the PP on abolishing compulsory military service. Its role in the Majestic Pact and advocacy for autonomic financing through institutional channels reflect a preference for symbolic disarmament and peaceful conflict resolution, without embracing absolute pacifism but clearly rejecting expansive militarism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

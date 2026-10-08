@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "23e344643ab749c4860191cdd4127404": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como organización de izquierda abertzale y socialista, con un enfoque en la construcción de una Euskal Herria independiente y socialista. Su ideología incluía políticas de bienestar social y apoyo a iniciativas culturales y educativas promovidas por el movimiento nacionalista vasco, lo que sugiere una preferencia por la cultura subvencionada como herramienta de cohesión social y preservación de la identidad. Aunque no hay declaraciones explícitas sobre financiación cultural, su participación en instituciones locales y su programa político apuntan a un respaldo a la acción pública en el ámbito cultural.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale and socialist organization, aiming for an independent and socialist Euskal Herria. Its ideology included social welfare policies and support for cultural and educational initiatives promoted by the Basque nationalist movement, suggesting a preference for subsidized culture as a tool for social cohesion and identity preservation. Although no explicit statements on cultural funding exist, its participation in local institutions and political program indicate support for public action in the cultural sphere.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "39f74610e713487ab416996dd7e21ec3": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna mantuvo una postura crítica hacia símbolos y prácticas asociadas al Estado español y al franquismo, incluyendo expresiones culturales vinculadas a la identidad española como la tauromaquia. Su ideología abertzale y de izquierda tendedía a rechazar elementos considerados parte de la cultura impositiva del Estado, favoreciendo expresiones culturales propias de Euskal Herria. Aunque no hay registros de declaraciones específicas sobre la tauromaquia, su oposición a símbolos estatales y su promoción de la cultura vasca permiten inferir una posición cercana a la abolición, aunque no absoluta debido a la falta de evidencia directa.",
+      "justification_en": "Herri Batasuna maintained a critical stance toward symbols and practices associated with the Spanish state and Francoism, including cultural expressions linked to Spanish identity such as bullfighting. Its abertzale and left-wing ideology tended to reject elements seen as part of the state-imposed culture, favoring expressions proper to Euskal Herria. Although no specific statements on bullfighting exist, its opposition to state symbols and promotion of Basque culture allow inferring a position close to abolition, though not absolute due to lack of direct evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "8e043d8b655c4e7bb91900e6e04158e3": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna priorizó la construcción de una sociedad vasca moderna, independiente y socialista, lo que incluía una visión progresista de la transformación social y urbana. Aunque valoraba la identidad y la historia vasca, su enfoque estaba más orientado al cambio estructural y a la creación de nuevas instituciones que a la preservación incondicional del patrimonio. Esto sugiere una disposición a modernizar incluso si implicaba alteraciones en entornos históricos, siempre que sirviera al proyecto de independencia y transformación social, aunque sin llegar a una prioridad absoluta por la demolición.",
+      "justification_en": "Herri Batasuna prioritized the construction of a modern, independent, and socialist Basque society, which included a progressive vision of social and urban transformation. While it valued Basque identity and history, its focus was more on structural change and the creation of new institutions than on unconditional preservation of heritage. This suggests a disposition to modernize even if it implied alterations in historical settings, provided it served the independence and social transformation project, though not to an absolute priority for demolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "bc6d2247901e47b3a9ee15265fa600cd": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna promovió políticas sociales y de bienestar inspiradas en su ideología socialista y abertzale, incluyendo el apoyo a servicios públicos universales. Su participación en instituciones locales y su defensa de los derechos sociales apuntan a una preferencia por el deporte base estatal gratuito como parte de un modelo de igualdad y acceso universal. Aunque no hay menciones explícitas al deporte, su apoyo a la educación, la sanidad y otros servicios públicos permite inferir una posición favorable al deporte gratuito y estatal, sin llegar al extremo debido a la falta de evidencia específica.",
+      "justification_en": "Herri Batasuna promoted social and welfare policies inspired by its socialist and abertzale ideology, including support for universal public services. Its participation in local institutions and defense of social rights point to a preference for free state grassroots sport as part of a model of equality and universal access. Although no explicit mentions of sport exist, its support for education, healthcare, and other public services allows inferring a favorable position toward free and state sport, without reaching the extreme due to lack of specific evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -55,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un modelo económico y social basado en la igualdad, la solidaridad y la intervención pública para corregir desigualdades. Su ideología socialista y su participación en instituciones públicas reflejan una preferencia por la financiación pública amplia en áreas como la educación, la sanidad y los servicios sociales. Aunque no hay declaraciones específicas sobre financiación del deporte, su enfoque general en lo público y lo colectivo permite inferir una posición favorable a la financiación pública amplia, sin llegar al extremo debido a la falta de evidencia específica en este ámbito.",
+      "justification_en": "Herri Batasuna advocated for an economic and social model based on equality, solidarity, and public intervention to correct inequalities. Its socialist ideology and participation in public institutions reflect a preference for broad public funding in areas such as education, healthcare, and social services. Although no specific statements on sports funding exist, its general focus on the public and collective allows inferring a favorable position toward broad public funding, without reaching the extreme due to lack of specific evidence in this area.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "fb2fe90fec7d4711a8e1f3592b8ad16e": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna, como organización de izquierda abertzale con presencia en instituciones vascas y españolas, tendía a apoyar modelos de financiación pública para servicios de interés general, incluyendo medios de comunicación que promovieran la identidad y la cultura vasca. Aunque no hay registros de su posición sobre la BBC específicamente, su ideología y su apoyo a medios públicos en el contexto vasco (como EiTB) permiten inferir una preferencia por mecanismos de financiación obligatoria o pública para garantizar la independencia y el acceso universal, sin llegar al extremo debido a la falta de evidencia concreta sobre este tema.",
+      "justification_en": "Herri Batasuna, as a left-wing abertzale organization with presence in Basque and Spanish institutions, tended to support public financing models for services of general interest, including media promoting Basque identity and culture. Although no records exist of its position on the BBC specifically, its ideology and support for public media in the Basque context (such as EiTB) allow inferring a preference for mandatory or public financing mechanisms to ensure independence and universal access, without reaching the extreme due to lack of concrete evidence on this matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

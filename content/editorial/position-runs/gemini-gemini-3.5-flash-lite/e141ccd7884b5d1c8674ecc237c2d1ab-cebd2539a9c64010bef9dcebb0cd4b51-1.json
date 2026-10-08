@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -85,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "El Bloque Nacionalista Galego se define ideológicamente como una organización de izquierda partidaria de la defensa de los servicios públicos y la potenciación del sector público, lo que se alinea con la oposición histórica a modelos de privatización educativa como el cheque escolar y con el rechazo a la escuela concertada mercantilizada. El margen de incertidumbre responde a que en los textos analizados no se detalla un plan administrativo exacto para su eliminación inmediata en todos los niveles.",
+      "justification_en": "The Galician Nationalist Bloc is ideologically defined as a left-wing organization committed to the defense of public services and the strengthening of the public sector, aligning with opposition to educational privatization models like school vouchers and to subsidized private schooling. The margin reflects that the provided documents do not outline a precise administrative timeline for its immediate elimination across all levels.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido fundamenta su identidad política en la defensa estricta del nacionalismo gallego, priorizando de forma absoluta la promoción, normalización y uso prioritario de la lengua y cultura gallegas en todos los ámbitos, incluida la enseñanza. Esto se sitúa muy cerca del polo de la defensa del idioma nacional frente a la imposición de lenguas foráneas. El margen se debe a que la organización también contempla marcos bilingües donde el gallego sea el eje central sin prohibir totalmente otros idiomas.",
+      "justification_en": "The party bases its political identity on the strict defense of Galician nationalism, prioritizing the promotion, normalization, and primary use of the Galician language and culture in all areas, including education. This places it close to the pole advocating for the national language. The margin accounts for the fact that the organization also considers bilingual frameworks centered on Galician without totally banning other languages.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    }
+  }
+}

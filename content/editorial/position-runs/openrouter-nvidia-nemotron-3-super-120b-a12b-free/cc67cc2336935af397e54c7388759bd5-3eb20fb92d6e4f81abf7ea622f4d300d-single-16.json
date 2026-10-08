@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo económico basado en la iniciativa privada y la atracción de inversiones, sin proponerse la abolición de la propiedad privada, como se desprende de su apoyo a políticas de desarrollo económico y cooperación con empresas en las islas. Su ideología progresista y centrista no implica una oposición a la propiedad privada, sino su regulación en interés del desarrollo autonómico. La evidencia no respalda una posición próxima a la abolición ni una defensa absoluta sin límites.",
+      "justification_en": "The Canarian Coalition supports private initiative and investment attraction without seeking to abolish private property, as shown by its economic development policies and cooperation with businesses in the islands. Its centrist and progressive ideology does not oppose private property but advocates its regulation for autonomous development. Evidence does not support a position near abolition nor an absolute defense without limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

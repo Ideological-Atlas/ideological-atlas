@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la posición de Convergència i Unió respecto a patentes farmacéuticas o propiedad intelectual médica. Su ideología se centra en el nacionalismo catalana, con corrientes liberales y democristianas, pero no se menciona su postura en asuntos de salud intelectual o farmacéutica.",
+      "justification_en": "The provided material contains no information about Convergència i Unió's stance on pharmaceutical patents or medical intellectual property. Its ideology focuses on Catalan nationalism with liberal and Christian democratic currents, but no position on health-related intellectual property is mentioned.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó la gobernabilidad de España mediante pactos con gobiernos de distinto color, incluyendo el PSOE de Felipe González y el PP de José María Aznar, lo que indica una preferencia por la colaboración y la gestión pública compartida frente a la privatización total. Su participación en gobiernos de coalición y su rol en la construcción del Estado de las Autonomías sugieren una inclinación hacia lo público, aunque no exclusiva. El margen refleja incertidumbre por la falta de pronunciamientos explícitos sobre modelos de seguros o plena privatización.",
+      "justification_en": "Convergència i Unió supported Spain's governability through pacts with governments of different colors, including Felipe González's PSOE and José María Aznar's PP, indicating a preference for collaboration and shared public management over total privatization. Its participation in coalition governments and role in building the State of Autonomies suggest a leaning toward the public sphere, though not exclusive. The margin reflects uncertainty due to the absence of explicit statements on insurance models or full privatization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

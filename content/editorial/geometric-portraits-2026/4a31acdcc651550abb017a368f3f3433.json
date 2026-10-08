@@ -1,0 +1,26 @@
+{
+  "entity_uuid": "4a31acdcc651550abb017a368f3f3433",
+  "name": "Luiz Inácio Lula da Silva",
+  "reference": "Connected/4a31acdcc651550abb017a368f3f3433-reference.jpg",
+  "previous_path": "Connected/4a31acdcc651550abb017a368f3f3433-silhouette-transparent-v3.png",
+  "status": "generated",
+  "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Luiz Inácio Lula da Silva.\nINPUT 1 is the IDENTITY reference for Luiz Inácio Lula da Silva: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Luiz Inácio Lula da Silva only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-d7c634f2-e838-47a7-8862-e9506fb52d51.png",
+  "validation": {
+    "mode": "RGBA",
+    "size": [
+      1105,
+      1423
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "sha256": "60b813abab983da54527097d10d8f0718ab4afd1ee14872de7d7e15afdb42e67"
+  },
+  "path": "Connected/4a31acdcc651550abb017a368f3f3433-silhouette-geometric-v1.png",
+  "tool": "built-in image_gen",
+  "style": "geometric",
+  "visual_review": "passed",
+  "reviewed_at": "2026-09-26"
+}

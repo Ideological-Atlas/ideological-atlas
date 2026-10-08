@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como una organización política de izquierdas, ecologista y feminista, con un enfoque en políticas públicas progresistas y sostenibles. Su participación en coaliciones como Compromís y Sumar refleja una preferencia por marcos regulatorios que priorizan la protección ambiental, los derechos sociales y la autonomía frente a presiones de armonización estricta. Aunque no se pronuncia explícitamente sobre divergencias post-Brexit, su ideología alineada con movimientos ecologistas y de izquierda europea sugiere una tendencia a favorecer estándares propios cuando estos sirven a objetivos de justicia social y ecológica, sin romper completamente con marcos cooperativos. Esto posiciona a la entidad en un punto moderado hacia la divergencia regulatoria, pero con apertura a la cooperación cuando esta sirve a fines progresistas.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecologist and feminist organization, focused on progressive and sustainable public policies. Its participation in coalitions like Compromís and Sumar reflects a preference for regulatory frameworks that prioritize environmental protection, social rights and autonomy over strict harmonization pressures. While it does not explicitly pronounce on post-Brexit divergences, its ideology aligned with ecologist and left-wing European movements suggests a tendency to favour own standards when these serve social and ecological justice goals, without completely breaking with cooperative frameworks. This positions the entity at a moderate point towards regulatory divergence, but with openness to cooperation when it serves progressive ends.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

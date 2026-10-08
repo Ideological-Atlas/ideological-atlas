@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó consistentemente políticas de planificación estatal y desarrollo estructurado, especialmente durante su participación en gobiernos de coalición con el PSOE y el PP, donde impulsó la financiación autonómica, la adopción del euro y la supresión del servicio militar obligatorio mediante acuerdos como el Pacto del Majestic. Esto refleja una preferencia por infraestructura planificada sobre desarrollo espontáneo. La evidencia proviene de su rol en la negociación de competencias y financiación con el Estado central durante las décadas de los ochenta y noventa.",
+      "justification_en": "Democratic Convergence of Catalonia consistently supported state-led planning and structured development, particularly during its participation in coalition governments with the PSOE and PP, where it advanced autonomous financing, euro adoption, and abolition of compulsory military service through agreements like the Majestic Pact. This reflects a preference for planned infrastructure over spontaneous development. The evidence comes from its role in negotiating competencies and financing with the central state during the eighties and nineties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

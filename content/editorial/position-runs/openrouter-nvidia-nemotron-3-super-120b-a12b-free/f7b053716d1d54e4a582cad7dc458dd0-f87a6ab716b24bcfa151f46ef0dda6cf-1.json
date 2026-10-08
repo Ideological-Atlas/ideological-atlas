@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay evidencia documental sobre la postura de Herri Batasuna respecto al cambio de género en el registro civil. Se infiere una posición neutral basada en su enfoque prioritario en la independencia nacional y el socialismo, sin registros claros de participación en debates sobre identidad de género durante su existencia.",
+      "justification_en": "There is no documented evidence regarding Herri Batasuna's stance on gender changes in civil registration. A neutral position is inferred based on its primary focus on national independence and socialism, with no clear records of involvement in gender identity debates during its existence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna apoyaba la lucha armada de ETA como legítima frente a la violencia estatal, considerando que el derecho a la resistencia incluía el uso de armas. Esto se interpreta como una posición cercana al apoyo al derecho individual a portar armas en contexto de conflicto, aunque no como derecho civil general.",
+      "justification_en": "Herri Batasuna supported ETA's armed struggle as legitimate against state violence, considering the right to resistance included the use of arms. This is interpreted as a position close to supporting the individual right to bear arms in a conflict context, though not as a general civil right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la autonomía de los pueblos vascos y navarros para organizar sus propios servicios sociales y económicos, rechazando la imposición estatal centralista. Esto se alinea con una preferencia por la autonomía del proveedor frente a obligaciones de no discriminación impuestas por el Estado.",
+      "justification_en": "Herri Batasuna defended the autonomy of the Basque and Navarrese peoples to organize their own social and economic services, rejecting centralist state imposition. This aligns with a preference for provider autonomy over non-discrimination obligations imposed by the state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la libertad de expresión como derecho fundamental, incluso cuando incluía discurso crítico o ofensivo hacia el Estado español, considerando que la represión de tal expresión era parte de la lucha contra la opresión. Esto refleja una posición cercana a la libertad irrestricta en contexto político.",
+      "justification_en": "Herri Batasuna defended freedom of expression as a fundamental right, even when it included critical or offensive speech toward the Spanish State, considering repression of such expression part of the struggle against oppression. This reflects a position close to unrestricted freedom in a political context.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna no mostró una posición clara sobre el consumo de tabaco, pero su enfoque en políticas de salud pública y bienestar social sugiere una tendencia leve a favor de regulaciones restrictivas, sin llegar a apoyar una prohibición total, más bien medidas de concienciación y control.",
+      "justification_en": "Herri Batasuna did not show a clear position on tobacco consumption, but its focus on public health and social welfare policies suggests a slight tendency toward favoring restrictive regulations, without supporting a total ban, rather awareness and control measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna no abordó explícitamente la legalización de todas las sustancias, pero su orientación hacia políticas sociales de reducción de daño y crítica al punitivismo estatal sugiere una postura crítica al prohibicionismo punitivo estricto, sin llegar a apoyar la legalización comercial total.",
+      "justification_en": "Herri Batasuna did not explicitly address the commercial legalization of all substances, but its orientation toward social harm reduction policies and criticism of state punitivism suggests a critical stance toward strict punitive prohibitionism, without supporting full commercial legalization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

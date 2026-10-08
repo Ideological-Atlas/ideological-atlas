@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "23e344643ab749c4860191cdd4127404": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas de intervención pública en cultura, como la protección del patrimonio histórico y lingüístico canario, y ha promovido subvenciones para festivales, artes escénicas y medios de comunicación locales, lo que refleja una preferencia por la cultura subvencionada sobre la de mercado puro. Esto se deriva de su enfoque autonomista y progresista en asuntos culturales, aunque acepta ciertos mecanismos de mercado en sectores no estratégicos.",
+      "justification_en": "The Canarian Coalition supports public intervention in culture, such as the protection of Canarian historical and linguistic heritage, and has promoted subsidies for festivals, performing arts, and local media, reflecting a preference for subsidized culture over pure market culture. This stems from its autonomist and progressive stance on cultural affairs, although it accepts certain market mechanisms in non-strategic sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

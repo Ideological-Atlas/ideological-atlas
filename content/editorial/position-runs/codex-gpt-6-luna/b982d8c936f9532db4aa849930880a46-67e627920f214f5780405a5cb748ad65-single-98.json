@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 17,
+      "margin_left": 20,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "CDC se describía como liberal y transversal, rasgos que permiten inferir una inclinación leve hacia proteger a las personas no condenadas frente a la conservación generalizada de sus muestras. Las fuentes no documentan una postura del partido sobre bases de datos de ADN, por lo que el margen es amplio, especialmente hacia el polo de la destrucción.",
+      "justification_en": "CDC was described as liberal and broad-based, traits that support a slight inference in favour of protecting non-convicted people from the general retention of their samples. The sources do not document the party's position on DNA databases, so the margin is wide, especially toward the destruction pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

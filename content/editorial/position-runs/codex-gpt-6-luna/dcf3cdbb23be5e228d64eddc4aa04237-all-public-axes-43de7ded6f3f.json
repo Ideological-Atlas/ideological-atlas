@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "1554e3e8d8ed518c836f9d6ce787819a",
+  "entity_uuid": "dcf3cdbb23be5e228d64eddc4aa04237",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -14,
+      "margin_left": 30,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La autonomía municipal y la descentralización favorecen repartir poder territorial, pero el material no equipara esa autonomía con un derecho a separarse; la preferencia por permitir la secesión es solo una inferencia débil y admite amplia incertidumbre.",
+      "justification_en": "Municipal autonomy and decentralisation favour distributing territorial power, but the material does not equate autonomy with a right to secede; any preference for allowing secession is only a weak inference and remains highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El municipalismo trata de autonomía local y organización municipal, sin precisar una postura sobre la monarquía; ese rasgo no permite inferir una preferencia clara entre sus formas absolutista y simbólica.",
+      "justification_en": "Municipalism concerns local autonomy and municipal organisation, without specifying a position on monarchy; this feature does not support a clear preference between absolutist and symbolic forms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 24,
+      "margin_left": 20,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La corriente pone el gobierno municipal y la administración civil en el centro de la vida política. Eso sugiere una preferencia moderada por el control civil de fronteras, aunque el material no aborda políticas fronterizas.",
+      "justification_en": "The current places municipal government and civil administration at the centre of political life. This suggests a moderate preference for civil border control, although the material does not address border policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -8,
+      "margin_left": 42,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La defensa de comunidades locales y de la participación directa puede ser compatible con integrar a residentes, pero las fuentes no indican una política migratoria; cualquier inclinación hacia la regularización es tentativa.",
+      "justification_en": "Support for local communities and direct participation can be compatible with integrating residents, but the sources state no migration policy; any inclination towards regularisation is tentative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -5,
+      "margin_left": 40,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El énfasis en comunidades donde las personas viven y participan podría favorecer una concepción cívica de pertenencia, pero no hay una posición municipalista documentada sobre la nacionalidad por nacimiento o ascendencia.",
+      "justification_en": "Emphasis on communities where people live and participate could favour a civic idea of belonging, but there is no documented municipalist position on citizenship by birth or descent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 18,
+      "margin_left": 25,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La concepción de la ciudad como espacio de desarrollo y convivencia sugiere atender las fronteras con criterios civiles y humanitarios antes que mediante barreras físicas; el material no trata Ceuta ni Melilla.",
+      "justification_en": "The view of the city as a place for development and shared life suggests addressing borders through civil and humanitarian means rather than physical barriers; the material does not discuss Ceuta or Melilla.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -12,
+      "margin_left": 45,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La cooperación entre comunidades y la mutualidad descritas en la vertiente libertaria apuntan a apertura social, pero no establecen una política de fronteras abiertas ni una postura migratoria del movimiento en conjunto.",
+      "justification_en": "Cooperation between communities and mutual aid in the libertarian branch point towards social openness, but establish neither open borders nor a migration position for the movement as a whole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 22,
+      "margin_left": 22,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La teoría municipalista libertaria sitúa la deliberación y la gestión pública en comunidades políticas concretas, lo que hace más plausible tramitar el asilo dentro de instituciones civiles locales; no formula una regla específica sobre su territorio.",
+      "justification_en": "Libertarian municipalist theory places deliberation and public administration in concrete political communities, making asylum processing through local civil institutions more plausible; it states no specific rule on where processing should occur.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -20,
+      "margin_left": 35,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La vertiente libertaria destaca democracia directa, cooperación y transformación social, rasgos cercanos al progresismo. Sin embargo, el municipalismo también ha sido adoptado por corrientes diversas, así que la inferencia no cubre todos sus defensores.",
+      "justification_en": "The libertarian branch emphasises direct democracy, cooperation and social transformation, traits associated with progressivism. However, municipalism has also been adopted by diverse currents, so this inference does not cover all its supporters.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 63,
+      "margin_left": 20,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La vertiente libertaria propone municipalizar la gestión social y económica y presenta el capitalismo corporativo como un sistema que debe superarse; esto respalda un intervencionismo económico local, aunque no define una política económica única para todo el movimiento.",
+      "justification_en": "The libertarian branch proposes municipal management of social and economic affairs and presents corporate capitalism as a system to overcome; this supports local economic intervention, though it does not define one economic policy for the whole movement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 71,
+      "margin_left": 15,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La democracia directa municipal, la descentralización y las confederaciones de comunidades se oponen a concentrar la dirección política en una autoridad central; el material respalda una preferencia marcada por formas acráticas, sin afirmar ausencia de toda organización.",
+      "justification_en": "Municipal direct democracy, decentralisation and confederations of communities oppose concentrating political direction in a central authority; the material supports a marked preference for acratic arrangements without implying an absence of all organisation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 4,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La autonomía local no determina cómo equilibrar privacidad y permanencia de registros digitales. Las fuentes no tratan el derecho al olvido ni los registros inmutables, por lo que no cabe atribuir una postura concreta.",
+      "justification_en": "Local autonomy does not determine how to balance privacy and permanence in digital records. The sources do not address the right to be forgotten or immutable records, so no specific position can be attributed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -12,
+      "margin_left": 38,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La ecología social de la vertiente libertaria concede importancia a prevenir daños sistémicos, lo que podría favorecer cautela regulatoria; las fuentes no mencionan inteligencia artificial y la inferencia es limitada.",
+      "justification_en": "The libertarian branch's social ecology gives importance to preventing systemic harm, which could favour regulatory caution; the sources do not mention artificial intelligence, so this inference is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 18,
+      "margin_left": 32,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La organización en comunidades locales y confederaciones sugiere interés en que las decisiones sobre recursos se mantengan próximas a quienes los gestionan; no establece una política de soberanía o circulación internacional de datos.",
+      "justification_en": "Organisation through local communities and confederations suggests an interest in keeping decisions about resources close to those who manage them; it establishes no policy on data sovereignty or international data flows.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 22,
+      "margin_left": 22,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El municipalismo libertario favorece la autonomía individual y comunitaria frente a estructuras centralizadas, lo que inclina débilmente hacia preservar el anonimato; las fuentes no describen reglas para identidades en redes sociales.",
+      "justification_en": "Libertarian municipalism favours individual and community autonomy against centralised structures, which weakly favours preserving anonymity; the sources describe no rules for identities on social networks.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 24,
+      "margin_left": 20,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La apuesta por comunidades con ciudadanía activa y gestión compartida sugiere acceso educativo amplio antes que selección temprana; el material no expone un programa escolar común al movimiento.",
+      "justification_en": "The commitment to communities with active citizenship and shared management suggests broad educational access rather than early selection; the material sets out no common school programme for the movement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": 42,
+      "margin_left": 20,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La descentralización administrativa y la capacidad de las comunidades locales para gestionar sus asuntos son compatibles con dar mayor autonomía curricular a los centros; las fuentes no especifican quién debe fijar los currículos.",
+      "justification_en": "Administrative decentralisation and local communities' ability to manage their affairs are compatible with greater curricular autonomy for schools; the sources do not specify who should set curricula.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": 31,
+      "margin_left": 25,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La autogestión local y la oposición libertaria a estructuras centralizadas pueden favorecer libertad educativa, pero no equivalen a defender la enseñanza en casa ni a rechazar la escolarización obligatoria.",
+      "justification_en": "Local self-management and libertarian opposition to centralised structures can favour educational freedom, but do not amount to support for homeschooling or rejection of compulsory schooling.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 29,
+      "margin_left": 22,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El municipalismo realza las ciudades y comunidades locales como espacios de vida y autogobierno, lo que podría dar peso a lenguas regionales; las fuentes no fijan una política lingüística ni educativa.",
+      "justification_en": "Municipalism highlights cities and local communities as places of life and self-government, which could give regional languages greater weight; the sources establish no language or education policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": -24,
+      "margin_left": 35,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La tradición socialista en los orígenes europeos del municipalismo y la gestión comunitaria de los asuntos sociales son compatibles con ampliar el acceso universitario; las fuentes no expresan una propuesta sobre tasas o gratuidad.",
+      "justification_en": "The socialist origins of European municipalism and community management of social affairs are compatible with widening university access; the sources state no proposal on tuition or free provision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": -8,
+      "margin_left": 38,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La corriente incluye agrupaciones católicas, protestantes, liberales y marxistas, sin una posición compartida sobre religión y escuela; por ello no permite inferir una preferencia firme por educación laica estricta o confesional.",
+      "justification_en": "The current includes Catholic, Protestant, liberal and Marxist groups, with no shared position on religion and schooling; it therefore supports no firm inference for strict secular or confessional education.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 26,
+      "margin_left": 23,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Las confederaciones de comunidades conectadas y la cooperación para asuntos regionales apuntan a valores que superan el marco nacional, aunque el arraigo en ciudades y pueblos también conserva una orientación local.",
+      "justification_en": "Confederations of connected communities and cooperation on regional issues point towards values beyond the national frame, while the grounding in towns and cities also preserves a local orientation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": -23,
+      "margin_left": 31,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo y la propuesta de gestionar asuntos sociales desde comunidades locales son poco compatibles con subvencionar privilegios educativos de élite; las fuentes no mencionan las escuelas privadas selectivas.",
+      "justification_en": "Criticism of corporate capitalism and the proposal to manage social affairs through local communities sit uneasily with subsidising educational privilege; the sources do not mention selective private schools.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -14,
+      "margin_left": 35,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La orientación socialista de parte de los orígenes y la gestión colectiva de servicios pueden sugerir preferencia por fortalecer la educación pública; el movimiento amplio no formula una política sobre centros concertados o vales escolares.",
+      "justification_en": "The socialist orientation of part of the movement's origins and collective management of services may suggest support for strengthening public education; the broader movement states no policy on subsidised schools or vouchers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    }
+  }
+}

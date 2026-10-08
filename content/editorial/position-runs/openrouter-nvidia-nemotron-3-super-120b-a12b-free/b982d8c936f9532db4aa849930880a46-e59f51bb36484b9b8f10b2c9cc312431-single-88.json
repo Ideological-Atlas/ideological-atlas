@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó tanto a gobiernos socialistas como del PP para formar gobierno a nivel estatal, lo que indica una preferencia por la estabilidad institucional y la negociación dentro del marco constitucional español, más que por una confrontación judicial radical. Esta actitud refleja una inclinación hacia la unificación de doctrina mediante acuerdos políticos, aunque sin renunciar a cierta autonomía en la interpretación de las normas dentro del ámbito catalán.",
+      "justification_en": "Democratic Convergence of Catalonia supported both socialist and PP governments to form national administrations, indicating a preference for institutional stability and negotiation within the Spanish constitutional framework rather than radical judicial confrontation. This attitude reflects an inclination toward doctrinal unification through political agreements, while not fully renouncing some autonomy in interpreting norms within the Catalan sphere.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

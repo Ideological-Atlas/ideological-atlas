@@ -1,0 +1,78 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Podemos aboga por la participación ciudadana y la democracia directa, pero no por un Estado sin elecciones. Su propuesta de participación ciudadana se enmarca dentro de un sistema representativo, con mecanismos de democracia participativa. El valor refleja una posición intermedia hacia la izquierda, sin llegar a la abolición de las elecciones.",
+      "justification_en": "Podemos advocates for citizen participation and direct democracy, but not for a state without elections. Their proposal for citizen participation fits within a representative system with participatory mechanisms. The value reflects an intermediate left-leaning position, without reaching the abolition of elections.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": -20,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende la intervención estatal para garantizar servicios públicos y oponerse a la austeridad, lo que indica una preferencia por la planificación estatal, pero no absoluta. No promueve la anarquía. El valor se sitúa hacia la izquierda por su apoyo a políticas estatales, pero con margen por su énfasis en la participación ciudadana.",
+      "justification_en": "Podemos defends state intervention to guarantee public services and oppose austerity, indicating a preference for state planning, but not absolute. It does not promote anarchy. The value leans left due to its support for state policies, but with margin due to its emphasis on citizen participation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "No hay evidencia específica sobre infraestructura planificada o desarrollo espontáneo. Podemos defiende servicios públicos y planificación económica, pero no se pronuncia claramente sobre infraestructuras. Se infiere una ligera inclinación hacia la planificación por su ideología de izquierda, pero con gran incertidumbre.",
+      "justification_en": "There is no specific evidence on planned infrastructure or spontaneous development. Podemos defends public services and economic planning, but does not clearly pronounce on infrastructure. A slight inclination towards planning is inferred from its left-wing ideology, but with high uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Podemos se presenta como un partido que busca reformas constitucionales y participa en instituciones democráticas, lo que indica apoyo a un Estado constitucionalista. No aboga por un Estado sin leyes. El valor se sitúa hacia la izquierda por su crítica al sistema, pero dentro del constitucionalismo.",
+      "justification_en": "Podemos presents itself as a party seeking constitutional reforms and participating in democratic institutions, indicating support for a constitutionalist state. It does not advocate for a lawless state. The value leans left due to its criticism of the system, but within constitutionalism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Podemos se ha mostrado favorable a permitir un referéndum de autodeterminación en Cataluña, lo que indica una postura que reconoce el derecho a decidir, aunque no promueve activamente la secesión. El valor positivo refleja una inclinación hacia el secesionismo promovido, pero con matices.",
+      "justification_en": "Podemos has been favorable to allowing a self-determination referendum in Catalonia, indicating a stance that recognizes the right to decide, although it does not actively promote secession. The positive value reflects an inclination towards promoted secessionism, but with nuances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": -15,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Podemos no propone abolir las fuerzas de seguridad, pero critica ciertas prácticas policiales y aboga por reformas. No defiende un Estado policial. El valor se sitúa ligeramente hacia la izquierda por su crítica a la seguridad, pero sin abogar por su abolición.",
+      "justification_en": "Podemos does not propose abolishing security forces, but criticizes certain police practices and advocates reforms. It does not defend a police state. The value leans slightly left due to its criticism of security, but without advocating its abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    }
+  }
+}

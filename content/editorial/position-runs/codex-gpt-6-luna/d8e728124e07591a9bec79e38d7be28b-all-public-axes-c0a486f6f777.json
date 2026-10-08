@@ -1,0 +1,251 @@
+{
+  "profile_uuid": "d7529a56084255468b8502f804b3e3ed",
+  "entity_uuid": "d8e728124e07591a9bec79e38d7be28b",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "La fuente disponible no indica si las prestaciones deben condicionarse al trabajo. El nacionalismo religioso descrito no basta para deducir una preferencia concreta sobre las condiciones laborales de las ayudas; por eso la posición queda abierta en ambos sentidos.",
+      "justification_en": "The available source does not say whether benefits should depend on work. The religious nationalism described is not enough to infer a specific preference about work requirements for support, so the position remains uncertain in both directions.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 12,
+      "margin_left": 49,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La protección de una identidad religiosa y moral podría favorecer políticas que apoyen a las familias, pero la fuente no menciona ayudas por nacimiento ni políticas demográficas. Esa posible inclinación es una inferencia débil y deja margen amplio hacia ambas posiciones.",
+      "justification_en": "Protecting a religious and moral identity could favour policies that support families, but the source mentions neither birth incentives nor demographic policy. Any such inclination is a weak inference, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La fuente no trata de pensiones ni de la regla británica de actualización. Una corriente nacionalista religiosa centrada en identidad y protección de la fe no permite inferir una preferencia específica sobre esta política; la posición permanece indeterminada.",
+      "justification_en": "The source does not discuss pensions or the British uprating rule. A religious nationalist movement focused on identity and protecting the faith does not support a specific inference about this policy, so the position remains undetermined.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "No hay información sobre la actualización de pensiones ni sobre el gasto social de la corriente. Su carácter nacionalista religioso no determina si prefiere aumentos reales o congelaciones, por lo que ambas direcciones conservan una incertidumbre amplia.",
+      "justification_en": "There is no information about pension uprating or the movement’s social spending preferences. Its religious nationalist character does not establish whether it favours real increases or nominal freezes, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La fuente no aborda la regulación de servicios turísticos ni la protección de consumidores. La defensa de la religión y de una identidad nacional no permite deducir si esta corriente prefiere garantías legales reforzadas o acuerdos contractuales.",
+      "justification_en": "The source does not address tourism regulation or consumer protection. Defending religion and national identity does not reveal whether this movement favours stronger legal guarantees or contractual agreements.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 56,
+      "margin_right": 56,
+      "provenance": "family",
+      "justification_es": "El material no establece una postura sobre violencia de pareja ni sobre protecciones jurídicas diferenciadas por sexo. La orientación moral religiosa, por sí sola, no determina la posición en este asunto, así que el margen es amplio a ambos lados.",
+      "justification_en": "The material gives no position on intimate partner violence or legal protections differentiated by sex. A religious moral outlook alone does not determine a stance on this issue, so the uncertainty is broad on both sides.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "La fuente no describe posiciones sobre vivienda, desalojos ni garantías procesales. La defensa de la fe y de una identidad nacional no permite inferir si se prioriza la rapidez administrativa o la autorización judicial previa.",
+      "justification_en": "The source describes no positions on housing, eviction or due process. Defending the faith and a national identity does not show whether administrative speed or prior judicial authorisation is preferred.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material no informa sobre policía, manifestaciones ni medios de dispersión. El nacionalismo religioso no basta para atribuir a la corriente una preferencia concreta entre autorizar esos medios y prohibirlos.",
+      "justification_en": "The material provides no information about policing, demonstrations or crowd-control equipment. Religious nationalism alone is not enough to attribute a specific preference between authorising and prohibiting these tools.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "La fuente no aborda la responsabilidad civil de agentes públicos ni su inmunidad. La defensa estatal de la fe no permite establecer cómo se equilibraría la autoridad pública con la rendición de cuentas individual.",
+      "justification_en": "The source does not address civil liability or immunity for public officers. State protection of the faith does not establish how the movement would balance public authority with individual accountability.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "El material no indica cómo debería seleccionarse el poder ejecutivo. La identidad nacional y religiosa no permite decidir si esta corriente favorece la cualificación técnica o la elección mediante mandato popular.",
+      "justification_en": "The material does not say how the executive should be selected. National and religious identity does not determine whether this movement favours technical qualification or selection through an electoral mandate.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La fuente no menciona el derecho de voto ni una edad mínima. La orientación nacionalista religiosa no ofrece base suficiente para inferir si la corriente preferiría ampliar o elevar el umbral electoral.",
+      "justification_en": "The source does not mention voting rights or a minimum voting age. Religious nationalism provides too little basis to infer whether the movement would favour lowering or raising the electoral threshold.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "No hay evidencia sobre la respuesta presupuestaria a una recesión ni sobre prioridades macroeconómicas. La defensa de la identidad budista no permite inferir una preferencia entre reducir o expandir el gasto público.",
+      "justification_en": "There is no evidence about recession responses or macroeconomic priorities. Defending Buddhist identity does not support an inference between reducing and expanding public spending.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "La fuente no trata de impuestos sobre alquileres ni de política fiscal. El carácter nacionalista religioso de la corriente no permite deducir si apoyaría gravámenes elevados o exenciones para esos ingresos.",
+      "justification_en": "The source does not discuss rental-income taxation or fiscal policy. The movement’s religious nationalist character does not reveal whether it would support high levies or exemptions on this income.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "No se aporta una postura sobre tributación empresarial ni sobre el papel económico del Estado. La defensa de la fe y de la identidad nacional no basta para decidir entre gravar más los beneficios o eximirlos.",
+      "justification_en": "No position on corporate taxation or the economic role of the state is provided. Defending the faith and national identity is not enough to choose between taxing profits more heavily and exempting them.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La fuente se refiere a nacionalismos budistas en Sri Lanka y Myanmar y no aporta una postura sobre el Sáhara Occidental. No hay base para trasladar esa orientación a una preferencia entre soberanía marroquí y autodeterminación saharaui.",
+      "justification_en": "The source concerns Buddhist nationalisms in Sri Lanka and Myanmar and gives no position on Western Sahara. There is no basis for transferring that outlook to a preference between Moroccan sovereignty and Sahrawi self-determination.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material no menciona deporte ni su financiación. Una corriente que busca proteger la religión y la identidad nacional podría apoyar proyectos culturales, pero eso no permite determinar su postura sobre el gasto deportivo.",
+      "justification_en": "The material does not mention sport or its funding. A movement seeking to protect religion and national identity might support cultural projects, but that does not establish its position on public sports spending.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 28,
+      "margin_left": 24,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "La defensa de una identidad budista nacional y la exclusión de minorías sugieren una pertenencia colectiva basada en identidad heredada, lo que podría acercar a la ciudadanía por ascendencia. La fuente no especifica reglas de nacionalidad, así que la inferencia es incierta.",
+      "justification_en": "Defending a national Buddhist identity and excluding minorities suggest collective belonging tied to inherited identity, which could lean towards citizenship by descent. The source specifies no nationality rules, so this remains an uncertain inference.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 31,
+      "margin_left": 25,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El nacionalismo budista descrito vincula la fe con una identidad nacional y con la protección estatal, lo que sugiere cierta prioridad de la lengua estatal como instrumento de unidad. La fuente no formula una política lingüística concreta y deja margen de duda.",
+      "justification_en": "The Buddhist nationalism described links faith to national identity and state protection, suggesting some priority for the state language as a tool of unity. The source states no concrete language policy, leaving meaningful uncertainty.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La fuente no aborda la organización sanitaria, los copagos ni la financiación de la atención. La defensa estatal de la religión no permite inferir una preferencia concreta sobre el acceso gratuito o los pagos directos.",
+      "justification_en": "The source does not address healthcare organisation, co-payments or care funding. State protection of religion does not support a specific inference about free access or direct patient charges.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 78,
+      "margin_left": 9,
+      "margin_right": 17,
+      "provenance": "documented",
+      "justification_es": "La descripción caracteriza esta corriente por la exclusión de minorías, en tensión directa con garantizar iguales derechos jurídicos sin distinción de pertenencia. Eso respalda una inclinación marcada hacia restringir derechos, aunque la fuente no concreta qué derechos ni su alcance legal.",
+      "justification_en": "The description characterises this movement by the exclusion of minorities, directly at odds with guaranteeing equal legal rights regardless of group membership. This supports a strong leaning towards restricting rights, though the source does not specify which rights or the legal extent.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 24,
+      "margin_left": 26,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La corriente descrita subordina parcialmente la política a una concepción religiosa y moral del bien común, lo que podría favorecer criterios médicos o normativos para el reconocimiento legal del género. La fuente no trata esta cuestión, por lo que la inferencia es limitada.",
+      "justification_en": "The movement described partly subordinates politics to a religious and moral conception of the common good, which could favour medical or normative criteria for legal gender recognition. The source does not address this issue, so the inference is limited.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -46,
+      "margin_left": 20,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La exclusión de minorías que describe el material sugiere menor prioridad para imponer un deber general de trato no discriminatorio y mayor espacio para seleccionar clientela según convicciones identitarias. La fuente no trata servicios comerciales de forma directa, así que queda incertidumbre apreciable.",
+      "justification_en": "The exclusion of minorities described in the material suggests less priority for a general duty of non-discriminatory treatment and more room to select customers according to identity beliefs. The source does not directly discuss commercial services, so appreciable uncertainty remains.",
+      "sources": [
+        "https://ora.ox.ac.uk/objects/uuid:c40509cf-a0c7-4ff8-8782-0bbba15a121b"
+      ]
+    }
+  }
+}

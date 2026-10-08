@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó políticas de desarrollo económico y modernización durante su hegemonía en Cataluña, colaborando con gobiernos estatales tanto socialistas como conservadores para impulsar la financiación autonómica y medidas liberalizadoras, lo que indica una inclinación hacia el productivismo. Sin embargo, también promovió políticas de protección ambiental dentro del marco de sostenibilidad compatible con el crecimiento, como parte de su visión de desarrollo territorial equilibrado, lo que evita una posición extrema en el eje.",
+      "justification_en": "The entity supported economic development and modernization policies during its hegemony in Catalonia, collaborating with both socialist and conservative central governments to advance autonomous financing and liberalizing measures, indicating a leaning toward productivism. However, it also promoted environmental protection policies within a sustainability framework compatible with growth, as part of its vision of balanced territorial development, which prevents an extreme position on the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

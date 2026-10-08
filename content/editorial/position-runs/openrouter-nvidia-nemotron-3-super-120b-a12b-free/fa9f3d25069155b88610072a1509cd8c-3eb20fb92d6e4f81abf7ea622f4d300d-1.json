@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu propone una sociedad basada en la democracia participativa y la superación del capitalismo, lo que implica un papel activo del Estado en la organización económica y social para garantizar derechos como el empleo, la vivienda y los servicios públicos. Sus ponencias mencionan la construcción de un Estado vasco socialista, lo que sugiere una visión de intervención estatal para lograr pleno empleo como parte de su proyecto emancipador, aunque no se menciona explícitamente la abolición del funcionariado. El margen refleja incertidumbre por la falta de declaraciones directas sobre el funcionariado público.",
+      "justification_en": "Sortu advocates for a society based on participatory democracy and overcoming capitalism, implying an active state role in economic and social organization to guarantee rights such as employment, housing, and public services. Their documents mention building a socialist Basque state, suggesting a vision of state intervention to achieve full employment as part of their emancipatory project, though no explicit mention is made of abolishing the civil service. The margin reflects uncertainty due to the lack of direct statements on public officials.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu critica el sistema actual basado en intereses capitalistas y propone una Europa más humana, alejada de la lógica del mercado. Sus objetivos incluyen romper con el sistema capitalista y patriarcal, lo que indica una posición crítica frente al libre comercio y la apertura total impulsada por instituciones como la UE. Aunque participa en instituciones europeas y busca un Estado vasco dentro del marco europeo, su énfasis en la autonomía económica y la acumulación de fuerzas soberanistas sugiere una preferencia por políticas proteccionistas o de cooperación controlada, más que por una apertura total sin restricciones.",
+      "justification_en": "Sortu criticizes the current system based on capitalist interests and proposes a more humane Europe, distant from market logic. Their objectives include overcoming the capitalist and patriarchal system, indicating a critical stance toward free trade and total openness driven by institutions like the EU. Although they participate in European institutions and seek a Basque state within the European framework, their emphasis on economic autonomy and the accumulation of sovereignist forces suggests a preference for protectionist or cooperatively managed policies, rather than total openness without restrictions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

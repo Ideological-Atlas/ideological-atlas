@@ -1,0 +1,12 @@
+pre-commit:
+  parallel: true
+  commands:
+
+    check-i18n:
+      run: pnpm --dir frontend run check:i18n
+
+    check-i18n-tests:
+      run: pnpm --dir frontend run test:i18n
+
+    validate:
+      run: pnpm --dir frontend run validate

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una identidad nacionalista catalana desde su fundación, promoviendo valores propios de Cataluña como lengua, cultura e historia, lo que se reflejó en su apoyo a la inmersión lingüística y a símbolos regionales. Sin embargo, también defendió la integración en estructuras europeas y alianzas con partidos estatales, mostrando una apertura a marcos más amplios que el estrictamente nacional. Esta dualidad se evidencia en su participación en gobiernos de coalición con PSOE y PP, así como en su evolución hacia el independentismo solo en etapas tardías, lo que sugiere una posición intermedia pero con tendencia hacia lo nacional.",
+      "justification_en": "The party maintained a Catalan nationalist identity from its foundation, promoting Catalan language, culture, and history, as seen in its support for linguistic immersion and regional symbols. Yet it also advocated for integration into European structures and alliances with state-level parties, showing openness to broader frameworks. This duality is evident in its participation in coalition governments with PSOE and PP, and its late shift toward independence, indicating an intermediate position with a leaning toward national values.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

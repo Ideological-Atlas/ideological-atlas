@@ -1,0 +1,104 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La coalición promueve la protección de los derechos sociales y laborales y medidas de refuerzo público, lo que la sitúa claramente en favor de la intervención estatal y las ayudas sociales, aunque sin alcanzar una instauración plena de renta universal radical. El margen refleja la diversidad interna de los partidos que la integran respecto a la intensidad de estas prestaciones.",
+      "justification_en": "The coalition promotes the protection of social and labor rights and public reinforcement measures, clearly placing it in favor of state intervention and social aid, though without reaching a full implementation of a radical universal basic income. The margin reflects the internal diversity of its member parties regarding the intensity of these benefits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": -15,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sumar no plantea la abolición de la propiedad privada, sino que opera dentro del marco de la economía de mercado capitalista, centrando sus propuestas en la regulación laboral y fiscal más que en la socialización de los medios de producción. El margen contempla matices entre sectores socialdemócratas y anticapitalistas presentes en sus confluencias.",
+      "justification_en": "Sumar does not propose the abolition of private property, operating instead within the capitalist market economy framework, focusing its proposals on labor and fiscal regulation rather than the socialization of the means of production. The margin considers nuances between social democratic and anti-capitalist sectors within its confluences.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización defiende firmemente la intervención del Estado en el ámbito laboral, destacando propuestas como la reducción legal de la jornada de trabajo y la regulación estricta de salarios mínimos por parte del gobierno. El margen responde a los debates sobre el grado de intervención directa frente a la negociación colectiva autónoma.",
+      "justification_en": "The organization firmly defends state intervention in the labor sphere, highlighting proposals such as the legal reduction of the working day and strict government regulation of minimum wages. The margin addresses debates on the degree of direct intervention versus autonomous collective bargaining.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": -55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El movimiento mantiene una estrecha relación con las organizaciones sindicales y promueve el fortalecimiento de la representación de los trabajadores, apoyando el asociacionismo laboral sin llegar a imponer una afiliación obligatoria por ley. El margen contempla las diferentes intensidades de vinculación orgánica con los sindicatos mayoritarios.",
+      "justification_en": "The movement maintains a close relationship with trade union organizations and promotes the strengthening of worker representation, supporting labor associationism without imposing mandatory affiliation by law. The margin considers the differing intensities of organic linkage with major trade unions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -60,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Apuesta decididamente por el fortalecimiento del estado del bienestar mediante la ampliación de servicios públicos, ayudas sociales y subvenciones a sectores vulnerables y transición verde. El margen se debe a las distintas opiniones sobre el alcance sectorial exacto de dichas subvenciones públicas.",
+      "justification_en": "It strongly advocates for strengthening the welfare state through the expansion of public services, social aid, and subsidies for vulnerable sectors and the green transition. The margin is due to differing opinions on the exact sectoral scope of such public subsidies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como fuerza situada a la izquierda del socialismo institucional, comparte la defensa tradicional de la soberanía monetaria estatal y la regulación pública del sistema financiero frente a corrientes monetaristas o descentralizadas de libre mercado o criptoactivos. El margen refleja que la plataforma no ha centrado su discurso principal en esta materia monetaria específica.",
+      "justification_en": "As a force located to the left of institutional socialism, it shares the traditional defense of state monetary sovereignty and public regulation of the financial system against monetarist or decentralized free-market or crypto-asset currents. The margin reflects that the platform has not focused its main discourse on this specific monetary matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición defiende la primacía del sector público y la planificación democrática de sectores clave de la economía para garantizar derechos, aunque acepta la existencia del mercado empresarial privado regulado. El margen abarca desde posturas socialdemócratas moderadas hasta visiones más intervencionistas de partidos coaligados.",
+      "justification_en": "The coalition defends the primacy of the public sector and the democratic planning of key economic sectors to guarantee rights, while accepting the existence of the regulated private business market. The margin ranges from moderate social-democratic positions to more interventionist views of allied parties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Propone una reforma fiscal progresiva orientada a incrementar la recaudación a las rentas altas y grandes patrimonios para financiar servicios públicos y reducir la desigualdad, situándose firmemente en favor de la redistribución impositiva. El margen deja espacio para diferentes propuestas concretas sobre los tramos impositivos defendidos por sus partidos asociados.",
+      "justification_en": "It proposes a progressive tax reform aimed at increasing collection from high incomes and large fortunes to finance public services and reduce inequality, placing itself firmly in favor of tax redistribution. The margin leaves room for different concrete proposals regarding tax brackets defended by its associated parties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    }
+  }
+}

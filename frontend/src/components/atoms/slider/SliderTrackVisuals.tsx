@@ -36,7 +36,9 @@ export function SliderTrackVisuals({
                 ? 'text-other-user'
                 : 'text-primary',
           )}
-          style={!color.startsWith('var(--') ? { color } : undefined}
+          style={
+            !color.startsWith('var(--') ? { color: `color-mix(in srgb, ${color} 45%, var(--foreground))` } : undefined
+          }
         >
           {label}
         </div>

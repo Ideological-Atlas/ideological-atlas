@@ -1,0 +1,103 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual aportado no detalla explícitamente la postura oficial de la entidad sobre la prohibición de cultivos modificados genéticamente frente a su libertad, por lo que se asume una posición neutral o equidistante basada en su perfil de centro regionalista. El margen amplio refleja la escasez de fuentes específicas que aborden esta materia agrícola concreta en los documentos analizados.",
+      "justification_en": "The provided factual material does not explicitly detail the official stance of the entity regarding the total ban versus freedom of genetically modified crops, leading to a neutral or equidistant baseline based on its regionalist center profile. The wide margin reflects the scarcity of specific sources addressing this exact agricultural matter in the analyzed documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": 15,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Como federación de partidos de ámbito insular, la entidad ha negociado históricamente medidas de compensación por la lejanía y el aislamiento geográfico, lo que implica cierta dependencia del mercado global de abastecimiento exterior complementada con ayudas a la insularidad. El margen refleja la dualidad entre la defensa de la producción local y la dependencia real del exterior.",
+      "justification_en": "As an insular-based party federation, the entity has historically negotiated compensation measures for insularity and geographical distance, implying a degree of reliance on external global markets complemented by local subsidies. The margin reflects the duality between defending local production and real external dependence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existen declaraciones programáticas ni documentos en el material factual que aborden la implementación de tasas climáticas sobre la carne o subvenciones específicas al consumo cárnico. La posición se sitúa en un punto neutral por la ausencia de iniciativas en este ámbito concreto, con un margen amplio de incertidumbre.",
+      "justification_en": "There are no programmatic statements or documents in the factual material addressing climate meat taxes or specific subsidies for meat consumption. The position is set at a neutral point due to the absence of initiatives in this specific area, with a wide margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": -20,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "La entidad ha enfocado su acción política en la defensa de los sectores productivos locales de las islas, reclamando frecuentemente medidas de protección para los agricultores frente a las fluctuaciones del mercado. El margen de incertidumbre responde a que sus políticas combinan la defensa del sector primario con la aceptación de las reglas del mercado general.",
+      "justification_en": "The entity has focused its political action on defending local productive sectors on the islands, frequently demanding protection measures for farmers against market fluctuations. The margin of uncertainty responds to the fact that its policies combine the defense of the primary sector with the acceptance of general market rules.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 25,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La organización gestiona la realidad agraria insular dentro del marco de las ayudas comunitarias y estatales, buscando el equilibrio entre la actividad económica y el mantenimiento del territorio, aunque priorizando el apoyo a los productores locales. El margen refleja la variabilidad en la aplicación de condicionantes ambientales en un territorio ultraperiférico.",
+      "justification_en": "The organization manages insular agrarian reality within the framework of community and state aid, seeking a balance between economic activity and territorial maintenance, while prioritizing support for local producers. The margin reflects variability in applying environmental conditions in an outermost territory.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "732dcd75cbc44895bdf4527f1addd333": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El debate sobre la carne sintética o de laboratorio no forma parte de los documentos de referencia ni de la historia política de la federación regionalista analizada en los textos aportados. Se adopta una postura neutral predeterminada con un margen muy amplio por la total ausencia de referencias al respecto.",
+      "justification_en": "The debate on synthetic or lab-grown meat is not part of the reference documents or the political history of the regionalist federation analyzed in the provided texts. A predetermined neutral stance is adopted with a very wide margin due to the total absence of references.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "95d193fac3c74f90b017e7fa7191835f": {
+      "value": 10,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "documented",
+      "justification_es": "La gestión del agua y de los recursos hídricos en el archipiélago ha requerido históricamente soluciones pragmáticas para conciliar la escasez de recursos con las necesidades de desarrollo económico y agrícola local. El margen amplio refleja la diversidad de situaciones insulares en la gestión del agua y el suelo.",
+      "justification_en": "The management of water and water resources in the archipelago has historically required pragmatic solutions to reconcile scarce resources with local economic and agricultural development needs. The wide margin reflects the diversity of insular situations in water and land management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "abf430f76f114d9aa69cac1efe7531b1": {
+      "value": 15,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "Como fuerza política orientada al desarrollo socioeconómico y a la mejora de la competitividad de los sectores primarios insulares, ha tendido a apoyar la viabilidad de las explotaciones existentes sin un alineamiento con prohibiciones drásticas de la ganadería intensiva. El margen indica que existen sensibilidades diversas dentro de la federación en materia medioambiental.",
+      "justification_en": "As a political force oriented toward socioeconomic development and improving the competitiveness of insular primary sectors, it has tended to support the viability of existing farms without aligning with drastic bans on intensive livestock farming. The margin indicates that there are diverse sensitivities within the federation regarding environmental matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

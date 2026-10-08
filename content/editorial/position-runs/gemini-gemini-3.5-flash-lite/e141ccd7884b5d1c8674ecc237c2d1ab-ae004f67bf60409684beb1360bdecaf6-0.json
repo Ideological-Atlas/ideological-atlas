@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El Bloque Nacionalista Galego se define históricamente como una formación de izquierda que integra corrientes socialistas, comunistas y nacionalistas progresistas, defendiendo políticas de marcado carácter social, ecologista y feminista desde su fundación en el contexto de la transición democrática española. Su alineamiento con las políticas de izquierdas y su oposición a sectores conservadores se refleja en su evolución ideológica y en su trayectoria institucional. El margen de incertidumbre responde a los matices y debates internos derivados de su configuración como frente patriótico transversal.",
+      "justification_en": "The Galician Nationalist Bloc is historically defined as a left-wing formation integrating socialist, communist, and progressive nationalist currents, defending strong social, environmentalist, and feminist policies since its foundation during the Spanish democratic transition. Its alignment with left-wing politics and opposition to conservative sectors is reflected in its ideological evolution and institutional trajectory. The margin of uncertainty accounts for internal nuances and debates arising from its configuration as a transversal patriotic front.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    }
+  }
+}

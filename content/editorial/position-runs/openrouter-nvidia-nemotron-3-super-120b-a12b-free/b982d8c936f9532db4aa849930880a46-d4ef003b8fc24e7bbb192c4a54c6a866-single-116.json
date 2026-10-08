@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó políticas de modernización y financiación autonómica durante los gobiernos socialistas y populares, favoreciendo acuerdos que reforzaron la gestión pública sin llegar a rechazos de la privatización total. Su posición reflejó un equilibrio entre defensa de lo público y apertura a fórmulas mixtas, como se vio en el Pacto del Majestic y su colaboración con ambos bloques políticos.",
+      "justification_en": "Democratic Convergence of Catalonia supported modernization and autonomous financing policies under socialist and popular governments, favoring agreements that strengthened public management without rejecting total privatization. Its stance reflected a balance between defending public openness and mixed formulas, as seen in the Majestic Pact and its collaboration with both political blocs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

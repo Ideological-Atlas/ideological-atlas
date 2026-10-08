@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "No hay evidencia explícita sobre la posición de Coalición Canaria respecto al juicio por jurado popular frente al juicio técnico exclusivo. La entidad se centra en temas de autonomía, nacionalismo canario y progresismo social, sin pronunciamientos documentados en materia judicial. Su ideología federal y progresista podría sugerir una inclinación hacia la participación ciudadana, pero esto es una inferencia basada en su perfil político general, no en una postura declarada sobre este eje específico.",
+      "justification_en": "There is no explicit evidence regarding Coalición Canaria's position on mandatory jury trial versus exclusive technical trial. The party focuses on autonomy, Canarian nationalism, and social progressivism, without documented statements on judicial procedures. While its federal and progressive ideology might imply a preference for citizen participation, this is an inference based on its general political profile, not a declared stance on this specific axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

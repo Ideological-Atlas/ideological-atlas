@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7c738298c96d479791596691304f13d3": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha manifestado ninguna posición a favor de la formación militar civil obligatoria. Por el contrario, su ideología se centra en el autonomismo, el progresismo y la defensa de las competencias dentro del marco constitucional español, sin referencias a políticas militares. La ausencia de cualquier mención a formación militar obligatoria en su programa, declaraciones o acciones parlamentarias indica una posición alineada con la abolición de dicha formación, especialmente considerando su carácter progresista y su enfoque en asuntos sociales, económicos y de autonomía insular.",
+      "justification_en": "Canarian Coalition has never expressed support for compulsory civil military training. Its ideology focuses on autonomism, progressivism, and defending competences within the Spanish constitutional framework, without any reference to military policies. The absence of any mention of compulsory civil military training in its programme, statements, or parliamentary actions indicates alignment with the abolition of such training, especially given its progressive character and focus on social, economic, and insular autonomy issues.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

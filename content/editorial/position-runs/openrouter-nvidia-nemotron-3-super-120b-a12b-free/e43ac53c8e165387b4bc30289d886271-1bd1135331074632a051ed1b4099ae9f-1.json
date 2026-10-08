@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo de gobierno de CiU bajo Jordi Pujol (1980-2003), la entidad apoyó políticas laborales moderadas dentro del marco del Estatuto de los Trabajadores, evitando tanto la rigidez extrema como la flexibilización total. En la década de los noventa, CiU pactó con el PSOE de Felipe González para respaldar reformas laborales que introdujeron cierta flexibilidad pero mantuvieron protecciones básicas, como se refleja en su colaboración para la gobernabilidad nacional sin romper el consenso social. Esto indica una preferencia por un modelo laboral con cierta adaptabilidad pero dentro de límites regulados, no hacia la gig economy ni hacia una rigidez absoluta.",
+      "justification_en": "During Jordi Pujol's leadership (1980-2003), CiU supported moderate labor policies within the Workers' Statute framework, avoiding both extreme rigidity and total flexibility. In the 1990s, CiU pacts with Felipe González's PSOE backed labor reforms introducing flexibility while maintaining basic protections, as seen in their national governability collaboration without breaking social consensus. This indicates a preference for a regulated adaptability model, not leaning toward gig economy extremes nor absolute rigidity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una posición favorable a la libre sindicación y al diálogo social, rechazando tanto la imposición forzada de afiliación sindical como cualquier intento de prohibir la organización de los trabajadores. Durante los gobiernos de Pujol, se promovieron acuerdos entre patronal y sindicatos dentro del marco constitucional, como en los Pactos de la Moncloa y posteriores consensos para la gobernabilidad. La entidad nunca apoyó leyes que obligaran a sindicarse ni que ilegalizaran los sindicatos, posicionándose en un plano intermedio cercano a la defensa de los derechos sindicales dentro del sistema democrático.",
+      "justification_en": "CiU upheld a favorable stance toward free unionization and social dialogue, rejecting both forced union affiliation and any attempt to prohibit worker organization. During Pujol's governments, it promoted employer-union agreements within the constitutional framework, such as the Moncloa Pacts and later consensus for governability. The coalition never supported laws mandating unionization nor banning unions, placing itself in an intermediate position close to defending union rights within the democratic system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

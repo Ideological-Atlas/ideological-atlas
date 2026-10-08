@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3e1bd581ac1744a895f0ffabe8e56134": {
+      "value": -63,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democrática de Cataluña se posicionó históricamente a favor de una visión liberal y progresista en temas sociales, incluyendo la libertad sexual. Durante su etapa en el gobierno de la Generalidad, apoyó reformas alineadas con la modernización de la sociedad catalana, como la despenalización del adulterio y la promoción de derechos individuales. Esto se refleja en su participación en coaliciones que impulsaron cambios sociales tras la transición democrática, aunque sin adopción de posturas radicalmente libertarias. La evidencia no respalda una posición extremista (-100), pero sí una inclinación clara hacia la libertad sexual total, justificando un valor negativo significativo pero no absoluto.",
+      "justification_en": "Democratic Convergence of Catalonia historically held a liberal and progressive stance on social issues, including sexual freedom. During its time in government in Catalonia, it supported reforms aligned with societal modernization, such as the decriminalization of adultery and the promotion of individual rights. This is reflected in its participation in coalitions that drove social change after the democratic transition, without adopting radically libertarian positions. Evidence does not support an extreme position (-100), but does show a clear inclination toward total sexual freedom, justifying a significantly negative but not absolute value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "http://www.convergencia.cat/"
+      ]
+    }
+  }
+}

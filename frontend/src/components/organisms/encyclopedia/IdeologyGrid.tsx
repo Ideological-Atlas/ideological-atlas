@@ -14,6 +14,10 @@ interface IdeologyGridProps {
   canCalculateAffinity: boolean;
   onSelect: (ideology: IdeologyList) => void;
   onClearFilters: () => void;
+  total: number;
+  page: number;
+  pageSize: number;
+  onPageChange: (page: number) => void;
 }
 
 export function IdeologyGrid({
@@ -23,6 +27,10 @@ export function IdeologyGrid({
   canCalculateAffinity,
   onSelect,
   onClearFilters,
+  total,
+  page,
+  pageSize,
+  onPageChange,
 }: IdeologyGridProps) {
   const t = useTranslations('Encyclopedia');
   const tCommon = useTranslations('Common');
@@ -55,20 +63,55 @@ export function IdeologyGrid({
     );
   }
 
+  const totalPages = Math.ceil(total / pageSize);
+  const firstItem = (page - 1) * pageSize + 1;
+  const lastItem = Math.min(page * pageSize, total);
+
   return (
-    <motion.div layout className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      <AnimatePresence mode="popLayout">
-        {ideologies.map((ideology, index) => (
-          <IdeologyCard
-            key={ideology.uuid}
-            ideology={ideology}
-            index={index}
-            onClick={() => onSelect(ideology)}
-            affinity={affinities[ideology.uuid]}
-            isLoading={canCalculateAffinity && affinities[ideology.uuid] === undefined}
-          />
-        ))}
-      </AnimatePresence>
-    </motion.div>
+    <>
+      <motion.div layout className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <AnimatePresence mode="popLayout">
+          {ideologies.map((ideology, index) => (
+            <IdeologyCard
+              key={ideology.uuid}
+              ideology={ideology}
+              index={index}
+              onClick={() => onSelect(ideology)}
+              affinity={affinities[ideology.uuid]}
+              isLoading={canCalculateAffinity && affinities[ideology.uuid] === undefined}
+            />
+          ))}
+        </AnimatePresence>
+      </motion.div>
+
+      <div className="border-border mt-10 flex flex-col items-center justify-between gap-4 border-t pt-6 sm:flex-row">
+        <p className="text-muted-foreground text-sm">{t('pagination_range', { firstItem, lastItem, total })}</p>
+        <nav aria-label={t('pagination_label')} className="flex items-center gap-2">
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            aria-label={t('pagination_previous')}
+            disabled={page === 1 || isLoading}
+            onClick={() => onPageChange(page - 1)}
+          >
+            <span className="material-symbols-outlined text-base">chevron_left</span>
+            <span className="hidden sm:inline">{t('pagination_previous')}</span>
+          </Button>
+          <span className="text-foreground px-2 text-sm font-bold">{t('pagination_page', { page, totalPages })}</span>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            aria-label={t('pagination_next')}
+            disabled={page >= totalPages || isLoading}
+            onClick={() => onPageChange(page + 1)}
+          >
+            <span className="hidden sm:inline">{t('pagination_next')}</span>
+            <span className="material-symbols-outlined text-base">chevron_right</span>
+          </Button>
+        </nav>
+      </div>
+    </>
   );
 }

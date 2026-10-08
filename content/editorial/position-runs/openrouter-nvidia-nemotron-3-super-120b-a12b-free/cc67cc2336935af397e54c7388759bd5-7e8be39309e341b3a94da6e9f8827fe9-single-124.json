@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": -10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como un partido nacionalista, progresista y de estructura federal, que defiende la autonomía de Canarias dentro de España, la Constitución y la monarquía, rechazando la independencia. Su postura progresista incluye el apoyo a leyes como la de eutanasia y el 'sólo sí es sí', lo que indica una inclinación hacia políticas sociales avanzadas. No hay evidencia en el material de que apoye medidas de ciberguerra ofensiva como hack-back o ataques preventivos; su enfoque institucional y de diálogo sugiere una preferencia por la ciberdefensa pasiva, aunque no exclusiva, dado su pragmatismo político y participación en gobiernos de coalición.",
+      "justification_en": "Canarian Coalition defines itself as a nationalist, progressive, and federalist party defending Canarian autonomy within Spain, the Constitution, and the monarchy, while rejecting independence. Its progressive stance includes support for laws such as euthanasia and the 'only yes means yes' law, indicating a leaning toward advanced social policies. There is no evidence in the material that it supports offensive cyber measures like hack-back or preemptive strikes; its institutional and dialogue-oriented approach suggests a preference for passive cyberdefense, though not exclusive, given its pragmatic politics and participation in coalition governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

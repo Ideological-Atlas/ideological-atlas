@@ -1,0 +1,254 @@
+{
+  "profile_uuid": "46024c39272e5542939b9fe4dbd1fbf2",
+  "entity_uuid": "efbc2f943f8e5c61b897a92c3e8b7d9f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material destaca reformas sociales y legislación favorable a los empleados, pero no describe prestaciones ni condiciones laborales para recibirlas. Ese reformismo permite una inferencia muy débil hacia ayudas menos condicionadas; la falta de información sobre prestaciones deja incertidumbre amplia en ambos sentidos.",
+      "justification_en": "The material highlights social reforms and legislation favourable to employees, but it does not describe benefits or work requirements for receiving them. That reformism allows only a very weak inference towards less conditional support; the lack of information about benefits leaves substantial uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material no menciona ayudas por nacimiento ni una política demográfica de la República. Las reformas sociales documentadas no bastan para inferir una postura concreta sobre incentivos públicos a la natalidad, por lo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The material mentions neither birth grants nor a demographic policy of the Republic. The documented social reforms are not enough to infer a specific position on public birth incentives, so uncertainty remains substantial on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no aporta una política sobre pensiones británicas ni una regla comparable de actualización. Las reformas sociales francesas no permiten deducir una preferencia entre mantener esa fórmula y ajustar las pensiones solo según los precios; el margen es amplio en ambas direcciones.",
+      "justification_en": "The material provides no policy on British pensions or a comparable uprating rule. French social reforms do not establish a preference between retaining that formula and uprating pensions only with prices; the margin is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -13,
+      "margin_left": 30,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La República impulsó reformas sociales y legislación más favorable a los empleados, lo que sugiere cierta inclinación a proteger ingresos frente a su erosión. El material no describe pensiones ni su actualización, así que esa conexión es indirecta y deja un margen amplio, algo mayor hacia la congelación.",
+      "justification_en": "The Republic pursued social reforms and legislation more favourable to employees, suggesting some inclination to protect incomes from erosion. The material does not describe pensions or their uprating, so this connection is indirect and leaves a broad margin, slightly wider towards a nominal freeze.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -17,
+      "margin_left": 31,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La adopción de legislación social favorable a los empleados muestra disposición a fijar protecciones mediante la ley, lo que apunta débilmente hacia garantías legales reforzadas. El material no trata de servicios turísticos ni de contratos de viaje, por lo que la incertidumbre sigue siendo amplia.",
+      "justification_en": "The adoption of social legislation favourable to employees shows a willingness to establish protections by law, weakly pointing towards stronger legal guarantees. The material does not address tourism services or travel contracts, so uncertainty remains substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material describe reformas democráticas y sociales, pero no aborda la violencia de pareja ni medidas jurídicas específicas para proteger a las mujeres. No permite establecer si la República habría preferido un régimen común o protección diferenciada, y la incertidumbre es amplia.",
+      "justification_en": "The material describes democratic and social reforms, but does not address intimate partner violence or specific legal protections for women. It cannot establish whether the Republic would have favoured a common legal regime or differentiated protection, leaving substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 18,
+      "margin_left": 34,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La República se organizó como régimen parlamentario y consolidó derechos de reunión y asociación, rasgos compatibles con garantías procesales antes de desalojar viviendas. El material no documenta procedimientos de desalojo ni protección de la vivienda, por lo que la inferencia es limitada y el margen amplio.",
+      "justification_en": "The Republic was organised as a parliamentary regime and consolidated rights of assembly and association, features compatible with due process before evictions. The material documents no eviction procedures or housing protections, so the inference is limited and the margin remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 37,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "El material menciona la Comuna de París y derechos de reunión, pero no especifica el equipamiento policial empleado para dispersar manifestaciones ni una política que lo limitara. Esos hechos no permiten fijar una posición concreta; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The material mentions the Paris Commune and rights of assembly, but specifies neither police equipment used to disperse demonstrations nor a policy restricting it. Those facts do not establish a specific position, leaving substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 16,
+      "margin_left": 30,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La estructura parlamentaria y el reconocimiento de derechos civiles sugieren que el poder público estaba sujeto a instituciones y normas, lo que inclina débilmente hacia exigir responsabilidad por actos ilícitos. El material no menciona demandas civiles contra agentes ni su inmunidad, así que la inferencia es incierta.",
+      "justification_en": "The parliamentary structure and recognition of civil rights suggest that public power was subject to institutions and rules, weakly favouring accountability for unlawful acts. The material says nothing about civil claims against officers or their immunity, so this inference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 84,
+      "margin_left": 10,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La Tercera República fue una república parlamentaria, con Cámara de Diputados y Senado como poder legislativo y un presidente como jefe del Estado; el material también describe una identidad democrática consolidada. Esto respalda claramente la selección del ejecutivo mediante instituciones representativas, aunque el presidente tenía funciones limitadas.",
+      "justification_en": "The Third Republic was a parliamentary republic, with a Chamber of Deputies and Senate as the legislature and a president as head of state; the material also describes a consolidated democratic identity. This strongly supports executive selection through representative institutions, although the president had a limited role.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic",
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material caracteriza al régimen como democrático y menciona derechos políticos, pero no indica la edad mínima para votar ni una propuesta de reducirla o aumentarla. La orientación republicana no basta para decidir este detalle, de modo que el margen es amplio a ambos lados.",
+      "justification_en": "The material characterises the regime as democratic and mentions political rights, but gives no voting age or proposal to raise or lower it. The republican orientation is not enough to decide this detail, so uncertainty is substantial on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 0,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material describe reformas sociales y expansión del Estado, pero no expone una respuesta presupuestaria ante recesiones ni una política de gasto contracíclico. No hay base suficiente para preferir recortes o expansión fiscal, por lo que la incertidumbre permanece amplia.",
+      "justification_en": "The material describes social reforms and an expanding state, but gives no recession response or countercyclical spending policy. There is not enough evidence to favour cuts or fiscal expansion, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no trata la tributación de alquileres ni ofrece una política fiscal que permita inferir el gravamen de esos ingresos. Las reformas sociales mencionadas no determinan el tratamiento tributario de propietarios arrendadores, así que la incertidumbre es amplia.",
+      "justification_en": "The material does not address rental taxation or provide a fiscal policy from which to infer the tax burden on that income. The social reforms mentioned do not determine the treatment of landlords, so uncertainty remains substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Aunque la República aprobó reformas sociales y legislación laboral, el material no informa sobre impuestos a los beneficios empresariales ni permite deducir su nivel. La regulación social por sí sola no aclara esta decisión fiscal, por lo que el margen es amplio en ambos sentidos.",
+      "justification_en": "Although the Republic adopted social reforms and labour legislation, the material gives no information about corporate profit taxes or their level. Social regulation alone does not settle this fiscal choice, leaving a broad margin in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": -19,
+      "margin_left": 36,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La República amplió el imperio colonial francés y estableció posesiones en África, lo que sugiere una orientación histórica favorable a mantener autoridad imperial antes que reconocer independencia colonial. No hay una postura documentada sobre el Sáhara Occidental ni sobre Marruecos, por lo que la inferencia es débil.",
+      "justification_en": "The Republic expanded the French colonial empire and established possessions in Africa, suggesting a historical inclination to retain imperial authority rather than recognise colonial independence. No position on Western Sahara or Morocco is documented, so the inference is weak.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic",
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -14,
+      "margin_left": 34,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La consolidación de la escuela pública y las reformas sociales muestran que el régimen aceptaba financiar servicios colectivos mediante instituciones públicas. Eso apunta débilmente a admitir financiación pública del deporte, pero el material no menciona deporte ni sus presupuestos, así que la incertidumbre es amplia.",
+      "justification_en": "The consolidation of public schooling and social reforms show that the regime accepted public institutions funding collective services. This weakly points towards allowing public funding for sport, but the material mentions neither sport nor its budgets, leaving substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -7,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material presenta a Francia como una nación política y describe una identidad republicana común, rasgos que podrían ser compatibles con una ciudadanía territorial. Sin embargo, no explica las reglas de nacionalidad ni la adquisición por nacimiento o ascendencia, así que no permite una conclusión firme.",
+      "justification_en": "The material presents France as a political nation and describes a shared republican identity, traits that could be compatible with territorial citizenship. However, it does not explain nationality rules or acquisition by birth or descent, so it cannot support a firm conclusion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 47,
+      "margin_left": 20,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "La República consolidó la escuela pública y promovió una identidad nacional política; ese proyecto estatal apunta a priorizar la lengua común del Estado en la enseñanza. El material no menciona políticas lingüísticas ni lenguas regionales de forma concreta, así que la conclusión sigue siendo una inferencia.",
+      "justification_en": "The Republic consolidated public schooling and promoted a political national identity; that state-building project points towards prioritising the state language in education. The material does not specifically mention language policy or regional languages, so this remains an inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no describe el sistema sanitario, los copagos ni la financiación de la atención médica. Las reformas sociales y educativas citadas no permiten inferir si la República favorecía atención sin pago directo o cobros amplios al paciente; la incertidumbre es amplia.",
+      "justification_en": "The material does not describe the health system, co-payments, or the funding of medical care. The social and educational reforms cited do not establish whether the Republic favoured care without direct charges or broad patient payments; uncertainty remains substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -4,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La identidad democrática republicana y la ampliación de derechos de asociación y reunión sugieren igualdad jurídica entre ciudadanos. A la vez, la expansión colonial descrita impide extender esa inferencia con seguridad a todas las minorías bajo dominio francés; no se detallan sus derechos, así que el margen es amplio.",
+      "justification_en": "The democratic republican identity and expansion of rights of association and assembly suggest legal equality among citizens. At the same time, the colonial expansion described prevents extending that inference confidently to all minorities under French rule; their rights are not detailed, leaving a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa",
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material documenta reformas republicanas y derechos civiles, pero no aborda el reconocimiento legal del género ni requisitos médicos para modificar el registro civil. No hay una posición concreta que pueda inferirse con seguridad, por lo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The material documents republican reforms and civil rights, but does not address legal gender recognition or medical requirements for changing civil records. No specific position can be inferred with confidence, so uncertainty is substantial in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Third_Republic"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 24,
+      "margin_left": 31,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La tradición republicana descrita promovió derechos democráticos y leyes de igualdad cívica, lo que sugiere cierta preferencia por el trato igual en espacios abiertos al público. El material no trata discriminación en servicios ni límites a proveedores, así que la postura concreta no está documentada.",
+      "justification_en": "The republican tradition described promoted democratic rights and laws supporting civic equality, suggesting some preference for equal treatment in public-facing services. The material does not address service discrimination or limits on providers, so the specific position is not documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tercera_República_francesa"
+      ]
+    }
+  }
+}

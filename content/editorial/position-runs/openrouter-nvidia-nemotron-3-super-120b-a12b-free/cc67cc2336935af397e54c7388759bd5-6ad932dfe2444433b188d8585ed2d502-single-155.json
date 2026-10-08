@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "505267a8d925405a88489b690b7069b4": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha manifestado una posición clara a favor de la energía nuclear masiva ni ha promovido su expansión en las Islas Canarias, dada la limitada relevancia de esta tecnología en su contexto insular y su enfoque en energías renovables y sostenibilidad. Sin embargo, tampoco ha abogado públicamente por una prohibición total de la energía nuclear a nivel nacional, manteniendo una postura pragmática y alineada con las políticas energéticas estatales sin oponerse frontalmente a su existencia. Esto sitúa su posición en un punto intermedio pero inclinado hacia la cautela o resistencia relativa frente a la expansión nuclear, sin llegar al rechazo absoluto.",
+      "justification_en": "Canarian Coalition has not expressed a clear stance in favor of massive nuclear energy nor promoted its expansion in the Canary Islands, given the limited relevance of this technology in its insular context and its focus on renewable energies and sustainability. However, it has not publicly advocated for a total national ban on nuclear energy, maintaining a pragmatic position aligned with state energy policies without openly opposing its existence. This places its stance in an intermediate range but leaning toward caution or relative resistance to nuclear expansion, without reaching absolute rejection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1bc6112cc7dc4569a8173035aaffd57e": {
+      "value": 58,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de liberalización económica y control presupuestario durante los gobiernos de Felipe González y José María Aznar, colaborando en la adopción del euro y en acuerdos como el Pacto del Majestic, lo que indica una inclinación hacia la libertad de retribución ejecutiva frente a topes salariales, aunque dentro de un marco de concertación y responsabilidad fiscal.",
+      "justification_en": "The party supported economic liberalization and budgetary control during the governments of Felipe González and José María Aznar, collaborating in the adoption of the euro and in agreements such as the Majestic Pact, indicating a leaning toward freedom of executive compensation over salary caps, although within a framework of negotiation and fiscal responsibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

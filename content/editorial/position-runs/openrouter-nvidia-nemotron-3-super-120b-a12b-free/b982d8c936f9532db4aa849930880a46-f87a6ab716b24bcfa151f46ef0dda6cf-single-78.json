@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0d689625877e46cd926b144c36c5a2c4": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El material muestra que Convergencia Democrática de Cataluña apoyó gobiernos socialistas y populares en asuntos estatales como la financiación autonómica y la adopción del euro, sin mencionar una postura específica sobre leyes de memoria histórica o justicia transicional. Su enfoque fue principalmente pragmático y centrado en la autonomía catalana, lo que sugiere una posición más alineada con la concordia que con la justicia transicional estricta, pero sin evidencia explícita de derogación de leyes de memoria.",
+      "justification_en": "The material shows that Democratic Convergence of Catalonia supported socialist and popular governments on state-level issues such as autonomic financing and euro adoption, without specifying a stance on historical memory laws or transitional justice. Its focus was mainly pragmatic and centered on Catalan autonomy, suggesting a position more aligned with concord than strict transitional justice, but without explicit evidence of repealing memory laws.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

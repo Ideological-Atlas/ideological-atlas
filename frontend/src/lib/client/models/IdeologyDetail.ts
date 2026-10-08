@@ -38,6 +38,18 @@ export type IdeologyDetail = {
    * Ideology Color Image
    */
   color?: string | null;
+  entity_type?: string;
+  stage_label?: string | null;
+  period_start?: number | null;
+  period_end?: number | null;
+  profile_status?: string;
+  wikidata_id?: string | null;
+  wikipedia_urls?: Record<string, string>;
+  image_alt?: string | null;
+  image_source?: string | null;
+  image_credit?: string | null;
+  image_license?: string | null;
+  image_is_editorial?: boolean;
   readonly axis_definitions: Array<IdeologyAxisDefinition>;
   readonly conditioner_definitions: Array<IdeologyConditionerDefinition>;
   readonly tags: Array<Tag>;

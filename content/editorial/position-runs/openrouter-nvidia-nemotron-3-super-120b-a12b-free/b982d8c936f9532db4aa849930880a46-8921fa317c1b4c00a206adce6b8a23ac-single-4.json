@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó gobiernos socialistas y del PP en materia económica, aceptando medidas de control presupuestario y liberalización, lo que refleja una preferencia por un Estado intervencionista pero no absoluto, compatible con la democracia y el autogobierno catalán. Su participación en pactos como el del Majestic y su rol en la financiación autonómica muestran aceptación de la planificación estatal dentro del marco constitucional, sin llegar a extremos de centralización ni anarquía.",
+      "justification_en": "Democratic Convergence of Catalonia supported socialist and PP governments on economic policy, accepting budgetary control and liberalization measures, reflecting a preference for an interventionist but not absolute state, compatible with democracy and Catalan self-government. Its role in pacts like the Majestic Pact and in developing autonomous financing shows acceptance of state planning within the constitutional framework, without extremes of centralization or anarchy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

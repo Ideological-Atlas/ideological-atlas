@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en las fuentes proporcionadas sobre la posición de Coalición Canaria respecto a la prohibición de contratos de prácticas no remunerados o la libertad de voluntariado corporativo. Por lo tanto, se asigna un valor neutro con amplio margen para reflejar la falta de evidencia documental específica.",
+      "justification_en": "There is no information in the provided sources about Coalición Canaria's stance on banning unpaid internship contracts versus freedom of corporate volunteering. Therefore, a neutral value is assigned with wide margins to reflect the absence of specific documentary evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

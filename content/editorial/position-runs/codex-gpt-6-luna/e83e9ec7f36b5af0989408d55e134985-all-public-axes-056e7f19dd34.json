@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "50a3ade4b6bd51baa52c61f2866a5032",
+  "entity_uuid": "e83e9ec7f36b5af0989408d55e134985",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -14,
+      "margin_left": 48,
+      "margin_right": 62,
+      "provenance": "family",
+      "justification_es": "El perfil de extrema derecha puede sugerir prioridad al orden y al castigo, pero el material no documenta una postura de PxC sobre reparación del daño o proporcionalidad penal; la inferencia es débil y deja amplia incertidumbre.",
+      "justification_en": "The far-right profile may suggest prioritising order and punishment, but the material does not document PxC's position on reparation or proportional punishment; this is a weak inference with substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 0,
+      "margin_left": 61,
+      "margin_right": 61,
+      "provenance": "family",
+      "justification_es": "La información describe la orientación política y la actividad electoral de PxC, pero no aporta indicios sobre la duración o revocabilidad de los mandatos judiciales; su perfil no permite inferir una preferencia concreta.",
+      "justification_en": "The information describes PxC's political orientation and electoral activity, but offers no evidence about the length or revocability of judicial tenure; its profile does not support a specific inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "1acb371bc65643bca00336183130df8c": {
+      "value": 0,
+      "margin_left": 64,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material no señala propuestas de PxC sobre la titularidad de la sanidad. Su carácter de partido de extrema derecha no basta para determinar si prefería provisión pública o privada, por lo que la posición queda abierta.",
+      "justification_en": "The material identifies no PxC proposals on healthcare ownership. Its far-right character alone cannot establish whether it preferred public or private provision, so the position remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "No constan posiciones de PxC sobre ecologismo, producción o límites ambientales. La información disponible sobre inmigración, islam e independencia catalana no permite inferir una preferencia en este eje.",
+      "justification_en": "No PxC positions on environmentalism, production, or environmental limits are documented. Its recorded positions on immigration, Islam, and Catalan independence do not establish a preference on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 68,
+      "margin_left": 17,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La oposición a la inmigración y al islam, junto con la caracterización de PxC como fuerza racista y xenófoba, respalda una posición hacia restringir derechos o trato igualitario de minorías, aunque no demuestra una propuesta legal general para cada grupo.",
+      "justification_en": "Opposition to immigration and Islam, alongside the description of PxC as racist and xenophobic, supports a position toward restricting minority equality, though it does not establish a general legal proposal for every group.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://es.wikipedia.org/wiki/Plataforma_per_Catalunya"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 31,
+      "margin_left": 46,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no menciona el aborto. La orientación de extrema derecha permite solo una inferencia tentativa hacia posiciones socialmente conservadoras y más restrictivas; no hay una postura de PxC documentada sobre su prohibición.",
+      "justification_en": "The material does not mention abortion. The far-right orientation permits only a tentative inference toward socially conservative and more restrictive positions; PxC's stance on prohibition is not documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": 0,
+      "margin_left": 54,
+      "margin_right": 56,
+      "provenance": "family",
+      "justification_es": "PxC se oponía a la independencia catalana, pero el material no vincula esa postura con políticas lingüísticas ni con imponer un idioma único. No es posible deducir su preferencia sobre protección lingüística activa.",
+      "justification_en": "PxC opposed Catalan independence, but the material does not connect that position to language policy or imposing a single language. Its preference on active linguistic protection cannot be inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://es.wikipedia.org/wiki/Plataforma_per_Catalunya"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": 39,
+      "margin_left": 40,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La oposición marcada de PxC al islam indica hostilidad hacia una práctica religiosa minoritaria, pero no consta que defendiera imponer una religión concreta. Esto sugiere menor apertura pluralista, con incertidumbre sobre su posición institucional.",
+      "justification_en": "PxC's strong opposition to Islam indicates hostility toward a minority religious practice, but there is no evidence it advocated imposing a specific religion. This suggests less pluralist openness, while its institutional position remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://es.wikipedia.org/wiki/Plataforma_per_Catalunya"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": 18,
+      "margin_left": 60,
+      "margin_right": 57,
+      "provenance": "family",
+      "justification_es": "No hay propuestas documentadas de PxC sobre pensiones. La etiqueta de extrema derecha podría apuntar débilmente a un menor compromiso con garantías universales, pero no permite afirmar que promoviera su eliminación.",
+      "justification_en": "No PxC proposals on pensions are documented. The far-right label may weakly suggest less commitment to universal guarantees, but it does not show that the party advocated eliminating pensions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": 73,
+      "margin_left": 17,
+      "margin_right": 14,
+      "provenance": "documented",
+      "justification_es": "PxC centró su agenda en controlar la inmigración y fue descrita como xenófoba y fuertemente contraria al islam. Esas posiciones favorecen claramente la asimilación frente al multiculturalismo, aunque no detallan un programa cultural completo.",
+      "justification_en": "PxC centred its agenda on controlling immigration and was described as xenophobic and strongly anti-Islamic. These positions clearly favour assimilation over multiculturalism, though they do not specify a complete cultural programme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://es.wikipedia.org/wiki/Plataforma_per_Catalunya"
+      ]
+    },
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": 22,
+      "margin_left": 59,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "El material no recoge políticas de PxC sobre alquileres ni vivienda. Su clasificación como partido de extrema derecha permite apenas inferir cierta inclinación al mercado, insuficiente para establecer su postura sobre controles estrictos de precios.",
+      "justification_en": "The material provides no PxC policies on rents or housing. Its classification as a far-right party permits only a slight inference of market preference, insufficient to establish its position on strict price controls.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 17,
+      "margin_left": 61,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "No se documenta ninguna postura de PxC sobre reparación de productos o propiedad intelectual. Una posible inclinación favorable al mercado basada en su familia política es demasiado indirecta para reducir la amplia incertidumbre.",
+      "justification_en": "No PxC position on product repair or intellectual property is documented. A possible market-friendly tendency inferred from its political family is too indirect to reduce the substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 67,
+      "margin_right": 67,
+      "provenance": "family",
+      "justification_es": "La información disponible no trata sobre sistemas de medida ni normas técnicas. Las posiciones de PxC sobre inmigración, islam e independencia no ofrecen una base razonable para inclinar este eje en una dirección.",
+      "justification_en": "The available information does not address measurement systems or technical standards. PxC's positions on immigration, Islam, and independence provide no sound basis for leaning in either direction on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 19,
+      "margin_left": 59,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "No constan propuestas de PxC sobre casas de apuestas o regulación del juego. La inferencia general de afinidad con el mercado no es específica y deja abierta la posibilidad de que defendiera restricciones por razones sociales.",
+      "justification_en": "No PxC proposals on betting shops or gambling regulation are documented. A general inference of market affinity is not specific and leaves open the possibility of restrictions on social grounds.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 16,
+      "margin_left": 60,
+      "margin_right": 61,
+      "provenance": "family",
+      "justification_es": "El material no aborda garantías comerciales ni protección al consumidor. La orientación política de PxC no determina una posición concreta sobre la duración de las garantías, así que cualquier preferencia de mercado es solo tentativa.",
+      "justification_en": "The material does not address commercial warranties or consumer protection. PxC's political orientation does not determine a specific position on warranty length, so any market preference is only tentative.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 13,
+      "margin_left": 60,
+      "margin_right": 61,
+      "provenance": "family",
+      "justification_es": "No hay información sobre telemarketing ni llamadas comerciales. El perfil de PxC no permite deducir si habría favorecido prohibiciones para proteger a consumidores o libertad comercial más amplia.",
+      "justification_en": "There is no information about telemarketing or commercial calls. PxC's profile does not show whether it would favour bans to protect consumers or broader commercial freedom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": 12,
+      "margin_left": 60,
+      "margin_right": 61,
+      "provenance": "family",
+      "justification_es": "El material no menciona etiquetado nutricional ni regulación alimentaria. La adscripción de PxC a la extrema derecha no basta para inferir una preferencia concreta entre obligaciones informativas y decisiones voluntarias.",
+      "justification_en": "The material does not mention nutritional labelling or food regulation. PxC's far-right affiliation is not enough to infer a specific preference between mandatory information and voluntary choices.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 18,
+      "margin_left": 61,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "No consta una postura de PxC sobre obsolescencia programada o libertad de fabricación. Una inclinación hipotética hacia menos regulación económica no está respaldada por una propuesta específica y mantiene un margen amplio.",
+      "justification_en": "No PxC position on planned obsolescence or manufacturing freedom is documented. A hypothetical preference for less economic regulation is unsupported by a specific proposal and leaves a wide margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 18,
+      "margin_left": 60,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "No hay evidencia sobre publicidad de alimentos o libertad de expresión comercial en el programa de PxC. Su orientación general no permite decidir si habría apoyado restricciones sanitarias o una libertad publicitaria amplia.",
+      "justification_en": "There is no evidence about food advertising or commercial speech in PxC's programme. Its general orientation does not establish whether it would support health restrictions or broad advertising freedom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 15,
+      "margin_left": 61,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La documentación no trata sobre cajas de botín ni mecanismos de azar. La familia política de PxC no ofrece una señal suficientemente concreta para determinar si habría defendido su prohibición o una libertad comercial amplia.",
+      "justification_en": "The documentation does not address loot boxes or gambling mechanisms. PxC's political family offers no sufficiently specific signal to determine whether it would favour prohibition or broad commercial freedom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -8,
+      "margin_left": 57,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "PxC era un partido nacionalista español y su historia incluye una alianza con Vox, rasgos compatibles con cooperación política, pero no documentan una doctrina de alianzas exteriores; la preferencia internacional queda incierta.",
+      "justification_en": "PxC was a Spanish nationalist party and its history includes a merger with Vox, traits compatible with political cooperation but not evidence of a foreign alliance doctrine; its international preference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 29,
+      "margin_left": 51,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se describen propuestas de PxC sobre fuerzas armadas o gasto militar. Su orientación nacionalista y de extrema derecha permite una inferencia débil hacia un Estado más fuerte, pero no acredita un programa de militarización.",
+      "justification_en": "No PxC proposals on armed forces or military spending are described. Its nationalist and far-right orientation permits a weak inference toward a stronger state, but does not establish a militarisation programme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 14,
+      "margin_left": 59,
+      "margin_right": 61,
+      "provenance": "family",
+      "justification_es": "El material no informa sobre formación militar civil obligatoria. Aunque el nacionalismo puede asociarse a énfasis en deberes cívicos, esa característica no demuestra que PxC apoyara la instrucción militar para civiles.",
+      "justification_en": "The material gives no information about mandatory civil military training. Although nationalism can be associated with emphasis on civic duties, that trait does not show PxC supported military instruction for civilians.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 0,
+      "margin_left": 63,
+      "margin_right": 64,
+      "provenance": "family",
+      "justification_es": "No hay información sobre intervenciones militares exteriores ni neutralidad. El nacionalismo español y la oposición a la independencia catalana no permiten inferir una postura específica sobre conflictos fuera del país.",
+      "justification_en": "There is no information about foreign military interventions or neutrality. Spanish nationalism and opposition to Catalan independence do not establish a specific position on conflicts abroad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    }
+  }
+}

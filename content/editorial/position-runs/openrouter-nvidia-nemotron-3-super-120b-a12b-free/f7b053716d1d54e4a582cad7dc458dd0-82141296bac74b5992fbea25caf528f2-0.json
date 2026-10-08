@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como una coalición de izquierda abertzale que apoyaba la independencia y el socialismo para Euskal Herria, lo que indica una preferencia por mecanismos de decisión basados en la representación política y el mandato popular obtenido mediante elecciones, en contraste con la designación técnica. Su participación en elecciones y su rechazo a ocupar escaños en algunas instituciones reflejan una tensión entre el mandato electoral y la crítica a las instituciones estatales, pero su estructura interna y su práctica electoral demuestran una inclinación hacia la legitimación mediante el voto popular más que por criterios técnicos.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale coalition supporting independence and socialism for Euskal Herria, indicating a preference for decision-making based on political representation and popular mandate obtained through elections, as opposed to technical appointment. Its participation in elections and its refusal to occupy seats in some institutions reflect a tension between electoral mandate and criticism of state institutions, but its internal structure and electoral practice demonstrate an inclination toward legitimacy through popular vote rather than technical criteria.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como organización de izquierda abertzale con raíces en movimientos sociales y juveniles, Herri Batasuna mostró afinidad con posturas progresistas que favorecen la ampliación de la participación política, incluyendo la reducción de la edad mínima para votar como medio de empoderar a sectores jóvenes y populares. Aunque no hay un registro explícito de su posición sobre este tema, su ideología y su base social respaldan una inclinación hacia la reducción de la edad mínima como expresión de su compromiso con la inclusión y la democratización radical.",
+      "justification_en": "As a left-wing abertzale organization with roots in social and youth movements, Herri Batasuna showed affinity with progressive stances favoring expanded political participation, including reducing the minimum voting age as a means of empowering youth and popular sectors. Although there is no explicit record of its position on this issue, its ideology and social base support an inclination toward reducing the minimum voting age as an expression of its commitment to inclusion and radical democratization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna, como coalición de partidos de izquierda abertzale, tendía a favorecer listas electorales abiertas o flexibles que permitieran la valoración individual de los candidatos, reflejando su énfasis en la militancia y la relación directa con la base social, más que en la estricta disciplina de partido. Aunque participó en coaliciones como Euskal Herritarrok, su estructura interna y su cultura política sugieren una preferencia por la autonomía del candidato frente a la dirección centralizada, lo que se alinea con listas abiertas.",
+      "justification_en": "Herri Batasuna, as a coalition of left-wing abertzale parties, tended to favor open or flexible electoral lists allowing individual assessment of candidates, reflecting its emphasis on militancy and direct relationship with the social base, rather than strict party discipline. Although it participated in coalitions like Euskal Herritarrok, its internal structure and political culture suggest a preference for candidate autonomy over centralized direction, aligning with open lists.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna operó en un contexto de conflicto y represión estatal, lo que llevó a una cierta reserva en la divulgación de sus agendas y reuniones oficiales, especialmente debido a la persecución policial y judicial. Sin embargo, su participación en instituciones democráticas y su presencia pública en actos y mítines indican un compromiso parcial con la transparencia. La evidencia sugiere una posición intermedia, con tendencia a la privacidad en asuntos sensibles pero no un rechazo absoluto a la publicidad.",
+      "justification_en": "Herri Batasuna operated in a context of state conflict and repression, leading to some reserve in disclosing its agendas and official meetings, especially due to police and judicial persecution. However, its participation in democratic institutions and public presence in acts and rallies indicate a partial commitment to transparency. The evidence suggests an intermediate position, with a tendency toward privacy in sensitive matters but not an absolute rejection of publicity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna promovió la abstención activa en ciertas elecciones, como en las elecciones generales españolas de 2000, donde apoyó la no participación como forma de protesta contra el sistema político español y su falta de reconocimiento al derecho a autodeterminación. Esta postura refleja una preferencia por la abstención activa permitida como herramienta política legítima, en contraste con el voto obligatorio sancionable, que consideran antidemocrático y coercitivo en un contexto de negación de derechos nacionales.",
+      "justification_en": "Herri Batasuna promoted active abstention in certain elections, such as in the 2000 Spanish general elections, where it supported non-participation as a form of protest against the Spanish political system and its lack of recognition of the right to self-determination. This stance reflects a preference for allowed active abstention as a legitimate political tool, in contrast to sanctionable mandatory voting, which they view as antidemocratic and coercive in a context of denial of national rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna, como organización vinculada a la lucha por la independencia y crítica del sistema judicial español, mantuvo una postura firme contra la corrupción institucional y apoyó medidas de accountability política. Aunque no hay un registro explícito de su posición sobre la inhabilitación perpetua por corrupción, su ideología de izquierda abertzale y su discurso ético-político favorecen sanciones severas contra la corrupción, especialmente cuando afecta instituciones públicas y vulnera los derechos populares, lo que se interpreta como apoyo a la inhabilitación perpetua como medida de justicia y prevención.",
+      "justification_en": "Herri Batasuna, as an organization linked to the struggle for independence and critical of the Spanish judicial system, maintained a firm stance against institutional corruption and supported political accountability measures. Although there is no explicit record of its position on perpetual disqualification for corruption, its left-wing abertzale ideology and ethical-political discourse favor severe sanctions against corruption, especially when it affects public institutions and violates popular rights, which is interpreted as support for perpetual disqualification as a measure of justice and prevention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna, como organización independentista y de izquierda abertzale, rechazó las estructuras estatales españolas, incluyendo instituciones como el Senado y, por extensión, órganos similares a la Cámara de los Lores, que consideró antidemocráticas y heredadas del régimen. Su objetivo era la construcción de un Estado vasco basado en la soberanía popular y la igualdad, lo que implica la abolición de cámaras no electas y privilegiadas. Esta posición se alinea claramente con la abolición de la Cámara de los Lores como símbolo de una democracia representativa y igualitaria.",
+      "justification_en": "Herri Batasuna, as an independentist and left-wing abertzale organization, rejected Spanish state structures, including institutions like the Senate and, by extension, organs similar to the House of Lords, which it considered undemocratic and inherited from the regime. Its goal was the construction of a Basque state based on popular sovereignty and equality, implying the abolition of unelected and privileged chambers. This position clearly aligns with the abolition of the House of Lords as a symbol of representative and egalitarian democracy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna criticó sistemáticamente los privilegios judiciales de los políticos españoles, incluyendo los aforamientos, que consideró instrumentos de impunidad y protección de élites frente a la justicia. Su discurso denunció el uso de fueros y privilegios para evitar responsabilidad política y judicial, especialmente en casos de corrupción o violaciones de derechos. Esta postura refleja un apoyo claro a la eliminación total de aforamientos como medida de igualdad ante la ley y control democrático del poder.",
+      "justification_en": "Herri Batasuna systematically criticized judicial privileges of Spanish politicians, including immunities, which it considered instruments of impunity and protection of elites before justice. Its discourse denounced the use of fueros and privileges to avoid political and judicial responsibility, especially in cases of corruption or human rights violations. This stance reflects clear support for the total elimination of immunities as a measure of equality before the law and democratic control of power.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

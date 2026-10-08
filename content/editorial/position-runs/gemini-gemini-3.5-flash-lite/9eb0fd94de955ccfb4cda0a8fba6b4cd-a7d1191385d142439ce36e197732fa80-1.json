@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "0208b14277c35e5ea23f647c769de849",
+  "entity_uuid": "9eb0fd94de955ccfb4cda0a8fba6b4cd",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como figura prominente del partido político Podemos y actual eurodiputada en el Parlamento Europeo, la trayectoria e ideología de la entidad se sitúan en el ámbito de la integración y el marco de las instituciones de la Unión Europea, sin un enfoque explícito en los debates puramente mercantiles del Brexit, alineándose con las posturas europeístas generales de su grupo político en la cámara comunitaria. El margen refleja la inferencia indirecta a partir de su familia política ante la ausencia de declaraciones específicas sobre estandarización post-Brexit.",
+      "justification_en": "As a prominent figure of the Podemos party and a member of the European Parliament, the entity's trajectory and ideology are situated within the framework of European Union integration and institutions, without an explicit focus on post-Brexit trade divergences, aligning generally with the pro-European stances of her political group in the community chamber. The margin reflects indirect inference from her political family given the lack of specific statements on post-Brexit standardization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero",
+        "https://en.wikipedia.org/wiki/Irene_Montero",
+        "https://www.wikidata.org/wiki/Q21706297"
+      ]
+    }
+  }
+}

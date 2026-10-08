@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "cf0ae23d924151a588f7d40256292632",
+  "entity_uuid": "4afce02059a455368aa3dbeaed0cbeb8",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su trayectoria documentada es la de un dirigente sindical, pero el material no recoge declaraciones suyas sobre la policía ni sobre abolir las fuerzas de seguridad. La posición centrada es una inferencia débil a partir de ese perfil; la falta de evidencia deja amplio margen a ambos lados.",
+      "justification_en": "The documented record describes him as a trade union leader, but contains no statements on policing or abolishing security forces. A position near the centre is a weak inference from that profile; the lack of direct evidence leaves substantial uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Pepe_Álvarez"
+      ]
+    }
+  }
+}

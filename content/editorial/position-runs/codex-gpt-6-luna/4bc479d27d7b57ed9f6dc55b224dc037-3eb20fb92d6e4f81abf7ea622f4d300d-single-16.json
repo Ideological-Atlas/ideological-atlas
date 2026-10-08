@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": 22,
+      "margin_left": 24,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Su identificación como partido de extrema derecha y nacionalista identitario permite inferir una posible preferencia por ayudas económicas selectivas frente a una renta universal, pero no documenta una postura concreta sobre estas políticas. La falta de propuestas económicas en el material deja considerable incertidumbre, especialmente hacia el polo de ausencia de ayudas estatales.",
+      "justification_en": "Its identification as a far-right, identity-nationalist party supports an inference of possible preference for selective economic aid over universal income, but does not document a specific position on these policies. The material contains no economic proposals, leaving considerable uncertainty, especially toward the pole of no state aid.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

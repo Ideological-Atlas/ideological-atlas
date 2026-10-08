@@ -1,0 +1,9 @@
+{
+  "id": "bf27f66775315fdf95ad7cb9a1c9cb35",
+  "name": "Oriol Junqueras",
+  "reference": "content/fixtures/connected-media/bf27f66775315fdf95ad7cb9a1c9cb35-original.jpg",
+  "prompt": "Use case: identity-preserve. Create one refined editorial portrait of Oriol Junqueras for an educational political encyclopedia, using the supplied photograph strictly as identity reference. Preserve actual face shape, hairline, hairstyle, eyes, nose, mouth, age, expression, beard, glasses and clothing. Highly recognizable black-and-white portrait, realistic proportions, fine pencil and ink shading and grayscale tonal modelling. Isolated head and shoulders only. Square composition, centered bust, whole hair visible, generous 6% margin above and beside head, shoulders tapering at bottom. Detailed face clearly readable at thumbnail size. Output transparent PNG with genuine alpha channel for ALL background pixels. Keep face, clothing, white highlights and grayscale subject fully opaque. No scenery, hands, microphones, other people, text, border, watermark, coloured pixels or checkerboard pattern. Neutral documentary treatment.",
+  "tool": "built-in image_gen",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-613345f8-d053-4f1a-803a-83baa33be89c.png",
+  "status": "generated"
+}

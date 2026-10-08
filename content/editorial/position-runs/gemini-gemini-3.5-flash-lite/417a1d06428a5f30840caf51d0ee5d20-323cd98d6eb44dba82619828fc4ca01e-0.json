@@ -1,0 +1,79 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Desde su fundación tras la crisis, la formación aboga por la intervención pública en el mercado inmobiliario, la creación de parques de vivienda pública y la protección social frente a los desahucios, situándose defensora de la función social y el acceso habitacional protegido más que de la plena propiedad de mercado. El margen de incertidumbre contempla los matices internos sobre los regímenes de tenencia preferentes en sus propuestas habitacionales.",
+      "justification_en": "Since its post-crisis foundation, the party has advocated for public intervention in the housing market, the creation of public housing reserves, and social protection against evictions, favoring social function and protected access over full market ownership. The margin of uncertainty reflects internal nuances regarding preferred tenure regimes in housing policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -85,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La organización mantiene una postura de defensa radical de los servicios públicos esenciales y la gestión directa estatal frente a la privatización de infraestructuras y recursos estratégicos, conforme a sus postulados de izquierda alternativa. El margen refleja que las políticas concretas de infraestructuras dependen a menudo de los pactos de gobierno con otras fuerzas aliadas.",
+      "justification_en": "The organization maintains a steadfast stance defending essential public services and direct state management against privatization of infrastructure and strategic resources, in line with its alternative left tenets. The margin reflects that specific infrastructure policies often depend on coalition agreements with allied forces.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Las propuestas programáticas del partido rechazan la desregulación urbanística liberal, apostando por un fuerte control público del suelo y la planificación orientada al interés social y general, según se desprende de sus documentos fundacionales y medidas económicas. El margen responde a la variabilidad en la aplicación territorial de estas políticas según las alianzas autonómicas.",
+      "justification_en": "The party's programmatic proposals reject liberal urban deregulation, opting for strong public land control and planning oriented toward the social and general interest, as seen in its foundational documents and economic measures. The margin accounts for variability in regional implementation depending on local alliances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Dentro de la familia política de la izquierda anticapitalista y ecologista, se prioriza el transporte público de proximidad y la cohesión territorial ferroviaria frente a modelos radiales centralizados, aunque los textos específicos no detallan minuciosamente este eje técnico. El amplio margen refleja la escasa explicitación de preferencias ferroviarias específicas en el corpus fundacional disponible.",
+      "justification_en": "Within the anti-capitalist and ecologist political family, priority is given to proximity public transport and territorial railway cohesion over centralized radial models, although specific texts do not detail this technical axis exhaustively. The broad margin reflects the limited explicit mention of specific rail preferences in the foundational corpus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Al tratarse de una entidad de ámbito español, no se pronuncia de forma directa sobre grandes proyectos ferroviarios de otros estados como el británico, pero su enfoque general prioriza la inversión social y la sostenibilidad ambiental frente a grandes obras faraónicas. El margen expresa la extrapolación indirecta desde su ideario ecologista general.",
+      "justification_en": "Being a Spanish-scope entity, it does not directly rule on major foreign railway projects like the British one, but its general approach prioritizes social investment and environmental sustainability over megaprojects. The margin expresses indirect extrapolation from its general environmentalist ideology.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -70,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Su modelo económico y político defiende el control democrático de la economía y la intervención estatal en la ordenación territorial frente al urbanismo de mercado y la especulación inmobiliaria denunciada desde sus orígenes. El margen contempla las limitaciones competenciales de los diferentes niveles institucionales en los que ha participado.",
+      "justification_en": "Its economic and political model defends democratic control of the economy and state intervention in territorial ordering against market-driven urbanism and real estate speculation denounced since its origins. The margin accounts for the jurisdictional limitations of the different institutional levels in which it has participated.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

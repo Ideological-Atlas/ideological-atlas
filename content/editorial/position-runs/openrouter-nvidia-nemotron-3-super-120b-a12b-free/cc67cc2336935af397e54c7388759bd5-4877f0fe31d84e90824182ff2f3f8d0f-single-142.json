@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas sociales progresistas, como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una inclinación hacia medidas de protección social, aunque no ha defendido explícitamente un Ingreso Mínimo Vital perpetuo. Su enfoque es reformista dentro del Estado español, no abolitionista de ayudas individuales, lo que sitúa su posición en el centro-izquierda del eje sin llegar al extremo izquierdo.",
+      "justification_en": "The Canarian Coalition supports progressive social policies such as the euthanasia law and the 'only yes means yes' law, indicating a leaning toward social protection measures, though it has not explicitly defended a perpetual Minimum Vital Income. Its approach is reformist within the Spanish state, not abolitionist of individual aid, placing its position in the center-left of the axis without reaching the extreme left.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

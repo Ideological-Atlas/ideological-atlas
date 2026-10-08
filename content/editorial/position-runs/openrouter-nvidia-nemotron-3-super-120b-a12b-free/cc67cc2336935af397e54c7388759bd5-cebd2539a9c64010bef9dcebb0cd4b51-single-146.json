@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y ha apoyado leyes como la de eutanasia y el 'sólo sí es sí', lo que indica una postura laica en asuntos sociales y educativos. Sin embargo, su defensa de la Constitución y la monarquía, junto con su carácter centrista y su historial de acuerdos con el PP, sugiere que no adopta una laicidad excluyente. La evidencia muestra un apoyo a políticas sociales progresistas sin una oposición explícita a la educación religiosa confesional en los centros concertados.",
+      "justification_en": "Canarian Coalition defines itself as progressive and has supported laws such as euthanasia and the 'only yes means yes' law, indicating a secular stance on social and educational issues. However, its defence of the Constitution and the monarchy, together with its centrist character and history of agreements with the PP, suggests it does not adopt an exclusionary secularism. The evidence shows support for progressive social policies without explicit opposition to religious confessional education in state-funded private schools.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

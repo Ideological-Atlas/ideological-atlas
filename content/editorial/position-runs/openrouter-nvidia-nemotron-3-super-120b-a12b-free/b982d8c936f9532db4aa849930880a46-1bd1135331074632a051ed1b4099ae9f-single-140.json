@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición moderada en materia sindical, apoyando el diálogo social y la negociación colectiva durante su etapa en CiU, especialmente en los gobiernos de coalición con el PSOE y el PP, sin favorecer ni la sindicación forzada ni su prohibición total, sino un marco de relaciones laborales basado en acuerdos interprofesionales y autonomía de las partes.",
+      "justification_en": "The party maintained a moderate stance on unionization, supporting social dialogue and collective bargaining during its CiU phase, especially in coalition governments with the PSOE and PP, without favoring either forced unionization or total prohibition, but rather a framework of labor relations based on interprofessional agreements and party autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

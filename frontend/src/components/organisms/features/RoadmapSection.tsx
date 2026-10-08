@@ -1,58 +1,81 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
-import { motion } from 'framer-motion';
-import { RoadmapCard } from '@/components/molecules/RoadmapCard';
-import { VolunteerCallout } from '@/components/molecules/VolunteerCallout';
+import { useLocale, useTranslations } from 'next-intl';
+import { Link } from '@/components/atoms/SmartLink';
+import { Button } from '@/components/atoms/Button';
+
+const catalogueCategories = [
+  { id: 'thought', icon: 'auto_stories' },
+  { id: 'movement', icon: 'groups' },
+  { id: 'organisation', icon: 'account_balance' },
+  { id: 'figure', icon: 'person' },
+  { id: 'regime', icon: 'history_edu' },
+] as const;
 
 export function RoadmapSection() {
   const t = useTranslations('FeaturesPage');
-
-  const roadmapItems = [
-    { id: 'dashboard', icon: 'query_stats', delay: 0.2 },
-    { id: 'countries', icon: 'public', delay: 0.3 },
-    { id: 'community', icon: 'groups', delay: 0.4 },
-    { id: 'ai', icon: 'psychology', delay: 0.5 },
-    { id: 'mobile', icon: 'smartphone', delay: 0.6 },
-  ];
+  const locale = useLocale();
 
   return (
-    <div className="grid gap-12 lg:grid-cols-2">
-      <motion.div
-        initial={{ opacity: 0, x: -50 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
-        className="flex flex-col justify-center"
-      >
-        <h2 className="text-foreground mb-4 text-3xl font-black tracking-tight md:text-4xl">{t('roadmap_title')}</h2>
-        <p className="text-muted-foreground text-lg">{t('roadmap_subtitle')}</p>
-
-        <div className="from-secondary/50 to-background mt-8 hidden h-64 w-full overflow-hidden rounded-2xl bg-gradient-to-br p-1 lg:block">
-          <div className="bg-background/50 relative h-full w-full rounded-xl backdrop-blur-3xl">
-            <div className="bg-primary/20 absolute top-10 left-10 h-32 w-32 animate-pulse rounded-full blur-3xl" />
-            <div className="bg-accent/20 absolute right-10 bottom-10 h-40 w-40 animate-pulse rounded-full blur-3xl delay-700" />
+    <section className="grid min-w-0 gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
+      <article className="border-border bg-card min-w-0 rounded-3xl border p-7 md:p-9">
+        <div className="mb-9 flex items-start justify-between gap-6">
+          <div>
+            <p className="text-primary mb-3 text-xs font-bold tracking-[0.16em] uppercase">{t('catalogue_kicker')}</p>
+            <h2 className="text-foreground text-3xl leading-tight font-black tracking-tight md:text-4xl">
+              {t('catalogue_title')}
+            </h2>
           </div>
+          <span className="material-symbols-outlined text-primary/70 hidden text-4xl sm:block">account_tree</span>
         </div>
-      </motion.div>
 
-      <div className="relative">
-        <div className="bg-border/50 absolute top-4 bottom-10 left-[19px] w-0.5" />
+        <p className="text-muted-foreground max-w-2xl text-lg leading-7">{t('catalogue_subtitle')}</p>
 
-        <div className="flex flex-col gap-2">
-          {roadmapItems.map(item => (
-            <RoadmapCard
-              key={item.id}
-              title={t(`upcoming.${item.id}.title`)}
-              description={t(`upcoming.${item.id}.desc`)}
-              icon={item.icon}
-              delay={item.delay}
-            />
+        <div className="mt-8 grid gap-3 sm:grid-cols-2">
+          {catalogueCategories.map(category => (
+            <div
+              key={category.id}
+              className="border-border/80 bg-background/60 flex min-w-0 items-center gap-3 rounded-2xl border px-4 py-3"
+            >
+              <span className="text-primary material-symbols-outlined text-xl">{category.icon}</span>
+              <span className="text-foreground text-sm font-bold">{t(`catalogue_categories.${category.id}`)}</span>
+            </div>
           ))}
         </div>
 
-        <VolunteerCallout />
-      </div>
-    </div>
+        <Link
+          href={`/${locale}/encyclopedia`}
+          className="text-primary mt-8 inline-flex items-center gap-2 text-sm font-bold hover:underline"
+        >
+          {t('catalogue_cta')}
+          <span className="material-symbols-outlined text-base">arrow_forward</span>
+        </Link>
+      </article>
+
+      <article className="border-border bg-secondary/30 flex min-w-0 flex-col justify-between rounded-3xl border p-7 md:p-9">
+        <div>
+          <div className="bg-accent-strong/10 text-accent-strong mb-7 flex h-12 w-12 items-center justify-center rounded-2xl">
+            <span className="material-symbols-outlined text-2xl">policy</span>
+          </div>
+          <h2 className="text-foreground text-2xl leading-tight font-black md:text-3xl">{t('trust_title')}</h2>
+          <p className="text-muted-foreground mt-4 leading-7">{t('trust_desc')}</p>
+        </div>
+
+        <div className="border-border mt-8 space-y-4 border-t pt-6">
+          {(['privacy', 'method', 'open'] as const).map(point => (
+            <div key={point} className="flex gap-3">
+              <span className="material-symbols-outlined text-accent-strong mt-0.5 text-lg">verified</span>
+              <p className="text-muted-foreground text-sm leading-6">{t(`trust_points.${point}`)}</p>
+            </div>
+          ))}
+        </div>
+
+        <Link href={`/${locale}/about`} className="mt-8">
+          <Button variant="outline" className="w-full">
+            {t('trust_cta')}
+          </Button>
+        </Link>
+      </article>
+    </section>
   );
 }

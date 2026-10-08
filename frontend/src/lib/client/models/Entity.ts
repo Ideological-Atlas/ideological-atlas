@@ -1,0 +1,50 @@
+/* generated using openapi-typescript-codegen -- do not edit */
+/* istanbul ignore file */
+/* tslint:disable */
+/* eslint-disable */
+import type { Media } from './Media';
+export type Entity = {
+  uuid: string;
+  entity_type: Entity.entity_type;
+  name_es: string;
+  name_en: string;
+  aliases?: Array<string>;
+  description_es: string;
+  description_en: string;
+  description_neutral_es?: string;
+  description_neutral_en?: string;
+  description_supporter_es?: string;
+  description_supporter_en?: string;
+  description_detractor_es?: string;
+  description_detractor_en?: string;
+  perspectives_source_uuid?: string | null;
+  traditions?: Array<string>;
+  topics?: Array<string>;
+  places?: Array<string>;
+  period_start?: number | null;
+  period_end?: number | null;
+  color?: string;
+  status?: Entity.status;
+  wikidata_id?: string | null;
+  wikipedia_urls?: Record<string, string>;
+  wikipedia_checked?: string | null;
+  media?: Media | null;
+  source_ids?: Array<string>;
+  editorial_note?: string;
+  redirect_uuid?: string | null;
+};
+export namespace Entity {
+  export enum entity_type {
+    PENSAMIENTO = 'pensamiento',
+    MOVIMIENTO = 'movimiento',
+    ORGANIZACION = 'organizacion',
+    FIGURA = 'figura',
+    REGIMEN = 'regimen',
+  }
+  export enum status {
+    DRAFT = 'draft',
+    REVIEWED = 'reviewed',
+    PUBLISHED = 'published',
+    RETIRED = 'retired',
+  }
+}

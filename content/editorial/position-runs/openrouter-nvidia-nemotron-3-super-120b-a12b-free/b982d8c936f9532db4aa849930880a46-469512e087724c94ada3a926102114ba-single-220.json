@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó políticas de colaboración con gobiernos estatales tanto socialistas como del PP para desarrollar el Estado autonómico y financiación, indicando apertura a interdependencia económica y no priorizando autarquía agrícola. Su enfoque fue integrar Cataluña en estructuras estatales y europeas, no aislarla en producción alimentaria. La evidencia muestra cooperación con gobiernos centrales en materias de financiación y euro, sin menciones de políticas de autarquía alimentaria.",
+      "justification_en": "Democratic Convergence of Catalonia supported cooperation with both socialist and PP state governments to develop the autonomic state and financing, indicating openness to economic interdependence and not prioritizing agricultural autarky. Its approach was to integrate Catalonia into state and European structures, not to isolate it in food production. Evidence shows cooperation with central governments on financing and euro adoption, without mentions of food sovereignty policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

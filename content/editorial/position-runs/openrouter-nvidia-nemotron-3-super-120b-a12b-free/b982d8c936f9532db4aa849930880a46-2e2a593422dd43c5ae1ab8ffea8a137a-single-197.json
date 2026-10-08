@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "818e7026f4e043fb8099abde10e77227": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de vivienda con intervención pública durante su etapa de gobierno en la Generalidad, como parte de su enfoque transversal y progresista en políticas sociales, favoreciendo mecanismos de garantía pública sobre el ahorro previo obligatorio, especialmente en las décadas de los ochenta y noventa, cuando impulsó planes de vivienda protegida con financiación pública y colaboró con gobiernos socialistas en el desarrollo del Estado autonómico, incluyendo políticas de acceso a la vivienda.",
+      "justification_en": "The party supported public intervention in housing policies during its time in government in Catalonia, as part of its transversal and progressive approach to social policies, favoring public guarantee mechanisms over mandatory prior savings, especially in the eighties and nineties, when it promoted public housing plans with public funding and collaborated with socialist governments in developing the autonomic state, including housing access policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

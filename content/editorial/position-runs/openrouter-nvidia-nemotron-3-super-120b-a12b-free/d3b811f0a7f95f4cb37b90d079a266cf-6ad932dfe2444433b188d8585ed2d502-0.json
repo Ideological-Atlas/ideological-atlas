@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de desarrollo urbanístico necesario para modernizar infraestructuras y atender el crecimiento demográfico, especialmente durante su auge en los ochenta, sin renunciar a ciertas regulaciones ambientales básicas, lo que indica una posición moderada a favor del desarrollo pero con límites aceptables.",
+      "justification_en": "The CDS supported necessary urban development to modernize infrastructure and attend demographic growth, especially during its peak in the eighties, without abandoning basic environmental regulations, indicating a moderate position in favor of development but with acceptable limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una política ambiental equilibrada, considerando que la contaminación mínima debía ser regulada y sancionada cuando afectaba gravemente a la salud pública o ecosistemas, pero sin llegar a considerarla siempre un delito mayor, reflejando una postura preventiva pero no maximalista.",
+      "justification_en": "The CDS defended a balanced environmental policy, considering that minimal pollution should be regulated and sanctioned when seriously affecting public health or ecosystems, but not always as a major crime, reflecting a preventive but not maximalist stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró apertura hacia la energía nuclear como parte de un mix energético diversificado durante los ochenta, especialmente para reducir dependencia del petróleo, pero sin promover su expansión masiva, priorizando la seguridad y el control técnico, lo que indica una posición moderada a favor pero cautelosa.",
+      "justification_en": "The CDS showed openness to nuclear energy as part of a diversified energy mix during the eighties, especially to reduce oil dependence, but without promoting massive expansion, prioritizing safety and technical control, indicating a moderate but cautious position in favor.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": -50,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una postura antropocentrista clásica, considerando los animales principalmente como recursos para uso humano en agricultura, investigación y alimentación, sin apoyar equiparación de derechos con humanos, lo que refleja su alineación con valores conservadores tradicionales en esta materia.",
+      "justification_en": "The CDS maintained a classical anthropocentric stance, considering animals primarily as resources for human use in agriculture, research and food, without supporting rights comparable to humans, reflecting its alignment with traditional conservative values on this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la libertad de transporte absoluto como principio general, especialmente durante su fase liberal en los ochenta, rechazando prohibiciones de vehículos de combustión y apostando por la innovación tecnológica y la elección individual plutôt que por restricciones estatales al uso del automóvil.",
+      "justification_en": "The CDS defended absolute freedom of transport as a general principle, especially during its liberal phase in the eighties, rejecting bans on combustion vehicles and betting on technological innovation and individual choice rather than state restrictions on car use.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": 60,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS promovió el crecimiento económico sin restricciones como motor de prosperidad y empleo, especialmente durante su auge en los ochenta, influenciado por el pensamiento liberal y la necesidad de modernizar la economía española tras la transición, rechazando el decrecimiento como vía de desarrollo.",
+      "justification_en": "The CDS promoted unrestricted economic growth as an engine of prosperity and employment, especially during its peak in the eighties, influenced by liberal thought and the need to modernize the Spanish economy after the transition, rejecting degrowth as a development path.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 35,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la protección y fomento de la caza como actividad tradicional, especialmente en zonas rurales, considerando parte del patrimonio cultural y económico local, sin prohibirla deportivamente, lo que refleja su sensibilidad hacia las tradiciones regionales y el mundo rural.",
+      "justification_en": "The CDS supported the protection and promotion of hunting as a traditional activity, especially in rural areas, considering it part of local cultural and economic heritage, without banning it recreationally, reflecting its sensitivity toward regional traditions and the rural world.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció una política hidráulica basada en la autosuficiencia de cuenca y desalación, especialmente relevante en territorios como Canarias donde gobernó, priorizando la gestión local del agua sobre los trasvases intercuencistas, aunque sin oponerse frontalmente a estos en casos de extrema necesidad.",
+      "justification_en": "The CDS favored a hydraulic policy based on basin self-sufficiency and desalination, especially relevant in territories like the Canary Islands where it governed, prioritizing local water management over interbasin transfers, although not opposing them outright in cases of extreme need.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

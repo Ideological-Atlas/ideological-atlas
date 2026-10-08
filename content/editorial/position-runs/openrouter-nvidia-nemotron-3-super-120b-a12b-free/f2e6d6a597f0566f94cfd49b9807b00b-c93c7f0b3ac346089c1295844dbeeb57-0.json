@@ -1,0 +1,58 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya la transparencia institucional y el acceso a la información pública, como se refleja en su sección de transparencia en su sitio web oficial, donde publica datos de gestión y cuentas anuales. Sin embargo, también defiende el derecho a la rectificación y protección de datos personales, especialmente en contextos de vulnerabilidad, lo que indica una postura crítica frente al registro público inmutable cuando afecta derechos fundamentales. Esta doble orientación sugiere una preferencia por equilibrar transparencia con garantías de privacidad, inclinándose hacia el derecho al olvido en casos sensibles.",
+      "justification_en": "Més-Compromís supports institutional transparency and public access to information, as reflected in the transparency section of its official website, where it publishes management data and annual accounts. However, it also defends the right to rectification and protection of personal data, particularly in vulnerable contexts, indicating a critical stance toward immutable public records when they affect fundamental rights. This dual orientation suggests a preference for balancing transparency with privacy guarantees, leaning toward the right to be forgotten in sensitive cases.",
+      "sources": [
+        "https://mes.compromis.net/",
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido ha manifestado públicamente su preocupación por los riesgos éticos y sociales de la inteligencia artificial, especialmente en relación con la vigilancia, la discriminación algorítmica y el impacto en el trabajo. En sus declaraciones institucionales y en su participación en coaliciones como Sumar, ha abogado por marcos regulatorios que garanticen derechos fundamentales y eviten usos abusivos de la IA, priorizando la protección ciudadana sobre la innovación sin límites. Esta postura se alinea con su perfil progresista y de izquierdas, que tiende a regular tecnologías emergentes para prevenir daños colectivos.",
+      "justification_en": "The party has publicly expressed concern about the ethical and social risks of artificial intelligence, particularly regarding surveillance, algorithmic discrimination, and labor impact. In its institutional statements and participation in coalitions such as Sumar, it has advocated for regulatory frameworks that guarantee fundamental rights and prevent abusive uses of AI, prioritizing citizen protection over unbounded innovation. This stance aligns with its progressive and left-wing profile, which tends to regulate emerging technologies to prevent collective harm.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís ha defendido en múltiples ocasiones la necesidad de que los datos sensibles de ciudadanos valencianos estén sujetos a control público y territorial, especialmente en áreas como la salud, la educación y los servicios sociales. Su participación en gobiernos autonómicos ha incluido propuestas para crear infraestructuras tecnológicas públicas que reduzcan la dependencia de plataformas privadas extranjeras, argumentando que esto fortalece la autonomía democrática y protege la privacidad frente a extracciones corporativas. Esta posición refleja una preferencia por la soberanía de datos como herramienta de justicia territorial y no como mero control estatal.",
+      "justification_en": "Més-Compromís has repeatedly defended the need for sensitive data of Valencian citizens to be subject to public and territorial control, especially in areas such as health, education, and social services. Its participation in autonomous governments has included proposals to create public technological infrastructures that reduce dependence on foreign private platforms, arguing that this strengthens democratic autonomy and protects privacy from corporate extraction. This position reflects a preference for data sovereignty as a tool of territorial justice, not merely state control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": -65,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La entidad ha respaldado en sus declaraciones públicas la necesidad de combatir el odio, la desinformación y el acoso en línea mediante mecanismos de responsabilidad que incluyan la trazabilidad de cuentas en ciertos contextos, especialmente cuando se trata de discursos que amenazan derechos fundamentales o la cohesión social. Sin embargo, ha evitado promover el anonimato absoluto como principio irrenunciable, argumentando que ello puede facilitar la impunidad. Su enfoque busca un equilibrio: proteger la expresión legítima sin permitir que el anonimato se use como escudo para la violencia digital, lo que indica una inclinación moderada hacia la identidad digital obligatoria en casos de riesgo elevado.",
+      "justification_en": "The entity has publicly supported the need to combat online hate, disinformation, and harassment through accountability mechanisms that include account traceability in certain contexts, especially when dealing with speech that threatens fundamental rights or social cohesion. However, it has avoided promoting absolute anonymity as an inviolable principle, arguing that this can facilitate impunity. Its approach seeks a balance: protecting legitimate expression without allowing anonymity to be used as a shield for digital violence, indicating a moderate inclination toward mandatory digital identity in high-risk cases.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

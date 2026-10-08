@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9789892db3a04570a9aa349ebbc1f043": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía de Canarias dentro de España, apoyando la Constitución y la monarquía, lo que indica una preferencia por un Estado presente pero descentralizado, no abolido. Su defensa de más competencias y autogobierno dentro del Estado español muestra apoyo a un Estado que gestiona asuntos comunes mientras otorga autonomía a las regiones, rechazando tanto el Estado centralista omnipresente como la abolición del Estado.",
+      "justification_en": "The Canarian Coalition defends Canarian autonomy within Spain, supporting the Constitution and monarchy, indicating a preference for a present but decentralized State, not its abolition. Its advocacy for more competences and self-government within the Spanish State shows support for a State managing common affairs while granting regional autonomy, rejecting both an omnipresent centralist State and State abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "La información disponible sitúa a Democracia Nacional en la extrema derecha y el nacionalismo identitario, pero no documenta una postura sobre la Cámara de los Lores, una institución británica. Esos rasgos no permiten inferir una preferencia concreta entre abolirla y mantenerla designada; por ello, la posición queda centrada y con amplia incertidumbre en ambos sentidos.",
+      "justification_en": "The available information places National Democracy on the far right and in identitarian nationalism, but documents no position on the House of Lords, a British institution. Those traits do not support a specific inference about abolishing it or retaining it as an appointed chamber, so the position is centred with wide uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

@@ -101,7 +101,10 @@ export function IdeologyCard({ ideology, index, onClick, affinity, isLoading = f
         <div className="pointer-events-none absolute inset-0 z-20">
           <div className="absolute inset-0 opacity-20 mix-blend-multiply" style={{ backgroundColor: bgColor }} />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-white/5" />
-          <div className="absolute inset-0 bg-[url('/noise.png')] opacity-20 mix-blend-soft-light" />
+          <div
+            className="absolute inset-0 opacity-20 mix-blend-soft-light"
+            style={{ backgroundImage: "url('/noise.svg')" }}
+          />
         </div>
 
         {shouldShowBadge && (

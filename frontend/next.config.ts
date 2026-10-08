@@ -16,6 +16,7 @@ const serverActionOrigins = [
 ].filter((origin): origin is string => Boolean(origin));
 
 const nextConfig: NextConfig = {
+  distDir: process.env.NEXT_BUILD_DIR || '.next',
   agentRules: false,
   experimental: {
     serverActions: {

@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "c0952b2fbcd45f0b9309c70a44eb26cf",
+  "entity_uuid": "a89a9df654025ce3adbbb476450b9579",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -95,
+      "margin_left": 2,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La Candidatura d'Unitat Popular se define como un movimiento de izquierda anticapitalista y soberanista que promueve la transformación social profunda, lo que resulta coherente con una postura contraria a los modelos educativos privatizados o concertados. Los márgenes reflejan la claridad de su programa político anticapitalista respecto a la red pública, a pesar de que la intensidad concreta sobre el modelo escolar específico no se detalla exhaustivamente en cada uno de los textos aportados.",
+      "justification_en": "The Popular Unity Candidacy is defined as a left-wing anti-capitalist movement that promotes deep social transformation, which is consistent with a stance against privatized or subsidized educational models. The margins reflect the clarity of its anti-capitalist political program regarding the public network, although the specific intensity on the exact school model is not exhaustively detailed in the provided texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -90,
+      "margin_left": 3,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La formación defiende activamente la identidad y el uso preferente de la lengua catalana en el territorio, oponiéndose frontalmente a la imposición del castellano u otras lenguas estatales y promoviendo la inmersión lingüística en catalán. El margen aplicado cubre los matices sobre la enseñanza de lenguas extranjeras o plurilingüismo que recogen sus programas oficiales de forma complementaria.",
+      "justification_en": "The party actively defends the identity and preferential use of the Catalan language in the territory, opposing the imposition of Spanish or other state languages and promoting linguistic immersion in Catalan. The margin applied covers the nuances regarding foreign language teaching or multilingualism included in their official programs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    }
+  }
+}

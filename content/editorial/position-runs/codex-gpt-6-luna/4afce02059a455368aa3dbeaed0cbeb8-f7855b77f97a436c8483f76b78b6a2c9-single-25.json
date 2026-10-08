@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "cf0ae23d924151a588f7d40256292632",
+  "entity_uuid": "4afce02059a455368aa3dbeaed0cbeb8",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -3,
+      "margin_left": 38,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Su trayectoria documentada es la de un dirigente sindical centrado en la representación de trabajadores y en el desarrollo de servicios sociales; las fuentes no describen una postura suya sobre el armamento del Estado. Ese vínculo con la acción sindical permite solo una inferencia muy débil hacia el polo desarmado, por lo que la posición queda cerca del centro y conserva un margen amplio.",
+      "justification_en": "His documented career is that of a trade union leader focused on representing workers and developing social services; the sources do not describe his position on state armament. This connection to trade union activity supports only a very weak inference toward the disarmed pole, so the position stays near the centre with a wide margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Pepe_Álvarez",
+        "https://www.wikidata.org/wiki/Q11928776"
+      ]
+    }
+  }
+}

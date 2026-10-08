@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 44,
+      "margin_left": 18,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La participación del partido en actos contra la independencia catalana y su perfil de nacionalismo españolista permiten inferir una inclinación contraria al secesionismo. Sin embargo, las fuentes disponibles no precisan si defiende que la secesión sea delito, por lo que persiste una incertidumbre considerable hacia ese polo.",
+      "justification_en": "The party’s participation in actions against Catalan independence and its Spanish nationalist profile support an inference that it opposes secessionism. However, the available sources do not specify whether it advocates making secession a crime, so substantial uncertainty remains toward that pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 14,
+      "margin_left": 35,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El perfil liberal y democrático de CDC permite inferir una inclinación débil hacia la reinserción frente a penas perpetuas, pero el material no documenta una postura del partido sobre la duración máxima de las condenas. La inferencia es amplia porque su trayectoria transversal también reunió corrientes distintas.",
+      "justification_en": "CDC’s liberal and democratic profile supports a weak inference in favour of reintegration over life sentences, but the material documents no party position on maximum sentence lengths. The inference has wide uncertainty because its broad political platform also brought together different currents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La trayectoria de CDC como partido democrático y transversal no permite deducir si prefería la acusación popular o reservar la acción penal a la Fiscalía. El punto central refleja esa falta de indicios concretos, y el margen amplio, la diversidad de corrientes que reunió.",
+      "justification_en": "CDC’s record as a democratic, cross-spectrum party does not show whether it favoured popular prosecution or reserving criminal proceedings to public prosecutors. The central value reflects the lack of specific evidence, while the wide margin reflects the range of currents it brought together.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -58,
+      "margin_left": 25,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "Su perfil liberal y su actuación dentro de la política democrática catalana permiten inferir una preferencia por la libertad de culto, lejos de imponer una religión. El material no aporta una declaración específica sobre esta cuestión, por lo que queda incertidumbre sobre el alcance de esa preferencia.",
+      "justification_en": "Its liberal profile and participation in Catalan democratic politics support an inference in favour of freedom of worship rather than imposing a religion. The material gives no specific statement on this issue, so uncertainty remains about the extent of that preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -53,
+      "margin_left": 31,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La participación de CDC en gobiernos y su apoyo a acuerdos sobre financiación autonómica permiten inferir aceptación de políticas públicas de protección social, incluidas las pensiones. No consta una postura específica sobre garantizar las pensiones ni sobre su alcance, así que la inferencia es moderada.",
+      "justification_en": "CDC’s participation in government and support for agreements on regional financing support an inference that it accepted public social protection, including pensions. The material gives no specific position on guaranteeing pensions or their scope, so the inference remains moderate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 43,
+      "margin_left": 31,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como liberal y señala su apoyo a medidas de liberalización económica, rasgos que permiten inferir cierta inclinación hacia la libertad comercial. No documenta una postura sobre las llamadas publicitarias, por lo que esta conclusión es indirecta y admite alternativas.",
+      "justification_en": "The material describes CDC as liberal and records its support for economic liberalisation, traits that support an inference of some preference for commercial freedom. It documents no position on marketing calls, so this conclusion is indirect and alternatives remain plausible.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": -42,
+      "margin_left": 33,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "El liberalismo y la participación de CDC en la política democrática permiten inferir una inclinación hacia la libertad de expresión, con límites posibles frente a daños concretos. El material no recoge una posición sobre el discurso ofensivo ni sus restricciones, de modo que la incertidumbre es considerable.",
+      "justification_en": "CDC’s liberalism and participation in democratic politics support an inference favouring freedom of expression, while leaving room for limits addressing concrete harms. The material records no position on offensive speech or restrictions on it, so uncertainty is substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 35,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La orientación liberal de CDC permite inferir cierta preferencia por el mercado frente a prohibir el consumo de tabaco. Esa etiqueta ideológica no determina por sí sola la regulación sanitaria, y el material no menciona una postura del partido sobre el tabaco; por ello, la inferencia tiene límites amplios.",
+      "justification_en": "CDC’s liberal orientation supports a tentative preference for the market over prohibiting tobacco consumption. That ideological label alone does not determine public health regulation, and the material mentions no party position on tobacco; the inference therefore has wide limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": -20,
+      "margin_left": 39,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El perfil liberal de CDC permite una inferencia débil hacia políticas menos punitivas, pero no demuestra apoyo a la legalización comercial de todas las sustancias. El material no trata la política de drogas y la amplitud transversal del partido impide precisar mejor su posición.",
+      "justification_en": "CDC’s liberal profile allows a weak inference towards less punitive policies, but does not establish support for commercial legalisation of all substances. The material does not discuss drug policy, and the party’s broad political range makes a more precise position difficult to infer.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

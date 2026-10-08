@@ -1,0 +1,189 @@
+{
+  "profile_uuid": "58b35267e5b95b07a75efcd60a729153",
+  "entity_uuid": "f89e45240a73521cb93dbcb223dde23f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": -18,
+      "margin_left": 25,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La fundación prosoviética y el reconocimiento por partidos comunistas del bloque oriental apuntan a afinidad exterior, pero no prueban subordinación ni una política expansionista; por eso la posición queda cerca del centro y con incertidumbre amplia.",
+      "justification_en": "The party’s pro-Soviet origins and recognition by Eastern bloc communist parties suggest foreign alignment, but do not establish subordination or an expansionist policy; the position therefore stays near the centre with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "0d689625877e46cd926b144c36c5a2c4": {
+      "value": 58,
+      "margin_left": 27,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su tradición marxista-leninista y su oposición histórica al eurocomunismo permiten inferir afinidad con una lectura antifascista de la memoria y la justicia, aunque el material no documenta una postura concreta sobre leyes de memoria.",
+      "justification_en": "Its Marxist-Leninist tradition and historical opposition to Eurocommunism support an inference of affinity with an antifascist approach to memory and justice, although the material documents no specific position on memory laws.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.pcpe.es/"
+      ]
+    },
+    "19f5eb37671b4f3299c998ee0c1d8e87": {
+      "value": -8,
+      "margin_left": 46,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no recoge una postura sobre el suicidio asistido. La tradición marxista-leninista no basta para atribuir al partido una posición definida sobre autonomía al final de la vida, así que la estimación queda casi centrada y muy abierta.",
+      "justification_en": "The material gives no position on assisted suicide. A Marxist-Leninist tradition alone cannot establish the party’s view of end-of-life autonomy, so the estimate remains close to the centre with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "275ff59315eb4b38996a4f9080dbe84a": {
+      "value": 19,
+      "margin_left": 34,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La orientación comunista, crítica del mercado capitalista, permite inferir preferencia por regulación pública frente a un mercado sin restricciones; no permite concluir que el partido quiera prohibir el consumo de alcohol.",
+      "justification_en": "The party’s communist orientation and criticism of capitalist markets support an inference in favour of public regulation over an unrestricted market; they do not establish support for banning alcohol consumption.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "29e096cb836946f2a8dae8a96f21a8d6": {
+      "value": 34,
+      "margin_left": 36,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La crítica marxista a la explotación económica permite inferir cierta afinidad con limitar la mercantilización del trabajo sexual, pero el material no acredita que el partido defienda el abolicionismo de la prostitución.",
+      "justification_en": "Marxist criticism of economic exploitation supports a limited inference of affinity with restricting the commodification of sex work, but the material does not show that the party advocates abolition of prostitution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "54f69821d7b14fdabb5b0827311932ec": {
+      "value": 8,
+      "margin_left": 43,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "El material no menciona el Convenio Europeo de Derechos Humanos. La crítica comunista a instituciones supranacionales no demuestra que el partido proponga abandonarlo ni que exija adhesión estricta; la posición queda casi centrada.",
+      "justification_en": "The material does not mention the European Convention on Human Rights. Communist criticism of supranational institutions does not show that the party favours leaving it or demands strict adherence, so the position remains near the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "55f56177b14347ee8ccf7169711b2c27": {
+      "value": 61,
+      "margin_left": 29,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La crítica marxista a convertir las relaciones sociales y el trabajo en mercancías permite inferir una postura favorable a limitar la compraventa del cuerpo por razones de dignidad, aunque no constan propuestas concretas sobre órganos o gestación subrogada.",
+      "justification_en": "Marxist criticism of turning social relations and labour into commodities supports an inference in favour of limiting trade in the body on grounds of dignity, though no specific proposals on organs or surrogacy are documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": 22,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La posición anticapitalista permite inferir rechazo a que empresas privadas discriminen el tráfico según intereses comerciales, pero no acredita una política específica de neutralidad de red ni de filtrado estatal.",
+      "justification_en": "The party’s anti-capitalist orientation supports an inference against private firms discriminating among traffic for commercial interests, but it does not establish a specific policy on net neutrality or state filtering.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "8a1d4c64f7e848faae399aacdf959b87": {
+      "value": 24,
+      "margin_left": 39,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El carácter marxista-leninista y la preferencia histórica por una organización política centralizada permiten una inferencia débil hacia más control público, pero el material no documenta posiciones sobre cifrado, anonimato o vigilancia digital.",
+      "justification_en": "The party’s Marxist-Leninist character and historical preference for centralised political organisation allow only a weak inference towards greater public control; the material documents no position on encryption, anonymity or digital surveillance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -16,
+      "margin_left": 42,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Su tradición marxista y de izquierda permite una inferencia limitada de apoyo a reducir barreras para la autonomía individual, pero el material no aborda el reconocimiento legal de cambios de género ni sus requisitos médicos.",
+      "justification_en": "Its Marxist and left-wing tradition permits a limited inference in favour of reducing barriers to individual autonomy, but the material does not address legal gender recognition or medical requirements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": 62,
+      "margin_left": 30,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista atribuye al poder político un papel central en la organización de la fuerza pública, lo que sugiere preferencia por un monopolio estatal frente al derecho individual a portar armas; no consta una postura explícita del partido.",
+      "justification_en": "Marxist-Leninist tradition assigns political authority a central role in organising public force, suggesting preference for a state monopoly over an individual right to bear arms; no explicit party position is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 67,
+      "margin_left": 24,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La orientación comunista, centrada en la igualdad social y la organización colectiva, permite inferir apoyo al trato no discriminatorio en servicios abiertos al público; el material no especifica medidas legales concretas.",
+      "justification_en": "The party’s communist orientation, centred on social equality and collective organisation, supports an inference in favour of non-discrimination in publicly offered services; the material specifies no particular legal measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": 36,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista, asociada a una organización política centralizada, permite inferir mayor disposición a limitar ciertos discursos que una defensa irrestricta de la expresión; el material no documenta una política sobre discurso ofensivo.",
+      "justification_en": "The Marxist-Leninist tradition, associated with centralised political organisation, supports an inference of greater willingness to restrict some speech than an unrestricted approach; the material documents no policy on offensive speech.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 17,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La crítica comunista al mercado sin regulación hace más plausible una postura favorable a controles públicos del tabaco que a su mercado irrestricto, pero no permite atribuir al partido una propuesta de prohibición del consumo.",
+      "justification_en": "Communist criticism of unregulated markets makes support for public controls on tobacco more plausible than an unrestricted market, but does not justify attributing a proposal to prohibit its consumption to the party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": -23,
+      "margin_left": 39,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La tradición de izquierda permite inferir cierta distancia respecto al prohibicionismo punitivo estricto, pero la crítica marxista a la mercantilización tampoco demuestra apoyo a legalizar comercialmente todas las sustancias; faltan propuestas concretas.",
+      "justification_en": "The party’s left-wing tradition supports some distance from strict punitive prohibitionism, but Marxist criticism of commodification does not establish support for commercial legalisation of all substances; specific proposals are absent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "http://www.pcpe.es/"
+      ]
+    }
+  }
+}

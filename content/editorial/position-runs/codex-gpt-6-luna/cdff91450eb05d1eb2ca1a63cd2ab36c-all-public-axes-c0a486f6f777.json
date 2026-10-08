@@ -1,0 +1,255 @@
+{
+  "profile_uuid": "1572fc2ccd57516c9a5380a18a84f83e",
+  "entity_uuid": "cdff91450eb05d1eb2ca1a63cd2ab36c",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "El material describe una sociedad imperial organizada por estamentos, pero no documenta prestaciones sociales condicionadas al empleo ni un sistema comparable. Esa distancia histórica impide inferir una postura concreta; el margen es amplio en ambas direcciones.",
+      "justification_en": "The material describes an imperial society organised by estates, but documents neither employment-conditioned benefits nor a comparable welfare system. That historical distance prevents a specific inference, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas no indican si el Estado concedía ayudas específicas por nacimiento. La organización estamental y monárquica no basta para deducir una política de natalidad concreta; por ello, la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The supplied sources do not say whether the state offered specific birth grants. An estate-based monarchy alone is insufficient to infer a particular pronatalist policy, so uncertainty remains broad on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 80,
+      "margin_right": 80,
+      "provenance": "family",
+      "justification_es": "La regla británica de actualización de pensiones no tiene equivalente documentado en el material sobre el imperio. Al no describirse un régimen comparable de pensiones, no puede inferirse una preferencia definida; el margen es muy amplio.",
+      "justification_en": "The British pension uprating rule has no documented equivalent in the material on the empire. Since no comparable pension system is described, a definite preference cannot be inferred and the uncertainty is very broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 0,
+      "margin_left": 80,
+      "margin_right": 80,
+      "provenance": "family",
+      "justification_es": "El material no explica cómo se actualizaban las pensiones ni documenta un sistema equiparable a la política social contemporánea. La posición se mantiene indeterminada, con incertidumbre amplia en ambos sentidos por la distancia histórica.",
+      "justification_en": "The material does not explain how pensions were uprated or document a system comparable to contemporary social policy. The position therefore remains undetermined, with broad uncertainty in both directions given the historical distance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "No se aportan datos sobre garantías legales para consumidores ni sobre contratos de servicios turísticos. La estructura imperial y estamental no permite trasladar con seguridad una postura a esta regulación moderna, por lo que el margen es amplio.",
+      "justification_en": "No information is provided about legal consumer guarantees or contracts for tourism services. The imperial estate structure cannot safely be translated into a position on this modern regulation, so the uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen leyes ni políticas sobre violencia de pareja, ni permiten comparar un régimen jurídico general con protecciones específicas para mujeres. La época y el carácter autocrático no bastan para atribuir una postura concreta.",
+      "justification_en": "The sources describe no laws or policies on intimate partner violence and do not allow comparison between a general legal regime and specific protections for women. The period and autocratic character alone do not establish a definite position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "El material no aborda desalojos de viviendas ocupadas ni las garantías procesales aplicables. La autocracia y la represión política aportan contexto sobre el régimen, pero no prueban qué procedimiento habría adoptado en este supuesto.",
+      "justification_en": "The material does not address evictions from occupied homes or the applicable procedural safeguards. Autocracy and political repression provide context about the regime, but do not establish which procedure it would have adopted in this case.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -49,
+      "margin_left": 22,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La descripción caracteriza al régimen como autocrático y señala la represión política, rasgos compatibles con una amplia capacidad coercitiva frente a protestas. No documenta el uso de proyectiles o agentes químicos, así que la inferencia es moderada y más incierta hacia la prohibición.",
+      "justification_en": "The description characterises the regime as autocratic and notes political repression, traits consistent with broad coercive power against protests. It does not document the use of impact projectiles or chemical agents, so the inference is moderate and more uncertain toward prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso",
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -44,
+      "margin_left": 28,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El poder se concentraba en un monarca absoluto y el material describe represión política, lo que sugiere escasos mecanismos de responsabilidad individual de los agentes ante la ciudadanía. No detalla inmunidades ni demandas civiles, por lo que queda incertidumbre relevante.",
+      "justification_en": "Power rested with an absolute monarch and the material describes political repression, suggesting few mechanisms for officers to be held individually accountable to citizens. It gives no details on immunity or civil claims, leaving meaningful uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire",
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -72,
+      "margin_left": 18,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El material describe a los zares como monarcas absolutos y sitúa al emperador por encima de los estamentos; el ejecutivo no dependía de un mandato electoral. La sucesión hereditaria tampoco equivale a selección técnica, lo que deja una diferencia residual respecto al polo izquierdo.",
+      "justification_en": "The material describes the tsars as absolute monarchs, with the emperor above the estates; the executive did not depend on an electoral mandate. Hereditary succession is also not technical selection, leaving some distance from the left pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 80,
+      "margin_right": 80,
+      "provenance": "family",
+      "justification_es": "Las fuentes no documentan una edad mínima para votar ni un sistema electoral que permita evaluar su modificación. La monarquía absoluta indica un poder poco sujeto a elección popular, pero no determina qué edad habría establecido para el sufragio.",
+      "justification_en": "The sources document neither a minimum voting age nor an electoral system that would clarify how it might be changed. Absolute monarchy indicates little reliance on popular election, but does not establish what voting age it would set.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 28,
+      "margin_left": 43,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El imperio sostuvo un ejército de masas y una administración de gran alcance, rasgos que apuntan a capacidad de gasto estatal. El material no describe respuestas presupuestarias a recesiones, así que la inclinación expansiva es contextual y conserva incertidumbre amplia.",
+      "justification_en": "The empire maintained a mass army and an extensive administration, suggesting capacity for public expenditure. The material does not describe budget responses to recessions, so the inclination toward expansion is contextual and retains broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "No se ofrecen datos sobre impuestos a los alquileres, propiedad residencial o exenciones de ese ingreso. La existencia de nobleza y campesinado no permite deducir el gravamen concreto sobre rentas inmobiliarias, por lo que la posición queda abierta.",
+      "justification_en": "No information is given about taxes on rents, residential property, or exemptions for that income. The existence of nobility and peasantry does not establish the specific taxation of rental income, so the position remains open.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "El material no especifica la tributación de beneficios empresariales ni una política comparable de exención. La economía imperial y sus grupos sociales no bastan para fijar el nivel de gravamen; la incertidumbre es amplia hacia ambas alternativas.",
+      "justification_en": "The material does not specify taxation of corporate profits or a comparable exemption policy. The imperial economy and its social groups are not enough to establish a tax level, leaving broad uncertainty between the alternatives.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": -63,
+      "margin_left": 28,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "La expansión territorial y el control imperial de pueblos diversos sugieren preferencia por conservar soberanía sobre territorios incorporados, antes que abrir necesariamente una vía de independencia. El caso del Sáhara es ajeno a la época, así que la inferencia tiene límites sustanciales.",
+      "justification_en": "Territorial expansion and imperial rule over diverse peoples suggest a preference for retaining sovereignty over incorporated territories rather than necessarily opening a path to independence. Western Sahara is outside the period, so the inference has substantial limits.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire",
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "Las fuentes no informan sobre financiación del deporte ni sobre instituciones deportivas comparables. El gasto militar y administrativo no permite deducir cómo se habría financiado el deporte, por lo que no hay base para escoger uno de los polos.",
+      "justification_en": "The sources provide no information about sports funding or comparable sporting institutions. Military and administrative expenditure does not establish how sport would have been funded, so there is no basis for choosing either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 35,
+      "margin_left": 50,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El imperio fue multiétnico y distinguió administrativamente a pueblos diversos, incluso mediante el estrato de los inorodtsy. Ese marco sugiere pertenencia ligada a comunidades y dominios imperiales más que a nacimiento territorial, aunque no documenta una ley de nacionalidad moderna.",
+      "justification_en": "The empire was multiethnic and administratively distinguished diverse peoples, including through the inorodtsy estate. This context suggests belonging tied more to communities and imperial domains than territorial birth, although it does not document a modern nationality law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 48,
+      "margin_left": 33,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La descripción identifica al ruso como lengua de la población mayoritaria y presenta un Estado centralizado bajo la monarquía. Esto hace plausible priorizar la lengua estatal en la enseñanza, aunque el material no concreta una política escolar lingüística.",
+      "justification_en": "The description identifies Russian as the language of the largest population group and presents a centralised state under the monarchy. This makes prioritising the state language in instruction plausible, although the material gives no specific language-in-education policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire",
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 80,
+      "margin_right": 80,
+      "provenance": "family",
+      "justification_es": "No se describe un sistema de atención sanitaria ni la existencia de copagos directos. Las fuentes sobre población, clases y administración imperial no permiten decidir entre atención gratuita y pago amplio por el paciente.",
+      "justification_en": "No healthcare system or direct co-payments are described. The sources on population, social estates, and imperial administration do not allow a choice between free care and broad patient charges.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 57,
+      "margin_left": 30,
+      "margin_right": 26,
+      "provenance": "documented",
+      "justification_es": "La sociedad estaba dividida en estamentos y los pueblos indígenas de Siberia y Asia Central eran registrados en una categoría diferenciada de extranjeros. Esto documenta un orden legal y administrativo desigual por pertenencia, aunque no detalla todos los derechos afectados.",
+      "justification_en": "Society was divided into estates, and Indigenous peoples of Siberia and Central Asia were registered in a distinct category of foreigners. This documents legal and administrative differentiation by group, although it does not detail every affected right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 69,
+      "margin_left": 40,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El régimen estaba organizado en torno a la monarquía, la Iglesia ortodoxa oficial y estamentos tradicionales, un contexto más compatible con normas sociales conservadoras y requisitos institucionales que con autodeterminación civil amplia. Las fuentes no tratan el registro de género, por lo que la inferencia es limitada.",
+      "justification_en": "The regime centred on monarchy, an established Orthodox Church, and traditional estates, a context more compatible with conservative social norms and institutional requirements than broad civil self-determination. The sources do not address gender registration, so the inference is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russian_Empire"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -24,
+      "margin_left": 48,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La división estamental de la sociedad apunta a un orden jerárquico que no se basaba en un deber general de trato igualitario en todos los servicios. Sin información sobre proveedores o normas antidiscriminatorias, la inclinación hacia la autonomía es débil y muy incierta.",
+      "justification_en": "The estate division of society points to a hierarchical order not based on a general duty of equal treatment in all services. With no information on providers or antidiscrimination rules, any inclination toward provider autonomy is weak and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Imperio_ruso"
+      ]
+    }
+  }
+}

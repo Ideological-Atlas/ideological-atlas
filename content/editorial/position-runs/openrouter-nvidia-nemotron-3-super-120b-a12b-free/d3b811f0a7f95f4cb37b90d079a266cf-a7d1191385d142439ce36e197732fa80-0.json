@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de desarrollo económico equilibrado sin apostar por la máxima extracción ni por la prohibición total, tal como se refleja en su defensa de medidas para mejorar el reparto de ingresos y servicios sociales durante los ochenta, sin mencionar posturas extremas sobre minería.",
+      "justification_en": "The CDS supported balanced economic development without advocating maximum extraction or total prohibition, as seen in its defense of measures to improve income distribution and social services during the eighties, without mentioning extreme positions on mining.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró una postura moderada frente a la propiedad de sectores estratégicos, favoreciendo una mayor intervención estatal para garantizar servicios públicos y equidad, pero sin llegar a la nacionalización total, como se indica en su defensa de un mayor papel del Estado en servicios sociales y distribución equitativa de ingresos.",
+      "justification_en": "The CDS showed a moderate stance on strategic sectors' ownership, favoring greater state intervention to guarantee public services and equity, but not reaching total nationalization, as indicated in its defense of a greater state role in social services and equitable income distribution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS tendedía a favorecer la disciplina económica y la eficiencia, mostrando reservas frente al rescate prolongado de empresas ineficientes, al priorizar la estabilidad presupuestaria y la modernización productiva, sin llegar a apoyar la destrucción creativa sin mitigación social.",
+      "justification_en": "The CDS tended to favor economic discipline and efficiency, showing reservations about prolonged bailouts of inefficient companies, prioritizing budgetary stability and productive modernization, without supporting creative destruction without social mitigation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó la apertura económica y la adaptación a los mercados globales, rechazando políticas forzosas de sustitución de importaciones, como se deduce de su enfoque en modernizar la industria mediante competitividad y no mediante barreras proteccionistas estatales.",
+      "justification_en": "The CDS supported economic openness and adaptation to global markets, rejecting forced import substitution policies, as inferred from its focus on modernizing industry through competitiveness rather than state protectionist barriers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la neutralidad tecnológica y la libertad de elección en los modelos de producción, rechazando mandatos verdes impositivos, pero sin oponerse a incentivos voluntarios para la sostenibilidad, alineándose con su enfoque pragmático y promercado durante los ochenta.",
+      "justification_en": "The CDS defended technological neutrality and freedom of choice in production models, rejecting imposed green mandates, but not opposing voluntary incentives for sustainability, aligning with its pragmatic and pro-market approach during the eighties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS claramente favoreció la propiedad privada y el modelo capitalista, rechazando las cooperativas obligatorias, como se desprende de su identidad como partido liberal y centrista que apoyó la iniciativa privada y la economía de mercado durante su etapa de mayor influencia.",
+      "justification_en": "The CDS clearly favored private ownership and the capitalist model, rejecting mandatory cooperatives, as inferred from its identity as a liberal and centrist party that supported private initiative and the market economy during its period of greatest influence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró apertura hacia la cooperación tecnológica internacional y no defendió la soberanía absoluta de chips mediante fundiciones nacionales, alineándose con su postura proeuropea y de integración en mercados globales, sin llegar a la dependencia total ni al autarquía tecnológica.",
+      "justification_en": "The CDS showed openness to international technological cooperation and did not defend absolute chip sovereignty through national foundries, aligning with its pro-European and global market integration stance, without reaching total dependence or technological autarky.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": -10,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS no apoyó gravámenes específicos a la automatización ni subvenciones masivas, sino que buscó un equilibrio entre innovación tecnológica y protección del empleo, como se refleja en su enfoque de modernización productiva sin medidas extremas de fiscalización o incentivación.",
+      "justification_en": "The CDS did not support specific taxes on automation nor massive subsidies, but sought a balance between technological innovation and job protection, as reflected in its productive modernization approach without extreme taxation or incentivization measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

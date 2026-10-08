@@ -30,8 +30,8 @@ export default function proxy(request: NextRequest) {
   const pathnameWithoutLocale = pathname.replace(/^\/(es|en)/, '') || '/';
 
   const routeRole =
-    Object.entries(ROUTES_CONFIG).find(([route]) =>
-      route === '/' ? pathnameWithoutLocale === route : pathnameWithoutLocale.startsWith(route),
+    Object.entries(ROUTES_CONFIG).find(
+      ([route]) => pathnameWithoutLocale === route || (route !== '/' && pathnameWithoutLocale.startsWith(`${route}/`)),
     )?.[1] ?? ROLES.PUBLIC;
 
   if (routeRole === ROLES.GUEST && token) {

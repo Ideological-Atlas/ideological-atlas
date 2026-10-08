@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": -58,
+      "margin_left": 18,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo catalán permite inferir una preferencia por priorizar el catalán, como lengua regional, en la enseñanza. El material no documenta una postura explícita sobre la lengua vehicular, por lo que la inferencia es moderada y mantiene un margen amplio, especialmente hacia posiciones menos favorables a esa prioridad.",
+      "justification_en": "Its Catalan nationalism supports an inference that the party would favour prioritising Catalan, the regional language, in education. The material does not document an explicit position on the language of instruction, so this remains a moderate inference with a broad uncertainty margin, especially toward positions less supportive of that priority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

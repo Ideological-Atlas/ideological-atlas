@@ -1,8 +1,8 @@
 import { useLocale } from 'next-intl';
-import { useCatalog } from '@/hooks/useCatalog';
+import { useCatalogPage } from '@/hooks/useCatalog';
 import { useAffinityScores } from '@/hooks/useAffinityScores';
 import { cachedRead } from '@/lib/read-cache';
-import { requestScope } from '@/lib/catalog';
+import { IDEOLOGY_PAGE_SIZE, requestScope, type IdeologyPageQuery, type IdeologyOrdering } from '@/lib/catalog';
 import { useState, useEffect, useMemo } from 'react';
 import { IdeologiesService } from '@/lib/client/services/IdeologiesService';
 import { GeographyService } from '@/lib/client/services/GeographyService';
@@ -12,22 +12,10 @@ import type { Region } from '@/lib/client/models/Region';
 import type { Religion } from '@/lib/client/models/Religion';
 import type { Tag } from '@/lib/client/models/Tag';
 
-export type SortOption = 'name_asc' | 'name_desc' | 'affinity_desc' | 'affinity_asc';
+export type SortOption = IdeologyOrdering;
 
 export function useEncyclopediaController() {
   const locale = useLocale();
-  const { ideologies, isLoading, error, retry } = useCatalog();
-  const {
-    scores,
-    isCalculating,
-    progress,
-    enabled: canCalculateAffinity,
-  } = useAffinityScores(ideologies.map(i => i.uuid));
-  const affinities = useMemo(
-    () => Object.fromEntries(Object.entries(scores).map(([uuid, score]) => [uuid, score?.relevant_affinity ?? null])),
-    [scores],
-  );
-
   const [search, setSearch] = useState('');
   const [debouncedSearch, setDebouncedSearch] = useState('');
   const [sortBy, setSortBy] = useState<SortOption>('name_asc');
@@ -46,6 +34,46 @@ export function useEncyclopediaController() {
   const [selectedAlcance, setSelectedAlcance] = useState<string | null>(null);
   const [selectedEpoca, setSelectedEpoca] = useState<string | null>(null);
   const [selectedIdeology, setSelectedIdeology] = useState<IdeologyList | null>(null);
+  const [page, setPage] = useState(1);
+
+  const query = useMemo<IdeologyPageQuery>(
+    () => ({
+      country: selectedCountry ?? undefined,
+      region: selectedRegion ?? undefined,
+      religion: selectedReligion ?? undefined,
+      tag: selectedTag ?? undefined,
+      tipo: selectedTipo ?? undefined,
+      alcance: selectedAlcance ?? undefined,
+      epoca: selectedEpoca ?? undefined,
+      search: debouncedSearch.trim() || undefined,
+      ordering: sortBy,
+      offset: (page - 1) * IDEOLOGY_PAGE_SIZE,
+    }),
+    [
+      debouncedSearch,
+      page,
+      selectedAlcance,
+      selectedCountry,
+      selectedEpoca,
+      selectedRegion,
+      selectedReligion,
+      selectedTag,
+      selectedTipo,
+      sortBy,
+    ],
+  );
+
+  const { ideologies, total, isLoading, error, retry } = useCatalogPage(query);
+  const {
+    scores,
+    isCalculating,
+    progress,
+    enabled: canCalculateAffinity,
+  } = useAffinityScores(ideologies.map(i => i.uuid));
+  const affinities = useMemo(
+    () => Object.fromEntries(Object.entries(scores).map(([uuid, score]) => [uuid, score?.relevant_affinity ?? null])),
+    [scores],
+  );
 
   useEffect(() => {
     const timer = setTimeout(() => setDebouncedSearch(search), 150);
@@ -93,60 +121,6 @@ export function useEncyclopediaController() {
     };
   }, [selectedCountry, showFilters, locale]);
 
-  const filteredIdeologies = useMemo(
-    () =>
-      ideologies.filter(item => {
-        if (selectedCountry && !item.associated_countries.some(c => c.id === selectedCountry)) return false;
-        if (selectedRegion && !item.associated_regions.some(r => r.id === selectedRegion)) return false;
-        if (selectedReligion && !item.associated_religions.some(r => r.uuid === selectedReligion)) return false;
-        if (selectedTag && !item.tags.some(t => t.uuid === selectedTag)) return false;
-        if (selectedTipo && item.tipo !== selectedTipo) return false;
-        if (selectedAlcance && item.alcance !== selectedAlcance) return false;
-        if (selectedEpoca && item.epoca !== selectedEpoca) return false;
-        const needle = debouncedSearch.trim().toLowerCase();
-        return (
-          !needle ||
-          [item.name, item.description_neutral, item.description_supporter, item.description_detractor].some(value =>
-            value?.toLowerCase().includes(needle),
-          )
-        );
-      }),
-    [
-      ideologies,
-      selectedCountry,
-      selectedRegion,
-      selectedReligion,
-      selectedTag,
-      selectedTipo,
-      selectedAlcance,
-      selectedEpoca,
-      debouncedSearch,
-    ],
-  );
-
-  const sortedIdeologies = useMemo(() => {
-    const items = [...filteredIdeologies];
-    switch (sortBy) {
-      case 'affinity_desc':
-        return items.sort((a, b) => {
-          const affA = affinities[a.uuid] ?? -1;
-          const affB = affinities[b.uuid] ?? -1;
-          return affB - affA;
-        });
-      case 'affinity_asc':
-        return items.sort((a, b) => {
-          const affA = affinities[a.uuid] ?? 999;
-          const affB = affinities[b.uuid] ?? 999;
-          return affA - affB;
-        });
-      case 'name_desc':
-        return items.sort((a, b) => b.name.localeCompare(a.name));
-      case 'name_asc':
-      default:
-        return items.sort((a, b) => a.name.localeCompare(b.name));
-    }
-  }, [filteredIdeologies, sortBy, affinities]);
-
   const clearFilters = () => {
     setSelectedCountry(null);
     setSelectedRegion(null);
@@ -155,30 +129,60 @@ export function useEncyclopediaController() {
     setSelectedTipo(null);
     setSelectedAlcance(null);
     setSelectedEpoca(null);
+    setPage(1);
   };
 
   const handlers = {
-    setSearch,
-    setSortBy,
+    setSearch: (value: string) => {
+      setSearch(value);
+      setPage(1);
+    },
+    setSortBy: (value: SortOption) => {
+      setSortBy(value);
+      setPage(1);
+    },
     setShowFilters,
     setSelectedCountry: (id: number | null) => {
       setSelectedCountry(id);
       setSelectedRegion(null);
+      setPage(1);
     },
-    setSelectedRegion,
-    setSelectedReligion,
-    setSelectedTag,
-    setSelectedTipo,
-    setSelectedAlcance,
-    setSelectedEpoca,
+    setSelectedRegion: (value: number | null) => {
+      setSelectedRegion(value);
+      setPage(1);
+    },
+    setSelectedReligion: (value: string | null) => {
+      setSelectedReligion(value);
+      setPage(1);
+    },
+    setSelectedTag: (value: string | null) => {
+      setSelectedTag(value);
+      setPage(1);
+    },
+    setSelectedTipo: (value: string | null) => {
+      setSelectedTipo(value);
+      setPage(1);
+    },
+    setSelectedAlcance: (value: string | null) => {
+      setSelectedAlcance(value);
+      setPage(1);
+    },
+    setSelectedEpoca: (value: string | null) => {
+      setSelectedEpoca(value);
+      setPage(1);
+    },
     clearFilters,
     setSelectedIdeology,
+    setPage,
     retry,
   };
 
   return {
     state: {
-      ideologies: sortedIdeologies,
+      ideologies,
+      total,
+      page,
+      pageSize: IDEOLOGY_PAGE_SIZE,
       error,
       isLoading,
       isCalculating,

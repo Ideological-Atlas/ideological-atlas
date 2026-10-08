@@ -1,0 +1,53 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó tanto a gobiernos socialistas como al PP para formar gobierno a nivel estatal, indicando preferencia por acuerdos negociados y coaliciones en lugar de imposición unilateral, lo que refleja una inclinación hacia mecanismos de resolución de conflictos basados en el consenso y la negociación, propios de un enfoque policéntrico, sin llegar a rechazar completamente el marco estatal de justicia.",
+      "justification_en": "Democratic Convergence of Catalonia supported both socialist governments and the PP to form government at the state level, indicating a preference for negotiated agreements and coalitions over unilateral imposition, reflecting an inclination toward conflict resolution mechanisms based on consensus and negotiation, characteristic of a polycentric approach, without fully rejecting the state judicial framework.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido se definió como una formación transversal capaz de agrupar desde la izquierda a la derecha, priorizando la inclusividad y la negociación sobre la adhesión rígida a un código ideológico fijo, lo que sugiere una preferencia por la evolución pragmática de normas mediante acuerdo y costumbre política, alineándose más con principios de derecho consuetudinario que con una codificación estática y cerrada.",
+      "justification_en": "The party defined itself as a transversal formation capable of grouping from left to right, prioritizing inclusivity and negotiation over rigid adherence to a fixed ideological code, suggesting a preference for the pragmatic evolution of norms through agreement and political custom, aligning more with customary law principles than with a static and closed codification.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CDC mantuvo posiciones de apoyo a medidas de control presupuestario y liberalización económica durante los gobiernos de González y Aznar, pero también impulsó políticas sociales y de autonomía que enfatizan la reinserción y la rehabilitación frente a la pena pura, lo que indica una inclinación hacia límites en la pena y prioridad a la reintegración, sin llegar a abolir totalmente la posibilidad de penas largas en casos graves.",
+      "justification_en": "CDC maintained support for budgetary control and economic liberalization measures during the González and Aznar governments, but also promoted social and autonomy policies emphasizing reinsertion and rehabilitation over pure punishment, indicating an inclination toward sentence limits and priority to reintegration, without fully abolishing the possibility of long sentences in serious cases.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido operó dentro del sistema jurídico español, respetando el monopolio estatal de la acción penal ejercido por la Fiscalía y los tribunales, incluso mientras promovía mayor autonomía para Cataluña, lo que demuestra aceptación del principio de que solo las autoridades competentes pueden iniciar procesos penales, sin advocating for popular accusation mechanisms outside official channels.",
+      "justification_en": "The party operated within the Spanish legal system, respecting the state monopoly on penal action exercised by the Prosecutor's Office and courts, even while promoting greater autonomy for Catalonia, demonstrating acceptance of the principle that only competent authorities can initiate criminal proceedings, without advocating for popular accusation mechanisms outside official channels.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

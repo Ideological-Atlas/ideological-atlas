@@ -1,0 +1,41 @@
+{
+  "entity_uuid": "e17c3c06b8a8518b906d8b6a54be5674",
+  "name_es": "Fundación DENAES",
+  "cache_dir": "content/editorial/evidence-cache/e17c3c06b8a8518b906d8b6a54be5674",
+  "web": [
+    {
+      "url": "https://nacionespanola.org/",
+      "title": "https://nacionespanola.org/",
+      "publisher": "nacionespanola.org",
+      "path": "web/d72e48643bc802d9d576d5e5.txt",
+      "sha256": "d72e48643bc802d9d576d5e5",
+      "retrieved_at": "2026-09-16"
+    }
+  ],
+  "wikipedia_es": "",
+  "wikipedia_en": "",
+  "wikidata": {
+    "description_es": "fundación de España",
+    "description_en": "",
+    "official_website": [
+      "https://nacionespanola.org/"
+    ],
+    "ideology": [
+      "Q948731"
+    ],
+    "inception": [
+      "+2006-03-22T00:00:00Z"
+    ],
+    "country": [
+      "Q29"
+    ],
+    "headquarters": [
+      "Q5740879",
+      "Q8242967"
+    ],
+    "instance_of": [
+      "Q155271",
+      "Q163740"
+    ]
+  }
+}

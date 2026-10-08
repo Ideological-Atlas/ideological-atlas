@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha participado en gobiernos de coalición y ha firmado acuerdos como el Pacto de Ajuria Enea por la paz, lo que indica una disposición al diálogo institucional y no una prohibición total de grupos de presión. Su presencia en instituciones y su defensa de vías democráticas dentro de la UE sugieren que acepta formas reguladas de incidencia política, aunque con preferencia por la transparencia y el bien común. El margen refleja incertidumbre sobre su posición específica frente a lobbies, ya que el material no aborda directamente su regulación.",
+      "justification_en": "Eusko Alkartasuna has participated in coalition governments and signed agreements like the Ajuria Enea Pact for peace, indicating a willingness for institutional dialogue and not a total ban on pressure groups. Its presence in institutions and advocacy for democratic paths within the EU suggest it accepts regulated forms of political influence, though with a preference for transparency and the common good. The margin reflects uncertainty about its specific stance on lobbying, as the material does not directly address its regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y ha formado parte de gobiernos de coalición con partidos de izquierda y nacionalistas, lo que refleja una preferencia por modelos de financiación pública o mixta con fuerte componente público. Su ideología progresista y su participación en instituciones públicas sugieren que favorece un papel significativo del Estado en la financiación de partidos, aunque el material no menciona una postura exclusiva. El margen indica mayor incertidumbre hacia la izquierda debido a la falta de pronunciamientos explícitos sobre financiación privada.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and has been part of coalition governments with left-wing and nationalist parties, reflecting a preference for public or mixed financing models with a strong public component. Its progressive ideology and participation in public institutions suggest it favors a significant role for the State in party financing, although the material does not mention an exclusive stance. The margin indicates greater uncertainty toward the left due to the lack of explicit statements on private financing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

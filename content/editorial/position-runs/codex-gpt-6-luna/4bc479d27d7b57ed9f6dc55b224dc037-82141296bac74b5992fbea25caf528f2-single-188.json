@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": 0,
+      "margin_left": 70,
+      "margin_right": 70,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a Democracia Nacional como un partido de extrema derecha y nacionalista, pero no documenta una postura sobre eliminar los aforamientos ni sobre ampliar la protección judicial de los políticos. Esa ubicación ideológica no permite inferir con seguridad una preferencia concreta; por ello, el centro expresa incertidumbre y los márgenes son amplios en ambos sentidos.",
+      "justification_en": "The available information describes National Democracy as a far-right, nationalist party, but documents no position on eliminating parliamentary immunity or expanding judicial protection for politicians. That ideological placement does not support a reliable inference about this specific issue, so the midpoint reflects uncertainty and the margins are broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

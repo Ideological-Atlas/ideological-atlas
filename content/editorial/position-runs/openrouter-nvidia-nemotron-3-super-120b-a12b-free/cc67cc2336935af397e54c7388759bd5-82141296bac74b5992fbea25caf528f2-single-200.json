@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5373bf576c21451495004aac59be2e08": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha manifestado apoyo al voto obligatorio sancionable, defendiendo más bien la participación voluntaria y el derecho a la abstención como expresión democrática dentro del sistema electoral español, sin promover medidas coercitivas para aumentar la turnout.",
+      "justification_en": "The Canarian Coalition has not expressed support for sanctionable mandatory voting, instead defending voluntary participation and the right to abstain as democratic expressions within the Spanish electoral system, without promoting coercive measures to increase turnout.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

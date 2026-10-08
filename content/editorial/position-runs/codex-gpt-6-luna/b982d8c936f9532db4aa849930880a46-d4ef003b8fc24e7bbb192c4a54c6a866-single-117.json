@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 24,
+      "margin_left": 38,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido nacionalista catalán y liberal, pero no documenta una postura sobre subvenciones a especialidades médicas. La orientación liberal permite inferir una inclinación moderada hacia menos subvenciones; la falta de evidencia sanitaria deja amplio margen de incertidumbre.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party, but does not document a position on subsidies for medical specialties. Its liberal orientation supports inferring a moderate preference for fewer subsidies; the lack of health policy evidence leaves considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

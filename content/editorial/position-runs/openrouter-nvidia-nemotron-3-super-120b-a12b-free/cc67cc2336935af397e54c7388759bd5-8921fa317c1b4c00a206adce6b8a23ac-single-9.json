@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se define como nacionalista y progresista, pero rechaza explícitamente la independencia y la autodeterminación, defendiendo la unidad de España, la Constitución y la monarquía. Aunque promueve mayor autonomía para las islas dentro del Estado español, su postura se opone al secesionismo, lo que la coloca cerca del polo de integridad territorial, aunque con matices por su defensa de la autonomía y su uso histórico de símbolos nacionalistas como la bandera de las siete estrellas verdes.",
+      "justification_en": "The Canarian Coalition defines itself as nationalist and progressive but explicitly rejects independence and self-determination, defending the unity of Spain, the Constitution, and the monarchy. While it promotes greater autonomy for the islands within the Spanish state, its position opposes secessionism, placing it near the territorial integrity pole, albeit with nuances due to its defense of autonomy and historical use of nationalist symbols like the seven-green-star flag.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

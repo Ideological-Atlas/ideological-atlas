@@ -1,4 +1,168 @@
 {
+  "Connected": {
+    "perspectives": "Perspectivas sobre esta entidad",
+    "perspective_missing": "Esta perspectiva todavía no tiene un texto propio para esta entidad.",
+    "comparison_details": "Por qué esta posición",
+    "comparison_options": "Opciones de comparación",
+    "save_failed": "No se ha podido guardar tu respuesta. Vuelve a intentarlo; el perfil comparado no se ha modificado.",
+    "profile_stage": "Etapa del perfil",
+    "profile_progress_help": "La barra del perfil indica ejes documentados; la tuya, respuestas numéricas activas. No son porcentajes de afinidad.",
+    "title": "Descubre tus afinidades",
+    "discovery_label": "Atlas de afinidades",
+    "results_label": "Resultados comparables",
+    "highlights_title": "Una coincidencia por categoría",
+    "highlights_intro": "Una vista rápida de la entidad más cercana en cada escala. Abre la comparación para revisar los ejes y sus fuentes.",
+    "intro": "Una misma respuesta puede acercarte a un pensamiento, un movimiento, una organización, una figura o un régimen histórico. Aquí puedes explorar cada cercanía y comprobar qué la respalda.",
+    "affinity": "Afinidad",
+    "category_pensamiento": "Pensamiento político",
+    "category_movimiento": "Movimiento",
+    "category_organizacion": "Organización",
+    "category_figura": "Figura política",
+    "category_regimen": "Régimen histórico",
+    "icon_pensamiento": "auto_stories",
+    "icon_movimiento": "groups",
+    "icon_organizacion": "account_balance",
+    "icon_figura": "person",
+    "icon_regimen": "history_edu",
+    "coverage": "{count}/{total} preguntas comparables · {coverage}% de cobertura",
+    "tie": "Empate en la posición {rank}",
+    "compare": "Ver comparación",
+    "general_profile": "Perfil general",
+    "top_match": "Más cercano",
+    "more_ties": "+{count} más",
+    "view_ranking": "Ver clasificación ({count})",
+    "tied_with": "También en primer lugar",
+    "rankings": "Clasificación por categoría",
+    "categories": "Categorías",
+    "category_participants": "{entities, plural, one {# entidad} other {# entidades}} · {eligible}/{published} perfiles generales comparables",
+    "export_catalogue": "Exportar fixtures del catálogo",
+    "coverage_audit": "Cobertura editorial por nivel",
+    "coverage_audit_help": "Comprobación conservadora sobre todos los ejes públicos del nivel, incluidos los condicionados. Exige dos entidades distintas con perfiles generales; no sustituye la revisión de fuentes ni garantiza cobertura para cualquier contexto.",
+    "thematic": "Afinidades temáticas",
+    "thematic_description": "Estas comparaciones solo cubren el tema indicado. Se presentan aparte de las afinidades generales.",
+    "level": "Nivel de comparación",
+    "choose_level": "Selecciona un nivel",
+    "level_rule": "Mismo nivel para las cinco categorías. Se necesitan tres respuestas numéricas —o todas si el nivel tiene menos— y un 70% de cobertura.",
+    "start_title": "Todavía faltan respuestas",
+    "start_description": "Responde el cuestionario para comparar tus posiciones. Puedes empezar por Ideología Binaria y avanzar a tu ritmo.",
+    "answer": "Responder el cuestionario",
+    "edit_answers": "Revisar mis respuestas",
+    "state_available": "Resultados disponibles.",
+    "state_insufficient_answers": "Faltan respuestas numéricas tuyas en este nivel. Continúa el cuestionario o elige un nivel que ya hayas respondido.",
+    "state_insufficient_coverage": "Los perfiles documentados de esta categoría no cubren suficientes respuestas tuyas en este nivel.",
+    "state_no_published_profiles": "Esta categoría todavía no tiene perfiles publicados con evidencia suficiente.",
+    "partial_error": "Algunos perfiles no se han podido comparar. Los demás resultados siguen disponibles.",
+    "retry": "Reintentar",
+    "calculating": "Calculando afinidades",
+    "interpretation": "La afinidad resume coincidencias en las preguntas comparables; no asigna una identidad ni supone apoyar a una persona, una organización o todas las actuaciones de un régimen. Los porcentajes dependen del nivel, la cobertura y las estimaciones documentadas.",
+    "wikipedia": "Leer en Wikipedia",
+    "new_tab": "nueva pestaña",
+    "image_credits": "Autoría y licencia de la imagen",
+    "silhouette_pending": "Silueta pendiente de revisión",
+    "image_original": "Archivo y procedencia",
+    "license": "Licencia",
+    "sources": "Fuentes documentales",
+    "profiles": "Perfiles y etapas",
+    "no_profiles": "Aún no hay un perfil documentado para comparar esta entidad. Sus valores antiguos no se utilizan como evidencia.",
+    "relations": "Entidades relacionadas",
+    "open_entity": "Abrir ficha completa",
+    "open_entity_short": "Ficha",
+    "open_atlas": "Atlas",
+    "quick_actions": "Acciones de la entidad",
+    "choose_stage": "Elige una etapa",
+    "atlas_unavailable": "No hay una etapa publicada para abrir en el Atlas.",
+    "aliases": "Otros nombres",
+    "scope_general": "Perfil general",
+    "scope_thematic": "Perfil temático",
+    "loading": "Cargando…",
+    "relation_current_of_outgoing": "Corriente de",
+    "relation_current_of_incoming": "Incluye la corriente",
+    "relation_influenced_by_outgoing": "Influido por",
+    "relation_influenced_by_incoming": "Influyó en",
+    "relation_led_by_outgoing": "Liderado por",
+    "relation_led_by_incoming": "Lideró",
+    "relation_advocated_by_outgoing": "Defendido por",
+    "relation_advocated_by_incoming": "Defendió",
+    "relation_member_of_outgoing": "Miembro de",
+    "relation_member_of_incoming": "Cuenta entre sus miembros con",
+    "relation_governed_by_outgoing": "Gobernado por",
+    "relation_governed_by_incoming": "Gobernó",
+    "comparison": "Tu comparación con este perfil",
+    "axis_comparison": "Comparativa por ejes",
+    "axis_comparison_help": "Arriba, la posición documentada; abajo, tu respuesta. Las marcas laterales muestran los márgenes. Puedes consultar todos los ejes aunque aún no haya cobertura suficiente para una afinidad global.",
+    "questionnaire_order": "Orden del cuestionario",
+    "only_comparable": "Mostrar solo ejes comparables",
+    "no_comparable_axes": "No hay ejes comparables en esta selección. Desmarca el filtro para consultar las posiciones disponibles.",
+    "excluded_reason": "No cuenta en la afinidad: {reason}.",
+    "position_indifferent": "Has indicado indiferencia",
+    "position_inactive": "Inactivo según tus respuestas de contexto",
+    "position_outside_scope": "Fuera del ámbito temático de este perfil",
+    "order": "Ordenar por",
+    "matches": "Mayores coincidencias",
+    "differences": "Mayores diferencias",
+    "my_value": "Tu posición",
+    "profile_value": "Posición documentada",
+    "exclusions": "Preguntas excluidas",
+    "position_unanswered": "Sin respuesta numérica tuya",
+    "position_open": "Cuestión abierta",
+    "position_not_applicable": "No aplicable",
+    "position_no_evidence": "Sin evidencia suficiente",
+    "documented_positions": "Posiciones documentadas",
+    "positions_description": "Este perfil tiene {count} posiciones numéricas respaldadas. Responde preguntas de ese ámbito para ver la comparación.",
+    "encyclopedia": "Enciclopedia política",
+    "encyclopedia_intro": "Explora pensamientos, movimientos, organizaciones, figuras y regímenes. Cada entidad tiene su propia identidad; sus posiciones se documentan por etapa.",
+    "filters": "Filtros del catálogo",
+    "search": "Buscar en el atlas",
+    "search_placeholder": "Nombre, alias o concepto…",
+    "type": "Tipo",
+    "all": "Todos",
+    "tradition": "Tradición",
+    "topic": "Tema",
+    "place": "Lugar",
+    "periodStart": "Desde el año",
+    "periodEnd": "Hasta el año",
+    "clear_filters": "Limpiar filtros",
+    "entity_count": "{count, plural, one {# entidad} other {# entidades}}",
+    "quick_view": "Vista rápida",
+    "close": "Cerrar",
+    "no_results": "No hay entidades con estos filtros.",
+    "pages": "Páginas del catálogo",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "editorial": "Edición del atlas conectado",
+    "editorial_intro": "Gestiona identidades, etapas, posiciones y sus fuentes. La publicación valida referencias y exige evidencia para cada valor numérico.",
+    "entities": "Entidades",
+    "editor_profiles": "Perfiles",
+    "editor_relations": "Relaciones",
+    "editor_sources": "Fuentes",
+    "new_record": "Nuevo registro",
+    "save": "Guardar",
+    "saving": "Guardando…",
+    "saved": "Guardado",
+    "editor_json": "Contenido editorial (JSON)",
+    "editor_select": "Selecciona un registro para editarlo.",
+    "search_records": "Buscar registro",
+    "editor_error": "No se ha podido guardar. Revisa los campos y las referencias.",
+    "publication": "Estado de revisión",
+    "progress_title": "Comparando tus respuestas",
+    "progress_label": "Progreso de la comparación",
+    "progress_working": "Comparando…",
+    "progress_stage_answers": "Reuniendo tus respuestas y el nivel de comparación",
+    "progress_stage_compare": "Comparando {count, plural, one {# entidad publicada} other {# entidades publicadas}} en cinco categorías",
+    "progress_stage_score": "Calculando porcentajes, cobertura y clasificación",
+    "progress_answers": "{count, plural, one {# respuesta numérica incluida} other {# respuestas numéricas incluidas}}. La comparación se ejecuta en el servidor y los resultados aparecen al terminar.",
+    "celebration_title": "Comparativa completada",
+    "celebration_description": "{count, plural, one {# perfil comparable} other {# perfiles comparables}} en {categories, plural, one {una categoría} other {# categorías}}. Estas son las posiciones más cercanas a tus respuestas.",
+    "celebration_palette": "El confeti utiliza la paleta de los primeros puestos de cada categoría.",
+    "celebration_reduced": "Tienes activado el movimiento reducido: la celebración se muestra sin animación.",
+    "progress_stage_compare_unknown": "Comparando con las entidades publicadas del catálogo en cinco categorías",
+    "celebration_tied": "{count, plural, one {Hay # posición más empatada en el primer puesto, visible en la clasificación por categoría.} other {Hay # posiciones más empatadas en el primer puesto, visibles en la clasificación por categoría.}}",
+    "comparison_why": "Justificación",
+    "comparison_sources": "Fuentes y método",
+    "justification_loading": "Cargando la justificación…",
+    "sources_pending": "Sin fuentes verificadas todavía para este eje.",
+    "sources_empty": "Esta ficha todavía no tiene fuentes documentales verificadas."
+  },
   "Common": {
     "atlas_illustration_alt": "Atlas abierto con un paisaje de papel en relieve y distintas rutas conectadas, una ilustración de la exploración de ideas.",
     "atlas_illustration_link": "Conoce el proyecto Atlas Ideológico",
@@ -39,29 +203,55 @@
   },
   "Hero": {
     "title": "Descubre tu verdadera posición ideológica",
-    "subtitle": "Un test de espectro político moderno, preciso y detallado basado en datos reales."
-  },
-  "Features": {
-    "title": "Analiza tu pensamiento político",
-    "subtitle": "Nuestro algoritmo evalúa múltiples dimensiones para ofrecerte un resultado preciso.",
-    "cards": {
-      "spectrum": {
-        "title": "Espectro Multidimensional",
-        "description": "Más allá de izquierda y derecha. Analizamos ejes económicos, sociales y culturales."
-      },
-      "exploration": {
-        "title": "Exploración Profunda",
-        "description": "Entiende las influencias históricas y filosóficas de tu ideología."
-      },
-      "analysis": {
-        "title": "Análisis de Datos",
-        "description": "Compara tus resultados con tendencias globales y regionales."
+    "subtitle": "Un test de espectro político moderno, preciso y detallado basado en datos reales.",
+    "book": {
+      "label": "Atlas político tridimensional interactivo",
+      "hint": "Arrastra para girar · Pasa las páginas",
+      "stillHint": "Explora las ideas que dan forma a la política",
+      "instructions": "Arrastra para girar el libro o toca los bordes para pasar página. Con el teclado: izquierda y derecha cambian de página; con Mayúsculas, giran el libro. Arriba y abajo lo inclinan, más y menos ajustan el zoom e Inicio restaura la vista.",
+      "navigation": "Páginas del atlas",
+      "previous": "Página anterior",
+      "next": "Página siguiente",
+      "zoomIn": "Acercar el libro",
+      "zoomOut": "Alejar el libro",
+      "reset": "Restaurar la vista",
+      "pauseAnimation": "Pausar la animación",
+      "resumeAnimation": "Reanudar la animación",
+      "loading": "Abriendo el atlas…",
+      "fallback": "La vista interactiva no está disponible. Puedes seguir explorando la web.",
+      "retry": "Reintentar",
+      "chapters": {
+        "landscapes": "Corrientes ideológicas",
+        "connections": "Relaciones internacionales",
+        "society": "Sociedad y Estado"
       }
     }
   },
+  "Features": {
+    "label": "El recorrido",
+    "title": "Tu posición política es un mapa, no una línea.",
+    "subtitle": "Responde a preguntas con contexto, entiende qué mide cada eje y compara tu postura con las ideas que forman la política.",
+    "steps_label": "Recorrido del Atlas",
+    "steps": {
+      "respond": {
+        "title": "Responde con matices",
+        "description": "Sitúa tus ideas en distintos ejes, niveles de profundidad y condicionadores."
+      },
+      "understand": {
+        "title": "Entiende lo que estás midiendo",
+        "description": "Consulta definiciones, influencias y contexto antes de sacar conclusiones."
+      },
+      "compare": {
+        "title": "Compara tu postura",
+        "description": "Descubre afinidades con pensamientos, movimientos, organizaciones, figuras y regímenes históricos."
+      }
+    },
+    "start_link": "Empezar el Atlas",
+    "explore_link": "Explorar la enciclopedia"
+  },
   "CTA": {
-    "title": "¿Listo para descubrir tu lugar en el mapa?",
-    "text": "Únete a miles de usuarios que ya han mapeado su ideología."
+    "title": "Empieza por tus propias respuestas",
+    "text": "Completa el Atlas a tu ritmo y vuelve después para explorar tus afinidades."
   },
   "Auth": {
     "login_title": "Iniciar Sesión",
@@ -144,6 +334,7 @@
     "description_already_verified": "Tu cuenta ya fue verificada anteriormente. No necesitas realizar ninguna acción adicional."
   },
   "Atlas": {
+    "draft_answer": "Tu respuesta (sin guardar)",
     "public_profile_title": "Perfil Ideológico",
     "public_profile_description": "Ver perfil ideológico detallado y comparativa.",
     "complexity_level": "Nivel de Complejidad",
@@ -152,7 +343,7 @@
     "header_description": "Explora las diferentes dimensiones",
     "context_section": "Contexto",
     "progress_label": "Progreso: {name}",
-    "discover_ideology_btn": "Descubrir mi Ideología",
+    "discover_ideology_btn": "Descubrir mis afinidades",
     "share_button": "Compartir",
     "you_label": "Tú",
     "your_answer_label": "Tu respuesta",
@@ -160,7 +351,7 @@
     "anonymous_user": "Usuario Anónimo",
     "sign_in_to_compare": "Inicia sesión para guardar",
     "discovery_lock_title": "Guarda tu progreso",
-    "discovery_lock_desc": "Para descubrir tu ideología y guardarla permanentemente, te recomendamos crear una cuenta. Sin embargo, puedes continuar anónimamente.",
+    "discovery_lock_desc": "Para descubrir tus afinidades y guardarlas permanentemente, te recomendamos crear una cuenta. Sin embargo, puedes continuar anónimamente.",
     "discovery_lock_login": "Iniciar Sesión / Registrarse",
     "discovery_lock_cancel": "Continuar Anónimo",
     "welcome_modal": {
@@ -191,6 +382,11 @@
     "no": "No",
     "numeric_placeholder": "Valor numérico",
     "text_placeholder": "Escribe tu respuesta...",
+    "ideology_justification_label": "Por qué esta ideología adopta esta postura",
+    "context_justification_label": "Por qué esta respuesta",
+    "context_why": "Justificación",
+    "context_sources": "Fuentes y método",
+    "context_sources_pending": "Sin fuentes verificadas todavía para esta pregunta.",
     "margin_label": "Margen",
     "indifferent_label": "Marcar como indiferente",
     "reset_label": "Restablecer respuesta",
@@ -233,256 +429,67 @@
     "ideology_definition_label": "Definición Ideológica",
     "back_to_encyclopedia": "Volver a la Enciclopedia",
     "admin_mode_label": "Modo Edición de Ideología",
-    "discovery_title": "Análisis de Afinidad Ideológica",
-    "discovery_subtitle": "Calculando tu compatibilidad con las ideologías definidas en el sistema en tiempo real basado en tus respuestas actuales.",
+    "discovery_title": "Descubre tus afinidades",
+    "discovery_subtitle": "Comparamos tus respuestas con pensamientos, movimientos, organizaciones, figuras y regímenes históricos en el mismo nivel de abstracción.",
     "calculating_affinity": "Calculando...",
     "affinity_score": "Afinidad",
-    "discovery_modal_title": "¡Ideología Encontrada!",
-    "discovery_modal_subtitle": "Basado en tus respuestas, tu ideología más afín es:",
+    "discovery_modal_title": "Tus afinidades",
+    "discovery_modal_subtitle": "Estas son las entidades más cercanas a tus respuestas:",
     "view_comparison": "Comparar Respuestas",
     "close_modal": "Cerrar",
     "affinity_pending": "Pendiente...",
     "read_more": "Leer más",
     "read_less": "Leer menos",
     "step_label": "Ir a la sección {index}",
-    "affinity_unavailable": "No disponible"
-  },
-  "Onboarding": {
-    "tour": {
-      "welcome": {
-        "desc": "Bienvenido al Atlas Ideológico. Esta guía te enseñará cómo definir tu postura política y descubrir tu afinidad con diferentes ideologías.",
-        "title": "¡Bienvenido al Atlas!"
-      },
-      "discovery": {
-        "desc": "Una vez completes un nivel de complejidad, podrás descubrir con qué ideologías tienes mayor afinidad basándote en tus respuestas actuales.",
-        "title": "Descubre tu Ideología"
-      },
-      "share": {
-        "desc": "Comparte tu perfil ideológico con otros o guárdalo para el futuro. Si no has iniciado sesión, se generará un enlace público temporal.",
-        "title": "Compartir"
-      },
-      "levels": {
-        "title": "Niveles de abstracción",
-        "desc": "Estos son los diferentes niveles de abstracción configurados para el atlas. Según vas progresando a niveles menos abstractos, más complejas serán las ideologías definidas y más cercanas a la realidad."
-      },
-      "progress": {
-        "title": "Tu Progreso",
-        "desc": "Según vas avanzando en la definición de tu ideología este porcentaje aumentará. Ten en cuenta que es independiente por nivel e indica cuánto del *nivel actual* has completado."
-      },
-      "header": {
-        "title": "Información del nivel",
-        "desc": "Aquí tendrás información detallada sobre el nivel de abstracción en el que te encuentras actualmente. Es una descripción orientativa. <br/><span style='color: #f59e0b; font-weight: bold;'>De momento las descripciones han sido generadas con IA y se aceptan sugerencias.</span>"
-      },
-      "sections": {
-        "title": "Secciones",
-        "desc": "En este primer nivel solo hay una sección, pero otros niveles pueden tener múltiples secciones temáticas."
-      },
-      "section_help": {
-        "title": "Ayuda de Sección",
-        "desc": "Si necesitas más información sobre qué trata una sección específica, puedes encontrarla pulsando aquí."
-      },
-      "axis": {
-        "title": "Eje Ideológico",
-        "desc": "Esto es un eje ideológico. Marca un rango de valores entre los que te puedes percibir en este momento a ti mismo. La pelota central es tu valor deseado y las otras pelotas la posición máxima que estarías dispuest@ a aceptar a cada lado."
-      },
-      "axis_title": {
-        "title": "Nombre del Eje",
-        "desc": "Se trata del nombre del eje que contrapone dos posiciones ideológicas."
-      },
-      "axis_help": {
-        "title": "Ayuda del Eje",
-        "desc": "Si necesitas ayuda con los conceptos o explicación de los dos términos, aquí es donde tienes el contexto."
-      },
-      "axis_indifferent": {
-        "title": "Indiferencia",
-        "desc": "Si un eje te resulta indiferente y te vale cualquier valor, puedes marcar esta caja."
-      },
-      "slider_value": {
-        "title": "Marcar valores",
-        "desc": "Puedes mover los valores arrastrando la pelota central hacia un lado o hacia otro para indicar tu posición ideal."
-      },
-      "slider_margin": {
-        "title": "Márgenes de tolerancia",
-        "desc": "Cada margen es independiente. Cuanto más amplio sea el margen, implica que estás más dispuesto a aceptar otras posiciones aunque no sean tu ideal."
-      },
-      "conditioners": {
-        "title": "Preguntas condicionantes",
-        "desc": "Estas preguntas activarán o desactivarán ciertos ejes o secciones enteras. Aplican sobre todo en niveles de baja abstracción."
-      },
-      "complete_level": {
-        "title": "Completar nivel",
-        "desc": "Una vez hayas completado un nivel verás el progreso al 100% y la barra completa."
-      },
-      "finish": {
-        "title": "¡Esperemos que disfrutes!",
-        "desc": "Estás listo para empezar a definir tu atlas."
-      },
-      "header_toggle": {
-        "title": "Colapsar Descripción",
-        "desc": "Si la descripción del nivel ocupa mucho espacio, puedes colapsarla o expandirla usando este botón para centrarte en los ejes."
-      }
-    },
-    "buttons": {
-      "next": "Siguiente",
-      "prev": "Anterior",
-      "done": "Finalizar"
-    },
-    "restart_tutorial": "Ver Tutorial"
-  },
-  "Encyclopedia": {
-    "title": "Enciclopedia Ideológica",
-    "subtitle": "Explora y comprende las diferentes corrientes de pensamiento que conforman el espectro político.",
-    "search_placeholder": "Buscar ideología...",
-    "no_results": "No se encontraron ideologías",
-    "read_more": "Leer más",
-    "tab_supporter": "A favor",
-    "tab_neutral": "Neutral",
-    "tab_detractor": "En contra",
-    "ideology_tag": "Ideología",
-    "close": "Cerrar",
-    "explore_in_atlas": "Explorar atlas",
-    "no_description": "Sin descripción disponible.",
-    "sort_label": "Ordenar por",
-    "sort_name": "Nombre",
-    "sort_affinity": "Afinidad",
-    "affinity_label": "Afinidad",
-    "sort_name_asc": "Nombre (A-Z)",
-    "sort_name_desc": "Nombre (Z-A)",
-    "sort_affinity_desc": "Mayor Afinidad",
-    "sort_affinity_asc": "Menor Afinidad",
-    "affinity_loading": "Calculando...",
-    "secular": "Laico",
-    "location_label": "Ubicación",
-    "religion_label": "Creencia",
-    "read_full_article": "Leer artículo completo",
+    "jump_to_step": "Ir a un paso concreto",
+    "step_option": "Paso {index}",
     "affinity_unavailable": "No disponible",
-    "filter_tipo": "Tipo",
-    "filter_alcance": "Alcance",
-    "filter_epoca": "Época",
-    "tipo_doctrina": "Doctrina",
-    "tipo_escuela": "Escuela",
-    "tipo_corriente": "Corriente",
-    "tipo_partido": "Partido",
-    "tipo_movimiento": "Movimiento",
-    "tipo_figura": "Figura política",
-    "tipo_régimen": "Régimen",
-    "alcance_universal": "Universal",
-    "alcance_nacional": "Nacional",
-    "alcance_regional": "Regional",
-    "alcance_sectorial": "Sectorial",
-    "epoca_clásica": "Clásica",
-    "epoca_moderna": "Moderna",
-    "epoca_contemporánea": "Contemporánea",
-    "epoca_transhistórica": "Transhistórica"
+    "discovery_category_pensamiento": "Pensamiento político",
+    "discovery_category_movimiento": "Movimiento",
+    "discovery_category_organizacion": "Organización",
+    "discovery_category_figura": "Figura política",
+    "discovery_category_regimen": "Régimen histórico",
+    "discovery_category_unavailable": "No hay suficientes respuestas comparables en este nivel.",
+    "discovery_all_affinities": "Todas tus afinidades",
+    "discovery_comparable_axes": "ejes comparables",
+    "discovery_coverage": "cobertura",
+    "discovery_provisional": "perfil en revisión"
   },
-  "FeaturesPage": {
-    "hero_title": "El Futuro del Análisis Político",
-    "hero_subtitle": "Una plataforma en evolución constante para mapear la complejidad ideológica humana.",
-    "current_title": "Funcionalidades Actuales",
-    "roadmap_title": "Hoja de Ruta",
-    "roadmap_subtitle": "Lo que estamos construyendo para el futuro.",
-    "coming_soon": "Próximamente",
-    "help_wanted_title": "Necesitamos tu ayuda",
-    "help_wanted_desc": "Este es un proyecto open-source ambicioso. Si eres desarrollador, diseñador o investigador, tu ayuda es bienvenida.",
-    "contact_us": "Contáctanos",
-    "cards": {
-      "multidimensional": {
-        "title": "Análisis Multidimensional",
-        "desc": "Más allá de izquierda y derecha. Analiza ideologías a través de múltiples ejes y niveles de complejidad."
-      },
-      "contextual": {
-        "title": "Contexto Dinámico",
-        "desc": "Las preguntas se adaptan a tus respuestas anteriores para profundizar donde más importa."
-      },
-      "privacy": {
-        "title": "Privacidad Primero",
-        "desc": "Tus datos son tuyos. Análisis anónimo o perfil privado, tú decides."
-      }
-    },
-    "upcoming": {
-      "dashboard": {
-        "title": "Dashboard Analítico",
-        "desc": "Visualizaciones avanzadas de tus tendencias a lo largo del tiempo."
-      },
-      "countries": {
-        "title": "Adaptación Regional",
-        "desc": "Contextos políticos específicos por país y región."
-      },
-      "community": {
-        "title": "Comunidad",
-        "desc": "Debate y compara posturas con otros usuarios de forma respetuosa."
-      },
-      "ai": {
-        "title": "Insights con IA",
-        "desc": "Análisis profundo de patrones ideológicos asistido por IA."
-      },
-      "mobile": {
-        "title": "App Móvil",
-        "desc": "Lleva el Atlas contigo en iOS y Android."
-      }
-    },
-    "version_badge": "Atlas Ideológico v0.1.0"
-  },
-  "AboutPage": {
-    "hero": {
-      "title": "Sobre el Proyecto",
-      "subtitle": "Explorando las dimensiones del pensamiento político moderno.",
-      "github_btn": "Código Fuente"
-    },
-    "story": {
-      "title": "Nuestra Historia",
-      "content_p1": "El Atlas Ideológico nació de la necesidad de superar la simplificación extrema del eje izquierda-derecha.",
-      "content_p2": "Buscamos proporcionar una herramienta científica y abierta para que cada individuo comprenda su posición en un mundo cada vez más complejo.",
-      "quote": "La política no es una línea, es un mapa infinito."
-    },
-    "algorithm": {
-      "title": "Algoritmo de Afinidad",
-      "subtitle": "Cómo calculamos la coincidencia ideológica",
-      "indifference_title": "Lógica de Indiferencia",
-      "indifference_desc": "La indiferencia define flexibilidad. Si ambos usuarios son indiferentes, la afinidad es total (100%). Si solo uno lo es, se aplica una puntuación parcial del 51%.",
-      "indifference_formula_both": "Ambos: 100%",
-      "indifference_formula_one": "Uno solo: 51%",
-      "quadratic_title": "Cálculo Cuadrático",
-      "quadratic_desc": "Basado en la superposición de rangos. Si hay contacto (Overlap), escala de 50 a 100. Si hay separación (Gap), decae de 50 a 0 cuadráticamente.",
-      "modifiers_title": "Modificadores de Contexto",
-      "modifiers_desc": "Los condicionantes ajustan la nota base del nivel. Coincidencia (+5), Indiferencia (+2.5) o Divergencia (-5). Límites de +15 / -20.",
-      "modifiers_formula_base": "Base ± Modificadores",
-      "aggregation_title": "Flujo de Agregación",
-      "aggregation_desc": "El cálculo asciende desde los ejes hasta la afinidad total.",
-      "step_axis": "Eje",
-      "step_section": "Sección",
-      "step_complexity": "Nivel",
-      "step_global": "Total"
-    },
-    "contribute": {
-      "title": "Contribuye al Atlas",
-      "subtitle": "Este es un proyecto comunitario y abierto.",
-      "role_dev": "Desarrollo",
-      "role_dev_desc": "React, Next.js, Django y optimización de sistemas.",
-      "role_research": "Investigación",
-      "role_research_desc": "Validación de ejes ideológicos y definiciones.",
-      "role_design": "Diseño",
-      "role_design_desc": "Mejora de la experiencia de usuario y visualización.",
-      "role_product": "Producto",
-      "role_product_desc": "Estrategia y hoja de ruta del proyecto.",
-      "role_data": "Datos",
-      "role_data_desc": "Análisis estadístico y modelos de afinidad.",
-      "role_translate": "Traducción",
-      "role_translate_desc": "Haciendo el Atlas accesible a todo el mundo."
-    }
-  },
-  "ContributePage": {
-    "hero_title": "Apoya la Misión",
-    "hero_subtitle": "Ayúdanos a mantener los servidores funcionando y el proyecto independiente.",
-    "why_contribute_title": "¿Por qué contribuir?",
-    "why_contribute_desc": "El Atlas Ideológico es un proyecto de código abierto mantenido por la comunidad. Tu donación ayuda a cubrir los costos del servidor, renovaciones de dominio y tiempo de desarrollo.",
-    "cost_breakdown": "¿A dónde va el dinero?",
-    "servers": "Servidores y Hosting",
-    "development": "Desarrollo y Mantenimiento",
-    "coffee": "Libros para los desarrolladores",
-    "thank_you": "¡Gracias por tu apoyo!",
-    "one_time_donation": "Donación puntual",
-    "scan_qr": "Escanea para Donar"
+  "Profile": {
+    "page_title": "Ajustes del perfil",
+    "header_title": "Ajustes del perfil",
+    "header_description": "Gestiona tu identidad y tus preferencias.",
+    "public_profile": "Perfil público",
+    "website_label": "Sitio web",
+    "first_name_label": "Nombre",
+    "last_name_label": "Apellidos",
+    "bio_label": "Biografía",
+    "preferences_title": "Preferencias",
+    "language_label": "Idioma",
+    "language_select": "Selecciona idioma",
+    "appearance_label": "Apariencia",
+    "theme_select": "Selecciona tema",
+    "security_title": "Seguridad",
+    "change_password_title": "Cambiar contraseña",
+    "new_password_label": "Nueva contraseña",
+    "privacy_title": "Privacidad",
+    "visibility_label": "Visibilidad",
+    "visibility_description": "Quién puede ver tu perfil.",
+    "public": "Público",
+    "private": "Privado",
+    "save_all": "Guardar todo",
+    "saved": "Guardado",
+    "menu_configuration": "MENÚ DE CONFIGURACIÓN",
+    "view_public_profile": "Ver perfil público",
+    "general_preferences": "Preferencias generales",
+    "save_changes": "Guardar cambios",
+    "cancel": "Cancelar",
+    "public_profile_desc": "Información visible.",
+    "bio_placeholder": "",
+    "preferences_desc": "Personaliza tu experiencia.",
+    "security_desc": "Protege tu cuenta.",
+    "privacy_desc": "Controla la visibilidad.",
+    "email_not_verified_warning": "Correo electrónico sin verificar."
   },
   "Legal": {
     "privacy_policy_title": "Política de Privacidad",
@@ -591,40 +598,280 @@
     },
     "last_updated": "Última actualización"
   },
-  "Profile": {
-    "page_title": "Ajustes del perfil",
-    "header_title": "Ajustes del perfil",
-    "header_description": "Gestiona tu identidad y tus preferencias.",
-    "public_profile": "Perfil público",
-    "website_label": "Sitio web",
-    "first_name_label": "Nombre",
-    "last_name_label": "Apellidos",
-    "bio_label": "Biografía",
-    "preferences_title": "Preferencias",
-    "language_label": "Idioma",
-    "language_select": "Selecciona idioma",
-    "appearance_label": "Apariencia",
-    "theme_select": "Selecciona tema",
-    "security_title": "Seguridad",
-    "change_password_title": "Cambiar contraseña",
-    "new_password_label": "Nueva contraseña",
-    "privacy_title": "Privacidad",
-    "visibility_label": "Visibilidad",
-    "visibility_description": "Quién puede ver tu perfil.",
-    "public": "Público",
-    "private": "Privado",
-    "save_all": "Guardar todo",
-    "saved": "Guardado",
-    "menu_configuration": "MENÚ DE CONFIGURACIÓN",
-    "view_public_profile": "Ver perfil público",
-    "general_preferences": "Preferencias generales",
-    "save_changes": "Guardar cambios",
-    "cancel": "Cancelar",
-    "public_profile_desc": "Información visible.",
-    "bio_placeholder": "",
-    "preferences_desc": "Personaliza tu experiencia.",
-    "security_desc": "Protege tu cuenta.",
-    "privacy_desc": "Controla la visibilidad.",
-    "email_not_verified_warning": "Correo electrónico sin verificar."
+  "Encyclopedia": {
+    "title": "Enciclopedia Ideológica",
+    "subtitle": "Explora y comprende las diferentes corrientes de pensamiento que conforman el espectro político.",
+    "search_placeholder": "Buscar ideología...",
+    "no_results": "No se encontraron ideologías",
+    "read_more": "Leer más",
+    "tab_supporter": "A favor",
+    "tab_neutral": "Neutral",
+    "tab_detractor": "En contra",
+    "ideology_tag": "Ideología",
+    "close": "Cerrar",
+    "explore_in_atlas": "Explorar atlas",
+    "no_description": "Sin descripción disponible.",
+    "sort_label": "Ordenar por",
+    "sort_name": "Nombre",
+    "sort_affinity": "Afinidad",
+    "affinity_label": "Afinidad",
+    "sort_name_asc": "Nombre (A-Z)",
+    "sort_name_desc": "Nombre (Z-A)",
+    "sort_affinity_desc": "Mayor Afinidad",
+    "sort_affinity_asc": "Menor Afinidad",
+    "affinity_loading": "Calculando...",
+    "pagination_label": "Paginación de ideologías",
+    "pagination_previous": "Anterior",
+    "pagination_next": "Siguiente",
+    "pagination_page": "Página {page} de {totalPages}",
+    "pagination_range": "Mostrando {firstItem}-{lastItem} de {total}",
+    "secular": "Laico",
+    "location_label": "Ubicación",
+    "religion_label": "Creencia",
+    "read_full_article": "Leer artículo completo",
+    "read_wikipedia": "Leer en Wikipedia",
+    "relations": "Relaciones",
+    "entity_type_pensamiento": "Pensamiento político",
+    "entity_type_movimiento": "Movimiento",
+    "entity_type_organizacion": "Organización",
+    "entity_type_figura": "Figura política",
+    "entity_type_regimen": "Régimen histórico",
+    "affinity_unavailable": "No disponible",
+    "filter_tipo": "Tipo",
+    "filter_alcance": "Alcance",
+    "filter_epoca": "Época",
+    "tipo_pensamiento": "Pensamiento político",
+    "tipo_movimiento": "Movimiento",
+    "tipo_figura": "Figura política",
+    "tipo_regimen": "Régimen histórico",
+    "alcance_universal": "Universal",
+    "alcance_nacional": "Nacional",
+    "alcance_regional": "Regional",
+    "alcance_sectorial": "Sectorial",
+    "epoca_clásica": "Clásica",
+    "epoca_moderna": "Moderna",
+    "epoca_contemporánea": "Contemporánea",
+    "epoca_transhistórica": "Transhistórica"
+  },
+  "FeaturesPage": {
+    "hero_kicker": "Exploración política en contexto",
+    "hero_title": "Un mapa político para una realidad que no es lineal",
+    "hero_subtitle": "Responde a tu ritmo, explora múltiples dimensiones y compara tus posiciones con pensamientos, movimientos, organizaciones, figuras y regímenes históricos.",
+    "hero_primary_cta": "Explorar el Atlas",
+    "hero_secondary_cta": "Abrir la enciclopedia",
+    "hero_stat_levels": "niveles de complejidad",
+    "hero_stat_categories": "categorías para comparar",
+    "hero_stat_axes": "ejes en el catálogo",
+    "hero_diagram_label": "Mapa de capacidades del Atlas",
+    "hero_diagram_title": "Tu posición no es un punto aislado",
+    "hero_diagram_caption": "Ejes, contexto, entidades y fuentes conectados.",
+    "diagram_nodes": {
+      "axes": "Múltiples ejes",
+      "context": "Contexto personal",
+      "affinities": "Afinidades",
+      "sources": "Fuentes y método"
+    },
+    "workflow_kicker": "El recorrido",
+    "current_title": "Del cuestionario al contexto",
+    "current_subtitle": "El Atlas convierte tus respuestas en una ruta de exploración: primero te sitúas, después descubres qué ideas se acercan y finalmente puedes revisar por qué.",
+    "comparison_title": "Una afinidad que puedes revisar",
+    "comparison_desc": "El resultado no termina en un porcentaje. La comparativa combina tu respuesta con la posición documentada y te permite inspeccionar cada eje.",
+    "comparison_points": {
+      "axes": "Posición documentada y respuesta propia, eje por eje",
+      "sources": "Justificaciones, márgenes y fuentes visibles",
+      "scope": "Comparación ajustada al nivel y al contexto"
+    },
+    "workflow": {
+      "steps": {
+        "answer": {
+          "title": "Responde con contexto",
+          "desc": "Avanza por niveles y deja que las preguntas condicionantes afinen el recorrido."
+        },
+        "map": {
+          "title": "Sitúate en varios ejes",
+          "desc": "Tu postura no se reduce a izquierda y derecha: se dibuja sobre distintas dimensiones."
+        },
+        "discover": {
+          "title": "Descubre afinidades",
+          "desc": "Compara tus respuestas con categorías políticas distintas en el mismo nivel de abstracción."
+        },
+        "understand": {
+          "title": "Comprueba cada cercanía",
+          "desc": "Lee la explicación, el margen y las fuentes que hay detrás de cada posición."
+        }
+      }
+    },
+    "catalogue_kicker": "La enciclopedia conectada",
+    "catalogue_title": "Un atlas de ideas relacionadas",
+    "catalogue_subtitle": "Explora entidades con identidad propia, etapas, perspectivas, relaciones y perfiles comparables. La política aparece como una red de ideas, no como una lista plana.",
+    "catalogue_categories": {
+      "thought": "Pensamiento político",
+      "movement": "Movimientos",
+      "organisation": "Organizaciones",
+      "figure": "Figuras políticas",
+      "regime": "Regímenes históricos"
+    },
+    "catalogue_cta": "Explorar la enciclopedia",
+    "trust_title": "Abierto sobre el estado del conocimiento",
+    "trust_desc": "El catálogo crece y sus posiciones se revisan. La interfaz distingue lo documentado, lo provisional y lo que todavía necesita más evidencia.",
+    "trust_points": {
+      "privacy": "Puedes empezar de forma anónima y decidir si quieres guardar o compartir tu perfil.",
+      "method": "Las comparativas muestran sus límites, cobertura, fuentes y método.",
+      "open": "El proyecto permanece abierto a revisión, investigación y contribuciones."
+    },
+    "trust_cta": "Conocer el proyecto"
+  },
+  "AboutPage": {
+    "hero": {
+      "title": "Sobre el Proyecto",
+      "subtitle": "Explorando las dimensiones del pensamiento político moderno.",
+      "github_btn": "Código Fuente"
+    },
+    "story": {
+      "title": "Nuestra Historia",
+      "content_p1": "El Atlas Ideológico nació de la necesidad de superar la simplificación extrema del eje izquierda-derecha.",
+      "content_p2": "Buscamos proporcionar una herramienta científica y abierta para que cada individuo comprenda su posición en un mundo cada vez más complejo.",
+      "quote": "La política no es una línea, es un mapa infinito."
+    },
+    "algorithm": {
+      "title": "Algoritmo de Afinidad",
+      "subtitle": "Cómo calculamos la coincidencia ideológica",
+      "indifference_title": "Lógica de Indiferencia",
+      "indifference_desc": "La indiferencia representa flexibilidad. Si ambos perfiles son indiferentes, el eje aporta 100%. Si solo uno lo es, aporta 51%. La ausencia de un valor numérico también se trata como indiferencia; en la comparación estricta, esos ejes se excluyen.",
+      "indifference_formula_both": "Ambos: 100%",
+      "indifference_formula_one": "Uno solo: 51%",
+      "quadratic_title": "Cálculo Cuadrático",
+      "quadratic_desc": "Compara los rangos definidos por la posición y sus márgenes. Si hay separación, la afinidad parte de 50 y cae cuadráticamente hasta 0 usando una distancia máxima de 200. Si los rangos se tocan, parte de 100 y cae hacia 50 según la distancia entre posiciones y el margen de contacto.",
+      "quadratic_formula_overlap": "Solapamiento: A = 50 + 50(1 − r_contacto)²",
+      "quadratic_formula_gap": "Separación: A = 50(1 − r_gap)²",
+      "modifiers_title": "Modificadores de Contexto",
+      "modifiers_desc": "Los condicionantes compartidos ajustan la afinidad base del nivel: coincidencia (+5), coincidencia con indiferencia (+2.5) o divergencia (-5). Se ignoran si falta uno de los dos y no se aplican en comparación estricta. Límites de +15 / -20.",
+      "modifiers_formula_base": "Afinidad final = Base + Modificador",
+      "modifiers_formula_cap": "Límites: +15 / -20",
+      "aggregation_title": "Flujo de Agregación",
+      "aggregation_desc": "Cada nivel promedia sus ejes válidos y la afinidad total promedia los niveles calculados. Las secciones solo organizan el resultado; no añaden una ponderación.",
+      "step_axis": "Eje",
+      "step_complexity": "Afinidad del nivel",
+      "step_global": "Afinidad total"
+    },
+    "contribute": {
+      "title": "Contribuye al Atlas",
+      "subtitle": "Este es un proyecto comunitario y abierto.",
+      "role_dev": "Desarrollo",
+      "role_dev_desc": "React, Next.js, Django y optimización de sistemas.",
+      "role_research": "Investigación",
+      "role_research_desc": "Validación de ejes ideológicos y definiciones.",
+      "role_design": "Diseño",
+      "role_design_desc": "Mejora de la experiencia de usuario y visualización.",
+      "role_product": "Producto",
+      "role_product_desc": "Estrategia y hoja de ruta del proyecto.",
+      "role_data": "Datos",
+      "role_data_desc": "Análisis estadístico y modelos de afinidad.",
+      "role_translate": "Traducción",
+      "role_translate_desc": "Haciendo el Atlas accesible a todo el mundo."
+    }
+  },
+  "ContributePage": {
+    "hero_title": "Apoya la Misión",
+    "hero_subtitle": "Ayúdanos a mantener los servidores funcionando y el proyecto independiente.",
+    "why_contribute_title": "¿Por qué contribuir?",
+    "why_contribute_desc": "El Atlas Ideológico es un proyecto de código abierto mantenido por la comunidad. Tu donación ayuda a cubrir los costos del servidor, renovaciones de dominio y tiempo de desarrollo.",
+    "cost_breakdown": "¿A dónde va el dinero?",
+    "servers": "Servidores y Hosting",
+    "development": "Desarrollo y Mantenimiento",
+    "coffee": "Libros para los desarrolladores",
+    "thank_you": "¡Gracias por tu apoyo!",
+    "one_time_donation": "Donación puntual",
+    "scan_qr": "Escanea para Donar"
+  },
+  "Onboarding": {
+    "tour": {
+      "welcome": {
+        "desc": "Bienvenido al Atlas Ideológico. Esta guía te enseñará cómo definir tu postura política y descubrir tu afinidad con diferentes ideologías.",
+        "title": "¡Bienvenido al Atlas!"
+      },
+      "discovery": {
+        "desc": "Una vez completes un nivel de complejidad, podrás descubrir tus afinidades con pensamientos, movimientos, organizaciones, figuras y regímenes históricos.",
+        "title": "Descubre tus afinidades"
+      },
+      "share": {
+        "desc": "Comparte tu perfil ideológico con otros o guárdalo para el futuro. Si no has iniciado sesión, se generará un enlace público temporal.",
+        "title": "Compartir"
+      },
+      "levels": {
+        "title": "Niveles de abstracción",
+        "desc": "Estos son los diferentes niveles de abstracción configurados para el atlas. Según vas progresando a niveles menos abstractos, más complejas serán las ideologías definidas y más cercanas a la realidad."
+      },
+      "progress": {
+        "title": "Tu Progreso",
+        "desc": "Según vas avanzando en la definición de tu ideología este porcentaje aumentará. Ten en cuenta que es independiente por nivel e indica cuánto del *nivel actual* has completado."
+      },
+      "header": {
+        "title": "Información del nivel",
+        "desc": "Aquí tendrás información detallada sobre el nivel de abstracción en el que te encuentras actualmente. Es una descripción orientativa. <br/><span style='color: #f59e0b; font-weight: bold;'>De momento las descripciones han sido generadas con IA y se aceptan sugerencias.</span>"
+      },
+      "sections": {
+        "title": "Secciones",
+        "desc": "En este primer nivel solo hay una sección, pero otros niveles pueden tener múltiples secciones temáticas."
+      },
+      "section_help": {
+        "title": "Ayuda de Sección",
+        "desc": "Si necesitas más información sobre qué trata una sección específica, puedes encontrarla pulsando aquí."
+      },
+      "axis": {
+        "title": "Eje Ideológico",
+        "desc": "Esto es un eje ideológico. Marca un rango de valores entre los que te puedes percibir en este momento a ti mismo. La pelota central es tu valor deseado y las otras pelotas la posición máxima que estarías dispuest@ a aceptar a cada lado."
+      },
+      "axis_title": {
+        "title": "Nombre del Eje",
+        "desc": "Se trata del nombre del eje que contrapone dos posiciones ideológicas."
+      },
+      "axis_help": {
+        "title": "Ayuda del Eje",
+        "desc": "Si necesitas ayuda con los conceptos o explicación de los dos términos, aquí es donde tienes el contexto."
+      },
+      "axis_indifferent": {
+        "title": "Indiferencia",
+        "desc": "Si un eje te resulta indiferente y te vale cualquier valor, puedes marcar esta caja."
+      },
+      "slider_value": {
+        "title": "Marcar valores",
+        "desc": "Puedes mover los valores arrastrando la pelota central hacia un lado o hacia otro para indicar tu posición ideal."
+      },
+      "slider_margin": {
+        "title": "Márgenes de tolerancia",
+        "desc": "Cada margen es independiente. Cuanto más amplio sea el margen, implica que estás más dispuesto a aceptar otras posiciones aunque no sean tu ideal."
+      },
+      "ideology_justification_intro": {
+        "title": "Razonamiento ideológico",
+        "desc": "Cuando explores una ideología concreta, no solo verás dónde se sitúa en cada eje: también encontrarás una explicación de por qué adopta esa postura."
+      },
+      "ideology_justification": {
+        "title": "Por qué adopta esta postura",
+        "desc": "Este bloque explica la relación entre la respuesta de la ideología, la pregunta y sus principios doctrinales. La respuesta del usuario sigue apareciendo separada para facilitar la comparación."
+      },
+      "conditioners": {
+        "title": "Preguntas condicionantes",
+        "desc": "Estas preguntas activarán o desactivarán ciertos ejes o secciones enteras. Aplican sobre todo en niveles de baja abstracción."
+      },
+      "complete_level": {
+        "title": "Completar nivel",
+        "desc": "Una vez hayas completado un nivel verás el progreso al 100% y la barra completa."
+      },
+      "finish": {
+        "title": "¡Esperemos que disfrutes!",
+        "desc": "Estás listo para empezar a definir tu atlas."
+      },
+      "header_toggle": {
+        "title": "Colapsar Descripción",
+        "desc": "Si la descripción del nivel ocupa mucho espacio, puedes colapsarla o expandirla usando este botón para centrarte en los ejes."
+      }
+    },
+    "buttons": {
+      "next": "Siguiente",
+      "prev": "Anterior",
+      "done": "Finalizar"
+    },
+    "restart_tutorial": "Ver Tutorial"
   }
 }

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": 14,
+      "margin_left": 22,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La información disponible presenta a Democracia Nacional como un partido de extrema derecha de orientación nacionalista y recoge su participación electoral, pero no documenta una propuesta sobre listas abiertas o bloqueadas. La débil inclinación hacia listas cerradas se infiere de forma prudente de una familia política nacionalista y partidaria, sin atribuirle una postura declarada; la falta de evidencia específica deja un margen amplio, especialmente hacia ese polo.",
+      "justification_en": "The available information describes National Democracy as a far-right nationalist party and records its electoral participation, but does not document a position on open or closed lists. The slight lean toward closed lists is cautiously inferred from its nationalist party family, not attributed as a declared position; the lack of specific evidence leaves a broad margin, especially toward that pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

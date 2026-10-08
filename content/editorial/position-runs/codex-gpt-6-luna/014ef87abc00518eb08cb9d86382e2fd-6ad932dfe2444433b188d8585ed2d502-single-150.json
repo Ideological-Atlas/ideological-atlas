@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5d65b6d3f26f542fab8697ee07c29c82",
+  "entity_uuid": "014ef87abc00518eb08cb9d86382e2fd",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 9,
+      "margin_left": 38,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Su trayectoria pasó de la Unión de Centro Democrático a Alianza Popular y al Partido Popular, lo que permite inferir una inclinación muy leve hacia la libertad de transporte desde su entorno político. Las fuentes no documentan una postura suya sobre prohibir vehículos de combustión, por lo que el margen de incertidumbre es amplio.",
+      "justification_en": "His career moved from the Union of the Democratic Centre to Popular Alliance and the People’s Party, which supports a very slight inference toward transport freedom from his political milieu. The sources document no personal position on banning combustion vehicles, so the uncertainty margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Miguel_Herrero_y_Rodríguez_de_Miñón",
+        "https://www.wikidata.org/wiki/Q951258"
+      ]
+    }
+  }
+}

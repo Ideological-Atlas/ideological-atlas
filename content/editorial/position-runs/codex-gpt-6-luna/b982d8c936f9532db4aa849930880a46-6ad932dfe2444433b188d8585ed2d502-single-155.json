@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como una formación nacionalista catalana y liberal, de carácter transversal y capaz de reunir sectores de izquierda y derecha; no documenta una postura sobre la caza deportiva. Por esa amplitud ideológica, no se puede inferir una preferencia concreta y la posición queda centrada, con incertidumbre amplia.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party with a broad platform spanning left and right; it provides no documented position on recreational hunting. Given that ideological breadth, no specific preference can be inferred, so the position is centred with substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

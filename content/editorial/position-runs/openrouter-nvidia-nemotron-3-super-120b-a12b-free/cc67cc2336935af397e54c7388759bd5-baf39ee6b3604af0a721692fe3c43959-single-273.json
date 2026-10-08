@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado públicamente políticas de financiación mixta para el deporte, incluyendo subvenciones autonómicas a clubes y eventos deportivos, como se refleja en sus programas electorales y en la gestión de infraestructuras deportivas en Canarias, sin apostar por la exclusividad de la financiación privada ni por la ampliación ilimitada de lo público.",
+      "justification_en": "The Canarian Coalition has publicly supported mixed funding policies for sport, including regional subsidies for clubs and sporting events, as reflected in its electoral programmes and management of sports infrastructure in the Canary Islands, without advocating for exclusive private financing or unlimited expansion of public funding.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

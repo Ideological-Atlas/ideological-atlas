@@ -1,0 +1,69 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS promovió alianzas estratégicas, como su ingreso en la Internacional Liberal en 1988 y su posterior pacto con el Partido Popular para desalojar al PSOE del Ayuntamiento de Madrid en 1989, lo que refleja una postura favorable a la cooperación internacional y nacional. Sin embargo, también mantuvo una cierta distancia crítica respecto a ambos bloques principales, evitando una alineación total con cualquiera de ellos, lo que introdujo incertidumbre sobre la profundidad de su compromiso aliancista.",
+      "justification_en": "The CDS promoted strategic alliances, such as joining the Liberal International in 1988 and later pacts with the People's Party to remove the PSOE from Madrid City Hall in 1989, reflecting a favorable stance toward international and national cooperation. However, it also maintained a critical distance from both major blocs, avoiding full alignment with either, which introduced uncertainty about the depth of its alliance commitment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS abogó por una política de defensa moderada y no militarizada, alineándose con la tradición liberal española que prioriza el gasto social sobre el militar. Durante los años ochenta, no impulsó aumentos significativos del gasto en defensa ni promovió una visión de Estado militarizado, sino que enfatizó la autonomía política y la cooperación internacional mediante instituciones liberales, lo que sugiere una posición más cercana al desarme que al militarismo, aunque sin llegar al pacifismo radical.",
+      "justification_en": "The CDS advocated a moderate and non-militarized defense policy, aligned with the Spanish liberal tradition that prioritizes social spending over military expenditure. During the 1980s, it did not push for significant increases in defense spending or promote a vision of a militarized state, but emphasized political autonomy and international cooperation through liberal institutions, suggesting a position closer to disarmament than militarism, though not reaching radical pacifism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS nunca promovió ni apoyó la formación militar civil obligatoria. Su ideología liberal y centrista se centró en las libertades individuales, los derechos sociales y la participación democrática, en contraste con cualquier forma de servicio militar obligatorio. Durante su periodo de mayor influencia, España mantuvo la conscripción, pero el CDS no la defendió como valor político, sino que se enfocó en temas como la descentralización, la educación y la reforma fiscal, lo que indica una clara oposición a la formación militar civil obligatoria.",
+      "justification_en": "The CDS never promoted or supported mandatory civil military training. Its liberal and centrist ideology focused on individual liberties, social rights, and democratic participation, in contrast to any form of compulsory military service. During its peak influence, Spain maintained conscription, but the CDS did not defend it as a political value, instead focusing on decentralization, education, and tax reform, indicating a clear opposition to mandatory civil military training.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS abogó por una política exterior de independencia y cooperación multilateral, criticando la dependencia excesiva de Estados Unidos y promoviendo un mayor papel para Europa y las instituciones liberales internacionales. Aunque no apoyó intervenciones militares directas en conflictos externos, tampoco abrazó una neutralidad estricta, sino que favoreció una postura activa pero no beligerante, como se vio en su participación en el Grupo Liberal y Reformista en el Parlamento Europeo. Esto lo coloca ligeramente hacia la intervención moderada, pero con reservas significativas.",
+      "justification_en": "The CDS advocated for an independent and multilateral foreign policy, criticizing excessive dependence on the United States and promoting a greater role for Europe and liberal international institutions. While it did not support direct military intervention in external conflicts, it also did not embrace strict neutrality, instead favoring an active but non-belligerent stance, as seen in its participation in the Liberal Democratic and Reformist Group in the European Parliament. This places it slightly toward moderate intervention, but with significant reservations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": 10,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS no mostró tendencias expansionistas ni buscó la subyugación a potencias exteriores. Su política exterior fue de igualdad soberana y cooperación dentro de marcos internacionales como la OTAN y la CEE, pero sin renunciar a la autonomía nacional. Aunque participó en estructuras occidentales, lo hizo desde una posición de defensa de los intereses españoles y europeos equilibrados, no de dominación ni de sumisión. Esto lo sitúa ligeramente hacia el expansionismo manifiesto en el sentido de proyección institucional pacífica, pero con fuerte margen hacia la neutralidad debido a su énfasis en la no alineación rígida.",
+      "justification_en": "The CDS did not exhibit expansionist tendencies nor seek subjugation to foreign powers. Its foreign policy was one of sovereign equality and cooperation within international frameworks such as NATO and the EEC, without renouncing national autonomy. While it participated in Western structures, it did so from a position of defending balanced Spanish and European interests, not domination or submission. This places it slightly toward manifest expansionism in the sense of peaceful institutional projection, but with a strong margin toward neutrality due to its emphasis on non-rigid alignment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

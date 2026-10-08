@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 14,
+      "margin_left": 29,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La entidad está descrita como un partido de extrema derecha y nacionalista identitario, rasgos que permiten inferir una inclinación limitada a preservar prácticas presentadas como tradicionales, incluida posiblemente la caza. No consta una postura concreta del partido sobre la caza deportiva, por lo que la posición es tentativa y el margen es amplio, especialmente hacia el polo favorable.",
+      "justification_en": "The party is described as far right and identitarian nationalist, traits that support a limited inference in favour of preserving practices framed as traditional, possibly including hunting. The available material gives no specific party position on recreational hunting, so this placement is tentative and the uncertainty range is broad, particularly toward the supportive pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

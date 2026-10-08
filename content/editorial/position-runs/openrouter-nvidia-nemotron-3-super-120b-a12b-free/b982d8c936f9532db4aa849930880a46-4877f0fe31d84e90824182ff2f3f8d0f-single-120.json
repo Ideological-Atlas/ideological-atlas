@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1805a2a546f043e6817968efd9b8d797": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó políticas de colaboración con gobiernos estatales tanto socialistas como del PP para desarrollar el Estado autonómico y la financiación autonómica, lo que indica una disposición a compartir responsabilidades en cuidados y conciliación entre lo público y lo familiar, aunque sin liderar iniciativas propias en este ámbito. Su enfoque transversal y pactista no excluye una cierta preferencia por soluciones mixtas, pero tampoco evidencia un compromiso fuerte con un sistema nacional público exclusivo de cuidados.",
+      "justification_en": "Democratic Convergence of Catalonia supported cooperation with both socialist and PP state governments to develop the autonomic state and financing, indicating a willingness to share responsibilities in care and work-life balance between public and familial spheres, without leading independent initiatives in this area. Its transversal and pactist approach does not exclude a preference for mixed solutions, but also lacks strong evidence of commitment to an exclusive public national care system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

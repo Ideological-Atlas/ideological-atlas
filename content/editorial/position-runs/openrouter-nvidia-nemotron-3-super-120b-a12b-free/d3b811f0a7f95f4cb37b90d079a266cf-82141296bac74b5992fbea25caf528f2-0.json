@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía una combinación de liderazgo basado en la experiencia gubernamental y el respaldo electoral, como se vio en la candidatura de Adolfo Suárez, quien buscaba legitimar su autoridad tanto por su trayectoria técnica como por el voto popular, equilibrando ambos principios sin inclinarse claramente hacia uno solo.",
+      "justification_en": "The CDS combined leadership based on governmental experience and electoral legitimacy, as seen in Adolfo Suárez’s candidacy, which sought to legitimize authority through both technical background and popular vote, balancing neither principle exclusively.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como partido centrista y liberal dentro del contexto político español de los años ochenta y noventa, el CDS no tomó posición pública sobre reformas de la edad mínima para votar, por lo que su postura se infiere de su ideología moderada y su enfoque en la estabilidad institucional plutôt que en cambios electorales estructurales.",
+      "justification_en": "As a centrist and liberal party in the Spanish political context of the eighties and nineties, the CDS did not take a public stance on reforming the minimum voting age, so its position is inferred from its moderate ideology and focus on institutional stability rather than structural electoral changes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS favorecía listas electorales abiertas que permitieran el voto a la persona, como se evidencia en su estrategia de captar votos personales de figuras como Adolfo Suárez y Ramón Tamames, y en su crítica a la disciplina de partido rígida que favorecía al bipartidismo PSOE-PP.",
+      "justification_en": "The CDS favored open electoral lists allowing vote for the person, as evidenced by its strategy to attract personal votes for figures like Adolfo Suárez and Ramón Tamames, and its criticism of rigid party discipline that reinforced the PSOE-PP bipartisanship.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyaba una mayor transparencia en las agendas políticas, especialmente en sus propuestas de modernización y descentralización, pero reservaba ciertos aspectos de la negociación interna y los pactos postelectorales, como los acuerdos con el PP en Ayuntamientos, a la discreción del liderazgo.",
+      "justification_en": "The CDS supported greater publicity of political agendas, especially in its modernization and decentralization proposals, but reserved certain aspects of internal negotiation and post-electoral pacts, such as PP agreements in town halls, to leadership discretion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS se posicionó en contra del voto obligatorio, defendiendo la libertad del elector y criticando la coerción estatal en materia de participación, alineándose con su tradición liberal que prioriza los derechos individuales sobre el deber cívico impuesto por ley.",
+      "justification_en": "The CDS opposed compulsory voting, defending voter freedom and criticizing state coercion in political participation, aligning with its liberal tradition that prioritizes individual rights over legally imposed civic duty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS favorecía la reinserción política permitida tras casos de corrupción, creyendo en la posibilidad de regeneración interna y en sanciones proporcionadas, evitando medidas extremas que pudieran fragmentar aún más el centro político ya debilitado por escisiones.",
+      "justification_en": "The CDS favored allowed political reintegration after corruption cases, believing in internal regeneration and proportionate sanctions, avoiding extreme measures that could further fragment an already weakened center due to splits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El CDS no tuvo una posición documentada sobre la Cámara de los Lores, institución inexistente en España, por lo que su postura se infiere de su enfoque en reformas institucionales nacionales como el Senado territorial, sin trasladar debates externos a su agenda.",
+      "justification_en": "The CDS had no documented position on the House of Lords, an institution absent in Spain, so its stance is inferred from its focus on national institutional reforms like the territorial Senate, without importing external debates into its agenda.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS se inclinaba hacia la eliminación total de los aforamientos políticos, considerando que los privilegios judiciales generaban desigualdad y erosían la confianza pública, especialmente tras casos de corrupción que afectaron a miembros del partido y alimentaron su discurso de regeneración democrática.",
+      "justification_en": "The CDS leaned toward total elimination of political immunity, considering judicial privileges created inequality and eroded public trust, especially after corruption cases involving party members that fueled its discourse of democratic regeneration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "family",
+      "justification_es": "A partir de la definición de la entidad como un proyecto revolucionario, de ideología comunista y anticapitalista, integrado históricamente en el movimiento obrero y en coaliciones de izquierda orientadas a la superación del sistema capitalista y la socialización de los medios, se infiere una oposición frontal a los monopolios privados de la propiedad intelectual sobre medicamentos en favor del acceso público y universal. El margen refleja la inferencia basada en su ideología comunista general ante la ausencia de un documento específico sobre patentes médicas en los estatutos.",
+      "justification_en": "Based on the definition of the entity as a revolutionary project with a communist and anti-capitalist ideology, historically integrated into the labor movement and left-wing coalitions aimed at overcoming the capitalist system and socializing the means of production, a frontal opposition to private monopolies of intellectual property on medicines in favor of public and universal access is inferred. The margin reflects the inference based on its general communist ideology given the absence of a specific document on medical patents in the statutes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -95,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Los estatutos y los principios ideológicos del Partido Comunista de España establecen de manera explícita la transformación revolucionaria de la sociedad y la superación del sistema capitalista, lo que resulta totalmente incompatible con la privatización total de la gestión sanitaria y el modelo de seguros. Su trayectoria defiende la sanidad pública y los servicios bajo titularidad y control estatal frente a los recortes o la privatización. El pequeño margen de incertidumbre responde exclusivamente a la adaptación táctica de sus programas en diferentes periodos democráticos sin alterar el fondo doctrinal.",
+      "justification_en": "The statutes and ideological principles of the Communist Party of Spain explicitly establish the revolutionary transformation of society and the overcoming of the capitalist system, which is entirely incompatible with the total privatization of healthcare management and the insurance model. Its trajectory defends public health and services under state ownership and control against cuts or privatization. The small margin of uncertainty responds exclusively to the tactical adaptation of its programs in different democratic periods without altering the doctrinal core.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain",
+        "http://www.pce.es"
+      ]
+    }
+  }
+}

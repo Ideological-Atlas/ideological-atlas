@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza de la izquierda transformadora y del espacio político situado a la izquierda del partido socialista, la coalición defiende medidas de control de la influencia de los poderes económicos y financieros en la política, alineándose con las corrientes que abogan por una mayor regulación y transparencia frente al peso de los grupos de presión, aunque en el material aportado no se explicita una propuesta de prohibición total de lobbies. El margen refleja que, al tratarse de una postura inferida de su familia política general, existe cierta horquilla en el grado exacto de restricción propuesto.",
+      "justification_en": "As a transformative left-wing force and part of the political space to the left of the mainstream socialists, the coalition defends measures to control the influence of economic and financial powers in politics, aligning with currents advocating for greater regulation and transparency against pressure groups, although the provided material does not explicitly state a total ban on lobbies. The margin reflects that since this position is inferred from its broad political family, there is a degree of uncertainty regarding the exact level of restriction proposed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -70,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "family",
+      "justification_es": "En el marco de las formaciones de la izquierda alternativa en España, la posición tradicional prioriza de forma clara los modelos de financiación pública y transparente de las organizaciones políticas para evitar la dependencia de entidades bancarias o grandes empresas privadas. Aunque los textos aportados no detallan una norma concreta sobre esta materia específica, la pertenencia a este espectro ideológico permite deducir una clara inclinación hacia los fondos públicos. El margen cubre las dudas sobre matices regulatorios no especificados en los documentos.",
+      "justification_en": "Within the framework of alternative left-wing formations in Spain, the traditional position clearly prioritizes models of public and transparent funding for political organizations to prevent dependency on banks or large private corporations. Although the provided texts do not detail a specific rule on this exact matter, belonging to this ideological spectrum allows for the deduction of a clear inclination towards public funds. The margin accounts for uncertainties regarding regulatory nuances not specified in the documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5df245eee2d04fed92c266c00c16dfef": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una posición favorable al Estado del Bienestar, aunque también defiende la autonomía y la descentralización, lo que sugiere un equilibrio entre intervención estatal y principios de autonomía. No se opone frontalmente al Estado del Bienestar, pero tampoco lo promueve de manera maximalista.",
+      "justification_en": "The party supports progressive policies such as the euthanasia law and the 'only yes means yes' law, indicating a favorable stance toward the Welfare State, while also advocating for autonomy and decentralization, suggesting a balance between state intervention and self-governance principles. It does not outright oppose the Welfare State, nor does it promote it maximally.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

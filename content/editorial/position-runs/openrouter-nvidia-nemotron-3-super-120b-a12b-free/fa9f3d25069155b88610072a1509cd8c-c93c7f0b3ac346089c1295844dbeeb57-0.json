@@ -1,0 +1,59 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu, como heredero de la izquierda abertzale y con vínculos históricos a organizaciones como Batasuna, tiende a priorizar la memoria colectiva y la reivindicación de identidades históricas sobre el borrado de historial. Sus objetivos incluyen la recuperación de la soberanía vasca y la reconstrucción de una narrativa política basada en la lucha anticolonial y antifascista, lo que implica resistencia al olvido institucional. Sin embargo, su apuesta por la vía democrática y pacífica tras el cese de ETA muestra una apertura a canales legales y institucionales que podrían compatibilizarse con ciertos tipos de registro público, siempre que respeten derechos colectivos y no sirvan a intereses estatales centralistas.",
+      "justification_en": "Sortu, as heir to the abertzale left with historical ties to banned organizations like Batasuna, tends to prioritize collective memory and historical identity claims over historical erasure. Its goals include recovering Basque sovereignty and reconstructing a political narrative rooted in anti-colonial and anti-fascist struggle, implying resistance to institutional forgetting. Yet, its commitment to democratic and peaceful means after ETA’s ceasefire shows openness to legal and institutional channels that could accommodate certain forms of public record, provided they respect collective rights and do not serve centralist state interests.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu se posiciona claramente en contra del laissez-faire en materia de inteligencia artificial, al enmarcar su crítica tecnológica dentro de una visión más amplia de transformación social. Sus ponencias apuntan a cambiar una Europa basada en intereses capitalistas y construir una sociedad alternativa guiada por la democracia participativa, lo que implica una regulación activa de las tecnologías para evitar su uso en beneficio de élites económicas. Aunque no se pronuncian explícitamente sobre la IA en los materiales proporcionados, su ideología socialista, feminista y antineoliberal lleva a inferir una postura favorable a la intervención pública para orientar el desarrollo tecnológico hacia fines colectivos y no mercantiles.",
+      "justification_en": "Sortu clearly opposes laissez-faire in artificial intelligence, framing its technological critique within a broader vision of social transformation. Its statements aim to change a Europe based on capitalist interests and build an alternative society guided by participatory democracy, implying active regulation of technologies to prevent their use for economic elites’ benefit. While no explicit stance on AI appears in the provided materials, its socialist, feminist, and anti-neoliberal ideology leads to inferring support for public intervention to steer technological development toward collective, not commercial, ends.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende una visión soberanista de los datos alineada con su objetivo de construir un Estado vasco independiente. Su rechazo al sistema capitalista y su apuesta por la democracia participativa sugieren que opondría resistencia a flujos libres de datos globales que beneficien a corporaciones transnacionales sin control popular. Aunque no se pronuncian explícitamente sobre la soberanía de datos en los materiales, su énfasis en la autodeterminación, el control popular sobre los recursos y la construcción de instituciones alternativas permite inferir una preferencia por marcos regulatorios nacionales o subestatales que garanticen que los datos sirvan a intereses colectivos vascos y no a poderes externos.",
+      "justification_en": "Sortu advocates a data sovereignty vision aligned with its goal of constructing an independent Basque State. Its rejection of the capitalist system and support for participatory democracy suggest it would oppose global free data flows that benefit transnational corporations without popular oversight. While no explicit stance on data sovereignty appears in the materials, its emphasis on self-determination, popular control over resources, and building alternative institutions allows inferring a preference for national or subnational regulatory frameworks ensuring data serves collective Basque interests, not external powers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Sortu valora la democracia participativa y la transparencia en la vida política, lo que inclina su posición hacia cierta forma de identidad verificable en esferas públicas y políticas. Sin embargo, su compromiso con los derechos individuales, incluyendo libertades civiles derivadas de su lucha histórica por la libertad de asociación, y su enfoque feminista que incluye críticas al control social y al patriarcalismo, le hacen desconfiar de sistemas de identificación obligatoria que puedan ser usados para vigilancia o control social. Por eso, aunque no apoya el anonimato absoluto (que podría facilitar la impunidad), prefiere modelos equilibrados que respeten la privacidad y eviten la coerción estatal en redes sociales, especialmente dado su historial de persecución política.",
+      "justification_en": "Sortu values participatory democracy and transparency in political life, leaning toward some form of verifiable identity in public and political spheres. Yet, its commitment to individual rights — including civil liberties from its historical struggle for freedom of association — and its feminist critique of social control and patriarchalism make it wary of mandatory identification systems that could enable surveillance or social control. Thus, while not endorsing absolute anonymity (which could enable impunity), it favors balanced models respecting privacy and avoiding state coercion on social networks, especially given its history of political persecution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

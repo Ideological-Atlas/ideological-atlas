@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a0690f4426924101ad13eeb9d9d5a259": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende un marco de autonomía dentro de España que incluye respeto a la propiedad privada como elemento clave del desarrollo económico, pero también apoya intervenciones públicas estratégicas en sectores como el turismo, la agricultura y las infraestructuras para corregir desigualdades territoriales, lo que refleja una posición equilibrada pero inclinada hacia la protección de la iniciativa privada frente a la propiedad colectiva o estatal.",
+      "justification_en": "The Canarian Coalition defends an autonomy framework within Spain that respects private property as a key element for economic development, while also supporting strategic public interventions in sectors such as tourism, agriculture, and infrastructure to address territorial inequalities, reflecting a balanced but slightly inclined position toward protecting private initiative over collective or state property.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

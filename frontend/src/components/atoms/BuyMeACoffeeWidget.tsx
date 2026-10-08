@@ -1,9 +1,13 @@
 'use client';
 
 import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 
 export function BuyMeACoffeeWidget() {
+  const pathname = usePathname();
+  const readingOrEditing = /\/(atlas|profiles|entities|encyclopedia|admin)(\/|$)/.test(pathname);
   useEffect(() => {
+    if (readingOrEditing) return;
     if (document.getElementById('bmc-wbtn')) return;
 
     const script = document.createElement('script');
@@ -35,7 +39,7 @@ export function BuyMeACoffeeWidget() {
       const widget = document.getElementById('bmc-wbtn');
       if (widget) widget.remove();
     };
-  }, []);
+  }, [readingOrEditing]);
 
   return null;
 }

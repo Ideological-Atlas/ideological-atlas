@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una mayor autonomía dentro de España y la Constitución, apoyando la descentralización política pero sin romper el marco institucional español. Ha gobernado en pacto con partidos de centro y centro-derecha como el PP, y su ideología se describe como centrista y progresista en materia social, lo que indica una posición intermedia en política económica, ni claramente deflacionaria ni expansionista. La evidencia muestra apoyo a políticas de gasto público para desarrollo insular y compensaciones por lejanía, pero dentro de la disciplina presupuestaria estatal.",
+      "justification_en": "The party advocates for greater autonomy within Spain and the Constitution, supporting political decentralization without breaking the Spanish institutional framework. It has governed in pacts with centrist and centre-right parties like the PP, and its ideology is described as centrist and progressive on social issues, indicating an intermediate position on economic policy, neither clearly deflationary nor expansionist. Evidence shows support for public spending on insular development and compensation for remoteness, but within state budgetary discipline.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

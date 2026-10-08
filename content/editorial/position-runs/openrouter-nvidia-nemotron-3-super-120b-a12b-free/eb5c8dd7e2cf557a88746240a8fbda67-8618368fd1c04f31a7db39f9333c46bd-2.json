@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y apoya políticas progresistas, incluyendo un mayor gasto público para lograr libertad nacional y social, como se indica en su ideología y en su participación en gobiernos de coalición donde asumió áreas como Educación, Justicia y Economía. Su enfoque se alinea con la expansión del gasto público como herramienta de transformación social y territorial.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and supports progressive policies, including increased public spending to achieve national and social freedom, as stated in its ideology and reflected in its participation in coalition governments where it held portfolios in Education, Justice and Economy. Its approach aligns with expanding public spending as a tool for social and territorial transformation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

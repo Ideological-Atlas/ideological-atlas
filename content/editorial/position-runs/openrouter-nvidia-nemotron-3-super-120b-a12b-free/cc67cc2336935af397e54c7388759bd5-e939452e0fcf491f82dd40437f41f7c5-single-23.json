@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la libertad de culto como parte de su ideología progresista y su respeto a las libertades individuales dentro del Estado de derecho español. No apoya la imposición de un culto concreto ni vincula su proyecto político a ninguna confesión religiosa específica. Su enfoque es laico y pluralista, alineado con principios constitucionales de libertad religiosa. Esta posición se mantiene a lo largo de su historia, incluso cuando inicialmente tuvo reservas sobre ciertos temas sociales, nunca vinculó su agenda a obligaciones religiosas específicas.",
+      "justification_en": "The Canarian Coalition defends freedom of worship as part of its progressive ideology and respect for individual liberties within the Spanish rule of law. It does not support imposing a specific form of worship nor ties its political project to any particular religious confession. Its approach is secular and pluralistic, aligned with constitutional principles of religious freedom. This stance has been consistent throughout its history, even when initially hesitant on certain social issues, it never linked its agenda to specific religious obligations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

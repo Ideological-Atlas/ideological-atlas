@@ -1,0 +1,68 @@
+{
+  "profile_uuid": "0208b14277c35e5ea23f647c769de849",
+  "entity_uuid": "9eb0fd94de955ccfb4cda0a8fba6b4cd",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -45,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se sitúa en un espacio político de izquierdas caracterizado por la participación activa en marcos de cooperación y organizaciones internacionales de carácter progresista, promoviendo alianzas de carácter multilateral en el ámbito europeo a través de su grupo político y su trayectoria en el Parlamento Europeo. El margen refleja la diversidad interna de opiniones respecto al grado exacto de integración en las instituciones supranacionales vigentes.",
+      "justification_en": "The entity is positioned within a left-wing political space characterized by active participation in cooperation frameworks and progressive international organizations, promoting multilateral European alliances through its political group and European Parliament trajectory. The margin reflects internal diversity regarding the exact degree of integration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero",
+        "https://en.wikipedia.org/wiki/Irene_Montero"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como representante de Unidas Podemos y de espacios políticos de la izquierda transformadora, la entidad defiende tradicionalmente posturas antimilitaristas y de contención en el presupuesto y despliegue militar del Estado, priorizando el gasto social y la diplomacia frente a la potenciación de las fuerzas armadas. El margen se debe a la integración institucional en el gobierno de coalición durante la gestión ministerial de la legislatura pasada.",
+      "justification_en": "As a representative of Unidas Podemos and transforming left spaces, the entity traditionally defends antimilitarist stances and containment in state military deployment, prioritizing social spending. The margin accounts for institutional integration within the coalition government during the past legislative term.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 55,
+      "margin_left": 15,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La trayectoria en los movimientos sociales pacifistas y en el espacio de la izquierda alternativa se alinea con el rechazo a cualquier forma de adiestramiento o reclutamiento castrense obligatorio, promoviendo la desmilitarización de la sociedad civil. El margen responde a la falta de debates específicos sobre esta materia concreta en la agenda principal de su etapa ministerial centrada en la igualdad y los derechos sociales.",
+      "justification_en": "The trajectory in pacifist social movements and alternative left spaces aligns with the rejection of mandatory military training, promoting the demilitarization of civil society. The margin responds to the absence of specific debates on this concrete matter during her ministerial stage focused on equality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero",
+        "https://www.wikidata.org/wiki/Q21706297"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La posición general del espacio político al que pertenece la entidad rechaza de forma constante la intervención militar directa en conflictos externos, abogando por soluciones diplomáticas, el derecho internacional y la estricta neutralidad ante disputas geoestratégicas impulsadas por bloques militares. El margen contempla matices puntuales en pronunciamientos sobre resoluciones de organismos humanitarios internacionales.",
+      "justification_en": "The general position of the political space to which the entity belongs consistently rejects direct military intervention in external conflicts, advocating for diplomatic solutions and strict neutrality. The margin considers specific nuances in statements regarding international humanitarian resolutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero",
+        "https://en.wikipedia.org/wiki/Irene_Montero"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": -75,
+      "margin_left": 12,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende una postura de soberanía nacional y autonomía frente a las directrices de potencias extranjeras o bloques hegemónicos, rechazando explícitamente cualquier forma de subordinación exterior en la política económica y de defensa del Estado. El margen refleja las obligaciones derivadas de los tratados internacionales vigentes firmados por el país.",
+      "justification_en": "The entity defends a stance of national sovereignty and autonomy against directives from foreign powers or hegemonic blocks, explicitly rejecting any form of external subordination. The margin reflects obligations derived from current international treaties signed by the country.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero",
+        "https://www.wikidata.org/wiki/Q21706297"
+      ]
+    }
+  }
+}

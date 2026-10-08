@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "70a4b3341a624cc29fb919e4e195c67f": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza explícitamente la violencia de ETA y apuesta por vías exclusivamente pacíficas y políticas para alcanzar sus objetivos, lo que refleja una postura cautelosa frente a estrategias radicales o aceleracionistas. Su enfoque en la acumulación de fuerzas soberanistas mediante lucha de masas, institucional e ideológica, sin recurrir a la violencia, indica una preferencia por procesos graduales y democráticos sobre la aceleración de cambios mediante ruptura o fuerza. Esto se alinea con el principio de precaución en lugar de la aceleración tecnológica o política como medio para lograr la independencia vasca.",
+      "justification_en": "Sortu explicitly rejects ETA violence and advocates for exclusively peaceful and political channels to achieve its goals, reflecting a cautious stance toward radical or accelerationist strategies. Its focus on accumulating sovereignist forces through mass, institutional, and ideological struggle—without violence—indicates a preference for gradual, democratic processes over rapid change through rupture or force. This aligns with the precautionary principle rather than technological or political acceleration as a means to achieve Basque independence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

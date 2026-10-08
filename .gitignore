@@ -2,6 +2,9 @@
 .env.*
 !.env-dist
 
+# Local API keys (never commit).
+jev-api-key
+
 __pycache__/
 *.py[cod]
 .venv/
@@ -34,3 +37,14 @@ backend/.minio/
 backend/dist/
 
 .DS_Store
+
+# Resumable cache of the LLM justification runs (the reviewed fixture is committed).
+content/editorial/justification-runs/
+content/editorial/context-runs/
+content/editorial/jev-audit/
+logs/
+
+# Local editor state and disposable test output.
+.idea/
+test-results/
+content/fixtures/*.json.lock

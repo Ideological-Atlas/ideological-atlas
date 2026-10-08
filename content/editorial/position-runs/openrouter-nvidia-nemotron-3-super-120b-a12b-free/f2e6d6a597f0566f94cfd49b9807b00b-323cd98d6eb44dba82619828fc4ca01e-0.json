@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya políticas de vivienda pública con opciones de compra como parte de su programa progresista y de izquierdas, aunque reconoce la necesidad de regulación para evitar especulación, lo que posiciona su postura entre la propiedad pública y el alquiler social sin llegar al extremo de la propiedad absoluta.",
+      "justification_en": "The entity supports public housing policies with purchase options as part of its progressive and left-wing programme, while recognising the need for regulation to prevent speculation, positioning its stance between public ownership and social rent without reaching the extreme of absolute ownership.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La organización defiende la gestión pública de infraestructuras como principio ecológico y social, oponiéndose a los peajes y la privatización, aunque admite excepciones puntuales bajo control estrictamente público, lo que sitúa su posición claramente hacia la izquierda pero sin alcanzar el máximo de 100% pública en todos los casos.",
+      "justification_en": "The organisation advocates public management of infrastructure as an ecological and social principle, opposing tolls and privatisation, although it admits occasional exceptions under strictly public control, placing its position clearly to the left but not reaching the maximum of 100% public in all cases.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya una protección fuerte del territorio y del suelo frente a la liberalización total, impulsando planes de ordenación que limitan la especulación y preservan espacios naturales y agrícolas, lo que indica una posición cercana al polo derecho pero sin llegar al máximo por permitir algún desarrollo sostenible bajo planificación pública.",
+      "justification_en": "Més-Compromís supports strong protection of territory and land against total liberalisation, promoting planning schemes that limit speculation and preserve natural and agricultural spaces, indicating a position close to the right pole but not reaching the maximum by allowing some sustainable development under public planning.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://www.wikidata.org/wiki/Q108047697"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad prioriza el tren de cercanías y media distancia sobre el AVE radial, considerando que responde mejor a las necesidades de movilidad diaria y territorial cohesion, aunque reconoce cierto papel estratégico de la alta velocidad en corredores específicos, lo que sitúa su valor en negativo pero no extremo.",
+      "justification_en": "The entity prioritises commuter and medium-distance trains over the radial AVE, considering that it better responds to daily mobility needs and territorial cohesion, although it acknowledges a certain strategic role for high speed in specific corridors, placing its value in negative but not extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís es crítico frente a grandes proyectos ferroviarios de alto coste y bajo retorno social, favoreciendo la cancelación o revisión de aquellos que dañan el territorio o desplazan recursos de transporte cotidiano, aunque no rechaza en absoluto toda inversión ferroviaria, lo que explica su posición negativa moderada.",
+      "justification_en": "Més-Compromís is critical of large railway projects with high cost and low social return, favouring the cancellation or review of those that damage the territory or divert resources from everyday transport, although it does not reject all railway investment in absolute terms, explaining its moderately negative position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización apoya una planificación urbana con fuerte intervención pública para garantizar derechos sociales y ecológicos, pero reconoce la necesidad de flexibilidad y participación ciudadana, rechazando tanto el urbanismo totalmente libre como la planificación estatal absoluta, lo que sitúa su posición ligeramente hacia la izquierda del eje.",
+      "justification_en": "The organisation supports urban planning with strong public intervention to guarantee social and ecological rights, but recognises the need for flexibility and citizen participation, rejecting both totally free urbanism and absolute state planning, placing its position slightly to the left of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

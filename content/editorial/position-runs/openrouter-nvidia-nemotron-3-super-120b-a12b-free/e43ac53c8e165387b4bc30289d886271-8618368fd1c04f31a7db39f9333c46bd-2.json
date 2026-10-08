@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante la etapa de Jordi Pujol, CiU apoyó gobiernos centrales mediante pactos como el del Majestic con el PP a cambio de apoyo en Cataluña, lo que implicó acuerdos de estabilidad presupuestaria sin aumentar el gasto público. En la época de Artur Mas, la coalición enfrentó una crisis económica y defendió una gestión austera, aunque también impulsó medidas de gasto para paliar los efectos de la recesión, como ayudas a pymes y políticas de vivienda, dentro de los límites de la autonomía fiscal. Esta dualidad entre contención y medidas focalizadas sitúa su posición ligeramente a favor de la expansión, pero con cautela.",
+      "justification_en": "Under Jordi Pujol, CiU supported central governments through pacts like the Majestic agreement with the PP in exchange for Catalan backing, involving budgetary stability without increasing public spending. During Artur Mas’s leadership, amid an economic crisis, the coalition defended austere management but also introduced targeted spending measures, such as aid for SMEs and housing policies, within fiscal autonomy limits. This mix of restraint and focused intervention places its stance slightly in favor of expansion, but with caution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4a3db9d7a04240f89c4cd460594ea9a4": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la unidad de España y la monarquía, apoyando la permanencia en la OTAN dentro del marco constitucional español, lo que indica una posición favorable a una salida blanda tras acuerdos y negociaciones, aunque sin pronunciamientos explícitos sobre un calendario o condiciones específicas de retirada.",
+      "justification_en": "The Canarian Coalition supports Spain's unity and monarchy, favoring continued NATO membership within the constitutional framework, indicating a preference for a soft exit via agreements and negotiations, though without explicit statements on timing or conditions for withdrawal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

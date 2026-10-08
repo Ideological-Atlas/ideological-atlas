@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -45,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía políticas de izquierda abertzale con énfasis en la justicia social y la transformación económica hacia un modelo socialista, lo que incluía propuestas de intervención estatal en la economía y servicios públicos para garantizar empleo y bienestar, sin llegar a defender la abolición total del funcionariado. Su programa no contemplaba eliminar el empleo público, sino transformarlo dentro de un Estado vasco independiente y socialista, lo que sitúa su posición cercana pero no extrema al polo de pleno empleo estatal.",
+      "justification_en": "Herri Batasuna advocated for left-wing abertzale policies emphasizing social justice and economic transformation toward a socialist model, which included state intervention in the economy and public services to guarantee employment and welfare, without advocating the total abolition of civil service. Their program did not seek to eliminate public employment but to transform it within an independent socialist Basque state, placing their position close but not extreme to the state full employment pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía una economía autárquica para Euskal Herria, con control estatal sobre los recursos y producción, rechazando la integración plena en los mercados globales y españoles. Su ideología independentista y socialista priorizaba la autosuficiencia económica como base de la soberanía nacional, lo que los posiciona fuertemente hacia el polo de autarquía, aunque no en el extremo absoluto debido a su participación en instituciones democráticas y reconocimiento de interdependencias limitadas.",
+      "justification_en": "Herri Batasuna advocated for an autarkic economy for Euskal Herria, with state control over resources and production, rejecting full integration into global and Spanish markets. Their independentist and socialist ideology prioritized economic self-sufficiency as a foundation of national sovereignty, placing them strongly toward the autarky pole, though not at the absolute extreme due to their participation in democratic institutions and recognition of limited interdependencies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

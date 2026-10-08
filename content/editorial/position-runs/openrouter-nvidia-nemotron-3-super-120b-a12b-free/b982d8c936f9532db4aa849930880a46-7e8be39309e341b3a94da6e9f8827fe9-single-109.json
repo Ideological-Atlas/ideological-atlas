@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos socialistas y populares en materia económica, incluyendo medidas liberalizadoras y de control presupuestario que facilitaron la adopción del euro, lo que refleja una postura favorable a políticas de defensa modernizadas y tecnológicas, sin oposición explícita a sistemas autónomos de armas, situándose así cerca del polo de uso permitido pero con margen por su enfoque en autonomía regional y no en defensa nacional",
+      "justification_en": "The party supported socialist and popular governments on economic liberalization and budget control measures that facilitated euro adoption, indicating a favorable stance toward modernized defense policies without explicit opposition to autonomous weapons systems, placing it near the permitted use pole but with margin due to its focus on regional autonomy rather than national defense",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "profile_uuid": "29ee868f5e8c544bbafc0b5b30fe3f99",
+  "entity_uuid": "dc839ef206a555418c309c16322395b9",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La PAH se centra en defender el derecho a la vivienda y apoyar a personas afectadas por hipotecas; el material no documenta una postura sobre ayudas culturales por edad. Esa actividad no permite inferir una preferencia clara entre ambos polos.",
+      "justification_en": "The PAH focuses on defending housing rights and supporting people affected by mortgages; the material documents no position on age based cultural subsidies. Its activity does not support a clear preference between these poles.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La organización acompaña a personas con problemas de vivienda, pero el material no indica cómo priorizar presupuestos para jóvenes o pensionistas. Su trabajo documentado no basta para inferir una preferencia entre esos grupos.",
+      "justification_en": "The organisation supports people facing housing problems, but the material does not say how budgets should prioritise young people or pensioners. Its documented work is not enough to infer a preference between these groups.",
+      "sources": [
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La PAH es un movimiento de apoyo mutuo y acción colectiva centrado en la vivienda; las fuentes no expresan una posición sobre contratos de prácticas sin remuneración ni voluntariado corporativo. No se puede inferir una preferencia concreta.",
+      "justification_en": "The PAH is a mutual support and collective action movement focused on housing; the sources state no position on unpaid internship contracts or corporate volunteering. A specific preference cannot be inferred from the documented activity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 43,
+      "margin_left": 18,
+      "margin_right": 28,
+      "provenance": "documented",
+      "justification_es": "La PAH promueve el alquiler social y más ayudas para quienes no pueden pagar su hipoteca, lo que apunta hacia vivienda de uso social frente a facilitar su compra. Las fuentes no precisan una política sobre propiedad de vivienda pública, por lo que persiste incertidumbre.",
+      "justification_en": "The PAH campaigns for social rent and more assistance for people unable to pay their mortgages, pointing toward social use of housing rather than facilitating purchase. The sources do not specify a policy on ownership of public housing, so uncertainty remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La actividad documentada de la PAH trata sobre vivienda, ejecuciones hipotecarias y desalojos, no sobre quién debe financiar o gestionar infraestructuras. Ese enfoque no permite deducir una preferencia clara entre gestión pública y privada.",
+      "justification_en": "The PAH’s documented activity concerns housing, foreclosures and evictions, not who should fund or manage infrastructure. That focus does not support a clear preference between public and private management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 17,
+      "margin_left": 31,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La PAH defiende el derecho a la vivienda y plantea recuperar la función social de viviendas vacías, pero no formula una política sobre liberalización del suelo ni protección territorial. Su defensa de la intervención social solo permite una inclinación débil hacia la regulación.",
+      "justification_en": "The PAH defends the right to housing and proposes restoring a social function to vacant homes, but states no policy on land liberalisation or territorial protection. Its support for social intervention permits only a weak inference toward regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen campañas contra los desalojos y a favor del derecho a la vivienda, sin abordar prioridades ferroviarias ni transporte de cercanías. No hay una postura documentada que permita inclinarse por uno de los polos.",
+      "justification_en": "The sources describe campaigns against evictions and for housing rights, without addressing railway priorities or commuter transport. No documented position allows a preference for either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La PAH centra su acción en la vivienda y las ejecuciones hipotecarias; el material no trata proyectos ferroviarios de gran escala. Su actividad no permite inferir si apoyaría completarlos o cancelarlos.",
+      "justification_en": "The PAH focuses its work on housing and foreclosures; the material does not address large scale railway projects. Its activity does not support an inference about whether it would favour completion or cancellation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La PAH reclama el derecho a la vivienda y acciones públicas ante los desalojos, pero no presenta una posición sobre planificación urbana integral ni libertad urbanística. No hay base suficiente para situarla hacia uno de los extremos.",
+      "justification_en": "The PAH advocates housing rights and public action in response to evictions, but does not state a position on comprehensive urban planning or freedom in urban development. There is insufficient evidence to place it toward either extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -24,
+      "margin_left": 25,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La PAH reclama más ayudas para personas que no pueden afrontar la hipoteca y acompaña a hogares en riesgo de desahucio. Esto sugiere apoyo a la protección económica, pero no acredita una renta universal ni permite precisar su alcance.",
+      "justification_en": "The PAH calls for more assistance for people unable to meet mortgage payments and supports households at risk of eviction. This suggests support for economic protection, but does not establish a universal income position or its scope.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": -19,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La PAH defiende el derecho a la vivienda y ha propuesto recuperar para uso social viviendas vacías de entidades financieras. Esa actuación cuestiona una defensa irrestricta de la propiedad, pero no equivale a pedir su abolición general.",
+      "justification_en": "The PAH defends housing rights and has proposed restoring vacant homes held by financial institutions to social use. This challenges an unrestricted defence of property, but does not amount to calling for its general abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material describe asambleas, asesoramiento y resistencia no violenta frente a los desalojos, sin pronunciarse sobre salarios o regulación del mercado laboral. No permite deducir una preferencia entre fijación salarial y libertad de mercado.",
+      "justification_en": "The material describes assemblies, advice and nonviolent resistance to evictions, without addressing wages or labour market regulation. It does not support a preference between stipulated wages and a free labour market.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": -18,
+      "margin_left": 39,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La PAH ha sumado a organizaciones sindicales y colectivos sociales a sus campañas, lo que muestra cooperación con sindicatos. El material no respalda la afiliación obligatoria ni permite medir cuánto se inclina hacia ese polo.",
+      "justification_en": "The PAH has brought trade unions and social groups into its campaigns, showing cooperation with unions. The material does not support compulsory union membership or establish a strong preference toward that pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -29,
+      "margin_left": 25,
+      "margin_right": 34,
+      "provenance": "documented",
+      "justification_es": "La PAH reclama más ayudas para quienes no pueden pagar su hipoteca y defiende el alquiler social, posiciones favorables a cierta protección pública. Las fuentes no proponen subvencionar toda actividad, así que la inclinación hacia ese polo es limitada.",
+      "justification_en": "The PAH calls for more assistance for people unable to pay their mortgages and supports social rent, positions favourable to some public protection. The sources do not advocate subsidising all activity, so the lean toward that pole is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen la organización y sus campañas de vivienda, pero no una postura sobre banca libre, criptomonedas o monopolio monetario estatal. La crítica a las prácticas hipotecarias no basta para decidir este eje.",
+      "justification_en": "The sources describe the organisation and its housing campaigns, but no position on free banking, cryptocurrency or a state monetary monopoly. Criticism of mortgage practices is not enough to decide this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": 22,
+      "margin_left": 31,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La PAH pide cambios legales, alquiler social y medidas para proteger a hogares frente a ejecuciones y desalojos. Esto apunta a regular el mercado de vivienda, aunque las fuentes no defienden una economía dirigida en general.",
+      "justification_en": "The PAH seeks legal changes, social rent and measures to protect households from foreclosures and evictions. This points toward regulating the housing market, though the sources do not advocate a generally planned economy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca",
+        "https://afectadosporlahipoteca.com/"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -31,
+      "margin_left": 30,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La PAH propone la dación en pago y más ayudas a hogares afectados, medidas que trasladan parte del coste de la crisis y de la deuda. No hay en las fuentes una defensa de la redistribución total ni una postura general sobre impuestos.",
+      "justification_en": "The PAH advocates debt cancellation through surrender of the home and more assistance for affected households, measures that shift some costs of the crisis and debt. The sources do not support total redistribution or a general position on taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material informa de campañas de vivienda, apoyo mutuo y acción colectiva, pero no aborda empleo estatal ni función pública. No existe una postura documentada que permita inclinar la respuesta hacia ninguno de los polos.",
+      "justification_en": "The material describes housing campaigns, mutual support and collective action, but does not address state employment or the civil service. There is no documented position that supports leaning toward either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes se ocupan de la vivienda en España y de la respuesta a los desalojos; no tratan comercio exterior, autarquía ni apertura económica. La orientación de la PAH en su ámbito no permite decidir este eje.",
+      "justification_en": "The sources concern housing in Spain and responses to evictions; they do not address foreign trade, autarky or economic openness. The PAH’s orientation in its own field does not determine this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La actividad documentada de la PAH se refiere al derecho a la vivienda y a las ejecuciones hipotecarias, no a organismos modificados genéticamente. No hay evidencia que permita inferir una preferencia sobre su cultivo.",
+      "justification_en": "The PAH’s documented activity concerns housing rights and foreclosures, not genetically modified organisms. There is no evidence from which to infer a preference about their cultivation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La PAH es un movimiento centrado en vivienda, hipotecas y desalojos, sin una posición documentada sobre soberanía alimentaria o mercados globales de alimentos. Su ámbito de acción no permite decidir entre esos polos.",
+      "justification_en": "The PAH is a movement focused on housing, mortgages and evictions, with no documented position on food sovereignty or global food markets. Its field of activity does not establish a preference between these poles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen la lucha por la vivienda y la oposición a los desalojos, sin tratar impuestos o subvenciones al consumo de carne. No hay rasgos documentados de la organización que permitan inferir una postura en este asunto.",
+      "justification_en": "The sources describe housing activism and opposition to evictions, without addressing taxes or subsidies on meat consumption. The organisation’s documented characteristics do not allow a position on this issue to be inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La PAH trabaja sobre vivienda y deuda hipotecaria; el material no expresa opiniones sobre precios agrícolas, productores o la cadena alimentaria. Su defensa de medidas en el ámbito de la vivienda no permite trasladar una postura a este eje.",
+      "justification_en": "The PAH works on housing and mortgage debt; the material expresses no views on agricultural prices, producers or the food chain. Its advocacy for measures in housing does not establish a position on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La organización concentra sus campañas en el derecho a la vivienda y el apoyo a personas hipotecadas, sin abordar subvenciones agrícolas ni condiciones ambientales. No se puede inferir una preferencia concreta desde la información disponible.",
+      "justification_en": "The organisation concentrates its campaigns on housing rights and support for mortgaged households, without addressing agricultural subsidies or environmental conditions. A specific preference cannot be inferred from the available information.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Plataforma_de_Afectados_por_la_Hipoteca"
+      ]
+    }
+  }
+}

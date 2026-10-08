@@ -8,7 +8,9 @@ import { Dropdown } from '@/components/atoms/Dropdown';
 import { Button } from '@/components/atoms/Button';
 import { Input } from '@/components/atoms/Input';
 import { DependencyBadge } from '@/components/atoms/DependencyBadge';
+import { SourceList } from '@/components/molecules/SourceList';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
+import type { Source } from '@/lib/client/models/Source';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
 
 interface ConditionerCardProps {
@@ -16,7 +18,12 @@ interface ConditionerCardProps {
   onSave?: (uuid: string, value: string) => void;
   onReset?: (uuid: string) => void;
   answer?: string;
+  ideologyJustification?: string;
+  justificationId?: string;
   otherAnswer?: string;
+  otherJustification?: string;
+  otherSourceIds?: string[];
+  otherSources?: Source[];
   targetUsername?: string;
   dependencyNames: string[];
   readOnly?: boolean;
@@ -28,7 +35,12 @@ export function ConditionerCard({
   onSave,
   onReset,
   answer,
+  ideologyJustification,
+  justificationId,
   otherAnswer,
+  otherJustification,
+  otherSourceIds,
+  otherSources,
   targetUsername,
   dependencyNames,
   readOnly = false,
@@ -158,6 +170,7 @@ export function ConditionerCard({
 
   return (
     <div
+      data-testid="conditioner-card"
       className={clsx(
         'relative flex flex-col gap-6 rounded-xl border p-6 shadow-sm transition-all duration-300',
         !readOnly && 'hover:shadow-md',
@@ -203,10 +216,53 @@ export function ConditionerCard({
         {renderInput()}
 
         {!readOnly && isOther && otherAnswer && (
-          <div className="bg-other-user/10 border-other-user/20 mt-2 flex items-center gap-2 rounded-lg border px-3 py-2 text-sm">
+          <div
+            data-testid="other-answer"
+            className="bg-other-user/10 border-other-user/20 mt-2 flex items-center gap-2 rounded-lg border px-3 py-2 text-sm"
+          >
             <span className="text-other-user font-bold">{targetLabel}:</span>
             <span className="text-foreground font-medium">{formatOtherAnswer(otherAnswer)}</span>
           </div>
+        )}
+
+        {isOther && otherAnswer && otherJustification && (
+          <details className="border-border border-t pt-3 text-sm">
+            <summary className="text-muted-foreground cursor-pointer">{t('context_justification_label')}</summary>
+            <div className="mt-4 space-y-3">
+              <div className="space-y-3 leading-relaxed">
+                <p className="text-foreground font-semibold">{t('context_why')}</p>
+                {otherJustification
+                  .split(/\n{1,}/)
+                  .map(paragraph => paragraph.trim())
+                  .filter(Boolean)
+                  .map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
+              </div>
+              {otherSourceIds?.length ? (
+                <div className="space-y-2">
+                  <p className="text-muted-foreground text-xs">{t('context_sources')}</p>
+                  <SourceList
+                    ids={otherSourceIds}
+                    sources={otherSources ?? []}
+                    emptyLabel={t('context_sources_pending')}
+                  />
+                </div>
+              ) : null}
+            </div>
+          </details>
+        )}
+
+        {ideologyJustification && (isOther ? !!otherAnswer : isAnswered) && (
+          <aside
+            id={justificationId}
+            className="border-primary/20 bg-primary/5 text-muted-foreground rounded-lg border px-4 py-3"
+          >
+            <p className="text-primary mb-1 text-xs font-bold tracking-wider uppercase">
+              {t('ideology_justification_label')}
+            </p>
+            <p className="text-sm leading-relaxed whitespace-pre-line">{ideologyJustification}</p>
+          </aside>
         )}
       </div>
     </div>

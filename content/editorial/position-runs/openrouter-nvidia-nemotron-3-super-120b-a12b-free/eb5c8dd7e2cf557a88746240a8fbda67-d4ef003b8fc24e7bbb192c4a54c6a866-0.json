@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende un modelo de sanidad pública y universal, alineado con su ideología socialdemócrata, que prioriza la financiación mediante impuestos generales y la gestión estatal para garantizar el acceso equitativo a todas las especialidades médicas, como se refleja en su participación en gobiernos de coalición donde impulsó políticas de fortalecimiento del sistema sanitario público vasco.",
+      "justification_en": "Eusko Alkartasuna supports a public and universal healthcare model, aligned with its social-democratic ideology, prioritizing funding through general taxation and state management to ensure equitable access to all medical specialties, as reflected in its participation in coalition governments where it promoted policies to strengthen the Basque public health system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -70,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido respalda la vacunación obligatoria como medida de salud pública, coherente con su enfoque socialdemócrata y pacifista, considerando que la protección colectiva frente a enfermedades transmisibles es un deber social y no meramente una elección individual, tal como se desprende de su historial de apoyo a políticas sanitarias preventivas en las instituciones donde ha gobernado.",
+      "justification_en": "The party supports mandatory vaccination as a public health measure, consistent with its social-democratic and pacifist approach, considering collective protection against communicable diseases a social duty rather than merely an individual choice, as evidenced by its historical support for preventive health policies in the institutions where it has governed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna aboga por un sistema de aseguramiento forzoso y universal, rechazando modelos voluntarios o basados en seguros privados, pues considera que la salud es un derecho fundamental que debe garantizarse mediante financiación pública y gestión estatal, en línea con su tradición socialdemócrata y su participación en gobiernos que ampliaron la cobertura sanitaria universal en el País Vasco.",
+      "justification_en": "Eusko Alkartasuna advocates for a mandatory and universal coverage model, rejecting voluntary or private insurance-based systems, as it considers health a fundamental right that must be guaranteed through public funding and state management, in line with its social-democratic tradition and its participation in governments that expanded universal health coverage in the Basque Country.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido se opone al copago amplio en la atención sanitaria, defendiendo que el acceso a la medicina debe estar libre de barreras económicas directas para el paciente, pues considera que los copagos pueden generar desigualdades en el acceso, especialmente afectando a colectivos vulnerables, en consonancia con su compromiso socialdemócrata de equidad y universalidad en los servicios públicos.",
+      "justification_en": "The party opposes wide patient co-payments in healthcare, defending that access to medicine should be free of direct economic barriers for the patient, as it considers that co-payments can create inequalities in access, particularly affecting vulnerable groups, in line with its social-democratic commitment to equity and universality in public services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende claramente un modelo de medicina socializada, con gestión y provisión estatal, rechazando enfoques de mercado libre sanitario, pues considera que la salud no debe estar sujeta a lógica de mercado, sino garantizada como derecho público, posición mantenida desde su fundación y coherente con su adscripción al centro-izquierda y su rol en gobiernos que fortalecieron el Osakidetza como servicio público vasco.",
+      "justification_en": "Eusko Alkartasuna clearly advocates for a socialized medicine model with state management and provision, rejecting strict free-market healthcare approaches, as it considers health should not be subject to market logic but guaranteed as a public right, a position maintained since its foundation and consistent with its centre-left alignment and its role in governments that strengthened Osakidetza as the Basque public health service.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Aunque el partido valora la eficiencia y la proximidad en la gestión sanitaria, no aboga por una descentralización total, sino por un equilibrio que mantenga la coordinación estratégica y la equidad territorial desde niveles superiores, evitando fragmentaciones que puedan comprometer la universalidad, tal como se observa en su apoyo a estructuras intermedias dentro del sistema sanitario vasco que combinan gestión local con planificación centralizada.",
+      "justification_en": "While the party values efficiency and proximity in healthcare management, it does not advocate for total decentralization, but rather for a balance that maintains strategic coordination and territorial equity from higher levels, avoiding fragmentation that could compromise universality, as seen in its support for intermediate structures within the Basque health system that combine local management with central planning.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna prefiere la financiación vía impuestos generales sobre sistemas de seguros sociales tipo Bismarck, pues considera que la progresividad fiscal y la solidaridad intergeneracional son esenciales para un sistema sanitario justo y universal, posición coherente con su ideología socialdemócrata y su rechazo a modelos basados en contribuciones vinculadas al empleo que puedan generar exclusión.",
+      "justification_en": "Eusko Alkartasuna prefers funding via general taxes over Bismarck-style social insurance systems, as it considers fiscal progressivity and intergenerational solidarity essential for a fair and universal healthcare system, a position consistent with its social-democratic ideology and its rejection of models based on employment-linked contributions that could lead to exclusion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido respeta la libertad de elección terapéutica dentro del marco de la evidencia científica, pero no promueve activamente la inclusión de terapias alternativas o homeopatía en el cartera pública de servicios sanitarios, priorizando tratamientos respaldados por consenso científico, aunque reconoce el papel complementario de ciertas prácticas en contextos de bienestar, siempre que no interfieran con la atención basada en evidencia.",
+      "justification_en": "The party respects freedom of therapeutic choice within the framework of scientific evidence, but does not actively promote the inclusion of alternative therapies or homeopathy in the public healthcare benefits package, prioritizing treatments supported by scientific consensus, while acknowledging the complementary role of certain practices in wellness contexts, provided they do not interfere with evidence-based care.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

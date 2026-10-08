@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas progresistas en temas sociales como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una postura favorable a la regulación de mecanismos de azar en contextos específicos, aunque sin pronunciamientos explícitos sobre cajas de botín. Su ideología centrista y progresista sugiere una tendencia a favorecer ciertos límites comerciales cuando se justifican por razones de protección social o consumidora, sin llegar a la prohibición absoluta. La evidencia no menciona una posición clara sobre videojuegos o loot boxes, por lo que se infiere una postura moderada a favor de regulación parcial basada en su historial de apoyo a leyes progresistas de protección.",
+      "justification_en": "The Canarian Coalition has supported progressive social policies such as the euthanasia law and the 'only yes means yes' law, indicating a favorable stance toward regulating mechanisms of chance in specific contexts, though without explicit pronouncements on loot boxes. Its centrist and progressive ideology suggests a tendency to favor certain commercial limits when justified by social or consumer protection reasons, without reaching absolute prohibition. The evidence does not mention a clear position on video games or loot boxes, so a moderate stance in favor of partial regulation is inferred based on its history of supporting progressive protective laws.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

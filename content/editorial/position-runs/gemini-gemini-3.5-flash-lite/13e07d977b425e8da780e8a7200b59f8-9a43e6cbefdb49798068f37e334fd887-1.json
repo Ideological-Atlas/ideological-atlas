@@ -1,0 +1,58 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición se define a partir de un programa centrado en la protección social y de los derechos laborales, defendiendo tradicionalmente una mayor intervención del sector público y una fiscalidad progresiva sobre las rentas altas y el tejido corporativo para financiar los servicios públicos. Esta postura se alinea con la defensa de un gravamen elevado sobre los beneficios empresariales en el marco del espacio político de la izquierda transformadora española, justificando un margen moderado ante la necesidad de negociar medidas fiscales concretas con los socios de gobierno socialdemócratas.",
+      "justification_en": "The coalition is defined by a program focused on social protection and labor rights, traditionally defending greater public sector intervention and progressive taxation on high incomes and corporate profits to fund public services. This stance aligns with advocating high taxation on business profits within the framework of Spain's left-wing political space, leaving a moderate margin due to the need to negotiate specific fiscal measures with social democratic government partners.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como parte de su propuesta de justicia social y redistribución de la riqueza, la coalición defiende la progresividad y la contribución fiscal ajustada a la capacidad económica real de los contribuyentes y trabajadores autónomos, oponiéndose a modelos de cuotas fijas o regresivas que no tengan en cuenta los ingresos reales. El margen responde a la variabilidad en la aplicación concreta de las políticas de cotización debatidas en el seno del gobierno de coalición y los distintos partidos que integran la plataforma.",
+      "justification_en": "As part of its proposal for social justice and wealth redistribution, the coalition defends progressivity and tax contributions adjusted to the actual economic capacity of taxpayers and self-employed workers, opposing fixed or regressive quota models that ignore real income. The margin reflects the variability in the practical implementation of contribution policies debated within the coalition government and the various parties comprising the platform.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La plataforma promueve medidas orientadas a la transformación ecológica, ciudades más verdes y la regulación de determinados sectores económicos mediante incentivos y desincentivos fiscales dirigidos a modificar conductas empresariales y de consumo, lo cual entronca con el uso de herramientas fiscales de corte intervencionista. El margen refleja que, si bien existe una clara apuesta por la fiscalidad verde y social, las prioridades programáticas también combinan la recaudación general con políticas de protección del empleo y el bienestar.",
+      "justification_en": "The platform promotes measures aimed at ecological transformation, greener cities, and the regulation of certain economic sectors through fiscal incentives and disincentives aimed at modifying business and consumer behavior, connecting with interventionist tax tools. The margin reflects that while there is a clear commitment to green and social taxation, programmatic priorities also combine general revenue collection with employment and welfare protection policies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El espacio político de la coalición rechaza de forma absoluta cualquier enfoque basado en la voluntariedad de las aportaciones al Estado, defendiendo firmemente el papel de los impuestos obligatorios y de carácter redistributivo para sostener el estado del bienestar y garantizar los derechos sociales fundamentales. El margen estrecho se debe a la contundencia de sus principios programáticos en defensa del sector público frente a alternativas de financiación voluntaria.",
+      "justification_en": "The coalition's political space firmly rejects any approach based on voluntary contributions to the state, strongly defending the role of mandatory and redistributive taxes to sustain the welfare state and guarantee fundamental social rights. The narrow margin is due to the firmness of its programmatic principles defending the public sector against alternative voluntary funding models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    }
+  }
+}

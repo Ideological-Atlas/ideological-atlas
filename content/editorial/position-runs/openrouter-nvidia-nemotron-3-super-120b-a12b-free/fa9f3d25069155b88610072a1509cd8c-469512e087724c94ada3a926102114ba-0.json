@@ -1,0 +1,106 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu se define como un partido socialista y ecologista que prioriza la sostenibilidad y la soberanía alimentaria, lo que sugiere una postura crítica frente a los OGM y favorable a su prohibición total, aunque sin evidencia explícita de un posicionamiento absoluto en sus documentos fundacionales o programas públicos consultados.",
+      "justification_en": "Sortu defines itself as a socialist and ecologist party prioritizing sustainability and food sovereignty, suggesting a critical stance toward GMOs and favoring a total ban, though without explicit evidence of an absolute position in its foundational documents or publicly available programs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": -70,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve la soberanía alimentaria como parte de su visión de una sociedad vasca independiente, socialista y ecológica, rechazando la dependencia del mercado global y abogando por un modelo autárquico y localista de producción alimentaria, según sus ponencias sobre democracia participativa y ruptura con el sistema capitalista.",
+      "justification_en": "Sortu promotes food sovereignty as part of its vision for an independent, socialist, and ecological Basque society, rejecting dependence on the global market and advocating for an autarkic, localist food production model, according to its foundational documents on participatory democracy and overcoming capitalism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoya medidas ecológicas y de justicia social que incluyen la internalización de costos ambientales, lo que implica una tendencia favorable a gravar la carne por su impacto climático, aunque no se menciona explícitamente un impuesto a la carne en sus documentos programáticos accesibles.",
+      "justification_en": "The party supports ecological and social justice measures that include internalizing environmental costs, implying a tendency to favor taxing meat for its climate impact, though no explicit meat tax is mentioned in its accessible programmatic documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende la economía democrática y la intervención pública para corregir fallos del mercado, lo que incluye una inclinación hacia la fijación de precios mínimos en origen como herramienta para garantizar ingresos justos a productores, especialmente en el ámbito agrícola vasco, aunque sin una propuesta concreta publicada.",
+      "justification_en": "Sortu advocates for a democratic economy and public intervention to correct market failures, implying an inclination toward fixing minimum prices at origin to ensure fair income for producers, especially in the Basque agricultural sector, though without a concrete published proposal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido condiciona su visión agrícola a criterios ecológicos y sociales, apoyando subvenciones vinculadas a prácticas sostenibles y la agroecología, en línea con su rechazo al capitalismo y su apuesta por una sociedad basada en la democracia participativa y el respeto al medio ambiente.",
+      "justification_en": "The party conditions its agricultural vision on ecological and social criteria, supporting subsidies linked to sustainable practices and agroecology, in line with its rejection of capitalism and its commitment to a society based on participatory democracy and environmental respect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "732dcd75cbc44895bdf4527f1addd333": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Aunque Sortu apoya la innovación tecnológica al servicio de lo social y lo ecológico, no hay evidencia documental de su posición específica sobre la carne de laboratorio; se infiere una postura abierta pero cautelosa, típica de la izquierda abertzale pro-tecnología cuando sirve a fines de sostenibilidad y justicia alimentaria.",
+      "justification_en": "Although Sortu supports technological innovation in service of social and ecological goals, there is no documentary evidence of its specific stance on lab-grown meat; an open but cautious position is inferred, typical of the pro-technology abertzale left when it serves sustainability and food justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "95d193fac3c74f90b017e7fa7191835f": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende la gestión democrática y ecológica del agua, oponiéndose al saqueo de recursos naturales y apoyando el cierre de usos ilegales o insostenibles, como parte de su compromiso con la soberanía territorial y la justicia ambiental en Euskal Herria.",
+      "justification_en": "Sortu advocates for democratic and ecological water management, opposing the plundering of natural resources and supporting the closure of illegal or unsustainable uses, as part of its commitment to territorial sovereignty and environmental justice in the Basque Country.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "abf430f76f114d9aa69cac1efe7531b1": {
+      "value": -75,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido critica fuertemente el modelo industrial de ganadería, vinculándolo al daño ambiental, al maltrato animal y al capitalismo, y promueve una ganadería extensiva, local y ecológica, por lo que se opone claramente a la libertad de ganadería industrial intensiva y apoya la prohibición de macrogranjas.",
+      "justification_en": "The party strongly criticizes the industrial livestock model, linking it to environmental damage, animal mistreatment, and capitalism, and promotes extensive, local, and ecological livestock farming, thus clearly opposing freedom of intensive industrial livestock farming and supporting a ban on mega-farms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

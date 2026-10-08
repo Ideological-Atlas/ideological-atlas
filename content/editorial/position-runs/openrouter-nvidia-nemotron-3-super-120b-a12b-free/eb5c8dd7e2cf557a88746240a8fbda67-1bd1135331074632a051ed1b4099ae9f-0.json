@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1bc6112cc7dc4569a8173035aaffd57e": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y defiende políticas de redistribución y justicia social, lo que inclina su posición hacia la regulación salarial para reducir desigualdades, aunque sin llegar a posturas extremas de control total de salarios.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and supports redistribution and social justice policies, leaning toward wage regulation to reduce inequality, though not reaching extreme positions of total wage control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "5a0bb53fd8c1444ba70d76c90ae5de2e": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido socialdemócrata y progresista, Eusko Alkartasuna apoya medidas de igualdad de género, incluyendo acciones positivas en representación política, lo que sugiere favorabilidad hacia cuotas de género en consejos como herramienta para corregir desequilibrios estructurales.",
+      "justification_en": "As a social-democratic and progressive party, Eusko Alkartasuna supports gender equality measures, including positive actions in political representation, suggesting favorability toward gender quotas on boards as a tool to correct structural imbalances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende un modelo de bienestar activo vinculado a la inserción laboral y la formación, considerando las prestaciones como parte de un camino hacia la autonomía económica, por lo que tiende a apoyar cierta condicionalidad laboral en las ayudas sociales.",
+      "justification_en": "Eusko Alkartasuna defends an active welfare model linked to labor insertion and training, considering benefits as part of a path toward economic autonomy, thus leaning toward supporting some work conditionality in social benefits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "7d0d7ab599474607a5af1249f482a2b1": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido se posiciona fuertemente a favor de los derechos laborales y la protección de los trabajadores, considerando los contratos de horas cero como precarios y abusivos, por lo que apoya su prohibición como medida para garantizar estabilidad y derechos mínimos en el empleo.",
+      "justification_en": "The party strongly favors labor rights and worker protection, viewing zero-hour contracts as precarious and abusive, thus supporting their prohibition as a measure to ensure job stability and minimum rights in employment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "916d62330d3046939f84497d096be5ba": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y defiende el derecho a la huelga como herramienta legítima de los trabajadores para reivindicar sus derechos, especialmente en contextos de conflicto laboral, apoyando su ejercicio dentro del marco democrático y sindical.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and defends the right to strike as a legitimate tool for workers to claim their rights, especially in labor conflicts, supporting its exercise within the democratic and union framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "944c195c7b474edc8050f61506cb6d8f": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Como partido progresista y socialdemócrata, Eusko Alkartasuna apoya la reducción de la jornada laboral como medio para mejorar la calidad de vida, compartir el trabajo y avanzar hacia modelos más sostenibles, aunque respeta el diálogo social en su implementación.",
+      "justification_en": "As a progressive and social-democratic party, Eusko Alkartasuna supports reducing the working day to improve quality of life, share work, and advance toward more sustainable models, while respecting social dialogue in its implementation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la democracia económica y la participación de los trabajadores en la gestión de las empresas, considerando la cogestión obrera como un paso hacia la justicia social y la igualdad en las relaciones laborales, alineado con su ideología socialdemócrata.",
+      "justification_en": "Eusko Alkartasuna supports economic democracy and worker participation in company management, viewing workplace co-determination as a step toward social justice and equality in labor relations, aligned with its social-democratic ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "e8a2e2a0de5c490399e5d78f289c51d4": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoya la negociación colectiva sectorial como instrumento clave para garantizar condiciones laborales justas y equilibrar el poder entre trabajadores y empleadores, especialmente en sectores estratégicos, y desconfía de la negociación individual por su potencial de desigualdad.",
+      "justification_en": "The party supports sectoral collective bargaining as a key instrument to ensure fair working conditions and balance power between workers and employers, especially in strategic sectors, and distrusts individual negotiation due to its potential for inequality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

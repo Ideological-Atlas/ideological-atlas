@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1805a2a546f043e6817968efd9b8d797": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió un modelo mixto de bienestar, apoyando la intervención estatal en servicios sociales pero sin excluir la responsabilidad familiar, como se refleja en su defensa de políticas sociales durante su participación en gobiernos autonómicos como Canarias, donde impulsó prestaciones públicas sin eliminar el rol familiar en el cuidado.",
+      "justification_en": "The CDS supported a mixed welfare model, advocating state intervention in social services while maintaining family responsibility, evident in its social policies during its participation in regional governments such as the Canary Islands, where it promoted public benefits without abolishing the family’s role in care.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró apertura a medidas de apoyo familiar, incluyendo ayudas al nacimiento, como parte de su agenda reformista y centrista, sin llegar a defender un sistema universal o incondicional, lo que indica una posición favorable pero moderada hacia incentivos públicos a la natalidad.",
+      "justification_en": "The CDS showed openness to family support measures, including birth-related aid, as part of its reformist and centrist agenda, without advocating a universal or unconditional system, indicating a favorable but moderate stance toward public birth incentives.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "2d33a475476e45198421068c4a89de0d": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó la intervención pública en vivienda, apoyando la construcción de viviendas protegidas y el acceso a la propiedad mediante ayudas estatales, especialmente durante su gestión en instituciones autonómicas, lo que refleja una preferencia por un parque público significativo, aunque no tan extenso como el modelo vienés.",
+      "justification_en": "The CDS supported public intervention in housing, advocating for the construction of protected housing and access to ownership through state aid, particularly during its tenure in regional institutions, reflecting a preference for a significant public housing stock, though not as extensive as the Vienna model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la posición del CDS respecto a la actualización de pensiones en el Reino Unido o su equivalencia con el sistema español, por lo que se infiere una postura neutral basada en su ideología centrista y su tendencia al equilibrio entre contributividad y protección social.",
+      "justification_en": "There is no information in the provided material about the CDS’s position on pension uprating in the UK or its equivalent in the Spanish system, so a neutral stance is inferred based on its centrist ideology and tendency to balance contributory principles with social protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "5df245eee2d04fed92c266c00c16dfef": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió un Estado del Bienestar activo, con responsabilidades públicas en sanidad, educación y servicios sociales, especialmente durante su participación en gobiernos como el de Canarias, rechazando una visión exclusivamente basada en la beneficencia privada, aunque sin llegar a un modelo integral 'cuna a tumba'.",
+      "justification_en": "The CDS advocated for an active Welfare State with public responsibilities in health, education, and social services, particularly during its participation in governments such as the Canary Islands, rejecting a vision based solely on private charity, though without advocating a full 'cradle to grave' model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "618e7935baa84c618e1598382ee85409": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó prestaciones por desempleo contributivas y con duración determinada, pero también defendió medidas de protección activa y formación profesional, rechazando la eliminación total del seguro estatal de desempleo y apostando por un equilibrio entre exigencia y cobertura pública.",
+      "justification_en": "The CDS supported contributory and time-limited unemployment benefits, but also defended active protection measures and vocational training, rejecting the total abolition of state unemployment insurance and advocating a balance between conditionality and public coverage.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "82690ba3760d4826ae10eec35de54835": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció ayudas condicionadas al trabajo y a la formación, especialmente en sus políticas de inserción laboral durante los ochenta, priorizando la activación sobre la asistencia pasiva, aunque mantuvo ciertos rasgos de protección incondicional en situaciones de vulnerabilidad extrema.",
+      "justification_en": "The CDS favored work- and training-conditioned aid, especially in its labor integration policies during the 1980s, prioritizing activation over passive assistance, although it retained some features of unconditional protection in cases of extreme vulnerability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la actualización de pensiones por encima de la inflación cuando lo permitían las cuentas públicas, especialmente en periodos de crecimiento económico, rechazando la congelación nominal pero sin exigir un índice vinculado exclusivamente al salario medio o al crecimiento real sostenido.",
+      "justification_en": "The CDS supported pension indexation above inflation when public finances allowed, particularly during periods of economic growth, rejecting nominal freezing but not demanding an index exclusively tied to average wages or sustained real growth.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

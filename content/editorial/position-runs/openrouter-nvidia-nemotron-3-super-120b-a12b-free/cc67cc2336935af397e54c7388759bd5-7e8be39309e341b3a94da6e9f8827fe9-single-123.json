@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 63,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la unidad de España y la monarquía, rechazando la independencia, lo que indica una posición favorable al mantenimiento de estructuras estatales existentes, incluyendo posibles acuerdos de cooperación militar con aliados dentro del marco constitucional y de la OTAN, sin expulsar fuerzas extranjeras ni oponerse a su presencia cuando actúan bajo acuerdos internacionales y respeto a la soberanía española.",
+      "justification_en": "The Canarian Coalition defends the unity of Spain and the monarchy, rejecting independence, indicating a favorable stance toward maintaining existing state structures, including possible military cooperation agreements with allies within the constitutional and NATO framework, without expelling foreign forces or opposing their presence when acting under international agreements and respect for Spanish sovereignty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

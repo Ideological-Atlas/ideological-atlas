@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó medidas de financiación autonómica tanto con gobiernos socialistas como con el PP, favoreciendo acuerdos que reforzaran la capacidad financiera de Cataluña sin romper la solidaridad territorial, como en el Pacto del Majestic, lo que indica una posición intermedia pero inclinada hacia el concierto económico.",
+      "justification_en": "Democratic Convergence of Catalonia supported autonomic financing agreements with both socialist and PP governments, favoring arrangements that strengthened Catalonia's financial capacity without breaking territorial solidarity, as in the Majestic Pact, indicating an intermediate position leaning toward the economic agreement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

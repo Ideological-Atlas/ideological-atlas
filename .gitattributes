@@ -1,0 +1,7 @@
+content/archive/**/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+content/archive/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+content/fixtures/13_connected_catalogue.json filter=lfs diff=lfs merge=lfs -text
+content/fixtures/14_position_justifications.json filter=lfs diff=lfs merge=lfs -text
+content/archive/**/*.json filter=lfs diff=lfs merge=lfs -text
+content/fixtures/connected-media/** filter=lfs diff=lfs merge=lfs -text
+content/fixtures/06_axis_definitions.json filter=lfs diff=lfs merge=lfs -text

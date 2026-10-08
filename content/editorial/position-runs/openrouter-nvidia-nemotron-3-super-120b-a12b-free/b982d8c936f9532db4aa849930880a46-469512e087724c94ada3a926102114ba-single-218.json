@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la posición de Convergència Democràtica de Catalunya respecto a los organismos modificados genéticamente. El partido se centró en el nacionalismo catalán, el liberalismo y posteriormente en el independentismo, pero no se menciona su postura sobre biotecnología agrícola o transgénicos. Por tanto, se infiere una posición neutral basada en la ausencia de evidencia documental y en su carácter de partido transversal que buscaba agrupar diversos sectores sociales.",
+      "justification_en": "There is no information in the provided material about the position of Democratic Convergence of Catalonia on genetically modified organisms. The party focused on Catalan nationalism, liberalism, and later independence, but no stance on agricultural biotechnology or GMOs is mentioned. Therefore, a neutral position is inferred due to the lack of documentary evidence and the party’s transversal character, which aimed to bring together various social sectors from left to right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

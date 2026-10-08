@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "cd6f4be4cee95d73be6ec767f68b765c",
+  "entity_uuid": "d769d707b3fb5b84bb52e4c4ade4a743",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 12,
+      "margin_left": 39,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen una tradición personalista y centralizadora, pero no precisan si sus partidarios condicionan las prestaciones a trabajar. La inclinación leve hacia la condicionalidad se infiere de su énfasis en el orden y la jerarquía; la falta de una postura social concreta deja amplio margen de incertidumbre.",
+      "justification_en": "The sources describe a personalist and centralising tradition, but do not specify whether its supporters make benefits conditional on work. The slight inclination toward conditionality is inferred from its emphasis on order and hierarchy; the lack of a specific social policy leaves substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -8,
+      "margin_left": 43,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no documenta una postura bonapartista sobre ayudas por nacimiento. La leve inclinación hacia ayudas específicas es una inferencia débil a partir del carácter tradicionalista atribuido a algunos movimientos bonapartistas; no permite afirmar que fueran una política definida de esta corriente.",
+      "justification_en": "The material does not document a Bonapartist position on birth grants. The slight inclination toward specific support is a weak inference from the traditionalist character attributed to some Bonapartist movements; it does not establish this as a defined policy of the tradition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -3,
+      "margin_left": 46,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la actualización de pensiones ni una regla equivalente. La posición casi neutral refleja que el personalismo, el centralismo y el tradicionalismo descritos no determinan si las pensiones deben crecer por encima de los precios; por ello, la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The sources do not discuss pension uprating or an equivalent rule. The nearly neutral position reflects that the described personalism, centralisation and traditionalism do not determine whether pensions should rise above prices; uncertainty is therefore broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -4,
+      "margin_left": 44,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "No consta una posición sobre el mantenimiento del poder adquisitivo de las pensiones. La leve preferencia inferida por evitar la congelación nominal es tentativa y no deriva de una propuesta documentada; el material sobre liderazgo y organización estatal deja esta cuestión abierta.",
+      "justification_en": "No position is given on maintaining pension purchasing power. The slight inferred preference for avoiding a nominal freeze is tentative and does not derive from a documented proposal; the material on leadership and state organisation leaves this question open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -9,
+      "margin_left": 39,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen reglas de protección al consumidor en turismo. Una inclinación débil hacia garantías legales reforzadas se infiere de la preferencia atribuida al bonapartismo por un Estado central capaz de ordenar la vida pública; no hay evidencia de que esa lógica se aplicara a este ámbito.",
+      "justification_en": "The sources do not describe consumer protection rules for tourism. A weak inclination toward stronger legal guarantees is inferred from Bonapartism's stated preference for a capable central state that can organise public life; there is no evidence that this logic was applied in this field.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -2,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material no aborda la protección jurídica frente a la violencia de pareja ni distingue regímenes según el sexo. La posición casi neutral evita atribuir a esta tradición una política social no documentada; su centralismo por sí solo no resuelve qué diseño legal habría preferido.",
+      "justification_en": "The material does not address legal protection against intimate partner violence or distinguish legal regimes by sex. The nearly neutral position avoids attributing an undocumented social policy to this tradition; centralisation alone does not settle which legal design it would have preferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -24,
+      "margin_left": 28,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La descripción del bonapartismo destaca un Estado autoritario y centralizado y, en términos generales, el orden y la capacidad de mando. De esos rasgos se infiere una inclinación hacia el desalojo rápido; las fuentes no especifican garantías procesales ni procedimientos de vivienda, lo que amplía la incertidumbre hacia el otro polo.",
+      "justification_en": "The description of Bonapartism highlights an authoritarian, centralised state and, more generally, order and command capacity. These traits suggest an inclination toward rapid eviction; the sources do not specify procedural safeguards or housing procedures, leaving substantial uncertainty toward the other pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -31,
+      "margin_left": 25,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material vincula el bonapartismo con liderazgo militar y poder autoritario, pero no registra una política sobre medios policiales para dispersar manifestaciones. Esos rasgos permiten inferir cierta disposición a autorizar instrumentos coercitivos; la distancia entre ejército y policía deja un margen amplio hacia la prohibición.",
+      "justification_en": "The material links Bonapartism with military leadership and authoritarian power, but records no policy on police equipment for dispersing demonstrations. Those traits suggest some willingness to authorise coercive tools; the distinction between the army and the police leaves a wide margin toward prohibition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -18,
+      "margin_left": 31,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen concentración de autoridad y un Estado centralizado, pero no determinan la responsabilidad civil personal de sus agentes. La inclinación moderada hacia una inmunidad amplia se infiere de la prioridad concedida al mando; al no documentarse reglas de rendición de cuentas, la incertidumbre es considerable.",
+      "justification_en": "The sources describe concentrated authority and a centralised state, but do not determine the personal civil liability of its officials. The moderate inclination toward broad immunity is inferred from the priority given to command; because accountability rules are not documented, uncertainty is considerable.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 29,
+      "margin_left": 43,
+      "margin_right": 27,
+      "provenance": "documented",
+      "justification_es": "La tradición combina un dirigente carismático con legitimación plebiscitaria y apelaciones a la representación popular, lo que respalda cierta selección electoral del ejecutivo frente a su designación técnica. Ese respaldo no equivale a pluralismo o controles liberales, y las fuentes no detallan un procedimiento electoral general.",
+      "justification_en": "The tradition combines a charismatic leader with plebiscitary legitimacy and appeals to popular representation, supporting some electoral selection of the executive over technical appointment. This does not amount to liberal pluralism or checks, and the sources do not detail a general electoral procedure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 1,
+      "margin_left": 45,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "No hay información sobre la edad para votar ni sobre la inclusión electoral de jóvenes o mayores. La posición neutral reconoce que la legitimación plebiscitaria descrita no indica por sí misma qué edad mínima se habría defendido; la incertidumbre abarca casi todo el eje.",
+      "justification_en": "There is no information on voting age or the electoral inclusion of younger or older people. The neutral position recognises that the plebiscitary legitimacy described does not by itself indicate which minimum age would have been supported; uncertainty spans nearly the whole axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -7,
+      "margin_left": 43,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Las fuentes no ofrecen una posición sobre el gasto durante una recesión. La leve inclinación hacia reducirlo es una inferencia débil a partir de la prioridad atribuida al orden estatal, pero el liderazgo centralizado también podría dirigir gasto para sostener estabilidad y apoyo; la cuestión queda abierta.",
+      "justification_en": "The sources give no position on spending during a recession. The slight inclination toward reducing it is a weak inference from the priority attributed to state order, but centralised leadership could also direct spending to sustain stability and support; the issue remains open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -6,
+      "margin_left": 46,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "El material no documenta la tributación de alquileres. Una leve inclinación hacia un gravamen antes que una exención se infiere de la centralidad del Estado administrativo descrito, sin que eso pruebe una política fiscal bonapartista concreta; la incertidumbre sigue siendo amplia.",
+      "justification_en": "The material does not document the taxation of rental income. A slight inclination toward taxation rather than exemption is inferred from the centrality of the administrative state described, without proving a specific Bonapartist fiscal policy; uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -8,
+      "margin_left": 45,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no fijan una postura sobre los impuestos a los beneficios empresariales. La leve inclinación hacia un gravamen se infiere de la importancia atribuida a un Estado central con capacidad administrativa; no hay base para atribuir a la corriente un nivel fiscal preciso, por lo que el margen es amplio.",
+      "justification_en": "The sources do not establish a position on taxes on corporate profits. The slight inclination toward taxation is inferred from the importance attributed to a central state with administrative capacity; there is no basis for assigning the tradition a precise tax level, so the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": -13,
+      "margin_left": 37,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material trata de Francia y de movimientos vinculados a la familia Bonaparte, sin referirse al Sáhara Occidental. La inclinación leve hacia preservar la soberanía estatal se infiere del énfasis bonapartista en centralización y continuidad; no documenta una postura sobre Marruecos, autonomía o independencia.",
+      "justification_en": "The material concerns France and movements linked to the Bonaparte family, without referring to Western Sahara. The slight inclination toward preserving state sovereignty is inferred from Bonapartism's emphasis on centralisation and continuity; it documents no position on Morocco, autonomy or independence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -11,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No se documenta cómo financiar el deporte. La inclinación débil hacia financiación pública amplia se infiere de la capacidad de intervención atribuida al Estado centralizado, pero las fuentes no describen políticas culturales o deportivas; por ello, la posición permanece incierta.",
+      "justification_en": "No account is given of how sport should be funded. The weak inclination toward broad public funding is inferred from the intervention capacity attributed to the centralised state, but the sources describe no cultural or sporting policies; the position therefore remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 17,
+      "margin_left": 44,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Las fuentes no especifican normas de nacionalidad por nacimiento o ascendencia. La inclinación moderada hacia la ascendencia se infiere de la asociación histórica del bonapartismo con una casa dinástica y la continuidad de sus pretendientes; esa evidencia monárquica no establece una política general de ciudadanía.",
+      "justification_en": "The sources do not specify nationality rules based on birth or descent. The moderate inclination toward ancestry is inferred from Bonapartism's historical association with a dynastic house and the continuity of its claimants; this monarchic evidence does not establish a general citizenship policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 34,
+      "margin_left": 35,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La tradición descrita favorece un Estado centralizado, y su marco histórico es la política francesa; estos rasgos sugieren priorizar la lengua estatal en la enseñanza. Las fuentes no presentan propuestas lingüísticas ni permiten medir su alcance, así que la inclinación es inferida y conserva incertidumbre significativa.",
+      "justification_en": "The described tradition favours a centralised state, and its historical setting is French politics; these traits suggest prioritising the state language in education. The sources present no language proposals and do not establish their scope, so the inclination is inferred and retains meaningful uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -7,
+      "margin_left": 43,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No hay una postura documentada sobre copagos sanitarios. La leve inclinación hacia atención sin copago directo se infiere de la función atribuida al Estado central para organizar la sociedad, pero las fuentes no dicen si esa intervención debía financiar servicios universales; la incertidumbre es amplia.",
+      "justification_en": "There is no documented position on healthcare co-payments. The slight inclination toward care without direct charges is inferred from the role attributed to the central state in organising society, but the sources do not say whether this intervention should fund universal services; uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 8,
+      "margin_left": 43,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material no trata la igualdad jurídica de minorías. La leve inclinación hacia garantizarla se apoya débilmente en la aspiración a una representación popular amplia, mientras que el personalismo autoritario no aclara cómo se protegían derechos de grupos; no cabe presentar una política concreta como documentada.",
+      "justification_en": "The material does not address the legal equality of minorities. The slight inclination toward guaranteeing it rests weakly on the appeal to broad popular representation, while authoritarian personalism does not clarify how group rights were protected; no specific policy can be presented as documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 18,
+      "margin_left": 37,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Las fuentes no abordan el cambio de género en el registro civil. La inclinación moderada hacia exigir diagnóstico se infiere del carácter tradicionalista atribuido a movimientos bonapartistas y de su énfasis en autoridad estatal; no existe evidencia directa sobre identidad de género o normas registrales.",
+      "justification_en": "The sources do not address gender changes in civil registration. The moderate inclination toward requiring diagnosis is inferred from the traditionalist character attributed to Bonapartist movements and their emphasis on state authority; there is no direct evidence on gender identity or civil registry rules.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -12,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura sobre la autonomía de proveedores o la prohibición de discriminar en servicios públicos. La inclinación débil hacia la autonomía se infiere de la prioridad dada al mando y a la jerarquía, pero las fuentes no indican cómo se conciliaban esas prioridades con derechos civiles concretos.",
+      "justification_en": "No position is documented on provider autonomy or bans on discrimination in public services. The weak inclination toward autonomy is inferred from the priority given to command and hierarchy, but the sources do not show how those priorities were reconciled with specific civil rights.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonapartism",
+        "https://es.wikipedia.org/wiki/Bonapartismo"
+      ]
+    }
+  }
+}

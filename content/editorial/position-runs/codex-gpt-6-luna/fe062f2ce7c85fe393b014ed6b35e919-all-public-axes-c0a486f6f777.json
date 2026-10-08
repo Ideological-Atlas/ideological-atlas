@@ -1,0 +1,255 @@
+{
+  "profile_uuid": "839745ae16cb52efbceaa061bfce5873",
+  "entity_uuid": "fe062f2ce7c85fe393b014ed6b35e919",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 78,
+      "margin_left": 8,
+      "margin_right": 14,
+      "provenance": "documented",
+      "justification_es": "La descripción presenta la asistencia personal como medio para vivir de forma independiente y señala que beneficios económicos permitieron pagarla. No condiciona ese apoyo a trabajar; queda cierta incertidumbre porque no formula una regla general sobre prestaciones.",
+      "justification_en": "The description presents personal assistance as a way to live independently and notes that financial benefits enabled people to pay for it. It does not condition that support on work; some uncertainty remains because it states no general benefits rule.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_por_los_derechos_de_las_personas_con_discapacidad"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material trata de igualdad, accesibilidad y vida independiente, sin abordar ayudas por nacimiento ni políticas demográficas. La posición se mantiene neutral porque esos rasgos documentados no permiten inferir una preferencia concreta sobre tales incentivos.",
+      "justification_en": "The material concerns equality, accessibility, and independent living, without addressing birth grants or demographic policy. The position remains neutral because these documented traits do not support a concrete preference about such incentives.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La información no menciona pensiones británicas ni reglas para actualizarlas. El movimiento se centra en derechos, accesibilidad y apoyos para la vida independiente, rasgos que no bastan para inferir una postura sobre esta fórmula de pensiones.",
+      "justification_en": "The information does not mention British pensions or rules for uprating them. The movement focuses on rights, accessibility, and support for independent living, traits that do not suffice to infer a position on this pension formula.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "No hay una postura documentada sobre el nivel de actualización de las pensiones. La defensa de la igualdad de oportunidades y de apoyos para la vida diaria describe el ámbito del movimiento, pero no determina si prefiere aumentos reales o congelación.",
+      "justification_en": "There is no documented position on the level of pension uprating. Advocacy for equal opportunities and support for daily living describes the movement's field, but does not determine whether it prefers real increases or a freeze.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -27,
+      "margin_left": 18,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El material defiende legislación efectiva para eliminar prácticas excluyentes y destaca accesibilidad y seguridad en el transporte y el entorno físico. Esto sugiere garantías legales reforzadas en servicios turísticos accesibles, aunque no consta una propuesta específica sobre turismo.",
+      "justification_en": "The material supports effective legislation to remove exclusionary practices and highlights accessibility and safety in transport and the physical environment. This suggests stronger legal guarantees for accessible tourism services, although no tourism-specific proposal is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_por_los_derechos_de_las_personas_con_discapacidad",
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 33,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen una agenda contra la discriminación por discapacidad, pero no tratan la violencia de pareja ni distinguen entre protección general y específica para las mujeres. Esa agenda documentada no permite trasladar una preferencia a este ámbito.",
+      "justification_en": "The sources describe an agenda against disability discrimination, but do not address intimate partner violence or distinguish general from women-specific protection. That documented agenda does not establish a preference in this field.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 14,
+      "margin_left": 29,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "El movimiento pide igualdad de oportunidades en vivienda y cambios legales contra la exclusión, pero no aborda desalojos ni garantías procesales. La defensa documentada de derechos permite una inclinación limitada hacia salvaguardas, sin probar una postura concreta sobre el procedimiento.",
+      "justification_en": "The movement seeks equal housing opportunities and legal changes against exclusion, but does not address evictions or procedural safeguards. Its documented rights advocacy permits a limited lean toward protections, without establishing a concrete position on procedure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material no se pronuncia sobre el uso policial de proyectiles o agentes químicos para dispersar manifestaciones. La organización de activistas y la defensa de derechos civiles no bastan para deducir una preferencia sobre esos medios policiales.",
+      "justification_en": "The material takes no position on police use of impact projectiles or chemical agents to disperse demonstrations. Activist organising and civil rights advocacy do not suffice to infer a preference about those police measures.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "Las fuentes no especifican reglas de responsabilidad civil para agentes públicos. La exigencia de legislación efectiva frente a la discriminación se refiere a derechos de las personas con discapacidad y no define el alcance de la inmunidad de los funcionarios.",
+      "justification_en": "The sources do not specify civil liability rules for public officers. The call for effective legislation against discrimination concerns disabled people's rights and does not define the scope of officials' immunity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_por_los_derechos_de_las_personas_con_discapacidad"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El movimiento es dirigido por personas con discapacidad y organiza activistas para reclamar derechos, pero las fuentes no proponen cómo seleccionar el poder ejecutivo. La participación de los afectados en el activismo no fija una preferencia sobre ese mecanismo institucional.",
+      "justification_en": "The movement is led by disabled people and organises activists to claim rights, but the sources do not propose how to select the executive. Participation by affected people in advocacy does not establish a preference about that institutional mechanism.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La igualdad de derechos y oportunidades es central en la descripción, pero no se menciona la edad mínima para votar. Ese compromiso general con la igualdad no permite inferir si el movimiento apoya reducir o aumentar la edad electoral.",
+      "justification_en": "Equal rights and opportunities are central to the description, but it does not mention the minimum voting age. This general commitment to equality does not show whether the movement supports lowering or raising the voting age.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 17,
+      "margin_left": 31,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "La accesibilidad y la asistencia personal pueden requerir recursos y legislación, pero el material no formula una respuesta presupuestaria ante una recesión. Esos objetivos permiten una inclinación moderada hacia sostener el gasto, con amplio margen por falta de una propuesta fiscal expresa.",
+      "justification_en": "Accessibility and personal assistance can require resources and legislation, but the material states no budget response to a recession. These aims permit a moderate lean toward maintaining spending, with a wide margin because no explicit fiscal proposal is given.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_por_los_derechos_de_las_personas_con_discapacidad",
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "No se ofrece una postura sobre los impuestos a los ingresos por alquiler. La reivindicación de igualdad en vivienda se refiere al acceso y a la eliminación de barreras, y no permite inferir un nivel preferido de tributación inmobiliaria.",
+      "justification_en": "No position is given on taxes on rental income. The call for equal housing opportunities concerns access and removing barriers, and does not allow a preferred level of property taxation to be inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material no aborda la tributación de beneficios empresariales ni una política fiscal general. Sus demandas de igualdad laboral y eliminación de prácticas excluyentes no determinan qué gravamen deberían soportar las empresas.",
+      "justification_en": "The material does not address corporate profit taxation or general tax policy. Its demands for employment equality and the removal of exclusionary practices do not determine what tax rate businesses should face.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "No hay referencias al Sáhara Occidental ni a autodeterminación territorial. La expansión internacional del movimiento y su defensa de derechos civiles no permiten deducir una posición sobre soberanía, autonomía o referéndum en ese conflicto.",
+      "justification_en": "There are no references to Western Sahara or territorial self-determination. The movement's international reach and civil rights advocacy do not establish a position on sovereignty, autonomy, or a referendum in that conflict.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la financiación del deporte. La defensa de accesibilidad en espacios físicos podría ser pertinente para la participación deportiva, pero no indica si el movimiento prefiere financiación pública amplia o financiación exclusivamente privada.",
+      "justification_en": "The sources do not discuss sports funding. Advocacy for accessibility in physical spaces could matter for sports participation, but it does not show whether the movement prefers broad public funding or exclusively private funding.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La información no aborda la adquisición de nacionalidad por nacimiento ni por ascendencia. La defensa de igualdad de derechos para las personas con discapacidad no permite inferir una preferencia concreta sobre las reglas de ciudadanía.",
+      "justification_en": "The information does not address citizenship by birth or ancestry. Advocacy for equal rights for people with disabilities does not support a concrete preference about citizenship rules.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "No se menciona la lengua de enseñanza ni una disputa entre lengua regional y estatal. La búsqueda de igualdad educativa está documentada, pero no determina qué lengua debe tener prioridad en las aulas.",
+      "justification_en": "The sources do not mention the language of instruction or a regional versus state language dispute. The pursuit of educational equality is documented, but does not determine which language should take priority in classrooms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material defiende asistencia personal y apoyos para la vida independiente, pero no aborda copagos sanitarios. La existencia de esas demandas permite considerar la importancia del apoyo accesible, aunque no fija una posición sobre el pago directo por atención médica.",
+      "justification_en": "The material supports personal assistance and independent living supports, but does not address healthcare co-payments. Those demands show the importance of accessible support, yet do not establish a position on direct payment for medical care.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_por_los_derechos_de_las_personas_con_discapacidad"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -88,
+      "margin_left": 7,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El movimiento busca igualdad de derechos y oportunidades para las personas con discapacidad y combate la discriminación, el abuso y la exclusión mediante cambios legales. La evidencia respalda claramente la igualdad jurídica, aunque las fuentes no desarrollan todos los posibles conflictos entre derechos.",
+      "justification_en": "The movement seeks equal rights and opportunities for disabled people and opposes discrimination, abuse, and exclusion through legal change. The evidence clearly supports legal equality, although the sources do not address every possible rights conflict.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_por_los_derechos_de_las_personas_con_discapacidad"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan el cambio de género en el registro civil ni requisitos diagnósticos. La defensa del modelo social y de la autonomía en la vida diaria no permite atribuir al movimiento una postura concreta sobre esta cuestión registral.",
+      "justification_en": "The sources do not address gender changes in civil registration or diagnostic requirements. Advocacy for the social model and autonomy in daily life does not establish a concrete movement position on this registration issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 94,
+      "margin_left": 5,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La agenda reclama igualdad de oportunidades y derechos, accesibilidad en servicios y eliminación legal de prácticas excluyentes. También identifica la discriminación y otras violaciones de derechos como barreras que deben romperse, lo que respalda firmemente el deber de trato no discriminatorio.",
+      "justification_en": "The agenda seeks equal rights and opportunities, accessible services, and legal removal of exclusionary practices. It also identifies discrimination and other rights violations as barriers to overcome, strongly supporting a legal duty of non-discriminatory treatment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disability_rights_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_por_los_derechos_de_las_personas_con_discapacidad"
+      ]
+    }
+  }
+}

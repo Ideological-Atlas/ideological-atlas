@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo económico basado en la descentralización y el autogobierno canario, favoreciendo políticas mixtas que combinan intervención pública con iniciativa privada, sin apoyar la propiedad colectiva obligatoria ni el laissez-faire absoluto. Su ideología progresista y federalista se manifiesta en apoyo a políticas sociales y desarrollo sostenible, pero también en acuerdos con el PP y defensa de la monarquía y la Constitución, lo que indica una posición moderadamente inclinada hacia la propiedad capitalista regulada frente a modelos cooperativos obligatorios. La evidencia no respalda un apoyo explícito a la propiedad colectiva obligatoria ni una defensa absoluta del capitalismo corporativo sin regulación.",
+      "justification_en": "The Canarian Coalition advocates for a decentralized, self-governed economic model within Spain, supporting mixed policies that combine public intervention with private initiative, without endorsing mandatory collectivism or absolute laissez-faire. Its progressive and federalist ideology is reflected in support for social policies and sustainable development, yet it has governed in pacts with the PP and defends the monarchy and Constitution, indicating a moderate lean toward regulated capitalist ownership over mandatory cooperative models. No evidence supports explicit endorsement of mandatory collective ownership or an absolute defense of unregulated corporate capitalism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

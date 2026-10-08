@@ -1,0 +1,80 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 15,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad se sitúa en una posición moderada respecto a la gestión fronteriza, apostando generalmente por el control administrativo y la cooperación institucional debido a su condición ultraperiférica, sin abogar por posturas extremas de militarización total. El margen de incertidumbre refleja la variabilidad de sus pactos con distintas fuerzas nacionales a lo largo de los periodos de gobierno autonómico.",
+      "justification_en": "The entity occupies a moderate position regarding border management, generally supporting administrative control and institutional cooperation due to its outermost region status, without advocating extreme total militarization positions. The margin of uncertainty reflects the variability of its pacts with various national forces throughout the periods of regional government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -10,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Como fuerza regionalista y autonomista centrada en la gestión de los recursos insulares y la atención a los flujos migratorios, no defiende posturas de deportación inmediata indiscriminada, mostrando cierta sensibilidad social, aunque sin proponer regularizaciones masivas incondicionales. El margen expresa la ambigüedad derivada de sus alianzas cambiantes con partidos de diverso signo estatal.",
+      "justification_en": "As a regionalist and autonomist force focused on the management of insular resources and attention to migratory flows, it does not defend positions of indiscriminate immediate deportation, showing some social sensitivity, although without proposing unconditional massive regularizations. The margin expresses the ambiguity derived from its changing alliances with parties of diverse state sign.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La documentación oficial de la federación y sus estatutos no recogen un debate profundo o posicionamiento específico sobre los criterios de atribución de la nacionalidad por nacimiento frente a la ascendencia, alineándose por defecto con el marco legal general del Estado español. El margen amplio se debe a la ausencia de pronunciamientos directos en sus textos programáticos fundacionales o actuales.",
+      "justification_en": "The official documentation of the federation and its statutes do not include a deep debate or specific positioning on the criteria for attributing nationality by birth versus descent, defaulting to the general legal framework of the Spanish State. The broad margin is due to the absence of direct pronouncements in its foundational or current programmatic texts.",
+      "sources": [
+        "http://www.coalicioncanaria.org",
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La formación ha apoyado tradicionalmente medidas de seguridad y dotación de recursos para el archipiélago frente a la presión migratoria, alineándose con enfoques que reafirman el control físico y material en las fronteras exteriores, sin destacar por promover la retirada de barreras. El margen de incertidumbre contempla las diferentes sensibilidades internas sobre la gestión de extranjería.",
+      "justification_en": "The formation has traditionally supported security measures and resource allocation for the archipelago in the face of migratory pressure, aligning with approaches that reaffirm physical and material control at external borders, without standing out for promoting the removal of barriers. The margin of uncertainty considers different internal sensibilities on foreign management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria rechaza frontalmente tanto el cierre total como la apertura indiscriminada, defendiendo un control reglado y solidario adaptado a la singularidad canaria como territorio insular en la frontera sur europea. El margen refleja la oscilación entre las demandas humanitarias ante crisis migratorias y las exigencias de mayor control y apoyo estatal.",
+      "justification_en": "Canarian Coalition frontally rejects both total closure and indiscriminate opening, defending a regulated and supportive control adapted to the Canarian singularity as an insular territory at the southern European border. The margin reflects the oscillation between humanitarian demands facing migratory crises and the demands for greater state control and support.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 10,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Al tratarse de una organización de ámbito regional centrada en la autonomía y la gestión de competencias insulares, no ha desarrollado una doctrina específica o detallada sobre el procesamiento de asilo en terceros países versus suelo nacional, operando dentro de los consensos institucionales estatales. El margen amplio se deriva de la escasa concreción de este debate en sus congresos.",
+      "justification_en": "As a regional organization focused on autonomy and the management of insular competences, it has not developed a specific or detailed doctrine on asylum processing in third countries versus national soil, operating within state institutional consensus. The broad margin derives from the low concretion of this debate in its congresses.",
+      "sources": [
+        "http://www.coalicioncanaria.org",
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    }
+  }
+}

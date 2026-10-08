@@ -1,0 +1,5 @@
+# Extra requirements for the content-build scripts that vectorise symbol references.
+numpy>=2.0
+scipy>=1.14
+Pillow>=11.0
+vtracer>=0.6.11

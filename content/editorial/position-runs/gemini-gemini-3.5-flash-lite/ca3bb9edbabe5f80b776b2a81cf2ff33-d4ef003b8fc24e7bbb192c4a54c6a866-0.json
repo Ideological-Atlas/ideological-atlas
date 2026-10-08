@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual no detalla políticas específicas sobre la subvención universal a todas las especialidades médicas bajo los gabinetes del Partido Popular, por lo que se infiere una postura neutral basada en la gestión general del sistema sanitario heredado sin grandes rupturas en esta materia concreta. El margen es amplio debido a la ausencia de fuentes textuales específicas en el documento.",
+      "justification_en": "The factual material does not detail specific policies regarding universal subsidies for all medical specialties under the People's Party cabinets, thus a neutral stance based on the general management of the inherited healthcare system is inferred without major disruptions. The margin is wide due to the lack of specific textual sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existen referencias en el material factual sobre la legislación de vacunación obligatoria o la libertad de elección médica absoluta durante la presidencia del Ejecutivo del Partido Popular. La estimación se sitúa de forma neutral por falta de menciones explícitas al respecto. El margen abarca la total incertidumbre documental.",
+      "justification_en": "There are no references in the factual material regarding mandatory vaccination laws or absolute freedom of medical choice during the People's Party executive presidency. The estimate is neutral due to the lack of explicit mentions. The margin covers total document uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -15,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Durante los gobiernos presididos por el Partido Popular se mantuvo en líneas generales el modelo público de cobertura sanitaria universal heredado, a pesar de las políticas generales de desregulación y contención del gasto público. El margen refleja la dualidad entre la tendencia económica liberalizadora y la continuidad del sistema público universal. Se emplean fuentes permitidas.",
+      "justification_en": "During the cabinets led by the People's Party, the inherited universal public healthcare model was generally maintained, despite general policies of deregulation and public spending containment. The margin reflects the duality between the liberalizing economic trend and the continuity of the universal public system. Permitted sources are used.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 10,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El contexto político de liberalización económica y contención del gasto estatal desarrollado en la primera y segunda etapa del Ejecutivo sugiere una ligera apertura hacia mecanismos de mercado, aunque el modelo sanitario principal no experimentó cambios radicales en cuanto a copagos masivos. El margen de incertidumbre es considerable por la escasez de datos específicos en el texto.",
+      "justification_en": "The political context of economic liberalization and state spending containment developed in the first and second stages of the Executive suggests a slight openness toward market mechanisms, although the main healthcare model did not experience radical changes regarding massive co-payments. The margin of uncertainty is considerable due to the scarcity of specific data in the text.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": 25,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "El material factual destaca que la administración se caracterizó por la liberalización del mercado, la desregulación económica y la privatización de empresas estatales. Aunque el sector sanitario no se privatizó por completo, este enfoque general de mercado permea la gestión gubernamental. El margen cubre las limitaciones de la evidencia exclusivamente aplicada a la sanidad.",
+      "justification_en": "The factual material highlights that the administration was characterized by market liberalization, economic deregulation, and the privatization of state-owned companies. Although the healthcare sector was not completely privatized, this general market approach permeates government management. The margin covers limitations of evidence applied exclusively to healthcare.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 50,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Durante los gobiernos del Partido Popular se continuó con el proceso de transferencias de competencias en sanidad a las comunidades autónomas, culminando la descentralización de la gestión sanitaria pública. El margen refleja variaciones en la intensidad del proceso autonómico durante los diferentes mandatos.",
+      "justification_en": "During the governments of the People's Party, the process of transferring healthcare competences to the autonomous communities continued, culminating the decentralization of public health management. The margin reflects variations in the intensity of the autonomic process during the different terms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://www.wikidata.org/wiki/Q3111899"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -30,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El modelo de financiación de la sanidad pública en España se ha apoyado tradicionalmente en los impuestos generales, estructura que se mantuvo durante el período de gobierno analizado a pesar de las políticas de contención presupuestaria. El margen expresa la incertidumbre sobre posibles reformas fiscales menores no detalladas en el texto.",
+      "justification_en": "The financing model of public health in Spain has traditionally relied on general taxes, a structure that was maintained during the analyzed government period despite budgetary containment policies. The margin expresses uncertainty about possible minor fiscal reforms not detailed in the text.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual no contiene ninguna mención a políticas sobre terapias alternativas u homeopatía frente a la medicina basada en evidencia científica durante los mandatos presidenciales. Se asigna un valor neutro por ausencia total de datos específicos. El margen es máximo por falta de referencias.",
+      "justification_en": "The factual material contains no mention of policies regarding alternative therapies or homeopathy versus medicine based on scientific evidence during the presidential terms. A neutral value is assigned due to the total absence of specific data. The margin is maximum due to the lack of references.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

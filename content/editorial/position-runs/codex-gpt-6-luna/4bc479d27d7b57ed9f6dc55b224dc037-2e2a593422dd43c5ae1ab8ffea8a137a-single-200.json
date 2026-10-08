@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": 18,
+      "margin_left": 38,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La entidad está descrita como un partido de extrema derecha y nacionalista, pero el material no documenta una postura sobre la herencia básica universal ni sobre la transmisión familiar. Esa identidad política permite inferir, con cautela, cierta inclinación a conservar la herencia privada; la falta de propuestas económicas concretas deja amplio margen de incertidumbre.",
+      "justification_en": "The party is described as far-right and nationalist, but the material documents no position on universal basic inheritance or family inheritance. Its political identity allows a cautious inference of some preference for preserving private inheritance; the absence of concrete economic proposals leaves substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

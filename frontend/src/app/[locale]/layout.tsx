@@ -18,7 +18,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: 'Ideological Atlas',
-  description: 'Discover your true ideological position',
+  description:
+    'Discover your affinities across political thought, movements, organisations, figures and historical regimes',
   icons: {
     icon: [
       { url: '/favicon-32.png', type: 'image/png', sizes: '32x32' },

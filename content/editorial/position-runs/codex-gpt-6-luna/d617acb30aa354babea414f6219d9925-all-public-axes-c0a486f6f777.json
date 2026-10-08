@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "ef434d9a46d25afb97ff8b9b2b3464f1",
+  "entity_uuid": "d617acb30aa354babea414f6219d9925",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": -38,
+      "margin_left": 18,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La movilización obligatoria de jóvenes para trabajar en Alemania y el ideal de deber hacia el Estado sugieren una visión del trabajo como obligación social; no consta una regla concreta que condicionara prestaciones a trabajar.",
+      "justification_en": "The compulsory mobilisation of young people for work in Germany and the ideal of duty to the state suggest that work was treated as a social obligation; no specific rule tying benefits to work is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -68,
+      "margin_left": 16,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La Revolución Nacional promovió un orden tradicional centrado en la familia, compatible con incentivos natalistas. El material no detalla aquí un programa concreto de ayudas por nacimiento, por lo que queda incertidumbre sobre su diseño.",
+      "justification_en": "The National Revolution promoted a traditional order centred on the family, consistent with pronatalist incentives. The material does not specify a particular birth grant programme, leaving uncertainty about its design.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 18,
+      "margin_left": 35,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura sobre la regla británica de actualización de pensiones. El corporativismo y la intervención estatal del régimen permiten solo una inferencia débil, sin determinar si habría preferido aumentos ligados al crecimiento o solo a los precios.",
+      "justification_en": "No position on the British pension uprating rule is documented. The regime’s corporatism and state intervention permit only a weak inference, and do not establish whether it would have favoured growth-linked increases or price-only updates.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 19,
+      "margin_left": 34,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material no establece una regla de actualización de pensiones. La orientación autoritaria y corporativa indica intervención estatal, pero no permite concluir si las pensiones debían ganar poder adquisitivo o quedar congeladas nominalmente.",
+      "justification_en": "The material does not establish a pension uprating rule. The authoritarian corporatist orientation indicates state intervention, but does not show whether pensions should gain purchasing power or be frozen in nominal terms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -16,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "No consta una política específica de protección a consumidores turísticos. La economía sometida a supervisión estatal sugiere cierta disposición a regular servicios, pero no acredita garantías legales reforzadas frente a condiciones pactadas.",
+      "justification_en": "No specific policy for protecting tourism consumers is documented. Tight state supervision of the economy suggests some willingness to regulate services, but does not establish stronger legal guarantees over contractual terms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -43,
+      "margin_left": 22,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La Revolución Nacional exaltó un orden social tradicional y familiar, sin que el material describa protección jurídica específica frente a la violencia de pareja. Ese contexto apunta débilmente a una regulación general, no diferenciada por sexo.",
+      "justification_en": "The National Revolution exalted a traditional family and social order, while the material describes no specific legal protection against intimate partner violence. That context weakly suggests general rules rather than sex-specific protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -72,
+      "margin_left": 14,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "El régimen liquidó la democracia parlamentaria, suprimió libertades y persiguió a la Resistencia. Ese ejercicio autoritario del poder hace más probable una vía administrativa expeditiva que garantías judiciales previas en desalojos, aunque no se documenta tal procedimiento.",
+      "justification_en": "The regime dismantled parliamentary democracy, curtailed liberties and pursued the Resistance. This authoritarian exercise of power makes swift administrative action more plausible than prior judicial safeguards in evictions, though no such procedure is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -79,
+      "margin_left": 12,
+      "margin_right": 14,
+      "provenance": "family",
+      "justification_es": "La represión de la Resistencia y la supresión de libertades muestran que el régimen priorizaba el control coercitivo. Esto apunta a aceptar medios policiales contundentes para dispersar protestas, aunque el material no menciona equipos concretos.",
+      "justification_en": "The repression of the Resistance and the suppression of liberties show that the regime prioritised coercive control. This points toward accepting forceful police means to disperse demonstrations, although the material names no specific equipment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -76,
+      "margin_left": 14,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "La concentración autoritaria del poder, la prohibición de partidos y la represión política no ofrecen indicios de rendición de cuentas individual de agentes públicos. Ese contexto favorece inferir amplia protección institucional, sin una norma de inmunidad documentada.",
+      "justification_en": "Authoritarian concentration of power, banned parties and political repression provide no indication of individual accountability for public officers. This context supports inferring broad institutional protection, though no immunity rule is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -91,
+      "margin_left": 7,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Pétain recibió plenos poderes gubernamentales y estableció una dictadura que liquidó la democracia parlamentaria y prohibió los partidos. La selección del ejecutivo por mandato electoral resulta incompatible con la estructura política descrita.",
+      "justification_en": "Pétain received full governmental powers and established a dictatorship that dismantled parliamentary democracy and banned political parties. Choosing the executive through an electoral mandate is incompatible with the political structure described.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 57,
+      "margin_left": 21,
+      "margin_right": 17,
+      "provenance": "family",
+      "justification_es": "El régimen suprimió libertades, prohibió partidos y acabó con la democracia parlamentaria, pero el material no fija una edad mínima para votar. El contexto sugiere restringir la participación política antes que ampliar el electorado.",
+      "justification_en": "The regime curtailed liberties, banned parties and ended parliamentary democracy, but the material gives no minimum voting age. Its political context suggests restricting participation rather than broadening the electorate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 58,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El gobierno impuso una estrecha supervisión de la economía y movilizó trabajo para apoyar la economía de guerra alemana. Esto respalda una respuesta fiscal intervencionista y expansiva ante una recesión, aunque no prueba una política específica de estímulo.",
+      "justification_en": "The government imposed tight supervision of the economy and mobilised labour to support the German war economy. This supports an interventionist, expansionary fiscal response to recession, though it does not establish a specific stimulus policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -24,
+      "margin_left": 33,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "No se describe una política tributaria sobre alquileres. La estrecha supervisión económica permite inferir cierta disposición a gravar ingresos, pero el régimen corporativo no aclara el nivel del impuesto ni su aplicación a rentas inmobiliarias.",
+      "justification_en": "No rental income tax policy is described. Tight economic supervision permits an inference of some willingness to tax income, but the corporatist regime does not clarify the rate or its application to property rents.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -39,
+      "margin_left": 29,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La supervisión estatal de la economía y el orden corporativo hacen más plausible gravar y dirigir la actividad empresarial que eximirla por completo. El material no contiene tipos impositivos ni una política expresa sobre beneficios empresariales.",
+      "justification_en": "State supervision of the economy and the corporatist order make taxing and directing business activity more plausible than fully exempting it. The material gives no tax rates or express policy on corporate profits.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": -79,
+      "margin_left": 13,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "El régimen conservó el control francés del imperio colonial y sus posesiones, en vez de reconocer la autodeterminación de sus territorios. Ese precedente favorece mantener soberanía estatal y no un referéndum que incluya independencia para el Sáhara Occidental.",
+      "justification_en": "The regime retained French control of its colonial empire and possessions rather than recognising self-determination for those territories. That precedent favours state sovereignty over a referendum including independence for Western Sahara.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -36,
+      "margin_left": 31,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "El régimen promovió movilización social y supervisión estatal, rasgos compatibles con apoyo público organizado a actividades colectivas como el deporte. Sin embargo, el material no documenta presupuestos ni decisiones específicas sobre financiación deportiva.",
+      "justification_en": "The regime promoted social mobilisation and state supervision, traits compatible with organised public support for collective activities such as sport. However, the material documents no budgets or specific decisions on sports funding.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 67,
+      "margin_left": 17,
+      "margin_right": 14,
+      "provenance": "family",
+      "justification_es": "La política estatal promovió nacionalismo excluyente, racismo y antisemitismo, incluidas restricciones de derechos por pertenencia a una minoría. Esto hace más probable una ciudadanía fundada en ascendencia que una concesión amplia por nacimiento territorial.",
+      "justification_en": "State policy promoted exclusionary nationalism, racism and antisemitism, including restrictions of rights based on minority membership. This makes citizenship based on ancestry more plausible than broad acquisition through birth in the territory.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 73,
+      "margin_left": 17,
+      "margin_right": 14,
+      "provenance": "family",
+      "justification_es": "La Revolución Nacional buscó imponer un proyecto nacional centralizado y tradicionalista. Aunque el material no describe una política lingüística escolar concreta, ese nacionalismo favorece priorizar la lengua estatal frente a las lenguas regionales.",
+      "justification_en": "The National Revolution sought to impose a centralised, traditionalist national project. Although the material describes no specific school language policy, that nationalism favours prioritising the state language over regional languages.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy",
+        "https://en.wikipedia.org/wiki/Vichy_France"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 22,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material no especifica copagos ni financiación sanitaria. La supervisión estatal de la economía permite una inferencia limitada hacia servicios regulados, pero no demuestra atención gratuita ni apoyo a pagos amplios por parte del paciente.",
+      "justification_en": "The material specifies neither healthcare co-payments nor health financing. State supervision of the economy permits a limited inference toward regulated services, but does not demonstrate free care or support for broad patient charges.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 96,
+      "margin_left": 4,
+      "margin_right": 3,
+      "provenance": "documented",
+      "justification_es": "El Estado y sus medios promovieron antisemitismo y racismo; además, el régimen participó activamente en el exterminio de judíos y suprimió libertades fundamentales. La evidencia sostiene con claridad la restricción de derechos por pertenencia a una minoría.",
+      "justification_en": "The state and its media promoted antisemitism and racism; the regime also actively participated in the extermination of Jews and suppressed fundamental liberties. The evidence clearly supports restricting rights on the basis of minority membership.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 62,
+      "margin_left": 21,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura sobre el reconocimiento registral de género, cuestión ajena al material histórico aportado. El tradicionalismo social del régimen permite inferir preferencia por requisitos médicos o administrativos, no una posición declarada sobre este trámite.",
+      "justification_en": "No position on legal gender recognition is documented, and the issue is absent from the historical material provided. The regime’s social traditionalism permits an inference favouring medical or administrative requirements, not a declared view on this procedure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 79,
+      "margin_left": 14,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El régimen promovió antisemitismo y racismo y restringió derechos de minorías, mientras suprimía libertades fundamentales. Esa práctica documentada se alinea con permitir trato discriminatorio, no con imponer un deber general de no discriminación en servicios.",
+      "justification_en": "The regime promoted antisemitism and racism and restricted minority rights while suppressing fundamental liberties. This documented practice aligns with allowing discriminatory treatment, rather than imposing a general duty of non-discrimination in services.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vichy_France",
+        "https://es.wikipedia.org/wiki/Francia_de_Vichy"
+      ]
+    }
+  }
+}

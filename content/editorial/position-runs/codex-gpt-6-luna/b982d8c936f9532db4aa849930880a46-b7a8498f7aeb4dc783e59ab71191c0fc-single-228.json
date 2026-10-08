@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 26,
+      "margin_left": 42,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como nacionalista catalana y señala que en su etapa final defendió la independencia de Cataluña, pero no documenta una postura sobre el Sáhara Occidental. Esa orientación permite inferir cierta afinidad con una consulta que incluya la independencia; la falta de evidencia específica deja amplia incertidumbre, sobre todo hacia la autonomía bajo soberanía marroquí.",
+      "justification_en": "The material describes CDC as Catalan nationalist and says that in its final period it advocated Catalan independence, but it does not document a position on Western Sahara. That orientation supports a limited inference of affinity with a referendum including independence; the lack of issue-specific evidence leaves substantial uncertainty, especially toward autonomy under Moroccan sovereignty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

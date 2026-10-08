@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos ha abogado tradicionalmente por limitar la influencia de los grandes poderes económicos y de los grupos de presión en las instituciones políticas, defendiendo la transparencia y la limitación de la influencia de los lobbies empresariales sobre los cargos públicos. El margen refleja que, si bien defienden un férreo control y restricciones a estas prácticas, la entidad opera dentro de los cauces institucionales representativos del Estado español.",
+      "justification_en": "Podemos has traditionally advocated for limiting the influence of major economic powers and pressure groups in political institutions, defending transparency and restricting the influence of corporate lobbies on public officials. The margin reflects that while they defend strict control and restrictions on these practices, the entity operates within the representative institutional channels of the Spanish state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido defiende un modelo de financiación pública para las organizaciones políticas con el fin de evitar la dependencia de entidades bancarias o grandes corporaciones privadas, propugnando la transparencia y la limitación de donaciones privadas. El margen de incertidumbre contempla la aceptación de microcréditos y aportaciones ciudadanas individuales como parte de su modelo de financiación.",
+      "justification_en": "The party defends a model of public funding for political organizations in order to avoid dependence on banking entities or large private corporations, advocating for transparency and the limitation of private donations. The margin of uncertainty allows for the acceptance of microcredits and individual citizen contributions as part of their funding model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

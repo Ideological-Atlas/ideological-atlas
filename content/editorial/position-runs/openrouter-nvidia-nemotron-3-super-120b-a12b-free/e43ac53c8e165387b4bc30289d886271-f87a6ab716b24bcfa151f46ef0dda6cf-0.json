@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0d689625877e46cd926b144c36c5a2c4": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó la construcción del Estado de las Autonomías y colaboró con gobiernos estatales en la transición democrática, favoreciendo acuerdos de concordia y olvido sobre medidas de justicia transicional estricta, como se refleja en su papel durante la aprobación del Estatut de 2006 y el apoyo a sucesivos gobiernos españoles sin impulsar juicios por hechos del pasado.",
+      "justification_en": "CiU supported the building of the State of Autonomies and collaborated with central governments during the democratic transition, favoring concord and oblivion over strict transitional justice measures, as seen in its role during the 2006 Statute approval and its support for successive Spanish governments without pushing for trials on past events.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "19f5eb37671b4f3299c998ee0c1d8e87": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una posición moderada en temas de bioética, sin promover activamente la despenalización del suicidio asistido ni defender una preservación absoluta de la vida en todos los casos, reflejando una influencia democristiana en UDC y una tendencia liberal en CDC que permitía flexibilidad en decisiones individuales frente al final de la vida.",
+      "justification_en": "CiU maintained a moderate stance on bioethics, without actively promoting the decriminalization of assisted suicide nor defending an absolute preservation of life in all cases, reflecting a Christian democratic influence in UDC and a liberal tendency in CDC that allowed flexibility in individual end-of-life decisions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "275ff59315eb4b38996a4f9080dbe84a": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió un modelo económico liberal en sus políticas de gobierno, favoreciendo la libre iniciativa y la reducción de intervenciones estatales en la economía, lo que se extendía a sectores como el consumo de alcohol, sin promover prohibiciones ni restricciones excesivas, alineándose con su identidad de centroderecha y pacto con gobiernos del PP y PSOE que no impulsaron leyes restrictivas al respecto.",
+      "justification_en": "CiU defended a liberal economic model in its government policies, favoring free enterprise and reducing state intervention in the economy, which extended to sectors like alcohol consumption, without promoting prohibitions or excessive restrictions, aligning with its center-right identity and pacts with PP and PSOE governments that did not push restrictive laws on this matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "29e096cb836946f2a8dae8a96f21a8d6": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU no mostró una posición abolitionista clara sobre la prostitución ni defendió su plena desregulación; su enfoque fue pragmático y moderado, influido por la sensibilidad social y los pactos de gobierno, sin promover ni criminalizar activamente el trabajo sexual, reflejando una postura intermedia típica de partidos de centro en cuestiones de moralidad social.",
+      "justification_en": "CiU did not show a clear abolitionist stance on prostitution nor defend its full deregulation; its approach was pragmatic and moderate, influenced by social sensitivity and government pacts, without actively promoting or criminalizing sex work, reflecting an intermediate position typical of center parties on social morality issues.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "54f69821d7b14fdabb5b0827311932ec": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió una mayor autonomía para Cataluña y criticó las sentencias del Tribunal Europeo de Derechos Humanos que limitaban la autogobernanza, especialmente en materia lingüística y educativa, mostrando una inclinación hacia la salida del CEDH cuando sus decisiones eran vistas como interferencias en asuntos de competencia autonómica, sin llegar a romper formalmente con el tribunal.",
+      "justification_en": "CiU defended greater autonomy for Catalonia and criticized European Court of Human Rights rulings that limited self-government, especially in linguistic and educational matters, showing an inclination toward exiting the ECHR when its decisions were seen as interference in autonomous competencies, without formally breaking with the court.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "55f56177b14347ee8ccf7169711b2c27": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una posición prudente en temas de bioética relacionada con el cuerpo, sin promover la venta de órganos ni la gestación subrogada, pero tampoco defendiendo una visión absoluta del cuerpo como fuera del comercio; su enfoque fue regulador y cauteloso, influido por la tradición democristiana de UDC y el liberalismo de CDC, priorizando la dignidad sin caer en el absolutismo en ningún sentido.",
+      "justification_en": "CiU maintained a prudent position on bioethics related to the body, without promoting organ sales or surrogacy, nor defending an absolute view of the body as outside commerce; its approach was regulatory and cautious, influenced by UDC’s Christian democratic tradition and CDC’s liberalism, prioritizing dignity without falling into absolutism in either direction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": 25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó políticas de modernización tecnológica y de las telecomunicaciones durante sus gobiernos, favoreciendo la inversión privada y la innovación en redes, lo que incluía apertura a formas de gestión de tráfico y filtrado de contenidos compatibles con los derechos fundamentales, sin adherirse a una visión absoluta de neutralidad de la red que limitara la flexibilidad reguladora.",
+      "justification_en": "CiU supported technological modernization and telecommunications policies during its governments, favoring private investment and innovation in networks, which included openness to traffic management and content filtering compatible with fundamental rights, without adhering to an absolute net neutrality view that would limit regulatory flexibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "8a1d4c64f7e848faae399aacdf959b87": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU defendió el derecho a la privacidad y la seguridad en las comunicaciones, especialmente en el contexto de las reformas del Estatut y las leyes de seguridad ciudadana, sin respaldar vigilancia masiva ni backdoors estatales, pero tampoco promoviendo un cifrado inviolable absoluto que dificultara la lucha contra el terrorismo o el crimen organizado, manteniendo una postura equilibrada acorde con su perfil de partido de centro en materia de libertades públicas.",
+      "justification_en": "CiU defended the right to privacy and security in communications, especially in the context of Statute reforms and citizen security laws, without endorsing mass surveillance or state backdoors, nor promoting absolutely inviolable encryption that would hinder the fight against terrorism or organized crime, maintaining a balanced stance consistent with its center-party profile on public liberties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

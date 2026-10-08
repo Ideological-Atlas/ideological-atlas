@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad no se pronunció sobre el futuro político del Sáhara Occidental, por lo que su posición se infiere de su enfoque en la autodeterminación vasca y su contexto ideológico de izquierda abertzale, sin evidencia directa en el material proporcionado.",
+      "justification_en": "The entity did not express a position on the political future of Western Sahara, so its stance is inferred from its focus on Basque self-determination and its left-wing abertzale ideological context, with no direct evidence in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La entidad defendió la participación en instituciones democráticas españolas y vascas, lo que refleja un enfoque no aislacionista, pero su rechazo a ocupar escaños y su apoyo a la abstención en ciertas elecciones indican una preferencia por la distancia frente a la intervención global, sin ser estrictamente aislacionista.",
+      "justification_en": "The entity participated in Spanish and Basque democratic institutions, reflecting a non-isolationist stance, but its refusal to occupy seats and support for abstention in certain elections indicate a preference for distance from global intervention, without being strictly isolationist.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad no se pronunció sobre la salida de la Unión Europea, por lo que su posición se infiere de su enfoque en la independencia vasca y su contexto de izquierda abertzale, sin evidencia directa en el material proporcionado sobre su actitud hacia la UE.",
+      "justification_en": "The entity did not express a position on exiting the European Union, so its stance is inferred from its focus on Basque independence and its left-wing abertzale ideological context, with no direct evidence in the provided material regarding its attitude toward the EU.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

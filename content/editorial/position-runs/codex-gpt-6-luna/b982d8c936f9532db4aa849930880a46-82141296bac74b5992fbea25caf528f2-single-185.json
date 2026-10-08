@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "La documentación describe a CDC como un partido nacionalista catalán y liberal, de carácter transversal, pero no recoge una postura sobre la Cámara de los Lores ni sobre su abolición o designación. Esos rasgos no permiten inferir una preferencia concreta; por ello, la posición queda abierta en ambas direcciones.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party with a broad, cross-spectrum character, but records no position on the House of Lords or its abolition or appointment. Those traits do not support a specific inference, so substantial uncertainty remains in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

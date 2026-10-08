@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a0690f4426924101ad13eeb9d9d5a259": {
+      "value": -24,
+      "margin_left": 35,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La entidad está descrita como un partido de extrema derecha y nacionalismo identitario, pero el material no documenta una postura económica concreta sobre la propiedad. Su ubicación moderada hacia la propiedad privada se infiere de esa familia política; la falta de propuestas económicas deja amplio margen de incertidumbre, especialmente hacia la propiedad colectiva o estatal.",
+      "justification_en": "The party is described as far right and identitarian nationalist, but the material does not document a specific economic position on property. Its modest placement toward private property is inferred from that political family; the lack of economic proposals leaves substantial uncertainty, especially toward collective or state ownership.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

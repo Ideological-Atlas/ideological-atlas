@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y ha apoyado medidas como la ley de eutanasia y el 'sólo sí es sí', lo que indica una preferencia por políticas redistributivas y progresividad fiscal. Sin embargo, también se declara centrista y ha gobernado en pacto con el PP, lo que sugiere moderación en su enfoque tributario. No hay evidencia explícita de defensa de un tipo único o de progresividad máxima, por lo que se sitúa ligeramente a la izquierda del centro.",
+      "justification_en": "The party defines itself as progressive and has supported measures such as the euthanasia law and the 'only yes means yes' law, indicating a preference for redistributive policies and fiscal progressivity. However, it also declares itself centrist and has governed in pact with the PP, suggesting moderation in its tax approach. There is no explicit evidence of support for a flat tax or maximal progressivity, so it is placed slightly left of center.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la postura de Herri Batasuna respecto a la pesca de arrastre o las artes de pesca. La entidad se centró en el independentismo vasco y el socialismo, sin mencionar políticas pesqueras. Por lo tanto, se infiere una posición neutral basada en la ausencia de evidencia documental sobre este tema específico, atribuyéndolo a su enfoque político principal en cuestiones nacionales y socioeconómicas más amplias.",
+      "justification_en": "There is no information in the provided material about Herri Batasuna's stance on bottom trawling or fishing gear. The organization focused on Basque independence and socialism, without mentioning fisheries policy. Therefore, a neutral position is inferred due to the absence of documentary evidence on this specific issue, attributing it to their primary focus on broader national and socio-economic questions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna",
+        "https://www.wikidata.org/wiki/Q2748435"
+      ]
+    }
+  }
+}

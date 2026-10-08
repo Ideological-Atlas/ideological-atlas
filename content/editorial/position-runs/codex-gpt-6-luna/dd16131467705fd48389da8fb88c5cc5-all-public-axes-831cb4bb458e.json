@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "81523b0ed56c5220ae55a2ae2a1b50a6",
+  "entity_uuid": "dd16131467705fd48389da8fb88c5cc5",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "422b11d955464ff79db8186c2fffa001": {
+      "value": 38,
+      "margin_left": 24,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El sindicato se define como internacionalista y apoyó causas de solidaridad con el Sáhara Occidental, Palestina y Cuba frente al bloqueo estadounidense, además de oponerse a la guerra de Irak. Estos rasgos apuntan a una orientación menos atlántica, aunque no consta una doctrina explícita sobre el orden internacional; por ello la posición es inferida.",
+      "justification_en": "The union describes itself as internationalist and supported solidarity with Western Sahara, Palestine and Cuba against the United States blockade, while opposing the Iraq war. These traits suggest a less Atlanticist outlook, although no explicit doctrine on the international order is given; the position is therefore inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "4a3db9d7a04240f89c4cd460594ea9a4": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe una organización internacionalista y contraria a la guerra de Irak, pero no documenta una posición sobre la OTAN ni sobre plazos o condiciones para abandonarla. La orientación pacifista permite una inferencia limitada, sin determinar si favorecería una salida inmediata o negociada.",
+      "justification_en": "The material describes an internationalist organisation that opposed the Iraq war, but records no position on NATO or on the timing and conditions of withdrawal. Its opposition to that war permits only a limited inference and does not establish whether it would favour immediate or negotiated withdrawal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "7955726e03094657b980a2ab8e27b756": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas no mencionan las Malvinas ni una postura sobre la reclamación argentina. El nacionalismo andaluz y el internacionalismo del sindicato no bastan para inferir una posición concreta sobre esta disputa territorial, así que el punto central expresa desconocimiento sustantivo.",
+      "justification_en": "The supplied sources do not mention the Falklands or a position on Argentina’s claim. The union’s Andalusian nationalism and internationalism are not enough to infer a concrete stance on this territorial dispute, so the central value reflects substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "86c4699c5b4849bf9529511262db3ccd": {
+      "value": -29,
+      "margin_left": 28,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El sindicato se declara solidario e internacionalista y apoyó causas fuera de España, lo que sugiere apertura a la cooperación exterior. No hay una propuesta sobre ayuda oficial, gasto público ni una cuota concreta; la inclinación hacia la ayuda exterior se infiere de esos rasgos y conserva incertidumbre amplia.",
+      "justification_en": "The union describes itself as internationalist and solidaristic and supported causes outside Spain, suggesting openness to international cooperation. No proposal on official aid, public spending or a specific share is documented; the inclination towards foreign aid is inferred from those traits and remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "9b6e3caa817243a488134ecdf2c127c0": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "No consta vínculo del sindicato con la Mancomunidad de Naciones ni una postura sobre su continuidad o disolución. Su actividad se centra en los jornaleros andaluces y en redes de solidaridad internacional, rasgos que no permiten distinguir entre una disolución inmediata y otra negociada.",
+      "justification_en": "No connection between the union and the Commonwealth of Nations, or position on its continuation or dissolution, is recorded. Its work centres on Andalusian day labourers and international solidarity networks, traits that do not distinguish between immediate and negotiated dissolution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 82,
+      "margin_left": 12,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El sindicato manifestó apoyo a la causa de la República Árabe Saharaui Democrática. Ese respaldo favorece que el futuro del Sáhara Occidental incluya una opción de independencia, aunque el material no especifica el diseño de un referéndum ni sus condiciones, por lo que queda un margen reducido.",
+      "justification_en": "The union expressed support for the cause of the Sahrawi Arab Democratic Republic. That support favours a political future for Western Sahara that includes independence, although the material does not specify the design or conditions of a referendum, leaving a limited margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -43,
+      "margin_left": 20,
+      "margin_right": 27,
+      "provenance": "documented",
+      "justification_es": "El SOC estuvo activo contra la guerra de Irak y simpatizó con la resistencia iraquí, evidencia concreta de oposición a una intervención militar exterior. Su internacionalismo y solidaridad con otras causas impiden equipararlo al aislacionismo estricto; la posición favorece contener el intervencionismo global.",
+      "justification_en": "The SOC took part in the movement against the Iraq war and sympathised with the Iraqi resistance, concrete evidence of opposition to foreign military intervention. Its internationalism and solidarity with other causes rule out equating it with strict isolationism; its position favours restraint in global intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no registra una postura sobre la pertenencia de España a la Unión Europea ni sobre una eventual salida. La participación del SOC en el movimiento antiglobalización no demuestra por sí sola apoyo a abandonar la Unión, por lo que no permite inclinarse con seguridad hacia ninguna modalidad.",
+      "justification_en": "The material records no position on Spain’s membership of the European Union or on a possible withdrawal. The SOC’s participation in the anti-globalisation movement does not by itself show support for leaving the Union, so it cannot reliably favour either form of exit.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "23e344643ab749c4860191cdd4127404": {
+      "value": -18,
+      "margin_left": 31,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La orientación de clase y la labor de defensa de trabajadores rurales podrían ser compatibles con facilitar el acceso a la cultura mediante apoyo público. Sin embargo, no se documenta una política cultural, y esa inferencia social no permite afirmar una preferencia firme frente a la financiación de mercado.",
+      "justification_en": "Its class-based outlook and defence of rural workers could be consistent with widening access to culture through public support. However, no cultural policy is documented, and this social inference cannot establish a firm preference over market funding.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "39f74610e713487ab416996dd7e21ec3": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no recogen una postura del sindicato sobre la tauromaquia, sus subvenciones ni su abolición. El carácter ecologista constituye un indicio demasiado general para determinar su posición sobre esta práctica cultural concreta; se mantiene una valoración central con incertidumbre considerable.",
+      "justification_en": "The sources give no union position on bullfighting, its subsidies or its abolition. Its environmental outlook is too general to determine its stance on this particular cultural practice; a central value with considerable uncertainty is appropriate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "8e043d8b655c4e7bb91900e6e04158e3": {
+      "value": -33,
+      "margin_left": 29,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El sindicato se declara ecologista, lo que apunta a cautela ante la demolición o modernización que destruya bienes existentes. No hay una declaración específica sobre patrimonio histórico ni sobre proyectos de conservación, de modo que la inclinación conservacionista es inferida y no concluyente.",
+      "justification_en": "The union describes itself as environmentalist, which suggests caution towards demolition or modernisation that destroys existing assets. No specific statement on historical heritage or preservation projects is provided, so the conservationist inclination is inferred rather than conclusive.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "bc6d2247901e47b3a9ee15265fa600cd": {
+      "value": -24,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La defensa colectiva de trabajadores y su orientación de clase hacen más plausible apoyar el acceso amplio a servicios comunes que reservar el deporte a clubes privados. Aun así, no hay propuestas sobre deporte base ni gratuidad, por lo que esta inclinación social es una inferencia débil.",
+      "justification_en": "Its collective defence of workers and class-based outlook make broad access to shared services more plausible than reserving sport for private clubs. Still, no proposals on grassroots sport or free provision are documented, so this social inclination is a weak inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -20,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La actividad sindical y la defensa de trabajadores rurales son compatibles con políticas que amplíen el acceso público a servicios, lo que sugiere cierta apertura a financiar el deporte colectivamente. Las fuentes no tratan la financiación deportiva, así que no cabe atribuirle una postura declarada.",
+      "justification_en": "The union’s work and defence of rural workers are compatible with policies that widen public access to services, suggesting some openness to collective sport funding. The sources do not address sports finance, so a declared position cannot be attributed to it.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "fb2fe90fec7d4711a8e1f3592b8ad16e": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "No existe en el material una referencia a la BBC, a un canon audiovisual obligatorio ni a modelos de financiación de medios. La orientación de clase del sindicato no determina qué sistema elegiría para un medio público británico; por ello no hay base para inclinar el valor.",
+      "justification_en": "The material contains no reference to the BBC, a mandatory broadcasting licence or media funding models. The union’s class-based outlook does not determine which system it would choose for a British public broadcaster, so there is no basis for an inclination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "56212bbac9db4d8b92787c3754ffdeda": {
+      "value": 19,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El sindicato se define como nacionalista andaluz, pero las fuentes no establecen que proponga la secesión ni aclaran su calendario o procedimiento. Esa identidad permite inferir atención a la autodeterminación territorial, aunque no distingue con firmeza entre una ruptura inmediata y una salida negociada.",
+      "justification_en": "The union describes itself as Andalusian nationalist, but the sources do not establish that it advocates secession or specify a timetable or procedure. This identity permits an inference of concern for territorial self-determination, but does not firmly distinguish immediate from negotiated separation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "621a6e51d245420884770100767239ea": {
+      "value": 49,
+      "margin_left": 23,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "Su definición como sindicato nacionalista andaluz apunta a reconocer personalidad política a Andalucía y a limitar el centralismo. El material no propone expresamente un modelo federal para España; por eso la inclinación federalista se infiere de su identidad territorial y deja margen de duda.",
+      "justification_en": "Its description as an Andalusian nationalist union points towards recognising Andalusia’s political identity and limiting centralism. The material does not explicitly propose a federal model for Spain, so the federalist inclination is inferred from its territorial identity and retains some uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "7646245f74f245988e8da7136c8fd836": {
+      "value": 52,
+      "margin_left": 22,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "El sindicato se organizaba mediante asambleas y se define como democrático, sin reclamar autoridad religiosa sobre el gobierno. La presencia de cristianos de base entre sus fundadores no equivale a una propuesta teocrática; aun así, las fuentes no detallan una doctrina expresa de secularismo estatal.",
+      "justification_en": "The union was organised through assemblies and describes itself as democratic, without claiming religious authority over government. The presence of grassroots Christians among its founders does not amount to a theocratic proposal; nevertheless, the sources provide no explicit doctrine of state secularism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "7e4c620a61334a348a2438248264fa22": {
+      "value": 74,
+      "margin_left": 14,
+      "margin_right": 13,
+      "provenance": "documented",
+      "justification_es": "El SOC se definía expresamente como nacionalista andaluz, lo que reconoce una identidad nacional diferenciada dentro de España y respalda una concepción plurinacional. El material no formula un diseño constitucional completo, así que queda alguna incertidumbre sobre el alcance institucional de esa posición.",
+      "justification_en": "The SOC explicitly described itself as Andalusian nationalist, recognising a distinct national identity within Spain and supporting a plurinational conception. The material does not set out a complete constitutional design, so some uncertainty remains about the institutional extent of this position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "89e7702e669549b4a05999afa5d8f6a5": {
+      "value": 34,
+      "margin_left": 31,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La trayectoria incluye vínculos con la izquierda y apoyo a la República Árabe Saharaui Democrática, pero este último no acredita una postura sobre la monarquía española. La orientación política del sindicato permite una leve inferencia republicana, sin declaración concreta sobre la forma de Estado en España.",
+      "justification_en": "The union’s history includes links with the left and support for the Sahrawi Arab Democratic Republic, but the latter does not establish a position on Spain’s monarchy. Its political outlook permits a slight republican inference, without a concrete statement on Spain’s form of state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "9789892db3a04570a9aa349ebbc1f043": {
+      "value": 24,
+      "margin_left": 34,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La descripción señala que el SOC entroncaba con la tradición libertaria y anarquista y practicaba la acción directa, rasgos compatibles con limitar el poder estatal. También recoge un legado marxista y una actividad sindical organizada, sin propuesta de abolir el Estado; la inclinación libertaria es por ello moderada e inferida.",
+      "justification_en": "The account links the SOC to libertarian and anarchist traditions and to direct action, traits compatible with limiting state power. It also records a Marxist legacy and organised union activity, without a proposal to abolish the state; the libertarian inclination is therefore moderate and inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "a3cde7ad50e64154a2b042d47d0368d1": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La elección de representantes sindicales y la dirección mediante un comité ejecutivo aparecen descritas, pero no se mencionan límites de mandato ni una preferencia por la renovación obligatoria. Las prácticas internas citadas no bastan para trasladar una postura a los mandatos de cargos públicos.",
+      "justification_en": "The sources describe elected union representatives and an executive committee, but mention no term limits or preference for mandatory rotation. These internal practices are insufficient to infer a position on the terms of public officeholders.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "aafefdc35a504a6095ae2acc3a3badf7": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Aunque la orientación de izquierda puede hacer plausible una preferencia republicana, el material no registra una demanda de expulsión inmediata del monarca ni una posición sobre esperar a su retirada. La forma de resolver esa cuestión temporal queda indeterminada.",
+      "justification_en": "Although its left-wing outlook may make a republican preference plausible, the material records no demand for the monarch’s immediate removal and no position on waiting for retirement. Its preferred timing on this question remains undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 69,
+      "margin_left": 17,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La estructura del SOC daba un papel central a las uniones locales, coordinadas en asambleas, y se definía como democrática y unitaria. Esas prácticas documentadas favorecen repartir la toma de decisiones frente a concentrar el poder en una sola persona, aunque no describen cada institución política posible.",
+      "justification_en": "The SOC’s structure gave local unions a central role, coordinated through assemblies, and the organisation described itself as democratic and unitary. These documented practices favour distributing decision-making rather than concentrating power in one person, although they do not specify every possible political institution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 48,
+      "margin_left": 26,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La organización era sindical, democrática y sociopolítica, y el material no reclama subordinación política al papado. La presencia de sacerdotes y cristianos de base en sus orígenes muestra influencia religiosa comunitaria, no control eclesiástico del gobierno; una separación política amplia es plausible, aunque inferida.",
+      "justification_en": "The organisation was a democratic, sociopolitical union, and the material does not call for political subordination to the papacy. Priests and grassroots Christians were present in its early history, showing community religious influence rather than church control of government; broad political separation is plausible but inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sindicato_de_Obreros_del_Campo"
+      ]
+    }
+  }
+}

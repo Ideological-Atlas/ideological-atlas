@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante la etapa de los gabinetes presididos por el líder socialista en la etapa democrática, el Estado impulsó un refuerzo notable de la autoridad y del orden público para hacer frente a la conflictividad social, el terrorismo y la crisis económica heredada, lo que se tradujo en una tendencia hacia medidas ejecutivas eficaces en el control del espacio y la propiedad, priorizando la estabilidad institucional y la modernización administrativa por encima de garantías procesales adicionales. El margen se debe a la coexistencia con el marco constitucional democrático.",
+      "justification_en": "During the period of the cabinets led by the socialist leader in the democratic era, the state promoted a notable reinforcement of authority and public order to cope with social conflict, terrorism, and the inherited economic crisis, which resulted in a tendency towards effective executive measures in controlling space and property, prioritizing institutional stability and administrative modernization over additional procedural guarantees. The margin is due to coexistence with the democratic constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La gestión gubernamental de este período se caracterizó por la necesidad de consolidar el Estado democrático frente a amenazas graves como el terrorismo y la inestabilidad política, manteniendo herramientas de orden público firmes y dotando a las fuerzas de seguridad de los medios materiales necesarios para el control de protestas y altercados en el espacio público urbano. El margen refleja la tensión entre la consolidación de libertades civiles y la respuesta policial.",
+      "justification_en": "The governmental management of this period was characterized by the need to consolidate the democratic state against serious threats such as terrorism and political instability, maintaining firm public order tools and equipping security forces with the necessary material means to control protests and disturbances in the urban public space. The margin reflects the tension between the consolidation of civil liberties and the police response.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": -25,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Para hacer frente al desafío persistente de la violencia terrorista y la delincuencia durante los mandatos del partido socialista, las fuerzas del orden público mantuvieron un despliegue dotado de capacidad coercitiva y armamento reglamentario intensivo, priorizando la seguridad del Estado frente a modelos de proximidad desarmados. El margen responde al contexto de transición y consolidación de estructuras policiales centralizadas.",
+      "justification_en": "To deal with the persistent challenge of terrorist violence and crime during the mandates of the socialist party, public order forces maintained a deployment endowed with coercive capacity and intensive regulatory armament, prioritizing state security over unarmed community models. The margin responds to the context of transition and consolidation of centralized police structures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El ordenamiento jurídico consolidado bajo los gobiernos socialistas mantuvo los principios generales del derecho penal europeo continental, basado en la proporcionalidad y la intervención judicial, descartando la adopción de doctrinas amplias de autodefensa letal de la propiedad privada al estilo norteamericano. El margen cubre la diversidad de interpretaciones judiciales de la legítima defensa en situaciones límite.",
+      "justification_en": "The legal system consolidated under the socialist governments maintained the general principles of continental European criminal law, based on proportionality and judicial intervention, ruling out the adoption of broad doctrines of lethal self-defense of private property in the North American style. The margin covers the diversity of judicial interpretations of self-defense in extreme situations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos del partido socialista se mantuvo un modelo penitenciario bajo titularidad y gestión estrictamente pública, enfocado en la reinserción social según el mandato constitucional, sin recurrir a la privatización lucrativa de las instituciones penitenciarias. El margen de incertidumbre alude a la externalización menor de ciertos servicios auxiliares dentro de los centros.",
+      "justification_en": "During the governments of the socialist party, a penitentiary model under strictly public ownership and management was maintained, focused on social reintegration according to the constitutional mandate, without resorting to the lucrative privatization of penitentiary institutions. The margin of uncertainty refers to the minor outsourcing of certain auxiliary services within the centers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El Estado consolidado en este período reforzó el monopolio legítimo de la fuerza y de la seguridad pública a través de las Fuerzas y Cuerpos de Seguridad del Estado, limitando el papel de la seguridad privada a funciones complementarias y subordinadas bajo estrecha supervisión administrativa. El margen responde al desarrollo gradual del sector privado de vigilancia en paralelo.",
+      "justification_en": "The state consolidated in this period reinforced the legitimate monopoly of force and public security through the State Security Forces and Corps, limiting the role of private security to complementary and subordinate functions under close administrative supervision. The margin responds to the gradual development of the private surveillance sector in parallel.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "En la época de los gabinetes socialistas, la tecnología disponible no contemplaba la vigilancia biométrica masiva automatizada, si bien los mecanismos de control e identificación policial respondían a un paradigma de fuerte presencia estatal en la vía pública por razones de seguridad antiterrorista. El margen refleja la evolución tecnológica posterior y la inexistencia de un marco específico para tales tecnologías en dichos años.",
+      "justification_en": "At the time of the socialist cabinets, the available technology did not contemplate automated mass biometric surveillance, although police control and identification mechanisms responded to a paradigm of strong state presence on public roads for anti-terrorist security reasons. The margin reflects subsequent technological evolution and the absence of a specific framework for such technologies in those years.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Las políticas de seguridad ciudadana impulsadas por los gobiernos de este ciclo democrático enfatizaron la capacidad de los agentes de la autoridad para requerir la identificación de ciudadanos en aras de la prevención de delitos y la lucha contra el terrorismo, priorizando la eficacia policial sobre la negativa absoluta a la identificación. El margen contempla las garantías legales introducidas por los tribunales para proteger los derechos fundamentales.",
+      "justification_en": "Citizen security policies promoted by the governments of this democratic cycle emphasized the ability of law enforcement agents to require the identification of citizens for the sake of crime prevention and the fight against terrorism, prioritizing police effectiveness over the absolute refusal of identification. The margin contemplates the legal guarantees introduced by the courts to protect fundamental rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

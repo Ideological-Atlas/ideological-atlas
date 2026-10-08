@@ -30,8 +30,8 @@ export function AlgorithmSection() {
           delay={0.2}
           formula={
             <div className="flex flex-col gap-1 text-[10px]">
-              <span>Overlap: A = 50 + 50(1 - r)²</span>
-              <span>Gap: A = 50(1 - r)²</span>
+              <span>{t('algorithm.quadratic_formula_overlap')}</span>
+              <span>{t('algorithm.quadratic_formula_gap')}</span>
             </div>
           }
         />
@@ -43,7 +43,7 @@ export function AlgorithmSection() {
           formula={
             <div className="flex flex-col gap-1 text-center">
               <span>{t('algorithm.modifiers_formula_base')}</span>
-              <span className="opacity-70">Max: +15 / -20</span>
+              <span className="opacity-70">{t('algorithm.modifiers_formula_cap')}</span>
             </div>
           }
         />
@@ -52,12 +52,7 @@ export function AlgorithmSection() {
       <AggregationFlow
         title={t('algorithm.aggregation_title')}
         description={t('algorithm.aggregation_desc')}
-        steps={[
-          t('algorithm.step_axis'),
-          t('algorithm.step_section'),
-          t('algorithm.step_complexity'),
-          t('algorithm.step_global'),
-        ]}
+        steps={[t('algorithm.step_axis'), t('algorithm.step_complexity'), t('algorithm.step_global')]}
       />
     </section>
   );

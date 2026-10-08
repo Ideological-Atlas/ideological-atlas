@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 12,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "En los documentos aportados no consta una mención explícita sobre la prohibición absoluta de los grupos de presión ni sobre su regulación pormenorizada. Como coalición integrada por liberales, democristianos y socialdemócratas moderados, la organización se situaba en un espectro político de centro que no abogaba por la prohibición radical de la actividad de cabildeo, manteniéndose en una posición moderada y próxima al centro del debate parlamentario. Este margen amplio refleja la escasez de fuentes directas sobre la temática concreta de lobbies en el periodo de transición analizado.",
+      "justification_en": "The provided materials do not contain explicit references regarding a total ban on lobbying groups or detailed regulations on pressure groups. As a coalition comprising liberals, Christian democrats, and moderate social democrats, the political organization operated within a centrist framework that did not endorse a radical ban on lobbying activities, remaining around the center of the political spectrum. This wide margin reflects the lack of direct sources specifically addressing lobbying topics during the democratic transition period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material factual disponible no especifica de forma concluyente si la formación defendía un modelo de financiación de partidos estrictamente público o exclusivamente privado. Al agrupar a diversas familias políticas moderadas y liberales durante la transición, su práctica se orientó hacia los marcos normativos generales del Estado democrático en consolidación, combinando posibles fuentes de origen estatal y aportaciones privadas sin decantarse de manera dogmática por ninguno de los dos extremos de la escala. El margen de incertidumbre es elevado dada la ausencia de declaraciones programáticas monográficas sobre esta materia específica.",
+      "justification_en": "The available factual material does not conclusively specify whether the political formation advocated for an exclusively public or exclusively private party funding model. By bringing together various moderate and liberal political families during the transition, its practice aligned with the general regulatory frameworks of the consolidating democratic state, balancing potential state subsidies and private contributions without dogmatically leaning toward either extreme. The margin of uncertainty is high due to the lack of monographic programmatic declarations on this specific matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    }
+  }
+}

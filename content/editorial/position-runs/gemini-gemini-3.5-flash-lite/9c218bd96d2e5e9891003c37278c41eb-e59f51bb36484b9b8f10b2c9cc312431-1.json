@@ -1,0 +1,89 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización armada practicó la violencia sistemática y reivindicó acciones letales durante décadas, situándose claramente en contra de políticas de reinserción flexible y a favor de medidas severas para sus propios miembros, aunque en su discurso oficial posterior exigió amnistía y el acercamiento de presos. La incertidumbre sobre la doctrina exacta en un hipotética legislación penal propia justifica el margen.",
+      "justification_en": "The armed organization practiced systematic violence and claimed lethal actions for decades, clearly positioning itself against flexible reintegration policies and in favor of severe measures for its own members, although in its later official discourse it demanded amnesty and the transfer of prisoners. Uncertainty regarding exact doctrine under hypothetical penal legislation justifies the margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Al tratarse de una organización clandestina y separatista de carácter revolucionario, su enfoque de la justicia y la acción penal respondía a estructuras de justicia paralela y popular durante sus etapas de actividad armada, rechazando la legalidad del Estado. El margen amplio refleja la falta de fuentes documentales explícitas sobre su modelo procesal detallado.",
+      "justification_en": "Being a clandestine and separatist organization of a revolutionary nature, its approach to justice and penal action responded to parallel and popular justice structures during its armed activity stages, rejecting state legality. The broad margin reflects the lack of explicit documentary sources on its detailed procedural model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización promovió y se apoyó en una red de movilizaciones callejeras y protestas públicas constantes a través de su entorno social y político, defendiendo activamente la protesta en la calle frente a la represión estatal. El margen cubre las restricciones que su propio entorno imponía a la disidencia interna.",
+      "justification_en": "The organization promoted and relied on a network of street mobilizations and constant public protests through its social and political environment, actively defending street protest against state repression. The margin covers the restrictions that its own environment imposed on internal dissent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como estructura de carácter insurreccional y nacionalista radical, su planteamiento teórico rechazaba los tribunales del Estado y abogaba por la ruptura institucional total y la subordinación del poder judicial a los nuevos órganos revolucionarios. El margen se debe a que la entidad operaba como actor armado y no como legislador constitucional.",
+      "justification_en": "As an insurrectionary and radical nationalist structure, its theoretical approach rejected state courts and advocated for total institutional rupture and the subordination of the judiciary to new revolutionary organs. The margin is due to the entity operating as an armed actor rather than a constitutional legislator.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": -50,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "En la ideología de la izquierda abertzale y los movimientos revolucionarios de liberación nacional vinculados a la entidad, la legitimidad democrática se basaba en asambleas populares y en la ruptura con el sistema representativo burgués tradicional. El margen refleja la imprecisión de sus textos sobre la provisión técnica de plazas judiciales.",
+      "justification_en": "In the ideology of the abertzale left and national liberation revolutionary movements linked to the entity, democratic legitimacy was based on popular assemblies and the rupture with the traditional bourgeois representative system. The margin reflects the vagueness of its texts regarding the technical provision of judicial posts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna"
+      ]
+    },
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad priorizó la imposición de castigos severos, atentados y represalias contra lo que consideraba objetivos enemigos, basando su estrategia en la retribución violenta y la coacción coercitiva masiva. El margen contempla la existencia discursiva de conceptos de reconciliación en sus comunicados finales de disolución.",
+      "justification_en": "The entity prioritized the imposition of severe punishments, attacks, and reprisals against what it considered enemy targets, basing its strategy on violent retribution and massive coercive coercion. The margin accounts for the discursive existence of reconciliation concepts in its final dissolution statements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 50,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Dentro de la concepción asamblearia y de control popular de los movimientos revolucionarios y separatistas, los cargos públicos y judiciales debían estar sujetos a la supervisión constante de las bases o ser revocables por la comunidad. El margen amplio se debe a que la organización no llegó a estructurar un poder judicial estable propio.",
+      "justification_en": "Within the assembly-based and popular control conception of revolutionary and separatist movements, public and judicial offices were expected to be subject to constant grassroots supervision or revocable by the community. The broad margin is due to the organization never structuring a stable judicial power of its own.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "86c4699c5b4849bf9529511262db3ccd": {
+      "value": 58,
+      "margin_left": 24,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Su ubicación en la extrema derecha y el nacionalismo identitario permite inferir una preferencia por priorizar los intereses nacionales frente a la ayuda exterior. No se aporta una postura específica del partido sobre el objetivo de ayuda al desarrollo, por lo que esta inferencia admite incertidumbre amplia.",
+      "justification_en": "Its far-right and identitarian nationalist positioning supports an inference that it would prioritise national interests over foreign aid. The available material gives no party-specific position on the development aid target, so this inference carries substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

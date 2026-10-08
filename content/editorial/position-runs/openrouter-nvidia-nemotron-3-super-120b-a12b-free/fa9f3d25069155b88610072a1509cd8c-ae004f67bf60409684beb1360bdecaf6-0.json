@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu se define explícitamente como un partido de izquierda abertzale con objetivos de superar el sistema capitalista y patriarcal, construir una Euskal Herria socialista, feminista y euskaldún mediante democracia participativa, y transformar Europa para que sea más humana y menos basada en intereses capitalistas. Estas posiciones lo sitúan firmemente en el polo progresista del eje, aunque su enfoque en la independencia vasca y su herencia de la izquierda abertzale tradicional introducen cierta complejidad que justifica un margen.",
+      "justification_en": "Sortu explicitly defines itself as a left-wing abertzale party aiming to overcome the capitalist and patriarchal system, build a socialist, feminist, and Basque-speaking Euskal Herria through participatory democracy, and transform Europe to be more humane and less driven by capitalist interests. These positions firmly place it on the progressive end of the axis, though its focus on Basque independence and its roots in the traditional abertzale left introduce some complexity, justifying the margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

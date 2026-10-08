@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -88,
+      "margin_left": 4,
+      "margin_right": 7,
+      "provenance": "documented",
+      "justification_es": "Izquierda Unida se define como una fuerza de izquierdas y anticapitalista impulsada originariamente por el Partido Comunista de España, abogando históricamente por la intervención estatal en la economía, la defensa de los derechos de los trabajadores y la protección de los convenios colectivos frente a la desregulación laboral y la flexibilización de mercado que promueven modelos neoliberales. La posición refleja esta orientación anticapitalista defensora de los derechos laborales tradicionales frente a la flexibilidad extrema, con un margen que cubre ligeras variaciones en sus programas electorales de coalición.",
+      "justification_en": "United Left defines itself as a left-wing and anti-capitalist force originally driven by the Communist Party of Spain, historically advocating for state intervention in the economy, the defense of workers' rights, and the protection of collective bargaining agreements against labor deregulation and market flexibilization. The position reflects this anti-capitalist orientation defending traditional labor rights over extreme flexibility, with a margin covering slight variations in their coalition electoral programs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "Como federación de partidos de izquierdas impulsada en su origen por el Partido Comunista de España y vinculada estrechamente a los movimientos sociales y sindicales, la formación defiende la participación activa de los trabajadores, la implantación sindical en las empresas y la defensa del asociacionismo laboral frente a cualquier medida restrictiva de la libertad de organización. El valor asignado se sitúa muy próximo al polo de apoyo asociativo, con un margen que contempla la diversidad interna de sus corrientes federadas.",
+      "justification_en": "As a federation of left-wing parties originally driven by the Communist Party of Spain and closely linked to social and trade union movements, the organization defends active worker participation, union establishment in companies, and the defense of labor associationism against any restrictive measures on organizational freedom. The assigned value is very close to the associative support pole, with a margin that contemplates the internal diversity of its federated currents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://www.wikidata.org/wiki/Q623740"
+      ]
+    }
+  }
+}

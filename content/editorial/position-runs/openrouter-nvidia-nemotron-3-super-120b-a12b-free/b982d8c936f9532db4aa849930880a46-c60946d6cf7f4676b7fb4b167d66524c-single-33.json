@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido evolucionó desde un nacionalismo catalán liberal inicial hacia posiciones independentistas abiertamente declaradas a partir de 2012, cuando sus dirigentes declararon el objetivo a medio plazo de la consecución del estado propio. Esta postura se consolidó tras la ruptura de la federación Convergència i Unió en 2015 por el tema de la independencia, llevando al partido a presentarse en solitario en las elecciones de 2015 y a refundarse en 2016 para continuar su actividad bajo nuevas formas mientras mantenía su compromiso independentista.",
+      "justification_en": "The party evolved from an initial liberal Catalan nationalism to openly declared pro-independence positions from 2012 onward, when its leaders declared the medium-term goal of achieving a sovereign state. This stance solidified after the 2015 split of the Convergència i Unió federation over the issue of Catalan independence, leading the party to run alone in the 2015 elections and to refound itself in 2016 to continue its activity under new forms while maintaining its pro-independence commitment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

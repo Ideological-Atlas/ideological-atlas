@@ -1,0 +1,189 @@
+/* Hallmark · component: interactive atlas · genre: editorial · theme: existing brand
+ * States: default, hover, focus, active, disabled, loading, error, success.
+ * Pre-emit critique: P4 H4 E4 S5 R4 V4. Controls inherit the active page theme.
+ */
+.atlas {
+  --atlas-surface: var(--background);
+  --atlas-ink: var(--foreground);
+  --atlas-muted: var(--muted-foreground);
+  --atlas-rule: var(--border);
+  --atlas-hover: var(--muted-hover);
+  --atlas-focus: var(--ring);
+  --atlas-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  color: var(--atlas-ink);
+  background: transparent;
+  overflow: clip;
+  text-align: left;
+  isolation: isolate;
+}
+
+.viewport {
+  position: relative;
+  aspect-ratio: 1.3;
+  width: 100%;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+  opacity: 0;
+  transition: opacity 220ms var(--atlas-ease);
+}
+
+.canvas[data-ready='true'] {
+  opacity: 1;
+}
+.canvas:active {
+  cursor: grabbing;
+}
+.canvas:focus-visible {
+  outline: 2px solid var(--atlas-focus);
+  outline-offset: -5px;
+  border-radius: 1rem;
+}
+
+.fallback {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.fallback img {
+  object-fit: cover;
+}
+
+.tools {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  gap: 0.125rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--atlas-ink);
+  cursor: pointer;
+  transition: transform 120ms var(--atlas-ease);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--atlas-focus);
+  outline-offset: 2px;
+}
+.button:active:not(:disabled) {
+  transform: scale(0.94);
+}
+.button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+@media (hover: hover) {
+  .button:hover:not(:disabled) {
+    background: var(--atlas-hover);
+    color: var(--atlas-ink);
+  }
+}
+
+.caption {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 1.25rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--atlas-rule);
+}
+
+.description {
+  min-width: 0;
+}
+.title {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.hint {
+  margin: 0.25rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--atlas-muted);
+}
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+  flex-shrink: 0;
+}
+.count {
+  min-width: 2rem;
+  font-size: 0.8125rem;
+  color: var(--atlas-muted);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.status {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  padding: 0.5rem 0.75rem;
+  color: var(--atlas-ink);
+  background: var(--atlas-surface);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+.retry {
+  color: var(--atlas-focus);
+  min-height: 44px;
+  padding: 0 0.75rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.retry:focus-visible {
+  outline: 2px solid var(--atlas-focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 380px) {
+  .caption {
+    margin-inline: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .description {
+    flex: 1 1 100%;
+  }
+  .navigation {
+    margin-left: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas,
+  .button {
+    transition: none;
+  }
+  .button:active:not(:disabled) {
+    transform: none;
+  }
+}

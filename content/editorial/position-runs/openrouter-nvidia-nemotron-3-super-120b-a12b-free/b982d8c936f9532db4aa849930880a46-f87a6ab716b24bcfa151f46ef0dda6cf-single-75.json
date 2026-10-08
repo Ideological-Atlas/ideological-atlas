@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "55f56177b14347ee8ccf7169711b2c27": {
+      "value": -56,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña mostró una postura favorable a la autonomía individual en asuntos sociales, como se evidencia en su apoyo a políticas liberalizadoras durante los gobiernos de Felipe González y José María Aznar, incluyendo reformas económicas y laborales que favorecieron la flexibilidad del mercado. Esta tendencia refleja una visión menos restrictiva sobre la disposición del cuerpo en contextos de libre acuerdo, aunque sin llegar a postulados extremos. La incertidumbre proviene de la falta de declaraciones explícitas sobre temas como la venta de órganos o la subrogación, lo que requiere inferir su posición a partir de su ideología liberal y su historial de apoyo a reformas estructurales.",
+      "justification_en": "Democratic Convergence of Catalonia showed a favorable stance toward individual autonomy in social matters, as evidenced by its support for liberalizing policies under Felipe González and José María Aznar governments, including economic and labor reforms that promoted market flexibility. This reflects a less restrictive view on bodily disposition in consensual contexts, though without reaching extreme positions. Uncertainty arises from the lack of explicit statements on issues like organ sales or surrogacy, requiring inference from its liberal ideology and record of supporting structural reforms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

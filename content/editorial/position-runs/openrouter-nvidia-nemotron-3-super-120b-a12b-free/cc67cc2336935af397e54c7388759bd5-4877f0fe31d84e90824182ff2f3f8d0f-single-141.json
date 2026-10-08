@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "618e7935baa84c618e1598382ee85409": {
+      "value": 63,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido históricamente una postura moderada respecto al desempleo estatal, apoyando medidas de protección social sin llegar a defender una prestación indefinida como principio absoluto. Su ideología progresista y federalista, combinada con su defensa de la autonomía financiera canaria, sugiere un enfoque equilibrado que favorece políticas activas de empleo y ayudas temporales condicionadas, en línea con su participación en gobiernos que han implementado reformas laborales y prestaciones contributivas, pero sin exigir una cobertura ilimitada como derecho incondicionado.",
+      "justification_en": "The Canarian Coalition has historically maintained a moderate stance on state unemployment benefits, supporting social protection measures without advocating for indefinite unemployment as an absolute principle. Its progressive and federalist ideology, combined with its defense of Canarian financial autonomy, suggests a balanced approach favoring active labor market policies and temporarily conditioned benefits, in line with its participation in governments that have implemented labor reforms and contributory benefits, but without demanding unlimited coverage as an unconditional right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

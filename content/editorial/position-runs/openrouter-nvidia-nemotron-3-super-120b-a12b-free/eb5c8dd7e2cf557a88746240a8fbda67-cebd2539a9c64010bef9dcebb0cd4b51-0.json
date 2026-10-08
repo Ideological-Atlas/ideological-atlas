@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende un modelo educativo que equilibra la excelencia académica con la igualdad de oportunidades, favoreciendo mecanismos de selección temprana basados en mérito y esfuerzo, pero dentro de un marco que garantiza acceso universal y compensación de desigualdades, como se refleja en su apuesta por una educación pública de calidad y su participación en gobiernos que impulsaron reformas educativas orientadas al mérito sin excluir a sectores desfavorecidos.",
+      "justification_en": "Eusko Alkartasuna advocates an educational model that balances academic excellence with equal opportunities, favoring early selection mechanisms based on merit and effort, but within a framework that ensures universal access and compensation for inequalities, as reflected in its support for high-quality public education and its participation in governments that promoted educational reforms oriented toward merit without excluding disadvantaged sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": -30,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoya un currículo común que garantice estándares mínimos en todo el territorio, especialmente en lo concerniente a lengua, historia y valores democráticos, pero permite adaptación escolar a las realidades locales, como se evidencia en su defensa de la enseñanza del euskera y de contenidos específicos del País Vasco dentro del sistema educativo estatal, sin renunciar a una base nacional común.",
+      "justification_en": "The party supports a common curriculum that guarantees minimum standards across the territory, especially regarding language, history, and democratic values, but allows school adaptation to local realities, as evidenced by its defense of teaching Euskera and Basque-specific content within the state education system, without renouncing a common national basis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende la educación estatal obligatoria como instrumento de cohesión social, igualdad de oportunidades y transmisión de valores democráticos y lingüísticos, considerando que el homeschooling podría fragmentar la comunidad educativa y debilitar la integración lingüística y cultural, especialmente en contextos de minorización del euskera, tal como se desprende de su participación en gobiernos que fortalecieron la escuela pública vasca.",
+      "justification_en": "Eusko Alkartasuna defends compulsory state education as an instrument of social cohesion, equal opportunity, and transmission of democratic and linguistic values, considering that homeschooling could fragment the educational community and weaken linguistic and cultural integration, especially in contexts of Euskera's minority status, as inferred from its participation in governments that strengthened the Basque public school system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido prioriza claramente la lengua regional (euskera) en la enseñanza, considerando esencial su normalización y uso en todos los niveles educativos para la supervivencia cultural del pueblo vasco, como se manifiesta en su impulso a modelos de educación lingüística como los modelos D y B, y en su defensa dentro de las instituciones educativas donde ha tenido responsabilidad de gobierno.",
+      "justification_en": "The party clearly prioritizes the regional language (Euskera) in education, considering its normalization and use at all educational levels essential for the cultural survival of the Basque people, as evidenced by its promotion of linguistic education models such as Models D and B, and its defense within educational institutions where it has held governmental responsibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la universidad gratuita o con tasas muy reducidas como derecho fundamental y herramienta de igualdad de oportunidades, especialmente para juventudes trabajadoras y de origen modesto, alineándose con su ideología socialdemócrata y su defensa de los servicios públicos universales, tal como se refleja en su participación en gobiernos que ampliaron becas y redujeron barreras económicas al acceso universitario.",
+      "justification_en": "Eusko Alkartasuna supports free or low-tuition university as a fundamental right and tool for equal opportunity, especially for working-class and modest-origin youth, aligning with its social-democratic ideology and defense of universal public services, as reflected in its participation in governments that expanded scholarships and reduced economic barriers to university access.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido se define como aconfesional y defiende una educación pública estrictamente laica, separada de toda influencia religiosa institucional, considerando que la educación en valores debe basarse en principios democráticos, culturales y lingüísticos propios del pueblo vasco, sin imposición de doctrinas confesionales, como se desprende de su ideología declarada y su praxis en gobiernos de coalición donde promovió currículos neutros desde el punto de vista religioso.",
+      "justification_en": "The party defines itself as non-denominational and advocates strictly secular public education, separated from any institutional religious influence, considering that education in values should be based on democratic, cultural, and linguistic principles proper to the Basque people, without imposition of confessional doctrines, as inferred from its declared ideology and practice in coalition governments where it promoted religiously neutral curricula.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Aunque Eusko Alkartasuna enraiza su identidad en los valores nacionales vascos (como la lengua, la historia y la conciencia de pueblo), los combina con un compromiso firme con valores globales como los derechos humanos, la solidaridad internacional, la sostenibilidad ambiental y la cooperación europea, reflejado en su adscripción a la Alianza Libre Europea y su apoyo a la construcción de Euskal Herria dentro de la Unión Europea.",
+      "justification_en": "Although Eusko Alkartasuna roots its identity in Basque national values (such as language, history, and peoplehood), it combines them with a firm commitment to global values such as human rights, international solidarity, environmental sustainability, and European cooperation, reflected in its membership in the European Free Alliance and its support for building Euskal Herria within the European Union.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": -20,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido se opone a privilegios educativos basados en el estatus económico o social, considerando que la educación debe ser un instrumento de igualdad y movilidad social, no de reproducción de élites; por tanto, rechaza la subvención estatal directa a instituciones de élite y favorece una financiación pública equitativa que garantice estándares altos en todos los centros, especialmente en la red pública vasca.",
+      "justification_en": "The party opposes educational privileges based on economic or social status, considering education should be an instrument of equality and social mobility, not elite reproduction; thus, it rejects direct state subsidies to elite institutions and favors equitable public funding that guarantees high standards in all schools, especially within the Basque public network.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": 14,
+      "margin_left": 38,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "El partido se describe como liberal, pero el material no documenta una postura sobre el etiquetado nutricional. Ese rasgo permite inferir, con cautela, cierta inclinación hacia la información voluntaria; la falta de declaraciones específicas deja amplio margen de incertidumbre en ambos sentidos.",
+      "justification_en": "The party is described as liberal, but the material does not document a position on nutritional labelling. That trait supports a cautious inference of some preference for voluntary information; the lack of specific statements leaves substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

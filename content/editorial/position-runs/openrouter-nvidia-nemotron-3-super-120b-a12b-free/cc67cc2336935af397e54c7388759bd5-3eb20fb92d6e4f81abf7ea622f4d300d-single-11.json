@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como un partido progresista y apoya políticas sociales como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una inclinación hacia la intervención estatal en materia laboral y social, aunque dentro de un marco de autonomía y sin rechazar el diálogo con agentes económicos. Su historial de gobierno incluye acuerdos con tanto el PSOE como el PP, lo que sugiere una postura moderada y pragmática en lugar de una defensa clara de uno de los polos extremos.",
+      "justification_en": "The Canarian Coalition defines itself as a progressive party and supports social policies such as the euthanasia law and the 'only yes means yes' law, indicating a tendency toward state intervention in labor and social matters, although within a framework of autonomy and without rejecting dialogue with economic actors. Its history of governance includes agreements with both the PSOE and the PP, suggesting a moderate and pragmatic stance rather than a clear defense of either extreme pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

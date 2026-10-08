@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 22,
+      "margin_left": 25,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La orientación liberal documentada permite inferir cierta preferencia por la libertad de transporte frente a una prohibición general de vehículos de combustión. No consta una postura específica del partido sobre esa prohibición, por lo que el margen es amplio, sobre todo hacia una mayor libertad.",
+      "justification_en": "The documented liberal orientation supports inferring some preference for freedom of transport over a general ban on combustion vehicles. No specific party position on such a ban is provided, so the margin is broad, especially toward greater freedom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

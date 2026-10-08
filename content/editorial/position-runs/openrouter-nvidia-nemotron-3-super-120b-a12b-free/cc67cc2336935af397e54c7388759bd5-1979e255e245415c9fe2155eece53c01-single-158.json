@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1478761e077c4fc68be980c2101772fc": {
+      "value": 25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una mayor autonomía para las Islas Canarias dentro de España y apoya la cooperación con instituciones europeas, incluyendo el Partido Demócrata Europeo, lo que indica una postura favorable a la integración europea y a la financiación de proyectos como los de la ESA, sin llegar a defender una ampliación masiva de fondos, sino un equilibrio entre autonomía y colaboración institucional.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy for the Canary Islands within Spain and supports cooperation with European institutions, including the European Democratic Party, indicating a favorable stance toward European integration and funding for projects like those of the ESA, without advocating for a massive expansion of funds, but rather a balance between autonomy and institutional collaboration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

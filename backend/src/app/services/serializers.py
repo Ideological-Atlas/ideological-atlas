@@ -97,10 +97,10 @@ def serialize_rule(
         ),
     }
 
-    if conditioner and conditioner.get("type") == "axis_range":
-        payload.pop("condition_values", None)
-    else:
-        payload["condition_values"] = localized(rule, "condition_values", language) or []
+    # Derived contexts still have an explicit truth value. The client computes
+    # that value from the source axis and must compare it with the rule instead
+    # of treating an omitted value as an unconditional dependency.
+    payload["condition_values"] = localized(rule, "condition_values", language) or []
 
     return payload
 
@@ -210,6 +210,18 @@ def serialize_target_ideology(item: dict[str, Any], language: str) -> dict[str, 
         "flag": media_url(item.get("flag")),
         "background": media_url(item.get("background")),
         "color": item.get("color"),
+        "entity_type": item.get("entity_type") or "pensamiento",
+        "stage_label": localized(item, "stage_label", language),
+        "period_start": item.get("period_start"),
+        "period_end": item.get("period_end"),
+        "profile_status": item.get("profile_status") or "borrador",
+        "wikidata_id": item.get("wikidata_id"),
+        "wikipedia_urls": dict(item.get("wikipedia_urls") or {}),
+        "image_alt": localized(item, "image_alt", language) or localized(item, "name", language),
+        "image_source": item.get("image_source"),
+        "image_credit": item.get("image_credit"),
+        "image_license": item.get("image_license"),
+        "image_is_editorial": bool(item.get("image_is_editorial", True)),
     }
 
 
@@ -252,7 +264,7 @@ def serialize_ideology_list(
     return payload
 
 
-def serialize_axis_definition(item: dict[str, Any]) -> dict[str, Any]:
+def serialize_axis_definition(item: dict[str, Any], language: str = "es") -> dict[str, Any]:
     return {
         "uuid": item["uuid"],
         "axis_uuid": item["axis_uuid"],
@@ -260,14 +272,16 @@ def serialize_axis_definition(item: dict[str, Any]) -> dict[str, Any]:
         "margin_left": item.get("margin_left"),
         "margin_right": item.get("margin_right"),
         "is_indifferent": bool(item.get("is_indifferent", False)),
+        "justification": localized(item, "justification", language),
     }
 
 
-def serialize_conditioner_definition(item: dict[str, Any]) -> dict[str, Any]:
+def serialize_conditioner_definition(item: dict[str, Any], language: str = "es") -> dict[str, Any]:
     return {
         "uuid": item["uuid"],
         "conditioner_uuid": item["conditioner_uuid"],
         "answer": item.get("answer", ""),
+        "justification": localized(item, "justification", language),
     }
 
 
@@ -279,8 +293,10 @@ def serialize_ideology_detail(
     conditioner_definitions: list[dict[str, Any]],
 ) -> dict[str, Any]:
     payload = serialize_ideology_list(item, language, content)
-    payload["axis_definitions"] = [serialize_axis_definition(entry) for entry in axis_definitions]
+    payload["axis_definitions"] = [
+        serialize_axis_definition(entry, language) for entry in axis_definitions
+    ]
     payload["conditioner_definitions"] = [
-        serialize_conditioner_definition(entry) for entry in conditioner_definitions
+        serialize_conditioner_definition(entry, language) for entry in conditioner_definitions
     ]
     return payload

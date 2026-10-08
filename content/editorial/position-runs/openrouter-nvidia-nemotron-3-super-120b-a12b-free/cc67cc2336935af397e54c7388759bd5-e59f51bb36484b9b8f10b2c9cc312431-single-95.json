@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de Estado donde las competencias judiciales se mantienen dentro del marco constitucional español, favoreciendo la designación de altos cargos judiciales mediante acuerdo político y consenso institucional, tal como refleja su apoyo a reformas judiciales pactadas con el Estado y su defensa de la unidad judicial española, sin promover elecciones populares para jueces.",
+      "justification_en": "The party supports a model where judicial appointments are made through political agreement and institutional consensus within the Spanish constitutional framework, favoring negotiated appointments over universal suffrage, as seen in its backing of state-level judicial reforms and defense of a unified Spanish judiciary, without advocating for popular elections of judges.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

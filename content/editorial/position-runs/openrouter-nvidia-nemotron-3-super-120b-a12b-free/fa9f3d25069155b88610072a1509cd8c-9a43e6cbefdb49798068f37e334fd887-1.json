@@ -1,0 +1,61 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu establece como objetivo la superación del sistema capitalista y patriarcal mediante la democracia participativa, proponiendo una Euskal Herria libre, socialista, feminista y euskaldún, lo que indica una posición favorable a un gravamen elevado sobre los beneficios empresariales para financiar la transformación social y económica que propone. Sus ponencias critican el actual sistema basado en intereses capitalistas y proponen una Europa más humana, coherente con una fiscalidad progresiva y redistributiva.",
+      "justification_en": "Sortu aims to overcome the capitalist and patriarchal system through participatory democracy, proposing a free, socialist, feminist and Basque-speaking Euskal Herria, indicating support for high taxation on corporate profits to fund social and economic transformation. Its documents criticize the current capitalist-based system and propose a more humane Europe, consistent with progressive and redistributive taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu propone romper con el sistema capitalista y patriarcal y construir una sociedad basada en la democracia participativa, lo que implica una financiación pública progresiva vinculada a la capacidad contributiva, favoreciendo una cotización por ingresos reales sin tope para asegurar equidad y recursos suficientes para la transformación social que defiende.",
+      "justification_en": "Sortu proposes to break with the capitalist and patriarchal system and build a society based on participatory democracy, implying public financing linked to contributive capacity, favoring contributions based on real income without cap to ensure equity and sufficient resources for the social transformation it advocates.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -55,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu critica el actual sistema basado en intereses capitalistas y propone cambiarla para hacerla mucho más humana, apoyando medidas fiscales que corrijan externalidades negativas y promuevan justicia social, alineándose con impuestos pigouvianos punitivos como herramienta de ingeniería social fiscal para alcanzar sus objetivos de igualdad y sostenibilidad.",
+      "justification_en": "Sortu criticizes the current system based on capitalist interests and proposes changing it to make it much more humane, supporting fiscal measures that correct negative externalities and promote social justice, aligning with punitive Pigouvian taxes as a tool of fiscal social engineering to achieve its goals of equality and sustainability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu no propone una fiscalidad voluntaria basada en donaciones al estado, sino que defiende un papel activo y redistributivo del sector público para construir una sociedad socialista, feminista y euskaldún, rechazando la idea de que el financiamiento público dependa exclusivamente de la voluntad individual, lo que sitúa su posición lejos de la fiscalidad voluntaria y más cerca de un sistema tributario estructurado y obligatorio.",
+      "justification_en": "Sortu does not propose a voluntary taxation system based on donations to the state, but advocates an active and redistributive role for the public sector to build a socialist, feminist and Basque-speaking society, rejecting the idea that public funding should depend solely on individual will, placing its position far from voluntary taxation and closer to a structured and compulsory tax system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

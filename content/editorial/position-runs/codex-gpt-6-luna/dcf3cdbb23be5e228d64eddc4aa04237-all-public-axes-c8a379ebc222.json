@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "1554e3e8d8ed518c836f9d6ce787819a",
+  "entity_uuid": "dcf3cdbb23be5e228d64eddc4aa04237",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 18,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La autonomía municipal y la vertiente de ecología social favorecen, por afinidad, decisiones sobre recursos más próximas a las comunidades; eso puede encajar algo mejor con la autosuficiencia de cuenca que con los trasvases. El material no declara una política hídrica concreta, por lo que la inferencia es débil y el margen es amplio.",
+      "justification_en": "Municipal autonomy and the social ecology strand favour, by affinity, resource decisions closer to communities; this may fit basin self-sufficiency somewhat better than water transfers. The material states no specific water policy, so this is a weak inference and the uncertainty range is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": 8,
+      "margin_left": 39,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La crítica municipalista libertaria a las estructuras centralizadas y su preferencia por comunidades autogobernadas podrían inclinarse débilmente hacia reducir la coerción militar estatal. No se ofrece una postura sobre conscripción ni sobre fuerzas profesionales, y el municipalismo incluye corrientes diversas; por ello la inferencia es tenue y el margen amplio.",
+      "justification_en": "Libertarian municipalist criticism of centralised structures and its preference for self-governing communities could weakly incline towards reducing state military coercion. No position on conscription or professional forces is provided, and municipalism includes diverse currents; the inference is therefore slight and the range broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": 32,
+      "margin_left": 37,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "La descripción presenta el municipalismo libertario como alternativa al capitalismo corporativo y a los Estados centralizados, lo que hace menos afín la privatización de la defensa que alguna forma de control público. No especifica quién debe ejercerlo ni cómo organizar las fuerzas armadas, así que la inclinación es limitada y persiste incertidumbre en ambos sentidos.",
+      "justification_en": "The description presents libertarian municipalism as an alternative to corporate capitalism and centralised states, making privatised defence less compatible than some form of public control. It does not specify who should exercise that control or how armed forces should be organised, so the inclination is limited and uncertainty remains in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 12,
+      "margin_left": 40,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La defensa de comunidades locales autogobernadas y la crítica al poder estatal central sugieren cierta cautela ante fuerzas militares extranjeras asentadas en el territorio. Sin embargo, el material no trata alianzas, bases ni política exterior, y la autonomía local no determina por sí sola esa decisión; la orientación inferida es leve.",
+      "justification_en": "Support for self-governing local communities and criticism of central state power suggest some caution towards foreign military forces stationed in a territory. However, the material does not discuss alliances, bases, or foreign policy, and local autonomy alone does not determine this choice; the inferred leaning is slight.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": 16,
+      "margin_left": 31,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "La ecología social y el énfasis en cooperación comunitaria ofrecen una afinidad indirecta con limitar tecnologías bélicas autónomas, cuyo uso no aparece tratado en el material. No hay una declaración sobre armas, inteligencia artificial ni prohibiciones; por eso la posición solo puede inferirse débilmente y conserva un margen amplio.",
+      "justification_en": "Social ecology and the emphasis on community cooperation offer an indirect affinity with limiting autonomous weapons, an issue not addressed in the material. There is no statement on weapons, artificial intelligence, or bans; the position can therefore only be inferred weakly and retains a broad uncertainty range.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": 19,
+      "margin_left": 34,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo y la orientación hacia cooperación y ayuda mutua hacen que la exportación de armas sin límites parezca poco congruente con la vertiente libertaria del movimiento. El material no establece una política de embargo ni aborda comercio armamentístico, de modo que no justifica una posición extrema.",
+      "justification_en": "Criticism of corporate capitalism and an orientation towards cooperation and mutual aid make unrestricted arms exports seem poorly aligned with the movement's libertarian strand. The material establishes no embargo policy and does not address the arms trade, so it does not support an extreme position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 21,
+      "margin_left": 31,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La vertiente libertaria del municipalismo favorece la descentralización y cuestiona estructuras estatales de dominación, lo que ofrece una afinidad débil con el desarme frente a renovar un programa nuclear. Ninguna fuente citada menciona Trident, armas nucleares ni una política de defensa específica, por lo que la incertidumbre es considerable.",
+      "justification_en": "The libertarian strand of municipalism favours decentralisation and questions state structures of domination, offering a weak affinity with disarmament over renewing a nuclear programme. None of the cited material mentions Trident, nuclear weapons, or a specific defence policy, so uncertainty remains substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": 15,
+      "margin_left": 31,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La preferencia por la gestión directa y la cooperación entre comunidades aporta una afinidad indirecta con respuestas defensivas antes que ataques preventivos. El material no menciona ciberguerra, seguridad digital ni doctrina militar, así que esta inclinación se basa solo en rasgos generales del municipalismo libertario y es poco concluyente.",
+      "justification_en": "Preference for direct management and cooperation among communities offers an indirect affinity with defensive responses over pre-emptive attacks. The material does not mention cyberwarfare, digital security, or military doctrine, so this leaning rests only on general traits of libertarian municipalism and is inconclusive.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": 23,
+      "margin_left": 28,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La teoría descrita promueve la gestión directa de los asuntos sociales por la ciudadanía y cuestiona estructuras de dominación; por afinidad, ello favorece la rendición de cuentas ante instituciones civiles. No se expresa una postura sobre jurisdicción militar o tribunales, así que la conclusión es indirecta y admite excepciones.",
+      "justification_en": "The described theory promotes citizens' direct management of social affairs and questions structures of domination; by affinity, this favours accountability to civil institutions. No position on military jurisdiction or courts is stated, so the conclusion is indirect and allows for exceptions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 22,
+      "margin_left": 30,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La crítica a la dominación y la orientación ecológica de la corriente libertaria ofrecen una afinidad general con el desarme nuclear frente a la disuasión activa. El material no alude a arsenales, disuasión ni unilateralidad, de modo que no permite atribuir una postura concreta y el margen de incertidumbre es amplio.",
+      "justification_en": "The libertarian strand's criticism of domination and ecological orientation offer a general affinity with nuclear disarmament over active deterrence. The material does not address arsenals, deterrence, or unilateral action, so it cannot establish a specific position and the uncertainty range is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": 24,
+      "margin_left": 30,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La corriente descrita busca sustituir estructuras de dominación por autogobierno local y cooperación, lo que resulta más compatible con una orientación pacífica que con una sociedad militarizada. El material no formula una doctrina sobre el tamaño o las funciones de las fuerzas armadas, por lo que esta ubicación es solo una inferencia de familia.",
+      "justification_en": "The described strand seeks to replace structures of domination with local self-government and cooperation, which is more compatible with a peaceful orientation than a militarised society. The material gives no doctrine on the size or functions of armed forces, so this placement is only a family-level inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": 17,
+      "margin_left": 36,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La prioridad otorgada a las comunidades locales y a la descentralización puede sugerir reserva ante una función internacional expansiva del poder militar central. No se ofrece una posición sobre neutralidad, alianzas o intervenciones exteriores; la afinidad es indirecta y no permite una conclusión firme.",
+      "justification_en": "The priority given to local communities and decentralisation may suggest reservations about an expansive international role for central military power. No position on neutrality, alliances, or foreign interventions is given; the affinity is indirect and does not support a firm conclusion.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 29,
+      "margin_left": 25,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "El autogobierno municipal y la gestión directa por la ciudadanía son afines a limitar la obediencia ciega y preservar la capacidad de decisión de las personas. El material no trata órdenes militares ni objeción de conciencia, así que la preferencia por el derecho a desobedecer se infiere del principio general, no de una postura declarada.",
+      "justification_en": "Municipal self-government and direct citizen management are compatible with limiting blind obedience and preserving people's capacity to decide. The material does not discuss military orders or conscientious objection, so support for a right to disobey is inferred from the general principle, not from a stated position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 12,
+      "margin_left": 37,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La defensa de la autonomía municipal y la crítica a los Estados centralizados hacen que una soberanía militar concentrada resulte poco afín; aun así, la idea de confederaciones locales no establece una preferencia por un ejército federal europeo. El material no trata integración europea ni mando militar, por lo que la ubicación queda cerca del centro.",
+      "justification_en": "Support for municipal autonomy and criticism of centralised states make concentrated military sovereignty seem less compatible; still, the idea of local confederations does not establish a preference for a European federal army. The material does not address European integration or military command, so the position remains near the centre.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -39,
+      "margin_left": 23,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La vertiente libertaria descrita propone sistemas democráticos directos y que la ciudadanía gestione directamente los asuntos sociales y económicos. Esa apuesta respalda que el poder ejecutivo dependa de un mandato ciudadano antes que de una designación tecnocrática, aunque el material no especifica un procedimiento ejecutivo concreto.",
+      "justification_en": "The described libertarian strand advocates direct democratic systems and citizens' direct management of social and economic affairs. This supports an executive accountable to a popular mandate rather than technical appointment, although the material does not specify a particular executive selection procedure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -7,
+      "margin_left": 42,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "La defensa de la participación ciudadana y de la vida comunitaria podría ser compatible con ampliar quién toma parte en decisiones públicas. Sin embargo, las fuentes no mencionan edad electoral ni inclusión de menores en votaciones, y la democracia directa no determina por sí sola la edad de acceso; la posición inferida es mínima.",
+      "justification_en": "Support for citizen participation and community life could be compatible with widening who takes part in public decisions. However, the sources mention neither voting age nor the inclusion of minors in elections, and direct democracy alone does not determine the threshold; the inferred position is minimal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -24,
+      "margin_left": 25,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La gestión directa de asuntos públicos y la revitalización de la ciudadanía activa son más afines a que las personas puedan escoger representantes concretos que a una disciplina rígida de listas cerradas. El material no aborda sistemas electorales ni candidaturas, por lo que la inclinación hacia listas abiertas es una inferencia moderada.",
+      "justification_en": "Direct management of public affairs and the revitalisation of active citizenship are more compatible with voters choosing specific representatives than with rigid closed-list discipline. The material does not address electoral systems or candidate selection, so the leaning towards open lists is a moderate inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": -22,
+      "margin_left": 30,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La defensa de una esfera pública local y de la ciudadanía activa sugiere cierta preferencia por que la actividad política sea visible y accesible. Las fuentes no establecen normas de transparencia sobre agendas ni reuniones oficiales, por lo que no cabe inferir publicidad total; la orientación hacia mayor apertura es limitada.",
+      "justification_en": "Support for a local public sphere and active citizenship suggests some preference for political activity to be visible and accessible. The sources establish no transparency rules for agendas or official meetings, so total publicity cannot be inferred; the leaning towards greater openness is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 31,
+      "margin_left": 27,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La corriente destaca la participación voluntaria y directa de la ciudadanía en la gestión comunitaria, afinidad que encaja mejor con permitir la abstención que con sancionar a quien no vote. El material no trata obligaciones electorales ni abstención activa, por lo que la conclusión se infiere débilmente de su énfasis participativo.",
+      "justification_en": "The strand stresses citizens' direct participation in community affairs, an affinity that fits allowing abstention better than sanctioning those who do not vote. The material does not discuss electoral obligations or active abstention, so the conclusion is weakly inferred from its participatory emphasis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": 4,
+      "margin_left": 39,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La revitalización de la ciudadanía y la participación local podrían inclinarse hacia la reintegración política, pero el material no aborda corrupción, sanciones, rehabilitación ni elegibilidad electoral. Como estos principios generales no deciden entre exclusión perpetua y retorno a la vida pública, la posición queda prácticamente indeterminada.",
+      "justification_en": "Revitalising citizenship and local participation could lean towards political reintegration, but the material does not address corruption, sanctions, rehabilitation, or electoral eligibility. Since these general principles do not decide between permanent exclusion and return to public life, the position remains almost indeterminate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": -17,
+      "margin_left": 35,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La preferencia por instituciones participativas y ciudadanía activa parece más afín a reducir el peso de una cámara hereditaria o no electa que a mantenerla. Las fuentes no tratan la Cámara de los Lores ni estructuras parlamentarias equivalentes, de modo que esta inclinación es solo una analogía con los principios democráticos expuestos.",
+      "justification_en": "Preference for participatory institutions and active citizenship seems more compatible with reducing the role of an unelected or hereditary chamber than preserving it. The sources do not discuss the House of Lords or equivalent parliamentary structures, so this leaning is only an analogy to the stated democratic principles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -8,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La defensa de la ciudadanía activa y la gestión pública directa ofrece una afinidad débil con someter a los cargos políticos a controles judiciales ordinarios. No hay información sobre aforamientos, inmunidades ni privilegios procesales, así que no se puede atribuir al movimiento una propuesta jurídica concreta.",
+      "justification_en": "Support for active citizenship and direct public management offers a weak affinity with subjecting political officeholders to ordinary judicial oversight. There is no information on special jurisdiction, immunity, or procedural privileges, so no specific legal proposal can be attributed to the movement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -9,
+      "margin_left": 36,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo puede sugerir preocupación por la influencia de intereses empresariales sobre la política, pero no demuestra apoyo a prohibir los grupos de presión. El material no menciona cabildeo, regulación de contactos ni participación de organizaciones; por ello la inclinación contra la libertad absoluta es débil.",
+      "justification_en": "Criticism of corporate capitalism may suggest concern about business interests influencing politics, but it does not demonstrate support for banning lobbying groups. The material does not mention lobbying, contact regulation, or organisational participation; the leaning against absolute freedom is therefore weak.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -3,
+      "margin_left": 41,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "La defensa de la participación ciudadana en asuntos comunes no determina si los partidos deben financiarse con fondos públicos o privados. Las fuentes no describen partidos del movimiento, donaciones, subvenciones ni reglas financieras, de manera que no hay base para orientar la respuesta más allá de una posición casi neutral.",
+      "justification_en": "Support for citizen participation in common affairs does not determine whether parties should be funded publicly or privately. The sources describe no movement parties, donations, subsidies, or financial rules, so there is no basis for placing the answer beyond a nearly neutral position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    }
+  }
+}

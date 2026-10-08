@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mostró posiciones mixtas en asuntos sociales: mientras defendía valores tradicionales como la familia y la religión a través de la influencia democristiana de Unió Democràtica de Catalunya, también impulsó políticas sociales progresivas en áreas como educación y sanidad durante los gobiernos de Jordi Pujol, especialmente en la consolidación del Estado de bienestar autonómico. Esta dualidad refleja una postura centrada con ligeras inclinaciones hacia el progresismo social, aunque sin romper claramente con elementos conservadores inherentes a su base democristiana y nacionalista moderada.",
+      "justification_en": "Convergència i Unió displayed mixed positions on social issues: while upholding traditional values such as family and religion through the Christian democratic influence of Unió Democràtica de Catalunya, it also promoted socially progressive policies in areas like education and healthcare during Jordi Pujol’s governments, especially in consolidating Catalonia’s welfare state. This duality reflects a centrism with slight leanings toward social progressivism, without fully breaking from conservative elements inherent in its Christian democratic and moderate nationalist base.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La coalición mantuvo una posición generalmente favorable al libre mercado, impulsada principalmente por Convergència Democràtica de Catalunya, que defendía políticas económicas liberales, reducción de impuestos y atracción de inversión. Aunque Unió Democràtica de Catalunya introdujo matices más intervencionistas desde su perspectiva democristiana —como apoyos a sectores vulnerables o regulaciones sociales—, el equilibrio general del partido favoreció la iniciativa privada y la descentralización económica, especialmente durante los gobiernos de Pujol y Mas, sin llegar a abrazar modelos intervencionistas fuertes.",
+      "justification_en": "The coalition maintained a generally market-friendly stance, driven mainly by Democratic Convergence of Catalonia, which advocated liberal economic policies, tax reductions, and investment attraction. Although Democratic Union of Catalonia introduced more interventionist nuances from its Christian democratic perspective —such as support for vulnerable sectors or social regulations—, the overall balance of the party favored private initiative and economic decentralization, especially under Pujol and Mas, without embracing strong interventionist models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendía un modelo de gobierno fuerte y estructurado, especialmente en su papel como partido de gobierno en Cataluña durante décadas, con capacidad para negociar pactos estatales y gestionar complejas coaliciones. Su liderazgo centralizado bajo figuras como Jordi Pujol y Artur Mas, junto con su papel como 'palanca' en la gobernabilidad de España, refleja una preferencia por el dirigismo político y administrativo, aunque siempre dentro del marco democrático y autonómico, sin tender hacia la acracia o la ausencia de autoridad.",
+      "justification_en": "Convergència i Unió advocated for a strong and structured model of government, particularly in its role as Catalonia’s governing party for decades, capable of negotiating state pacts and managing complex coalitions. Its centralized leadership under figures like Jordi Pujol and Artur Mas, along with its role as a 'lever' in Spain’s governability, reflects a preference for political and administrative dirigism, although always within the democratic and autonomous framework, without leaning toward acracy or the absence of authority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

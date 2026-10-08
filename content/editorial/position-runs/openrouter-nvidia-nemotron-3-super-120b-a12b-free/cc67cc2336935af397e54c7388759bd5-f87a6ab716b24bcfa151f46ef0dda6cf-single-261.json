@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se opuso inicialmente a leyes como la del matrimonio homosexual y la interrupción voluntaria del embarazo, pero en la actualidad ha tomado posiciones progresistas, apoyando la ley de eutanasia y la ley del 'sólo sí es sí'. Esto indica una evolución hacia posturas más favorables a la autodeterminación de género sin requerir diagnóstico médico, aunque no se posiciona en el extremo debido a su historial previo y su carácter moderado.",
+      "justification_en": "Initially opposed to same-sex marriage and voluntary interruption of pregnancy, Coalición Canaria has since adopted progressive stances, supporting euthanasia law and the 'only yes means yes' law. This reflects a shift toward favoring gender self-determination without medical diagnosis, though not reaching the extreme due to its past positions and centrist character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

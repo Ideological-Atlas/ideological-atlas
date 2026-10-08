@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos ha defendido tradicionalmente el mantenimiento y fortalecimiento del carácter público de la educación, oponiéndose firmemente a los recortes y al fomento de modelos privativos o de concertación educativa que beneficien a la red privada frente a la pública. Su programa fundacional y sus sucesivas propuestas inciden en la centralidad de los servicios públicos universales y en la restricción progresiva de los apoyos a la escuela concertada. El margen de incertidumbre responde a que en determinados acuerdos de coalición o contextos autonómicos han debido modular el ritmo de aplicación de estas medidas frente a sus socios de gobierno.",
+      "justification_en": "Podemos has traditionally defended maintaining and strengthening the public character of education, firmly opposing cuts and the promotion of private or state-subsidized private school models over public ones. Their foundational program and successive proposals emphasize the centrality of universal public services and the progressive restriction of support for subsidized private schools. The margin of uncertainty reflects that in certain coalition agreements or regional contexts they have had to modulate the pace of implementation of these measures against government partners.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido ha mantenido una postura favorable a la pluralidad lingüística del Estado y al reconocimiento de la cooficialidad de las lenguas propias en sus respectivas comunidades autónomas, apoyando medidas que permiten y fomentan su uso en la administración, la educación y los ámbitos públicos. Esto contrasta con las posiciones de un monolingüismo estatal estricto y se alinea con la protección de la diversidad cultural y territorial. El margen refleja la variabilidad en la intensidad con la que abordan esta cuestión según el territorio y la presencia de socios nacionalistas o regionalistas en sus coaliciones electorales.",
+      "justification_en": "The party has maintained a favorable stance towards the linguistic plurality of the State and the recognition of the co-officiality of regional languages in their respective autonomous communities, supporting measures that allow and encourage their use in administration, education, and public spheres. This contrasts with strict state monolingualism positions and aligns with the protection of cultural and territorial diversity. The margin reflects the variability in the intensity with which they address this issue depending on the territory and the presence of nationalist or regionalist partners in their electoral coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

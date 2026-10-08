@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -25,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas sociales progresistas, como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una inclinación hacia medidas de redistribución y protección social, aunque no llega a defender una renta universal explícita. Su historial de gobierno incluye pactos con fuerzas progresistas y su definición como partido progresista y federalista sugiere una preferencia por intervenciones estatales moderadas en materia de bienestar, sin llegar a la eliminación completa de ayudas económicas.",
+      "justification_en": "The Canarian Coalition supports progressive social policies such as the euthanasia law and the 'only yes means yes' law, indicating a leaning toward redistribution and social protection measures, though it does not explicitly advocate for a universal basic income. Its governing history includes alliances with progressive forces, and its self-definition as a progressive and federalist party suggests a preference for moderate state intervention in welfare, without advocating for the complete elimination of economic aid.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "A partir de la adscripción ideológica internacionalista del partido y su defensa general del derecho de autodeterminación de los pueblos tal como consta en su identidad histórica, se sitúa en una posición favorable al derecho a decidir, sin que el material aporte resoluciones específicas y recientes sobre el Sáhara Occidental, justificando así la amplitud del margen.",
+      "justification_en": "Based on the party's internationalist ideological affiliation and its general defense of the right of self-determination of peoples as recorded in its historical identity, it is positioned favorably towards the right to decide, although the material does not provide specific and recent resolutions on Western Sahara, thus justifying the margin width.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -40,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Como organización de carácter comunista e internacionalista tradicionalmente crítica con las estructuras supranacionales capitalistas y la OTAN, su postura se inclina hacia el antimilitarismo y el rechazo a las intervenciones globales de corte imperialista, deducido de su trayectoria de oposición al bloque occidental, manteniendo un margen considerable por la generalidad de las fuentes sobre este eje.",
+      "justification_en": "As a communist and internationalist organization traditionally critical of capitalist supranational structures and NATO, its stance leans towards antimilitarism and rejection of imperialist global interventions, deduced from its trajectory of opposition to the Western bloc, while maintaining a considerable margin due to the generality of the sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": -20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Derivado de su pertenencia a coaliciones de la izquierda transformadora y de su perspectiva crítica con la Unión Europea, el partido ha mostrado históricamente recelos ante las políticas comunitarias de corte neoliberal, situándose en una posición moderadamente crítica hacia la salida o la reforma profunda, con un amplio margen de incertidumbre por la evolución de sus alianzas.",
+      "justification_en": "Derived from its membership in transformative left coalitions and its critical perspective on the European Union, the party has historically shown misgivings towards neoliberal EU policies, placing itself in a moderately critical position regarding exit or deep reform, with a wide margin of uncertainty due to the evolution of its alliances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    }
+  }
+}

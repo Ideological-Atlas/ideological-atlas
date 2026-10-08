@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una postura moderada frente a la automatización, apoyando políticas de modernización económica sin gravámenes específicos a la robotización, como se evidencia en su colaboración con gobiernos que promovieron la liberalización y adopción del euro, pero sin impulsar subsidios masivos, lo que indica una posición ligeramente inclinada hacia la izquierda del eje por su énfasis en la cohesión social y el control presupuestario.",
+      "justification_en": "The party held a moderate stance on automation, supporting economic modernization without specific taxes on robotization, as seen in its cooperation with governments that promoted liberalization and euro adoption, but without pushing for massive subsidies, indicating a slight left-leaning position due to its emphasis on social cohesion and budgetary control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

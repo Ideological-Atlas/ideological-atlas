@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material describe a Democracia Nacional como un partido de extrema derecha y nacionalista identitario, pero no documenta una postura sobre el borrado de historial ni sobre registros públicos inmutables. Su perfil político no permite inferir con fiabilidad una preferencia concreta; por eso la posición queda centrada y el margen es amplio.",
+      "justification_en": "The material describes National Democracy as a far-right, identitarian nationalist party, but documents no position on erasing history or keeping immutable public records. Its political profile does not reliably imply a preference on this issue, so the position is centred and the uncertainty margin is wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

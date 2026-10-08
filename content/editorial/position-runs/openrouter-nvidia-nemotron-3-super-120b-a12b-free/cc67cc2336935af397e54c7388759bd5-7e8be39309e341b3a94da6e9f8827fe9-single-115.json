@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la Constitución española, la monarquía y la unidad de España, rechazando la independencia y posicionándose dentro del marco constitucional y democrático, lo que refleja una postura de pacifismo institucional al priorizar el diálogo y la autonomía dentro del Estado sin buscar confrontación militar ni expansionismo. Su enfoque en la autonomía mediante vías legales y pactos políticos, sin apelar a la fuerza, respalda esta posición. El margen izquierdo refleja incertidumbre por su apoyo a la aplicación del artículo 155 en Cataluña, que algunos interpretan como una medida centralista, aunque no militarista.",
+      "justification_en": "The Canarian Coalition defends the Spanish Constitution, the monarchy, and the unity of Spain, rejecting independence and positioning itself within the constitutional and democratic framework, reflecting an institutional pacifist stance by prioritizing dialogue and autonomy within the State without seeking military confrontation or expansionism. Its focus on autonomy through legal means and political pacts, without appealing to force, supports this position. The left margin reflects uncertainty due to its support for the application of Article 155 in Catalonia, which some interpret as a centralist measure, though not militarist.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó consistentemente políticas de cooperación interterritorial y solidaridad durante su participación en gobiernos de coalición a nivel estatal, tanto con el PSOE como con el PP, favoreciendo mecanismos de financiación autonómica que implícitamente implicaban trasvases y redistribución de recursos. Esto se refleja en su rol en el desarrollo del Estado autonómico y en acuerdos como el Pacto del Majestic, donde se acordó continuar la financiación autonómica iniciada en la etapa socialista. No hay evidencia de que el partido haya promovido abiertamente la autosuficiencia hídrica mediante desalación como alternativa prioritaria.",
+      "justification_en": "Democratic Convergence of Catalonia consistently supported interterritorial cooperation and solidarity policies during its participation in state-level coalition governments with both the PSOE and the PP, favoring autonomous financing mechanisms that implicitly involved water transfers and redistribution. This is reflected in its role in developing the autonomic state and in agreements such as the Majestic Pact, where the continuation of the socialist-era autonomous financing was agreed upon. There is no evidence that the party openly promoted hydraulic self-sufficiency via desalination as a priority alternative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

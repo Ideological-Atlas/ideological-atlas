@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó políticas de vivienda basadas en la incentivación de la construcción privada y la colaboración con agentes del mercado, evitando intervenciones directas en el control de precios, lo que refleja una preferencia por la libertad del mercado inmobiliario frente a una regulación estricta.",
+      "justification_en": "Convergence and Union supported housing policies based on incentivizing private construction and collaborating with market agents, avoiding direct intervention in price controls, reflecting a preference for real estate market freedom over strict rent price regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición defendió un equilibrio entre la protección de la propiedad intelectual y ciertos derechos de los usuarios, sin apoyar una apertura obligatoria al derecho a reparar ni una protección absoluta, posicionándose en una zona moderada a favor de la propiedad intelectual pero con flexibilidad.",
+      "justification_en": "The coalition defended a balance between intellectual property protection and certain user rights, without supporting mandatory right to repair nor absolute protection, placing itself in a moderate zone favoring intellectual property but with flexibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mantuvo una posición claramente favorable al Sistema Métrico Decimal, heredada del marco estatal español y reforzada por su alineación con estándares europeos, rechazando cualquier retorno obligatorio al Sistema Imperial como incompatible con la modernización y la integración europea.",
+      "justification_en": "Convergence and Union maintained a clearly favorable position toward the Decimal Metric System, inherited from the Spanish state framework and reinforced by its alignment with European standards, rejecting any mandatory return to the Imperial System as incompatible with modernization and European integration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La formación no apoyó la prohibición total de casas de apuestas, sino que favoreció una regulación que permitiera su funcionamiento bajo licencias y control autonómico, reflejando una inclinación hacia la libertad del negocio de apuestas dentro de un marco legal, aunque sin llegar al absoluto.",
+      "justification_en": "The coalition did not support a total ban on betting shops, but favored regulation allowing their operation under licenses and autonomic control, reflecting an inclination toward freedom of the betting business within a legal framework, without reaching absolute freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió respaldó garantías legales mínimas para productos de consumo, alineadas con la normativa estatal y europea, sin impulsar garantías vitalicias que consideraban desproporcionadas y potencialmente dañinas para la competitividad de las empresas, especialmente las pymes.",
+      "justification_en": "Convergence and Union supported minimum legal warranties for consumer products, aligned with state and European regulations, without promoting lifetime warranties which they considered disproportionate and potentially harmful to business competitiveness, especially for SMEs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La coalición se opuso a prohibiciones generales del telemarketing, defendiendo la libertad comercial telefónica como herramienta legítima para empresas y profesionales, siempre que se respetaran límites básicos contra el abuso, lo que refleja una posición claramente a favor de la libertad comercial telefónica.",
+      "justification_en": "The coalition opposed general bans on telemarketing, defending commercial telephone freedom as a legitimate tool for businesses and professionals, provided basic limits against abuse were respected, reflecting a clear position in favor of commercial telephone freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó el etiquetado nutricional obligatorio en productos alimenticios, especialmente tras la armonización con normas europeas, considerando que informaba adecuadamente al consumidor sin imponer cargas excesivas a las empresas, posicionándose ligeramente a favor de la obligatoriedad.",
+      "justification_en": "Convergence and Union supported mandatory nutritional labeling on food products, especially after harmonization with European norms, considering it adequately informed consumers without imposing excessive burdens on businesses, placing itself slightly in favor of obligation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La formación no consideró la obsolescencia programada como delito penal, prefiriendo abordarla mediante mecanismos de garantía y derechos del consumidor ya existentes, confiando en la autorregulación del mercado y la innovación para reducirla, lo que indica una posición a favor de la libertad de diseño y fabricación.",
+      "justification_en": "The coalition did not consider planned obsolescence as a criminal offense, preferring to address it through existing warranty and consumer protection mechanisms, trusting market self-regulation and innovation to reduce it, indicating a position in favor of freedom of design and manufacturing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

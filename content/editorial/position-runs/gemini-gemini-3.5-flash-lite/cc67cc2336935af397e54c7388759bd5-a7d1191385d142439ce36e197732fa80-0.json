@@ -1,0 +1,103 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende el autogobierno y la gestión de los recursos desde el archipiélago, combinando un enfoque moderado sin alinearse con posturas de prohibición total ni de explotación extractiva desregulada. El margen se debe a que la documentación aportada no detalla un plan específico sobre nueva minería extractiva, situando su postura en un punto intermedio de pragmatismo económico.",
+      "justification_en": "The Canarian Coalition defends self-government and the management of resources from the islands, combining a moderate approach without aligning with total prohibition or unregulated extractive exploitation. The margin is due to the provided documentation not detailing a specific plan on new extractive mining, placing its stance at an intermediate point of economic pragmatism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como formación de carácter centrista y liberal en su composición regional, se inclina por la gestión y colaboración público-privada sin plantear nacionalizaciones de sectores estratégicos. El margen refleja la falta de un debate profundo sobre la titularidad pública total en sus manifiestos programáticos generales contenidos en los textos.",
+      "justification_en": "As a centrist and liberal formation in its regional composition, it leans towards management and public-private partnership without proposing nationalizations of strategic sectors. The margin reflects the lack of deep debate on total public ownership in its general programmatic manifestos contained in the texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": -15,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La federación prioriza la estabilidad laboral y social vinculada a la realidad económica insular, lo que le lleva a moderadas medidas de apoyo sectorial, especialmente en sectores productivos del archipiélago. El margen abarca la ambigüedad respecto a rescates industriales puros frente al libre mercado que defienden algunas de sus facciones liberales.",
+      "justification_en": "The federation prioritizes labor and social stability linked to the insular economic reality, leading it to moderate sectoral support measures, especially in productive sectors of the archipelago. The margin covers the ambiguity regarding pure industrial bailouts versus the free market defended by some of its liberal factions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización insularista defiende medidas de compensación económica y protección para su tejido productivo frente a la insularidad, lo que se aproxima levemente a la protección regional sin llegar a una reindustrialización estatal forzosa. El margen cubre las distintas sensibilidades de sus partidos fundacionales entre el proteccionismo insular y el libre mercado.",
+      "justification_en": "The insularist organization defends economic compensation measures and protection for its productive fabric against insularity, which leans slightly towards regional protection without reaching forced state reindustrialization. The margin covers the different sensitivities of its foundational parties between insular protectionism and the free market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "En la etapa reciente la formación ha adoptado posturas de progreso y adaptación europea, apoyando directrices ecológicas generales pero manteniendo una postura moderada de mercado. El margen responde a la evolución ideológica descrita en las fuentes, donde inicialmente se distanciaba de medidas estrictas y posteriormente ha convergido con marcos progresistas.",
+      "justification_en": "In the recent period, the formation has adopted progressive and European adaptation stances, supporting general ecological guidelines while maintaining a moderate market position. The margin responds to the ideological evolution described in the sources, where it initially distanced itself from strict measures and later converged with progressive frameworks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": 55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Al integrar formaciones de carácter centrista y liberal, la entidad apoya el marco de la economía de mercado y la propiedad corporativa habitual en la estructura económica española y autonómica. El margen se establece ante la presencia histórica de corrientes de izquierda nacionalista en sus orígenes que podrían diferir parcialmente.",
+      "justification_en": "By integrating centrist and liberal formations, the entity supports the framework of the market economy and corporate ownership usual in the Spanish and autonomous economic structure. The margin is established given the historical presence of nationalist-left currents in its origins that could partially differ.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como partido de carácter regional y autonomista integrado en la política general española y europea, no plantea la soberanía tecnológica de semiconductores como eje prioritario, aceptando la dependencia del mercado global. El margen refleja la ausencia de menciones explícitas sobre fundaciones de microchips en su documentación oficial.",
+      "justification_en": "As a regional and autonomist party integrated into general Spanish and European politics, it does not pose technological sovereignty of semiconductors as a priority axis, accepting dependence on the global market. The margin reflects the absence of explicit mentions of microchip foundries in its official documentation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    },
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La posición de la federación respecto a la automatización se alinea con la subvención y modernización de infraestructuras y servicios turísticos o de transporte regional, sin proponer gravámenes punitivos a la robotización. El margen contempla la falta de debate doctrinal específico sobre este asunto en los textos e historiales analizados.",
+      "justification_en": "The federation's position regarding automation aligns with the subsidy and modernization of regional tourist or transport infrastructure and services, without proposing punitive taxes on robotization. The margin considers the lack of specific doctrinal debate on this issue in the analyzed texts and histories.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

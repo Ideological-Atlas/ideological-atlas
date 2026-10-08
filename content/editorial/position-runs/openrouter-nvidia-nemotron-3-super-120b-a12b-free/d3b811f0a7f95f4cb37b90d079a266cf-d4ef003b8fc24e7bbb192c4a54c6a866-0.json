@@ -1,0 +1,97 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió un modelo mixto de financiación sanitaria, apoyando la cobertura pública básica pero sin oponerse a fórmulas complementarias de pago privado, lo que indica una ligera preferencia por mecanismos de pago directo en ciertos contextos, sin llegar a endorsar un copago amplio como principio general.",
+      "justification_en": "The CDS supported a mixed healthcare financing model, advocating for basic public coverage without opposing complementary private payment formulas, indicating a slight preference for direct payment mechanisms in certain contexts, without endorsing broad copay as a general principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó políticas de salud pública basadas en la prevención colectiva, incluyendo campañas de vacunación promovidas por las administraciones autonómicas donde gobernó, como Canarias, lo que refleja una disposición a apoyar medidas colectivas incluso si no se menciona explícitamente la obligatoriedad legal.",
+      "justification_en": "The CDS supported public health policies based on collective prevention, including vaccination campaigns promoted by the autonomous administrations where it governed, such as the Canary Islands, reflecting a disposition to support collective measures even if legal mandatory vaccination is not explicitly mentioned.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido abogó por una sanidad pública universal y gratuita como derecho ciudadano, especialmente en sus primeras etapas bajo la influencia de Suárez, alineándose con principios de cobertura universal forzosa, aunque sin llegar a eliminar totalmente opciones privadas complementarias.",
+      "justification_en": "The party advocated for universal and free public healthcare as a citizen's right, especially in its early stages under Suárez's influence, aligning with principles of compulsory universal coverage, although without eliminating complementary private options entirely.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS aceptó el copago en ciertos servicios sanitarios no esenciales o en fórmulas complementarias, especialmente en gobiernos autonómicos donde participó, como en Canarias, aunque mantuvo la sanidad básica libre de copago directo como principio fundamental.",
+      "justification_en": "The CDS accepted copayment in certain non-essential health services or complementary formulas, especially in autonomous governments where it participated, such as in the Canary Islands, while maintaining basic healthcare free of direct copayment as a fundamental principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió un papel fuerte del Estado en la gestión y provisión sanitaria, especialmente en sus años de mayor influencia, aunque sin llegar a endorsar un modelo totalmente estatizado, permitiendo espacios para la iniciativa privada en complementos y gestión.",
+      "justification_en": "The CDS defended a strong role of the State in healthcare management and provision, especially during its years of greatest influence, although without endorsing a fully state-model, allowing space for private initiative in complements and management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una posición equilibrada entre centralización y descentralización, apoyando la autonomía de las comunidades en gestión sanitaria cuando gobernó en ellas, como en Canarias, pero manteniendo la cohesión nacional y estándares básicos desde el Estado central.",
+      "justification_en": "The party showed a balanced position between centralization and decentralization, supporting the autonomy of communities in healthcare management when it governed them, such as in the Canary Islands, while maintaining national cohesion and basic standards from the central State.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció la financiación sanitaria mediante impuestos generales como principio de equidad y universalidad, aunque aceptó mecanismos complementarios de financiación, reflejando una preferencia clara pero no absoluta por el modelo de impuestos sobre el bismarckiano.",
+      "justification_en": "The CDS favoured healthcare financing through general taxes as a principle of equity and universality, although accepting complementary financing mechanisms, reflecting a clear but not absolute preference for the tax-based model over the Bismarckian one.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido se alineó con la medicina basada en evidencia científica, especialmente en sus políticas de formación profesional y adopción de tecnologías, sin promover terapias alternativas o homeopatía como parte integral del sistema sanitario público, aunque tampoco las prohibió explícitamente en el ámbito privado.",
+      "justification_en": "The party aligned with medicine based on scientific evidence, especially in its policies on professional training and technology adoption, without promoting alternative therapies or homeopathy as an integral part of the public healthcare system, although it did not explicitly prohibit them in the private sphere.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    }
+  }
+}

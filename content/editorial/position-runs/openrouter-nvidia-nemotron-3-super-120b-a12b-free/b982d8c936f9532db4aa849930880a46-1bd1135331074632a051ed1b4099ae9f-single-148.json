@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7d0d7ab599474607a5af1249f482a2b1": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "documented",
+      "justification_es": "El partido mostró apoyo a reformas laborales que aumentaron la flexibilidad durante los gobiernos de González y Aznar, colaborando en medidas de control presupuestario y liberalización económica, lo que indica una inclinación hacia la flexibilidad contractual, aunque dentro de un marco de diálogo social y sin abrazar posturas extremadamente derechistas en materia laboral.",
+      "justification_en": "The party supported labor reforms that increased flexibility during the González and Aznar governments, collaborating on budget control and economic liberalization measures, indicating an inclination toward contractual flexibility, though within a framework of social dialogue and without embracing extremely right-wing labor positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

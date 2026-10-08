@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": 10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó medidas de control presupuestario y liberalización económica durante los gobiernos de Felipe González y José María Aznar, incluyendo la adopción del euro y la financiación autonómica, lo que indica una preferencia por la transparencia fiscal y la cooperación con el Estado español en materia económica, sin llegar a posiciones extremas de trazabilidad total. El partido mantuvo una postura pragmática que combinaba el nacionalismo catalán con la responsabilidad económica dentro del marco constitucional español.",
+      "justification_en": "Democratic Convergence of Catalonia supported budgetary control and economic liberalization under Felipe González and José María Aznar, including euro adoption and autonomous financing, indicating a preference for fiscal transparency and cooperation with the Spanish state on economic matters, without embracing extreme positions of total traceability. The party maintained a pragmatic stance combining Catalan nationalism with economic responsibility within the Spanish constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

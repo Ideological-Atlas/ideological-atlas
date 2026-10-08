@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como un partido socialdemócrata y pacifista, con un enfoque progresista y de izquierda en su ideología. Su participación en gobiernos de coalición con fuerzas de izquierda como el PSE-EE y Ezker Batua-Berdeak, así como su apoyo a políticas sociales y laborales progresistas, indica una tendencia favorable a regular o limitar prácticas laborales precarias, incluyendo los contratos de prácticas no remunerados, en defensa de los derechos de los jóvenes y trabajadores. Esto sitúa su posición más cercana al polo izquierdo del eje, aunque sin llegar al extremo debido a su enfoque pragmático y de pacto en instituciones.",
+      "justification_en": "Eusko Alkartasuna defines itself as a social-democratic and pacifist party with a progressive, centre-left ideology. Its participation in coalition governments with left-wing forces such as PSE-EE and Ezker Batua-Berdeak, along with its support for progressive social and labour policies, indicates a tendency to favour regulation or restriction of precarious labour practices, including unpaid internships, in defence of young people and workers’ rights. This places its position closer to the left pole of the axis, though not at the extreme due to its pragmatic and pact-oriented approach in institutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16548ee343e24526a30ec8d41370ed34": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una postura favorable a la libertad de culto durante toda su historia, reflejada en su ideología liberal y su participación en coaliciones que respetaron el marco constitucional español de libertad religiosa. No existen registros de que haya apoyado medidas de imposición religiosa o confesional en su programa o acciones de gobierno. Su carácter transversal y su enfoque en asuntos políticos y autonómicos, más que en temas religiosos, indican una posición clara pero no extrema a favor de la libertad de culto.",
+      "justification_en": "The party maintained a favorable stance toward freedom of worship throughout its history, reflected in its liberal ideology and participation in coalitions that respected Spain's constitutional framework on religious freedom. There are no records of it supporting measures of religious imposition or confessional policies in its program or governmental actions. Its transversal character and focus on political and autonomic issues, rather than religious ones, indicate a clear but not extreme position in favor of freedom of worship.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

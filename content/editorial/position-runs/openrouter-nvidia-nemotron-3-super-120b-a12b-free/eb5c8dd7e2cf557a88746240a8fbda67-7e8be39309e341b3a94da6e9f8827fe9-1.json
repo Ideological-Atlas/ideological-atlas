@@ -1,0 +1,74 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": -100,
+      "margin_left": 0,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y apoyó el Pacto de Ajuria Enea por la paz y contra el terrorismo, lo que indica una postura favorable a la disuasión nuclear activa como elemento de seguridad y disuasión frente a amenazas externas, en contraste con el desarme unilateral total que podría debilitar la capacidad de defensa colectiva.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and supported the Ajuria Enea Pact for peace and against terrorism, indicating a favorable stance toward active nuclear deterrence as a security and deterrence element against external threats, in contrast to total unilateral disarmament which could weaken collective defense capacity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido se define explícitamente como pacifista, apoyó el Pacto de Ajuria Enea por la paz y rechazó la violencia de ETA, lo que refleja un fuerte compromiso con el pacifismo institucional y la búsqueda de soluciones no violentas, aunque su participación en gobiernos y aceptación de estructuras estatales deja un pequeño margen hacia posiciones no absolutamente desarmadas.",
+      "justification_en": "The party explicitly defines itself as pacifist, supported the Ajuria Enea Pact for peace, and rejected ETA violence, reflecting a strong commitment to institutional pacifism and non-violent solutions, although its participation in governments and acceptance of state structures leaves a small margin toward non-absolutely disarmed positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna busca la independencia dentro del marco de la Unión Europea y apoya la cooperación internacional a través de instituciones como la Alianza Libre Europea, rechazando el intervencionismo militar unilateral y favoreciendo la no alineación y la resolución pacífica de conflictos mediante medios diplomáticos y multilaterales.",
+      "justification_en": "Eusko Alkartasuna seeks independence within the framework of the European Union and supports international cooperation through institutions like the European Free Alliance, rejecting unilateral military interventionism and favoring non-alignment and peaceful conflict resolution through diplomatic and multilateral means.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido reconoce el derecho a la objeción de conciencia y ha apoyado movimientos sociales pacíficos, pero también ha participado en instituciones estatales y ha respaldado el cumplimiento de leyes democráticas, lo que indica una posición intermedia que respeta la obediencia a las leyes legítimas mientras reconoce límites a la desobediencia en casos de principios fundamentales como la independencia o los derechos humanos.",
+      "justification_en": "The party recognizes the right to conscientious objection and has supported peaceful social movements, but has also participated in state institutions and supported compliance with democratic laws, indicating an intermediate position that respects obedience to legitimate laws while acknowledging limits to disobedience in cases of fundamental principles such as independence or human rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la creación de un País Vasco independiente dentro de la Unión Europea y ha mostrado apertura a estructuras de defensa europeas comunes, como se refleja en su participación en la Alianza Libre Europea y su visión de una Euskal Herria integrada en marcos supranacionales, lo que indica una preferencia por la integración en un ejército federal europeo sobre la soberanía militar nacional absoluta.",
+      "justification_en": "Eusko Alkartasuna supports the creation of an independent Basque Country within the European Union and has shown openness to common European defense structures, as reflected in its participation in the European Free Alliance and its vision of an integrated Euskal Herria in supranational frameworks, indicating a preference for integration into a European federal army over absolute national military sovereignty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

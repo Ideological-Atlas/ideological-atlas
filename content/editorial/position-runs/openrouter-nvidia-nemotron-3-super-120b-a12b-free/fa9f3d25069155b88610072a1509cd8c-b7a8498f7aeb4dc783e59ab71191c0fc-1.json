@@ -1,0 +1,46 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la postura de Sortu respecto al futuro político del Sáhara Occidental, por lo que se infiere a partir de su enfoque en temas vascos y su alineación con movimientos de izquierda abertzale que priorizan la autodeterminación en su propio contexto, sin evidencia directa sobre este tema específico.",
+      "justification_en": "No information is provided in the material about Sortu's position on the political future of Western Sahara, so it is inferred from their focus on Basque issues and alignment with abertzale left movements that prioritize self-determination in their own context, without direct evidence on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza categóricamente la violencia política, incluyendo la de ETA, y aboga por vías exclusivamente pacíficas y políticas para lograr sus objetivos, lo que indica una posición claramente aislacionista en cuanto a la intervención militar o violenta en conflictos externos, aunque participa activamente en procesos democráticos y institucionales dentro de su entorno.",
+      "justification_en": "Sortu categorically rejects political violence, including that of ETA, and advocates exclusively peaceful and political channels to achieve its goals, indicating a clearly isolationist stance regarding military or violent intervention in external conflicts, although it actively participates in democratic and institutional processes within its own environment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No se encuentra en el material proporcionado ninguna mención explícita de Sortu sobre la salida de la Unión Europea, ya sea inmediata o tras acuerdos, por lo que se infiere una posición neutral a partir de su enfoque en la construcción de un Estado vasco dentro del marco europeo y su crítica a una Europa basada en intereses capitalistas, sin definir una postura concreta sobre el Brexit o procesos similares.",
+      "justification_en": "No explicit mention of Sortu's position on exiting the European Union, either immediately or after agreements, is found in the provided material, so a neutral stance is inferred from their focus on building a Basque state within a European framework and their critique of a Europe based on capitalist interests, without defining a concrete position on Brexit or similar processes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    }
+  }
+}

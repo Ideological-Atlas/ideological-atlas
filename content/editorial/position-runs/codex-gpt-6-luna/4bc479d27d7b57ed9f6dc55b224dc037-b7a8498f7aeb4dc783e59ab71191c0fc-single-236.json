@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La información disponible sitúa a Democracia Nacional en la extrema derecha y el nacionalismo identitario, pero no documenta una postura sobre el futuro del Sáhara Occidental. Esos rasgos no permiten inferir de forma fiable cuál de los dos polos prefiere; por eso la posición queda centrada y el margen es amplio.",
+      "justification_en": "The available information describes National Democracy as far right and identitarian nationalist, but does not document a position on the future of Western Sahara. Those traits do not reliably indicate which of the two positions it prefers, so the placement is centred and the uncertainty range is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

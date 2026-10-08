@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "818e7026f4e043fb8099abde10e77227": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya medidas de vivienda con enfoque en ayudas públicas y programas de acceso, como se refleja en sus propuestas electorales que incluyen ayudas al alquiler y rehabilitación, sin exigir ahorro previo como requisito indispensable. Esto indica una inclinación hacia la intervención pública en vivienda juvenil, aunque no llega a defender el 100% de avales públicos como única vía, manteniendo cierto equilibrio con otras políticas de fomento. La evidencia muestra su apoyo a políticas de vivienda con financiación pública y condiciones de accesibilidad, pero sin rechazar totalmente mecanismos de responsabilidad individual.",
+      "justification_en": "Canarian Coalition supports housing policies based on public aid and access programs, as seen in its electoral proposals including rental aid and rehabilitation, without requiring prior savings as an indispensable condition. This indicates a leaning toward public intervention in youth housing, though it does not advocate for 100% public guarantees as the sole solution, maintaining a balance with other promotion policies. The evidence shows support for housing policies with public funding and accessibility conditions, without fully rejecting individual responsibility mechanisms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

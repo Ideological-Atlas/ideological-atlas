@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8e043d8b655c4e7bb91900e6e04158e3": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de modernización económica y administrativa, especialmente durante su auge en la década de los ochenta, impulsando reformas que favorecieron la eficiencia y la adaptación a los cambios sociales y tecnológicos, aunque sin renunciar totalmente a la protección de ciertos elementos del patrimonio cultural en contextos específicos como Canarias o en políticas municipales donde equilibró desarrollo con conservación local.",
+      "justification_en": "The CDS supported economic and administrative modernization policies, especially during its peak in the nineteen eighties, promoting reforms that favored efficiency and adaptation to social and technological changes, while not completely rejecting the protection of certain cultural heritage elements in specific contexts such as the Canary Islands or in municipal policies where it balanced development with local conservation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

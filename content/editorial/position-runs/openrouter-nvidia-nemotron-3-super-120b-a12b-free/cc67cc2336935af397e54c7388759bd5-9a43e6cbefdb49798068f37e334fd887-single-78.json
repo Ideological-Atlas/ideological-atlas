@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como un partido progresista y defiende políticas de autonomía y descentralización, lo que implica una mayor redistribución de recursos y una mayor carga fiscal sobre quienes tienen mayor capacidad económica, alineándose con un impuesto progresivo sobre el valor catastral. Aunque también defiende la unidad de España y la monarquía, lo que limita su inclinación hacia políticas de izquierda más radicales, su historial de gobierno incluye acuerdos con fuerzas progresistas y apoyo a medidas sociales recientes como la ley de eutanasia y el 'sólo sí es sí', lo que refuerza su posición en el eje hacia la progresividad fiscal. El margen refleja incertidumbre debido a su pasado de oposición inicial a leyes sociales progresistas y su carácter centrista y federal, que no implica una adhesión plena a la fiscalidad redistributiva.",
+      "justification_en": "Canarian Coalition defines itself as a progressive party defending autonomy and decentralization, which implies greater redistribution and a higher tax burden on those with greater economic capacity, aligning with a progressive tax on cadastral value. Although it also defends Spanish unity and the monarchy, limiting its inclination toward more radical left-wing policies, its governing history includes agreements with progressive forces and support for recent social measures such as the euthanasia law and the 'only yes means yes' law, reinforcing its position toward fiscal progressivity. The margin reflects uncertainty due to its past opposition to progressive social laws and its centrist, federal character, which does not imply full adherence to redistributive taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

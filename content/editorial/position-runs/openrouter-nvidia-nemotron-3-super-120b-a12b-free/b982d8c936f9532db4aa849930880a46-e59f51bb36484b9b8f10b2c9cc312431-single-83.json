@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de consenso y negociación con otros partidos, tanto de izquierda como de derecha, para estabilizar gobiernos autonómicos y estatales, priorizando acuerdos sobre confrontación punitiva. Esto refleja una inclinación hacia la reparación y el diálogo frente al castigo proporcional, aunque sin abandonar completamente marcos legales establecidos. El margen izquierdo es mayor debido a la ambigüedad en su postura durante los gobiernos de coalición donde aceptó apoyos que incluían medidas de orden público y seguridad, generando dudas sobre su puro enfoque restaurativo.",
+      "justification_en": "The party supported consensus-building and negotiation with parties across the spectrum to stabilize regional and national governments, prioritizing agreements over punitive confrontation. This reflects a leaning toward repair and dialogue rather than proportional punishment, without fully abandoning established legal frameworks. The left margin is larger due to ambiguity in its stance during coalition governments where it accepted support that included public order and security measures, creating doubts about its purely restorative approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

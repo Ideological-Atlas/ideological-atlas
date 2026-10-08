@@ -11,12 +11,15 @@ import type { AnswerData, AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { useAxisInteraction } from '@/hooks/features/atlas/useAxisInteraction';
 
 interface AxisCardProps {
+  children?: React.ReactNode;
+  otherNotAnsweredLabel?: string;
   id?: string;
   axis: IdeologyAxis;
   onSave?: (uuid: string, data: AnswerUpdatePayload) => void;
   onDelete?: (uuid: string) => void;
   answerData?: AnswerData;
   otherAnswerData?: AnswerData;
+  ideologyJustification?: string;
   affinity?: number;
   viewerUsername?: string;
   targetUsername?: string;
@@ -29,12 +32,15 @@ interface AxisCardProps {
 }
 
 export function AxisCard({
+  children,
+  otherNotAnsweredLabel,
   id,
   axis,
   onSave,
   onDelete,
   answerData,
   otherAnswerData,
+  ideologyJustification,
   affinity,
   viewerUsername,
   targetUsername,
@@ -162,6 +168,7 @@ export function AxisCard({
 
       <div
         id={isTarget ? 'atlas-axis-slider' : undefined}
+        data-testid="axis-diagram"
         className={clsx(
           'relative z-10 px-2 pb-2 transition-opacity duration-300',
           state.isIndifferent && !otherAnswerData ? 'opacity-75' : '',
@@ -173,7 +180,10 @@ export function AxisCard({
           value={state.value}
           marginLeft={state.marginLeft}
           marginRight={state.marginRight}
-          bottomLabel={viewerUsername ? `@${viewerUsername}` : t('your_answer_label')}
+          bottomLabel={
+            !meHasAnswer ? t('draft_answer') : viewerUsername ? `@${viewerUsername}` : t('your_answer_label')
+          }
+          isDraft={!meHasAnswer}
           isIndifferent={state.isIndifferent}
           indifferentLabel={t('indifferent_status')}
           isNotAnswered={readOnly && !meHasAnswer}
@@ -183,7 +193,7 @@ export function AxisCard({
           otherMarginRight={otherAnswerData?.margin_right ?? undefined}
           otherIsIndifferent={themIsIndifferent}
           otherIsNotAnswered={showThemAsNotAnswered}
-          otherNotAnsweredLabel={t('not_answered_status')}
+          otherNotAnsweredLabel={otherNotAnsweredLabel ?? t('not_answered_status')}
           otherIndifferentLabel={t('indifferent_status')}
           topLabel={
             targetUsername
@@ -201,6 +211,19 @@ export function AxisCard({
           otherCustomColor={otherCustomColor}
         />
       </div>
+
+      {ideologyJustification && (meHasAnswer || themHasAnswer) && (
+        <aside
+          id={isTarget ? 'atlas-ideology-justification' : undefined}
+          className="border-primary/20 bg-primary/5 text-muted-foreground rounded-lg border px-4 py-3"
+        >
+          <p className="text-primary mb-1 text-xs font-bold tracking-wider uppercase">
+            {t('ideology_justification_label')}
+          </p>
+          <p className="text-sm leading-relaxed whitespace-pre-line">{ideologyJustification}</p>
+        </aside>
+      )}
+      {children}
     </div>
   );
 }

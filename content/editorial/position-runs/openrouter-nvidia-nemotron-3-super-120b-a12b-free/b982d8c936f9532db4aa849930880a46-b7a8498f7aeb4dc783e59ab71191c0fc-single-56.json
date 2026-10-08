@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó la integración de España en el euro y colaboró con gobiernos estatales tanto socialistas como del PP para formar gobierno, lo que indica una posición intervencionista moderada en asuntos internacionales y económicos, sin llegar al intervencionismo global extremo ni al aislamiento estricto. El margen refleja incertidumbre sobre el grado exacto de su intervencionismo en políticas exteriores más allá de lo económico y autonómico.",
+      "justification_en": "Democratic Convergence of Catalonia supported Spain's adoption of the euro and cooperated with both Socialist and PP governments at the state level to enable governance, indicating a moderate interventionist stance in international and economic affairs, without reaching extreme global interventionism or strict isolationism. The margin reflects uncertainty regarding the precise extent of their interventionism in foreign policy beyond economic and autonomous matters.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

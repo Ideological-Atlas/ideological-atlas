@@ -11,7 +11,7 @@ import type { Religion } from '@/lib/client/models/Religion';
 import type { Tag } from '@/lib/client/models/Tag';
 import type { SortOption } from '@/hooks/controllers/useEncyclopediaController';
 
-const TIPOS = ['doctrina', 'escuela', 'corriente', 'partido', 'movimiento', 'figura', 'régimen'] as const;
+const TIPOS = ['pensamiento', 'movimiento', 'organizacion', 'figura', 'regimen'] as const;
 const ALCANCES = ['universal', 'nacional', 'regional', 'sectorial'] as const;
 const EPOCAS = ['clásica', 'moderna', 'contemporánea', 'transhistórica'] as const;
 
@@ -22,7 +22,6 @@ interface EncyclopediaFiltersProps {
   onSortChange: (value: SortOption) => void;
   showFilters: boolean;
   onToggleFilters: () => void;
-  canCalculateAffinity: boolean;
   options: {
     countries: Country[];
     regions: Region[];
@@ -59,7 +58,6 @@ export function EncyclopediaFilters({
   onSortChange,
   showFilters,
   onToggleFilters,
-  canCalculateAffinity,
   options,
   filters,
   onFilterChange,
@@ -70,9 +68,7 @@ export function EncyclopediaFilters({
   const t = useTranslations('Encyclopedia');
   const tCommon = useTranslations('Common');
 
-  const sortOptions: SortOption[] = canCalculateAffinity
-    ? ['name_asc', 'name_desc', 'affinity_desc', 'affinity_asc']
-    : ['name_asc', 'name_desc'];
+  const sortOptions: SortOption[] = ['name_asc', 'name_desc'];
 
   const currentSortLabel = t(`sort_${sortBy}`);
 
@@ -93,7 +89,7 @@ export function EncyclopediaFilters({
           <Button
             variant="secondary"
             onClick={onToggleFilters}
-            className={showFilters ? 'bg-primary/20 border-primary' : ''}
+            className={`h-12 ${showFilters ? 'bg-primary/20 border-primary' : ''}`}
           >
             <span className="material-symbols-outlined mr-2">filter_list</span>
             {tCommon('filters')}
@@ -107,6 +103,7 @@ export function EncyclopediaFilters({
                 if (key) onSortChange(key);
               }}
               label={t('sort_label')}
+              className="h-12"
             />
           </div>
         </div>

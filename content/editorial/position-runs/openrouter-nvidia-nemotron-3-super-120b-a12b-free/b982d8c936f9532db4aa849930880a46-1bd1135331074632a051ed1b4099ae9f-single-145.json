@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó políticas de flexibilización laboral durante los gobiernos de Felipe González y José María Aznar, colaborando en reformas que impulsaron la adaptación del mercado laboral a las necesidades económicas, como se menciona en el material sobre su apoyo a medidas liberalizadoras y de control presupuestario. Aunque mantuvo una posición transversal que incluía sectores de izquierda y derecha, su tendencia general favoreció la flexibilidad sobre la rigidez estatutaria, sin llegar a posturas extremas de desregulación total. El margen refleja incertidumbre debido a la naturaleza transversal del partido y su adaptación a coaliciones de gobierno variadas.",
+      "justification_en": "Democratic Convergence of Catalonia supported labor flexibility during the Felipe González and José María Aznar governments, collaborating on reforms that adapted the labor market to economic needs, as noted in the material regarding its support for liberalizing and budgetary control measures. Although it maintained a transversal position including left and right sectors, its general tendency favored flexibility over statutory rigidity, without reaching extreme positions of total deregulation. The margin reflects uncertainty due to the party's transversal nature and its adaptation to varied governing coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

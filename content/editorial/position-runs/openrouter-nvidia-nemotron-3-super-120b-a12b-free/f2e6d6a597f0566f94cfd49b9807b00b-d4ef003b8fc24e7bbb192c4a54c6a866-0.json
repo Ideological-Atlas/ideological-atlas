@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, lo que implica un fuerte apoyo a la intervención pública en sanidad, incluyendo subvenciones para garantizar el acceso universal a especialidades médicas, especialmente en colectivos vulnerables, como se desprende de su participación en gobiernos progresistas y su alineación con coaliciones como Sumar.",
+      "justification_en": "Més-Compromís defines itself as a progressive, left-wing, ecologist and feminist organization, implying strong support for public intervention in healthcare, including subsidies to ensure universal access to medical specialties, especially for vulnerable groups, as evidenced by its participation in progressive governments and alignment with coalitions like Sumar.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido de izquierdas y progresista, Més-Compromís apoya políticas de salud pública basadas en la prevención colectiva y la responsabilidad social, lo que incluye el respaldo a la vacunación obligatoria en contextos de riesgo epidemiológico, coherente con su defensa de la salud como derecho universal y su acción en instituciones sanitarias valencianas.",
+      "justification_en": "As a left-wing and progressive party, Més-Compromís supports public health policies based on collective prevention and social responsibility, including backing mandatory vaccination in epidemiological risk contexts, consistent with its defense of health as a universal right and its action in Valencian health institutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís defiende un sistema sanitario público, universal y gratuito, como parte de su ideología progresista y de izquierdas, oponiéndose firmemente a modelos de aseguramiento voluntario individual que generen desigualdades en el acceso, tal como se refleja en su participación en gobiernos que han ampliado la cartera de servicios públicos y rechazado privatizaciones en sanidad.",
+      "justification_en": "Més-Compromís advocates for a public, universal and free healthcare system, as part of its progressive and left-wing ideology, firmly opposing individual voluntary insurance models that create inequalities in access, as reflected in its participation in governments that have expanded public service baskets and rejected healthcare privatizations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -75,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido rechaza el copago en la atención sanitaria como mecanismo que excluye a los sectores más vulnerables, defendiendo la gratuidad en el punto de uso como principio esencial de su modelo sanitario, alineado con su historial de oposición a tasas sanitarias y su defensa de la equidad en el acceso a la salud pública valenciana.",
+      "justification_en": "The party opposes healthcare co-payments as a mechanism that excludes the most vulnerable sectors, defending free-at-the-point-of-use care as an essential principle of its healthcare model, aligned with its history of opposition to health fees and its defense of equity in access to Valencian public health.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya explícitamente la medicina socializada, con gestión y provisión estatal, como eje central de su programa sanitario, rechazando cualquier modelo de mercado libre estricto en sanidad, conforme a su identidad de izquierdas, ecologista y su participación en gobiernos que han reforzado lo público frente a lo privado en salud.",
+      "justification_en": "Més-Compromís explicitly supports socialized medicine, with state management and provision, as a central axis of its healthcare program, rejecting any strict free-market model in healthcare, consistent with its left-wing, ecologist identity and its participation in governments that have strengthened public over private healthcare.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque defiende un sistema sanitario público fuerte, Més-Compromís ha apoyado en la práctica modelos de gestión descentralizada en la Generalidad Valenciana, con competencias transferidas a niveles locales y comarcales, lo que refleja un equilibrio entre coordinación estatal y autonomía territorial, sin llegar a una descentralización total ni a una centralización absoluta.",
+      "justification_en": "Although it advocates for a strong public healthcare system, Més-Compromís has supported in practice decentralized management models in the Valencian Government, with competencies transferred to local and comarcal levels, reflecting a balance between state coordination and territorial autonomy, without reaching either total decentralization or absolute centralization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido financia su propuesta sanitaria principalmente mediante impuestos generales progresivos, como parte de su ideología de izquierda y su rechazo a sistemas contributivos que puedan generar segmentación por capacidad de pago, coherente con su defensa de la solidaridad y la universalidad en el acceso a la salud.",
+      "justification_en": "The party finances its healthcare proposal mainly through progressive general taxes, as part of its left-wing ideology and its rejection of contributory systems that may generate segmentation by payment capacity, consistent with its defense of solidarity and universality in healthcare access.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís respeta la libertad terapéutica dentro del marco de la evidencia científica, pero no promueve activamente la inclusión de terapias alternativas sin respaldo científico en la cartera pública, priorizando los tratamientos basados en evidencia, aunque reconoce el valor de enfoques complementarios en contextos específicos y bajo supervisión profesional, sin llegar a rechazarlos ni a endosarlos formalmente.",
+      "justification_en": "Més-Compromís respects therapeutic freedom within the framework of scientific evidence, but does not actively promote the inclusion of alternative therapies without scientific backing in the public portfolio, prioritizing evidence-based treatments, while acknowledging the value of complementary approaches in specific contexts under professional supervision, without formally rejecting or endorsing them.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó tanto a gobiernos socialistas como al PP para formar gobierno a nivel estatal, colaborando en políticas de financiación autonómica y medidas liberalizadoras como la adopción del euro, lo que refleja una postura intermedia entre intervencionismo y liberalismo económico sin llegar a extremos de subsidies totales o nulos.",
+      "justification_en": "Democratic Convergence of Catalonia supported both socialist governments and the PP to form national government, collaborating on autonomous financing policies and liberalizing measures such as euro adoption, reflecting an intermediate stance between interventionism and economic liberalism without reaching extremes of total subsidies or no subsidies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

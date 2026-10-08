@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": -25,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de liberalización económica durante los gobiernos de Felipe González y José María Aznar, colaborando en medidas de control presupuestario y adopción del euro, lo que indica una posición favorable a la flexibilización del uso del suelo en contexto de desarrollo económico y autonomía financiera, aunque sin llegar a posturas de desregulación total debido a su identidad nacionalista y preocupaciones por el orden territorial catalán.",
+      "justification_en": "The party supported economic liberalization during the Felipe González and José María Aznar governments, collaborating on budget control measures and euro adoption, indicating a favorable stance toward land use flexibility in the context of economic development and financial autonomy, though not reaching total deregulation due to its nationalist identity and territorial order concerns in Catalonia.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

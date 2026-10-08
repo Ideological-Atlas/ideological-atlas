@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El CDS fue un partido centrista y liberal que buscaba equilibrar entre progresismo y moderación, sin una postura clara documentada sobre la regulación de prácticas laborales como los contratos no remunerados ni el voluntariado corporativo. Su ideología se centró en la reforma democrática y el centrismo político, pero no se pronunció explícitamente sobre este eje específico durante su trayectoria.",
+      "justification_en": "The CDS was a centrist and liberal party seeking to balance progressivism and moderation, with no documented stance on regulating unpaid internships or corporate volunteering. Its ideology focused on democratic reform and centrism, but it did not explicitly pronounce itself on this specific axis during its existence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

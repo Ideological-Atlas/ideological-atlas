@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "56212bbac9db4d8b92787c3754ffdeda": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política unitaria del valencianismo progresista, de izquierdas, ecologista y feminista, con un enfoque en la construcción nacional y popular de la Comunidad Valenciana, lo que indica una inclinación hacia una secesión blanda tras acuerdos y negociaciones, aunque con un componente fuerte de identidad nacional que justifica un valor negativo significativo pero no extremo.",
+      "justification_en": "Més-Compromís defines itself as a unitary political organization of progressive Valencianism, left-wing, ecologist and feminist, focused on the national and popular construction of the Valencian Community, indicating a leaning toward soft secession after agreements and negotiations, though with a strong national identity component justifying a significantly negative but not extreme value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "621a6e51d245420884770100767239ea": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad actúa dentro del marco del Estado español, participando en instituciones nacionales como el Congreso de los Diputados y el Parlamento Europeo, y formando parte de gobiernos autonómicos sin cuestionar la unidad estatal, lo que posiciona su postura hacia el federalismo como moderada pero con tendencia al centralismo relativo por su integración en estructuras estatales existentes.",
+      "justification_en": "The entity operates within the framework of the Spanish State, participating in national institutions such as the Congress of Deputies and the European Parliament, and forming part of autonomous governments without challenging state unity, positioning its stance toward federalism as moderate but with a tendency toward relative centralism due to its integration into existing state structures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "7646245f74f245988e8da7136c8fd836": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define explícitamente como organización feminista, ecologista y de izquierdas, con un enfoque en la separación de lo religioso y lo estatal, como se refleja en su participación en coaliciones progresistas como Sumar y Compromís, que promueven políticas laicas y de derechos civiles, lo que indica una posición fuertemente a favor de un gobierno estrictamente secular.",
+      "justification_en": "Més-Compromís explicitly defines itself as a feminist, ecologist and left-wing organization, with a focus on the separation of religious and state affairs, as reflected in its participation in progressive coalitions such as Sumar and Compromís, which promote secular policies and civil rights, indicating a strong position in favor of a strictly secular government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "7e4c620a61334a348a2438248264fa22": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como valencianista progresista y forma parte de coaliciones que incluyen fuerzas de izquierda estatal y ecologistas, reconociendo la diversidad nacional dentro de España y apoyando el derecho a la autodeterminación dentro del marco constitucional, lo que refleja una posición plurinacionalista moderada a fuerte, sin llegar al extremo por su participación en instituciones estatales.",
+      "justification_en": "The entity defines itself as progressive Valencianist and is part of coalitions that include statewide left-wing and ecologist forces, recognizing national diversity within Spain and supporting the right to self-determination within the constitutional framework, reflecting a moderate to strong plurinationalist position, not reaching the extreme due to its participation in state institutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "89e7702e669549b4a05999afa5d8f6a5": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís participa en coaliciones como Sumar y Compromís que abogan por una reforma profunda del Estado pero no por la abolición de la monarquía, y su enfoque está en cuestiones sociales, ecológicas y de identidad valenciana plutôt que en el régimen político, lo que indica una preferencia por la república como forma de Estado sin ser una posición extrema ni explícitamente proclamada.",
+      "justification_en": "Més-Compromís participates in coalitions such as Sumar and Compromís that advocate for a deep reform of the State but not for the abolition of the monarchy, and its focus is on social, ecological and Valencian identity issues rather than the political regime, indicating a preference for the republic as a form of State without being an extreme or explicitly proclaimed position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "9789892db3a04570a9aa349ebbc1f043": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya políticas de bienestar estatal, intervención pública en vivienda, sanidad y educación, como se refleja en su participación en gobiernos autonómicos y en su programa electoral, pero no defiende la abolición del Estado ni un Estado mínimo, lo que posiciona su visión como favorable a un Estado presente pero no omnipresente, con un sesgo leve hacia el intervencionismo moderado.",
+      "justification_en": "The entity supports welfare state policies, public intervention in housing, health and education, as reflected in its participation in autonomous governments and its electoral programme, but does not advocate for the abolition of the State nor a minimal State, positioning its view as favorable to a present but not omnipresent State, with a slight lean toward moderate interventionism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "a3cde7ad50e64154a2b042d47d0368d1": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "No hay evidencia en el material proporcionado de que Més-Compromís haya tomado una posición explícita sobre la duración de los mandatos políticos, pero su participación en coaliciones progresistas y su enfoque en la renovación interna y los congresos periódicos sugieren una apertura a la limitación de mandatos, aunque sin un compromiso firme, lo que justifica un valor ligeramente positivo con incertidumbre moderada.",
+      "justification_en": "There is no evidence in the provided material that Més-Compromís has taken an explicit stance on the duration of political mandates, but its participation in progressive coalitions and its focus on internal renewal and periodic congresses suggest an openness to term limits, though without a firm commitment, justifying a slightly positive value with moderate uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "aafefdc35a504a6095ae2acc3a3badf7": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad no ha expresado una posición explícita sobre la expulsión inmediata del monarca ni sobre esperar su retiro, pero su enfoque republicano moderado y su participación en coaliciones que no plantean la cuestión monárquica como central sugieren una preferencia por esperar cambios institucionales mediante vías democráticas plutôt que por acciones inmediatas, lo que justifica un valor positivo medio con incertidumbre.",
+      "justification_en": "The entity has not expressed an explicit stance on the immediate expulsion of the monarch versus waiting for their retirement, but its moderate republican stance and participation in coalitions that do not raise the monarchical question as central suggest a preference for awaiting institutional change through democratic means rather than immediate action, justifying a medium positive value with uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

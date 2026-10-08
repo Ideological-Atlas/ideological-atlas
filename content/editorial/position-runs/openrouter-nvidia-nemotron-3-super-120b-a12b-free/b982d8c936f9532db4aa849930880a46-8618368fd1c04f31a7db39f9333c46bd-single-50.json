@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos socialistas de Felipe González (1982-1996) y del PP de José María Aznar (1996-2004), CDC colaboró apoyando medidas de liberalización económica y control presupuestario, como la adopción del euro y la financiación autonómica, lo que indica una postura favorable a la flexibilidad laboral y al diálogo con el ejecutivo central, aunque sin llegar a posiciones extremas de desregulación total. Esta colaboración se basó en acuerdos como el Pacto del Majestic, que priorizó la gobernabilidad y la autonomía financiera sobre cambios estructurales en el mercado laboral.",
+      "justification_en": "During the socialist governments of Felipe González (1982-1996) and the PP under José María Aznar (1996-2004), CDC supported economic liberalization measures and budgetary control, including euro adoption and autonomous financing, indicating a favorable stance toward labor flexibility and dialogue with the central executive, without reaching extreme deregulation. This cooperation relied on agreements like the Majestic Pact, which prioritized governability and financial autonomy over structural labor market reforms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

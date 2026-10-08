@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0825f4c5d64c4169a8ad0963de195c04": {
+      "value": 17,
+      "margin_left": 31,
+      "margin_right": 54,
+      "provenance": "family",
+      "justification_es": "La entidad es descrita como liberal, rasgo que permite inferir una inclinación débil hacia el polo de mayor participación privada. El material no documenta posiciones sobre exploración espacial ni sobre quién debería controlarla, por lo que la inferencia es incierta y el margen es amplio, especialmente hacia el polo privatizador.",
+      "justification_en": "The party is described as liberal, which supports a weak inference toward the pole favouring greater private participation. The material documents no position on space exploration or who should control it, so this inference is uncertain and the margin is wide, especially toward the privatization pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

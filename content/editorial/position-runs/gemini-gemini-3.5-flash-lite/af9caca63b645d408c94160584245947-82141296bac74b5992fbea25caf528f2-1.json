@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 15,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Como fuerza de centroderecha y corte conservador fundada tras la transición, su ideología regionalista y liberal-conservadora se alinea de manera general con los marcos habituales de los partidos de su familia política respecto a la regulación de los grupos de interés, sin que conste en su documentación fundacional o histórica un posicionamiento programático explícito y detallado sobre la prohibición total de lobbies frente a la libertad absoluta de cabildeo. El margen refleja la ausencia de pronunciamientos específicos sobre este aspecto concreto en sus estatutos.",
+      "justification_en": "As a center-right and conservative force founded after the transition, its regionalist and liberal-conservative ideology aligns generally with the usual frameworks of its political family regarding the regulation of interest groups, without an explicit and detailed programmatic stance on a total ban of lobbies versus absolute lobbying freedom in its foundational or historical documentation. The margin reflects the absence of specific statements on this concrete aspect in its bylaws.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Enmarcado dentro del espectro de centroderecha y conservador, el partido mantiene posturas afines a las de su familia política en lo relativo a la organización económica y administrativa, aceptando los modelos mixtos de sostenimiento de las formaciones políticas vigentes en el Estado, donde se combinan las subvenciones públicas con aportaciones privadas. No existe en los textos fundacionales ni en sus portales oficiales una reivindicación de un sistema de financiación de partidos exclusivamente privado o exclusivamente público, lo que justifica la asignación moderada y el margen aplicado.",
+      "justification_en": "Framed within the center-right and conservative spectrum, the party maintains positions akin to those of its political family regarding economic and administrative organization, accepting mixed models for sustaining political formations as current in the State, combining public subsidies with private contributions. There is no claim for an exclusively private or exclusively public party funding system in its foundational texts or official portals, which justifies the moderate assignment and the applied margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

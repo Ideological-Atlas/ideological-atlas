@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "19f5eb37671b4f3299c998ee0c1d8e87": {
+      "value": -15,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición de respeto a la vida y no promovió la legalización del suicidio asistido durante su historia, como se desprende de su enfoque en temas nacionalistas, económicos y de gobernabilidad sin referencias a reformas en bioética o derechos al final de la vida. Su ideología liberal y nacionalista no incluyó este tema en su agenda política, priorizando la autonomía catalana y la estabilidad institucional sobre debates éticos controvertidos.",
+      "justification_en": "The party maintained a position respecting life and did not promote the legalization of assisted suicide during its history, as inferred from its focus on nationalist, economic, and governance issues without references to bioethical reforms or end-of-life rights. Its liberal and nationalist ideology did not include this topic in its political agenda, prioritizing Catalan autonomy and institutional stability over controversial ethical debates.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

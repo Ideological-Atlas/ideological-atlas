@@ -1,0 +1,48 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -15,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Unión de Centro Democrático reunió a diversas familias políticas procedentes del sector moderado del régimen anterior y figuras independientes. Debido a su composición mixta y la necesidad de articular la transición y la estabilidad institucional con herencias normativas previas, su posición se mantuvo prudente respecto a la limitación drástica de prerrogativas de agentes públicos, reflejando cautela ante demandas de responsabilidad estricta. El margen de incertidumbre responde a que el corpus factual no detalla debates específicos sobre esta regulación concreta.",
+      "justification_en": "The Union of the Democratic Centre brought together various political families originating from the moderate sector of the previous regime and independent figures. Due to its mixed composition and the need to articulate the transition and institutional stability with prior normative inheritances, its position remained cautious regarding the drastic limitation of public agents' prerogatives, reflecting wariness toward demands for strict liability. The uncertainty margin reflects that the factual corpus does not detail specific debates on this particular regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El partido agrupó a sectores moderados y contó con figuras militares de relevancia institucional en sus gobiernos para garantizar la transición y el control del orden público en un contexto complejo. Esto sitúa a la organización en una postura moderadamente proclive a mantener estructuras tradicionales de seguridad. El margen refleja la diversidad interna entre liberales y elementos procedentes del régimen anterior que integraban la coalición.",
+      "justification_en": "The party grouped moderate sectors and included military figures of institutional relevance in its governments to guarantee the transition and public order control in a complex context. This places the organization in a moderately inclined stance toward maintaining traditional security structures. The margin reflects the internal diversity between liberals and elements coming from the previous regime that integrated the coalition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material factual provisto no contiene referencias a debates sobre bases de datos genéticas o tratamiento de muestras forenses, un asunto tecnológicamente posterior al período de existencia de la coalición. Por pertenecer a una época de transición donde predominaban la construcción constitucional y los derechos políticos fundamentales, se adopta una posición neutral con amplio margen de incertidumbre debido a la falta total de fuentes directas sobre la materia.",
+      "justification_en": "The provided factual material contains no references to debates on genetic databases or forensic sample handling, an issue technologically subsequent to the coalition's period of existence. Belonging to a transitional era dominated by constitutional construction and fundamental political rights, a neutral position with a wide margin of uncertainty is adopted due to the total lack of direct sources on the subject.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    }
+  }
+}

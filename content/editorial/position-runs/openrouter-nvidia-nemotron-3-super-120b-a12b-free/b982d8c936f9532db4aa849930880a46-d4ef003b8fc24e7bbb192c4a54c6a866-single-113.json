@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó tanto a gobiernos socialistas como al PP para formar ejecutivo estatal, lo que indica una posición intermedia entre asegurar la gobernabilidad mediante acuerdos y respetar la autonomía de las decisiones individuales en materia de seguros, sin llegar a imponer una cobertura universal forzosa ni defender exclusivamente el aseguramiento voluntario individual.",
+      "justification_en": "The party supported both socialist and PP governments to form a state executive, indicating an intermediate position between securing governability through agreements and respecting individual autonomy in insurance decisions, without imposing universal compulsory coverage or exclusively defending voluntary individual insurance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

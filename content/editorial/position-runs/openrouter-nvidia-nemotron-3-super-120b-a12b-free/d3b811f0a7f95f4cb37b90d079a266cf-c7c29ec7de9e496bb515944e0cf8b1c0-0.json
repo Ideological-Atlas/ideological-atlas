@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El CDS no tuvo una posición explícita sobre la militarización de fronteras en su documentación disponible. Su ideología centrista y liberal, junto con su participación en gobiernos de coalición y su enfoque en políticas sociales y económicas, sugiere una postura equilibrada entre seguridad y derechos, sin inclinar claramente hacia la militarización ni hacia el control exclusivamente civil. Esta inferencia se basa en su perfil político general y en la ausencia de declaraciones concretas en el material proporcionado.",
+      "justification_en": "The CDS did not have an explicit position on border militarization in the available documentation. Its centrist and liberal ideology, along with its participation in coalition governments and focus on social and economic policies, suggests a balanced stance between security and rights, without clearly leaning toward militarization or exclusively civil control. This inference is based on its general political profile and the absence of concrete statements in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía una política de integración y regularización de inmigrantes, especialmente durante su participación en gobiernos autonómicos como Canarias, donde promovió políticas de acogida y acceso a servicios básicos. Su enfoque humanista y proeuropeo, alineado con la Internacional Liberal, favorecía vías legales sobre la expulsión inmediata, aunque sin llegar a defender una regularización masiva sin condiciones. Esto se refleja en su apoyo a la cohesión social y su rechazo a políticas punitivas en materia migratoria.",
+      "justification_en": "The CDS advocated for immigrant integration and regularization, particularly during its participation in regional governments such as the Canary Islands, where it promoted welcoming policies and access to basic services. Its humanist and pro-European stance, aligned with Liberal International, favoured legal pathways over immediate expulsion, though without advocating for mass regularization without conditions. This is reflected in its support for social cohesion and rejection of punitive migration policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyaba una concepción de la nacionalidad que equilibraba el nacimiento en el territorio con elementos de ascendencia, pero inclinándose hacia una visión más abierta y vinculada al territorio, especialmente en contextos de integración de comunidades como en Ceuta, Melilla y Canarias. Su participación en gobiernos autonómicos y su defensa de la cohesión social indican una preferencia por facilitar la nacionalidad por residencia, sin descartar totalmente el vínculo familiar, lo que se sitúa ligeramente a favor del territorio frente a la ascendencia pura.",
+      "justification_en": "The CDS supported a conception of nationality that balanced birth in the territory with elements of descent, but leaning toward a more open, territory-linked vision, especially in contexts of integrating communities such as in Ceuta, Melilla, and the Canary Islands. Its participation in regional governments and defence of social cohesion indicate a preference for facilitating nationality by residence, without fully discarding familial ties, placing it slightly in favour of territory over pure descent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró reticencia al refuerzo de barreras físicas en Ceuta y Melilla, favoreciendo invece soluciones basadas en la cooperación internacional y los derechos humanos. Su adhesión a la Internacional Liberal y su énfasis en políticas sociales y de integración sugieren una preferencia por la retirada o no ampliación de medidas como concertinas y muros, aunque sin llegar a abolirlas completamente. Esta postura se infiere de su línea progresista y su crítica a políticas duras de fronteras durante los años ochenta y noventa.",
+      "justification_en": "The CDS showed reluctance toward reinforcing physical barriers in Ceuta and Melilla, favouring instead solutions based on international cooperation and human rights. Its adherence to Liberal International and emphasis on social and integration policies suggest a preference for withdrawal or non-expansion of measures such as concertina wire and walls, without advocating their complete abolition. This stance is inferred from its progressive line and criticism of hard border policies during the eighties and nineties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -15,
+      "margin_left": 18,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El CDS nunca abogó por el cierre total de fronteras, ni siquiera en sus momentos más conservadores. Su ideología centrista y liberal, su pertenencia a la Internacional Liberal y su enfoque en la cooperación europea y los derechos humanos lo posicionan claramente a favor de fronteras permeables, aunque con regulación. Aunque en algunas etapas pactó con la derecha en temas de orden público, nunca llegó a apoyar el cierre total, lo que se refleja en su rechazo a políticas xenófagas y su defensa de la libre circulación dentro de marcos legales.",
+      "justification_en": "The CDS never advocated for total border closure, not even in its most conservative moments. Its centrist and liberal ideology, membership in Liberal International, and focus on European cooperation and human rights clearly position it in favour of permeable borders, albeit with regulation. Although it at times allied with the right on public order issues, it never supported total closure, as reflected in its rejection of xenophobic policies and defence of free movement within legal frameworks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 25,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía que el procesamiento de solicitudes de asilo debía realizarse principalmente en territorio nacional, respetando los compromisos internacionales pero priorizando el control estatal y la seguridad jurídica. Su enfoque liberal no excluía la cooperación, pero rechazaba externalizar funciones soberanas como el asilo a terceros países. Esta posición se infiere de su defensa del Estado de derecho, su participación en instituciones europeas y su rechazo a medidas que debilitaran la responsabilidad nacional en materia de protección internacional.",
+      "justification_en": "The CDS defended that asylum applications should be processed primarily on national territory, respecting international commitments but prioritizing state control and legal security. Its liberal approach did not exclude cooperation, but rejected outsourcing sovereign functions such as asylum to third countries. This stance is inferred from its defence of the rule of law, participation in European institutions, and rejection of measures that would weaken national responsibility in international protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    }
+  }
+}

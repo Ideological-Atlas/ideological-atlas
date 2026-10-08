@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La información disponible sitúa al partido en la extrema derecha y el nacionalismo identitario, pero no documenta una postura sobre el dinero en efectivo, la vigilancia fiscal ni el secreto bancario. Esos rasgos políticos no permiten deducir con seguridad una preferencia en este eje; por ello, la posición queda cerca del centro y el margen es amplio en ambas direcciones.",
+      "justification_en": "The available information places the party on the far right and within identity-based nationalism, but does not document a position on cash, tax surveillance, or bank secrecy. Those political traits do not reliably establish a preference on this axis, so the position remains near the centre with broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

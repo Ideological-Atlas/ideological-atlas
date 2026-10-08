@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se define como un partido nacionalista, progresista y de estructura federal, que defiende la autonomía dentro de España y rechaza la independencia. No existe en el material factual ninguna mención explícita a su posición sobre patentes farmacéuticas perpetuas o la abolición de la propiedad intelectual médica. Por tanto, no se puede inferir una postura clara en este eje, y se sitúa en el centro por ausencia de evidencia documental que la desplace hacia cualquiera de los extremos.",
+      "justification_en": "The Canarian Coalition defines itself as a nationalist, progressive, and federalist party defending autonomy within Spain and rejecting independence. The provided factual material contains no explicit mention of its stance on perpetual pharmaceutical patents versus abolition of medical intellectual property. Therefore, no clear position can be inferred on this axis, and it is placed at the center due to the absence of documentary evidence shifting it toward either extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

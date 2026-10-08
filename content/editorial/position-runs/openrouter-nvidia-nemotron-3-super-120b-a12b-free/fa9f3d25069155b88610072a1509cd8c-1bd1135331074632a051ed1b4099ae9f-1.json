@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu se adscribe a la izquierda abertzale y propone superar el sistema capitalista mediante la democracia participativa, lo que indica una preferencia por un modelo laboral más regulado y protector frente a la flexibilización total. Sus ponencias establecen objetivos como romper con el sistema capitalista y patriarcal, y construir una sociedad basada en la democracia participativa, lo que sugiere una inclinación hacia modelos laborales rígidos en lugar de la gig economy. La evidencia documental respalda esta posición, aunque no especifica detalles concretos sobre su postura frente al Estatuto de los Trabajadores o la uberización, por lo que se aplica un margen para reflejar incertidumbre en la precisión del posicionamiento.",
+      "justification_en": "Sortu adheres to the abertzale left and proposes overcoming the capitalist system through participatory democracy, indicating a preference for a more regulated and protective labor model over total flexibility. Its founding documents establish goals such as breaking with the capitalist and patriarchal system and building a society based on participatory democracy, suggesting an inclination toward rigid labor models rather than the gig economy. The documentary evidence supports this position, although it does not specify concrete details about its stance vis-à-vis the Workers' Statute or uberization, so a margin is applied to reflect uncertainty in the precision of the positioning.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve activamente la democracia participativa y la construcción de una sociedad basada en la solidaridad y los derechos colectivos, lo que implica un fuerte apoyo a la organización sindical y colectiva de los trabajadores. Sus ponencias mencionan explícitamente la lucha de masas, la lucha institucional y la lucha ideológica como vías para superar el capitalismo y el patriarcado, lo que indica una posición favorable a la sindicación como herramienta de emancipación colectiva. No hay evidencia de que apoye prohibiciones a la sindicación; por el contrario, su ideología abiertamente pro-trabajadora y anti-capitalista favorece la organización colectiva. El margen derecho es pequeño debido a la claridad de su postura a favor de la acción colectiva, mientras el izquierdo refleja cierta incertidumbre sobre si defiende la sindicación forzada.",
+      "justification_en": "Sortu actively promotes participatory democracy and the building of a society based on solidarity and collective rights, implying strong support for workers' unionization and collective organization. Its founding documents explicitly mention mass struggle, institutional struggle, and ideological struggle as means to overcome capitalism and patriarchy, indicating a favorable position toward unionization as a tool for collective emancipation. There is no evidence that it supports prohibitions on unionization; on the contrary, its openly pro-worker and anti-capitalist ideology favors collective organization. The right margin is small due to the clarity of its pro-collective action stance, while the left reflects some uncertainty about whether it advocates forced unionization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

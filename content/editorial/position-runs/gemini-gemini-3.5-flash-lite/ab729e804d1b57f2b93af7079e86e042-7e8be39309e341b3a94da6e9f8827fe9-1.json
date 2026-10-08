@@ -1,0 +1,69 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La organización política se centra exclusivamente en la reivindicación de infraestructuras y servicios para frenar la despoblación en la provincia de Teruel y en el ámbito de la España vaciada, sin pronunciarse sobre cuestiones relativas a la disuasión o el desarme nuclear. Ante la ausencia de material documental específico sobre política nuclear, se adopta una posición neutral y central debido a su naturaleza local y sectorial.",
+      "justification_en": "The political organization focuses exclusively on demanding infrastructure and services to halt depopulation in the province of Teruel and the wider empty Spain, without taking positions on nuclear deterrence or disarmament. Given the lack of specific documentation on nuclear policy, a central and neutral stance is adopted due to its local and sectoral nature.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El movimiento ciudadano y partido político no muestra posturas explícitas acerca del pacifismo institucional ni del militarismo expansivo, ya que su programa y su actividad parlamentaria se dirigen íntegramente a las demandas socioeconómicas territoriales. La neutralidad se establece por la falta absoluta de declaraciones de la entidad en este plano.",
+      "justification_en": "The citizen movement and political party shows no explicit positions regarding institutional pacifism or expansive militarism, as its program and parliamentary activity are entirely directed toward territorial socioeconomic demands. Neutrality is established due to the absolute lack of statements by the entity in this area.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes disponibles no contienen ninguna referencia a la política exterior, el intervencionismo militar o la neutralidad estatal, enfocándose únicamente en la gestión de servicios y la superación del aislamiento provincial. Por consiguiente, se sitúa en un punto medio por inopia documental sobre el eje de relaciones internacionales.",
+      "justification_en": "The available sources contain no reference to foreign policy, military interventionism, or state neutrality, focusing solely on the management of services and overcoming provincial isolation. Consequently, it is placed at a midpoint due to document paucity regarding the international relations axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://www.wikidata.org/wiki/Q6143433"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los estatutos, manifiestos y la trayectoria pública de la formación no abordan dilemas relacionados con la obediencia militar o la objeción de conciencia, estando circunscritos sus objetivos a la vertebración territorial y el reequilibrio regional. El valor refleja la ausencia total de debate ideológico institucional sobre esta materia.",
+      "justification_en": "The statutes, manifestos, and public trajectory of the formation do not address dilemmas related to military obedience or conscientious objection, with its objectives being limited to territorial structuring and regional rebalancing. The value reflects the total absence of institutional ideological debate on this matter.",
+      "sources": [
+        "https://teruelexiste.info/",
+        "https://es.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La agrupación de electores y posterior partido político limita su acción a la defensa de la provincia turolense y las áreas despobladas, sin entrar en debates sobre la integración militar europea o la soberanía militar nacional exclusiva. Por esta razón se mantiene un valor neutral con amplio margen de incertidumbre.",
+      "justification_en": "The grouping of electors and subsequent political party limits its action to the defense of the province of Teruel and depopulated areas, without entering into debates on European military integration or exclusive national military sovereignty. For this reason, a neutral value with a wide margin of uncertainty is maintained.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

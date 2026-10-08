@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": 15,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Unión de Centro Democrático agrupó diversas familias políticas como democristianos, liberales e independientes procedentes del sector moderado del régimen anterior, combinando elementos reformistas con un perfil de centro moderado que albergaba posturas conservadoras en su composición inicial y parlamentaria. El margen se debe a la heterogeneidad ideológica interna entre sus sectores democristianos y liberales progresistas.",
+      "justification_en": "The Union of the Democratic Centre grouped various political families such as Christian Democrats, liberals, and independents from the moderate sector of the previous regime, combining reformist elements with a moderate center profile that harbored conservative stances in its initial and parliamentary composition. The margin is due to internal ideological heterogeneity between its Christian democratic and progressive liberal sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    }
+  }
+}

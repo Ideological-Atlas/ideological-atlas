@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "735f1ff703385951b1b8509bc34db2e2",
+  "entity_uuid": "9d7f6d82c0655c4ab2756c78cbcf202b",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 15,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Dado que la coalición defiende la sanidad pública y el bienestar social de izquierdas, su postura tiende hacia el acceso universal a los medicamentos y la crítica de los abusos de las grandes farmacéuticas, situándose levemente hacia la limitación de patentes en favor de la salud pública, aunque el material facilitado no detalla una medida específica sobre la abolición total de la propiedad intelectual médica. El margen amplio refleja la falta de declaraciones explícitas sobre este extremo técnico exacto.",
+      "justification_en": "Given that the coalition defends public healthcare and left-wing social welfare, its stance tends towards universal access to medicines and criticism of major pharmaceutical abuses, placing it slightly towards limiting patents in favor of public health, although the provided material does not detail a specific measure on the total abolition of medical intellectual property. The wide margin reflects the lack of explicit statements on this exact technical extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://compromis.net"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La coalición se define firmemente por la defensa de los servicios públicos y la sanidad universal, habiendo participado en gobiernos autonómicos enfocados en revertir privatizaciones y recuperar la gestión pública de departamentos de salud. Esto la sitúa de forma clara en el polo de la exclusividad de gestión pública y en contra de los modelos basados en seguros privados. El margen estrecho responde a la consistencia de su programa y acción política en este ámbito.",
+      "justification_en": "The coalition is firmly defined by the defense of public services and universal healthcare, having participated in regional governments focused on reversing privatizations and recovering the public management of health departments. This places it clearly in the pole of exclusivity of public management and against models based on private insurance. The narrow margin responds to the consistency of its program and political action in this field.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://en.wikipedia.org/wiki/Coalició_Compromís",
+        "https://compromis.net"
+      ]
+    }
+  }
+}

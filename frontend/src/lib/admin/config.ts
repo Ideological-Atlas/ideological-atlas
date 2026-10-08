@@ -48,6 +48,13 @@ const descriptionFields: AdminField[] = [
 ];
 
 export const TAXONOMY_OPTIONS = {
+  entity_type: [
+    { value: 'pensamiento', label: 'Political thought' },
+    { value: 'movimiento', label: 'Movement' },
+    { value: 'organizacion', label: 'Organisation' },
+    { value: 'figura', label: 'Political figure' },
+    { value: 'regimen', label: 'Historical regime' },
+  ],
   tipo: [
     { value: 'doctrina', label: 'Doctrina' },
     { value: 'escuela', label: 'Escuela' },
@@ -171,6 +178,37 @@ export const ADMIN_RESOURCES: Record<AdminResourceKey, AdminResource> = {
       { name: 'color', label: 'Color', type: 'text' },
       { name: 'flag', label: 'Flag (S3 key)', type: 'text' },
       { name: 'background', label: 'Background (S3 key)', type: 'text' },
+      {
+        name: 'entity_type',
+        label: 'Connected-atlas type',
+        type: 'select',
+        options: TAXONOMY_OPTIONS.entity_type,
+        defaultValue: 'pensamiento',
+      },
+      { name: 'stage_label_es', label: 'Stage / period (ES)', type: 'text' },
+      { name: 'stage_label_en', label: 'Stage / period (EN)', type: 'text' },
+      { name: 'period_start', label: 'Period start', type: 'number' },
+      { name: 'period_end', label: 'Period end', type: 'number' },
+      {
+        name: 'profile_status',
+        label: 'Profile status',
+        type: 'select',
+        options: [
+          { value: 'borrador', label: 'Draft' },
+          { value: 'revisado', label: 'Reviewed' },
+          { value: 'publicado', label: 'Published' },
+          { value: 'retirado', label: 'Retired' },
+        ],
+        defaultValue: 'borrador',
+      },
+      { name: 'wikidata_id', label: 'Wikidata ID', type: 'text' },
+      { name: 'wikipedia_urls', label: 'Wikipedia URLs (JSON)', type: 'textarea' },
+      { name: 'image_alt_es', label: 'Image alt (ES)', type: 'text' },
+      { name: 'image_alt_en', label: 'Image alt (EN)', type: 'text' },
+      { name: 'image_source', label: 'Image source', type: 'text' },
+      { name: 'image_credit', label: 'Image credit', type: 'text' },
+      { name: 'image_license', label: 'Image licence', type: 'text' },
+      { name: 'image_is_editorial', label: 'Editorial image', type: 'boolean', defaultValue: true },
       { name: 'visible', label: 'Visible', type: 'boolean', defaultValue: true },
       { name: 'tipo', label: 'Kind', type: 'select', options: TAXONOMY_OPTIONS.tipo, defaultValue: 'doctrina' },
       {

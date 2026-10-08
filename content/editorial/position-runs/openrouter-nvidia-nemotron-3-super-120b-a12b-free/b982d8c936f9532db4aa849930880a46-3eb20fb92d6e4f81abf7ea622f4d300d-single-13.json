@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras y de control presupuestario durante los gobiernos de Felipe González y José María Aznar, colaborando en la incorporación de España al euro y en acuerdos como el Pacto del Majestic, lo que indica una disposición hacia políticas económicas de mercado y reformas financieras, aunque dentro del marco del Estado autonómico y sin advocate por la eliminación total del monopolio monetario estatal.",
+      "justification_en": "The party supported liberalizing measures and budgetary controls during the governments of Felipe González and José María Aznar, collaborating in Spain's adoption of the euro and agreements such as the Majestic Pact, indicating a disposition toward market-oriented economic policies and financial reforms, although within the framework of the autonomous state and without advocating for the complete abolition of the state monetary monopoly.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

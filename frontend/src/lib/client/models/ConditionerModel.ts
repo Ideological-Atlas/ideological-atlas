@@ -1,0 +1,22 @@
+/* generated using openapi-typescript-codegen -- do not edit */
+/* istanbul ignore file */
+/* tslint:disable */
+
+import type { ConditionerRuleModel } from './ConditionerRuleModel';
+export type ConditionerModel = {
+  uuid: string;
+  name: string;
+  description?: string | null;
+  type: string;
+  accepted_values?: Array<string> | null;
+  condition_rules?: Array<ConditionerRuleModel>;
+  source_axis_uuid?: string | null;
+  /**
+   * Derived context is active when the source axis answer is greater than this.
+   */
+  axis_min_value?: number | null;
+  /**
+   * Derived context is active when the source axis answer is lower than or equal to this.
+   */
+  axis_max_value?: number | null;
+};

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó consistentemente políticas de integración europea y cooperación transfronteriza mediante mecanismos civiles y administrativos, como el desarrollo del Estado autonómico y los acuerdos de financiación con el Gobierno central, rechazando enfoques militarizados. Su participación en gobiernos estatales y su rol en la adopción del euro reflejan una preferencia por el control fronterizo civil y administrativo sobre la militarización.",
+      "justification_en": "Democratic Convergence of Catalonia consistently supported European integration and cross-border cooperation through civil and administrative mechanisms, such as the development of the autonomous state and financial agreements with the central government, rejecting militarized approaches. Its participation in state governments and role in the euro adoption reflect a preference for civil/administrative border control over militarization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

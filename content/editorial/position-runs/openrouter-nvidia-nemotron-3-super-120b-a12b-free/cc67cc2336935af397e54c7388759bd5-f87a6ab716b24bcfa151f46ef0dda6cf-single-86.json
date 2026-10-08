@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "29e096cb836946f2a8dae8a96f21a8d6": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y ha apoyado leyes como la eutanasia y el 'solo sí es sí', lo que indica una posición favorable a la autonomía individual en cuestiones de derechos personales, incluyendo aspectos relacionados con el trabajo sexual. Sin embargo, su base incluye sectores conservadores y su discurso oficial no aborda explícitamente la prostitución, lo que genera incertidumbre sobre su postura concreta. Por tanto, se sitúa ligeramente a favor del trabajo sexual libre, pero con margen amplio hacia la abolición debido a la falta de declaraciones directas y la presencia de corrientes internas más tradicionales.",
+      "justification_en": "Canarian Coalition defines itself as progressive and has supported laws such as euthanasia and the 'only yes means yes' law, indicating a favorable stance toward individual autonomy in personal rights, including aspects related to sex work. However, its base includes conservative sectors and its official discourse does not explicitly address prostitution, creating uncertainty about its concrete position. Therefore, it is slightly in favor of free sex work, but with a wide margin toward abolition due to the lack of direct statements and the presence of more traditional internal currents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

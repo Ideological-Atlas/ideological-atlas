@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b661dacb304439e885940ed3a39f699": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, lo que indica una postura crítica frente a las grandes concentraciones de riqueza y una predisposición a gravar sucesiones importantes para financiar políticas redistributivas y de bienestar social, aunque sin llegar a posturas abolitionistas absolutas.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecologist and feminist organisation, indicating a critical stance towards large wealth concentrations and a predisposition to tax significant inheritances to fund redistributive and social welfare policies, though not reaching absolute abolitionist positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoya medidas de transparencia y lucha contra el fraude fiscal, coherente con su ideología progresista y de izquierdas, lo que indica una preferencia por mayor trazabilidad financiera, aunque sin pronunciamientos explícitos sobre la eliminación total del efectivo o el secreto bancario absoluto.",
+      "justification_en": "The party supports transparency measures and fight against tax fraud, consistent with its progressive and left-wing ideology, indicating a preference for greater financial traceability, though without explicit pronouncements on the total abolition of cash or absolute bank secrecy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como fuerza progresista y de izquierdas, Més-Compromís tiende a gravar los ingresos del capital, incluidos los alquileres, pero con matices por su enfoque en el acceso a la vivienda y políticas de alquiler social, lo que excluye tanto una tributación elevada como una exención total.",
+      "justification_en": "As a progressive and left-wing force, Més-Compromís tends to tax capital income, including rental income, but with nuances due to its focus on housing access and social rental policies, excluding both high taxation and total exemption.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "59cc433959e443a09d05011242661886": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís, como partido valencianista de izquierdas integrado en el Estado español, defiende la igualdad fiscal dentro del marco constitucional y se opone a regímenes forales o concertados que impliquen tratos diferenciados, aunque sin llegar a posturas jacobinas absolutas.",
+      "justification_en": "Més-Compromís, as a left-wing Valencianist party integrated into the Spanish State, defends fiscal equality within the constitutional framework and opposes foral or agreed regimes that imply differentiated treatment, though without reaching absolute Jacobinist positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoya la cooperación internacional en materia fiscal y la lucha contra los paraísos fiscales, lo que indica una posición favorable a medidas como el intercambio automático de información, aunque sin pronunciamientos explícitos sobre modelos universales tipo FATCA.",
+      "justification_en": "The party supports international cooperation in tax matters and the fight against tax havens, indicating a favourable position towards measures such as automatic information exchange, though without explicit pronouncements on universal FATCA-type models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís critica los regímenes fiscales privilegiados que benefician a residentes extranjeros sin contribuir proporcionalmente al gasto público, lo que indica una postura desfavorable hacia la expansión del estatus Non-Dom, aunque sin pronunciamientos explícitos sobre su abolición total.",
+      "justification_en": "Més-Compromís criticises privileged tax regimes that benefit foreign residents without contributing proportionally to public spending, indicating an unfavourable stance towards the expansion of Non-Dom status, though without explicit pronouncements on its total abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Aunque el partido apoya medidas ecológicas y de justicia territorial, no ha propuesto explícitamente un impuesto único sobre la tierra al estilo del georgismo, ni defiende la propiedad libre de cargas tributarias, situándose en una posición intermedia cercana a la neutralidad pero con ligera inclinación hacia la derecha del eje.",
+      "justification_en": "Although the party supports ecological and territorial justice measures, it has not explicitly proposed a single land tax in the Georgist style, nor does it defend property free of tax burdens, placing it in an intermediate position close to neutrality but with a slight inclination towards the right of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís favorece impuestos progresivos que redistribuyan la carga según la capacidad económica, lo que incluye el valor catastral de los inmuebles, y se opone a impuestos regresivos como el de capitación, aunque sin pronunciamientos específicos sobre su diseño exacto.",
+      "justification_en": "Més-Compromís favours progressive taxes that redistribute the burden according to economic capacity, which includes the cadastral value of real estate, and opposes regressive taxes such as the poll tax, though without specific pronouncements on its exact design.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

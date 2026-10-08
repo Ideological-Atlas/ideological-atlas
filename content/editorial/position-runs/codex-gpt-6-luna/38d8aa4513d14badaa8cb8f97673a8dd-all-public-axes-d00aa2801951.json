@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "af7a9babd39d5583b4c27583045109f4",
+  "entity_uuid": "38d8aa4513d14badaa8cb8f97673a8dd",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -18,
+      "margin_left": 24,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El cosmopolitismo afirma una comunidad moral compartida por toda la humanidad, pero el material no indica cómo debería regularse la violencia de pareja ni si corresponde una protección jurídica específica para las mujeres. Su universalismo permite inferir una leve preferencia por un régimen común; el margen es amplio porque esa cuestión concreta no está documentada.",
+      "justification_en": "Cosmopolitanism affirms a shared moral community encompassing all humanity, but the material does not say how intimate partner violence should be regulated or whether women should receive specific legal protection. Its universalism supports a slight inference toward a common legal regime; the margin is broad because this specific question is not documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Cosmopolitismo",
+        "https://en.wikipedia.org/wiki/Cosmopolitanism"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 57,
+      "margin_left": 20,
+      "margin_right": 29,
+      "provenance": "documented",
+      "justification_es": "La defensa de estándares morales universales, el respeto mutuo entre personas con creencias distintas y la tolerancia cultural respaldan el deber de tratar sin discriminación a quienes usan servicios abiertos al público. El material no establece una obligación legal concreta para proveedores, por lo que queda incertidumbre sobre cuánto de esa orientación debe imponerse jurídicamente.",
+      "justification_en": "The support for universal moral standards, mutual respect among people with differing beliefs, and cultural tolerance favours a duty to treat users of public services without discrimination. The material does not establish a specific legal obligation for providers, leaving uncertainty about how far that principle should be enforced by law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Cosmopolitismo",
+        "https://en.wikipedia.org/wiki/Cosmopolitanism"
+      ]
+    }
+  }
+}

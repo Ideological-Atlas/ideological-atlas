@@ -1,0 +1,100 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve una sociedad basada en la democracia participativa y la superación del sistema capitalista y patriarcal, lo que indica una preferencia por enfoques de reinserción y transformación social frente a penas permanentes. Su ideología de izquierda abertzale y sus ponencias que establecen objetivos como una Euskal Herria libre, socialista, feminista y euskaldún respaldan esta posición, aunque no se pronuncian explícitamente sobre la prisión permanente revisable.",
+      "justification_en": "Sortu promotes a society based on participatory democracy and overcoming the capitalist and patriarchal system, indicating a preference for reintegration and social transformation over permanent sentences. Its abertzale left ideology and its resolutions establishing goals such as a free, socialist, feminist and Basque-speaking Euskal Herria support this position, although they do not explicitly pronounce on reviewable permanent imprisonment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende la participación ciudadana y la democracia directa como base de su modelo político, lo que sugiere una apertura a mecanismos de acusación popular. Sus ponencias establecen la construcción de una sociedad basada en la democracia participativa, lo que implica un mayor rol de los ciudadanos en la vida política y jurídica, aunque no se pronuncian explícitamente sobre el monopolio de la acción penal.",
+      "justification_en": "Sortu defends citizen participation and direct democracy as the basis of its political model, suggesting an openness to popular accusation mechanisms. Its resolutions establish the construction of a society based on participatory democracy, implying a greater role for citizens in political and juridical life, although they do not explicitly pronounce on the monopoly of penal action.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve la democracia participativa y la movilización ciudadana como herramientas esenciales para la transformación social, lo que indica un fuerte apoyo al derecho de manifestación pública espontánea. Sus ponencias establecen como vía política la 'lucha de masas, la lucha institucional y la lucha ideológica', lo que respalda explícitamente el ejercicio de libertades de reunión yManifestación.",
+      "justification_en": "Sortu promotes participatory democracy and citizen mobilization as essential tools for social transformation, indicating strong support for the right to spontaneous public demonstration. Its resolutions establish as political avenues the 'mass struggle, institutional struggle and ideological struggle', which explicitly supports the exercise of freedoms of assembly and demonstration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu apuesta por la democracia participativa y el control social de las instituciones, lo que sugiere una preferencia por la politización de órganos como el Consejo del Poder Judicial bajo control democrático. Su ideología de izquierda abertzale y sus ponencias que establecen objetivos como la construcción de una sociedad basada en la democracia participativa respaldan esta posición, aunque no se pronuncian explícitamente sobre el modelo de selección judicial.",
+      "justification_en": "Sortu bets on participatory democracy and social control of institutions, suggesting a preference for the politicization of bodies like the Judicial Council under democratic control. Its abertzale left ideology and its resolutions establishing goals such as the construction of a society based on participatory democracy support this position, although they do not explicitly pronounce on the judicial selection model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende la democracia participativa y la toma de decisiones desde la base, lo que indica una apertura a mecanismos de elección directa de cargos públicos, incluidos los judiciales. Sus ponencias establecen objetivos como la construcción de una sociedad basada en la democracia participativa, lo que respalda una tendencia hacia la elección de jueces por sufragio universal, aunque no se pronuncian explícitamente sobre este mecanismo.",
+      "justification_en": "Sortu defends participatory democracy and decision-making from the grassroots, indicating an openness to direct election mechanisms for public offices, including judicial ones. Its resolutions establish goals such as the construction of a society based on participatory democracy, which supports a tendency toward election of judges by universal suffrage, although they do not explicitly pronounce on this mechanism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve una justicia orientada a la reparación del daño y la transformación social, alineada con su objetivo de superar el sistema capitalista y patriarcal mediante la democracia participativa. Sus ponencias establecen como vía la 'lucha de masas, la lucha institucional y la lucha ideológica', lo que indica una preferencia por la justicia restaurativa frente a la retributiva, aunque no se pronuncian explícitamente sobre este contraste.",
+      "justification_en": "Sortu promotes a justice oriented toward repairing harm and social transformation, aligned with its goal of overcoming the capitalist and patriarchal system through participatory democracy. Its resolutions establish as avenues the 'mass struggle, institutional struggle and ideological struggle', indicating a preference for restorative justice over retributive justice, although they do not explicitly pronounce on this contrast.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu no se pronuncia explícitamente sobre la duración de los mandatos judiciales, pero su enfoque en la democracia participativa y el control social sugiere una apertura a mecanismos de revocabilidad y rendición de cuentas. No hay evidencia en el material proporcionado que respalde una posición clara a favor de la vitalicia o la revocable, por lo que se asigna un valor leve hacia la derecha con amplio margen de incertidumbre.",
+      "justification_en": "Sortu does not explicitly pronounce on the duration of judicial mandates, but its focus on participatory democracy and social control suggests an openness to mechanisms of revocability and accountability. There is no evidence in the provided material supporting a clear position in favor of life tenure or revocable tenure, so a slight lean toward the right is assigned with a wide uncertainty margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

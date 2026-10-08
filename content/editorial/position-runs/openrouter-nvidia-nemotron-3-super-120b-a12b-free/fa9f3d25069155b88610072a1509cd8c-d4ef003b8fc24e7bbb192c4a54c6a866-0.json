@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu propone un modelo de Estado vasco socialista que incluye la superación del sistema capitalista y la construcción de una sociedad basada en la democracia participativa, lo que implica una visión de salud pública como bien común financiada colectivamente, aunque no especifica explícitamente subvenciones a todas las especialidades médicas. Su enfoque en la equidad y la atención universal sugiere una inclinación hacia la financiación pública amplia, pero sin afirmación directa de cobertura total sin excepciones.",
+      "justification_en": "Sortu advocates for a socialist Basque state aiming to overcome capitalism and build a society based on participatory democracy, implying a vision of public health as a common good funded collectively, though it does not explicitly state subsidies for all medical specialties. Its emphasis on equity and universal care suggests a leaning toward broad public financing, but without a direct claim of total coverage without exceptions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza categóricamente la violencia y apuesta por vías institucionales y democráticas para alcanzar sus objetivos, lo que incluye una visión colectivista de la salud. Aunque no se pronuncia explícitamente sobre la vacunación obligatoria, su ideología de izquierda abertzale y su énfasis en la responsabilidad social y la protección colectiva sugieren una preferencia por medidas de salud pública que priorizan el bien común sobre la elección individual absoluta, especialmente en contextos de riesgo colectivo.",
+      "justification_en": "Sortu categorically rejects violence and advocates for institutional and democratic means to achieve its goals, which includes a collectivist vision of health. While it does not explicitly pronounce on mandatory vaccination, its abertzale left ideology and emphasis on social responsibility and collective protection suggest a preference for public health measures that prioritize the common good over absolute individual choice, especially in contexts of collective risk.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El programa de Sortu incluye la construcción de una sociedad totalmente diferente basada en la democracia participativa y la superación del sistema capitalista y patriarcal, lo que implica una visión de la salud como derecho universal garantizado por el Estado. Aunque no detalla mecanismos de financiación, su adscripción al socialismo y su rechazo al neoliberalismo sugieren una preferencia por modelos de cobertura universal obligatoria, en contraste con aseguramientos voluntarios individuales asociados a lógicas de mercado.",
+      "justification_en": "Sortu's program includes building a totally different society based on participatory democracy and overcoming the capitalist and patriarchal system, implying a vision of health as a universal right guaranteed by the State. While it does not detail financing mechanisms, its adherence to socialism and rejection of neoliberalism suggest a preference for models of universal mandatory coverage, in contrast to individual voluntary insurance associated with market logics.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu plantea la necesidad de romper con el sistema capitalista y patriarcal y construir una sociedad basada en la democracia participativa, lo que incluye una concepción de la sanidad como bien común libre de barreras económicas de acceso. Aunque no menciona explícitamente el copago, su ideología socialista y su énfasis en la equidad y la inclusión sugieren una oposición a mecanismos de pago directo que puedan generar desigualdades en el acceso a la atención sanitaria.",
+      "justification_en": "Sortu advocates breaking with the capitalist and patriarchal system and building a society based on participatory democracy, which includes a conception of healthcare as a common good free of economic barriers to access. While it does not explicitly mention copayments, its socialist ideology and emphasis on equity and inclusion suggest opposition to direct payment mechanisms that could create inequalities in access to healthcare.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu propone explícitamente la superación del sistema capitalista y la construcción de una sociedad totalmente diferente basada en la democracia participativa, con objetivos de una Euskal Herria libre, socialista, feminista y euskaldún. Esta visión anticapitalista y pro-estado socialista implica una fuerte inclinación hacia la medicina socializada, donde la gestión y provisión sanitaria son responsabilidad del Estado, en contraste con un mercado libre sanitario estricto que dependería de mecanismos de lucro y competencia.",
+      "justification_en": "Sortu explicitly proposes overcoming the capitalist system and building a totally different society based on participatory democracy, with goals of a free, socialist, feminist, and Basque-speaking Basque Country. This anti-capitalist and pro-socialist state vision implies a strong inclination toward socialized medicine, where healthcare management and provision are state responsibilities, in contrast to a strict free-market healthcare system dependent on profit and competition mechanisms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque Sortu apuesta por un Estado vasco socialista, su énfasis en la democracia participativa, la mobilización popular y la construcción desde abajo sugiere una preferencia por modelos descentralizados de gestión sanitaria que empoderen a las comunidades locales. Sin embargo, su adscripción al socialismo y su visión de un Estado vasco unitario también implican ciertos elementos de coordinación central, lo que resulta en una posición intermedia ligeramente inclinada hacia la descentralización, pero sin llegar a la totalidad.",
+      "justification_en": "Although Sortu advocates for a socialist Basque state, its emphasis on participatory democracy, popular mobilization, and building from below suggests a preference for decentralized healthcare management models that empower local communities. However, its adherence to socialism and vision of a unitary Basque State also imply certain central coordination elements, resulting in a moderately decentralized-leaning intermediate position, but not reaching total decentralization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -65,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza el sistema capitalista y propone una sociedad socialista donde los recursos se ponen al servicio del bien común. Aunque no especifica el mecanismo de financiación sanitaria, su ideología de izquierda abertzale y su énfasis en la equidad y la responsabilidad colectiva sugieren una preferencia por la financiación vía impuestos generales, en contraste con los sistemas de seguros sociales tipo Bismarck que vinculan derechos a contribuciones individuales y pueden generar segmentación.",
+      "justification_en": "Sortu rejects the capitalist system and proposes a socialist society where resources serve the common good. While it does not specify the healthcare financing mechanism, its abertzale left ideology and emphasis on equity and collective responsibility suggest a preference for financing via general taxes, in contrast to Bismarck-style social insurance systems that link entitlements to individual contributions and may create segmentation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 20,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Sortu no menciona explícitamente las terapias alternativas o la homeopatía en su programa político. Su enfoque está centrado en la independencia nacional, el socialismo, el feminismo y la lengua euskara, sin abordar temas de política sanitaria específica como la inclusión de prácticas no convencionales. Dado que no hay evidencia de rechazo ni de apoyo a terapias alternativas, se infiere una posición neutral-leaning hacia la evidencia científica, pero sin un compromiso explícito con la exclusividad de esta última.",
+      "justification_en": "Sortu does not explicitly mention alternative therapies or homeopathy in its political program. Its focus is on national independence, socialism, feminism, and the Basque language, without addressing specific health policy issues such as the inclusion of non-conventional practices. Since there is no evidence of either rejection or support for alternative therapies, a neutral-leaning position toward evidence-based medicine is inferred, but without an explicit commitment to the exclusivity of the latter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

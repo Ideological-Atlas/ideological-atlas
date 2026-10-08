@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "El material no menciona ninguna postura de Convergència Democràtica de Catalunya respecto a la disuasión nuclear o el desarme unilateral. El partido se centró en el nacionalismo catalán, el liberalismo y la gobernabilidad autonómica, sin referencias documentadas a políticas nucleares. Por tanto, no se puede inferir una posición clara en este eje.",
+      "justification_en": "The material does not mention any stance of Democratic Convergence of Catalonia regarding nuclear deterrence or unilateral disarmament. The party focused on Catalan nationalism, liberalism, and autonomous governance, with no documented references to nuclear policy. Therefore, no clear position can be inferred on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6003d063f3f34d7abf49be13bedd70c5": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha tomado una posición explícita sobre el retorno forzoso de talento ni el laissez-faire en movilidad científica, pero su ideología progresista y su apoyo a políticas de cohesión social y desarrollo regional sugieren una inclinación moderada hacia medidas que fomenten la retención y atracción de talento mediante incentivos y estructuras de apoyo, más que hacia la absoluta libertad de mercado o la coerción estatal. Su enfoque en la autonomía y el desarrollo equilibrado de las islas indica una preferencia por políticas activas pero no impositivas.",
+      "justification_en": "The Canarian Coalition has not taken an explicit stance on forced talent return versus laissez-faire in scientific mobility. However, its progressive ideology and support for social cohesion and regional development policies suggest a moderate inclination toward measures that encourage talent retention and attraction through incentives and support structures, rather than pure market freedom or state coercion. Its focus on autonomy and balanced island development indicates a preference for active but non-impositional policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

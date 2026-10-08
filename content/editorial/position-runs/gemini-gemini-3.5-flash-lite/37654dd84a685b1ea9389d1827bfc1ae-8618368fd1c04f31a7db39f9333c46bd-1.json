@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "57b69480b90949e5b73cea87a0c12808": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como federación de partidos de izquierdas definida como socialista y con fuerte influencia del Partido Comunista de España, la organización defiende de manera histórica la tributación progresiva y el refuerzo de la imposición sobre el patrimonio, las grandes fortunas y las herencias con el fin de redistribuir la riqueza. La opción elegida refleja claramente este compromiso tradicional con la fiscalidad progresiva sobre el capital acumulado. El margen de incertidumbre responde a que el peso programático exacto de estas figuras tributarias varía según los pactos electorales y alianzas adoptadas en cada etapa histórica.",
+      "justification_en": "As a left-wing federation of parties defined as socialist and strongly influenced by the Communist Party of Spain, the organization historically defends progressive taxation and the strengthening of taxes on wealth, large fortunes, and inheritances to redistribute wealth. The chosen value clearly reflects this traditional commitment to progressive taxation on accumulated capital. The margin of uncertainty accounts for how the exact programmatic weight of these tax figures varies depending on electoral pacts and alliances adopted across different historical periods.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "680a0821816d400bba7b0f6b1c6e84a8": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Enmarcada dentro de la familia política de la izquierda anticapitalista, socialista y ecologista, la organización mantiene una postura crítica frente a la desregulación económica estricta, priorizando normativas de protección social y ambiental. Aunque históricamente ha mostrado reparos críticos con determinados aspectos de la arquitectura institucional comunitaria de la Unión Europea, su marco general de actuación aboga por la intervención pública y el mantenimiento de estándares regulatorios estrictos frente al libre mercado desregulado. El margen se debe a la evolución de sus posiciones europeístas desde un rechazo frontal inicial hacia una actitud más integrada pero crítica en coaliciones posteriores.",
+      "justification_en": "Framed within the political family of the anti-capitalist, socialist, and ecologist left, the organization maintains a critical stance against strict economic deregulation, prioritizing social and environmental protection regulations. Although it has historically shown critical reservations regarding certain aspects of the European Union's institutional architecture, its general framework advocates for public intervention and the maintenance of strict regulatory standards against deregulated free markets. The margin reflects the evolution of its pro-European positions from an initial frontal rejection to a more integrated yet critical attitude in later coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "844a27f801744ad1af2c6b59747d9738": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "La organización no ha propugnado tradicionalmente la salida de la moneda común europea durante su etapa consolidada como federación de partidos, operando dentro del marco de la Unión Económica y Monetaria, a pesar de sus profundas críticas a las políticas de austeridad impuestas desde las instituciones europeas. Su enfoque se ha centrado en reformar las políticas económicas y fiscales comunitarias más que en el abandono del euro. El margen de incertidumbre contempla los debates internos de sectores más radicales acerca de la soberanía monetaria nacional frente a la disciplina comunitaria.",
+      "justification_en": "The organization has not traditionally advocated for leaving the European common currency during its consolidated stage as a federation of parties, operating within the framework of the Economic and Monetary Union, despite its deep criticisms of austerity policies imposed by European institutions. Its focus has centered on reforming community economic and fiscal policies rather than abandoning the euro. The margin of uncertainty accounts for internal debates among more radical factions regarding national monetary sovereignty versus community discipline.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "a0690f4426924101ad13eeb9d9d5a259": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Definida formalmente en sus estatutos como una formación socialista y anticapitalista impulsada originalmente por el Partido Comunista de España, la organización promueve la primacía del sector público, la intervención estatal en la economía y la socialización o control público de sectores estratégicos frente al dogma de la propiedad privada absoluta. El valor asignado refleja esta orientación colectivista moderada por su participación en gobiernos de coalición pluripartidistas de carácter socialdemócrata y progresista. El margen refleja la dualidad entre sus bases programáticas anticapitalistas y su práctica institucional de gestión dentro de una economía de mercado.",
+      "justification_en": "Formally defined in its statutes as a socialist and anti-capitalist formation originally promoted by the Communist Party of Spain, the organization promotes the primacy of the public sector, state intervention in the economy, and the socialization or public control of strategic sectors against the dogma of absolute private property. The assigned value reflects this collectivist orientation moderated by its participation in multi-party coalition governments of a social-democratic and progressive nature. The margin reflects the duality between its anti-capitalist programmatic foundations and its institutional management practice within a market economy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "a2276a7e8cdd4879b085f84e296c63ed": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Ante las crisis financieras, la federación ha abogado sistemáticamente por la intervención pública, la exigencia de responsabilidades a los operadores financieros privados y la protección de los recursos públicos frente a la asunción exclusiva de pérdidas por parte de los depositantes o contribuyentes sin control estatal. Su posición rechaza los modelos basados en la asunción de costes internos por los usuarios o acreedores pequeños sin la debida tutela y rescate público de lo social. El margen se debe a la modulación de sus propuestas durante su etapa de integración en gobiernos de coalición más amplios a nivel nacional.",
+      "justification_en": "In the face of financial crises, the federation has systematically advocated for public intervention, demanding accountability from private financial operators, and protecting public resources against the exclusive assumption of losses by depositors or small contributors without state control. Its position rejects models based on internal bail-ins without proper oversight and public rescue of social interests. The margin is due to the modulation of its proposals during its phase of integration into broader coalition governments at the national level.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "c1f2c1749cae41c1974b128a6fbab671": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como fuerza federalista y de izquierdas, la organización rechaza frontalmente la competencia fiscal entre los diferentes territorios o comunidades autónomas, abogando por unos criterios fiscales comunes, homogéneos y coordinados que eviten la elusión fiscal y el 'dumping' entre regiones dentro del Estado. Esta postura busca garantizar la financiación adecuada de los servicios públicos esenciales en todo el territorio. El margen estrecho refleja la solidez y constancia de este planteamiento en su programa fiscal histórico.",
+      "justification_en": "As a federalist and left-wing force, the organization frontally rejects tax competition among different territories or autonomous communities, advocating for common, homogeneous, and coordinated tax criteria to prevent tax avoidance and dumping among regions within the State. This stance seeks to guarantee adequate funding for essential public services across the entire territory. The narrow margin reflects the solidity and consistency of this approach in its historical fiscal program.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "c776916a17234198ab458881f269499b": {
+      "value": 90,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La trayectoria ideológica de la formación, anclada en la tradición comunista y socialista, defiende con firmeza el control público y estatal de la economía, la soberanía monetaria ejercida a través de instituciones públicas y la regulación estricta del sistema financiero, rechazando cualquier forma de moneda privada o descentralizada desregulada al margen del Estado. El valor elevado responde a su defensa tradicional de la banca pública y el control estatal de la moneda. El margen existente contempla la aceptación pragmática del marco financiero europeo vigente sin alterar sus principios generales.",
+      "justification_en": "The ideological trajectory of the formation, anchored in the communist and socialist tradition, firmly defends public and state control of the economy, monetary sovereignty exercised through public institutions, and strict regulation of the financial system, rejecting any form of unregulated private or decentralized currency outside the state. The high value responds to its traditional defense of public banking and state control of currency. The existing margin allows for the pragmatic acceptance of the current European financial framework without altering its general principles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "d2920ef142a2491db709c3df8125c120": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La federación ha hecho de la defensa del incremento sostenido del Salario Mínimo Interprofesional fijado por ley y la intervención estatal en las relaciones laborales uno de sus pilares fundamentales de acción política y sindical, especialmente a través de su participación en el Ministerio de Trabajo y en los sucesivos gobiernos de coalición. Su enfoque prioriza la norma estatal protectora frente a la desregulación de la negociación colectiva. El margen reducido denota la absoluta centralidad de esta reivindicación en su práctica institucional.",
+      "justification_en": "The federation has made the defense of the sustained increase of the legally established Minimum Wage and state intervention in labor relations one of the fundamental pillars of its political and trade union action, especially through its participation in the Ministry of Labor and successive coalition governments. Its approach prioritizes protective state regulation over the deregulation of collective bargaining. The reduced margin denotes the absolute centrality of this demand in its institutional practice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    }
+  }
+}

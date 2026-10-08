@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La coalición Sumar se define por un programa de defensa de los derechos laborales y sociales, destacando en su acción gubernamental y su plataforma la centralidad del empleo y la intervención pública en la economía, lo que se alinea fuertemente con la protección del trabajador desde el ámbito estatal frente a planteamientos liberales o de desregulación del sector público. El margen de incertidumbre responde a que, aunque priorizan la intervención social y la regulación laboral, operan dentro de una economía mixta de mercado europea y no plantean la supresión completa de la empresa privada, sino una fuerte tutela pública y ampliación de derechos sociales.",
+      "justification_en": "The Sumar coalition is defined by a program advocating for labor and social rights, emphasizing in its governmental action and platform the centrality of employment and public intervention in the economy, closely aligning with state protection for workers against liberal or deregulation approaches. The margin of uncertainty reflects that while they prioritize social intervention and labor regulation, they operate within a European mixed market economy and do not advocate for the complete abolition of private enterprise, but rather strong public oversight and expansion of social rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 15,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sumar se integra en la política institucional de la Unión Europea y apoya la participación en el marco comunitario, aunque muestra matices críticos respecto al gasto militar de la OTAN y defiende posiciones de paz internacional en su programa. No promueve el aislacionismo económico ni la autarquía, sino la integración en el bloque europeo con un enfoque progresista y de cooperación internacional. El margen se debe a la diversidad de sensibilidades de los partidos que integran la coalición en materia de política exterior y defensa, donde conviven posturas europeístas con sectores más críticos con las alianzas militares occidentales.",
+      "justification_en": "Sumar integrates into the institutional politics of the European Union and supports participation within the communitarian framework, although it displays critical nuances regarding NATO military spending and advocates for international peace positions in its program. It does not promote economic isolationism or autarky, but rather integration into the European bloc with a progressive approach and international cooperation. The margin is due to the diversity of sensitivities among the parties making up the coalition regarding foreign policy and defense, where pro-European stances coexist with sectors more critical of Western military alliances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    }
+  }
+}

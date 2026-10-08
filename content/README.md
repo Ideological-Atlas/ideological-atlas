@@ -1,112 +1,164 @@
-# Content fixtures
+# Contenido del atlas conectado
 
-`fixtures/` is the source of truth for the catalog. The Lambda artifact only ships code, so the
-content is imported from here:
+La fuente de verdad del nuevo catálogo es `fixtures/13_connected_catalogue.json`: entidades, perfiles, relaciones y fuentes independientes. `fixtures/media-manifest.json` asigna explícitamente cada medio, con sus metadatos y hash. Los originales y miniaturas están en `fixtures/connected-media/`.
 
-```bash
-make seed              # local DynamoDB
-make seed-production   # deployed stack (also creates the superuser)
+## Perfiles completos de comparación
+
+`backend/scripts/generate_complete_profiles.py` materializa un perfil general para cada entidad activa (305 entidades; 306 perfiles publicados porque Thatcher conserva dos etapas) y completa cada perfil con los 280 ejes de las definiciones heredadas. Los valores, márgenes y estados de indiferencia se conservan; las posiciones nuevas llevan la fuente `legacy-fixture-positions` y una justificación breve bilingüe trazable a `06_axis_definitions.json`. El texto largo de esa fixture permanece archivado porque no cabe dentro del límite de 400 KB de un ítem de DynamoDB.
+
+Estos perfiles están disponibles para comparar, pero son provisionales: la etiqueta de interpretación y la nota editorial exigen sustituir cada fila por fuentes documentales antes de presentar una revisión histórica como definitiva. Las cinco asignaciones introducidas para etapas conectadas sin identidad legacy directa están declaradas explícitamente en el script y requieren una revisión específica. La generación es idempotente y no modifica respuestas personales.
+
+## Respuestas contextuales
+
+`backend/scripts/generate_context_assessments.py` revisa secuencialmente las 35 preguntas contextuales reales (las cuatro visibles y las 31 históricamente ocultas) para cada perfil publicado. Cada decisión se guarda en un checkpoint independiente y solo se considera `answered` cuando el modelo devuelve una opción válida y cita una fuente ya asociada a la entidad o a la etapa; en otro caso queda como `not_applicable` o `no_evidence`. El proceso es reanudable y no inventa valores:
+
+```sh
+python backend/scripts/generate_context_assessments.py --check
+python backend/scripts/generate_context_assessments.py --pilot --dry-run
+python backend/scripts/generate_context_assessments.py --limit 5
+python backend/scripts/generate_context_assessments.py                 # las 481 etapas, 16.835 preguntas
+python backend/scripts/generate_context_assessments.py --apply          # solo con la fixture completa
 ```
 
-Entries keep the `pk` values of the original export because `06_axis_definitions.json` and
-`07_conditioner_definitions.json` reference axes and conditioners by that number. Never renumber
-them; delete or add entries instead. The importer maps `pk` to the `uuid` stored in DynamoDB.
+La comparación conectada devuelve solo las decisiones `answered`, incluidas las preguntas que siguen `visible: false` en el cuestionario general, y permite que el usuario responda esas preguntas comparables. Las decisiones resueltas se incorporan a la afinidad mediante el modificador existente, con sus límites positivo y negativo. `populate_context_answers.py` queda como compatibilidad del material legacy; no debe usarse para promover respuestas editoriales nuevas.
 
-Any entry whose `name_es` starts with `[TEST` is scaffolding for the conditional logic: it is
-imported but never shown to regular users.
+## Ampliación curada (movimientos, organizaciones, figuras y regímenes)
 
-## Files
+`backend/scripts/curated/` contiene el texto propio de 175 entidades nuevas: 50 movimientos, 54 organizaciones, 20 figuras políticas y 51 regímenes históricos. La cadena de herramientas es:
 
-| File | Content |
-| --- | --- |
-| `01_complexities.json` | Abstraction levels. `visible: false` keeps a level out of the test |
-| `02_sections.json` | Thematic sections inside each level |
-| `03_axes.json` | Questions (`ideology.ideologyaxis`) and the rules that gate them (`ideology.ideologyaxisconditioner`) |
-| `04_conditioners.json` | Conditioners and the rules between them (`ideology.ideologyconditionerconditioner`) |
-| `05_ideologies.json` | Ideology catalog |
-| `06_axis_definitions.json` | Position of every ideology on every axis |
-| `07_conditioner_definitions.json` | Answer of every ideology to each conditioner |
-| `08_geography.json`, `09_religions.json`, `10_tags.json` | Supporting catalog |
-| `11_associations.json` | Ideology ↔ tag, country, region and religion links |
+```sh
+python backend/scripts/verify_curated_identities.py      # títulos canónicos y Wikidata
+python backend/scripts/build_curated_portraits.py        # retrato acreditado de cada figura
+python backend/scripts/add_curated_entities.py           # entidades, perfiles, medios y fuentes
+```
 
-## Conditional logic
+`verify_curated_identities.py` guarda la verificación offline en `editorial/curated-identity.json`; `build_curated_portraits.py` conserva el retrato de Wikidata con autoría y licencia de Commons en `editorial/curated-portraits.json` y en `connected-media/`. Las 20 figuras nuevas tienen ahora siluetas generadas, revisadas y registradas con su prompt, herramienta y fecha en `editorial/silhouette-review.json`; los retratos de referencia se conservan acreditados por separado.
 
-A **rule** gates its owner until the referenced conditioner has one of the accepted values. The
-frontend requires every rule of an owner to match (AND); the values inside a single rule are
-alternatives (OR). An owner without rules is always visible.
+`add_curated_entities.py` escribe un perfil general por entidad con los 280 ejes y asigna a cada posición una media ponderada y explícita de las posiciones ya catalogadas de las referencias que declara el propio dato, con el margen ampliado por incertidumbre y dispersión. La fuente compartida `editorial-blend-positions` enlaza al script y cada fila cita las referencias usadas. Son posiciones **provisionales y trazables, no investigación documental propia**: sustitúyanse con fuentes de la entidad antes de presentarlas como definitivas. El script es idempotente y reemplaza los mismos identificadores estables.
 
-There are two kinds of conditioners:
+Estado tras la ampliación: 721 entidades activas y 493 perfiles publicados (207 pensamientos, 116 movimientos, 170 organizaciones, 161 figuras, 67 regímenes), 136.721 posiciones numéricas y 926 fuentes. La matriz de cobertura editorial queda en 20/20 celdas. Detalle y validación en [`../docs/curated-catalogue-expansion.md`](../docs/curated-catalogue-expansion.md).
 
-* **Asked**: `boolean`, `categorical` and similar types. The user answers them in the context
-  section of each level.
-* **Derived** (`axis_range`): never asked. They are computed from the answer to `source_axis` and
-  are active when `axis_min_value < value <= axis_max_value`.
+## Justificaciones de posición
 
-Conventions for derived contexts:
+`backend/scripts/rewrite_position_justifications.py` reescribe las 132.560 justificaciones numéricas (y explica las no numéricas) con dos párrafos por fila: qué mide el eje y dónde queda la entidad, por qué se sitúa ahí y de dónde sale el número. El «porqué» usa, por este orden, la postura documentada de la entidad —`editorial/entity-positioning.json` para las 44 fichas que solo tenían una línea biográfica—, la combinación de referencias en las altas curadas o el perfil documentado de la propia entidad. Cada posición cita la fuente de identidad, las fuentes documentales ya asociadas a esa entidad, las referencias ponderadas cuando la posición es curada y la fuente de método. No cambia valores, márgenes ni estados; es idempotente y no convierte una estimación en evidencia documental.
 
-1. The name must describe the pole it gates, and the range must sit on that pole: `50..100` for
-   the right label of the source axis, `-100..-50` for the left one.
-2. A context is a follow-up, not a filter for a whole area: it must not gate more than 25% of the
-   axes, nor more than 50% of the axes of a section.
-3. Marking the source axis as *Indiferente* leaves every context derived from it inactive, so the
-   follow-up questions stay hidden.
+La extensión está limitada por el tope de 400 KB por ítem de DynamoDB: ~400 caracteres por idioma y fila dejan el mayor ítem en 379 KB y la fixture en 183 MB. Detalle, límites y comprobaciones en [`../docs/position-justifications.md`](../docs/position-justifications.md).
 
-`backend/tests/test_content_fixtures.py` enforces all of this: no missing references, no cycles in
-the axis ↔ conditioner graph, no axis gated by a context derived from itself, ranges that cover at
-most 60% of their axis, every axis scoring against at least one ideology, and no answer profile
-that is left with less than 55% of the questions.
+### Justificaciones detalladas con Gemini
 
-## Ideology definitions
+`backend/scripts/generate_position_justifications.py` sustituye esos textos por justificaciones de dos párrafos (600-800 caracteres por idioma) escritas con el modelo configurado en `GEMINI_MODEL`, explicando por qué cada entidad ocupa ese valor en ese eje, con fuentes propuestas por el modelo y verificadas por HTTP. La cadena es:
 
-## Taxonomy
+```sh
+python backend/scripts/generate_position_justifications.py --check      # valida clave y modelo
+python backend/scripts/generate_position_justifications.py --pilot --report docs/justification-pilot.md
+python backend/scripts/generate_position_justifications.py --concurrency 12   # reanudable
+```
 
-Every ideology carries five classification fields, editable from the panel and exposed by the API
-(`GET /api/ideologies/` accepts `tipo`, `alcance`, `epoca` and `parent` as filters):
+El resultado se guarda en `fixtures/14_position_justifications.json` (agrupado por perfil y sección) y el importador lo lleva a ítems propios `JUSTIFICATION#<perfil>` / `SECTION#<sección>`, porque un perfil con textos largos no cabe en el límite de 400 KB de DynamoDB. El endpoint `GET /api/profiles/{uuid}/justifications/?section=<sección>` los sirve por pestaña y devuelve el texto de respaldo cuando una sección aún no está generada. Las fuentes internas de fixture (`legacy-fixture-positions`, `legacy-fixture-context`, `editorial-blend-positions`) se filtran y no llegan a la interfaz.
 
-| Field | Values | Meaning |
-| --- | --- | --- |
-| `tipo` | doctrina, escuela, corriente, partido, movimiento, figura, régimen | What kind of entry it is |
-| `alcance` | universal, nacional, regional, sectorial | Whose politics it describes |
-| `epoca` | clásica, moderna, contemporánea, transhistórica | Historical period of origin |
-| `estado` | vigente, histórica | Whether it still exists as a live current |
-| `parent_uuid` | another ideology | Family the entry belongs to (a figure hangs from its party or doctrine) |
+La caché de reanudación vive en `editorial/justification-runs/<modelo>/` y está ignorada por git; solo se versiona la fixture resultante. Muestra de revisión en [`../docs/justification-pilot.md`](../docs/justification-pilot.md).
 
-Figures (`figura`) and parties (`partido`) must always declare a parent, lineages cannot contain
-cycles and no two ideologies may share more than 90% of their informed values: the catalog
-distinguishes a doctrine such as *Socialismo* from a figure such as *Yolandismo-Sumar*, which appears
-as a figure inside the socialist family.
+### Ampliación española documentada
 
-## Flags
+`backend/scripts/curated/spain/` contiene las 241 entidades españolas del período
+democrático que faltaban: partidos con representación y de nicho, sindicatos,
+patronal, think tanks, sociedad civil, organizaciones armadas o ilegalizadas,
+figuras políticas, movimientos y etapas de gobierno. La cadena completa está en
+[`../docs/spain-democracy-expansion.md`](../docs/spain-democracy-expansion.md) y
+el lote de trabajo en `editorial/batches/batch-spain-democracy.json`.
 
-Every ideology has a flag in `fixtures/flags/`. The file name must be the ideology `uuid` without
-dashes: the importer uploads each image to the media bucket and links it to that ideology
-automatically (`Ideology/<uuid>.png`).
+```sh
+python backend/scripts/spain_identity.py
+python backend/scripts/build_spain_portraits.py
+python backend/scripts/build_spain_copy.py
+python backend/scripts/add_spain_entities.py
+python backend/scripts/generate_documented_positions.py \
+    --manifest content/editorial/batches/batch-spain-democracy.json
+python backend/scripts/generate_context_assessments.py \
+    --manifest content/editorial/batches/batch-spain-democracy.json --apply
+python backend/scripts/audit_documented_positions.py
+```
 
-The original 76 flags are hand-made renders. Missing ones can be generated deterministically with
-`python backend/scripts/generate_flags.py` (add `--force` to redraw existing files or `--only NAME`
-for a single ideology): the script draws a waving cloth in the ideology colour with a heraldic
-emblem chosen from its family, at 1024×1024 with transparent background.
+Cada entidad recibe identidad verificada con Wikidata, descripción bilingüe
+propia, medio y perfil general. Los ejes se deciden con el material factual
+cacheado en `editorial/evidence-cache/` y cada fila cita sus fuentes. Los valores
+se refinan para no concentrarse en múltiplos de cinco y los márgenes reflejan la
+incertidumbre de cada lado. Un perfil solo se publica cuando cubre los 279 ejes
+públicos y, después, responde las 35 preguntas contextuales con opción válida,
+fuente pública y justificación bilingüe. Todo el proceso es reanudable por
+checkpoints y no consulta Wikipedia durante la navegación.
 
-Every ideology must be defined across the whole catalog: at least 85% of the complex-level axes
-(`Política Compleja`) and 90% of the structural ones, with no empty section and no more than 25% of
-its axes marked as indifferent. All 126 ideologies are published; the catalog is not filtered by a
-minimum number of definitions any more.
+## Importación local
 
-Values must look like they were written by a person, not generated:
+Con los servicios locales en marcha:
 
-| Invariant | Target | How it is checked |
-| --- | --- | --- |
-| Round numbers | ≤80% multiples of 5, ~30% multiples of 10 | `test_most_values_keep_a_human_distribution` |
-| Extremes | ≤6% exactly on a pole (|value| = 100) | same test |
-| Intensity | mean |value| between 45 and 80 | same test |
-| Margins | ≥30% asymmetric, narrower as the value approaches a pole | `test_margins_follow_the_intensity_of_the_value` |
-| Coherence | no ideology contradicts itself between axes that measure the same thing at different levels | `test_twin_families_do_not_contradict_each_other` |
+```sh
+docker exec ideological_atlas_backend uv run python -m app.cli import-content --fixtures /content/fixtures --media /content/fixtures/flags --publish
+uv run --directory backend python scripts/validate_connected_release.py --archives
+```
 
-The axes are grouped in **twin families** (social, economic, state, religion, health, military,
-labour, fiscal, territorial). Inside a family the deepest axis is the reference and the others must
-share its direction; the reference is skipped when it sits near the centre (|value| < 25).
+`--publish` actualiza la versión de contenido del entorno local; no despliega infraestructura ni publica nada en Internet. Los estados editoriales de cada registro no se cambian por este parámetro. La importación hace upsert por claves estables, valida referencias antes de escribir y no modifica respuestas de usuarios.
 
-When an ideology lacks a value for an axis it inherits the value **and the margins** of the closest
-defined profile on that axis; nothing is averaged or rounded afterwards. Signature values are
-written by hand from the ideology's own descriptions and its doctrinal tradition, and are never
-overwritten by inheritance.
+## Entidad, perfil y relación
+
+- Entidad: pensamiento político —incluidos modelos y conceptos analíticos—, movimiento, organización, figura o régimen histórico. Una identidad revisada no implica que exista un perfil comparable.
+- Perfil: interpretación documentada para una etapa y ámbito específicos. `published` es requisito para participar en afinidades; la entidad también debe estar publicada. Los conceptos descriptivos no reciben un programa político inventado.
+- Relación: vínculo con fuentes, sin herencia de puntuaciones. El antiguo padre único no determina el nuevo grafo.
+- Posición: `numeric`, `open`, `not_applicable` o `no_evidence`. Todo valor numérico exige fuente y justificación ES/EN. Los márgenes representan incertidumbre editorial, no errores estadísticos medidos.
+
+No se exige completar todos los ejes, imitar perfiles vecinos, variar números para aparentar humanidad ni resolver contradicciones entre niveles.
+
+## Cuestionario
+
+Los archivos 01–04 conservan niveles, secciones, preguntas y condicionadores. Los cuatro niveles públicos mantienen su orden. Los identificadores retirados se conservan con `visible: false`; las 22 preguntas cuyo significado cambió tienen identificadores nuevos, sin copiar respuestas guardadas.
+
+Las reglas combinan sus condiciones con AND y los valores aceptados con OR. `active: false` desactiva una regla también al reimportar sobre una base existente. Los contextos derivados no otorgan puntos. Los condicionadores públicos del cuestionario general se limitan a los necesarios para aplicabilidad; la revisión del catálogo conectado mantiene aparte las 35 preguntas comparables reales y no reactiva automáticamente reglas históricas de aplicabilidad.
+
+## Material anterior
+
+05–07 y 12 se conservan como compatibilidad y material de auditoría, no como perfiles publicados del nuevo descubrimiento. Las 77.280 posiciones y 1.342 respuestas de contexto sin respaldo documental no se promocionan. Las 276 fichas tienen decisión y destinos en `editorial/legacy-resolutions.json`.
+
+`archive/` contiene archivos completos e inventarios verificados, incluidos cambios locales. No forma parte de la importación ordinaria.
+
+## Revisión y medios
+
+Los registros de decisiones están en `editorial/`: identidades, definiciones, preguntas, condicionadores, enlaces, medios y reasignaciones de preguntas a perfiles. Véase `../docs/connected-atlas-editorial-report.md` para cifras, limitaciones y pruebas.
+
+Las figuras que usan silueta mantienen el negro y sus detalles blancos interiores, sin fondo blanco. `editorial/silhouette-review.json` conserva la revisión, referencias y excepciones; `editorial/figure-color-decisions.json` justifica el color ideológico de cada figura. Las siluetas se guardan en RGBA: el blanco exterior es transparente, mientras el negro y los detalles blancos interiores permanecen opacos. `AtlasMedia` coloca esas siluetas sobre el color completo de la entidad. Todas las organizaciones y regímenes activos usan una recreación vectorial monocroma de su marca o emblema principal; `editorial/symbol-decisions.json` registra fuente, selección, revisión y checksum. Los pensamientos y movimientos usan 323 pictogramas únicos y full-bleed, registrados en `editorial/entity-visual-decisions.json`; el validador rechaza slugs o assets repetidos. Las fotografías se conservan como referencias acreditadas, no como sustituto visible. Las imágenes de Wikimedia mantienen su licencia individual, autoría y enlace de procedencia. El uso del proyecto no cambia esa licencia.
+
+`backend/scripts/apply_entity_symbol_review.py` reaplica el registro de decisión sobre el catálogo y el manifiesto; `backend/scripts/validate_entity_symbols.py` comprueba cobertura, estilo, formato, procedencia y checksum.
+
+`backend/scripts/build_entity_visuals.py` genera los pictogramas únicos de pensamientos y movimientos desde Material Symbols; `backend/scripts/validate_entity_visuals.py` impide repeticiones y encuadres incompletos. Las cinco etapas soviéticas, los dos ciclos venezolanos, los dos argentinos y los dos españoles se distinguen con una cartela de periodo.
+
+`backend/scripts/build_transparent_silhouettes.py` elimina solo el fondo exterior de las siluetas y conserva sus detalles blancos. `backend/scripts/apply_figure_colors.py` aplica y documenta el color de partido o familia ideológica.
+
+`backend/scripts/build_spain_silhouettes.py` deriva las siluetas nuevas desde sus retratos acreditados. `backend/scripts/build_new_entity_symbols.py` crea marcas editoriales únicas para organizaciones y regímenes incorporados después de la primera tanda.
+
+Wikipedia se guarda por idioma después de comprobar identidad. Una persona, un régimen, un libro o una página más amplia no sustituyen automáticamente a la entrada de una corriente. Los enlaces de ampliación no son evidencia de las puntuaciones. La aplicación no consulta Wikipedia durante la navegación.
+
+## Edición y herramientas
+
+`/es/admin/connected` y `/en/admin/connected` permiten editar identidades, etapas, relaciones, fuentes, posiciones, estados y medios. La subida local conserva el original; hay campos explícitos de procedencia, licencia, textos alternativos y encuadre. El formulario valida las referencias al guardar.
+
+Los scripts `build_connected_catalogue.py`, `reviewed_profiles.py` y las migraciones legacy son herramientas históricas de recuperación, no pasos de arranque. La reconstrucción inicial y la generación automática de justificaciones/banderas están protegidas para no sobrescribir el catálogo revisado. No ejecutar toda la carpeta de scripts como una pipeline: algunas decisiones posteriores corrigen deliberadamente las iniciales.
+
+Los clientes se regeneran después de cambiar el backend:
+
+```sh
+pnpm --dir frontend regenerateClient:connected
+pnpm --dir frontend regenerateClient:performance
+```
+
+## Condiciones de entrega (todavía pendientes)
+
+Una validación de integridad no acredita una revisión documental completa. La comprobación estricta es:
+
+```sh
+uv run --directory backend python scripts/validate_connected_release.py --archives --editorial --visual --coverage
+```
+
+Debe fallar mientras quede alguna revisión individual, alguna figura sin silueta aprobada o alguna de las 20 celdas categoría/nivel sin dos entidades distintas elegibles con perfiles generales. Las etapas de una misma entidad no cuentan como entidades adicionales. El denominador conservador incluye todos los ejes públicos del nivel, incluidos los condicionados; no acredita elegibilidad universal para cualquier contexto de usuario.
+
+Tras la ampliación curada, la matriz de las 20 celdas pasa; el control estricto sigue fallando por las 78.622 revisiones heredadas pendientes y los derechos de la imagen aportada para Hitler.
+
+`backend/scripts/index_legacy_review.py` crea un registro por posición/respuesta original y conserva decisiones al repetirse. Indexar no aprueba: los 78.622 registros siguen pendientes hasta su revisión documental. El editor ofrece la matriz de cobertura y exportación privada de las cuatro colecciones del catálogo, sin usuarios ni respuestas. Véase el [estado de recuperación](../docs/connected-atlas-recovery-status.md).

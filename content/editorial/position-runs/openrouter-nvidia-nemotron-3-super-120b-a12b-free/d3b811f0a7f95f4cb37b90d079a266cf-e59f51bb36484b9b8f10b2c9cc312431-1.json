@@ -1,0 +1,93 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de orden público que favorecían medidas de seguridad reforzadas, como el aumento de penas para ciertos delitos, sin llegar a endorsar la prisión permanente revisable, mostrando una preferencia moderada por un enfoque equilibrado entre seguridad y reinserción.",
+      "justification_en": "The CDS supported public order policies favoring reinforced security measures, such as increased penalties for certain crimes, without endorsing reviewable permanent imprisonment, showing a moderate preference for a balanced approach between security and reintegration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una acción penal basada en la legalidad y el papel del Ministerio Fiscal, oponiéndose a la acusación popular libre que consideraba podría politicizar la justicia, pero sin eliminar totalmente mecanismos de participación ciudadana en procesos penales.",
+      "justification_en": "The CDS defended a penal action based on legality and the role of the Public Prosecutor's Office, opposing free popular accusation which it considered could politicize justice, but without eliminating all mechanisms of citizen participation in criminal proceedings.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó el derecho a manifestarse pero con respeto al orden público, apoyando regulaciones que permitieran reuniones pacíficas bajo autorización previa, rechazando tanto la prohibición total como la absoluta inviolabilidad de las espontáneas.",
+      "justification_en": "The CDS supported the right to demonstrate but with respect for public order, backing regulations that allowed peaceful assemblies under prior authorization, rejecting both total prohibition and absolute inviolability of spontaneous demonstrations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -10,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció un equilibrio en el Consejo del Poder Judicial, apoyando cierto control democrático mediante su designación parlamentaria pero también valorando la independencia judicial, evitando tanto la politización excesiva como el autogobierno corporativo absoluto.",
+      "justification_en": "The CDS favoured a balance in the Judicial Council, supporting some democratic control through its parliamentary designation while also valuing judicial independence, avoiding both excessive politicisation and absolute corporate self-government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la designación de jueces mediante vías parlamentarias y técnicas, considerando que el sufragio universal directo podría politicizar la judicatura, pero sin cerrarse totalmente a reformas que aumentaran la participación ciudadana en el proceso.",
+      "justification_en": "The CDS supported the appointment of judges through parliamentary and technical means, considering that direct universal suffrage could politicise the judiciary, but without completely closing to reforms that would increase citizen participation in the process.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": 15,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El CDS tendía hacia una justicia que priorizaba la reparación del daño y la reinserción, especialmente en delitos menores y juveniles, pero mantenía elementos de proporcionalidad en casos graves, rechazando tanto el enfoque puramente retributivo como el exclusivamente restaurativo.",
+      "justification_en": "The CDS leaned towards justice that prioritized reparation of harm and reintegration, especially in minor and juvenile offences, but retained proportionality elements in serious cases, rejecting both purely retributive and exclusively restorative approaches.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": -5,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la estabilidad judicial mediante largos mandatos pero abogó por mecanismos de responsabilidad y revocabilidad en casos de incapacidad o falta grave, rechazando tanto la inamovilidad total como la revocabilidad frecuente por motivos políticos.",
+      "justification_en": "The CDS supported judicial stability through long tenures but advocated for accountability mechanisms and revocability in cases of incapacity or serious misconduct, rejecting both total irremovability and frequent revocation for political reasons.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

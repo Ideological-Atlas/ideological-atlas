@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La información disponible describe al partido como nacionalista identitario y de extrema derecha, pero no documenta una postura sobre intervenir militarmente en conflictos externos ni sobre mantener neutralidad. Ese perfil no permite inferir una preferencia concreta, por lo que el margen es amplio en ambos sentidos.",
+      "justification_en": "The available information describes the party as identitarian nationalist and far-right, but does not document a position on military intervention in external conflicts or strict neutrality. That profile does not establish a specific preference, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado medidas que implican responsabilidad civil de agentes públicos, como su voto a favor de la aplicación del artículo 155 en Cataluña, lo que implica una postura de responsabilidad por acciones consideradas ilícitas frente a otras administraciones. Sin embargo, su defensa de la autonomía y su oposición al independentismo sugieren una preferencia por equilibrar la responsabilidad con garantías institucionales, sin llegar a la inmunidad amplia ni a la responsabilidad personal absoluta.",
+      "justification_en": "The Canarian Coalition has supported measures implying civil liability of public officials, such as its vote in favor of applying Article 155 in Catalonia, indicating a stance of responsibility for actions deemed unlawful against other administrations. Yet, its defense of autonomy and opposition to independence suggest a preference for balancing responsibility with institutional guarantees, avoiding both broad immunity and absolute personal liability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

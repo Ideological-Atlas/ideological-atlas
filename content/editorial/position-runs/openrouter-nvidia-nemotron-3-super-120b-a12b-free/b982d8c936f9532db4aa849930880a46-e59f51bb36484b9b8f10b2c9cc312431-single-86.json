@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "El material factual no menciona ninguna posición de Convergència Democràtica de Catalunya respecto al juicio por jurado popular versus el juicio técnico exclusivo. No hay referencias a su apoyo o rechazo a sistemas judiciales basados en jurados populares o en jueces profesionales. Por tanto, no se puede inferir una postura clara en ninguno de los dos polos del eje, lo que justifica un valor neutro con un amplio margen de incertidumbre.",
+      "justification_en": "The factual material does not mention any position of Democratic Convergence of Catalonia regarding mandatory jury trial versus exclusive technical trial. There are no references to its support or opposition to judicial systems based on popular juries or professional judges. Therefore, no clear stance can be inferred on either pole of the axis, justifying a neutral value with a wide uncertainty margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

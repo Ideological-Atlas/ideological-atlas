@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "82690ba3760d4826ae10eec35de54835": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una preferencia por ayudas sociales incondicionales. Sin embargo, históricamente se opuso a medidas como el matrimonio homosexual y el aborto, lo que sugiere cierta reticencia a reformas sociales amplias. Esta dualidad sitúa su posición en un punto intermedio con tendencia a la ayuda incondicional, pero sin llegar al extremo. El margen refleja incertidumbre por la evolución ideológica del partido y la falta de declaraciones explícitas sobre workfare vs welfare en el material proporcionado.",
+      "justification_en": "The Canarian Coalition has supported progressive policies such as the euthanasia law and the 'only yes means yes' law, indicating a preference for unconditional social aid. However, it historically opposed measures like same-sex marriage and abortion, suggesting some reluctance toward broad social reforms. This duality places its position in an intermediate range with a tendency toward unconditional aid, but not at the extreme. The margin reflects uncertainty due to the party's ideological evolution and the lack of explicit statements on workfare versus welfare in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

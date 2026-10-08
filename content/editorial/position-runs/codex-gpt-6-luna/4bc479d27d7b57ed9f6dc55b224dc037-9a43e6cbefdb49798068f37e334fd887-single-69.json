@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "La caracterización de Democracia Nacional como partido de extrema derecha y su modelo en Agrupación Nacional no documentan una postura concreta sobre impuestos pigouvianos ni neutralidad fiscal. Esa falta de evidencia permite solo una inferencia familiar muy débil y deja amplia incertidumbre en ambos sentidos.",
+      "justification_en": "Describing National Democracy as far right and modelled on National Rally does not establish a specific position on Pigouvian taxes or fiscal neutrality. This permits only a very weak inference from its political family and leaves substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1287261bfae946c28bebb421226294d1": {
+      "value": 60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado históricamente el desarrollo del turismo como motor económico clave para Canarias, incluyendo el turismo de cruceros, como parte de su estrategia para diversificar la economía insular y generar empleo. Aunque ha considerado regulaciones medioambientales, no ha promovido prohibiciones al atraque de megacruceros, sino una gestión sostenible del sector. Esta postura se refleja en su defensa de mayores competencias para gestionar los recursos naturales y turísticos de las islas dentro de España, priorizando el aprovechamiento económico responsable. El margen izquierdo refleja cierta apertura a debates sobre sostenibilidad, mientras el derecho refleja incertidumbre sobre posibles futuras restricciones no descartadas en documentos de programa.",
+      "justification_en": "The Canarian Coalition has historically supported tourism development as a key economic driver for the Canary Islands, including cruise tourism, as part of its strategy to diversify the insular economy and generate employment. While it has considered environmental regulations, it has not promoted bans on mega-cruise docking, advocating instead for sustainable management of the sector. This stance reflects its defense of greater autonomy to manage natural and tourism resources within Spain, prioritizing responsible economic use. The left margin reflects some openness to sustainability debates, while the right reflects uncertainty about possible future restrictions not ruled out in program documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

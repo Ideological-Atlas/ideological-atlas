@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5a0bb53fd8c1444ba70d76c90ae5de2e": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido se describió como transversal y capaz de agrupar diversos sectores sociales desde la izquierda a la derecha, lo que sugiere una apertura a políticas progresistas como las cuotas de género, aunque sin evidencia explícita de apoyo declarado. Su evolución hacia posiciones más progresistas en etapas posteriores, especialmente tras 2012 con el enfoque en independencia y regeneración democrática, indica una tendencia moderada a favor de medidas de igualdad, pero sin compromiso claro ni documentación de apoyo activo a cuotas obligatorias. El margen refleja incertidumbre por falta de pronunciamientos explícitos sobre el tema en el material proporcionado.",
+      "justification_en": "The party described itself as transversal and able to gather various social sectors from left to right, suggesting openness to progressive policies like gender quotas, though without explicit evidence of declared support. Its evolution toward more progressive stances in later periods, especially after 2012 with the focus on independence and democratic regeneration, indicates a moderate tendency in favor of equality measures, but without clear commitment or documentation of active support for mandatory quotas. The margin reflects uncertainty due to lack of explicit pronouncements on the topic in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en la federación Convergència i Unió, CDC apoyó gobiernos tanto socialistas como del PP, colaborando en la financiación autonómica y medidas de control presupuestario, lo que refleja una posición favorable a un Estado con funciones públicas pero no a su abolición. En la década de los ochenta y noventa, el partido defendió un modelo de Estado autonómico con servicios públicos eficientes, sin plantear la eliminación del funcionariado. La evidencia muestra apoyo a la modernización de la administración, no a su disolución.",
+      "justification_en": "During its time in the Convergence and Union alliance, CDC supported both socialist and PP governments, collaborating on autonomic financing and budgetary control measures, reflecting a favorable stance toward a state with public functions but not toward abolishing civil service. In the eighties and nineties, the party defended an autonomous state model with efficient public services, without advocating for the elimination of the civil service. The evidence shows support for modernizing administration, not dissolving it.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

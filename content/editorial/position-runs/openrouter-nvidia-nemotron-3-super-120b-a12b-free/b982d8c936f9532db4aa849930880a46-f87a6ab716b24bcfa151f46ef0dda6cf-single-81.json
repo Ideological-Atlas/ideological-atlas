@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "275ff59315eb4b38996a4f9080dbe84a": {
+      "value": 78,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó políticas liberalizadoras y de control presupuestario durante los gobiernos socialistas y del PP, incluyendo el apoyo a la adopción del euro y acuerdos como el Pacto del Majestic que impulsaron la financiación autonómica y la supresión del servicio militar obligatorio, reflejando una postura favorable a la liberalización económica y mínima intervención estatal en el mercado.",
+      "justification_en": "The entity supported liberalizing policies and budgetary controls during socialist and PP governments, including backing euro adoption and agreements like the Majestic Pact that advanced autonomous financing and abolished compulsory military service, reflecting a favorable stance toward economic liberalization and minimal state intervention in the market.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

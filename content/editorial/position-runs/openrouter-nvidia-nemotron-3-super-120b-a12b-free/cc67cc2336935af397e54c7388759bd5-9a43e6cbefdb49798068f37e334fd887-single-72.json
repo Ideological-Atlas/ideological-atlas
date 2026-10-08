@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la propiedad privada y ha apoyado políticas favorables al desarrollo económico y empresarial en Canarias, como incentivos a la inversión y reducción de cargas fiscales para empresas, alineándose con la postura de propiedad libre de cargas tributarias. Aunque reconoce la necesidad de financiación pública para servicios autonómicos, su enfoque prioriza la atracción de capital y la competitividad económica sobre la redistribución mediante impuestos territoriales como el georgismo. Esta posición se mantiene a lo largo de su historial de gobierno, donde ha negociado con el Estado recursos para las islas sin proponer reformas estructurales de tributación basadas en el valor de la tierra.",
+      "justification_en": "The Canarian Coalition supports private property and has promoted economic development policies favorable to business and investment in the Canaries, such as incentives for investment and reducing tax burdens on companies, aligning with the stance of property free of tax burdens. While acknowledging the need for public funding for regional services, its approach prioritizes attracting capital and economic competitiveness over redistribution through territorial taxes like land value tax. This position has been consistent throughout its time in government, where it has negotiated state resources for the islands without proposing structural tax reforms based on land value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

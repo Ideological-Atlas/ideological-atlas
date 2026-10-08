@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía una posición moderada en fiscalidad empresarial, favoreciendo medidas que estimularan la inversión sin gravámenes excesivos, pero sin apoyar la exención total, como se desprende de su discurso liberal y centrista durante los años ochenta y noventa, particularmente en su fase de gobierno en Canarias y su apoyo a políticas de desarrollo económico equilibrado.",
+      "justification_en": "The CDS held a moderate stance on corporate taxation, favoring measures to stimulate investment without excessive burdens, but not supporting total tax exemption, as inferred from its liberal and centrist discourse during the 1980s and 1990s, especially during its governance in the Canary Islands and its support for balanced economic development policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldaba un sistema de cotizaciones sociales vinculado a los ingresos reales, dentro de un marco de protección social progresiva, sin endorsar una cuota fija universal, tal como se reflejó en su defensa de políticas sociales durante su participación en gobiernos autonómicos y su alineación con la Internacional Liberal, que promovía justicia contributiva basada en la capacidad económica.",
+      "justification_en": "The CDS supported social contributions linked to real income within a progressive social protection framework, without endorsing a universal fixed fee, as reflected in its defense of social policies during its participation in regional governments and its alignment with Liberal International, which advocated contributive justice based on economic capacity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mostraba una actitud prudente frente a los impuestos pigouvianos, favoreciendo la neutralidad fiscal como principio general, aunque aceptaba intervenciones puntuales para corregir externalidades negativas en áreas como medio ambiente o salud pública, según se desprende de su enfoque pragmático y reformista durante los años ochenta y noventa.",
+      "justification_en": "The CDS displayed a cautious attitude toward Pigouvian taxes, favoring strict fiscal neutrality as a general principle, while accepting targeted interventions to correct negative externalities in areas such as environment or public health, as inferred from its pragmatic and reformist approach during the 1980s and 1990s.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS rechazaba claramente la fiscalidad confiscatoria y defendía un sistema tributario basado en la contribución obligatoria según capacidad económica, sin llegar a endorsar la voluntariedad total, como se evidencia en su defensa del estado de bienestar y su participación en gobiernos que mantenían financiación pública mediante impuestos progresivos, no mediante donaciones.",
+      "justification_en": "The CDS clearly rejected confiscatory taxation and defended a tax system based on mandatory contribution according to economic capacity, without endorsing total voluntariness, as evidenced by its defense of the welfare state and its participation in governments that maintained public financing through progressive taxes, not donations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

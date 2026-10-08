@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización nacionalista, autonomista, progresista y de estructura federal, que defiende la autonomía de las islas dentro de España, la Constitución y la monarquía, rechazando la independencia. Aunque no se pronuncia explícitamente sobre vigilancia biométrica, su ideología progresista y su apoyo a medidas de cohesión social y derechos individuales sugieren una inclinación hacia la protección de la privacidad frente a medidas de control estatal invasivas, aunque sin llegar a posturas absolutas de anonimato total. Esto la posiciona ligeramente hacia el lado del anonimato, pero con margen por falta de pronunciamiento directo.",
+      "justification_en": "Canarian Coalition defines itself as a nationalist, autonomist, progressive, and federal organization that defends the autonomy of the islands within Spain, the Constitution, and the monarchy, rejecting independence. While it does not explicitly pronounce on biometric surveillance, its progressive ideology and support for social cohesion and individual rights suggest an inclination toward privacy protection against invasive state control measures, though not reaching absolute anonymity positions. This places it slightly toward the anonymity side, but with margin due to lack of direct pronouncement.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

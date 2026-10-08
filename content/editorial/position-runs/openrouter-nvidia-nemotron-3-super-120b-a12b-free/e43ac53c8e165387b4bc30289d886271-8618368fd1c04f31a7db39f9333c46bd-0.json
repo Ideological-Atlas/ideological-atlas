@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó políticas de liberalización económica durante los gobiernos de Pujol y Mas, favoreciendo la iniciativa privada y la reducción de intervenciones estatales en sectores clave, aunque mantuvo compromisos con el estado de bienestar y la cohesión territorial, lo que la posiciona cerca del libre mercado pero sin llegar a sus extremos.",
+      "justification_en": "CiU supported economic liberalization under Pujol and Mas, favoring private initiative and reducing state intervention in key sectors, while maintaining commitments to the welfare state and territorial cohesion, placing it near free market principles but not at the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "0b41f11d15234bc999b24985739d5b57": {
+      "value": 10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió el sistema público de pensiones por reparto como pilar de la cohesión social, aunque introdujo reformas para su sostenibilidad, lo que indica una preferencia clara por lo público sin cerrar la puerta a ajustes técnicos, pero sin apostar por la capitalización individual como modelo sustitutivo.",
+      "justification_en": "CiU upheld the public pay-as-you-go pension system as a pillar of social cohesion, while introducing reforms for sustainability, indicating a clear preference for public financing without closing the door to technical adjustments, but not advocating individual capitalization as a substitute model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU buscó un mayor autogobierno financiero para Cataluña, pero dentro del marco constitucional español, rechazando tanto la autonomía fiscal total como la dependencia completa de transferencias centrales, lo que la lleva a preferir mecanismos de solidaridad territorial con cierto grado de negociación, aunque sin llegar al modelo de concierto económico vasco.",
+      "justification_en": "CiU sought greater fiscal self-government for Catalonia within the Spanish constitutional framework, rejecting both full fiscal autonomy and complete dependence on central transfers, leading it to prefer territorial solidarity mechanisms with negotiation capacity, though not reaching the Basque economic agreement model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo un sistema tributario progresivo en línea con las políticas sociales de los gobiernos autonómicos, pero introdujo incentivos fiscales para la empresa y la inversión, lo que refleja una posición intermedia que favorece la progresividad sin excluir ajustes hacia una mayor neutralidad, sin apostar por el tipo único.",
+      "justification_en": "CiU maintained a progressive tax system aligned with regional social policies, but introduced fiscal incentives for business and investment, reflecting an intermediate position that favors progressivity without ruling out adjustments toward greater neutrality, without advocating a flat tax.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU no mostró apoyo a retornos al patrón oro ni a políticas deflacionarias explícitas; al contrario, sus gobiernos gestionaron dentro de un marco monetario expansivo acorde con la zona euro y las políticas del BCE, lo que indica una clara preferencia por el dinero fiduciario y expansivo sobre el oro como ancla monetaria.",
+      "justification_en": "CiU showed no support for returning to the gold standard or explicit deflationary policies; on the contrary, its governments operated within an expansive monetary framework aligned with the eurozone and ECB policies, indicating a clear preference for fiat and expansive money over gold as a monetary anchor.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU defendió la apertura comercial y la integración en mercados europeos y globales como motor de desarrollo para Cataluña, rechazando el proteccionismo total y apoyando acuerdos que facilitaran la exportación y la inversión extranjera, lo que la posiciona claramente hacia el libre comercio global.",
+      "justification_en": "CiU defended commercial openness and integration into European and global markets as a development engine for Catalonia, rejecting total protectionism and supporting agreements that would facilitate exports and foreign investment, placing it clearly toward global free trade.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU operó dentro del sistema bancario de reserva fraccionaria estándar de la eurozona, sin proponer reformas hacia el reserva del cien por ciento, lo que indica su aceptación del modelo financiero prevalente y una posición alejada del dinero seguro como ideal monetario.",
+      "justification_en": "CiU operated within the standard fractional reserve banking system of the eurozone, without proposing reforms toward 100% reserve, indicating acceptance of the prevailing financial model and a position distant from sound money as a monetary ideal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una legislación laboral que protegía contra despidos arbitrarios, especialmente durante las etapas de gobierno de Pujol, favoreciendo la estabilidad en el empleo y la negociación colectiva, aunque introdujo flexibilizaciones posteriores, lo que indica una preferencia por limitar el despido libre sin llegar a su prohibición total.",
+      "justification_en": "CiU maintained labor legislation that protected against arbitrary dismissals, especially during Pujol’s government eras, favoring employment stability and collective bargaining, although it introduced later flexibilizations, indicating a preference for limiting free dismissal without reaching its total prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como socialista y de izquierda abertzale, defendiendo una transformación estructural de la economía vasca que incluía un mayor papel del sector público y una fiscalidad progresiva sobre los beneficios empresariales para financiar políticas sociales y de desarrollo nacional. Esto se refleja en su programa político y en sus propuestas durante los años ochenta y noventa, donde se abogó por una mayor intervención estatal en la economía y una distribución más equitativa de la riqueza. El margen refleja cierta variabilidad en sus posturas concretas según las etapas y alianzas electorales, aunque siempre dentro de un marco de izquierda que rechazaba la exención tributaria como principio.",
+      "justification_en": "Herri Batasuna defined itself as socialist and left-wing abertzale, advocating for a structural transformation of the Basque economy with a stronger public sector and progressive taxation on corporate profits to fund social policies and national development. This is reflected in its political programme and proposals during the eighties and nineties, which called for greater state intervention in the economy and a more equitable distribution of wealth. The margin reflects some variability in concrete positions across stages and electoral alliances, though always within a left-wing framework that rejected tax exemption as a principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un sistema de cotizaciones sociales basado en la capacidad económica real, sin topes que limitasen la contribución de los ingresos más altos, alineado con su visión socialista y de justicia redistributiva. Esto se desprende de su apoyo a modelos de protección social universales financiados mediante contribuciones proporcionales al salario, rechazando cuotas fijas que beneficiasen a los más acomodados. El margen reconoce que, aunque su posición era clara en principio, los detalles específicos de las propuestas de cotización no siempre estuvieron explícitamente desarrollados en sus programas electorales públicos.",
+      "justification_en": "Herri Batasuna advocated for a social contribution system based on real economic capacity, without caps limiting contributions from high incomes, aligned with its socialist and redistributive justice vision. This follows from its support for universal social protection models financed through salary-proportional contributions, rejecting flat fees that benefit the affluent. The margin acknowledges that, while its principle was clear, specific details of contribution proposals were not always explicitly developed in its public electoral programmes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna apoyó medidas fiscales orientadas a corregir externalidades negativas y promover objetivos sociales, como impuestos al consumo de ciertos productos o actividades consideradas perjudiciales, dentro de una visión de la fiscalidad como herramienta de ingeniería social para lograr equidad y sostenibilidad. Esto se alinea con su ideología de izquierda y su enfoque intervencionista en política económica. El margen refleja que, aunque favorecía usos correctivos de la fiscalidad, no existen registros explícitos de que defendiera sistemáticamente los impuestos pigouvianos más punitivos, sino una aplicación moderada y contextualizada.",
+      "justification_en": "Herri Batasuna supported fiscal measures aimed at correcting negative externalities and promoting social objectives, such as taxes on the consumption of certain products or activities deemed harmful, within a vision of taxation as a tool of social engineering to achieve equity and sustainability. This aligns with its left-wing ideology and interventionist approach to economic policy. The margin reflects that, while it favoured corrective uses of taxation, there are no explicit records of it advocating systematically for the most punitive Pigouvian taxes, but rather a moderate and contextualised application.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna nunca defendió la eliminación de la obligación tributaria ni la sustitución de los impuestos por donaciones voluntarias al estado. Su ideología socialista y su defensa de los servicios públicos universales requerían de unos ingresos públicos estables y obligatorios, obtenidos mediante la coerción fiscal legítima. Por tanto, su posición estaba claramente alejada de la fiscalidad voluntaria y más próxima, aunque no en el extremo, a una visión de la tributación como necesario instrumento de redistribución y financiación del bienestar colectivo. El margen refleja incertidumbre sobre si en algún momento específico consideró tasas marginales muy altas, aunque siempre dentro de un marco de proporcionalidad y justicia social.",
+      "justification_en": "Herri Batasuna never advocated for the abolition of tax obligations or the replacement of taxes by voluntary donations to the state. Its socialist ideology and defence of universal public services required stable and compulsory public revenues, obtained through legitimate fiscal coercion. Therefore, its position was clearly distant from voluntary taxation and closer, though not extreme, to a view of taxation as a necessary instrument for redistribution and financing of collective welfare. The margin reflects uncertainty about whether it ever considered very high marginal rates, although always within a framework of proportionality and social justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

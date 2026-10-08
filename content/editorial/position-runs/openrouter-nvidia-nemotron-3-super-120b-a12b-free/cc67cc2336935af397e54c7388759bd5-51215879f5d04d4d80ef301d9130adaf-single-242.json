@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha defendido históricamente la autonomía de las islas dentro de España, lo que incluye la capacidad de gestionar asuntos como el transporte aéreo desde una perspectiva regionalista, pero siempre dentro del marco constitucional y sin promover medidas restrictivas como la prohibición de vuelos cortos. Su postura ha sido de negociación con el Estado para obtener mayores competencias y recursos, no de restricción del mercado aéreo. Esto indica una inclinación hacia la libertad de mercado aéreo, aunque temperada por su defensa de los intereses insulares y la sostenibilidad, lo que justifica un valor positivo pero no extremo. Los márgenes reflejan incertidumbre debido a que, aunque no hay declaraciones explícitas sobre vuelos cortos, su ideología centrista-progresista y su historial de pactos con partidos de centro-derecha (como el PP) sugieren una posición moderada a favor de la liberalización del transporte, sin llegar a extremos.",
+      "justification_en": "The Canarian Coalition has historically defended the autonomy of the islands within Spain, including the capacity to manage regional affairs such as air transport from a regionalist perspective, but always within the constitutional framework and without promoting restrictive measures like banning short-haul flights. Its stance has been one of negotiation with the State to gain greater competencies and resources, not of restricting the air market. This indicates an inclination toward air market freedom, though tempered by its defense of insular interests and sustainability, justifying a positive but not extreme value. The margins reflect uncertainty because, although there are no explicit statements on short-haul flights, its centrist-progressive ideology and historical pacts with centre-right parties (like the PP) suggest a moderate position in favor of liberalizing air transport, without reaching extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

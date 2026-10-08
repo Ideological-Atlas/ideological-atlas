@@ -1,4 +1,6 @@
+import base64
 import unittest
+from unittest.mock import patch
 
 from tests.support import (
     AXIS_UUID,
@@ -24,6 +26,15 @@ class AdminPermissionsTestCase(BaseTestCase):
 
     def test_requires_authentication(self) -> None:
         self.assertEqual(self.api().get("/api/admin/tags/").status_code, 401)
+
+    def test_connected_exports_and_coverage_require_admin(self) -> None:
+        _, token = self.create_verified_user()
+        for endpoint in ("coverage", "export"):
+            path = f"/api/admin/connected/{endpoint}/"
+            self.assertEqual(self.api().get(path).status_code, 401)
+            self.assertEqual(
+                self.api().get(path, headers=self.auth_headers(token)).status_code, 403
+            )
 
 
 class AdminCrudTestCase(BaseTestCase):
@@ -61,6 +72,54 @@ class AdminCrudTestCase(BaseTestCase):
 
         after = self.client.get("/api/ideologies/tags/")
         self.assertEqual(after.json()["count"], 0)
+
+    def test_connected_export_contains_only_catalogue_resources(self) -> None:
+        response = self.client.get("/api/admin/connected/export/", headers=self.headers)
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(set(response.json()), {"entities", "profiles", "relations", "sources"})
+        self.assertNotIn(self.user["username"], response.text)
+        self.assertIn("no-store", response.headers["cache-control"])
+        self.assertIn("attachment", response.headers["content-disposition"])
+
+    def test_connected_media_upload_preserves_original_and_requires_admin(self) -> None:
+        payload = {
+            "content_type": "image/png",
+            "content": base64.b64encode(b"\x89PNG\r\n\x1a\nimage-data").decode(),
+        }
+        endpoint = "/api/admin/connected/media/upload/"
+        self.assertEqual(self.client.post(endpoint, json=payload).status_code, 401)
+        with patch("app.api.routers.connected.boto3.client") as factory:
+            response = self.client.post(endpoint, headers=self.headers, json=payload)
+            self.assertEqual(response.status_code, 200, response.text)
+            self.assertEqual(response.json()["path"], response.json()["original_path"])
+            self.assertTrue(response.json()["path"].startswith("Connected/"))
+            self.assertEqual(
+                factory.return_value.put_object.call_args.kwargs["Body"],
+                b"\x89PNG\r\n\x1a\nimage-data",
+            )
+
+    def test_connected_media_rejects_html_and_invalid_records(self) -> None:
+        response = self.client.post(
+            "/api/admin/connected/media/upload/",
+            headers=self.headers,
+            json={
+                "content_type": "image/png",
+                "content": base64.b64encode(b"<script>alert(1)</script>").decode(),
+            },
+        )
+        self.assertEqual(response.status_code, 400)
+        response = self.client.put(
+            "/api/admin/connected/sources/bad/",
+            headers=self.headers,
+            json={
+                "uuid": "bad",
+                "title": "Bad",
+                "url": "javascript:alert(1)",
+                "publisher": "Test",
+                "accessed": "2026-09-14",
+            },
+        )
+        self.assertEqual(response.status_code, 400)
 
     def test_complexity_requires_name_and_score(self) -> None:
         response = self.client.post(

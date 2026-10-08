@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": -22,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se centró en la lucha armada y el enfrentamiento directo con los cuerpos policiales y militares, lo que entronca con una concepción radical de la confrontación estatal, sin posicionarse explícitamente en debates contemporáneos sobre la gestión técnica de fronteras estatales administrativas. El margen refleja la incertidumbre derivada de su foco exclusivo en el conflicto territorial vasco frente a los ejes de política migratoria convencional.",
+      "justification_en": "The entity focused on armed struggle and direct confrontation with police and military forces, aligning with a radical conception of state conflict rather than taking explicit stances on contemporary technical border management debates. The margin reflects uncertainty stemming from its exclusive focus on the Basque territorial conflict.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Los documentos históricos y las fuentes sobre la organización no registran propuestas detalladas ni debates acerca de la regularización o expulsión masiva de inmigrantes extranjeros, centrando su discurso doctrinal en la construcción nacional y el socialismo de Euskal Herria. El margen amplio se debe a la total ausencia de declaraciones directas sobre esta temática específica.",
+      "justification_en": "Historical documents and sources on the organization do not record detailed proposals or debates regarding the regularization or mass deportation of foreign immigrants, focusing their doctrinal discourse instead on Basque nation-building and socialism. The wide margin is due to the complete lack of direct statements on this specific topic.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como movimiento separatista e independentista radical basado en la identidad nacional vasca, su concepto de pertenencia a la comunidad se sustentaba fuertemente en criterios territoriales y de integración en la cultura local (abertzale), más que en visiones cerradas de estricta ascendencia dinástica o estrictamente sanguínea. El margen contempla la variabilidad interpretativa de su ideario nacionalista.",
+      "justification_en": "As a radical separatist movement based on Basque national identity, its concept of community belonging was strongly anchored in territorial criteria and integration into local culture, rather than strictly blood-based or dynastic views. The margin accounts for interpretative variability within its nationalist ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La organización no emitió pronunciamientos acerca de las barreras físicas o elementos de contención en las ciudades autónomas del sur de la península, ya que su actividad geopolítica estuvo circunscrita al territorio vasco y a la confrontación con los Estados español y francés. El margen refleja la falta de fuentes directas sobre esta infraestructura fronteriza.",
+      "justification_en": "The organization issued no statements regarding physical barriers or containment elements in the southern autonomous cities, as its geopolitical activity was strictly confined to the Basque territory and conflict with the Spanish and French states. The margin reflects the lack of direct sources on this border infrastructure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "El corpus ideológico de la organización no aborda de manera sistemática la apertura o el cierre general de fronteras a la inmigración internacional, priorizando exclusivamente el reconocimiento de su propio territorio soberano frente a los Estados español y francés. El margen abarca la ausencia de posicionamiento institucional sobre flujos migratorios globales.",
+      "justification_en": "The organization's ideological corpus does not systematically address the general opening or closing of borders to international immigration, prioritizing exclusively the recognition of its own sovereign territory against the Spanish and French states. The margin covers the lack of institutional stance on global migration flows.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "No existen registros en el material factual que indiquen una postura de la organización sobre los procedimientos legales de asilo en terceros países o en suelo nacional, dado que su agenda política se limitaba al conflicto armado y la independencia territorial. El margen expresa la total indefinición de la entidad en este asunto.",
+      "justification_en": "There are no records in the factual material indicating the organization's stance on legal asylum procedures in third countries or on national soil, given that its political agenda was limited to armed conflict and territorial independence. The margin expresses the entity's complete lack of definition on this matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

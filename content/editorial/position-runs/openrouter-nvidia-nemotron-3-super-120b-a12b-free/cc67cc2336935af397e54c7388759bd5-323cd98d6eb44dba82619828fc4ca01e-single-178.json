@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "El material no menciona ninguna posición de Coalición Canaria respecto al proyecto HS2 o a la cancelación de grandes proyectos ferroviarios, ya que el partido opera exclusivamente en el ámbito canario y su agenda se centra en la autonomía insular, no en infraestructuras ferroviarias peninsulares. Por tanto, no se puede inferir una postura clara en este eje, y el valor neutro refleja la ausencia de evidencia documental que lo sitúe hacia cualquiera de los extremos.",
+      "justification_en": "The material does not mention any position of Coalición Canaria regarding the HS2 project or the cancellation of major railway projects, as the party operates exclusively in the Canary Islands and its agenda focuses on insular autonomy, not peninsular rail infrastructure. Therefore, no clear stance can be inferred on this axis, and the neutral value reflects the lack of documentary evidence placing it toward either extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

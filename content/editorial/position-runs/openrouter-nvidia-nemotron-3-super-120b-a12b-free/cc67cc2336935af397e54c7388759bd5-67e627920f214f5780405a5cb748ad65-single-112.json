@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización nacionalista, autonomista, progresista y de estructura federal, que defiende la autonomía de las islas dentro de España, la Constitución y la monarquía, rechazando la independencia. Su ideología incluye posturas progresistas en materia de derechos sociales, como el apoyo a la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una tendencia hacia políticas de derechos humanos y justicia social que suelen oponerse a la privatización de servicios públicos como las cárceles. Aunque no hay una mención explícita a cárceles privadas en el material, su posición progresista y su defensa de la autonomía dentro del marco constitucional español sugieren una oposición a la gestión privada de prisiones con fines de lucro, alineándose con posturas que favorecen el control público de servicios esenciales.",
+      "justification_en": "Canarian Coalition defines itself as a nationalist, autonomist, progressive and federal organization that defends the autonomy of the islands within Spain, the Constitution and the monarchy, rejecting independence. Its ideology includes progressive stances on social rights, such as support for the euthanasia law and the 'only yes means yes' law, indicating a tendency toward human rights and social justice policies that typically oppose the privatization of public services like prisons. Although there is no explicit mention of private prisons in the material, its progressive position and defense of autonomy within the Spanish constitutional framework suggest opposition to private, for-profit prison management, aligning with positions favoring public control of essential services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

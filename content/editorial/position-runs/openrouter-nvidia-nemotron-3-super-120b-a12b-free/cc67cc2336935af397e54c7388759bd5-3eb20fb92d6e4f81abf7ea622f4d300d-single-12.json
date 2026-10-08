@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya la defensa de los servicios públicos y el empleo estable en el ámbito autonómico, como parte de su modelo de autonomía y bienestar social, sin plantear la abolición del funcionariado ni el pleno empleo estatal como objetivo central. Su enfoque es reformista y pragmático dentro del marco constitucional español, priorizando la gestión eficiente de los recursos públicos sobre transformaciones estructurales del empleo público.",
+      "justification_en": "The Canarian Coalition supports the maintenance of public services and stable employment within the autonomous framework as part of its model of self-government and social welfare, without advocating for the abolition of the civil service or full state employment as a central goal. Its approach is reformist and pragmatic within the Spanish constitutional framework, prioritizing efficient management of public resources over structural transformations of public employment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

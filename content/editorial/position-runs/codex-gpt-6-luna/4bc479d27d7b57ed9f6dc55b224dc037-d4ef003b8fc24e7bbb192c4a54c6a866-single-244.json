@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La caracterización documentada de Democracia Nacional como partido de extrema derecha y nacionalista identitario no establece una postura sobre el copago sanitario. Esa familia política, por sí sola, no permite inferir una preferencia concreta entre atención sin copago y copago amplio; por ello, la incertidumbre abarca ambos sentidos.",
+      "justification_en": "The documented description of National Democracy as a far-right, identitarian nationalist party does not establish a position on healthcare co-payments. That political family alone does not support a concrete preference between care without direct co-payments and broad patient co-payments, so uncertainty extends in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

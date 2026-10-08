@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición intermedia entre la contribución basada en ingresos reales y la cuota fija simbólica, favoreciendo inicialmente modelos de financiación progresiva durante los gobiernos socialistas con los que colaboró, pero aceptando posteriormente acuerdos de financiación autonómica que incluían elementos de cuota fija bajo los gobiernos del PP, reflejando su carácter transversal y pragmático fiscal.",
+      "justification_en": "The party maintained an intermediate position between income-based contributions and universal symbolic fees, initially favouring progressive financing models during its collaboration with socialist governments, but later accepting autonomy financing agreements that included fixed-fee elements under PP governments, reflecting its transversal and fiscally pragmatic character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

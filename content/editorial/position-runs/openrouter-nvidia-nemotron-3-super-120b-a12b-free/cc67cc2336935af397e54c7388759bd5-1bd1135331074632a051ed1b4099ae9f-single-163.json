@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5a0bb53fd8c1444ba70d76c90ae5de2e": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se define como progresista y ha apoyado leyes como la de eutanasia y el 'sólo sí es sí', lo que indica una postura favorable a medidas de igualdad y derechos sociales. Sin embargo, no hay evidencia explícita de que haya defendido cuotas de género obligatorias en consejos, por lo que su posición se sitúa en favor de la igualdad pero sin exigir cuotas legales, rechazando así la meritocracia ciega pero sin abrazar plenamente las cuotas obligatorias.",
+      "justification_en": "The Canarian Coalition defines itself as progressive and has supported laws such as euthanasia and the 'only yes means yes' law, indicating a favorable stance toward equality and social rights measures. However, there is no explicit evidence that it has advocated for mandatory gender quotas on boards, so its position favors equality without imposing legal quotas, thus rejecting blind meritocracy but not fully embracing mandatory quotas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

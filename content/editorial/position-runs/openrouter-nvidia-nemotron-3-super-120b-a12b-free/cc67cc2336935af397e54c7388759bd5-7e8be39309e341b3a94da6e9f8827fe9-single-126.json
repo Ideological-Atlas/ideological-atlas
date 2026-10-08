@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria se define como una organización nacionalista, autonomista, progresista y de estructura federal que defiende la autonomía de las islas dentro de España, la Constitución y la monarquía, rechazando la independencia. No hay evidencia documental en el material proporcionado sobre su postura respecto a la justicia militar propia versus la sometimiento a justicia civil ordinaria. Dado su enfoque en lo autonómico, lo progresista y su inserción en el marco constitucional español, se infiere una posición neutral o equilibrada, sin inclinación clara hacia ninguno de los extremos, basada en su carácter de partido integrador dentro del Estado español y su defensa de la autonomía sin ruptura institucional.",
+      "justification_en": "The Canarian Coalition defines itself as a nationalist, autonomist, progressive, and federal organization that defends the autonomy of the islands within Spain, the Constitution, and the monarchy, rejecting independence. There is no documentary evidence in the provided material regarding its stance on military justice versus submission to ordinary civil justice. Given its focus on autonomy, progressivism, and integration within the Spanish constitutional framework, a neutral or balanced position is inferred, without clear inclination toward either extreme, based on its character as an integrating party within the Spanish State and its defense of autonomy without institutional rupture.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

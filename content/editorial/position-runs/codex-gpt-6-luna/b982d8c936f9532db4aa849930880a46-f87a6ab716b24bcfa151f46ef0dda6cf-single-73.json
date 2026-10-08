@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": 32,
+      "margin_left": 38,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido nacionalista catalán y liberal, además de transversal, pero no documenta una postura sobre el derecho a portar armas ni sobre el monopolio estatal de la violencia. La posición se infiere débilmente de su pertenencia a la política democrática convencional, sin atribuirle una postura declarada; por ello la incertidumbre es amplia, especialmente hacia el polo del derecho individual.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party, as well as a broad-tent formation, but documents no position on the right to bear arms or the state monopoly on violence. The placement is inferred weakly from its place in conventional democratic politics and is not a declared stance; uncertainty is therefore wide, especially toward the individual-right pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

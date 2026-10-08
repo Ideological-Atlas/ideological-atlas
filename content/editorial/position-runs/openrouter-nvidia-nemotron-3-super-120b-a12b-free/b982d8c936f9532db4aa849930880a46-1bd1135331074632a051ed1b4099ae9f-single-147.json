@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya fue un partido liberal que apoyó políticas de mercado y colaboró con gobiernos socialistas y del PP para estabilizar las cuentas públicas y promover la liberalización económica, como en la adopción del euro y los acuerdos de financiación autonómica. Su ideología inicial combinaba nacionalismo catalán con liberalismo económico, favoreciendo la propiedad privada y la iniciativa empresarial sobre modelos de cogestión obrera. Durante su etapa en CiU, defendió acuerdos que priorizaban la disciplina presupuestaria y la atracción de inversión, sin promover participación obrera en la gestión empresarial. Esto refleja una clara inclinación hacia la propiedad exclusiva de los accionistas, aunque con matices de diálogo social típico del liberalismo progresista de la época.",
+      "justification_en": "Democratic Convergence of Catalonia was a liberal party that supported market-oriented policies and collaborated with socialist and PP governments to stabilize public accounts and promote economic liberalization, such as in the euro adoption and autonomous financing agreements. Its initial ideology combined Catalan nationalism with economic liberalism, favoring private property and private initiative over worker self-management models. During its time in CiU, it defended agreements prioritizing budget discipline and investment attraction, without promoting worker participation in business management. This reflects a clear inclination toward exclusive shareholder ownership, albeit with nuances of social dialogue typical of progressive liberalism of the era.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

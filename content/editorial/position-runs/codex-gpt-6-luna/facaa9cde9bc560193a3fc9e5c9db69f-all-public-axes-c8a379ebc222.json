@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "61de8a7324c150338d520e2c392e843a",
+  "entity_uuid": "facaa9cde9bc560193a3fc9e5c9db69f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 0,
+      "margin_left": 68,
+      "margin_right": 68,
+      "provenance": "family",
+      "justification_es": "La descripción documenta movilizaciones contra la guerra de Irak, pero no menciona trasvases, gestión de cuencas ni desalación. El carácter mundial y plural de las protestas no permite inferir una política hídrica común, por lo que la posición queda abierta en ambos sentidos.",
+      "justification_en": "The description documents protests against the Iraq War but says nothing about water transfers, basin management, or desalination. The protests’ global and plural character does not support inferring a shared water policy, so the position remains uncertain in either direction.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "El material describe oposición a una guerra concreta y no indica una postura sobre el servicio militar obligatorio ni sobre un ejército profesional voluntario. La participación en protestas contra la guerra no basta para atribuir al movimiento una preferencia común en materia de reclutamiento.",
+      "justification_en": "The material describes opposition to a particular war and gives no position on compulsory military service or a voluntary professional army. Participation in anti-war protests is not enough to attribute a shared preference on military recruitment to the movement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas contra la guerra, sin pronunciarse sobre empresas militares privadas ni sobre un monopolio estatal de la defensa. Al reunir organizaciones diversas, el movimiento no permite deducir una posición compartida sobre quién debe prestar esos servicios.",
+      "justification_en": "The sources describe protests against the war without taking a position on private military companies or a state monopoly on defence. Because the movement brought together diverse organisations, they do not establish a shared view on who should provide these services.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "La oposición a la invasión de Irak está documentada, pero el material no aborda la presencia de bases militares extranjeras en general ni pide la expulsión total de fuerzas extranjeras. No se puede convertir una protesta ante una guerra concreta en una política común sobre bases.",
+      "justification_en": "Opposition to the invasion of Iraq is documented, but the material does not address foreign military bases generally or call for the total expulsion of foreign forces. A protest against a particular war does not establish a shared policy on bases.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": 0,
+      "margin_left": 67,
+      "margin_right": 67,
+      "provenance": "family",
+      "justification_es": "El material trata de movilizaciones contra la guerra de Irak y no menciona armas autónomas ni robots de combate. Ni el carácter pacifista de muchas entidades organizadoras ni la oposición a una intervención permiten atribuir al conjunto una postura concreta sobre esta tecnología.",
+      "justification_en": "The material concerns protests against the Iraq War and does not mention autonomous weapons or combat robots. Neither the peace-oriented character of many organisers nor opposition to an intervention establishes a specific position on this technology for the movement as a whole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": 24,
+      "margin_left": 58,
+      "margin_right": 69,
+      "provenance": "family",
+      "justification_es": "La oposición a la guerra puede sugerir reservas ante el suministro de armas, pero las fuentes no documentan una demanda de embargo total ni una postura sobre exportaciones en general. La diversidad de organizaciones y países participantes deja especialmente incierta cualquier conclusión sobre una política común de armas.",
+      "justification_en": "Opposition to the war may suggest reservations about supplying arms, but the sources document neither a call for a total embargo nor a general position on exports. The diversity of participating organisations and countries leaves any conclusion about a shared arms policy particularly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 0,
+      "margin_left": 68,
+      "margin_right": 68,
+      "provenance": "family",
+      "justification_es": "La descripción no menciona el programa Trident, las armas nucleares ni el desarme unilateral. Aunque varias organizaciones pacifistas convocaron protestas, ese rasgo no permite atribuir a todas ellas una posición común sobre la política nuclear británica.",
+      "justification_en": "The description does not mention the Trident programme, nuclear weapons, or unilateral disarmament. Although peace organisations organised many protests, that feature does not establish a shared position among them on British nuclear policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan de ciberguerra, ataques preventivos en redes ni ciberdefensa. La oposición documentada a una invasión convencional no permite inferir cómo responderían las entidades del movimiento ante amenazas digitales, y no consta una postura común al respecto.",
+      "justification_en": "The sources do not discuss cyberwarfare, pre-emptive attacks online, or cyberdefence. Documented opposition to a conventional invasion does not reveal how movement organisations would respond to digital threats, and no shared position on the issue is given.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "El material no menciona jurisdicción militar, tribunales civiles ni el tratamiento judicial de miembros de las fuerzas armadas. Las protestas contra la guerra de Irak describen una oposición a la intervención, no una posición institucional sobre la justicia militar.",
+      "justification_en": "The material does not mention military jurisdiction, civilian courts, or the judicial treatment of armed forces personnel. Protests against the Iraq War describe opposition to the intervention, not an institutional position on military justice.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 0,
+      "margin_left": 68,
+      "margin_right": 68,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura del movimiento sobre disuasión nuclear ni sobre desarme unilateral total. La movilización contra la guerra de Irak, aun siendo descrita como una gran protesta pacifista, no permite concluir qué política nuclear respaldaban sus participantes.",
+      "justification_en": "No movement position on nuclear deterrence or total unilateral disarmament is documented. The mobilisation against the Iraq War, though described as a major peace protest, does not establish which nuclear policy its participants supported.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -31,
+      "margin_left": 19,
+      "margin_right": 53,
+      "provenance": "family",
+      "justification_es": "Muchas movilizaciones fueron organizadas por entidades pacifistas y se opusieron a la guerra de Irak, lo que sugiere afinidad con una orientación menos militarista. Sin embargo, las fuentes no indican que el movimiento defendiera desarmar al Estado; la diversidad de convocantes deja amplia incertidumbre hacia ese extremo.",
+      "justification_en": "Many demonstrations were organised by peace organisations and opposed the Iraq War, suggesting some affinity with a less militaristic outlook. However, the sources do not say the movement supported disarming the state; its diverse organisers leave substantial uncertainty toward that end of the scale.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -42,
+      "margin_left": 15,
+      "margin_right": 32,
+      "provenance": "documented",
+      "justification_es": "El movimiento se opuso explícitamente a la invasión de Irak y organizó protestas masivas contra esa intervención, lo que lo sitúa hacia la no intervención frente al polo intervencionista. La evidencia se refiere a esa guerra y no demuestra apoyo a una neutralidad estricta en todos los conflictos.",
+      "justification_en": "The movement explicitly opposed the invasion of Iraq and organised mass protests against that intervention, placing it toward non-intervention and away from the interventionist pole. The evidence concerns that war and does not demonstrate support for strict neutrality in every conflict.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 0,
+      "margin_left": 61,
+      "margin_right": 63,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen movilización pública contra la guerra, pero no una doctrina sobre obediencia militar, objeción de conciencia o derecho a desobedecer órdenes. La participación en protestas civiles no basta para inferir qué posición mantenían las organizaciones sobre la conducta de los soldados.",
+      "justification_en": "The sources describe public mobilisation against the war, but no doctrine on military obedience, conscientious objection, or the right to disobey orders. Participation in civilian protests is not enough to infer what the organisations thought soldiers should do.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 0,
+      "margin_left": 67,
+      "margin_right": 67,
+      "provenance": "family",
+      "justification_es": "El material no indica si el movimiento favorecía un ejército federal europeo o la soberanía militar nacional. Las protestas se celebraron en muchas ciudades y países, pero esa coordinación transnacional por sí sola no establece una preferencia institucional sobre la defensa europea.",
+      "justification_en": "The material does not say whether the movement favoured a European federal army or national military sovereignty. Protests took place in many cities and countries, but transnational coordination alone does not establish an institutional preference on European defence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 0,
+      "margin_left": 69,
+      "margin_right": 69,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen propuestas del movimiento para seleccionar el poder ejecutivo mediante cualificación técnica o mandato electoral. La organización de protestas y la coordinación entre entidades no revelan una postura común sobre cómo elegir a quienes gobiernan.",
+      "justification_en": "The sources do not describe movement proposals to select the executive through technical qualifications or an electoral mandate. Organising protests and coordinating organisations do not reveal a shared position on how government leaders should be chosen.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 67,
+      "margin_right": 67,
+      "provenance": "family",
+      "justification_es": "El material no menciona la edad mínima para votar ni propuestas sobre la participación electoral de jóvenes. La escala de las manifestaciones y su carácter internacional no permiten inferir si las organizaciones convocantes querían reducir o aumentar esa edad.",
+      "justification_en": "The material does not mention the minimum voting age or proposals concerning young people's electoral participation. The scale of the demonstrations and their international character do not show whether organisers wanted that age lowered or raised.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan de sistemas electorales, listas abiertas ni disciplina de partido. Que las protestas fueran coordinadas por organizaciones diversas no demuestra que estas compartieran una preferencia sobre la selección de representantes en elecciones.",
+      "justification_en": "The sources do not discuss electoral systems, open lists, or party discipline. The fact that protests were coordinated by diverse organisations does not show that those groups shared a preference about how representatives should be selected in elections.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": 0,
+      "margin_left": 63,
+      "margin_right": 63,
+      "provenance": "family",
+      "justification_es": "La descripción destaca protestas públicas y coordinación entre ciudades, pero no establece una postura sobre la publicidad de agendas políticas ni sobre la privacidad de reuniones oficiales. La visibilidad de una movilización no permite atribuir a sus participantes una política general de transparencia gubernamental.",
+      "justification_en": "The description highlights public protests and coordination across cities, but establishes no position on publishing political agendas or keeping official meetings private. The visibility of a mobilisation does not support attributing a general government transparency policy to its participants.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "Las fuentes hablan de personas que acudieron a manifestaciones, pero no de voto obligatorio ni de abstención activa. La participación en una protesta sobre política exterior no permite inferir una postura común sobre la obligación legal de votar.",
+      "justification_en": "The sources describe people attending demonstrations, but say nothing about compulsory voting or active abstention. Participation in a protest about foreign policy does not establish a shared position on a legal duty to vote.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material no menciona corrupción, inhabilitación política ni reinserción de cargos públicos. Las protestas contra la guerra de Irak documentan una postura sobre una intervención militar, sin aportar indicios para decidir entre sanciones políticas permanentes y reintegración.",
+      "justification_en": "The material does not mention corruption, political disqualification, or the return of public officials to political life. Protests against the Iraq War document a position on military intervention, but provide no evidence to choose between permanent sanctions and reintegration.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 0,
+      "margin_left": 67,
+      "margin_right": 67,
+      "provenance": "family",
+      "justification_es": "Las fuentes no expresan una posición sobre la Cámara de los Lores ni sobre su abolición o designación. El carácter internacional de las movilizaciones y la diversidad de sus organizadores no permiten inferir una propuesta compartida para reformar las instituciones británicas.",
+      "justification_en": "The sources express no position on the House of Lords or on abolishing or appointing it. The demonstrations’ international character and diverse organisers do not support inferring a shared proposal for reforming British institutions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material no aborda inmunidad política ni el sometimiento de cargos públicos a la justicia ordinaria. La oposición a la guerra no ofrece una base para deducir si el movimiento prefería eliminar privilegios judiciales o ampliar la protección de los políticos.",
+      "justification_en": "The material does not address political immunity or whether public officials should face ordinary courts. Opposition to the war provides no basis for inferring whether the movement favoured removing judicial privileges or expanding protections for politicians.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen organizaciones que convocaron y coordinaron protestas, pero no una postura sobre prohibir los grupos de presión ni sobre permitir el cabildeo sin restricciones. La actividad organizativa en torno a una causa concreta no determina una política general sobre lobbies.",
+      "justification_en": "The sources describe organisations that called and coordinated protests, but no position on banning pressure groups or allowing unrestricted lobbying. Organising around a particular cause does not establish a general policy on lobbies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material no informa sobre la financiación de partidos políticos ni sobre aportaciones públicas o privadas. Las organizaciones pacifistas que impulsaron protestas no permiten inferir una postura del movimiento sobre cómo deben financiarse los partidos.",
+      "justification_en": "The material provides no information about political party funding or public and private contributions. The peace organisations behind the protests do not establish a movement position on how parties should be funded.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís promueve la responsabilidad de los agentes públicos mediante mecanismos de transparencia y rendición de cuentas, como se observa en su participación en gobiernos autonómicos y su defensa de políticas de buen gobierno, lo que indica una postura crítica frente a la inmunidad amplia y a favor de la responsabilidad por actuaciones ilícitas, aunque sin llegar a extremos en su discurso institucional.",
+      "justification_en": "Més-Compromís promotes accountability of public officials through transparency and good governance mechanisms, as seen in its participation in regional governments and advocacy for clean governance, indicating a critical stance toward broad immunity and in favor of personal liability for unlawful acts, without reaching extremes in its institutional discourse.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya una desmilitarización de las fuerzas de seguridad, alineada con su ideología progresista y pacifista, como reflejo de su compromiso con los derechos civiles y la no violencia, evidenciado en su participación en coaliciones de izquierda y su enfoque en políticas sociales y de convivencia, lo que la posiciona claramente hacia la desmilitarización estricta de la policía civil.",
+      "justification_en": "The entity supports demilitarization of security forces, aligned with its progressive and pacifist ideology, reflecting its commitment to civil rights and non-violence, evidenced by its participation in left-wing coalitions and focus on social policies and coexistence, positioning it clearly toward strict demilitarization of civil police.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís defiende la protección de la privacidad y los derechos digitales, oponiéndose a la creación de bases de datos de ADN universales y apoyando la destrucción de muestras de no condenados, coherente con su ideología progresista, ecologista y defensora de las libertades individuales, como parte de su compromiso con un Estado respetuoso de los derechos fundamentales.",
+      "justification_en": "Més-Compromís defends privacy and digital rights, opposing universal DNA databases and supporting the destruction of samples from non-convicted individuals, consistent with its progressive, ecologist ideology and defense of individual liberties, as part of its commitment to a state respectful of fundamental rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

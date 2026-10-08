@@ -1,0 +1,31 @@
+{
+  "profile_uuid": "09aa388eb30f5d3aa37d84edf8d97283",
+  "entity_uuid": "398bef77d1e14a7fa456333d6c664cd0",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -18,
+      "margin_left": 24,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material no registra una propuesta falangista concreta sobre ayudas por nacimiento. La tradición católica y el énfasis en la unidad nacional permiten inferir cierta afinidad con apoyar a las familias, aunque no demuestran que se defendieran ayudas específicas; por eso la posición es tentativa y admite mayor incertidumbre hacia la ausencia de esas ayudas.",
+      "justification_en": "The material records no specific Falangist proposal on birth incentives. Catholic traditionalism and the emphasis on national unity allow a limited inference of affinity with supporting families, but do not show that specific birth grants were advocated; the position is therefore tentative, with greater uncertainty toward the absence of such aid.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Falangism"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -14,
+      "margin_left": 32,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "No consta una postura falangista específica sobre gravar los ingresos por alquiler. El anticapitalismo y la subordinación de la economía al Estado permiten inferir cierta inclinación hacia una mayor intervención fiscal, mientras que el respeto declarado a la propiedad privada limita esa inferencia; queda amplia incertidumbre en ambos sentidos.",
+      "justification_en": "No specific Falangist position on taxing rental income is documented. Anti-capitalism and subordination of the economy to the state support a limited inference toward greater fiscal intervention, while the stated respect for private property constrains that inference; substantial uncertainty remains in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Falangism"
+      ]
+    }
+  }
+}

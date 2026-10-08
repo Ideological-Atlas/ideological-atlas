@@ -1,4 +1,4 @@
-from typing import Any
+from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, Query, Request, status
 from fastapi.responses import Response
@@ -46,9 +46,11 @@ def list_ideologies(
     tipo: str | None = None,
     alcance: str | None = None,
     epoca: str | None = None,
+    entity_type: str | None = None,
     parent: str | None = None,
-    limit: int | None = Query(default=None),
+    limit: int | None = Query(default=None, ge=1, le=48),
     offset: int = Query(default=0, ge=0),
+    ordering: Literal["name_asc", "name_desc"] = Query(default="name_asc"),
 ) -> dict[str, Any]:
     content = get_content()
     items = content.ideology_index()
@@ -68,7 +70,29 @@ def list_ideologies(
             continue
         accepted = {value.strip().lower() for value in query.split(",") if value.strip()}
         if accepted:
-            items = [item for item in items if str(item.get(field, "")).lower() in accepted]
+            if field == "tipo" and accepted & {
+                "pensamiento",
+                "movimiento",
+                "organizacion",
+                "figura",
+                "regimen",
+            }:
+                items = [
+                    item
+                    for item in items
+                    if str(item.get("entity_type", "pensamiento")).lower() in accepted
+                ]
+            else:
+                items = [item for item in items if str(item.get(field, "")).lower() in accepted]
+    if entity_type:
+        accepted_entity_types = {
+            value.strip().lower() for value in entity_type.split(",") if value.strip()
+        }
+        items = [
+            item
+            for item in items
+            if str(item.get("entity_type", "pensamiento")).lower() in accepted_entity_types
+        ]
     if parent:
         parent_uuid = normalize_uuid(parent)
         items = [item for item in items if item.get("parent_uuid") == parent_uuid]
@@ -90,10 +114,15 @@ def list_ideologies(
 
         items = [item for item in items if matches(item)]
 
-    payload = [serialize_ideology_list(item, language.code, content) for item in items]
-    count = len(payload)
+    items.sort(
+        key=lambda item: str(localized(item, "name", language.code) or "").casefold(),
+        reverse=ordering == "name_desc",
+    )
+    count = len(items)
     page_size = limit or DEFAULT_PAGE_SIZE
-    return paginate(request, payload[offset : offset + page_size], count, limit, offset)
+    page = items[offset : offset + page_size]
+    payload = [serialize_ideology_list(item, language.code, content) for item in page]
+    return paginate(request, payload, count, limit, offset)
 
 
 @router.get("/api/ideologies/tags/")
@@ -180,7 +209,7 @@ def list_axis_definitions(
 ) -> dict[str, Any]:
     identifier, _ = _get_ideology(ideology_uuid)
     definitions = content_repo.list_axis_definitions(identifier)
-    items = [serialize_axis_definition(item) for item in definitions]
+    items = [serialize_axis_definition(item, language.code) for item in definitions]
     count = len(items)
     page_size = limit or DEFAULT_PAGE_SIZE
     return paginate(request, items[offset : offset + page_size], count, limit, offset)
@@ -209,7 +238,8 @@ async def upsert_axis_definition_with_body(
     body = await request.json()
     payload = AxisAnswerUpsertRequest(**body).model_dump()
     return serialize_axis_definition(
-        content_repo.put_axis_definition(identifier, axis_identifier, payload)
+        content_repo.put_axis_definition(identifier, axis_identifier, payload),
+        language.code,
     )
 
 
@@ -241,7 +271,7 @@ def list_conditioner_definitions(
 ) -> dict[str, Any]:
     identifier, _ = _get_ideology(ideology_uuid)
     definitions = content_repo.list_conditioner_definitions(identifier)
-    items = [serialize_conditioner_definition(item) for item in definitions]
+    items = [serialize_conditioner_definition(item, language.code) for item in definitions]
     count = len(items)
     page_size = limit or DEFAULT_PAGE_SIZE
     return paginate(request, items[offset : offset + page_size], count, limit, offset)
@@ -268,7 +298,8 @@ async def upsert_conditioner_definition(
     body = await request.json()
     answer = str(body.get("answer") or "")
     return serialize_conditioner_definition(
-        content_repo.put_conditioner_definition(identifier, conditioner_identifier, answer)
+        content_repo.put_conditioner_definition(identifier, conditioner_identifier, answer),
+        language.code,
     )
 
 
@@ -305,3 +336,57 @@ def ideology_detail(uuid: str, language: Language = Depends(get_language)) -> di
         axis_definitions,
         conditioner_definitions,
     )
+
+
+@router.get("/api/ideologies/{uuid}/relationships/")
+def entity_relationships(uuid: str, language: Language = Depends(get_language)) -> dict[str, Any]:
+    """Expose the legacy lineage as typed relations while richer relations are edited.
+
+    The endpoint is intentionally additive. Existing ``parent_uuid`` data becomes a
+    ``member_of`` relation and can later be replaced by explicit many-to-many relation fixtures
+    without changing consumers.
+    """
+    identifier, entity = _get_ideology(uuid)
+    content = get_content()
+    relations: list[dict[str, Any]] = []
+    explicit = [
+        relation
+        for relation in content.relations
+        if identifier in {relation.get("source_uuid"), relation.get("target_uuid")}
+    ]
+    if explicit:
+        for relation in explicit:
+            outgoing = relation.get("source_uuid") == identifier
+            other_uuid = relation.get("target_uuid") if outgoing else relation.get("source_uuid")
+            other = content.ideologies.get(other_uuid or "")
+            if not other:
+                continue
+            relations.append(
+                {
+                    "type": relation.get("relation_type") or "related_to",
+                    "direction": "outgoing" if outgoing else "incoming",
+                    "entity": serialize_ideology_list(other, language.code, content),
+                }
+            )
+    else:
+        parent_uuid = entity.get("parent_uuid")
+        if parent_uuid and parent_uuid in content.ideologies:
+            parent = content.ideologies[parent_uuid]
+            relations.append(
+                {
+                    "type": "member_of",
+                    "direction": "outgoing",
+                    "entity": serialize_ideology_list(parent, language.code, content),
+                }
+            )
+        for child in content.ideologies.values():
+            if child.get("parent_uuid") != identifier:
+                continue
+            relations.append(
+                {
+                    "type": "has_member",
+                    "direction": "incoming",
+                    "entity": serialize_ideology_list(child, language.code, content),
+                }
+            )
+    return {"entity_uuid": identifier, "relations": relations}

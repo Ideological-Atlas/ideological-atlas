@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya mantuvo un fuerte compromiso con la transparencia institucional y el acceso público a los registros durante su gobierno de la Generalitat, especialmente en la gestión de archivos administrativos y la publicación de presupuestos y contratos, lo que refleja una preferencia por el registro público inmutable sobre el derecho al olvido. Su participación en pactos de Estado y su rol en la construcción del Estado autonómico incluyeron mecanismos de rendición de cuentas documentados y accesibles.",
+      "justification_en": "Democratic Convergence of Catalonia upheld a strong commitment to institutional transparency and public access to records during its governance of the Generalitat, particularly in managing administrative archives and publishing budgets and contracts, reflecting a preference for immutable public record over the right to be forgotten. Its participation in state pacts and role in building the autonomous state included documented and accessible accountability mechanisms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

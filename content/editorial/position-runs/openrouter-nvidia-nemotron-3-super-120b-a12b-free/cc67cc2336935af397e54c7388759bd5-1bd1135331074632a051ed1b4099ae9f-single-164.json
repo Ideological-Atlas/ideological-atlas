@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado reformas laborales que introdujeron mayor flexibilidad en el mercado de trabajo, como los acuerdos para la creación de empleo temporal en sectores estratégicos como el turismo y la construcción, sin renunciar a protecciones básicas del Estatuto de los Trabajadores. Su enfoque ha sido pragmático, buscando equilibrar la seguridad laboral con la adaptación a las necesidades económicas insulares, especialmente en periodos de baja actividad turística. Esto refleja una posición que favorece cierta flexibilidad dentro del marco legal existente, sin abrazar la total desregulación propia de la gig economy.",
+      "justification_en": "The Canarian Coalition has supported labor reforms introducing greater flexibility in the labor market, such as agreements for temporary job creation in strategic sectors like tourism and construction, without abandoning basic protections under the Workers' Statute. Its approach has been pragmatic, seeking to balance job security with adaptation to the islands' economic needs, especially during periods of low tourism activity. This reflects a position favoring some flexibility within the existing legal framework, without embracing the total deregulation characteristic of the gig economy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

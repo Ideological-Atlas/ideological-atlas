@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 22,
+      "margin_left": 42,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La documentación describe al partido como liberal, lo que permite inferir una inclinación moderada hacia la libertad de diseño y fabricación; no recoge una postura concreta sobre la obsolescencia programada. El margen es amplio porque esa inferencia ideológica no determina cómo abordaría este asunto específico.",
+      "justification_en": "The material describes the party as liberal, which supports a modest inference toward freedom of design and manufacturing; it records no specific position on planned obsolescence. The margin is wide because this ideological inference does not determine how the party would approach this particular issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

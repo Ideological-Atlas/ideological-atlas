@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0825f4c5d64c4169a8ad0963de195c04": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu es un partido de izquierda abertzale que prioriza la construcción de un Estado vasco mediante vías democráticas y pacíficas, rechazando explícitamente la violencia de ETA. Sus objetivos incluyen superar el sistema capitalista y patriarcal mediante democracia participativa, lo que indica una orientación hacia el control estatal en asuntos estratégicos como la exploración espacial, aunque sin posturas explícitas sobre privatización total del espacio. La evidencia muestra su enfoque en lo colectivo y lo público, pero no en exclusividad estatal absoluta.",
+      "justification_en": "Sortu is a Basque left-wing abertzale party that prioritizes building a Basque state through democratic and peaceful means, explicitly rejecting ETA violence. Its goals include overcoming the capitalist and patriarchal system via participatory democracy, indicating a leaning toward state control in strategic areas like space exploration, though without explicit stances on total space privatization. The evidence shows a collective and public orientation, but not absolute state exclusivity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

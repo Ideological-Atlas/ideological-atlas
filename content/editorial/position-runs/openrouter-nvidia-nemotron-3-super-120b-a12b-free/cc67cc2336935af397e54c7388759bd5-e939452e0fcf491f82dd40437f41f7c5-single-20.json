@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1acb371bc65643bca00336183130df8c": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un sistema sanitario mixto con fuerte componente público pero sin excluir la participación privada, tal como se desprende de su enfoque progresista y de defensa de la autonomía para gestionar recursos, incluyendo la sanidad, dentro de un marco de cooperación con el Estado y las instituciones europeas, sin abrazar ni la privatización total ni la exclusión absoluta de lo privado.",
+      "justification_en": "The Canarian Coalition supports a mixed healthcare system with a strong public component but without excluding private participation, as inferred from its progressive stance and defense of autonomy to manage resources, including health, within a framework of cooperation with the State and European institutions, without embracing total privatization or absolute exclusion of private involvement.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

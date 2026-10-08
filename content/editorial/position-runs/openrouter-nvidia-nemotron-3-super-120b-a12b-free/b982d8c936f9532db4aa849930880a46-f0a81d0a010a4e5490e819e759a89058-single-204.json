@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó medidas liberalizadoras del Gobierno de José María Aznar, incluido el control presupuestario y la incorporación de España al euro, lo que refleja una postura favorable a la libertad de negocio en sectores económicos como el de las apuestas. Durante su etapa en CiU, colaboró tanto con gobiernos socialistas como del PP, priorizando la estabilidad financiera y el desarrollo autonómico sobre restricciones al juego. No hay evidencia de que el partido promoviera prohibiciones totales de casas de apuestas, sino que su enfoque fue pragmático y pro-mercado, especialmente en materia de financiación y liberalización económica. El margen refleja incertidumbre debido a la falta de pronunciamientos explícitos sobre apuestas, pero su ideología liberal y su historial de apoyo a políticas de deregulación permiten inferir una posición cercana a la libertad de negocio.",
+      "justification_en": "Democratic Convergence of Catalonia supported liberalizing measures under José María Aznar’s government, including budgetary control and Spain’s adoption of the euro, reflecting a favorable stance toward business freedom in sectors like betting. During its time in CiU, it collaborated with both socialist and PP governments, prioritizing financial stability and autonomous development over gambling restrictions. There is no evidence the party advocated total bans on betting shops; instead, its approach was pragmatic and pro-market, especially in economic liberalization and financing. The margin reflects uncertainty due to lack of explicit statements on gambling, but its liberal ideology and record of supporting deregulation allow infering a position close to absolute business freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

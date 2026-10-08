@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una postura moderada en política fiscal, favoreciendo medidas de gasto público orientadas a corregir desigualdades sin llegar a una expansión excesiva, como se refleja en su defensa de un mayor papel del Estado en servicios sociales y distribución equitativa del ingreso durante los ochenta, lo que indica una inclinación hacia el gasto público pero con límites internos y electorales que evitaron posiciones más progresistas.",
+      "justification_en": "The CDS held a moderate fiscal stance, supporting public spending measures aimed at reducing inequality without excessive expansion, as seen in its advocacy for a greater state role in social services and equitable income distribution during the 1980s, indicating a leaning toward public spending but constrained by internal and electoral factors that prevented more progressive positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

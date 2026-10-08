@@ -1,0 +1,70 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -78,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Podemos promovió activamente alianzas electorales y de gobierno, como la coalición Unidas Podemos con Izquierda Unida y otros partidos, y el acuerdo de coalición con el PSOE para el Gobierno de España. También buscó alianzas con fuerzas políticas europeas y latinoamericanas afines. No es una fuerza aislacionista, sino que buscó influir mediante acuerdos y coaliciones.",
+      "justification_en": "Podemos actively promoted electoral and governmental alliances, such as the Unidas Podemos coalition with United Left and other parties, and the coalition agreement with the PSOE for the Government of Spain. It also sought alliances with similar European and Latin American political forces. It is not an isolationist force, but rather sought influence through agreements and coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)",
+        "https://podemos.info/"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -42,
+      "margin_left": 18,
+      "margin_right": 22,
+      "provenance": "documented",
+      "justification_es": "Podemos aboga por la salida de España de la OTAN y rechaza las bases militares extranjeras, lo que sugiere una preferencia por un Estado con menor capacidad militar ofensiva. Sin embargo, no aboga por un desarme total, sino por una reorientación de las prioridades presupuestarias hacia servicios sociales. La posición es de crítica a la militarización, pero no de desarme completo.",
+      "justification_en": "Podemos advocates for Spain's withdrawal from NATO and rejects foreign military bases, suggesting a preference for a state with less offensive military capability. However, it does not advocate total disarmament, but rather a reorientation of budget priorities towards social services. The position is critical of militarization, but not of complete disarmament.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://www.wikidata.org/wiki/Q16059622"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 35,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "No hay evidencia de que Podemos promueva la formación militar civil obligatoria. El partido se ha opuesto a la militarización de la sociedad y ha defendido políticas de paz. Su perfil es más cercano a abolir la formación militar civil obligatoria, aunque no hay una posición explícita al respecto. La ausencia de defensa de la conscripción y su enfoque en la participación ciudadana sugieren una posición moderada en este eje.",
+      "justification_en": "There is no evidence that Podemos promotes mandatory civil military training. The party has opposed the militarization of society and defended peace policies. Its profile is closer to abolishing mandatory civil military training, although there is no explicit position on this. The absence of support for conscription and its focus on citizen participation suggest a moderate position on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -55,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos ha defendido la no intervención en conflictos externos, criticando las intervenciones militares de la OTAN y de Estados Unidos. Ha mostrado rechazo a las agresiones imperialistas y ha abogado por soluciones diplomáticas. Su posición es claramente contraria a la intervención militar directa, pero no llega a una neutralidad estricta, ya que apoya la soberanía de los pueblos y ha condenado intervenciones específicas.",
+      "justification_en": "Podemos has defended non-intervention in external conflicts, criticizing NATO and US military interventions. It has shown rejection of imperialist aggressions and advocated for diplomatic solutions. Its position is clearly against direct military intervention, but does not reach strict neutrality, as it supports the sovereignty of peoples and has condemned specific interventions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": -15,
+      "margin_left": 30,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Podemos ha sido acusado de tener vínculos con el chavismo y de subyugación a potencias exteriores como Venezuela, pero estas acusaciones no están documentadas como posición oficial. El partido ha defendido la soberanía nacional y se ha opuesto a la subyugación a potencias exteriores, aunque ha mostrado simpatía por gobiernos latinoamericanos. No hay evidencia de expansionismo manifiesto. La posición es moderada y no se puede fijar con precisión.",
+      "justification_en": "Podemos has been accused of links with Chavismo and subjugation to foreign powers like Venezuela, but these accusations are not documented as official position. The party has defended national sovereignty and opposed subjugation to foreign powers, although it has shown sympathy for Latin American governments. There is no evidence of manifest expansionism. The position is moderate and cannot be precisely fixed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

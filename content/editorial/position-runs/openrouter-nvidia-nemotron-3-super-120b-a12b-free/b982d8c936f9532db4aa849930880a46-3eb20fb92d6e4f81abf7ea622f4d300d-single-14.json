@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó políticas de colaboración con gobiernos que mantuvieron economías de mercado, como los socialistas de Felipe González y el PP de José María Aznar, sin promover la abolición de la propiedad privada. Su ideología inicial combinó nacionalismo catalán con liberalismo, favoreciendo un marco de propiedad privada regulada pero no eliminada. Durante su etapa en CiU, participó en acuerdos que respetaban el orden económico existente, como el Pacto del Majestic, que incluía apoyos a medidas liberalizadoras y de control presupuestario. No hay evidencia de que haya defendido la abolición de la propiedad privada en ningún momento de su historia. El margen refleja incertidumbre sobre la interpretación de su carácter transversal y su capacidad para agrupar sectores desde izquierda a derecha, lo que podría incluir posturas más críticas con la propiedad privada, aunque sin llegar a su abolición.",
+      "justification_en": "The entity supported policies of collaboration with governments maintaining market economies, such as Felipe González’s socialists and José María Aznar’s PP, without advocating for the abolition of private property. Its initial ideology combined Catalan nationalism with liberalism, favoring a regulated private property framework, not its elimination. During its time in CiU, it participated in agreements respecting the existing economic order, such as the Majestic Pact, which included support for liberalizing and budget control measures. There is no evidence it ever advocated for the abolition of private property at any point in its history. The margin reflects uncertainty regarding the interpretation of its transversal character and its ability to gather sectors from left to right, which could include more critical stances on private property, though not reaching its abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

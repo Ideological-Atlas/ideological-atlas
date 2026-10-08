@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0d689625877e46cd926b144c36c5a2c4": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha apoyado consistentemente políticas de memoria democrática y justicia transicional, como su participación en el Pacto de Ajuria Enea por la paz y contra el terrorismo, y su defensa de los derechos de las víctimas, posicionándose claramente a favor de políticas de memoria rigurosas frente a la derogación de leyes de memoria.",
+      "justification_en": "Eusko Alkartasuna has consistently supported democratic memory policies and transitional justice, such as its participation in the Ajuria Enea Pact for peace and against terrorism, and defense of victims' rights, clearly positioning itself in favor of rigorous memory policies against the repeal of memory laws.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "19f5eb37671b4f3299c998ee0c1d8e87": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido se define como pacifista y aconfesional, y su ideología socialdemócrata tiende a favorecer la autonomía individual en cuestiones éticas, lo que sugiere una postura favorable al suicidio asistido bajo estrictas condiciones, aunque sin pronunciamientos explícitos que permitan una posición más definida.",
+      "justification_en": "The party defines itself as pacifist and non-denominational, and its social-democratic ideology tends to favor individual autonomy in ethical matters, suggesting a favorable stance toward assisted suicide under strict conditions, although without explicit statements allowing a more defined position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "275ff59315eb4b38996a4f9080dbe84a": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido socialdemócrata y progresista, Eusko Alkartasuna tiende a regular en lugar de prohibir el consumo de alcohol, favoreciendo políticas de reducción de daños y control de mercado sobre la prohibición total, aunque sin posturas explícitas que permitan una ubicación más precisa.",
+      "justification_en": "As a social-democratic and progressive party, Eusko Alkartasuna tends to regulate rather than prohibit alcohol consumption, favoring harm reduction policies and market control over total prohibition, although without explicit stances allowing a more precise placement.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "29e096cb836946f2a8dae8a96f21a8d6": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido mantiene una posición abolicionista frente a la prostitución, alineada con su ideología progresista y de defensa de los derechos humanos, considerando el trabajo sexual como una forma de explotación que debe ser erradicada, aunque sin campañas públicas explícitas que permitan una valoración más extrema.",
+      "justification_en": "The party maintains an abolitionist stance toward prostitution, aligned with its progressive ideology and human rights defense, considering sex work as a form of exploitation that must be eradicated, although without explicit public campaigns allowing a more extreme valuation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "54f69821d7b14fdabb5b0827311932ec": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya activamente los marcos internacionales de derechos humanos, incluido el Convenio Europeo de Derechos Humanos, como parte de su compromiso con la democracia, el Estado de derecho y la integración europea, oponiéndose claramente a cualquier intento de salida del CEDH.",
+      "justification_en": "Eusko Alkartasuna actively supports international human rights frameworks, including the European Convention on Human Rights, as part of its commitment to democracy, the rule of law, and European integration, clearly opposing any attempt to withdraw from the ECHR.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "55f56177b14347ee8ccf7169711b2c27": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido defiende la dignidad inalienable del cuerpo humano, rechazando su mercantilización, lo que se refleja en su oposición a la venta de órganos y la gestación subrogada como formas de explotación, coherente con su ideología socialdemócrata y de derechos humanos.",
+      "justification_en": "The party defends the inalienable dignity of the human body, rejecting its commodification, reflected in its opposition to organ sales and gestational surrogacy as forms of exploitation, consistent with its social-democratic and human rights ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la neutralidad de la red como principio fundamental de libertad de expresión y acceso igualitario a la información, alineado con su ideología progresista y democrática, rechazando priorizaciones de tráfico o filtrado de contenidos que vulneren esos derechos.",
+      "justification_en": "Eusko Alkartasuna supports net neutrality as a fundamental principle of freedom of expression and equal access to information, aligned with its progressive and democratic ideology, rejecting traffic prioritization or content filtering that would undermine those rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "8a1d4c64f7e848faae399aacdf959b87": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido defiende el derecho a la privacidad y la protección de las comunicaciones, apoyando el cifrado fuerte y el anonimato digital como herramientas esenciales para la libertad individual y la democracia, oponiéndose claramente a la vigilancia masiva preventiva mediante backdoors.",
+      "justification_en": "The party defends the right to privacy and protection of communications, supporting strong encryption and digital anonymity as essential tools for individual freedom and democracy, clearly opposing preventive mass surveillance via backdoors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

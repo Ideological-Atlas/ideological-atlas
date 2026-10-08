@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información explícita en el material proporcionado sobre la posición de Coalición Canaria respecto a la neutralidad de la red o la priorización de tráfico y filtrado de contenidos. Su ideología se centra en el autonomismo, progresismo y federalismo dentro de España, sin mención a políticas de telecomunicaciones o internet. Por lo tanto, se infiere una postura neutral basada en su enfoque general en asuntos autonómicos y sociales, no en regulaciones digitales específicas.",
+      "justification_en": "There is no explicit information in the provided material about Coalición Canaria's position on net neutrality versus traffic prioritization and content filtering. The party's ideology focuses on autonomy, progressivism, and federalism within Spain, with no mention of telecommunications or internet policies. Therefore, a neutral stance is inferred based on its general focus on regional and social issues, not specific digital regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

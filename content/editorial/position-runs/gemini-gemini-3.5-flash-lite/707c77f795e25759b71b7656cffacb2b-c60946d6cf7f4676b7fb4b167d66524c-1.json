@@ -1,0 +1,56 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -12,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos socialistas de la etapa de Felipe González, el poder ejecutivo adquirió un fuerte protagonismo en la dirección política del país, respaldado por sucesivas mayorías absolutas en el parlamento. Aunque se operaba dentro del marco constitucional democrático con separación de poderes, el liderazgo del presidente y su núcleo principal concentraron de manera notoria la iniciativa política y la toma de decisiones clave. El margen de incertidumbre responde al contrapeso institucional y judicial propio de un régimen constitucional avanzado.",
+      "justification_en": "During the socialist governments led by Felipe González, the executive branch assumed a prominent role in political direction, backed by successive absolute majorities in parliament. Although functioning within a democratic constitutional framework with separation of powers, the leadership of the prime minister and his core group visibly concentrated political initiative and key decision-making. The margin reflects the institutional and judicial checks inherent to an advanced constitutional regime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 85,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "España se configuró constitucionalmente como un Estado aconfesional, manteniendo relaciones diplomáticas formales con el Vaticano mediante acuerdos específicos pero operando con plena autonomía en el ámbito legislativo, civil y político, sin subordinación de las decisiones del gobierno a la autoridad de la Santa Sede. El margen pequeño se debe al mantenimiento de convenios bilaterales de cooperación religiosa.",
+      "justification_en": "Spain was constitutionally established as a non-denominational state, maintaining formal diplomatic relations with the Vatican through specific agreements while operating with full autonomy in the legislative, civil, and political spheres, without subordination of government decisions to the Holy See. The small margin is due to the maintenance of bilateral religious cooperation agreements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 60,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El marco constitucional y legal defendido por los gobiernos de este periodo consideraba la indisoluble unidad de la nación española y rechazaba de plano la secesión unilateral, tipificando legalmente los tentativas de ruptura o los desafíos graves al orden constitucional. El margen de incertidumbre contempla la existencia de un modelo autonómico descentralizado que integraba a los nacionalismos periféricos dentro de la legalidad vigente.",
+      "justification_en": "The constitutional and legal framework defended by the governments of this period upheld the indissoluble unity of the Spanish nation and flatly rejected unilateral secession, legally penalizing attempts at rupture or severe challenges to constitutional order. The margin accounts for the existence of a decentralized autonomic model that integrated peripheral nationalisms within the prevailing legality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 95,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El régimen político se rigió estrictamente por la Constitución, situando a la Corona como una institución de carácter moderador y representativo, carente de poderes ejecutivos efectivos propios de una monarquía tradicional o absoluta. El pequeño margen refleja el respeto institucional absoluto al monarca como jefe del Estado en el marco parlamentario.",
+      "justification_en": "The political regime was strictly governed by the Constitution, positioning the Crown as a moderating and representative institution devoid of the effective executive powers characteristic of a traditional or absolute monarchy. The small margin reflects absolute institutional respect for the monarch as head of state within the parliamentary framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

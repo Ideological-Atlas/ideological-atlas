@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1acb371bc65643bca00336183130df8c": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un sistema mixto de sanidad con papel complementario de lo privado dentro de un marco universal público, como refleja su apoyo a medidas de mejora de los servicios sociales sin abolir la sanidad pública ni privatizarla totalmente, según su programa electoral de los años ochenta y noventa centrado en la equidad y la eficiencia.",
+      "justification_en": "The CDS supported a mixed healthcare system with a complementary private role within a universal public framework, as shown by its backing of social service improvements without abolishing public healthcare or fully privatizing it, per its electoral programmes in the eighties and nineties focused on equity and efficiency.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": -20,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mostraba preocupación por el equilibrio entre desarrollo económico y sostenibilidad ambiental, impulsando políticas de protección del medio ambiente sin abrazar el ecologismo radical, como se observa en su apoyo a planes de ordenación del territorio y control de la contaminación industrial durante su participación en gobiernos autonómicos y locales.",
+      "justification_en": "The CDS showed concern for balancing economic development and environmental sustainability, promoting environmental protection policies without embracing radical environmentalism, as seen in its support for territorial planning schemes and industrial pollution control during its participation in regional and local governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS fue un firme defensor de la igualdad jurídica de las minorías, apoyando el reconocimiento de derechos civiles y políticos para todos los ciudadanos independientemente de su origen étnico o religioso, como refleja su participación en gobiernos autonómicos donde promovió medidas de integración y no discriminación, especialmente en comunidades con presencia significativa de minorías.",
+      "justification_en": "The CDS was a strong defender of legal equality for minorities, supporting the recognition of civil and political rights for all citizens regardless of ethnic or religious origin, as reflected in its participation in regional governments where it promoted integration and non-discrimination measures, particularly in regions with significant minority presence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición favorable a la despenalización del aborto en determinados supuestos, alineándose con la reforma legal de 1985 y rechazando tanto la prohibición total como el aborto libre sin restricciones, como indica su apoyo a la ley que permitía la interrupción voluntaria del embarazo en casos de riesgo fetal, violación o peligro para la salud materna.",
+      "justification_en": "The CDS maintained a favourable position toward decriminalizing abortion under certain circumstances, aligning with the 1985 legal reform and rejecting both total ban and unrestricted abortion, as indicated by its support for the law allowing voluntary pregnancy termination in cases of fetal risk, rape, or danger to maternal health.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó la protección lingüística activa en territorios con lenguas cooficiales, como Cataluña, el País Vasco y Galicia, apoyando su uso en educación y administración pública, aunque sin promover el bilingüismo simétrico en todo el Estado, como se observa en su participación en gobiernos autonómicos donde se respetaron y promovieron las lenguas propias frente al imposición de un único idioma obligatorio.",
+      "justification_en": "The CDS supported active linguistic protection in territories with co-official languages, such as Catalonia, the Basque Country, and Galicia, backing their use in education and public administration, without promoting symmetric bilingualism throughout the State, as seen in its participation in regional governments where own languages were respected and promoted against the imposition of a single mandatory language.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS fue un defensor claro de la libertad de culto, opuesto al culto concreto obligatorio, como refleja su ideología liberal y su apoyo a la separación Iglesia-Estado, garantizando el derecho a profesar cualquier religión o ninguna, sin favorecer ni imponer ninguna confesión específica, en línea con su pertenencia a la Internacional Liberal y su defensa de los derechos individuales fundamentales.",
+      "justification_en": "The CDS was a clear defender of freedom of worship, opposed to mandatory specific worship, as reflected in its liberal ideology and support for church-state separation, guaranteeing the right to profess any religion or none, without favouring or imposing any specific confession, in line with its membership in Liberal International and its defence of fundamental individual rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la existencia de un sistema público de pensiones garantizadas, considerando esencial la protección social de los mayores, como parte de su visión de Estado del bienestar moderado, sin llegar a abolir las pensiones públicas ni defender su eliminación, como indica su participación en gobiernos que mantuvieron y reforzaron el sistema público de pensiones durante los años ochenta y noventa.",
+      "justification_en": "The CDS supported the existence of a public guaranteed pension system, considering social protection for the elderly essential, as part of its moderate welfare state vision, without abolishing public pensions or advocating their elimination, as indicated by its participation in governments that maintained and reinforced the public pension system during the eighties and nineties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": 10,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una postura equilibrada entre multiculturalismo y asimilacionismo, favoreciendo la integración de inmigrantes mediante el aprendizaje del castellano y el respeto a sus culturas de origen, sin promover el multiculturalismo radical ni exigir asimilación total, como refleja su enfoque en políticas de inmigración durante los años noventa orientadas a la cohesión social y la igualdad de oportunidades.",
+      "justification_en": "The CDS maintained a balanced stance between multiculturalism and assimilationism, favouring immigrant integration through learning Spanish and respect for their cultures of origin, without promoting radical multiculturalism or demanding total assimilation, as reflected in its immigration policy approach during the nineties oriented toward social cohesion and equal opportunities.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

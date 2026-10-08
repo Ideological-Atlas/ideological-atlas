@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d33a475476e45198421068c4a89de0d": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa de gobierno en la Generalidad de Cataluña (1980-2003 y 2010-2015), Convergència Democràtica de Catalunya impulsó políticas de vivienda que combinaron intervenciones públicas con mecanismos de mercado, sin promover un parque público masivo al estilo vienés ni una total desregulación. Su enfoque fue pragmático, priorizando la acceso a la vivienda mediante ayudas puntuales y suelos públicos limitados, en consonancia con su ideología liberal y transversal. Esto se refleja en su colaboración con gobiernos estatales tanto socialistas como del PP, donde apoyó medidas de control presupuestario y liberalización económica, pero sin abandonar completamente la intervención pública en sectores estratégicos. La evidencia muestra una posición moderadamente inclinada hacia la intervención pública, pero alejada de los extremos.",
+      "justification_en": "During its period in government in Catalonia (1980-2003 and 2010-2015), Convergència Democràtica de Catalunya promoted housing policies that combined public interventions with market mechanisms, without advocating for a massive public housing stock like Vienna’s model nor total deregulation. Its approach was pragmatic, prioritizing access to housing through targeted aid and limited public land, consistent with its liberal and transversal ideology. This is reflected in its cooperation with both socialist and PP-led central governments, where it supported budgetary control and economic liberalization measures, without fully abandoning public intervention in strategic sectors. The evidence shows a moderately left-leaning position on public housing, but distant from the extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "http://www.convergencia.cat/"
+      ]
+    }
+  }
+}

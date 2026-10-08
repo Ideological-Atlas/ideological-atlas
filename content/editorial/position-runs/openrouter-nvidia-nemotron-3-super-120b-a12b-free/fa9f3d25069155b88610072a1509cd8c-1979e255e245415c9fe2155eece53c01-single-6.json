@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5dcc5a403a5b4c76a8ea620624d52360": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu se define explícitamente como un partido de izquierda abertzale que busca superar el sistema capitalista y patriarcal mediante la democracia participativa, con objetivos como la constitución de un Estado vasco socialista, feminista y euskaldún. Sus ponencias rechazan el sistema actual basado en intereses capitalistas y pretenden construir una sociedad totalmente diferente, lo que refleja una orientación hacia una intervención estatal transformadora y de alto riesgo para reestructurar el modelo económico y social, en contraste con enfoques conservadores de financiación I+D que priorizan la estabilidad y el mercado. La evidencia proviene de sus documentos programáticos y declaraciones públicas que vinculan su proyecto político con la ruptura del capitalismo y la construcción de una alternativa basada en la participación popular y la justicia social.",
+      "justification_en": "Sortu explicitly defines itself as a left-wing abertzale party aiming to overcome the capitalist and patriarchal system through participatory democracy, with goals such as establishing a Basque socialist, feminist, and Euskara-speaking state. Its documents reject the current capitalist-based system and aim to build a completely different society, reflecting a commitment to a high-risk, high-reward state-led transformation of economic and social structures. This contrasts with traditional conservative R&D funding approaches that favor market stability and incremental change. The evidence comes from Sortu’s programmatic texts and public statements linking its project to the overthrow of capitalism and the construction of an alternative grounded in popular participation and social justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

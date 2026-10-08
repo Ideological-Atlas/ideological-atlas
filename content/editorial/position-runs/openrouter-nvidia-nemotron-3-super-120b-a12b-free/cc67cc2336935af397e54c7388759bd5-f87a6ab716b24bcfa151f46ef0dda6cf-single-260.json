@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se define como progresista y apoya leyes de igualdad como la eutanasia y el 'sólo sí es sí', lo que indica una preferencia por el deber legal de trato no discriminatorio en servicios públicos. Sin embargo, su defensa de la autonomía insular y su historial de pactos con el PP sugieren cierta tolerancia a la autonomía del proveedor en contextos locales, lo que genera incertidumbre hacia la izquierda del eje.",
+      "justification_en": "The Canarian Coalition defines itself as progressive and supports equality laws such as euthanasia and the 'only yes means yes' law, indicating a preference for legal non-discrimination duties in public services. However, its defense of insular autonomy and historical pacts with the PP suggest some tolerance for provider autonomy in local contexts, creating uncertainty toward the left side of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

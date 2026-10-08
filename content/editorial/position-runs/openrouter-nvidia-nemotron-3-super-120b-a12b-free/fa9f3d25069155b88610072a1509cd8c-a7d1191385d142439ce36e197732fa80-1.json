@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Sortu es un partido vasco independentista y de izquierda abertzale que rechaza la violencia y se centra en la construcción de un Estado vasco socialista, feminista y euskaldún dentro de un marco europeo. Su ideología no se ocupa de la divergencia regulatoria post-Brexit ni de la alineación con estándares industriales de la UE, temas ajenos a su ámbito de acción y discurso político. Por tanto, no se puede inferir una postura declarada sobre este eje, y se recurre a la inferencia por rasgos de su familia política y época, que priorizan la autodeterminación y la transformación social sobre la regulación técnica post-Brexit.",
+      "justification_en": "Sortu is a Basque independentist and abertzale left party that rejects violence and focuses on building a socialist, feminist, and Basque-speaking state within a European framework. Its ideology does not address post-Brexit regulatory divergence or dynamic alignment with EU industrial standards, which are outside its scope and political discourse. Therefore, no declared position can be inferred on this axis, and inference is made based on traits of its political family and era, which prioritize self-determination and social transformation over post-Brexit technical regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

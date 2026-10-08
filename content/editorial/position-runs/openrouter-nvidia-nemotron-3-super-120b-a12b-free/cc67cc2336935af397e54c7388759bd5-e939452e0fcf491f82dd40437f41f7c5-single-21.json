@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una posición favorable a la protección social y los derechos, aunque su historial incluye iniciales oposiciones a medidas como el matrimonio homosexual o la interrupción voluntaria del embarazo. Su evolución hacia posturas más progresistas sugiere un apoyo a medidas de bienestar, pero no una defensa explícita de pensiones garantizadas como eje central de su programa. La evidencia muestra un enfoque en autonomía y progresismo social, sin posicionarse claramente en favor de eliminar pensiones.",
+      "justification_en": "The Canarian Coalition supports progressive policies such as the euthanasia law and the 'only yes means yes' law, indicating a favorable stance toward social protection and rights, although it initially opposed measures like same-sex marriage or voluntary pregnancy interruption. Its evolution toward more progressive positions suggests support for welfare measures, but not an explicit defense of guaranteed pensions as a central pillar. The evidence shows a focus on autonomy and social progressivism, without a clear stance in favor of abolishing pensions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como una organización política de izquierdas, ecologista y feminista, lo que implica una inclinación hacia políticas reguladoras en salud pública y consumo. Su participación en gobiernos autonómicos y su alineación con coaliciones progresistas como Sumar respaldan una postura favorable a la prohibición de publicidad de alimentos nocivos, aunque sin evidencia explícita de que haya impulsado dicha medida directamente.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecologist and feminist political organisation, implying a tendency toward regulatory policies in public health and consumption. Its participation in regional governments and alignment with progressive coalitions like Sumar support a position favourable to banning advertising of harmful foods, though without explicit evidence that it has directly promoted such a measure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad se posiciona en el espectro político de izquierdas y forma parte de coaliciones progresistas que históricamente han mostrado reticencia hacia la expansión sin límites de mecanismos de azar. Su ideología ecologista y progresista sugiere una preferencia por la regulación sobre la liberación total, aunque sin pronunciamientos explícitos sobre cajas de botín en el material proporcionado.",
+      "justification_en": "The entity is positioned on the left of the political spectrum and is part of progressive coalitions that have historically shown reluctance toward unrestricted expansion of gambling mechanisms. Its ecologist and progressive ideology suggests a preference for regulation over total liberalisation, although no explicit statements on loot boxes are present in the provided material.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://www.wikidata.org/wiki/Q108047697"
+      ]
+    }
+  }
+}

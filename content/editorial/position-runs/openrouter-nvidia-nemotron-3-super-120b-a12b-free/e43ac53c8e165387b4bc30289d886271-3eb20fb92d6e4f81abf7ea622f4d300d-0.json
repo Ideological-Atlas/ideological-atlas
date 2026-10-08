@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó políticas de cohesión social y programas de ayuda durante sus gobiernos en Cataluña, como el impulso a prestaciones sociales y ayudas a colectivos vulnerables, sin llegar a defender una renta universal. Su enfoque fue reformista y moderado dentro del marco del Estado del bienestar existente, priorizando la eficiencia y la sostenibilidad fiscal sobre la universalidad incondicional. Esto sitúa su posición cercana al centro pero con inclinación hacia intervenciones sociales limitadas, rechazando tanto la eliminación total de ayudas como la implementación de una renta básica universal.",
+      "justification_en": "Convergence and Union supported social cohesion policies and welfare programs during its governments in Catalonia, such as promoting social benefits and aid to vulnerable groups, without advocating for universal basic income. Its approach was reformist and moderate within the existing welfare state framework, prioritizing efficiency and fiscal sustainability over unconditional universality. This places its position near the center but leaning toward limited social interventions, rejecting both the total elimination of aid and the implementation of a universal basic income.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición defendió la propiedad privada como pilar del modelo económico, especialmente desde su componente de Convergencia Democrática de Cataluña, de tendencia liberal y proempresa. Sin embargo, también aceptó regulaciones y intervenciones públicas en interés general, influenciada por la vertiente democristiana de Unión Democrática de Cataluña, que apoyó la propiedad privada con responsabilidad social. Esto evitó posiciones absolutistas y mantuvo un equilibrio entre iniciativa privada y corrección de fallos de mercado mediante políticas públicas.",
+      "justification_en": "The coalition defended private property as a pillar of the economic model, particularly from its Democratic Convergence of Catalonia component, which had liberal and pro-business tendencies. However, it also accepted public regulations and interventions in the general interest, influenced by the Christian democratic tendency of Democratic Union of Catalonia, which supported private property with social responsibility. This avoided absolutist positions and maintained a balance between private initiative and correction of market failures through public policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió respaldó la negociación colectiva y los convenios sectoriales como mecanismos para establecer condiciones laborales, especialmente en sectores estratégicos, sin eliminar la flexibilidad empresarial. Aunque favoreció un marco de diálogo social, no impuso salarios estipulados por ley de forma generalizada, permitiendo adaptación a la productividad y la competencia. Esto refleja una posición intermedia que valora tanto la protección laboral como la eficiencia del mercado, evitando extremos de rigidez o total liberalización.",
+      "justification_en": "Convergence and Union supported collective bargaining and sectoral agreements as mechanisms to establish working conditions, especially in strategic sectors, without eliminating business flexibility. Although it favored a framework of social dialogue, it did not impose legally stipulated wages in a generalized manner, allowing adaptation to productivity and competition. This reflects an intermediate position that values both labor protection and market efficiency, avoiding extremes of rigidity or total liberalization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La formación respetó la libertad sindical y el derecho a la negociación colectiva, reconociendo el papel de los sindicatos en la democracia social, particularmente durante los gobiernos de Jordi Pujol, cuando se mantuvo el diálogo con CC.OO. y UGT. No impulsó leyes que obligaran a la afiliación sindical ni apoyó su abolición. Su enfoque fue de colaboración institucional con los agentes sociales dentro del marco legal, sin coerción ni eliminación del pluralismo sindical.",
+      "justification_en": "The formation respected trade union freedom and the right to collective bargaining, recognizing the role of unions in social democracy, particularly during the governments of Jordi Pujol, when dialogue with CC.OO. and UGT was maintained. It did not promote laws forcing union affiliation nor supported the abolition of unions. Its approach was institutional collaboration with social agents within the legal framework, without coercion or elimination of union pluralism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante su gobierno, Convergència i Unió mantuvo y amplió ciertos subsidios en áreas como transporte público, vivienda protegida y ayudas a la industria estratégica, especialmente en períodos de reconversión industrial. Sin embargo, también promovió la eficiencia y la responsabilidad fiscal, evitando la expansión ilimitada de ayudas públicas. Su enfoque fue selectivo y condicionado, rechazando tanto la subsidiarización universal como la eliminación total de intervenciones públicas en la economía.",
+      "justification_en": "During its time in government, Convergence and Union maintained and expanded certain subsidies in areas such as public transport, protected housing, and aid to strategic industry, especially during periods of industrial reconversion. However, it also promoted efficiency and fiscal responsibility, avoiding unlimited expansion of public aid. Its approach was selective and conditional, rejecting both universal subsidization and the total elimination of public economic intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La coalición no cuestionó el monopolio estatal sobre la emisión de moneda ni el papel del Banco de España como autoridad monetaria dentro del sistema del euro. Tampoco defendió la banca libre o criptomoneda como alternativa al sistema financiero establecido. Su posición fue de respeto al marco institucional monetario vigente, sin iniciativas reformistas ni radicales en este ámbito, reflejando una actitud pragmática y proeuropea dentro de las restricciones de la unión monetaria.",
+      "justification_en": "The coalition did not question the state monopoly over currency issuance or the role of the Bank of Spain as monetary authority within the euro system. Nor did it advocate for free banking or cryptocurrency as alternatives to the established financial system. Its position was one of respect for the existing institutional monetary framework, without reformist or radical initiatives in this area, reflecting a pragmatic and pro-European attitude within the constraints of the monetary union.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendió una economía de mercado con competencia y empresa privada como motor del crecimiento, especialmente desde su componente liberal en CDC. Sin embargo, también aceptó la intervención pública para corregir desigualdades, impulsar infraestructuras estratégicas y garantizar la cohesión social, influenciada por su vertiente democristiana. Esto evitó tanto el laissez-faire radical como la planificación centralizada, situándose en un modelo de economía social de mercado moderada.",
+      "justification_en": "Convergence and Union defended a market economy with competition and private enterprise as engines of growth, especially from its liberal component in CDC. However, it also accepted public intervention to correct inequalities, drive strategic infrastructure, and ensure social cohesion, influenced by its Christian democratic tendency. This avoided both radical laissez-faire and central planning, positioning itself in a model of moderate social market economy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -15,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La formación apoyó un sistema fiscal progresivo para financiar el Estado del bienestar y las políticas de igualdad de oportunidades, rechazando la abolición de impuestos como vía para reducir el gasto público. Sin embargo, también defendió la eficiencia tributaria y la lucha contra el fraude fiscal, evitando tanto el extremo de la redistribución total como el de la eliminación impositiva. Su enfoque fue equilibrado: sostenible, justo y orientado al crecimiento inclusivo dentro del marco constitucional.",
+      "justification_en": "The formation supported a progressive tax system to finance the welfare state and equality of opportunity policies, rejecting tax abolition as a means to reduce public spending. However, it also defended tax efficiency and the fight against tax fraud, avoiding both the extreme of total redistribution and that of tax elimination. Its approach was balanced: sustainable, fair, and oriented toward inclusive growth within the constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

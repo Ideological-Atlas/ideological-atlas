@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha defendido consistentemente la autonomía dentro de España, apoyando la Constitución y la monarquía, rechazando la independencia y priorizando la descentralización política sobre el rearme o la militarización del Estado. Su enfoque se centra en la gestión de recursos y competencias autonómicas, no en políticas de defensa o seguridad militar. Esta posición refleja una preferencia por un Estado menos militarizado, aunque sin abrazar plenamente la desmilitarización como principio ideológico central.",
+      "justification_en": "The Canarian Coalition has consistently defended autonomy within Spain, supporting the Constitution and the monarchy, rejecting independence and prioritizing political decentralization over state rearmament or militarization. Its focus lies in managing regional resources and competencies, not in defense or military security policies. This reflects a preference for a less militarized state, without fully embracing demilitarization as a core ideological principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

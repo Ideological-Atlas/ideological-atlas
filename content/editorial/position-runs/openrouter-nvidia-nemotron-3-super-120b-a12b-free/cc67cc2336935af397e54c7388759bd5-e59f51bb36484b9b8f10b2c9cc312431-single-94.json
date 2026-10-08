@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoyó la aplicación del artículo 155 en Cataluña, una medida punitiva y proporcional contra la declaración unilateral de independencia, lo que indica una preferencia por la justicia retributiva frente a la restaurativa en contextos de desafío al orden constitucional. Sin embargo, su defensa del diálogo y las negociaciones para obtener más autonomía dentro de España muestra que no rechaza por completo enfoques reparadores, situando su posición en un punto intermedio pero inclinado hacia lo retributivo.",
+      "justification_en": "The Canarian Coalition supported the application of Article 155 in Catalonia, a punitive and proportional measure against the unilateral declaration of independence, indicating a preference for retributive over restorative justice in challenges to constitutional order. However, its advocacy for dialogue and negotiations to gain greater autonomy within Spain shows it does not entirely reject reparative approaches, placing its position in an intermediate range but leaning toward retributive justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

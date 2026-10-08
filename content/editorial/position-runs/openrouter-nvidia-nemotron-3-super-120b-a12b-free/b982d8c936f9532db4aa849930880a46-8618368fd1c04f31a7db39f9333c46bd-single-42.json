@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa de gobierno en la Generalidad, Convergència Democràtica de Cataluña apoyó medidas liberalizadoras y de control presupuestario del gobierno de José María Aznar, incluyendo la adopción del euro, lo que refleja una preferencia por políticas monetarias expansivas basadas en dinero fiduciario. Esta posición se mantuvo incluso mientras colaboraba con gobiernos socialistas en el desarrollo del Estado autonómico, indicando una tendencia hacia la flexibilidad monetaria y la integración en marcos financieros europeos. El margen izquierdo refleja cierta ambigüedad en sus primeros años, cuando el partido buscaba agrupar sectores desde izquierda a derecha sin una definición económica clara, mientras que el margen derecho limitado indica que, aunque favorable al euro, no adoptó una postura maximalista en favor de la expansión monetaria sin límites.",
+      "justification_en": "During its time in government, Democratic Convergence of Catalonia supported liberalizing and budgetary control measures under José María Aznar’s administration, including the adoption of the euro, reflecting a preference for expansive fiat money policies. This stance was maintained even while collaborating with socialist governments in developing the autonomic state, indicating a tendency toward monetary flexibility and integration into European financial frameworks. The left margin reflects some ambiguity in its early years, when the party sought to the party aimed to gather sectors from left to right without a clear economic definition, while the limited right margin indicates that, although favorable to the euro, it did not adopt a maximalist stance in favor of unlimited monetary expansion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

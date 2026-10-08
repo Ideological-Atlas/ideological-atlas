@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende el mantenimiento de las Fuerzas Armadas bajo control estatal, como parte de su compromiso con la unidad de España y la Constitución, sin apoyar la privatización de la defensa. Su ideología progresista y autonomista no incluye propuestas para externalizar funciones militares a empresas privadas, y su participación en gobiernos nacionales ha respetado el monopolio estatal sobre la defensa. Sin embargo, su enfoque en la autonomía canaria y su historial de pactos con el PP sugieren una apertura a modelos de gestión mixtos en otros ámbitos, lo que introduce incertidumbre sobre su posición exacta en este eje específico. La evidencia no menciona una postura explícita sobre PMCs, pero su alineación con el constitucionalismo y el Estado de bienestar apoya una posición moderada a favor del control estatal.",
+      "justification_en": "The Canarian Coalition supports maintaining the Armed Forces under state control as part of its commitment to Spanish unity and the Constitution, without advocating for the privatization of defense. Its progressive and autonomist ideology does not include proposals to outsource military functions to private companies, and its participation in national governments has respected the state monopoly over defense. However, its focus on Canarian autonomy and historical pacts with the PP suggest openness to mixed management models in other areas, introducing uncertainty about its exact position on this specific axis. No explicit stance on PMCs is mentioned in the sources, but its alignment with constitutionalism and the welfare state supports a moderate position in favor of state control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido un equilibrio entre transparencia institucional estable y ha publicado sus acuerdos de gobierno, programas electorales y documentos de interés en su sitio web oficial, lo que indica un nivel significativo de publicidad de sus agendas políticas. Sin embargo, como partido en gobierno durante décadas, también ha gestionado negociaciones internas y pactos que no siempre se han divulgado completamente, especialmente en contextos de coaliciones con otras formaciones como el PSOE o el PP, lo que introduce un grado de reserva en ciertas reuniones oficiales. Esto sitúa su posición más cercana a la publicidad total, pero con margen para privacidad en acuerdos de gobierno.",
+      "justification_en": "The Canarian Coalition has maintained stable institutional presence and published its government agreements, electoral programs, and documents of interest on its official website, indicating a significant level of publicity of its political agendas. However, as a governing party for decades, it has also managed internal negotiations and pacts that have not always been fully disclosed, especially in coalition contexts with other parties such as the PSOE or the PP, introducing a degree of reserve in certain official meetings. This places its position closer to total publicity, but with margin for privacy in government agreements.",
+      "sources": [
+        "http://www.coalicioncanaria.org",
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

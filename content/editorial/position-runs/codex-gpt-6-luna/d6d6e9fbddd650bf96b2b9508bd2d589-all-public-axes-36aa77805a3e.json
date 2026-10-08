@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "fbe96037fc025c018d0e176b091e8274",
+  "entity_uuid": "d6d6e9fbddd650bf96b2b9508bd2d589",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16548ee343e24526a30ec8d41370ed34": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La actividad antiterrorista clandestina y su contexto en el conflicto vasco no documentan una postura de los GAL sobre libertad religiosa. Su carácter parapolicial permite situarlos en su época, pero no inferir una preferencia concreta; por ello el margen es amplio a ambos lados.",
+      "justification_en": "The clandestine counterterrorist activity and its setting in the Basque conflict do not document a GAL position on religious freedom. Their paramilitary character places them in their historical period but does not support a specific preference, so uncertainty is broad on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "3e1bd581ac1744a895f0ffabe8e56134": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen atentados, secuestros y torturas, pero no una posición sobre libertad sexual ni relaciones extramatrimoniales. El perfil clandestino y parapolicial de la organización no permite inferir una preferencia concreta; el margen es amplio en ambos sentidos.",
+      "justification_en": "The sources describe attacks, kidnappings and torture, but no position on sexual freedom or extramarital relationships. The organisation's clandestine paramilitary profile does not support a specific inference on this issue, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "4ae12ef9ed4244b98482bc26e0e01f77": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material documenta violencia contra ETA y nacionalistas vascos, sin información sobre el trato de los GAL a orientaciones sexuales. Su carácter parapolicial y su época no bastan para atribuirles una postura concreta; queda un margen amplio a ambos lados.",
+      "justification_en": "The material documents violence against ETA and Basque nationalists, without information about GAL treatment of sexual orientations. Its paramilitary character and historical period are insufficient to assign a specific position, so uncertainty remains broad on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen violencia política y actuaciones ilegales, pero no políticas ni opiniones de los GAL sobre violencia de pareja o protección jurídica específica para las mujeres. El contexto de la organización no permite decidir este eje, por lo que el margen es amplio en ambos sentidos.",
+      "justification_en": "The sources describe political violence and unlawful operations, but no GAL policies or views on intimate partner violence or specific legal protection for women. The organisation's context cannot settle this issue, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no contiene información sobre igualdad legal, diversidad o inclusión. La financiación estatal de operaciones clandestinas y el perfil parapolicial de los GAL no indican una postura en este asunto; la posición queda indeterminada, con amplio margen a ambos lados.",
+      "justification_en": "The material provides no information about equality law, diversity or inclusion. State funding of clandestine operations and GAL's paramilitary profile do not indicate a position on this issue, leaving it undetermined with broad uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "e6af563515124b20b1858039240091ad": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la composición familiar, el poliamor ni el derecho de familia. La participación de funcionarios y mercenarios en una campaña clandestina no permite inferir qué modelo familiar defendía la organización; por eso persiste un margen amplio en ambos sentidos.",
+      "justification_en": "The sources do not address family structure, polyamory or family law. The participation of officials and mercenaries in a clandestine campaign does not show which family model the organisation supported, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -63,
+      "margin_left": 17,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "Los GAL practicaron secuestros y torturas en una campaña clandestina, lo que muestra el recurso a la coerción sin las garantías propias de un procedimiento judicial. Ese comportamiento permite inferir tolerancia a medidas ejecutivas expeditivas, aunque no acredita una política sobre desalojos; el margen es moderado.",
+      "justification_en": "GAL carried out kidnappings and torture in a clandestine campaign, showing recourse to coercion without the safeguards of judicial procedure. This conduct supports an inference of tolerance for forceful executive action, though it does not establish an eviction policy; uncertainty is moderate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 34,
+      "margin_left": 29,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La organización recurrió a atentados, secuestros y torturas para combatir a ETA y su entorno, indicios de disposición a emplear fuerza estatal clandestina. Eso sugiere tolerancia a medios policiales coercitivos, pero las fuentes no detallan su postura sobre equipos de dispersión; el margen es amplio.",
+      "justification_en": "The organisation used attacks, kidnappings and torture against ETA and its milieu, indicating willingness to employ clandestine state force. This suggests tolerance for coercive policing, but the sources do not detail its position on crowd control equipment, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": 66,
+      "margin_left": 18,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Los GAL fueron escuadrones parapoliciales armados que realizaron atentados y secuestros, con apoyo de funcionarios y agentes. Esa práctica respalda inferir preferencia por una respuesta policial armada y contundente, aunque no demuestra una propuesta sobre el armamento rutinario de toda la policía; el margen es moderado.",
+      "justification_en": "GAL were armed paramilitary death squads that carried out attacks and kidnappings with support from officials and police officers. This conduct supports an inference favouring forceful armed policing, though it does not establish a policy on routine arming of all police; uncertainty is moderate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La violencia de los GAL se dirigía contra objetivos políticos y no se describe como defensa de viviendas o propiedades. Las fuentes no permiten trasladar esa conducta a una postura sobre legítima defensa doméstica o deber de huida; la incertidumbre es amplia a ambos lados.",
+      "justification_en": "GAL violence targeted political objectives and is not described as defence of homes or property. The sources do not allow that conduct to establish a position on home defence or a duty to retreat, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Aunque algunos responsables fueron condenados y encarcelados, el material no documenta postura alguna de los GAL sobre gestión penitenciaria privada o con fines de lucro. La actividad parapolicial de la organización no resuelve este asunto, por lo que el margen es amplio en ambos sentidos.",
+      "justification_en": "Although some participants were convicted and imprisoned, the material documents no GAL position on private or for-profit prison management. The organisation's paramilitary activity does not resolve this issue, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": 12,
+      "margin_left": 35,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La campaña fue financiada por funcionarios estatales, pero también contó con mercenarios extranjeros en operaciones clandestinas. Esa combinación no demuestra apoyo a agencias privadas ni una defensa doctrinal del monopolio policial estatal; la relación ambigua deja amplio margen a ambos lados.",
+      "justification_en": "Officials funded the campaign, while foreign mercenaries also took part in clandestine operations. This combination establishes neither support for private security agencies nor a principled defence of a state police monopoly, leaving broad uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://www.wikidata.org/wiki/Q1259273"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen sistemas de vigilancia biométrica, políticas de identificación pública ni opiniones sobre anonimato. La lucha clandestina contra ETA no permite deducir una posición específica sobre vigilancia tecnológica, así que el margen de incertidumbre es amplio en ambas direcciones.",
+      "justification_en": "The sources describe no biometric surveillance systems, public identification policies or views on anonymity. The clandestine campaign against ETA does not establish a specific position on surveillance technology, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": 38,
+      "margin_left": 27,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "Los GAL actuaron en una campaña antiterrorista apoyada por funcionarios del Interior, compatible con priorizar instrumentos preventivos de seguridad frente a una negativa absoluta a identificarse. Sin embargo, el material no registra una política de identificación o perfilado; por eso el margen sigue siendo amplio.",
+      "justification_en": "GAL operated in a counterterrorist campaign supported by Interior Ministry officials, which is consistent with prioritising preventive security measures over an absolute refusal of identification. However, the material records no identification or profiling policy, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://www.wikidata.org/wiki/Q1259273"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -52,
+      "margin_left": 23,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "Las operaciones clandestinas financiadas por funcionarios y la condena posterior de responsables muestran una estructura que actuaba fuera de la legalidad y cuya responsabilidad solo se estableció judicialmente. Esto permite inferir preferencia práctica por evitar responsabilidad personal, sin atribuirles una postura expresa; el margen es moderado.",
+      "justification_en": "Clandestine operations funded by officials and later convictions show an organisation acting outside the law whose responsibility was established through judicial proceedings. This supports an inference of practical evasion of personal liability, not an explicit position; uncertainty is moderate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 71,
+      "margin_left": 15,
+      "margin_right": 13,
+      "provenance": "family",
+      "justification_es": "Los GAL fueron escuadrones parapoliciales con participación de policías, guardias civiles y mercenarios, empleados en operaciones armadas y clandestinas. Su práctica favorece inferir una respuesta de seguridad militarizada y la mezcla de funciones coercitivas; el margen es relativamente estrecho, aunque no consta una doctrina formal.",
+      "justification_en": "GAL were paramilitary death squads involving police officers, civil guards and mercenaries, used in armed clandestine operations. Their practice supports an inference favouring militarised security and blurred coercive roles; uncertainty is relatively narrow, though no formal doctrine is documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no menciona bases de datos de ADN, conservación de muestras ni pruebas genéticas. El carácter antiterrorista y parapolicial de los GAL no basta para inferir qué régimen de datos biológicos habrían defendido; queda amplio margen en ambas direcciones.",
+      "justification_en": "The material mentions no DNA databases, sample retention or genetic evidence. GAL's counterterrorist paramilitary character is insufficient to infer which biological data regime it would have supported, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no aportan información sobre protección del suelo, cinturones verdes ni expansión urbanística. La actividad de los GAL se centró en la violencia política contra ETA y su entorno, sin rasgos documentados que permitan inferir una postura ambiental concreta.",
+      "justification_en": "The sources provide no information about land protection, green belts or urban expansion. GAL activity focused on political violence against ETA and its milieu, with no documented traits that support an inference about a specific environmental position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no aborda contaminación, regulación ambiental ni prioridades productivas de la organización. Su carácter clandestino y su objetivo antiterrorista no permiten decidir entre una política ambiental estricta y el productivismo; la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The material does not address pollution, environmental regulation or the organisation's production priorities. Its clandestine character and counterterrorist purpose cannot decide between strict environmental policy and productivism, leaving broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no registran posiciones de los GAL sobre energía nuclear ni política energética. La financiación estatal de operaciones contra ETA no ofrece una base para atribuirles preferencia por la expansión nuclear o su prohibición; el margen permanece amplio en ambos sentidos.",
+      "justification_en": "The sources record no GAL position on nuclear power or energy policy. State funding of operations against ETA provides no basis for assigning support for nuclear expansion or prohibition, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no describe opiniones sobre derechos animales, caza, alimentación o uso de animales como recursos. La organización se define por su violencia política y no por una doctrina sobre la relación entre humanos y animales, así que no se puede inferir una preferencia concreta.",
+      "justification_en": "The material describes no views on animal rights, hunting, food or the use of animals as resources. The organisation is defined by its political violence rather than a doctrine on human and animal relations, so no specific preference can be inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no ofrecen información sobre vehículos, combustibles ni restricciones de transporte. El contexto del conflicto vasco y las operaciones clandestinas no permiten trasladar una preferencia sobre seguridad coercitiva a una postura sobre vehículos de combustión; el margen es amplio.",
+      "justification_en": "The sources provide no information about vehicles, fuels or transport restrictions. The Basque conflict and clandestine operations do not allow a preference about coercive security to be transferred to a position on combustion vehicles, leaving broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no menciona crecimiento económico, decrecimiento ni planificación de la producción. La financiación pública de la campaña y su carácter clandestino no revelan una postura económica general, por lo que no hay base para inclinar el eje y el margen es amplio.",
+      "justification_en": "The material does not mention economic growth, degrowth or production planning. Public funding of the campaign and its clandestine character reveal no general economic position, so there is no basis for tilting the axis and uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si los GAL defendían o rechazaban la caza deportiva como actividad tradicional. Su papel en el conflicto vasco y sus prácticas parapoliciales no aportan evidencia pertinente para este asunto, así que la posición queda indeterminada con amplio margen.",
+      "justification_en": "The sources do not say whether GAL supported or opposed recreational hunting as a traditional activity. Its role in the Basque conflict and its paramilitary practices offer no relevant evidence on this issue, leaving the position undetermined with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)",
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación"
+      ]
+    }
+  }
+}

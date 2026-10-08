@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": 63,
+      "margin_left": 12,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de orden público y cooperación con fuerzas de seguridad estatales durante su participación en gobiernos de coalición con el PSOE y el PP, lo que indica una tendencia hacia la aceptación de medidas preventivas de identificación en contextos de colaboración institucional, sin llegar a posturas absolutistas a favor de la profiláctica.",
+      "justification_en": "Democratic Convergence of Catalonia supported public order policies and cooperation with state security forces during its participation in coalition governments with the PSOE and PP, indicating a tendency toward acceptance of preventive identification measures in institutional collaboration contexts, without reaching absolutist positions in favor of profiling.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

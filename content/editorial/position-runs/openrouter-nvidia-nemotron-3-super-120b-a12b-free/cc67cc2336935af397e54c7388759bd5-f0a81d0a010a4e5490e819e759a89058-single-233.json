@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": 63,
+      "margin_left": 10,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de autonomía dentro de España que combina defensa de la Constitución y la monarquía con políticas progresistas en materia social, lo que sugiere una postura equilibrada pero inclinada hacia la libertad de mercado en asuntos económicos como el alquiler, sin intervenir directamente en regulaciones estrictas de precios, tal como se desprende de su enfoque en descentralización y autogobierno sin mencionar intervenciones en el mercado inmobiliario en su ideología declarada.",
+      "justification_en": "The party supports greater autonomy within Spain while upholding the Constitution and monarchy, and has adopted progressive social policies, indicating a centrist to centre-right stance that favors market freedom in housing without advocating strict rent controls, as reflected in its emphasis on decentralization and self-government without explicit intervention in the rental market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido una postura favorable al sector servicios, especialmente el turismo, como motor económico clave para Canarias, apoyando políticas de promoción turística y resistencia a medidas que supongan su desmantelamiento, alineándose con su enfoque de desarrollo económico basado en las fortunas insulares y la competitividad en el mercado global.",
+      "justification_en": "The Canarian Coalition has consistently supported the service sector, particularly tourism, as a key economic driver for the Canary Islands, advocating for tourism promotion policies and opposing measures that would dismantle the industry, in line with its economic strategy focused on insular strengths and global competitiveness.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

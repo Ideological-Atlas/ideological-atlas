@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización que defiende la autonomía dentro de España, la Constitución y la monarquía, rechazando la independencia. Este enfoque refleja una preferencia por el equilibrio entre identidad regional y cohesión estatal, lo que se alinea más con un registro público inmutable que con el derecho al olvido, aunque no de manera absoluta, pues su discurso incluye elementos de adaptación y negociación política. La evidencia proviene de su ideología declarada y su historial de gobierno dentro del marco constitucional español.",
+      "justification_en": "The Canarian Coalition defines itself as defending autonomy within Spain, the Constitution, and the monarchy, while rejecting independence. This stance reflects a preference for balancing regional identity with state unity, aligning more with an immutable public record than the right to be forgotten, though not absolutely, as its discourse includes political adaptation and negotiation. The evidence comes from its declared ideology and its history of governance within the Spanish constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

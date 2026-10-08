@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": -18,
+      "margin_left": 24,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Su perfil de partido de extrema derecha permite inferir cierta afinidad con una policía convencional y de autoridad, más cercana al polo de fuerza que al de desarme y proximidad. El material no documenta una postura del partido sobre armamento policial, así que la inferencia es débil y admite bastante incertidumbre, especialmente hacia el polo de proximidad desarmada.",
+      "justification_en": "Its far-right party profile supports a limited inference of affinity with conventional, authority-focused policing, closer to the force-oriented pole than to disarmament and community policing. The material does not document a party position on police armament, so this inference is weak and allows substantial uncertainty, especially toward unarmed community policing.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de Estado autonómico donde las comunidades tienen competencias propias y pueden gestionar recursos mediante acuerdos y pactos, lo que refleja una preferencia por mecanismos descentralizados y negociados frente a un control judicial centralizado absoluto. Aunque no propone arbitraje privado competitivo, su enfoque en la autonomía insular y los pactos de gobierno sugiere una inclinación hacia una distribución del poder que limita el monopolio judicial absoluto.",
+      "justification_en": "The party supports an autonomous state model where regions have self-governance and manage resources through agreements and pacts, indicating a preference for decentralized, negotiated mechanisms over absolute centralized judicial control. While it does not advocate competitive private arbitration, its emphasis on insular autonomy and governing pacts suggests a leaning toward a power distribution that limits absolute judicial monopoly.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "35e35050137e5378bbf02c92ab70e27c",
+  "entity_uuid": "f5f1ec51ce08569ab9fdc10ad394ba53",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": -24,
+      "margin_left": 24,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su orientación comunista estalinista permite inferir preferencia por la capacidad estatal para controlar recursos económicos, lo que apunta moderadamente hacia la trazabilidad fiscal. No consta una postura específica sobre efectivo, secreto bancario o privacidad financiera, por lo que la incertidumbre es amplia y mayor hacia la privacidad absoluta.",
+      "justification_en": "Its Stalinist communist orientation supports an inference in favour of state capacity to oversee economic resources, pointing moderately towards fiscal traceability. No specific position on cash, bank secrecy, or financial privacy is documented, so uncertainty is broad and greater towards absolute privacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -41,
+      "margin_left": 31,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La orientación comunista del partido hace plausible que apoyara una tributación elevada de las rentas, en vez de eximirlas, como parte de una política económica redistributiva. El material no expone propuestas sobre alquileres ni tipos impositivos, así que la inferencia es general y mantiene márgenes amplios en ambos sentidos.",
+      "justification_en": "The party's communist orientation makes support for substantial taxation of rental income more plausible than exemption, consistent with a redistributive economic approach. The material gives no proposals on rents or tax rates, so this remains a broad inference with wide uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "59cc433959e443a09d05011242661886": {
+      "value": -16,
+      "margin_left": 31,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "Como partido comunista español de orientación centralista, cabe inferir cierta inclinación hacia reglas fiscales comunes para todo el territorio, más próxima a la igualdad jacobina que a extender sistemas confederales. No se documenta una posición sobre fueros o cupos, por lo que la inclinación es débil y muy incierta.",
+      "justification_en": "As a Spanish communist party with a centralist tradition, it is reasonable to infer some preference for common fiscal rules across the country, closer to Jacobin equality than to extending confederal arrangements. No position on the fueros or quota system is documented, so this is a weak and highly uncertain inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -19,
+      "margin_left": 30,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "Su orientación comunista hace más plausible que favoreciera la cooperación estatal contra la evasión y los paraísos fiscales que una competencia fiscal sin límites. No hay una propuesta documentada sobre persecución extraterritorial ni sobre intercambio de información, así que el margen permanece amplio, especialmente hacia la competencia fiscal.",
+      "justification_en": "Its communist orientation makes support for state cooperation against evasion and tax havens more plausible than unrestrained tax competition. No proposal on extraterritorial enforcement or information exchange is documented, so uncertainty remains broad, particularly towards tax competition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -17,
+      "margin_left": 30,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La preferencia inferida por la intervención estatal y por limitar ventajas económicas privadas apunta débilmente a abolir regímenes tributarios privilegiados para residentes extranjeros, en vez de expandirlos. El material no trata el estatus «Non-Dom» ni beneficios fiscales a extranjeros, de modo que la conclusión es indirecta y el margen amplio.",
+      "justification_en": "The inferred preference for state intervention and limits on private economic advantages points weakly towards abolishing preferential tax regimes for foreign residents rather than expanding them. The material does not discuss non-dom status or tax benefits for foreigners, so this conclusion is indirect and uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": -22,
+      "margin_left": 31,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Su ideología comunista sugiere que aceptaría gravámenes sobre la propiedad como instrumento estatal, por lo que queda algo más cerca del impuesto sobre la tierra que de una propiedad libre de cargas. No consta apoyo al georgismo ni un programa sobre impuestos inmobiliarios; la posición concreta no puede establecerse con seguridad.",
+      "justification_en": "Its communist ideology suggests it would accept taxes on property as a state instrument, placing it somewhat closer to land taxation than to property free of tax burdens. No support for Georgism or programme on property taxes is documented, so the specific position cannot be established with confidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": -31,
+      "margin_left": 31,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "Una concepción comunista de la redistribución hace más verosímil una contribución ligada a la capacidad económica que un impuesto uniforme por persona. El material no describe impuestos locales ni un diseño tributario del partido, por lo que esta inclinación hacia la progresividad es una inferencia y conserva incertidumbre considerable.",
+      "justification_en": "A communist approach to redistribution makes contributions tied to economic capacity more plausible than a uniform per-person tax. The material describes neither local taxation nor the party's tax design, so this inclination towards progressivity is inferred and remains substantially uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -48,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La orientación comunista y estalinista sitúa al partido más cerca de gravar intensamente los beneficios empresariales que de eximirlos, en consonancia con su rechazo de la primacía económica capitalista. No se aporta una propuesta fiscal concreta ni un tipo aplicable a empresas, así que los márgenes siguen siendo amplios.",
+      "justification_en": "The party's Stalinist communist orientation places it closer to substantial taxation of corporate profits than to exemption, consistent with its rejection of capitalist economic primacy. No specific tax proposal or rate for businesses is provided, so the uncertainty margins remain broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -30,
+      "margin_left": 29,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su orientación comunista hace más probable que prefiriera contribuciones relacionadas con los ingresos a una cuota simbólica igual para todos, pues esta última no refleja la capacidad económica. No hay información sobre cotizaciones sociales, topes o financiación de prestaciones, de modo que la valoración solo puede ser inferida y es incierta.",
+      "justification_en": "Its communist orientation makes contributions linked to income more plausible than a nominal equal fee for everyone, which does not reflect ability to pay. There is no information on social contributions, caps, or benefit funding, so the assessment is inferred and uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -18,
+      "margin_left": 33,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La aceptación de una dirección económica estatal implícita en su familia comunista hace algo más plausible que utilizara impuestos para orientar actividades productivas y sociales que una neutralidad fiscal estricta. El material no recoge posiciones ambientales ni impuestos correctivos, así que la evidencia para este eje es indirecta y limitada.",
+      "justification_en": "The state-directed economic approach associated with its communist family makes it somewhat more plausible that it would use taxes to steer productive and social activity than insist on strict fiscal neutrality. The material records no environmental positions or corrective tax proposals, so evidence for this axis is indirect and limited.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -39,
+      "margin_left": 30,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "Su ideología comunista apunta claramente más hacia una fiscalidad obligatoria y redistributiva que hacia financiar el Estado mediante donaciones voluntarias. Aun así, el material no indica tipos marginales, límites de tributación ni un programa fiscal; por ello no justifica una posición extrema y conserva márgenes amplios.",
+      "justification_en": "Its communist ideology points clearly more towards compulsory, redistributive taxation than towards financing the state through voluntary donations. Still, the material gives no marginal rates, tax limits, or fiscal programme, so it does not justify an extreme position and uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": -13,
+      "margin_left": 38,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La preferencia inferida por planificación estatal permite pensar que el partido habría aceptado la extracción de recursos cuando sirviera a objetivos económicos colectivos, sin que ello implique minería ilimitada. No consta una política minera ni ambiental en el material, por lo que es incierto cuánto se acercaría a la prohibición total o a la extracción máxima.",
+      "justification_en": "An inferred preference for state planning suggests the party might have accepted resource extraction when it served collective economic aims, without implying unlimited mining. The material gives no mining or environmental policy, so it is uncertain how close it would be to a total ban or unrestricted extraction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": -68,
+      "margin_left": 20,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "Como partido comunista marxista-leninista y estalinista, su familia política respalda con fuerza la propiedad y dirección públicas de sectores estratégicos, frente a privatizar por completo infraestructuras críticas. El material no enumera empresas ni sectores que pretendiera nacionalizar, así que queda incertidumbre sobre el alcance concreto de esa preferencia.",
+      "justification_en": "As a Marxist-Leninist, Stalinist communist party, its political family strongly supports public ownership and direction of strategic sectors over fully privatising critical infrastructure. The material does not list companies or sectors it sought to nationalise, leaving uncertainty about the precise scope of that preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": -34,
+      "margin_left": 29,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La prioridad comunista atribuida a la organización económica colectiva y al empleo hace algo más probable que defendiera sostener industrias en dificultades que dejarlas caer por eficiencia de mercado. No hay evidencia directa sobre rescates empresariales ni sobre empresas concretas; el margen recoge la diferencia entre esa inferencia y una política documentada.",
+      "justification_en": "The communist emphasis on collective economic organisation and employment makes it somewhat more likely that the party would support maintaining struggling industries than letting them fail for market efficiency. There is no direct evidence on corporate bailouts or particular firms; the margin reflects the gap between this inference and a documented policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": -38,
+      "margin_left": 28,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su orientación comunista y favorable a la planificación estatal apunta hacia una intervención pública intensa en la estructura industrial, más próxima a la reindustrialización dirigida que a la deslocalización sin restricciones. No se documenta un plan de sustitución de importaciones ni una postura sobre comercio industrial, de modo que la inferencia no es concluyente.",
+      "justification_en": "Its communist orientation and inferred support for state planning point towards strong public intervention in industrial structure, closer to state-directed reindustrialisation than unrestricted offshoring. No import-substitution plan or position on industrial trade is documented, so the inference is not conclusive.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": -12,
+      "margin_left": 37,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La tradición de planificación económica de su familia política hace algo más plausible que aceptara objetivos industriales obligatorios, incluida una orientación ambiental, que dejar las decisiones enteramente a la neutralidad del mercado. No consta una postura sobre transición ecológica o regulación industrial verde; por eso la inclinación es débil y el margen amplio.",
+      "justification_en": "The economic-planning tradition of its political family makes it somewhat more plausible that it would accept mandatory industrial goals, including environmental direction, than leave decisions entirely to market neutrality. No position on ecological transition or green industrial regulation is documented, so the inclination is weak and uncertainty broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": -37,
+      "margin_left": 29,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El rechazo comunista de la propiedad capitalista corporativa orienta hacia formas de propiedad colectiva y control social de la industria. Eso no demuestra apoyo específico a imponer cooperativas de trabajadores, que no son equivalentes a la propiedad estatal; la distancia entre ambas opciones justifica un valor moderado y márgenes amplios.",
+      "justification_en": "Communist opposition to corporate capitalist ownership points towards collective ownership and social control of industry. This does not establish specific support for mandatory worker cooperatives, which are not equivalent to state ownership; the distinction warrants a moderate value and broad uncertainty margins.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": -25,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La preferencia atribuida a la planificación estatal y a la soberanía económica hace algo más probable que apoyara capacidad nacional en industrias estratégicas, incluidos los semiconductores, antes que depender totalmente del mercado global. El material no aborda tecnología ni cadenas de suministro, de modo que el juicio es indirecto y deja amplio margen.",
+      "justification_en": "The inferred preference for state planning and economic sovereignty makes support for domestic capacity in strategic industries, including semiconductors, somewhat more plausible than complete reliance on global markets. The material does not address technology or supply chains, so this is an indirect judgement with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": -12,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su marco comunista permite inferir que priorizaría el control público de los efectos sociales de la automatización antes que subvencionarla masivamente para maximizar el rendimiento privado. No se documenta una postura sobre robotización, empleo tecnológico o impuestos específicos, por lo que la dirección y la intensidad son inciertas.",
+      "justification_en": "Its communist framework supports an inference that it would prioritise public control over automation's social effects rather than subsidise it massively to maximise private returns. No position on robotisation, technological employment, or specific taxes is documented, so both direction and intensity remain uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": -8,
+      "margin_left": 39,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El partido desarrolló su actividad en España y se definía por una política revolucionaria propia, pero el material no indica una preferencia por estándares industriales nacionales ni por armonización europea. Esa evidencia permite como mucho una débil inclinación hacia autonomía regulatoria, con incertidumbre muy amplia en ambos sentidos.",
+      "justification_en": "The party operated in Spain and pursued its own revolutionary politics, but the material gives no preference for national industrial standards or European alignment. At most, this supports a weak inclination towards regulatory autonomy, with very broad uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -72,
+      "margin_left": 17,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Su identidad comunista y su oposición a la dictadura franquista y a la reforma política de la Transición lo sitúan claramente en la izquierda progresista frente al conservadurismo. Esos datos no precisan sus posiciones en todos los asuntos sociales, por lo que queda un margen de incertidumbre, aunque la orientación general está bien fundada.",
+      "justification_en": "Its communist identity and opposition to the Franco dictatorship and the political reform of the transition place it clearly on the progressive left rather than the conservative side. These facts do not specify its positions on every social issue, leaving some uncertainty despite the well-grounded overall direction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "135e6a9fa5ed4d83988b3c057e1904f3": {
+      "value": -9,
+      "margin_left": 38,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su vinculación histórica con el movimiento comunista internacional, incluidas China y Albania, sugiere prioridades exteriores ideológicas antes que una orientación definida hacia las instituciones europeas. Eso no permite concluir que priorizara Latinoamérica sobre Europa; la cercanía a la Hispanidad es débil y el margen, muy amplio.",
+      "justification_en": "Its historical links to the international communist movement, including China and Albania, suggest ideological foreign-policy priorities rather than a clear orientation towards European institutions. This does not establish a preference for Latin America over Europe; any inclination towards Hispanidad is weak and uncertainty is very broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "18ab393629a74375b4aa351cd8ce9a9d": {
+      "value": -38,
+      "margin_left": 27,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La oposición frontal a la dictadura franquista y su compromiso revolucionario sugieren que el partido valoraba los principios políticos por encima de una diplomacia guiada solo por intereses comerciales. El material no documenta una doctrina diplomática sobre derechos humanos o comercio exterior, así que esta inclinación ideológica no equivale a una postura formal detallada.",
+      "justification_en": "Its determined opposition to the Franco dictatorship and revolutionary commitment suggest that the party valued political principles over diplomacy guided solely by commercial interests. The material documents no diplomatic doctrine on human rights or foreign trade, so this ideological inclination is not a detailed formal position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "21ff2f4953e84da3b4572b01aab74e74": {
+      "value": 66,
+      "margin_left": 21,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista del partido y sus vínculos con China y Albania hacen más plausible una política exterior autónoma frente a la subordinación estratégica a Estados Unidos. El material no formula una postura bilateral específica sobre Washington ni alianzas militares, por lo que la inferencia es firme en dirección, pero incierta en su alcance.",
+      "justification_en": "The party's Marxist-Leninist tradition and links with China and Albania make an autonomous foreign policy more plausible than strategic subordination to the United States. The material states no specific bilateral position on Washington or military alliances, so the direction is reasonably clear while its scope remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -67,
+      "margin_left": 13,
+      "margin_right": 17,
+      "provenance": "documented",
+      "justification_es": "Podemos aboga por una fiscalidad progresiva y por gravar a las grandes fortunas y empresas, en línea con su oposición a las políticas de austeridad y su defensa de los servicios públicos. Su programa incluye medidas como un impuesto a las transacciones financieras y una mayor tributación a las grandes corporaciones, lo que se sitúa claramente hacia el polo de gravamen elevado, aunque sin llegar a un extremo confiscatorio.",
+      "justification_en": "Podemos advocates progressive taxation and taxing large fortunes and corporations, consistent with its opposition to austerity and defense of public services. Its program includes measures such as a financial transaction tax and higher corporate taxation, placing it clearly toward the high-tax pole, though not at a confiscatory extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -78,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende la cotización según los ingresos reales, con especial atención a los trabajadores con rentas bajas y a la regularización de los autónomos. Su programa propone eliminar los topes máximos de cotización para las rentas más altas y garantizar la suficiencia del sistema de seguridad social, lo que se acerca al polo de cotización por ingresos reales sin tope, aunque sin llegar a un extremo absoluto.",
+      "justification_en": "Podemos supports contributions based on real income, with special attention to low-income workers and regularization of self-employed. Its program proposes eliminating maximum contribution caps for higher incomes and ensuring the sufficiency of the social security system, approaching the pole of real-income contribution without cap, though not at an absolute extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -72,
+      "margin_left": 13,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Podemos se opone a las políticas de austeridad y defiende una intervención pública para corregir desigualdades, lo que incluye el uso de impuestos con fines redistributivos y ambientales. Su programa contempla impuestos verdes y medidas para gravar actividades contaminantes, alineándose con el polo de impuestos pigouvianos punitivos, aunque sin llegar a un extremo de ingeniería social fiscal total.",
+      "justification_en": "Podemos opposes austerity and defends public intervention to correct inequalities, including the use of taxes for redistributive and environmental purposes. Its program includes green taxes and measures to tax polluting activities, aligning with the pole of punitive Pigouvian taxes, though not at an extreme of total fiscal social engineering.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -84,
+      "margin_left": 11,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende una fiscalidad progresiva y confiscatoria para las grandes rentas y fortunas, con medidas como un impuesto a las grandes fortunas y la eliminación de bonificaciones a los ricos. Su programa busca una redistribución de la riqueza, lo que se acerca al polo de fiscalidad confiscatoria, aunque sin llegar a un tipo marginal del cien por cien para todas las rentas.",
+      "justification_en": "Podemos advocates progressive and confiscatory taxation for high incomes and fortunes, with measures such as a wealth tax and elimination of tax breaks for the rich. Its program seeks wealth redistribution, approaching the pole of confiscatory taxation, though not at a hundred percent marginal rate for all incomes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

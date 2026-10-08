@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "505267a8d925405a88489b690b7069b4": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a CDC como una formación nacionalista catalana y liberal, y como una plataforma transversal que reunía sectores de izquierda y derecha; no documenta una postura sobre energía nuclear. Por esa amplitud ideológica no se puede inferir una preferencia clara entre expansión nuclear y prohibición. La posición queda centrada, con amplio margen de incertidumbre en ambos sentidos.",
+      "justification_en": "The available material describes CDC as Catalan nationalist and liberal, and as a cross-spectrum platform bringing together sectors from the left and the right; it does not document a position on nuclear energy. Given that ideological breadth, no clear preference between nuclear expansion and a ban can be inferred. The position is centred, with a wide margin of uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

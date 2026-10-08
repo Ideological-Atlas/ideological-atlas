@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 63,
+      "margin_left": 11,
+      "margin_right": 4,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó gobiernos socialistas y populares a nivel estatal para facilitar la financiación autonómica y el desarrollo del Estado de las autonomías, priorizando acuerdos nacionales sobre soluciones externas. Esto refleja una preferencia por gestionar asuntos como la inmigración dentro del marco nacional, sin recours a modelos de terceros países, alineándose con su rol en pacts como el del Majestic con el PP y su colaboración con el PSOE en materia de financiación y traspaso de competencias.",
+      "justification_en": "The entity supported socialist and popular governments at the state level to advance autonomic financing and the development of the State of Autonomies, prioritizing national agreements over external solutions. This reflects a preference for managing issues like immigration within the national framework, without resorting to third-country models, aligning with its role in pacts such as the Majestic with the PP and its collaboration with the PSOE on financing and competence transfers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una posición favorable a la regulación estatal en materia de derechos sociales y salud pública. Sin embargo, su enfoque federalista y su defensa de la autonomía canaria sugieren una preferencia por cierta flexibilidad en la aplicación de normativas estatales, lo que la aleja de una postura totalmente a favor del etiquetado obligatorio. La evidencia documentada muestra su evolución hacia posiciones progresistas en temas sociales, pero sin abandonar su defensa de la autonomía institucional, lo que justifica un valor positivo moderado.",
+      "justification_en": "The Canarian Coalition supports progressive policies such as the euthanasia law and the 'only yes means yes' law, indicating a favorable stance toward state regulation in social rights and public health. However, its federalist approach and defense of Canarian autonomy suggest a preference for flexibility in the application of state norms, distancing it from a fully mandatory labeling position. Documented evidence shows its evolution toward progressive stances on social issues, while maintaining its defense of institutional autonomy, justifying a moderately positive value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

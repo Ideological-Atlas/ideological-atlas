@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó a gobiernos estatales como el de Adolfo Suárez, Felipe González y José María Aznar a cambio de concesiones en materia autonómica, lo que indica una predisposición al diálogo y la negociación con grupos de interés en lugar de su prohibición. La entidad no promovió una prohibición total de lobbies, sino que participó activamente en pactos de gobernabilidad, lo que sugiere una posición favorable a la regulación pero no a la eliminación del cabildeo.",
+      "justification_en": "Convergence and Union supported state governments such as those of Adolfo Suárez, Felipe González and José María Aznar in exchange for autonomy concessions, indicating a disposition toward dialogue and negotiation with interest groups rather than their prohibition. The entity did not advocate a total ban on lobbying but participated actively in governability pacts, suggesting a favorable stance toward regulation but not elimination of lobbying.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad recibió financiación mixta, pero el material destaca que en 2011 tanto CDC como UDC tenían patrimonio neto negativo, lo que refleja dependencia de financiación privada y dificultades económicas. Aunque no se prohíbe expresamente la financiación pública, la falta de superávit y la mención de escándalos de financiación ilegal sugieren una inclinación histórica hacia fuentes privadas, sin llegar a la exclusividad.",
+      "justification_en": "The entity received mixed funding, but the material highlights that in 2011 both CDC and UDC had negative net assets, reflecting dependence on private financing and financial difficulties. Although public funding is not explicitly prohibited, the lack of surplus and mention of illegal financing scandals suggest a historical inclination toward private sources, without reaching exclusivity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

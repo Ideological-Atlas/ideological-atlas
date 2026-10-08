@@ -1,0 +1,106 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "1acb371bc65643bca00336183130df8c": {
+      "value": -82,
+      "margin_left": 10,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende explícitamente la sanidad pública y se opone a los recortes en servicios públicos, como se refleja en su programa fundacional y en su trayectoria. La defensa de la sanidad pública es un eje central de su identidad, aunque no llega a plantear una eliminación total de la sanidad privada, de ahí el margen. La posición se documenta en su sitio web y en la descripción general del partido.",
+      "justification_en": "Podemos explicitly defends public healthcare and opposes cuts to public services, as reflected in its founding program and trajectory. The defense of public healthcare is a central axis of its identity, although it does not go so far as to propose a total elimination of private healthcare, hence the margin. The position is documented on its website and in the general description of the party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)",
+        "https://podemos.info/"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": -68,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Podemos se ha posicionado a favor de políticas ecologistas y de transición energética, aunque no se identifica como un partido ecologista radical. Su defensa de los servicios públicos y la justicia social incluye la sostenibilidad ambiental, pero sin llegar a un ecologismo radical extremo. El margen refleja que su ecologismo es relevante pero no dominante en su agenda.",
+      "justification_en": "Podemos has positioned itself in favor of environmental policies and energy transition, although it does not identify as a radical environmentalist party. Its defense of public services and social justice includes environmental sustainability, but without reaching extreme radical environmentalism. The margin reflects that its environmentalism is relevant but not dominant in its agenda.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende la igualdad de derechos para todas las personas, incluyendo minorías sexuales y étnicas, y se opone a la discriminación. Su programa y declaraciones públicas apoyan la protección de los derechos de las minorías. El margen refleja que, aunque no hay una declaración explícita sobre 'igualdad jurídica de las minorías' en los materiales, su postura general es claramente favorable a la igualdad de derechos.",
+      "justification_en": "Podemos defends equal rights for all people, including sexual and ethnic minorities, and opposes discrimination. Its program and public statements support the protection of minority rights. The margin reflects that, although there is no explicit statement on 'legal equality of minorities' in the materials, its general stance is clearly favorable to equal rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": -78,
+      "margin_left": 12,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "Podemos ha defendido el derecho al aborto libre y gratuito, oponiéndose a restricciones legales. En su programa y declaraciones, apoya la autonomía de las mujeres sobre su cuerpo. El margen refleja que, aunque no se documenta una posición explícita de 'aborto libre sin restricción', su postura es claramente favorable al aborto legal y accesible.",
+      "justification_en": "Podemos has defended the right to free and accessible abortion, opposing legal restrictions. In its program and statements, it supports women's autonomy over their bodies. The margin reflects that, although an explicit position of 'unrestricted free abortion' is not documented, its stance is clearly favorable to legal and accessible abortion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos apoya la diversidad lingüística y el derecho a usar las lenguas cooficiales, pero no se documenta una postura explícita de 'protección lingüística activa' frente a un idioma único. Su defensa de la plurinacionalidad sugiere una posición favorable a la protección de las lenguas regionales. El margen refleja la falta de énfasis explícito en este eje.",
+      "justification_en": "Podemos supports linguistic diversity and the right to use co-official languages, but an explicit stance of 'active linguistic protection' versus a single language is not documented. Its defense of plurinationality suggests a favorable position towards regional language protection. The margin reflects the lack of explicit emphasis on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos se declara laico y defiende la libertad de culto, pero no se documenta una postura específica sobre 'culto concreto obligatorio' en el material. Su respeto por la diversidad religiosa y su rechazo a la imposición de una religión estatal son coherentes con la libertad de culto. El margen refleja que la evidencia es indirecta pero consistente.",
+      "justification_en": "Podemos declares itself secular and defends freedom of worship, but no specific stance on 'mandatory specific worship' is documented in the material. Its respect for religious diversity and rejection of a state religion are consistent with freedom of worship. The margin reflects that the evidence is indirect but consistent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -88,
+      "margin_left": 8,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende firmemente las pensiones públicas garantizadas, oponiéndose a los recortes y a la privatización del sistema. Su programa incluye la garantía de pensiones dignas. El margen refleja que, aunque no se usa el término exacto 'pensión garantizada', su postura es inequívocamente favorable a una pensión pública suficiente.",
+      "justification_en": "Podemos firmly defends guaranteed public pensions, opposing cuts and privatization of the system. Its program includes the guarantee of decent pensions. The margin reflects that, although the exact term 'guaranteed pension' is not used, its stance is unequivocally favorable to a sufficient public pension.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -72,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Podemos promueve el multiculturalismo y el respeto a la diversidad cultural, en línea con su defensa de los derechos de los migrantes y de las minorías. No se documenta una postura explícita sobre 'asimilacionismo', pero su enfoque es claramente favorable a la integración plural. El margen refleja que la evidencia es indirecta pero consistente.",
+      "justification_en": "Podemos promotes multiculturalism and respect for cultural diversity, in line with its defense of migrant and minority rights. No explicit stance on 'assimilationism' is documented, but its approach is clearly favorable to plural integration. The margin reflects that the evidence is indirect but consistent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

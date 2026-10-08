@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la posición de Sortu respecto a patentes farmacéuticas o propiedad intelectual médica. Su ideología se centra en el independentismo vasco, el socialismo, el feminismo y la democracia participativa, pero no se pronuncia explícitamente sobre este tema específico. Por lo tanto, se infiere una posición neutral basada en la ausencia de evidencia documental y su alineación general con movimientos de izquierda que podrían variar en este asunto.",
+      "justification_en": "There is no information in the provided material about Sortu's stance on pharmaceutical patents or medical intellectual property. Its ideology focuses on Basque independence, socialism, feminism, and participatory democracy, but it does not explicitly address this specific issue. Therefore, a neutral position is inferred based on the lack of documentary evidence and its general alignment with left-wing movements that may vary on this topic.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Sortu se define como un partido socialista que busca superar el sistema capitalista y construir una sociedad basada en la democracia participativa, según se indica en sus ponencias y en las fuentes consultadas. Esto implica una preferencia clara por la gestión pública de servicios esenciales como la sanidad, en contraste con modelos de privatización total. Aunque no se menciona explícitamente la sanidad, su oposición al capitalismo y su apoyo a modelos colectivistas y de participación ciudadana respaldan una posición cercana a la exclusividad de gestión pública, aunque con cierto margen por la falta de referencia directa a este sector.",
+      "justification_en": "Sortu defines itself as a socialist party seeking to overcome the capitalist system and build a society based on participatory democracy, as stated in its platforms and supported by the sources. This implies a clear preference for public management of essential services such as healthcare, in contrast to total privatization models. Although healthcare is not explicitly mentioned, its opposition to capitalism and support for collectivist and citizen participation models support a position close to public management exclusivity, albeit with some margin due to the lack of direct reference to this sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

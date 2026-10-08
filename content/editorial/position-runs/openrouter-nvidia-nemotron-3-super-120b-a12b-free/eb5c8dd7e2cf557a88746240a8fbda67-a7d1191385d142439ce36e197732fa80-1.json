@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna, como partido independentista vasco y miembro de la Alianza Libre Europea, busca alcanzar la libertad nacional y social para el País Vasco dentro del marco de la Unión Europea, lo que indica una preferencia por la alineación con estándares europeos más que por la divergencia regulatoria post-Brexit, aunque su enfoque soberanista sugiere cierta autonomía normativa. La evidencia muestra su participación en estructuras europeas y su defensa de un País Vasco integrado en la UE como vía hacia la independencia.",
+      "justification_en": "As a Basque independentist party and member of the European Free Alliance, Eusko Alkartasuna seeks national and social freedom for the Basque Country within the European Union framework, indicating a preference for alignment with European standards over post-Brexit regulatory divergence, although its sovereignist stance suggests some normative autonomy. Evidence shows its participation in European structures and its defense of a Basque Country integrated into the EU as a path to independence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

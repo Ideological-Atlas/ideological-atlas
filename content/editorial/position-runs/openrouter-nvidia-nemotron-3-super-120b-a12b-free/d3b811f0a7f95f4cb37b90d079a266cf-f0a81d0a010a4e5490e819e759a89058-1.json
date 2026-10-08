@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía políticas económicas centradas en la igualdad de oportunidades y la justicia social, como se refleja en su defensa de medidas estatales para una distribución más equitativa del ingreso y servicios sociales, lo que indica una preferencia por regular ciertos aspectos de la actividad comercial cuando se considera necesario para el bien común, aunque sin llegar a prohibiciones absolutas, como se observa en su programa durante la década de los ochenta y su participación en la Internacional Liberal y Progresista.",
+      "justification_en": "The CDS supported economic policies focused on equal opportunities and social justice, advocating state measures for a more equitable income distribution and social services, indicating a preference for regulating certain commercial activities when necessary for the common good, though not absolute bans, as seen in its platform during the eighties and its role in the Liberal International and Progressive International.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición favorable a la iniciativa privada y la libre empresa, especialmente durante su etapa de gobierno en Canarias y en sus pactos con el Partido Popular, mostrando una tendencia a favorecer marcos regulatorios flexibles para actividades económicas, incluyendo el ocio y el juego, sin evidencia de apoyo a prohibiciones específicas como las de las cajas de botín, lo que sugiere una inclinación hacia la libertad comercial dentro de límites razonables.",
+      "justification_en": "The CDS maintained a favorable stance toward private initiative and free enterprise, especially during its time in government in the Canary Islands and in its pacts with the People's Party, showing a tendency to favor flexible regulatory frameworks for economic activities, including leisure and gambling, without evidence of supporting specific bans such as on loot boxes, suggesting an inclination toward commercial freedom within reasonable limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

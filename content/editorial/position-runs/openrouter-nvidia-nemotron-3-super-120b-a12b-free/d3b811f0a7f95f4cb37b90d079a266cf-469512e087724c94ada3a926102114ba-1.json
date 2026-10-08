@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material proporcionado no contiene información sobre la posición del Centro Democrático y Social respecto a la prohibición total de pesca de arrastre o la libertad de artes de pesca. Dado que el partido fue un actor político nacional centrado en asuntos de gobierno interno, transición democrática y política económica y social, y no se menciona su participación en debates pesqueros ni legislación marítima, se infiere que su posición no fue definida públicamente en este tema específico, por lo que se considera neutra dentro de un rango amplio de incertidumbre.",
+      "justification_en": "The provided material does not contain any information about the Democratic and Social Centre's position on a total ban on bottom trawling versus freedom of fishing gear. As the party was a national political actor focused on domestic governance, democratic transition, and socio-economic policy, with no mention of its involvement in fisheries debates or maritime legislation, it is inferred that its stance on this specific issue was not publicly defined. Therefore, a neutral position is assumed within a broad margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

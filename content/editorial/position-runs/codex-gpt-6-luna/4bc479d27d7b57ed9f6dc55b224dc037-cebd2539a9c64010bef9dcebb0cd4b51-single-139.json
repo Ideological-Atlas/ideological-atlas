@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": -7,
+      "margin_left": 42,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Su identidad como partido español de extrema derecha y nacionalista identitario permite, como inferencia débil de familia política, inclinarse ligeramente hacia la selección académica temprana, asociada aquí con diferenciación educativa. Las fuentes disponibles no documentan una postura del partido sobre este modelo; por ello, la incertidumbre es amplia y algo mayor hacia la educación comprensiva.",
+      "justification_en": "Its identity as a Spanish far-right, identitarian nationalist party permits a weak inference from its political family towards early academic selection, associated here with educational differentiation. The available sources do not document the party's position on this model, so uncertainty is broad and slightly greater towards comprehensive education.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

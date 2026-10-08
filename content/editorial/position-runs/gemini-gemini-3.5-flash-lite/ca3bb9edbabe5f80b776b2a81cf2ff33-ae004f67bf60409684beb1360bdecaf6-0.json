@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": 55,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El gobierno de José María Aznar se situó en el espectro conservador, impulsando políticas de carácter liberal y tradicional asociadas al Partido Popular. Su mandato destacó por la desregulación económica, la contención del gasto público y la privatización de empresas estatales, combinadas con una postura exterior de alineamiento conservador con la administración estadounidense. La posición refleja el enfoque de centro-derecha de su partido durante el periodo evaluado. El margen de incertidumbre responde a los matices de la acción de gobierno y los apoyos parlamentarios puntuales en su primera etapa.",
+      "justification_en": "The government of José María Aznar was situated on the conservative spectrum, promoting liberal and traditional policies associated with the People's Party. Its mandate featured economic deregulation, public spending restraint, and the privatization of state-owned enterprises, combined with a conservative foreign policy alignment with the US administration. This position reflects the centre-right approach of his party during the evaluated period. The margin of uncertainty accounts for the nuances of government action and specific parliamentary support in its first term.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

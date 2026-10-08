@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización terrorista y separatista vasca mantuvo una ideología marcadamente socialista y revolucionaria, oponiéndose radicalmente a los modelos educativos elitistas, privados o religiosos tradicionales en favor de un sistema de carácter público y revolucionario. Su oposición a la burguesía y al modelo capitalista se alinea con la eliminación de la escuela concertada y la primacía de la red pública controlada por la colectividad. El margen refleja que su prioridad principal fue la lucha armada independentista por encima de debates específicos sobre la gestión de la red escolar.",
+      "justification_en": "The armed Basque separatist organization maintained a strongly socialist and revolutionary ideology, radically opposing elite, private, or traditional religious educational models in favor of a public and revolutionary system. Its opposition to the bourgeoisie and the capitalist model aligns with the elimination of subsidized private schools and the primacy of a public network controlled by the community. The margin reflects that its main priority was the armed independence struggle rather than specific debates on school network management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -95,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como movimiento nacionalista vasco radical y abertzale, uno de los ejes fundamentales de su existencia fue la defensa, promoción y imposición del euskera como lengua nacional en los territorios considerados de Euskal Herria, rechazando el monopolio del idioma nacional español y exigiendo su uso obligatorio en la administración, la cultura y la enseñanza. El margen estrecho responde a la contundencia absoluta con la que la organización defendió este planteamiento lingüístico y territorial.",
+      "justification_en": "As a radical Basque nationalist and abertzale movement, one of the fundamental axes of its existence was the defense, promotion, and mandatory establishment of the Basque language as the national tongue in the territories considered part of Euskal Herria, rejecting the monopoly of the Spanish national language and demanding its mandatory use in administration, culture, and education. The narrow margin responds to the absolute firmness with which the organization defended this linguistic and territorial approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

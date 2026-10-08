@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se organiza internamente como una federación de partidos y coalición plural, lo que promueve una estructura de poder repartido entre sus formaciones integrantes y órganos colegiados, aunque con periodos de fuerte liderazgo personal en algunas etapas de su trayectoria histórica.",
+      "justification_en": "The entity is internally organized as a federation of parties and a plural coalition, which promotes a structure of distributed power among its member formations and collegiate bodies, although with periods of strong personal leadership during certain historical stages.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 90,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como fuerza política de carácter socialista, republicano, laico y comunista, la organización defiende de manera clara y constante la separación radical entre la Iglesia y el Estado, desvinculándose por completo de la autoridad del papado de Roma.",
+      "justification_en": "As a socialist, republican, secular, and communist political force, the organization clearly and consistently defends the radical separation between Church and State, completely disconnecting itself from the authority of the Papacy of Rome.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La federación defiende un modelo de Estado federal y plurinacional, reconociendo el derecho a la autodeterminación y mostrando una postura favorable a la descentralización profunda y a cauces de consulta territorial frente a la tipificación penal estricta del secesionismo.",
+      "justification_en": "The federation defends a federal and multinational state model, recognizing the right to self-determination and showing a favorable stance towards deep decentralization and territorial consultation channels as opposed to the strict criminalization of secessionism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Entre los principios estatutarios y programáticos fundamentales de la organización figura de forma explícita el republicanismo, por lo que rechaza de manera frontal la monarquía y aboga por la instauración de un modelo de Estado republicano.",
+      "justification_en": "Republicanism is explicitly included among the fundamental statutory and programmatic principles of the organization, leading it to frontally reject the monarchy and advocate for the establishment of a republican state model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,8 +1,24 @@
-import { useCallback } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import confetti from 'canvas-confetti';
 
+export function prefersReducedMotion(): boolean {
+  return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
 export function useConfetti() {
-  const triggerConfetti = useCallback((customColors?: string[]) => {
+  const animation = useRef<number | null>(null);
+  useEffect(
+    () => () => {
+      if (animation.current !== null) cancelAnimationFrame(animation.current);
+      confetti.reset();
+    },
+    [],
+  );
+  const triggerConfetti = useCallback((customColors?: string[]): boolean => {
+    // Reduced motion is an explicit user preference: the result view announces the
+    // celebration without animation instead of firing a burst the visitor cannot see.
+    if (prefersReducedMotion()) return false;
+    if (animation.current !== null) cancelAnimationFrame(animation.current);
     let colors = customColors;
 
     if (!colors || colors.length === 0) {
@@ -28,7 +44,7 @@ export function useConfetti() {
       colors = ['#16a34a', '#3476d8', '#f1f5f9'];
     }
 
-    const end = Date.now() + 3 * 1000;
+    const end = Date.now() + 900;
 
     const frame = () => {
       confetti({
@@ -37,6 +53,7 @@ export function useConfetti() {
         spread: 55,
         origin: { x: 0, y: 0.6 },
         colors: colors,
+        disableForReducedMotion: true,
       });
       confetti({
         particleCount: 5,
@@ -44,14 +61,16 @@ export function useConfetti() {
         spread: 55,
         origin: { x: 1, y: 0.6 },
         colors: colors,
+        disableForReducedMotion: true,
       });
 
       if (Date.now() < end) {
-        requestAnimationFrame(frame);
+        animation.current = requestAnimationFrame(frame);
       }
     };
 
     frame();
+    return true;
   }, []);
 
   return { triggerConfetti };

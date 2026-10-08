@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": 4,
+      "margin_left": 38,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "La información disponible sitúa al partido en la extrema derecha y el nacionalismo identitario, pero no documenta una postura sobre prohibir vuelos cortos ni sobre liberalizar el mercado aéreo. La leve inclinación hacia la libertad de mercado es una inferencia débil a partir de su familia política; la falta de datos deja amplio margen de incertidumbre en ambos sentidos.",
+      "justification_en": "The available information places the party on the far right and in identity nationalism, but documents no position on banning short-haul flights or liberalising the air market. The slight tilt toward market freedom is a weak inference from its political family; the lack of evidence leaves substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

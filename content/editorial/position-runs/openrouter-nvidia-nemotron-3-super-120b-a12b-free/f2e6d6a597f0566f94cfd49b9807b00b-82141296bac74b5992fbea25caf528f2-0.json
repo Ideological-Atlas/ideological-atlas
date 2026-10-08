@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya la participación ciudadana en procesos de selección de candidatos mediante primarias abiertas y mecanismos de decisión interna democrática, lo que indica una preferencia por la elección mediante mandato electoral sobre la designación técnica pura, aunque reconoce espacios para perfiles técnicos en cargos de gobierno. Esto se refleja en su funcionamiento interno y en sus propuestas de regeneración democrática.",
+      "justification_en": "The entity supports citizen participation in candidate selection through open primaries and internal democratic decision-making mechanisms, indicating a preference for electoral mandate over pure technical designation, although it acknowledges space for technical profiles in government roles. This is reflected in its internal functioning and democratic regeneration proposals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad ha manifestado públicamente su apoyo a la reducción de la edad mínima de voto a dieciséis años, considerando que los jóvenes tienen suficiente madurez política para participar en decisiones que les afectan directamente, especialmente en materia educativa y climática, como parte de su agenda progresista y de ampliación de la democracia.",
+      "justification_en": "The entity has publicly expressed its support for lowering the minimum voting age to sixteen, considering that young people have sufficient political maturity to participate in decisions that directly affect them, especially in educational and climatic matters, as part of its progressive agenda and democratic expansion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad favorece listas electorales abiertas o flexibles que permiten cierto grado de voto preferente, como se observa en sus procesos internos de selección y en sus alianzas con otras formaciones que respeten la autonomía de las candidaturas locales, aunque dentro de coaliciones existen acuerdos de coordinación que limitan parcialmente dicha apertura.",
+      "justification_en": "The entity favors open or flexible electoral lists that allow a certain degree of preferential voting, as observed in its internal selection processes and in its alliances with other formations that respect the autonomy of local candidacies, although within coalitions there are coordination agreements that partially limit such openness.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad promueve la máxima transparencia en su actividad pública, incluyendo la publicación de agendas de reuniones institucionales, presupuestos y actas de órganos de dirección, considerando que la rendición de cuentas requiere acceso abierto a la información oficial como principio fundamental de su acción política.",
+      "justification_en": "The entity promotes maximum transparency in its public activity, including the publication of agendas of institutional meetings, budgets, and minutes of governing bodies, considering that accountability requires open access to official information as a fundamental principle of its political action.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se opone al voto obligatorio sancionable, considerando que la participación política debe ser voluntaria y basada en la convicción ciudadana, favoreciendo en su lugar medidas de educación cívica y facilitación del voto para aumentar la participación de forma libre y consciente, dentro de su visión de democracia participativa.",
+      "justification_en": "The entity opposes sanctionable mandatory voting, considering that political participation should be voluntary and based on civic conviction, favoring instead civic education measures and vote facilitation to increase participation in a free and conscious manner, within its vision of participatory democracy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad ha respaldado en múltiples ocasiones la posibilidad de reinserción política para personas condenadas por delitos de corrupción siempre que se haya cumplido la pena y se demuestre arrepentimiento efectivo, rechazando las inhabilitaciones perpetuas como contrarias a los principios de reinserción social y derechos fundamentales, dentro de su enfoque progresista y garantista.",
+      "justification_en": "The entity has on multiple occasions supported the possibility of political reintegration for individuals convicted of corruption offenses, provided the sentence has been served and genuine remorse demonstrated, rejecting perpetual disqualifications as contrary to social reintegration principles and fundamental rights, within its progressive and guarantist approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La entidad no ha tomado una posición explícita sobre la Cámara de los Lores, institución inexistente en el sistema político español. Su enfoque se centra en reformas del Estado español y las instituciones valencianas, por lo que cualquier inferencia sobre este eje debe basarse en su tradición de izquierda y republicanismo, que suele favorecer la eliminación de cámaras no electas, aunque sin declaración directa sobre este tema concreto.",
+      "justification_en": "The entity has not taken an explicit position on the House of Lords, an institution that does not exist in the Spanish political system. Its focus is on reforms of the Spanish State and Valencian institutions, so any inference on this axis must be based on its left-wing and republican tradition, which usually favors the abolition of unelected chambers, although without a direct statement on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad ha criticado los privilegios judiciales de los altos cargos y ha promovido reformas para limitar los aforamientos políticos, considerando que la igualdad ante la ley es un principio fundamental y que ningún representante público debería estar por encima del poder judicial, lo que se alinea con su agenda de regeneración democrática y lucha contra la impunidad.",
+      "justification_en": "The entity has criticized judicial privileges for high-ranking officials and has promoted reforms to limit political immunities, considering equality before the law a fundamental principle and that no public official should be above judicial power, which aligns with its democratic regeneration agenda and fight against impunity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

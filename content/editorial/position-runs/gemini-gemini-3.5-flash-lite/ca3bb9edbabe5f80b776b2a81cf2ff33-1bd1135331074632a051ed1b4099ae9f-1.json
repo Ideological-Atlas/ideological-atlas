@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 42,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes encabezados por José María Aznar, la política económica priorizó la liberalización del mercado, la desregulación y la privatización de corporaciones estatales. Estas medidas reflejan una tendencia hacia la flexibilización económica y la reducción de la intervención estatal, alejándose de los modelos laborales más rígidos tradicionales, aunque sin llegar a los extremos de desregulación contemporáneos de la gig economy. El margen de incertidumbre responde a que las reformas estructurales se combinaron con la negociación colectiva y el marco normativo heredado.",
+      "justification_en": "During the cabinets led by José María Aznar, economic policy prioritized market liberalization, deregulation, and the privatization of state-owned corporations. These measures reflect a trend toward economic flexibility and a reduction of state intervention, moving away from traditional rigid labor models, without reaching contemporary extremes of gig economy deregulation. The margin of uncertainty reflects the fact that structural reforms were combined with collective bargaining and the inherited regulatory framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -12,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El período de gobierno del Partido Popular se inscribió en un marco constitucional y democrático que reconocía y respetaba el derecho a la libertad sindical y la existencia de sindicatos establecidos, sin promover ni la sindicación forzada generalizada ni la prohibición total de la misma. La acción de los gabinetes se centró en políticas de contención del gasto y liberalización, manteniendo el pluralismo sindical y el marco legal vigente de representación de los trabajadores. El margen expresa la dualidad entre la tensión con las centrales sindicales por las reformas y el respeto institucional al derecho de asociación.",
+      "justification_en": "The government period of the People's Party took place within a constitutional and democratic framework that recognized and respected the right to trade union freedom and the existence of established labor unions, without promoting either generalized forced unionization or total prohibition. The action of the cabinets focused on spending containment and liberalization policies, maintaining union pluralism and the existing legal framework for worker representation. The margin expresses the duality between tension with trade union headquarters over reforms and institutional respect for the right of association.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

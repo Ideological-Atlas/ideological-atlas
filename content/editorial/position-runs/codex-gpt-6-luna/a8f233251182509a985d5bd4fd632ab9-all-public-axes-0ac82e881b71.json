@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "459026c2e28b5953a55f4ddc71d177f4",
+  "entity_uuid": "a8f233251182509a985d5bd4fd632ab9",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La documentación describe su papel en la transición y su liderazgo de una coalición centrista, pero no concreta una preferencia sobre el gasto público ante una recesión. Su perfil político y el contexto de reformas permiten inferir una posición sin inclinarla hacia ninguno de los polos; la falta de datos económicos deja amplio margen de incertidumbre.",
+      "justification_en": "The sources describe his role in the transition and leadership of a centrist coalition, but do not specify a preference on public spending during a recession. His political profile and the reform context support an inference that does not lean toward either pole; the lack of economic policy detail leaves substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Adolfo_Suárez",
+        "https://en.wikipedia.org/wiki/Adolfo_Suárez"
+      ]
+    }
+  }
+}

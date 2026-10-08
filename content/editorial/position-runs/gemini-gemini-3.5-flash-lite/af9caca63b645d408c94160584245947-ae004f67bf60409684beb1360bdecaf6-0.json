@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": 72,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La entidad ha mantenido de manera consistente una ideología de carácter conservador y regionalista desde su fundación en el contexto de la transición. Ha estado aliada electoralmente con formaciones de la derecha española y ha defendido los valores tradicionales vinculados al régimen foral de Navarra, oponiéndose al nacionalismo vasco. El margen de incertidumbre responde a que el partido modula su discurso económico y social en función de la gestión autonómica y los pactos territoriales, aunque su núcleo ideológico se sitúa claramente en el espectro del centro-derecha y la derecha.",
+      "justification_en": "The entity has consistently maintained a conservative and regionalist ideology since its foundation in the context of the transition. It has been electorally allied with Spanish right-wing formations and has defended traditional values linked to the foral regime of Navarre, opposing Basque nationalism. The uncertainty margin accounts for how the party modulates its economic and social discourse depending on regional governance and territorial pacts, although its ideological core remains firmly positioned within center-right and right-wing politics.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

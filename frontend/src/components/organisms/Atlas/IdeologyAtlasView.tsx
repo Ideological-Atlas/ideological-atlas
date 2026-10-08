@@ -12,6 +12,7 @@ import { IdeologyDrawer } from '@/components/molecules/IdeologyDrawer';
 import { AtlasTemplate } from '@/components/templates/AtlasTemplate';
 import { AtlasSkeleton } from '@/components/molecules/AtlasSkeleton';
 import { IdeologyAtlasSidebar } from './IdeologyAtlasSidebar';
+import { AtlasOnboarding } from './AtlasOnboarding';
 import { useIdeologyAtlasController } from '@/hooks/controllers/useIdeologyAtlasController';
 import { useAuthStore } from '@/store/useAuthStore';
 import type { IdeologyList } from '@/lib/client/models/IdeologyList';
@@ -33,9 +34,20 @@ export function IdeologyAtlasView({ uuid }: IdeologyAtlasViewProps) {
   const ideologyColor = state.ideologyData?.color || 'var(--muted-foreground)';
   const viewVariant = state.isSuperUser ? 'default' : 'other';
   const completedSteps = state.displaySections.map(section => (state.sectionProgressMap[section.uuid] || 0) === 100);
+  const handleRestartTutorial = () => {
+    const firstQuestionSection = state.displaySections.find(section => !section.uuid.startsWith('context_'));
+    if (firstQuestionSection && state.selectedSection !== firstQuestionSection.uuid) {
+      actions.selectSection(firstQuestionSection.uuid);
+      window.setTimeout(() => window.dispatchEvent(new Event('start-atlas-tour')), 250);
+      return;
+    }
+    window.dispatchEvent(new Event('start-atlas-tour'));
+  };
 
   return (
     <>
+      <AtlasOnboarding mode="ideology" autoWelcome={false} />
+
       <AnimatePresence>
         {isDrawerOpen && state.ideologyData && (
           <IdeologyDrawer
@@ -54,6 +66,7 @@ export function IdeologyAtlasView({ uuid }: IdeologyAtlasViewProps) {
             actions={actions}
             user={user}
             onOpenDrawer={() => setIsDrawerOpen(true)}
+            onRestartTutorial={handleRestartTutorial}
           />
         }
       >
@@ -91,6 +104,7 @@ export function IdeologyAtlasView({ uuid }: IdeologyAtlasViewProps) {
               readOnly={false}
               variant={viewVariant}
               targetUsername={state.ideologyData?.name}
+              ideologyJustifications={state.conditionerJustifications}
             />
           ) : (
             <AxisList
@@ -106,6 +120,7 @@ export function IdeologyAtlasView({ uuid }: IdeologyAtlasViewProps) {
               customHexColor={ideologyColor}
               variant={viewVariant}
               axisAffinityMap={viewVariant === 'other' ? state.axisAffinityMap : undefined}
+              ideologyJustifications={state.axisJustifications}
             />
           )}
 

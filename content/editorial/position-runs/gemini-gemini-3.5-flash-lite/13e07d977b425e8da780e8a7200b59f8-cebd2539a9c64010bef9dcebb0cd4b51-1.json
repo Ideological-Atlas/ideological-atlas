@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como coalición de izquierdas que integra a partidos de carácter progresista y republicano, Sumar defiende la centralidad de la red pública en el sistema educativo y mantiene posturas críticas con la financiación pública de los centros privados o concertados, apostando por fortalecer los servicios públicos frente a fórmulas de privatización o cheques escolares. Se otorga este valor por su adscripción al espacio político de la izquierda transformadora española, aunque el margen recoge la diversidad interna de sus formaciones aliadas.",
+      "justification_en": "As a left-wing coalition incorporating progressive forces, Sumar defends the centrality of the public network in the educational system and maintains critical stances toward public funding for private or subsidized schools, prioritizing the strengthening of public services over privatization or school vouchers. This value reflects its alignment with the transformative left space in Spain, while the margin accounts for internal diversity among its allied parties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "En el marco de su composición plurinacional, Sumar integra a formaciones territoriales que defienden el reconocimiento y la enseñanza de las lenguas cooficiales en sus respectivas comunidades autónomas, situándose lejos de las posturas que reclaman un modelo centrado exclusivamente en el idioma nacional. El valor asignado refleja esta sensibilidad hacia el plurilingüismo, con un margen amplio debido a que las prioridades exactas varían entre los distintos partidos federados en la coalición.",
+      "justification_en": "Within its multi-national framework, Sumar integrates territorial parties that advocate for the recognition and teaching of co-official languages in their respective autonomous communities, standing far from positions that demand a model centered exclusively on the national language. The assigned value reflects this sensitivity toward plurilingualism, with a wide margin since exact priorities vary among the different parties federated within the coalition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    }
+  }
+}

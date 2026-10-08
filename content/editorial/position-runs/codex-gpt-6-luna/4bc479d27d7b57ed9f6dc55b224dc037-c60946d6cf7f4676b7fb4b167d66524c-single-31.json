@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -8,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a Democracia Nacional como un partido de extrema derecha y nacionalista, pero no documenta una propuesta concreta sobre concentrar el poder en una persona o repartirlo entre instituciones. Su familia política permite inferir, con cautela, una posible inclinación hacia un modelo más centralizado; la trayectoria electoral y la falta de datos sobre su diseño institucional dejan amplio margen de incertidumbre en ambos sentidos.",
+      "justification_en": "The available information describes National Democracy as a far-right nationalist party, but documents no specific position on concentrating power in one person or distributing it among institutions. Its political family allows a cautious inference of a possible preference for a more centralised model; its electoral record and the lack of information about its institutional design leave substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

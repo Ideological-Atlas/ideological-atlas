@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya fue un partido nacionalista catalán que, desde su fundación, se opuso a estructuras centralistas y favoreció la descentralización y la autogobernanza, lo que se alinea con una posición crítica hacia instituciones no electas y centralizadas como la Cámara de los Lores designada. Su evolución hacia el independentismo refuerza su tendencia a rechazar poderes no democráticos y a favor de la soberanía popular y la autodeterminación, posicionándose claramente en el polo de abolición de cámaras no electas. La evidencia documental muestra su rol en la defensa de instituciones catalanas electas y su oposición a poderes centralizados no democráticos.",
+      "justification_en": "Democratic Convergence of Catalonia was a Catalan nationalist party that, from its foundation, opposed centralist structures and favored decentralization and self-governance, aligning with a critical stance toward unelected, centralized institutions like the appointed House of Lords. Its evolution toward independence reinforces its tendency to reject non-democratic powers and favor popular sovereignty and self-determination, placing it clearly in the pole for abolition of unelected chambers. Documentary evidence shows its role in defending elected Catalan institutions and opposing centralized non-democratic powers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

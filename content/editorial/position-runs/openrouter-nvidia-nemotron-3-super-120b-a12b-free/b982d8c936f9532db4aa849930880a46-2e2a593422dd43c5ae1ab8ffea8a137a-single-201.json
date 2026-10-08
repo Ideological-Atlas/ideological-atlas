@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó políticas de liberalización económica y control presupuestario durante los gobiernos de Felipe González y José María Aznar, lo que indica una preferencia por mantener un salario mínimo universal sin reducciones específicas para jóvenes, alineado con su ideología liberal y de tendencia centrista-derechista en materia económica.",
+      "justification_en": "The entity supported economic liberalization and budgetary control policies during the governments of Felipe González and José María Aznar, indicating a preference for maintaining a universal minimum wage without specific reductions for youth, aligned with its liberal ideology and centrist-right economic stance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

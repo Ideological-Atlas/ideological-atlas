@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "275ff59315eb4b38996a4f9080dbe84a": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas de libre mercado y ha defendido la autonomía fiscal para gestionar impuestos especiales como el IGIC, favoreciendo un marco económico con mínimas restricciones al consumo de alcohol, alineado con su ideología centrista y progresista que prioriza el desarrollo económico y la competitividad de las islas frente al continente.",
+      "justification_en": "The Canarian Coalition supports free-market policies and has defended fiscal autonomy to manage special taxes like the IGIC, favoring an economic framework with minimal restrictions on alcohol consumption, aligned with its centrist and progressive ideology that prioritizes economic development and the islands' competitiveness over the mainland.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

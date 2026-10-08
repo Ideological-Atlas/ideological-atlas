@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista en su ideología, apoyando leyes como la eutanasia y el 'sólo sí es sí', aunque inicialmente se opuso al matrimonio homosexual y al aborto, lo que indica una evolución hacia posiciones más progresistas con cierto retraso histórico. La entidad mantiene un equilibrio entre progresismo y pragmatismo, alineándose con el centro político español mientras defiende la autonomía canaria dentro de España. Esta dualidad entre principios progresistas declarados y acciones históricas más conservadoras justifica un valor positivo pero no extremo, con incertidumbre mayor hacia la izquierda debido a la ambigüedad en su evolución ideológica reciente.",
+      "justification_en": "Canarian Coalition defines itself as progressive in its ideology, supporting laws such as euthanasia and the 'only yes means yes' law, although it initially opposed same-sex marriage and abortion, indicating an evolution toward more progressive positions with historical delay. The entity maintains a balance between progressivism and pragmatism, aligning with the Spanish centre while defending Canarian autonomy within Spain. This duality between declared progressive principles and historically more conservative actions justifies a positive but non-extreme value, with greater uncertainty toward the left due to ambiguity in its recent ideological evolution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

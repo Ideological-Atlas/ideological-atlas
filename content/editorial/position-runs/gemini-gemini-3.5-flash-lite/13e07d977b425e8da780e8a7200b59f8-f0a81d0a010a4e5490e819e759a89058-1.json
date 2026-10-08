@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición de izquierdas aboga por políticas de intervención estatal y protección social, lo que se alinea con la restricción de la publicidad comercial en sectores sensibles para la salud pública y el bienestar colectivo, distanciándose claramente de enfoques basados en la desregulación económica absoluta. El margen refleja la ausencia de menciones textuales exhaustivas sobre este sector publicitario específico en su programa marco general, aunque su tendencia general intervencionista sitúa su postura de forma muy clara en el ámbito de la limitación.",
+      "justification_en": "The left-wing coalition advocates for state intervention and social protection policies, aligning with restrictions on commercial advertising in sectors sensitive to public health and collective welfare, clearly distancing itself from approaches based on absolute economic deregulation. The margin reflects the absence of exhaustive textual mentions regarding this specific advertising sector in its general framework program, although its overall interventionist tendency places its stance very clearly within the realm of limitation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -80,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como plataforma de carácter progresista centrada en la defensa de los derechos de la ciudadanía, la protección de los consumidores y la regulación de los mercados, muestra un rechazo frontal a la desregulación de prácticas comerciales asociadas a la adicción, como los mecanismos de azar. El margen de incertidumbre responde a que las fuentes disponibles priorizan la agenda laboral y social general frente al detalle normativo específico sobre entretenimiento digital, si bien el alineamiento ideológico de sus formaciones integrantes es marcadamente restrictivo con estas prácticas.",
+      "justification_en": "As a progressive platform focused on defending citizens' rights, consumer protection, and market regulation, it shows a frontal rejection of the deregulation of commercial practices associated with addiction, such as gambling mechanisms. The margin of uncertainty is due to the fact that available sources prioritize the general labor and social agenda over specific regulatory details on digital entertainment, although the ideological alignment of its member formations is markedly restrictive regarding these practices.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    }
+  }
+}

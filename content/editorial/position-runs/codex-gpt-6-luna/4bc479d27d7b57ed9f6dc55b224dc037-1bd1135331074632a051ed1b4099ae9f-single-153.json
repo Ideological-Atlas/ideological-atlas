@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": 19,
+      "margin_left": 31,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No consta una postura del partido sobre cogestión obrera ni sobre propiedad accionarial. Su identificación documentada como partido de extrema derecha permite inferir solo una inclinación débil hacia la propiedad exclusiva de los accionistas, sin atribuírsela como posición declarada. La falta de información económica concreta deja amplio margen de incertidumbre, sobre todo hacia el polo favorable a la cogestión.",
+      "justification_en": "No documented party position on worker co-determination or shareholder ownership is available. Its documented identification as a far-right party supports only a weak inference toward exclusive shareholder ownership; this should not be treated as a declared position. The lack of specific economic information leaves substantial uncertainty, especially toward the co-determination pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

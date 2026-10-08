@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "abf430f76f114d9aa69cac1efe7531b1": {
+      "value": -10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado medidas progresistas en materia ambiental y de bienestar animal, como la Ley de protección de animales de Canarias, que establece límites a la explotación intensiva y promueve modelos sostenibles. Aunque no ha impulsado una prohibición explícita de macrogranjas, su enfoque en la sostenibilidad y el equilibrio ecológico sugiere una inclinación hacia la regulación más que hacia la libertad total de la ganadería industrial intensiva.",
+      "justification_en": "The Canarian Coalition has supported progressive environmental and animal welfare measures, such as the Canarian Animal Protection Law, which sets limits on intensive exploitation and promotes sustainable models. While it has not explicitly advocated banning mega-farms, its focus on sustainability and ecological balance suggests a preference for regulation over unrestricted freedom in intensive industrial livestock farming.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

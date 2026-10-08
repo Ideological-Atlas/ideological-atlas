@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó tanto a gobiernos socialistas como al PP en la etapa de gobierno del PP, colaborando en medidas liberalizadoras y de control presupuestario que facilitaron la integración de España en el euro, lo que indica una disposición a participar en marcos de cooperación europea y global más allá de estrictas fronteras nacionales. Sin embargo, desde el congreso de 2012 declaró abiertamente el objetivo de la independencia de Cataluña, mostrando una tensión entre su historial de cooperación institucional y su evolución hacia posiciones soberanistas. Esta dualidad justifica un valor negativo pero no extremo, con márgenes que reflejan la ambigüedad documental sobre el peso relativo de cada tendencia.",
+      "justification_en": "The party supported both socialist governments and the PP government, collaborating on liberalizing measures and budgetary controls that facilitated Spain’s adoption of the euro, indicating a willingness to engage in European and global cooperative frameworks beyond strict national borders. However, from the 2012 congress onward, it openly declared the goal of Catalan independence, revealing a tension between its history of institutional cooperation and its evolution toward sovereigntist positions. This duality justifies a negative but not extreme value, with margins reflecting documentary ambiguity about the relative weight of each tendency.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

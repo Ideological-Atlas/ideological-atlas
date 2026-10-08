@@ -1,0 +1,2810 @@
+[
+  {
+    "model": "ideology.entityrelation",
+    "pk": 1,
+    "fields": {
+      "uuid": "78ddca90-c7ef-59e1-b285-1a5fcbf3afd7",
+      "source": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 2,
+    "fields": {
+      "uuid": "e8fdf203-ae67-5320-b9a9-60972c86d078",
+      "source": "8efd5d83-1e3e-4877-be5a-9ca2939d11c9",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 3,
+    "fields": {
+      "uuid": "db5570dd-76c0-5430-9ddc-07096f803463",
+      "source": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 4,
+    "fields": {
+      "uuid": "5cde91b1-39db-584e-92e8-614ac06fb168",
+      "source": "e2c2805d-a80b-4a37-8d14-174dd7eceb1e",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 5,
+    "fields": {
+      "uuid": "f16b64b8-306e-5f54-8116-e9d9762994bc",
+      "source": "f7d4f824-888b-4315-a937-5881e0610c5c",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 6,
+    "fields": {
+      "uuid": "7bc16591-27a0-5097-ab10-799bc9f2cd54",
+      "source": "2353f914-6944-42ef-bd43-b1ef0a00be0a",
+      "target": "1900cc02-e65c-471d-aae3-cc763ff3b684",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 7,
+    "fields": {
+      "uuid": "9083cdc0-0a84-55d9-b0d3-23d25e157bed",
+      "source": "3d79c535-5fe7-4c48-bb0d-9c33f8a64ba4",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 8,
+    "fields": {
+      "uuid": "283d2859-028e-58a9-829a-c30598393788",
+      "source": "2163d169-953f-477d-ab18-5a9cd9c4dd16",
+      "target": "efeb4048-855a-4603-bfd7-b613836429b9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 9,
+    "fields": {
+      "uuid": "07bcbc01-1e36-51a9-939b-12d2e8abacbe",
+      "source": "de56557f-fe72-4525-95a8-4dd53c7fff64",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 10,
+    "fields": {
+      "uuid": "d3d7c8e5-a41f-53f2-8af1-4a7d38be498d",
+      "source": "2e6b4623-c1b3-468a-84d9-a5865093b0e5",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 11,
+    "fields": {
+      "uuid": "1a5117ef-fc40-50b8-9a57-afc14075e87a",
+      "source": "af96ebe2-e457-4ed1-ac0d-940726a45fa1",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 12,
+    "fields": {
+      "uuid": "1a09ed48-cd0b-56b1-be84-62b59e547c04",
+      "source": "ab8e8d88-cb10-4a4f-b9bf-8830f30fe818",
+      "target": "efeb4048-855a-4603-bfd7-b613836429b9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 13,
+    "fields": {
+      "uuid": "e2a77a02-112c-51c9-9db6-13b1fc099205",
+      "source": "df09879a-6d73-43cb-874d-ca6e800fe908",
+      "target": "8efd5d83-1e3e-4877-be5a-9ca2939d11c9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 14,
+    "fields": {
+      "uuid": "35125fd0-5413-5d2a-8b2e-cb2a9402bf95",
+      "source": "a2e0df8b-c6ff-4322-905a-d7a1e1cb3a4a",
+      "target": "e45ea7c0-0edb-4765-847b-8dbd27a8af68",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 15,
+    "fields": {
+      "uuid": "bebbabfe-7bed-51ab-92bb-f90d4ebfca8c",
+      "source": "da3687ba-8952-4986-a904-5bfc1a3d6d9b",
+      "target": "e915f8bd-4b68-4825-bb00-46de04dc4476",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 16,
+    "fields": {
+      "uuid": "1960af5a-827c-569f-b048-2b5919124fc9",
+      "source": "bf5f7bf4-e7c9-4bde-8b21-655258ba83f8",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 17,
+    "fields": {
+      "uuid": "88ab0160-fce6-5818-90c2-e7320977a123",
+      "source": "1c38c6bf-c60d-4419-b6aa-0401c1260c1f",
+      "target": "53a67fc2-fe44-4cc3-9ff5-a16800af0db3",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 18,
+    "fields": {
+      "uuid": "a6c740e3-a13d-5f8b-9c16-c238e318c81e",
+      "source": "e0f7a527-5dde-45a5-b3dd-627bee5fa68d",
+      "target": "efeb4048-855a-4603-bfd7-b613836429b9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 19,
+    "fields": {
+      "uuid": "a207aac5-5f14-553d-b552-3035fa8751dc",
+      "source": "2f9c6d44-430c-461c-a806-5942865b4822",
+      "target": "e2c131a0-db69-4ff1-bb0e-a5ae3d5005b7",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 20,
+    "fields": {
+      "uuid": "3a07f086-ae05-539c-b8a9-541e38b3fd0b",
+      "source": "9e6eb0c0-8b1c-4152-b7d7-693854d3d010",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 21,
+    "fields": {
+      "uuid": "584e28c2-06a1-565f-b3c0-3f8208829bb0",
+      "source": "cab41ba3-5821-46b6-8a5e-01cf711e4c01",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 22,
+    "fields": {
+      "uuid": "35d3fc0f-6341-5e66-a60c-6f9ea829875b",
+      "source": "2088afa5-a8f9-46ab-ab71-da2b36a4dc84",
+      "target": "8efd5d83-1e3e-4877-be5a-9ca2939d11c9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 23,
+    "fields": {
+      "uuid": "e40758ed-0de3-521a-80b5-b828280af7ea",
+      "source": "63d890c1-5d3b-40f0-9215-10d3d94ae31c",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 24,
+    "fields": {
+      "uuid": "1ce53163-a19e-5991-a018-39e591ac7777",
+      "source": "45405109-f6da-47ca-9d68-383f522c0208",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 25,
+    "fields": {
+      "uuid": "3844dc27-f089-5ab7-8707-d18ddedf6f10",
+      "source": "2f37c475-a67e-4f87-899f-73cabe2a1199",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 26,
+    "fields": {
+      "uuid": "3dbfd6ee-9f4b-542c-8b77-2a9f32eb3efa",
+      "source": "66882011-70e0-4acc-9825-510de8ddb0df",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 27,
+    "fields": {
+      "uuid": "e497f33c-cbd7-5855-b2fc-f8f030bbf562",
+      "source": "c6715b2d-76ee-4908-abcb-4b681bc07a39",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 28,
+    "fields": {
+      "uuid": "e1d25055-db53-5986-ba2d-f9f22f1180db",
+      "source": "14115a9e-cca7-4b69-9c10-83f5e925f919",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 29,
+    "fields": {
+      "uuid": "413ff99e-f65a-559c-a256-8e8c9c87eb81",
+      "source": "b220ba21-3754-478c-999d-f3a37178c9d4",
+      "target": "dfc64743-8106-4841-8015-4aa954e309ef",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 30,
+    "fields": {
+      "uuid": "7f8234c7-20b2-5be2-b525-02494630a876",
+      "source": "73f97c37-079a-4d82-b355-1ae907bd568b",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 31,
+    "fields": {
+      "uuid": "fdc08cd1-7c3e-5b94-a476-b0ee63627b63",
+      "source": "7e5220c7-2b1c-41d9-91d0-c1bb6eb11d3f",
+      "target": "dfc64743-8106-4841-8015-4aa954e309ef",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 32,
+    "fields": {
+      "uuid": "dea55463-0c4a-5796-a39f-a0404af54020",
+      "source": "3c6fed6b-ec0e-49bf-a78c-1ed3bc99c0de",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 33,
+    "fields": {
+      "uuid": "2be32dc2-b56c-54f6-b219-7953c30c982a",
+      "source": "f9f4e4f8-3262-4d4b-b334-a0d93fcddef3",
+      "target": "3d79c535-5fe7-4c48-bb0d-9c33f8a64ba4",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-08T22:31:13.930Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 34,
+    "fields": {
+      "uuid": "25c79740-5bea-5f6e-92ea-d9b86d05c6f5",
+      "source": "c3d4e5f6-7890-4123-ab45-67890abcdef1",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 35,
+    "fields": {
+      "uuid": "898ef970-7579-5ec6-b005-cb873475fe8f",
+      "source": "77665544-3322-1100-aa99-887766554433",
+      "target": "e45ea7c0-0edb-4765-847b-8dbd27a8af68",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 36,
+    "fields": {
+      "uuid": "28186d70-ca3d-5343-8c4c-cadcdedd9bc0",
+      "source": "01ba42e7-a605-44c9-835b-a9b84aec38de",
+      "target": "f1e2d3c4-b5a6-4789-0123-cdef456789ab",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 37,
+    "fields": {
+      "uuid": "d7290a3c-b9eb-5509-9ea1-96252e6deb9f",
+      "source": "a7ebed17-737d-42d2-9bf3-080bdeb69f62",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 38,
+    "fields": {
+      "uuid": "adeb5486-fa6a-5e03-a035-1981e7a20b9c",
+      "source": "86c170b7-36f2-48a4-82d8-58f7a32d857b",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 39,
+    "fields": {
+      "uuid": "70d0b3a1-47fd-5fc4-8bcc-3a13b8420df0",
+      "source": "6e81d1e9-1680-4540-9d29-c23c6f3bf505",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 40,
+    "fields": {
+      "uuid": "7a47af60-09d8-59b9-ba03-f656a88f9933",
+      "source": "180d0dfb-0580-4bec-837e-f74e151b8f46",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 41,
+    "fields": {
+      "uuid": "3445b426-35cc-5213-9a41-3674852e1049",
+      "source": "364a8aad-f64d-4e0d-887f-92bd659a9ec6",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 42,
+    "fields": {
+      "uuid": "07c02f06-2b61-5e8e-91b3-5490ffd525e6",
+      "source": "e1c8cc5e-f8e4-4093-8660-92724fd1daa3",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 43,
+    "fields": {
+      "uuid": "8d52933b-4d3d-53bd-8710-d8ca3ae32da5",
+      "source": "c86d48cb-3825-4e10-8c8a-1b89d102d902",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 44,
+    "fields": {
+      "uuid": "9b7be7be-a448-5d33-afd1-53d76f0c28da",
+      "source": "b58b4134-00f2-4af3-a240-6ec951180aff",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 45,
+    "fields": {
+      "uuid": "89d3368d-abe8-5903-b6cb-68860ab0ee20",
+      "source": "ad36fd7e-1ed6-49be-8560-11ef32f04371",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 46,
+    "fields": {
+      "uuid": "b9cdd27e-dab2-57b2-a108-7f1e06024120",
+      "source": "7c81af64-585a-45af-b940-e4c4d2411491",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 47,
+    "fields": {
+      "uuid": "c2539745-1fdc-5b2d-9edc-cc8b75a5b56e",
+      "source": "439cd736-ffb5-4b13-a372-94a825ffd6e2",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 48,
+    "fields": {
+      "uuid": "14dee30e-01bf-5ea7-907d-b81d7c11e098",
+      "source": "c17d6bca-b167-4c51-ac40-5b34cf0e05af",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 49,
+    "fields": {
+      "uuid": "8e308091-9896-57f1-ad7b-b2c280a21322",
+      "source": "084e1ec2-ff32-4b28-a247-f288ba34d5e4",
+      "target": "ab8e8d88-cb10-4a4f-b9bf-8830f30fe818",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 50,
+    "fields": {
+      "uuid": "68589cfc-41a1-5296-ae37-13508a6073f9",
+      "source": "338e1534-8b1a-41de-b64f-dc83f99efacb",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 51,
+    "fields": {
+      "uuid": "cab39226-4480-5066-8ce0-55c3b24d98ec",
+      "source": "a56cfb11-3c0d-4351-91d6-e1c003cb7340",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 52,
+    "fields": {
+      "uuid": "6209cbdf-8063-5cb5-ae30-def23269c4c0",
+      "source": "9b598603-83db-4eb3-8e23-1c0a465ddebd",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 53,
+    "fields": {
+      "uuid": "7d4316b6-6b16-5cd3-a153-5c36c4959e80",
+      "source": "d46a9b25-2603-404e-a972-ecb25d85f94d",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 54,
+    "fields": {
+      "uuid": "28214649-9104-5a15-beb0-3a1f222b21e0",
+      "source": "55bfdfdd-9885-4588-a90d-c3068acb146f",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 55,
+    "fields": {
+      "uuid": "1136b993-38fd-5d0e-b018-efa475f65a62",
+      "source": "d027606a-7906-4473-853c-f14305cd8b0e",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 56,
+    "fields": {
+      "uuid": "300ac1a6-d455-53ad-ba43-836117263659",
+      "source": "6f968e81-5078-4649-b788-53af6648dc64",
+      "target": "c1f680b1-6da8-4cf0-95f3-76a57909a06f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 57,
+    "fields": {
+      "uuid": "be3a5728-0046-50ef-82e7-ecede19ae02d",
+      "source": "398bef77-d1e1-4a7f-a456-333d6c664cd0",
+      "target": "e45ea7c0-0edb-4765-847b-8dbd27a8af68",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 58,
+    "fields": {
+      "uuid": "ace95569-f79c-51de-a78f-30e691b60baa",
+      "source": "0c95e5d7-e9e7-4dc7-9c2d-502e73827ff5",
+      "target": "1900cc02-e65c-471d-aae3-cc763ff3b684",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 59,
+    "fields": {
+      "uuid": "6fd83762-fbd8-55fd-9da2-d5edbf3bb22c",
+      "source": "36fe42e4-c57c-49bf-91f4-554f33ee1b3e",
+      "target": "1900cc02-e65c-471d-aae3-cc763ff3b684",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 60,
+    "fields": {
+      "uuid": "e8bb899a-e616-5e22-b6d4-9a0536337739",
+      "source": "f41d8829-9973-4dcd-9d32-e572dd43367d",
+      "target": "8efd5d83-1e3e-4877-be5a-9ca2939d11c9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 61,
+    "fields": {
+      "uuid": "6d81b989-93f4-5c7e-9a44-4445402af507",
+      "source": "9d0f9d88-dc8d-492a-bf46-23c1d1e5a468",
+      "target": "1900cc02-e65c-471d-aae3-cc763ff3b684",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 62,
+    "fields": {
+      "uuid": "5d193835-c6ac-52f6-991c-b7322c66713b",
+      "source": "cadb8323-4922-4119-8835-ed9601181f80",
+      "target": "e2c131a0-db69-4ff1-bb0e-a5ae3d5005b7",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 63,
+    "fields": {
+      "uuid": "30390a16-c2c4-595d-a578-79f9ce1de25d",
+      "source": "96260f41-543b-4640-abd4-a83b7d6fc03e",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 64,
+    "fields": {
+      "uuid": "f3345985-7d2e-5845-84af-5668448b38c1",
+      "source": "6cb01475-0082-409a-920b-880c12af81ea",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 65,
+    "fields": {
+      "uuid": "ce0e799b-e565-53a4-9781-c59a4e9df1ca",
+      "source": "8652526a-8dd8-4b66-8c11-174c73b71f87",
+      "target": "bf5f7bf4-e7c9-4bde-8b21-655258ba83f8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 66,
+    "fields": {
+      "uuid": "dac6ee47-9bf8-52b5-9580-570eace34be4",
+      "source": "f828759d-3ea2-468a-88ec-e032fe291495",
+      "target": "4da986c1-a85d-46d1-932f-09967d18f25c",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 67,
+    "fields": {
+      "uuid": "6cd96b19-1f51-5dd1-94dd-c795ace5608f",
+      "source": "a81338dc-dc1e-4f78-a5eb-84b6907761c2",
+      "target": "4da986c1-a85d-46d1-932f-09967d18f25c",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 68,
+    "fields": {
+      "uuid": "1e032d50-b363-5f35-948a-03c593772204",
+      "source": "c7db9a07-c3e6-4a38-9393-32a6559072a4",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 69,
+    "fields": {
+      "uuid": "bec38009-3969-57da-9537-7d84ac99ae5b",
+      "source": "9de8f9d6-f59d-4c9e-a5ca-b367a11a7cd0",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 70,
+    "fields": {
+      "uuid": "5179109a-bb10-54f0-a20a-59bee75472c7",
+      "source": "b8babca8-a44b-44a1-ac3f-8ae07fbfa43e",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 71,
+    "fields": {
+      "uuid": "6eff092b-7835-59ba-b53c-fbc9cc615979",
+      "source": "9340da64-b751-4cc5-a412-981b55d1d461",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 72,
+    "fields": {
+      "uuid": "7a53474f-71a7-5df9-90ac-52b07aec181b",
+      "source": "8a0ed241-d299-4aac-9248-52f2f80d2667",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 73,
+    "fields": {
+      "uuid": "0a8f5fab-dd00-5947-beaa-c9636ef30711",
+      "source": "c4ae5683-7597-4a1a-955a-a96e4b01cfb5",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 74,
+    "fields": {
+      "uuid": "c324048b-cee8-594d-b224-3df696fe4c2b",
+      "source": "a31ba83e-8927-438a-a0ef-25a23df4246a",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 75,
+    "fields": {
+      "uuid": "8a6eaa7e-e02c-58ff-b5b0-1973def29faa",
+      "source": "b032a0bb-ecc1-471a-a2d9-3256db27663e",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 76,
+    "fields": {
+      "uuid": "8925911f-73b7-595b-9485-a828dacd890a",
+      "source": "0d853ec4-a664-4b4b-8c05-f0f7211baf4f",
+      "target": "c7db9a07-c3e6-4a38-9393-32a6559072a4",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 77,
+    "fields": {
+      "uuid": "e531432a-45da-5ff5-8e34-98008055516d",
+      "source": "13f84c05-a388-4c01-9d7d-e916402d29f5",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 78,
+    "fields": {
+      "uuid": "a37aa632-05f1-5c43-96de-9d16e2057b52",
+      "source": "ef3aa1b3-9b6e-4cf3-b473-ae8d96db12ae",
+      "target": "86c170b7-36f2-48a4-82d8-58f7a32d857b",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 79,
+    "fields": {
+      "uuid": "af1cb41b-1057-5699-9d52-2ee686216a95",
+      "source": "ce0cb7d6-9a1f-4764-92c2-c6247270534d",
+      "target": "4da986c1-a85d-46d1-932f-09967d18f25c",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 80,
+    "fields": {
+      "uuid": "872de8f6-29cb-5bf7-b03d-d57b0cb18961",
+      "source": "595e55a4-fb6e-4da0-84e4-5b8a7b538425",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 81,
+    "fields": {
+      "uuid": "d90eee1e-1953-5782-aa7d-98873770ece3",
+      "source": "d3bceb30-8f4b-4365-915a-1e1c2b08b9b8",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 82,
+    "fields": {
+      "uuid": "ce0a0240-5574-5758-8faf-c71269f456e7",
+      "source": "30fb1277-638c-4154-a7a3-96cbece2d402",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-01-29T00:06:28.372Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 83,
+    "fields": {
+      "uuid": "bbdcacb2-e092-5e22-a2af-018c238804ae",
+      "source": "9f241388-f7de-5e8f-b376-a5d9696462d7",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 84,
+    "fields": {
+      "uuid": "a17e7c62-1a4b-5a55-81d0-1163fff18994",
+      "source": "907999b9-9955-528a-aef6-5c994e73b771",
+      "target": "9f241388-f7de-5e8f-b376-a5d9696462d7",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 85,
+    "fields": {
+      "uuid": "f2333a21-926a-5c34-a622-c34f645da400",
+      "source": "d2a9e952-bee9-53a7-8881-2bd11b4a6f17",
+      "target": "9f241388-f7de-5e8f-b376-a5d9696462d7",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 86,
+    "fields": {
+      "uuid": "535cfb37-bf68-5859-a43f-f1d48a9d6a33",
+      "source": "a7af748b-35de-5899-8ff9-e4e14764f7e7",
+      "target": "9f241388-f7de-5e8f-b376-a5d9696462d7",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 87,
+    "fields": {
+      "uuid": "2dd816de-8302-53f8-867e-ccad0eb46645",
+      "source": "8a0499b4-32b9-5a73-ac9e-1023a8b62702",
+      "target": "86c170b7-36f2-48a4-82d8-58f7a32d857b",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 88,
+    "fields": {
+      "uuid": "e4c90eda-c819-5ba3-9de5-e8ee81788d8b",
+      "source": "60f12fcc-9b19-58e0-a7d8-02c6e7814e7f",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 89,
+    "fields": {
+      "uuid": "01e3ca3f-e53a-5d32-a8b6-b621748def6f",
+      "source": "57467178-7f9f-5beb-8da0-5e61c2d44602",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 90,
+    "fields": {
+      "uuid": "1fac99fb-2a30-5ef3-9bd1-6df4318fa0e1",
+      "source": "f6886916-55bf-5869-867a-fee6b29748d6",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 91,
+    "fields": {
+      "uuid": "cf80a4b7-d80f-5fae-a98c-d0ddb6124ef5",
+      "source": "61da9b4f-2691-5ab4-8f08-41f75c7adca9",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 92,
+    "fields": {
+      "uuid": "e84505c9-16d4-5eaa-baea-67b57896fd97",
+      "source": "1667cf6f-287d-5677-8833-4b87f8961c1f",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 93,
+    "fields": {
+      "uuid": "801156bb-1e7b-5f8a-aeda-3146f4921854",
+      "source": "efc62c3e-e54a-5ff0-9e00-ce53b0dcec35",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 94,
+    "fields": {
+      "uuid": "ce296920-0945-5862-a9e2-75f2d13484d4",
+      "source": "5fc56f77-d943-5539-bd3f-7dd08a054cb4",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 95,
+    "fields": {
+      "uuid": "c7a8266d-a7bc-50f3-ac77-009b76421593",
+      "source": "9a1cbde6-e964-553e-aecd-ccc50121b3bc",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 96,
+    "fields": {
+      "uuid": "0474438e-c10c-594e-9ca1-3d8764b8b53a",
+      "source": "657e3c2e-9af2-5090-93e8-03e04272a3ec",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 97,
+    "fields": {
+      "uuid": "35338d8a-bf97-5d02-9a90-46aa843ccf7a",
+      "source": "963fbabe-b95d-5f64-a782-aa9472bd7d67",
+      "target": "27266026-010a-4633-9021-c08745eee66e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 98,
+    "fields": {
+      "uuid": "7263ab5b-ba1d-54b0-b904-27ef7469d920",
+      "source": "aa632eff-2d80-525a-9633-6b55894f6add",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 99,
+    "fields": {
+      "uuid": "5331d208-7fd7-50da-b303-103d86d61573",
+      "source": "ce2c1abf-a89e-5638-818e-8b7e45411c48",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 100,
+    "fields": {
+      "uuid": "e7f86e32-0192-5de9-876b-edbc065dd803",
+      "source": "ee8f0746-0597-5777-bfe4-15402a4e1711",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 101,
+    "fields": {
+      "uuid": "2b520239-e44d-5a45-8d5a-8567c75623ba",
+      "source": "25f15fca-22e0-59ef-be8e-03b5bff3484e",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 102,
+    "fields": {
+      "uuid": "5f049ce3-db7f-5845-94fb-f5c7dd602c11",
+      "source": "a4c04066-fd48-5123-bcab-ec72c5d12445",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 103,
+    "fields": {
+      "uuid": "5f879637-c05d-5134-9cb7-c79197ddfefd",
+      "source": "87ee5540-4e1f-5b73-90ab-15303f291c86",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 104,
+    "fields": {
+      "uuid": "00f048c8-8876-5bc1-b8ee-f0279a57ec3a",
+      "source": "fb8c01e0-64ff-519d-8f8e-2502ef39957b",
+      "target": "efeb4048-855a-4603-bfd7-b613836429b9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 105,
+    "fields": {
+      "uuid": "fae838ed-4201-5bc1-8f78-33c10f297c7e",
+      "source": "9ba09b71-0017-5b51-8a4c-30f0b2b70860",
+      "target": "ab8e8d88-cb10-4a4f-b9bf-8830f30fe818",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 106,
+    "fields": {
+      "uuid": "19fcd67a-fb81-5fe2-9e08-f7113b6d2179",
+      "source": "e62c7cc2-9358-53e3-b5c5-bec0c560cff8",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 107,
+    "fields": {
+      "uuid": "b2fb08d9-34a8-5aca-a457-9e8a504df534",
+      "source": "9a005813-4d3b-5a09-be29-9e47bc8d6be2",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 108,
+    "fields": {
+      "uuid": "4c104e60-d7a9-54f4-8569-e2364d355576",
+      "source": "751190cc-08c1-526c-910c-6b1662ef0c58",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 109,
+    "fields": {
+      "uuid": "2a62cf36-cb80-59f9-9116-b9097fe22f08",
+      "source": "2d12960e-3963-5822-9ef5-5d9337e4b8c7",
+      "target": "439cd736-ffb5-4b13-a372-94a825ffd6e2",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 110,
+    "fields": {
+      "uuid": "09ef8219-0045-5e43-9983-7eddd8ffbd73",
+      "source": "0f2012fa-5cfe-5f5a-acff-4d6d9cef7a95",
+      "target": "4ec82bbd-8721-4fd2-94fa-c19e8fc21668",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 111,
+    "fields": {
+      "uuid": "5ccf8e87-c829-5cb1-a58f-801430415190",
+      "source": "a16bdb39-7a7e-5a4c-a3bb-f927d40a06a6",
+      "target": "5b4e7a10-2f8d-4a1b-9c3e-8d5f6a7b8c9d",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 112,
+    "fields": {
+      "uuid": "c9938fb6-4353-521b-926e-4fab299c83b4",
+      "source": "31d2f9d5-040e-5e65-ba79-26a0d8122f88",
+      "target": "7c81af64-585a-45af-b940-e4c4d2411491",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 113,
+    "fields": {
+      "uuid": "00762808-f649-5fe1-8e05-a358d1a3da55",
+      "source": "1153b728-9904-5942-850d-b6c680bac6e0",
+      "target": "398bef77-d1e1-4a7f-a456-333d6c664cd0",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 114,
+    "fields": {
+      "uuid": "5dc65040-ad1d-57f2-a30a-6407bdbb2895",
+      "source": "691ec65d-0739-5f1a-a92c-47467e108190",
+      "target": "e45ea7c0-0edb-4765-847b-8dbd27a8af68",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 115,
+    "fields": {
+      "uuid": "6fd864d5-a50e-59c8-b19e-62a29f81b2c5",
+      "source": "725418e1-0c17-554e-af29-d46c748252a2",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 116,
+    "fields": {
+      "uuid": "74ea3085-2b9f-579b-9dd9-d8c3de3c8865",
+      "source": "d769d707-b3fb-5b84-bb52-e4c4ade4a743",
+      "target": "4ec82bbd-8721-4fd2-94fa-c19e8fc21668",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 117,
+    "fields": {
+      "uuid": "17689d1a-3ddf-58a9-b37e-81e0e1698152",
+      "source": "c7e13756-8262-53f3-ba75-1fe0bc06a543",
+      "target": "4ec82bbd-8721-4fd2-94fa-c19e8fc21668",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 118,
+    "fields": {
+      "uuid": "b0a05ddd-4938-57a3-bfd0-67aa8440564e",
+      "source": "fa116c1b-e715-5d2c-a791-0ca9ead6e656",
+      "target": "3d79c535-5fe7-4c48-bb0d-9c33f8a64ba4",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 119,
+    "fields": {
+      "uuid": "d9fdd5b4-8c73-562e-9346-0395d9d5471a",
+      "source": "b39e05b0-3c75-5083-b22e-486d13f49274",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 120,
+    "fields": {
+      "uuid": "7c770642-2d6c-589b-b91b-c1a35cac15c4",
+      "source": "dd12c9c0-80b1-5e6b-ba1f-42978e39abaa",
+      "target": "e45ea7c0-0edb-4765-847b-8dbd27a8af68",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 121,
+    "fields": {
+      "uuid": "b06c69c5-19d7-5889-8ce6-2a2278901e71",
+      "source": "d8431354-8274-5632-b78c-1fed6a2b1365",
+      "target": "e45ea7c0-0edb-4765-847b-8dbd27a8af68",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 122,
+    "fields": {
+      "uuid": "d267fd46-4afa-59fc-80a7-8ef395a8efe4",
+      "source": "e74143a2-3627-55f8-addf-75854093c069",
+      "target": "e45ea7c0-0edb-4765-847b-8dbd27a8af68",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 123,
+    "fields": {
+      "uuid": "8cf3cdbf-d141-5aea-96ad-441e0b9811d4",
+      "source": "9c9b6847-34af-5bfc-bf13-4c18ddfff986",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 124,
+    "fields": {
+      "uuid": "2c877602-d910-5147-9b2e-720e5a918d22",
+      "source": "b8d8b207-7a18-5f24-a093-e0cd778e2dad",
+      "target": "9c9b6847-34af-5bfc-bf13-4c18ddfff986",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 125,
+    "fields": {
+      "uuid": "6bb4a9a8-1a89-56bc-b985-fea426e2db46",
+      "source": "e287ad15-cc5c-5508-8367-c4b55d7328ee",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 126,
+    "fields": {
+      "uuid": "d01760da-c297-52ea-8f1d-108830084c1f",
+      "source": "8d040c12-a765-54c3-9f97-e1347ff9a20c",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 127,
+    "fields": {
+      "uuid": "0d96ae0d-8e1f-5795-b0b5-b3572022f44f",
+      "source": "90b75dcd-e81d-53ce-9acd-e64ed92a8c0e",
+      "target": "067f7292-6b2b-4f49-bf82-bea7d7f28866",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 128,
+    "fields": {
+      "uuid": "59e6e438-af38-58cb-8062-a55ed6e79f88",
+      "source": "0531e194-a6cb-5cc6-a1f4-17f437d44823",
+      "target": "067f7292-6b2b-4f49-bf82-bea7d7f28866",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 129,
+    "fields": {
+      "uuid": "32b10e2e-56cd-5483-81cf-538e594b0217",
+      "source": "746c3c74-95fb-5a4f-bae4-26cc1dee70f8",
+      "target": "0531e194-a6cb-5cc6-a1f4-17f437d44823",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 130,
+    "fields": {
+      "uuid": "b6458fce-240a-5137-bf76-42824580034d",
+      "source": "2fcc719d-fb47-5663-9e5d-847e9fdf5ee3",
+      "target": "067f7292-6b2b-4f49-bf82-bea7d7f28866",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 131,
+    "fields": {
+      "uuid": "256aa7c1-1b17-5701-a204-304f77372a21",
+      "source": "f1ec1dfa-25cc-50d3-b5de-0f65cd8099b4",
+      "target": "067f7292-6b2b-4f49-bf82-bea7d7f28866",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 132,
+    "fields": {
+      "uuid": "2353d700-61c0-56a9-82b5-857609714fc5",
+      "source": "8cc400e8-e642-549d-862d-2e882f0b587c",
+      "target": "6e0d83a8-1ec7-463d-92e3-4995b1cff5d9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 133,
+    "fields": {
+      "uuid": "297cfdbe-f894-5685-86dc-9dcf642b7e4a",
+      "source": "9d116d01-60bc-57e3-b712-ae5261e4edc7",
+      "target": "6e0d83a8-1ec7-463d-92e3-4995b1cff5d9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 134,
+    "fields": {
+      "uuid": "980f8c57-89d4-526f-9f4a-21602eac5586",
+      "source": "b1316681-cb48-5ae6-8637-823c9a8f69f9",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 135,
+    "fields": {
+      "uuid": "a3fb6567-37f3-5a10-97b7-afed241f1a41",
+      "source": "d8e72812-4e07-591a-9bec-79e38d7be28b",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 136,
+    "fields": {
+      "uuid": "803fe01f-2745-5761-8c87-4b79768a8b2c",
+      "source": "cc17aafd-c84f-5391-a2b0-f31cdb4f5b21",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 137,
+    "fields": {
+      "uuid": "ab2c5c05-14b3-54bf-a3a3-4e2b842312b6",
+      "source": "26926c70-cc4e-5340-ae96-fc5de17dc27a",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 138,
+    "fields": {
+      "uuid": "a3a868e1-a715-5091-b0fd-eb069cd5be49",
+      "source": "ed09e669-34dd-5856-9858-ba3ffce9ad0d",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 139,
+    "fields": {
+      "uuid": "1014b0a7-0456-5400-92a3-dfaa258c9017",
+      "source": "717763bd-791e-579c-9da4-f65dee744579",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 140,
+    "fields": {
+      "uuid": "f80a9e8b-5d77-559e-9d36-6cf30079fcc5",
+      "source": "50c0e8c0-1806-5fed-b22f-42956c0c4af4",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 141,
+    "fields": {
+      "uuid": "fb347929-403a-5f9c-b901-a333bd2eb297",
+      "source": "69841a1d-4dbc-5f12-9e01-f4388110a16d",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 142,
+    "fields": {
+      "uuid": "eef8ccb2-2506-55c7-b66d-ae40b62d6367",
+      "source": "80f06932-85f4-507f-8a82-095ddfb466fd",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 143,
+    "fields": {
+      "uuid": "0b441051-2f29-5e8b-93b3-44ffa7f552a5",
+      "source": "cdafe345-b378-57fc-a712-acc1d8d8cff3",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 144,
+    "fields": {
+      "uuid": "ecbd727c-d640-54ee-8c56-f035add9b608",
+      "source": "18518e95-ae76-514a-b910-2f3e55ec7b77",
+      "target": "cdafe345-b378-57fc-a712-acc1d8d8cff3",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 145,
+    "fields": {
+      "uuid": "3048c08d-5156-54bb-8929-718ada642c7a",
+      "source": "e4b9f53e-e0b4-54c6-a4d6-424b1494ada9",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 146,
+    "fields": {
+      "uuid": "9392e47e-203e-551e-aa70-af83e705c9a0",
+      "source": "b56c44f4-ab41-5e61-b603-48d76470e5ca",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 147,
+    "fields": {
+      "uuid": "62b200e8-7d9e-5107-b2cf-1a01fa895722",
+      "source": "0ebb4319-8e12-5456-96ce-fcd2c33cd215",
+      "target": "e90618d4-5bdb-4915-812c-021b989c1981",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 148,
+    "fields": {
+      "uuid": "3c9affe5-f144-5f9e-9c28-2c013f3b710a",
+      "source": "184a7b14-9aa2-5542-aae6-77927cf3465b",
+      "target": "0ebb4319-8e12-5456-96ce-fcd2c33cd215",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 149,
+    "fields": {
+      "uuid": "6b5a325a-d9aa-59e8-9c61-3b5abfd75ac3",
+      "source": "152f3a7a-29ac-58e1-be92-67bc7f75aa70",
+      "target": "1b3ad437-573c-4809-9fe0-857b27ba9f4e",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 150,
+    "fields": {
+      "uuid": "4937f7fb-b985-57d0-a648-b85baa982604",
+      "source": "a34743ed-b59a-5dc3-981e-3f9d086b30c6",
+      "target": "b1239c81-007c-4391-ae27-bde40cd6f4eb",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 151,
+    "fields": {
+      "uuid": "f7798921-4e62-5ead-81fc-b6e236d3e5e8",
+      "source": "93df4e18-d699-5dd2-a3aa-738959e65aa8",
+      "target": "a34743ed-b59a-5dc3-981e-3f9d086b30c6",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 152,
+    "fields": {
+      "uuid": "f34ee738-ef69-54ad-8f78-d9f783b31aa6",
+      "source": "10851aa8-7e12-5ff5-8016-ae81d619cff5",
+      "target": "b1239c81-007c-4391-ae27-bde40cd6f4eb",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 153,
+    "fields": {
+      "uuid": "8194e325-d846-5e98-add4-c21a5c45ba43",
+      "source": "4b62376d-6137-50ed-ba18-22c0c092dc6e",
+      "target": "8efd5d83-1e3e-4877-be5a-9ca2939d11c9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 154,
+    "fields": {
+      "uuid": "748943cc-7621-5c95-87b9-8ad13fa09d12",
+      "source": "e3cfaaff-8675-566a-85ed-30109fb5614f",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 155,
+    "fields": {
+      "uuid": "cc8ed8c8-b25a-5c96-b090-7ef549c2f8d1",
+      "source": "000cb68e-5426-5897-be64-730d8f7f484b",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 156,
+    "fields": {
+      "uuid": "52c5e7cf-2628-51e7-b898-569a21fd772d",
+      "source": "b210f6fe-fc17-59b2-bbb3-9c604e9db9b1",
+      "target": "000cb68e-5426-5897-be64-730d8f7f484b",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 157,
+    "fields": {
+      "uuid": "a093ef70-dd1f-57c7-982e-eb377c338d81",
+      "source": "34eca3d8-2b2d-500f-9134-3948fb0e2439",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 158,
+    "fields": {
+      "uuid": "2f4c6a70-6496-58f6-b6bb-7951b57c5743",
+      "source": "b2526513-dda6-561d-93f2-3e6ed0d3c19b",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 159,
+    "fields": {
+      "uuid": "1d379636-58a6-539f-b4fd-b9f4dd59979a",
+      "source": "b983d7dd-37ed-5efb-b763-ee0aec587e6e",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 160,
+    "fields": {
+      "uuid": "41c56d86-8acb-5cf8-a423-06cb147e1c72",
+      "source": "9b790512-b860-571e-b725-04a5c4172d4c",
+      "target": "61830ccb-c724-4ac9-a649-6e9f7090398a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 161,
+    "fields": {
+      "uuid": "472b36d3-0706-5c55-a911-aa8de35b224b",
+      "source": "08f2ff2a-00b5-5ea2-b38c-c550d2dc9e60",
+      "target": "61830ccb-c724-4ac9-a649-6e9f7090398a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 162,
+    "fields": {
+      "uuid": "cfe0c0d9-a0c5-56f0-a6a1-f74eb49f7d47",
+      "source": "38624c45-4504-5ff9-bd14-362ce7fe6518",
+      "target": "f1e2d3c4-b5a6-4789-0123-cdef456789ab",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 163,
+    "fields": {
+      "uuid": "6b22d4f1-c592-5c9e-b02f-978d45c01d2c",
+      "source": "f4005667-f4ea-5619-a706-89c4e10d9292",
+      "target": "38624c45-4504-5ff9-bd14-362ce7fe6518",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 164,
+    "fields": {
+      "uuid": "4bdfee64-10c1-5645-8e6d-5fcd6644ddac",
+      "source": "a0197c5d-19c4-55bc-9738-aba73936b828",
+      "target": "f1e2d3c4-b5a6-4789-0123-cdef456789ab",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 165,
+    "fields": {
+      "uuid": "46711d01-0119-5456-8092-5a5e8b72b9ce",
+      "source": "3d66d122-e042-59d0-9854-4f76c88bc0df",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 166,
+    "fields": {
+      "uuid": "7e83dd06-d257-5869-bfa5-db7c5569c6ba",
+      "source": "3c54ff63-f9cb-5813-b41f-11906274a7bf",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 167,
+    "fields": {
+      "uuid": "82dfb559-6401-5fbc-bbef-700be773a158",
+      "source": "894d0299-9731-5e33-88bb-8664640f5fe6",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 168,
+    "fields": {
+      "uuid": "be2904fa-3597-5361-89ff-20560d85e273",
+      "source": "f1cdc0b1-a5f1-5e0e-a0f4-8e16717b29df",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 169,
+    "fields": {
+      "uuid": "d183c599-fe80-5630-920f-ae92032dfda2",
+      "source": "f250e562-3999-52f3-884f-9cbd74417d28",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 170,
+    "fields": {
+      "uuid": "6ca7446b-72ed-5672-913a-76977805bb46",
+      "source": "a27c26e8-51ee-528b-ab1c-11ed86ef8a7b",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 171,
+    "fields": {
+      "uuid": "dcca5c49-8a03-5f2c-acd2-a29aff6cec1e",
+      "source": "f652ac2f-9537-579c-8b04-3a7c7ffe987b",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 172,
+    "fields": {
+      "uuid": "8e2aa23b-6db5-5dd1-a66b-ba0980996117",
+      "source": "9f7583b4-7ed7-5d73-95b6-aee15d87c050",
+      "target": "5edf845d-82b8-5365-b2ab-d0ee3bf92e18",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 173,
+    "fields": {
+      "uuid": "7de0d4a2-397c-5570-ae23-23ee73153816",
+      "source": "5edf845d-82b8-5365-b2ab-d0ee3bf92e18",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 174,
+    "fields": {
+      "uuid": "cf9ebaff-b44b-517a-829b-cb0596efb7f1",
+      "source": "e7aec68f-8faa-57f2-b21a-b4ca9b19f63e",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 175,
+    "fields": {
+      "uuid": "540db4b9-f172-507a-8b6e-03433670fb3f",
+      "source": "5a11b3d4-4d01-50a7-88a1-9b9bac7f8efc",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 176,
+    "fields": {
+      "uuid": "cc3d116d-f52a-5237-816e-c6712dbf4ed7",
+      "source": "2bfcf6c5-1481-54fe-bd24-3d0bd8cace9e",
+      "target": "dfb6a6c9-6cd8-4895-b84d-1b6e9b6bc7c1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 177,
+    "fields": {
+      "uuid": "3bb9dd84-d087-5ebd-9357-8a9d4fff98d0",
+      "source": "dc4c3c3e-e4a7-5fa8-ae9c-08109ece7086",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 178,
+    "fields": {
+      "uuid": "0651d708-5efc-5e3e-b39c-5605fcb207ef",
+      "source": "3c1e0517-75b1-5a03-b1bb-90a2d4191327",
+      "target": "30fb1277-638c-4154-a7a3-96cbece2d402",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 179,
+    "fields": {
+      "uuid": "108a8845-9ee1-5cc4-8fa9-45e64971affe",
+      "source": "732b80e1-f3a2-5430-bd3c-e88ce8db0f1d",
+      "target": "7e0ad554-e6b9-4d1d-b668-2afc46127726",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 180,
+    "fields": {
+      "uuid": "4c1d6dfd-0ac0-5910-871a-1677b113be2e",
+      "source": "7e234ae5-d758-5ff9-8982-5fdf0eb64b7c",
+      "target": "7e0ad554-e6b9-4d1d-b668-2afc46127726",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 181,
+    "fields": {
+      "uuid": "a71f4913-b706-56ca-aead-17f725120f8a",
+      "source": "9e756a38-4b3c-5611-9810-c2376bd75969",
+      "target": "7e234ae5-d758-5ff9-8982-5fdf0eb64b7c",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 182,
+    "fields": {
+      "uuid": "702f6152-28ea-5a99-b32a-ab0b6998b123",
+      "source": "9086fd0e-a8a2-5244-834e-52b7db4e9fc8",
+      "target": "2163d169-953f-477d-ab18-5a9cd9c4dd16",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 183,
+    "fields": {
+      "uuid": "3109a6f6-5633-5d67-ba3b-0f3f681fff8d",
+      "source": "57c94aa2-cc6e-5aea-90d1-05dbfdc5a39e",
+      "target": "2163d169-953f-477d-ab18-5a9cd9c4dd16",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 184,
+    "fields": {
+      "uuid": "f3a85fba-ee23-5f86-861c-5b6830a26ae2",
+      "source": "ec42dfcd-e4be-5d03-a2a9-db763e6c095b",
+      "target": "e0f7a527-5dde-45a5-b3dd-627bee5fa68d",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 185,
+    "fields": {
+      "uuid": "c169be9b-678b-53ef-a127-7bfd912f404c",
+      "source": "df8657d3-25cf-54fc-98c3-76f93a40906d",
+      "target": "e0f7a527-5dde-45a5-b3dd-627bee5fa68d",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 186,
+    "fields": {
+      "uuid": "7f9ddecd-b66d-5792-9e86-2705adfb3159",
+      "source": "9b996be4-d0bb-5653-a070-6fe8c5748d67",
+      "target": "951a15cf-38fe-468d-a9e1-ac9796cbea25",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 187,
+    "fields": {
+      "uuid": "47c82aee-ddb1-5055-9345-a56d8ec96f82",
+      "source": "fe012263-a465-5985-b238-dbdef149a0e8",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 188,
+    "fields": {
+      "uuid": "0178b44c-e1c6-570b-be91-95be40bccf71",
+      "source": "bae4fd76-ddfb-5dcc-804e-3e09d672000c",
+      "target": "71be5ab5-a5db-43b3-a01f-df950e3c0343",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 189,
+    "fields": {
+      "uuid": "133235c5-3b41-5423-b2d2-cf4374ce4899",
+      "source": "e8fd17e4-892a-5d90-a523-19a28ea32bca",
+      "target": "9340da64-b751-4cc5-a412-981b55d1d461",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 190,
+    "fields": {
+      "uuid": "06dd664d-6651-5d92-9c2a-f1bfbaf9496a",
+      "source": "89885cd4-8694-559b-b056-2d1fa14bb778",
+      "target": "ef3aa1b3-9b6e-4cf3-b473-ae8d96db12ae",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 191,
+    "fields": {
+      "uuid": "b4c31942-5bcc-57eb-bbce-cc166f56ec99",
+      "source": "0eb31c47-cd74-544e-b0c2-c204feeed909",
+      "target": "86c170b7-36f2-48a4-82d8-58f7a32d857b",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 192,
+    "fields": {
+      "uuid": "6265cd23-470b-5a1f-95bd-cfc9fb020f80",
+      "source": "4ec01559-7fb4-54f1-94e2-2ddba6621ae8",
+      "target": "2163d169-953f-477d-ab18-5a9cd9c4dd16",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 193,
+    "fields": {
+      "uuid": "ee3b2657-d88f-5549-a9b8-15a9f6ba4344",
+      "source": "4220bec9-c630-55b6-9b2f-7d25b8a4abb6",
+      "target": "178fa0e5-8cdc-4a15-a3eb-d9fc4ba91e2a",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 194,
+    "fields": {
+      "uuid": "e263c5c9-710d-58ab-9580-c40f38b2291e",
+      "source": "daa93b8c-0188-55f2-a3de-96637677380d",
+      "target": "e0f7a527-5dde-45a5-b3dd-627bee5fa68d",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 195,
+    "fields": {
+      "uuid": "e72ec285-2476-5ba9-82a3-1f784a807078",
+      "source": "f0f4ade0-eb23-54bf-b53d-18cf62dbf517",
+      "target": "ab8e8d88-cb10-4a4f-b9bf-8830f30fe818",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 196,
+    "fields": {
+      "uuid": "018d93df-c301-5480-ae54-83e7a2085354",
+      "source": "0c473d99-690c-57fe-935a-7ded769b9743",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 197,
+    "fields": {
+      "uuid": "59d138eb-5173-5772-a40e-301c410f9311",
+      "source": "903c00a7-ae52-5508-a73a-b62681e9f3e1",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 198,
+    "fields": {
+      "uuid": "c6c659fc-26f4-57c7-ac38-977a90b4744e",
+      "source": "d6d8153d-8350-5558-b707-1b1aa40ec0c9",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 199,
+    "fields": {
+      "uuid": "edf796de-9b9c-59ef-a5d3-c8c0aa9056e8",
+      "source": "42e377bf-9412-5213-831d-13866fcb06a6",
+      "target": "903c00a7-ae52-5508-a73a-b62681e9f3e1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 200,
+    "fields": {
+      "uuid": "f3b94fea-e63f-5b3e-9f78-b52a57d53dcb",
+      "source": "fc21f498-083c-54ec-aabe-5a162d4a005c",
+      "target": "42e377bf-9412-5213-831d-13866fcb06a6",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 201,
+    "fields": {
+      "uuid": "40d2edb5-9caa-5a21-99d2-0363cba060a9",
+      "source": "5b3e5641-22f1-5217-ac9e-8f7472d297c4",
+      "target": "ab8e8d88-cb10-4a4f-b9bf-8830f30fe818",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 202,
+    "fields": {
+      "uuid": "a7a3572b-60c4-5f8d-8d5c-34e1f42ccb35",
+      "source": "623bf243-ccb7-5e7c-ba2c-ee0dcb44411b",
+      "target": "1900cc02-e65c-471d-aae3-cc763ff3b684",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 203,
+    "fields": {
+      "uuid": "f8a11ab9-c0ac-5cad-b1da-ff4b9a3a98b9",
+      "source": "39dfb52a-83cb-5481-a70b-178724133c20",
+      "target": "593f7772-0afc-492d-9197-e444fc250090",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 204,
+    "fields": {
+      "uuid": "c39a54d0-9217-580b-a7f1-afa48cf0aa53",
+      "source": "872278d1-a94e-5cbd-95c8-22b7b09c3daa",
+      "target": "e9b5ca54-b083-4d40-8336-a0634e2ac589",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 205,
+    "fields": {
+      "uuid": "2f9b5e44-eb46-5481-ab66-c358a25d363b",
+      "source": "87ee37d5-aa59-5d0e-9613-9c3e80f68eca",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 206,
+    "fields": {
+      "uuid": "ee7cd0bc-0326-5bb7-b6d8-b87a8c56ba77",
+      "source": "607b76ef-78fe-57b2-8d2e-3378b3296365",
+      "target": "8efd5d83-1e3e-4877-be5a-9ca2939d11c9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 207,
+    "fields": {
+      "uuid": "a5faf017-0952-507e-8f9c-0505b86349ac",
+      "source": "dea3c486-a052-5c32-bb50-ed2988177f6b",
+      "target": "949cf24d-ded9-43b8-916a-3a64f634d122",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 208,
+    "fields": {
+      "uuid": "04f2f4d9-f687-5928-9ec6-6413cf4f21e2",
+      "source": "ed2170c5-4e7c-55d8-bae7-34bfe6867253",
+      "target": "8efd5d83-1e3e-4877-be5a-9ca2939d11c9",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 209,
+    "fields": {
+      "uuid": "920a9cd4-3104-5e51-ac39-4acaa886448d",
+      "source": "342ded9f-d12e-587d-9146-49e70f46650f",
+      "target": "dfc64743-8106-4841-8015-4aa954e309ef",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 210,
+    "fields": {
+      "uuid": "a8432a71-688e-54f5-8a64-ff83297ffe8a",
+      "source": "335fdc5d-4c65-5f1d-8fbd-2277dab87c22",
+      "target": "7e0ad554-e6b9-4d1d-b668-2afc46127726",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 211,
+    "fields": {
+      "uuid": "90394b7a-0d20-5c9b-a7ed-19f38c96d8a1",
+      "source": "c91c5131-599a-52be-88f0-357b836c9cee",
+      "target": "9686b2ab-ad78-4336-b5ca-cb92590a89a8",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 212,
+    "fields": {
+      "uuid": "db7db3a3-8398-525a-9a80-7688c1f3c387",
+      "source": "fea116ed-118c-5e14-b909-15a38b30c8ca",
+      "target": "6efd4b77-6283-5532-a374-a291959898d1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 213,
+    "fields": {
+      "uuid": "02dc72f3-ae6f-525d-b7f4-abf40f6d70de",
+      "source": "569148d5-81cd-557a-94e0-2c609ed596ae",
+      "target": "6efd4b77-6283-5532-a374-a291959898d1",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 214,
+    "fields": {
+      "uuid": "04141418-9c81-5d90-98ef-4ff14d3b5b5c",
+      "source": "47ba56c7-c24a-5e5d-af65-04d649c5ba64",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 215,
+    "fields": {
+      "uuid": "28b9f5d9-39cc-59f2-9157-e45d692289e6",
+      "source": "c7415377-b806-5a00-989b-9eabd3a96786",
+      "target": "9340da64-b751-4cc5-a412-981b55d1d461",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  },
+  {
+    "model": "ideology.entityrelation",
+    "pk": 216,
+    "fields": {
+      "uuid": "8325a6f1-daa8-5aa7-9ff7-8c8929cc867e",
+      "source": "ce5cd633-e690-5190-8359-559333487027",
+      "target": "c7b1104d-9dee-40b8-bc2f-fccf18c1895f",
+      "relation_type": "member_of",
+      "evidence_status": "legacy",
+      "created": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-09-14T13:03:41.097Z"
+    }
+  }
+]

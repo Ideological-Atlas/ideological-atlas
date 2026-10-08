@@ -1,0 +1,43 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La coalición se sitúa en un marco general favorable al derecho de autodeterminación o a soluciones negociadas que contemplen la voz de la población saharaui, distanciándose de la asunción plena de la soberanía marroquí. El margen refleja la diversidad de sensibilidades que agrupa la plataforma dentro de su espacio político.",
+      "justification_en": "The coalition is positioned within a general framework favorable to the right of self-determination or negotiated solutions that include the voice of the Sahrawi population, distancing itself from the full assumption of Moroccan sovereignty. The margin reflects the diversity of sensitivities that the platform brings together within its political space.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -15,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende una posición internacionalista basada en la paz y la cooperación, mostrando rechazo a incrementos en el gasto militar de la OTAN y apostando por la diplomacia en conflictos globales en lugar de la intervención militar directa. El margen expresa la coexistencia de posturas pacifistas tradicionales y enfoques de política exterior institucional.",
+      "justification_en": "The entity defends an internationalist position based on peace and cooperation, showing rejection of increases in NATO military spending and betting on diplomacy in global conflicts rather than direct military intervention. The margin expresses the coexistence of traditional pacifist postures and institutional foreign policy approaches.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sumar es una fuerza claramente europeísta integrada en las instituciones de la Unión Europea, con candidaturas y participación activa en los comicios comunitarios, por lo que rechaza cualquier propuesta de salida de la Unión Europea y aboga por profundizar en las políticas sociales comunes. El margen responde a matices internos sobre la condicionalidad de las normas fiscales europeas.",
+      "justification_en": "Sumar is a clearly pro-European force integrated into the institutions of the European Union, with candidacies and active participation in community elections, thereby rejecting any proposal to leave the European Union and advocating for deepening common social policies. The margin responds to internal nuances regarding the conditionality of European fiscal rules.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    }
+  }
+}

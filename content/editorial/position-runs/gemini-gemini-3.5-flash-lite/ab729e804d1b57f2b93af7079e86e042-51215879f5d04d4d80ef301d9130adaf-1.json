@@ -1,0 +1,47 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad analizada centra su actividad política en la lucha contra la despoblación y en la reivindicación de infraestructuras básicas para el territorio, sin pronunciarse de manera específica sobre la abolición o la libertad en la actividad turística. Por esta razón, su posición en este eje se infiere de forma neutral a partir de la ausencia de directrices sectoriales concretas en su programa sobre este sector.",
+      "justification_en": "The analyzed entity focuses its political activity on the fight against depopulation and the demand for basic infrastructure for the territory, without making specific statements regarding the abolition or freedom of tourism activity. For this reason, its position on this axis is inferred neutrally from the absence of specific sectoral guidelines in its program regarding this sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "En los documentos y materiales informativos de la organización no se hallan referencias explícitas que detallen su postura ante el grado de protección o regulación contractual en el ámbito de los servicios turísticos. Su perfil se circunscribe al regionalismo y al equilibrio territorial, por lo que este eje carece de desarrollo programático directo.",
+      "justification_en": "In the documents and informative materials of the organization, no explicit references are found detailing its stance on the degree of protection or contractual regulation in the field of tourism services. Its profile is limited to regionalism and territorial balance, so this axis lacks direct programmatic development.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El discurso del partido prioriza la dotación de servicios públicos, el ferrocarril, las carreteras y la lucha contra el aislamiento demográfico, manteniendo una postura neutral respecto a la disyuntiva entre desmantelar la industria turística o apostar plenamente por el sector servicios. Su marco de actuación se orienta a la supervivencia económica general de la provincia.",
+      "justification_en": "The party's discourse prioritizes the provision of public services, railways, roads, and the fight against demographic isolation, maintaining a neutral stance regarding the dilemma between dismantling the tourism industry or fully betting on the service sector. Its framework of action is oriented toward the general economic survival of the province.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

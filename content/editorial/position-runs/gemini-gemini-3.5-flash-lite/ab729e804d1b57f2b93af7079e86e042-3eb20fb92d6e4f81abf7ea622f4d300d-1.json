@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad se centra fundamentalmente en la lucha contra la despoblación y en la defensa de infraestructuras para los territorios rurales, sin posicionarse de manera explícita en el eje sobre el empleo estatal o la abolición del funcionariado. Al pertenecer al ámbito del localismo y el regionalismo transversal, sus prioridades programáticas omiten este debate estructural, lo que justifica una posición neutral con amplia incertidumbre en torno al punto central.",
+      "justification_en": "The entity focuses primarily on the fight against depopulation and the defense of infrastructure for rural territories, without taking an explicit stance on the axis regarding state employment or the abolition of the civil service. As it belongs to the field of transversal localism and regionalism, its programmatic priorities omit this structural debate, justifying a neutral position with broad uncertainty around the central point.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes disponibles no recogen declaraciones ni propuestas relativas al grado de apertura internacional o autarquía económica de la organización. Su discurso está circunscrito a las demandas socioeconómicas provinciales y regionales frente al abandono territorial, sin pronunciarse sobre comercio exterior o globalización. Por ello, se asigna una posición intermedia neutral con un margen elevado debido a la falta de datos específicos.",
+      "justification_en": "The available sources do not include statements or proposals regarding the degree of international openness or economic autarky of the organization. Its discourse is restricted to provincial and regional socioeconomic demands against territorial neglect, without pronouncing itself on foreign trade or globalization. Therefore, a neutral intermediate position is assigned with a high margin due to the lack of specific data.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

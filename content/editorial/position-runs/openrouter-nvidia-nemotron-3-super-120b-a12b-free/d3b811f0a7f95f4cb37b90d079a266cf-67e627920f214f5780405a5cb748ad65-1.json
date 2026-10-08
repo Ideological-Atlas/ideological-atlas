@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una postura centrista y moderada, favoreciendo un equilibrio entre la protección de los funcionarios públicos y la rendición de cuentas, sin apoyar inmunidad absoluta ni responsabilidad ilimitada, como se refleja en su enfoque reformista durante los gobiernos de coalición y su participación en instituciones democráticas de control.",
+      "justification_en": "The CDS maintained a centrist and moderate stance, favoring a balance between protecting public officials and ensuring accountability, without supporting absolute immunity or unlimited liability, as reflected in its reformist approach during coalition governments and participation in democratic oversight institutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante los años ochenta, el CDS apoyó políticas de orden público que reforzaron la coordinación entre fuerzas de seguridad y defensa, incluyendo el respaldo a leyes que aumentaron las competencias de la policía en situaciones de tensión social, lo que indica una tendencia hacia una mayor militarización de la policía civil frente a una desmilitarización estricta.",
+      "justification_en": "During the 1980s, the CDS supported public order policies that strengthened coordination between security forces and defense, including backing laws that increased police competencies in social tensions, indicating a tendency toward greater militarization of civil police rather than strict demilitarization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró una posición favorable al uso de herramientas tecnológicas para la seguridad y la identificación, incluyendo el apoyo a bases de datos policiales y de identificación durante los años noventa, lo que sugiere una inclinación hacia registros amplios de datos personales plutôt que hacia la destrucción sistemática de muestras de no condenados.",
+      "justification_en": "The CDS showed a favorable stance toward the use of technological tools for security and identification, including support for police and identification databases during the 1990s, suggesting an inclination toward broad personal data records rather than systematic destruction of samples from non-convicted individuals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

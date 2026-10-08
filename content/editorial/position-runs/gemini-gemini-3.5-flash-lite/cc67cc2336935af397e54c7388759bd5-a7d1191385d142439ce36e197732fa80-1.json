@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como un partido con una vocación claramente europea y forma parte de organizaciones europeas como el Partido Demócrata Europeo, lo que le sitúa en una posición favorable a la integración y a la alineación normativa comunitaria en el marco de la Unión Europea. No obstante, el material factual no detalla debates específicos sobre estándares post-Brexit, por lo que el margen de incertidumbre contempla su enfoque pragmático y autonomista general.",
+      "justification_en": "The Canarian Coalition defines itself as having a clear European vocation and is part of European organizations such as the European Democratic Party, placing it in a position favorable to European integration and community regulatory alignment within the European Union. However, the factual material does not detail specific debates on post-Brexit standards, so the margin of uncertainty allows for its pragmatic and general autonomist approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

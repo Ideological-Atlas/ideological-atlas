@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": -12,
+      "margin_left": 30,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La caracterización disponible describe a CDC como una formación liberal y transversal, pero no documenta una postura sobre minería extractiva. Ese perfil permite inferir, con cautela, cierta inclinación hacia permitir la actividad, sin atribuirle una posición declarada; la falta de datos deja amplio margen de incertidumbre, especialmente hacia la prohibición.",
+      "justification_en": "The available material describes CDC as a liberal, broad-tent political formation but documents no position on mining. That profile permits a cautious inference of some preference for allowing extraction, without attributing a stated position to the party; the lack of evidence leaves substantial uncertainty, especially toward prohibition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

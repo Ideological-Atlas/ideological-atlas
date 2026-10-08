@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "57b69480b90949e5b73cea87a0c12808": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se define como progresista y ha apoyado medidas sociales como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una disposición favorable a políticas redistributivas y de bienestar, aunque sin llegar a posiciones de izquierda radical en materia fiscal. Su defensa de la autonomía y descentralización no implica una oposición sistemática a los impuestos al patrimonio, sino una preferencia por la gestión autonómica de los recursos. La evidencia muestra un equilibrio entre progresismo social y prudencia fiscal, sin señales claras de apoyo a la abolición de impuestos al ahorro acumulado.",
+      "justification_en": "The Canarian Coalition defines itself as progressive and has supported social measures such as the euthanasia law and the 'only yes means yes' law, indicating a favorable disposition toward redistributive and welfare policies, though not reaching radical left positions on fiscal matters. Its defense of autonomy and decentralization does not imply systematic opposition to wealth taxes, but rather a preference for autonomous management of resources. The evidence shows a balance between social progress and fiscal prudence, without clear signs of support for abolishing taxes on accumulated savings.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

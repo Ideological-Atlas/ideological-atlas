@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La información disponible identifica al partido como de extrema derecha y nacionalista identitario, pero no documenta una preferencia sobre trenes de alta velocidad o servicios de cercanías y media distancia. Sin una postura concreta que permita inclinar el eje, la posición queda centrada; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The available information identifies the party as far right and identitarian nationalist, but documents no preference between high-speed rail and commuter or medium-distance services. Without a specific position to determine a direction on this axis, the placement remains centred, with substantial uncertainty on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

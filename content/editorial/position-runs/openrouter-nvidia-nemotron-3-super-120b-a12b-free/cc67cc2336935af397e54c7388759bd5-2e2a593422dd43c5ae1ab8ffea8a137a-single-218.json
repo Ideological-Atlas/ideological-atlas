@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una autonomía dentro de España y apoya políticas progresistas como la ley de eutanasia y el 'sólo sí es sí', lo que indica una inclinación hacia la igualdad y la redistribución de recursos, aunque no llega a defender una herencia básica universal. Su federalismo y defensa de la autonomía sugieren una visión intermedia entre lo universal y lo familiar, pero con tendencia a favorecer políticas sociales que benefician a la colectividad.",
+      "justification_en": "The Canarian Coalition supports autonomy within Spain and progressive policies such as the euthanasia law and 'only yes means yes', indicating a leaning toward equality and resource redistribution, though not advocating for universal basic inheritance. Its federalism and defense of autonomy suggest an intermediate stance between universal and familial inheritance, but with a tendency to favor social policies benefiting the collective.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

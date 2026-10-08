@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad se centró en la acción armada clandestina y separatista, sin que el material ofrezca pronunciamientos específicos ni posturas doctrinales sobre el régimen de inmunidad civil de los agentes públicos en un marco judicial ordinario. Su enfoque principal residió en la confrontación política y violenta contra el Estado, por lo que su posición respecto a este eje neutral se infiere a partir de la ausencia de doctrina formal sobre la materia, situando el margen en un nivel amplio de incertidumbre.",
+      "justification_en": "The entity focused on clandestine armed and separatist action, without the material offering specific statements or doctrinal stances on the civil immunity regime of public officers within an ordinary judicial framework. Its main focus lay in political and violent confrontation against the state, so its position regarding this neutral axis is inferred from the absence of formal doctrine on the matter, placing the margin at a broad level of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes no detallan una preferencia teórica sobre la organización interna, la estructura o la desmilitarización de los cuerpos policiales civiles de un hipotético Estado independiente, más allá de combatir frontalmente a las fuerzas de seguridad del Estado al que se oponían. La falta de textos ideológicos específicos sobre este punto técnico concreto obliga a asignar una posición neutral y un margen elevado de indeterminación.",
+      "justification_en": "Sources do not detail a theoretical preference regarding the internal organization, structure, or demilitarization of civil police forces in a hypothetical independent state, beyond frontally combating the security forces of the state they opposed. The lack of specific ideological texts on this concrete technical point forces a neutral position and a high margin of indeterminacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual no contiene referencias sobre la creación de bases de datos genéticas masivas ni sobre el tratamiento forense de muestras biológicas de ciudadanos o sospechosos, al tratarse de una organización clandestina de carácter independentista y socialista enfocada en la lucha armada. Por tanto, se adopta una posición neutral basada en la carencia absoluta de registros documentales sobre este dilema técnico.",
+      "justification_en": "The factual material contains no references regarding the creation of mass genetic databases or the forensic treatment of biological samples from citizens or suspects, as it was a clandestine independence-seeking and socialist organization focused on armed struggle. Therefore, a neutral position is adopted based on the absolute lack of documentary records on this technical dilemma.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

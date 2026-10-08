@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo de los gabinetes presididos por el dirigente socialista en el marco histórico de la democracia, la política económica general se orientó hacia la economía de mercado y la integración en el entorno europeo occidental, favoreciendo la libertad de empresa y el desarrollo del sector servicios y turístico propio de una economía capitalista abierta, sin plantear ningún tipo de prohibición ni restricción al movimiento de visitantes o a la actividad turística. El margen responde a que, aunque el modelo general era indiscutiblemente de mercado libre, la atención principal de las reformas se centró en la reconversión industrial y la homologación europea general más que en regulaciones específicas y exclusivas del sector turístico.",
+      "justification_en": "During the period of the cabinets led by the socialist leader within the democratic historical framework, general economic policy was oriented towards the market economy and integration into the Western European environment, favoring free enterprise and the development of the service and tourism sectors typical of an open capitalist economy, without proposing any type of prohibition or restriction on visitor movement or tourist activity. The margin reflects that while the general model was unquestionably free market, the main focus of reforms was on industrial reconversion and general European homogenization rather than specific exclusive tourism regulations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Los gobiernos del periodo se centraron en la modernización general del Estado y la adopción de los estándares jurídicos de la Comunidad Europea, impulsando marcos de protección social y derechos de los consumidores acordes con el Estado del bienestar avanzado, combinando la regulación legislativa básica con las dinámicas contractuales del mercado occidental. El margen refleja la dualidad entre la extensión de derechos sociales por ley y la descentralización de las transacciones comerciales propias de una economía de mercado homologada a la europea.",
+      "justification_en": "The governments of the period focused on the general modernization of the State and the adoption of the legal standards of the European Community, promoting frameworks for social protection and consumer rights in line with the advanced welfare state, combining basic legislative regulation with the contractual dynamics of the Western market. The margin reflects the duality between the extension of social rights by law and the decentralization of commercial transactions typical of a market economy homologated to the European standard.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El programa político desarrollado no contempló un desmantelamiento de la industria turística, sino que combinó necesarias políticas de reconversión de grandes empresas industriales públicas con un impulso decidido hacia la modernización de los servicios y la integración económica internacional, apoyándose fuertemente en el sector terciario y en la homologación con las economías europeas avanzadas. El margen se debe a que, si bien hubo un esfuerzo notable de reconversión en sectores industriales tradicionales en crisis, esto no supuso una apuesta exclusiva ni un abandono total de la industria en favor únicamente del sector servicios.",
+      "justification_en": "The political program developed did not contemplate a dismantling of the tourism industry, but rather combined necessary reconversion policies for large public industrial enterprises with a decisive push towards the modernization of services and international economic integration, leaning heavily on the tertiary sector and European homogenization. The margin is due to the fact that while there was a notable reconversion effort in traditional industrial sectors in crisis, this did not entail an exclusive bet or total abandonment of industry solely in favor of the service sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

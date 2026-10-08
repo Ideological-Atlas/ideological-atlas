@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya la igualdad jurídica de las minorías dentro del marco constitucional español, defendiendo la autonomía de Canarias sin menoscabar la unidad de España ni la igualdad de derechos de todos los ciudadanos. Rechaza posturas que restringen derechos por identidad, como se desprende de su defensa de la Constitución y la monarquía, y su posición progresista en temas sociales como la ley de eutanasia o el 'sólo sí es sí'.",
+      "justification_en": "The Canarian Coalition supports legal equality for minorities within the Spanish constitutional framework, defending Canarian autonomy without undermining national unity or equal rights for all citizens. It rejects positions that restrict rights based on identity, as evidenced by its defense of the Constitution and monarchy, and its progressive stance on social issues such as the euthanasia law or the 'only yes means yes' law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

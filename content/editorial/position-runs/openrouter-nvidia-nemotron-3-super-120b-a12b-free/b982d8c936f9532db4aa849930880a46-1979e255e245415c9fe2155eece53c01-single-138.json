@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5dcc5a403a5b4c76a8ea620624d52360": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó políticas de financiación autonómica durante los gobiernos socialistas de Felipe González y respaldó medidas liberalizadoras del Gobierno de José María Aznar, como la adopción del euro, lo que refleja una postura equilibrada entre intervencionismo estatal en asuntos autonómicos y apoyo a reformas económicas de mercado. Esta dualidad sitúa al partido ligeramente cercano al enfoque ARIA, pero sin compromiso pleno con él, debido a su carácter transversal y pragmático en coaliciones estatales.",
+      "justification_en": "Democratic Convergence of Catalonia supported autonomic financing policies during Felipe González’s socialist governments and endorsed liberalizing measures under José María Aznar, such as euro adoption, reflecting a balance between state intervention in autonomic affairs and market-oriented reforms. This duality places the party slightly closer to the ARIA approach, but without full commitment, due to its transversal and pragmatic character in state-level coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

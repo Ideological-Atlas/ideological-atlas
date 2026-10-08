@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a la formación como partido de extrema derecha y nacionalista identitario, pero no documenta una postura sobre abolir o liberalizar el turismo; esos rasgos no permiten deducirla con seguridad. La posición queda cerca del centro y el margen es amplio por falta de evidencia específica.",
+      "justification_en": "The available information describes the party as far right and identity nationalist, but documents no position on abolishing or liberalising tourism; those traits do not support a reliable inference. The position stays near the midpoint, with a wide margin because specific evidence is lacking.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

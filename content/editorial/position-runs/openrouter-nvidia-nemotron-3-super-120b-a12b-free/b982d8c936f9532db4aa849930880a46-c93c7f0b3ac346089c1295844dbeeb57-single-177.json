@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras y de control presupuestario del gobierno de José María Aznar, incluyendo la adopción del euro, y colaboró con gobiernos socialistas y del PP para formar gobierno, lo que indica una postura favorable a la intervención limitada del Estado en la economía y una preferencia por marcos regulatorios flexibles, aunque dentro de un contexto de gobernabilidad y pactos de Estado. Esto se alinea con una posición próxima al laissez-faire, pero sin llegar al extremo debido a su participación activa en la construcción del Estado autonómico y su apoyo a acuerdos institucionales como el Pacto del Majestic.",
+      "justification_en": "The party supported liberalizing and budget control measures under José María Aznar’s government, including euro adoption, and cooperated with both socialist and PP governments to enable governance, indicating a preference for limited state intervention in the economy and flexible regulatory frameworks, albeit within a context of governability and state pacts. This aligns with a position close to laissez-faire, but not extreme due to its active role in building the autonomous state and supporting institutional agreements such as the Majestic Pact.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

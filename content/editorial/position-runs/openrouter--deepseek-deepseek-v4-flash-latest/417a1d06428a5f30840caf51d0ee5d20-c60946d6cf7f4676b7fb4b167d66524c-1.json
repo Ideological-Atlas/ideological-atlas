@@ -1,0 +1,53 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -12,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Podemos se define como un partido asambleario y participativo, con mecanismos de consulta a la militancia y crítica al liderazgo personalista de otros partidos. Aunque su fundador, Pablo Iglesias, tuvo gran proyección mediática, la estructura interna busca repartir poder entre la base y los órganos colegiados.",
+      "justification_en": "Podemos defines itself as an assembly-based, participatory party, with rank-and-file consultation mechanisms and criticism of the personalist leadership of other parties. Although its founder, Pablo Iglesias, had great media profile, the internal structure seeks to distribute power between the base and collegiate bodies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": -100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "Este eje no tiene relación con la posición de Podemos. La entidad no aborda la relación con el papado; su agenda es laica, republicana y de separación Iglesias-Estado, sin subordinación a Roma. La posición se infiere de su defensa de la aconfesionalidad del Estado y de la libertad de conciencia.",
+      "justification_en": "This axis has no bearing on Podemos's position. The entity does not address relations with the papacy; its agenda is secular, republican, and for Church-State separation, without subordination to Rome. The position is inferred from its defense of State non-denominationalism and freedom of conscience.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -78,
+      "margin_left": 7,
+      "margin_right": 7,
+      "provenance": "documented",
+      "justification_es": "Podemos se ha mostrado favorable al derecho a decidir en Cataluña, defendiendo un referéndum de autodeterminación pactado, aunque sin apoyar la independencia unilateral. Su posición se sitúa en el polo del secesionismo permitido, en el marco del derecho a decidir democrático.",
+      "justification_en": "Podemos has been favorable to the right to decide in Catalonia, defending a negotiated self-determination referendum, although without supporting unilateral independence. Its position is on the pole of allowed secessionism, within the framework of the democratic right to decide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -89,
+      "margin_left": 6,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "Podemos es un partido republicano, que aboga por la Tercera República y critica la Monarquía de los Borbones, a la que considera ilegítima por su origen franquista. Su postura se acerca al polo izquierdo de monarquía absolutista en el sentido de que rechaza la monarquía simbólica y quiere sustituirla por una república.",
+      "justification_en": "Podemos is a republican party, advocating for the Third Republic and criticizing the Bourbon Monarchy, which it considers illegitimate due to its Francoist origins. Its stance is close to the left pole of absolutist monarchy in the sense that it rejects the symbolic monarchy and wants to replace it with a republic.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    }
+  }
+}

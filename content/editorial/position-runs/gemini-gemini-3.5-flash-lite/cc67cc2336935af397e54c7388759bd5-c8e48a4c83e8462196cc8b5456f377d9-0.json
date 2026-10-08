@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 15,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una federación progresista y autonomista, habiendo evolucionado con el paso de los años desde posturas conservadoras iniciales respecto a cuestiones morales hacia un respaldo a leyes como la eutanasia, situándose en un centro moderado con matices sociales diversos. El margen refleja las tensiones internas entre diferentes sensibilidades insulares y corrientes tradicionales del partido.",
+      "justification_en": "The Canarian Coalition defines itself as a progressive and autonomist federation, having evolved over the years from initial conservative stances on moral issues towards supporting laws such as euthanasia, placing itself in a moderate center with diverse social nuances. The margin reflects internal tensions between different insular sensitivities and traditional currents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 25,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad combina elementos de defensa del libre mercado y apoyo a sectores empresariales regionales con la reivindicación de un fuerte intervencionismo económico estatal y autonómico para compensar la insularidad mediante subvenciones, beneficios fiscales y recursos específicos para el archipiélago. El margen se debe a la dualidad pragmática de sus pactos de gobierno con formaciones de diversa índole a lo largo de su historia.",
+      "justification_en": "The entity combines elements of free market defense and support for regional business sectors with the demand for strong state and regional economic interventionism to compensate for insularity through subsidies, tax benefits, and specific resources for the archipelago. The margin is due to the pragmatic duality of its government pacts with various political formations throughout its history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como fuerza política de ámbito autonómico e institucional profundamente arraigada en las administraciones públicas canarias, defiende la gestión desde las estructuras del Estado y el marco constitucional vigente, apostando por la descentralización administrativa y el autogobierno dentro de España en lugar de modelos asamblearios o de ruptura. El margen cubre las variaciones de intensidad en el discurso descentralizador de sus diferentes alas insulares.",
+      "justification_en": "As a regional political force deeply rooted in Canarian public administrations, it defends management from within state structures and the current constitutional framework, opting for administrative decentralization and self-government within Spain rather than assembly or breakaway models. The margin covers variations in the intensity of the decentralizing discourse of its different insular wings.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://www.wikidata.org/wiki/Q1104327"
+      ]
+    }
+  }
+}

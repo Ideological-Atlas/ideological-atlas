@@ -1,0 +1,69 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS no manifestó una posición explícita sobre desarme nuclear unilateral, pero su alineación con la Internacional Liberal y su apoyo a una política exterior independiente sugieren una preferencia moderada por la disuasión como elemento de seguridad nacional, sin abrazar posturas extremas de desarme total.",
+      "justification_en": "The CDS did not express an explicit stance on unilateral nuclear disarmament, but its alignment with Liberal International and support for an independent foreign policy suggest a moderate preference for deterrence as a national security element, without embracing extreme disarmament positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -35,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS abogó por un papel activo del Estado en servicios sociales y una distribución más equitativa del ingreso, lo que refleja una inclinación hacia el pacifismo institucional y la seguridad colectiva, aunque sin renunciar completamente a una defensa nacional adecuada, como se desprende de su discurso en los ochenta sobre política exterior independiente y bienestar social.",
+      "justification_en": "The CDS advocated for an active state role in social services and a more equitable income distribution, reflecting an inclination toward institutional pacifism and collective security, without fully renouncing adequate national defense, as inferred from its 1980s discourse on independent foreign policy and social welfare.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -15,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó una política exterior menos dependiente de Estados Unidos y más independiente, lo que indica una preferencia por la no alineación estricta frente al intervencionismo activo, aunque sin llegar al aislamiento total, como se refleja en las críticas de Suárez al PSOE y su llamado a autonomía en asuntos internacionales durante los ochenta.",
+      "justification_en": "The CDS supported a foreign policy less dependent on the United States and more independent, indicating a preference for strict non-alignment over active interventionism, though not reaching total isolation, as reflected in Suárez’s criticisms of the PSOE and his call for autonomy in international affairs during the 1980s.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS respeta el estado de derecho y las instituciones democráticas, pero su apoyo a la objeción de conciencia en ciertos contextos, especialmente relacionado con el servicio militar y las libertades individuales, muestra una inclinación moderada hacia el derecho a la desobediencia selectiva, sin promover la desobediencia generalizada.",
+      "justification_en": "The CDS respects the rule of law and democratic institutions, but its support for conscientious objection in certain contexts, especially regarding military service and individual liberties, shows a moderate inclination toward the right to selective disobedience, without promoting generalized disobedience.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la soberanía militar nacional absoluta, especialmente evidente en su crítica a la dependencia de Estados Unidos y su apuesta por una política exterior independiente, lo que refleja una desconfianza hacia integraciones militares supranacionales como un Ejército Federal Europeo, priorizando el control nacional sobre las fuerzas armadas.",
+      "justification_en": "The CDS defended absolute national military sovereignty, especially evident in its criticism of U.S. dependence and its advocacy for an independent foreign policy, reflecting distrust toward supranational military integrations like a Federal European Army, prioritizing national control over armed forces.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

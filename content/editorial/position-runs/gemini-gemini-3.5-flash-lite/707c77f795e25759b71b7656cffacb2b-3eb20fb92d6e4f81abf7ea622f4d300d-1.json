@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante la etapa de gobierno socialista se impulsó un programa centrado en la creación de empleo y la consolidación de los servicios públicos, aunque combinado con procesos de reconversión industrial y políticas económicas de carácter moderado que no buscaban la ruptura total del modelo socioeconómico vigente. El margen de incertidumbre responde al equilibrio entre los objetivos sociales iniciales y las restricciones macroeconómicas de la época.",
+      "justification_en": "During the socialist government period, a program focused on job creation and the consolidation of public services was promoted, although combined with industrial reconversion processes and moderate economic policies that did not seek a total break with the prevailing socioeconomic model. The margin of uncertainty reflects the balance between initial social objectives and the macroeconomic constraints of the time.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El período se caracterizó de forma clara por la integración de España en la Comunidad Europea y la apertura exterior de la economía y la sociedad, superando el aislamiento anterior e internacionalizando las estructuras políticas y económicas del país. El margen refleja la consistencia de esta orientación europeísta frente a desafíos internos y coyunturas económicas adversas.",
+      "justification_en": "The period was clearly characterized by Spain's integration into the European Community and the external opening of the economy and society, overcoming previous isolation and internationalizing the country's political and economic structures. The margin reflects the consistency of this pro-European orientation in the face of internal challenges and adverse economic circumstances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    }
+  }
+}

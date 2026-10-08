@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende reiteradamente desde su fundación la preeminencia de lo público y el derecho a la salud universal, oponiéndose frontalmente a los modelos mercantilizados y a las patentes restrictivas que limitan el acceso a los medicamentos en situaciones de crisis sanitaria. Su discurso programático prioriza el interés general sobre la propiedad intelectual privada en el ámbito farmacéutico, situándose claramente hacia la abolición o limitación severa de dichas patentes. El margen estrecho refleja la solidez ideológica de esta postura sin alcanzar la máxima radicalidad teórica absoluta.",
+      "justification_en": "Since its founding, Podemos has consistently advocated for the preeminence of public services and universal healthcare, strongly opposing commercialized models and restrictive patents that limit medicine access during health crises. Their programmatic discourse prioritizes the general interest over private intellectual property in pharmaceuticals, leaning clearly towards the abolition or severe limitation of such patents. The narrow margin reflects ideological consistency without reaching absolute theoretical radicalism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -95,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La formación política sostiene como uno de sus pilares fundacionales la defensa férrea de la sanidad pública, exigiendo la reversión de cualquier forma de privatización y apostando por la exclusividad de la gestión pública frente a modelos de seguros o externalizaciones. Su programa y acción institucional reflejan una oposición radical a la gestión privada en la sanidad. El margen refleja la consistencia y claridad de sus propuestas públicas en este eje de carácter sanitario.",
+      "justification_en": "The political party maintains the staunch defense of public healthcare as one of its foundational pillars, demanding the reversal of any form of privatization and favoring the exclusivity of public management over insurance models or outsourcing. Their program and institutional action reflect a radical opposition to private management in healthcare. The margin reflects the consistency and clarity of their public proposals on this healthcare-related axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

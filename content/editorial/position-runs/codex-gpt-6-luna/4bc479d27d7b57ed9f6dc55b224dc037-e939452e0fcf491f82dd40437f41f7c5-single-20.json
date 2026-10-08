@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 14,
+      "margin_left": 34,
+      "margin_right": 56,
+      "provenance": "family",
+      "justification_es": "La caracterización documentada del partido como formación de extrema derecha y nacionalista identitaria permite inferir, solo de forma indirecta, una leve inclinación hacia el productivismo frente al ecologismo radical. El material no recoge propuestas ambientales ni económicas concretas, por lo que la posición es incierta y el margen es amplio.",
+      "justification_en": "The party's documented description as far-right and identity nationalist supports only an indirect inference of a slight leaning toward productivism over radical environmentalism. The material provides no specific environmental or economic proposals, so the position remains uncertain and the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

@@ -40,7 +40,7 @@ class Settings(BaseSettings):
     local_smtp_port: int = 1025
 
     base_site_url: str = "http://localhost:3000"
-    cors_allowed_origins: str = "http://localhost:3000"
+    cors_allowed_origins: str = "http://localhost:3000,http://localhost:3031"
     password_min_length: int = 7
 
     lockout_max_attempts: int = 5

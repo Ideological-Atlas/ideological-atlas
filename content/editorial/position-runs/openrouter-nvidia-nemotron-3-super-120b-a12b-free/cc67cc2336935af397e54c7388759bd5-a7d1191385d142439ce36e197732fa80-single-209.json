@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas económicas mixtas, defendiendo la gestión pública de servicios esenciales como agua y energía en contextos de interés general, pero sin rechazar la participación privada cuando mejora la eficiencia. Su enfoque prioriza la autonomía canaria para decidir sobre recursos locales, favoreciendo modelos mixtos según las necesidades insulares, sin inclinarse hacia la nacionalización total ni la privatización absoluta.",
+      "justification_en": "The Canarian Coalition supports mixed economic policies, advocating public management of essential services like water and energy in cases of general interest, without rejecting private participation when it improves efficiency. Its approach prioritizes Canarian autonomy to decide on local resources, favoring mixed models according to island needs, without leaning toward total nationalization or absolute privatization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

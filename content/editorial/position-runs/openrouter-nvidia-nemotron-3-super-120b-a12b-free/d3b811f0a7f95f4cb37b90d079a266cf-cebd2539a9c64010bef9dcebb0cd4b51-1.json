@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una posición centrista y liberal que favorecía la concertación educativa y la colaboración público-privada, sin apoyar la eliminación progresiva de la escuela concertada ni abogar por un cheque escolar universal como medida de igualdad total. Su enfoque buscaba equilibrar la oferta educativa mediante acuerdos con centros privados concertados, tal como reflejó su participación en gobiernos autonómicos donde mantuvo modelos de financiación mixta. Esto indica una inclinación ligera hacia la derecha del eje, favoreciendo soluciones de colaboración frente a la supresión del concierto o la igualdad absoluta mediante cheques.",
+      "justification_en": "The CDS held a centrist and liberal stance that supported educational concertation and public-private collaboration, opposing both the progressive elimination of state-subsidized private schools and the universal school voucher as a tool for total equality. It pursued a balanced approach through agreements with privately managed schools receiving public funding, as seen in its role in regional governments maintaining mixed financing models. This suggests a slight tilt toward the right on this axis, favoring cooperative arrangements over abolition or uniform voucher-based equality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -5,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó el castellano como lengua vehicular en la educación, especialmente en su fase inicial y en contextos de tensión lingüística, pero no impulsó la exclusión absoluta de otras lenguas ni la imposición obligatoria de clases en otro idioma. Su posición buscaba la cohesión nacional mediante el castellano común, respetando en la práctica las realidades lingüísticas autonómicas, particularmente en comunidades como Canarias donde gobernó. Esto refleja una leve preferencia por las clases únicamente en idioma nacional, sin llegar al extremo de prohibir otras lenguas en educación.",
+      "justification_en": "The CDS supported Spanish as the vehicular language in education, especially during its early years and in linguistically sensitive contexts, without advocating for the absolute exclusion of other languages or the mandatory imposition of classes in another language. It aimed for national cohesion through a common Spanish language while, in practice, respecting linguistic realities in autonomous communities, particularly in Canarias where it governed. This indicates a slight preference for classes solely in the national language, without reaching the extreme of banning other languages in education.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    }
+  }
+}

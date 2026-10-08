@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad analizada centra su discurso político exclusivamente en la defensa del régimen foral navarro y su identidad diferenciada frente al nacionalismo vasco, sin posicionarse históricamente sobre cuestiones internacionales ajenas a su ámbito competencial, como el futuro político del Sáhara Occidental. Al no existir menciones explícitas en la documentación disponible, se adopta una posición neutral por defecto.",
+      "justification_en": "The analyzed entity focuses its political discourse exclusively on the defense of the Navarrese forum regime and its differentiated identity against Basque nationalism, without historically taking a stand on international issues outside its competence scope, such as the political future of Western Sahara. Since there are no explicit mentions in the available documentation, a neutral position is adopted by default.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El partido concentra su actividad en la política territorial española y autonómica navarra, manteniendo un perfil regionalista y conservador sin pronunciarse sobre dinámicas de intervencionismo global o aislacionismo estricto en la política exterior internacional. Al carecer de fuentes en el material que aborden esta materia, se asume una posición intermedia con máxima incertidumbre.",
+      "justification_en": "The party concentrates its activity on Spanish territorial and Navarrese regional politics, maintaining a regionalist and conservative profile without ruling on dynamics of global interventionism or strict isolationism in international foreign policy. Lacking sources in the material addressing this matter, an intermediate position with maximum uncertainty is assumed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 25,
+      "margin_left": 40,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Como fuerza política de centroderecha y asociada históricamente al Partido Popular en el ámbito estatal, su alineamiento general es europeísta y favorable a la pertenencia a la Unión Europea, descartando cualquier planteamiento de salida inmediata. Ante la ausencia de un debate sectorial específico sobre los términos de una salida blanda en sus estatutos, se sitúa levemente hacia la derecha institucional con un margen amplio derivado de la inferencia de su familia política.",
+      "justification_en": "As a center-right political force historically associated with the People's Party at the state level, its general alignment is pro-European and favorable to membership in the European Union, ruling out any approach of immediate exit. Given the absence of a specific sectoral debate on the terms of a soft exit in its statutes, it is placed slightly toward the institutional right with a wide margin derived from the inference of its political family.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    }
+  }
+}

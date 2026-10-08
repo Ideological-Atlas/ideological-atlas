@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 65,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha mostrado una postura progresista en temas sociales, apoyando leyes como la de eutanasia y el 'sólo sí es sí', lo que indica una apertura a enfoques amplios en salud, aunque sin pronunciamientos explícitos sobre homeopatía. Su base liberal y centrista tiende a priorizar evidencia científica, pero su defensa de competencias autonómicas permite margen para políticas regionales inclusivas. Esto sitúa su posición ligeramente a favor de la inclusión de terapias alternativas, sin llegar a extremos.",
+      "justification_en": "The Canarian Coalition has shown a progressive stance on social issues, supporting laws such as euthanasia and 'only yes means yes', indicating openness to broad health approaches, though without explicit pronouncements on homeopathy. Its liberal and centrist base tends to prioritize scientific evidence, but its defense of regional autonomy allows margin for inclusive regional policies. This places its position slightly in favor of including alternative therapies, without reaching extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

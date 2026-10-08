@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 35,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Al tratarse de una coalición de izquierdas caracterizada por la defensa de los servicios públicos, la regulación estricta y los derechos sociales, se infiere una tendencia favorable a la rendición de cuentas de los cargos públicos y a la exigencia de responsabilidad legal en el ejercicio de sus funciones. El margen de incertidumbre refleja la ausencia de pronunciamientos textuales específicos sobre el diseño legal de la inmunidad civil.",
+      "justification_en": "As a left-wing coalition committed to the defense of public services, strict regulation, and social rights, a tendency in favor of public accountability and the enforcement of legal responsibility in office is inferred. The margin reflects the absence of specific textual statements regarding the legal design of civil immunity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como plataforma política progresista situada a la izquierda del Partido Socialista, perteneciente a una tradición de desconfianza hacia la militarización y defensora de posturas antimilitaristas o críticas con el incremento del gasto militar, se sitúa claramente del lado de la desmilitarización estricta y la separación de funciones. El margen cubre las variaciones de intensidad entre los partidos que integran la coalición.",
+      "justification_en": "As a progressive political platform positioned to the left of the Socialist Party, belonging to a tradition of skepticism toward militarization and critical of defense spending, it aligns clearly with strict demilitarization and functional separation. The margin covers variations among coalition partners.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "La adscripción ideológica de la coalición a los principios de defensa de los derechos fundamentales, la privacidad y las garantías procesales propias de la izquierda progresista permite inferir su rechazo a bases de datos policiales masivas y universales. El margen refleja que el foco principal de su programa se ha centrado en derechos laborales y sociales más que en la regulación penal específica.",
+      "justification_en": "The ideological affiliation of the coalition to the defense of fundamental rights, privacy, and procedural safeguards typical of the progressive left implies opposition to massive and universal police databases. The margin reflects that its programmatic focus has centered on labor and social rights rather than specific penal regulations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    }
+  }
+}

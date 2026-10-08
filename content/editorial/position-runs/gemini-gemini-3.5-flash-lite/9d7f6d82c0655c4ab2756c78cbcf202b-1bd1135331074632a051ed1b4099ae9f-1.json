@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "735f1ff703385951b1b8509bc34db2e2",
+  "entity_uuid": "9d7f6d82c0655c4ab2756c78cbcf202b",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -42,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Compromís se define como una coalición de izquierda moderna y progresista, defendiendo los derechos de los trabajadores y un modelo socioeconómico alejado de la desregulación neoliberal y de la flexibilización extrema propia de plataformas digitales. El margen refleja la adaptación de su discurso social y laboral dentro de la autonomía valenciana.",
+      "justification_en": "Compromís defines itself as a modern progressive and left-wing coalition, defending workers' rights and a socio-economic model far from neoliberal deregulation and extreme gig economy flexibility. The margin reflects the adaptation of their social and labor discourse within the Valencian autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://en.wikipedia.org/wiki/Coalició_Compromís"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -55,
+      "margin_left": 18,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Como fuerza de izquierdas y valencianista progresista, la coalición apoya tradicionalmente a los movimientos sociales y a las organizaciones sindicales en la defensa de los derechos laborales y colectivos, alejándose de cualquier postura contraria a la libre asociación y sindicación. El margen responde a la ausencia de medidas punitivas o restrictivas específicas sobre la materia en sus textos fundacionales.",
+      "justification_en": "As a leftist and progressive Valencianist force, the coalition traditionally supports social movements and trade union organizations in defending labor and collective rights, moving away from any stance against free association and unionization. The margin responds to the absence of specific punitive or restrictive measures on the matter in their foundational texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://compromis.net"
+      ]
+    }
+  }
+}

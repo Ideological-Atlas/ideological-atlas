@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria no ha manifestado una posición clara sobre la regulación preventiva de la IA en su material público disponible. Su ideología se centra en el autonomismo, el progresismo y la defensa de la autonomía dentro de España, sin referencias explícitas a políticas de inteligencia artificial. Dado su enfoque progresista y su participación en gobiernos que han apoyado medidas sociales avanzadas (como la ley de eutanasia o el 'sólo sí es sí'), se infiere una tendencia moderada hacia la regulación preventiva, aunque sin compromiso definido. Esta evaluación se basa en su línea política general, no en declaraciones específicas sobre IA.",
+      "justification_en": "The Canarian Coalition has not expressed a clear position on preventive AI regulation in its publicly available material. Its ideology focuses on autonomism, progressivism, and defending autonomy within Spain, without explicit references to AI policies. Given its progressive stance and participation in governments that have supported advanced social measures (such as the euthanasia law or 'only yes means yes'), a moderate tendency toward preventive regulation is inferred, though without formal commitment. This assessment is based on its general political line, not on specific declarations about AI.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

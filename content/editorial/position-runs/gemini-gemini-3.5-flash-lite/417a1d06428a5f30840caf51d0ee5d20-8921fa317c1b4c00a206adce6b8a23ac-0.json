@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": 45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización política se fundamenta en la participación ciudadana y mecanismos asamblearios de democracia interna y directa, combinados con su inserción institucional en el Estado constitucional español. El margen de incertidumbre responde al equilibrio cambiante entre las dinámicas de base y la representación institucional.",
+      "justification_en": "The political organization is built on citizen participation and assembly mechanisms of internal and direct democracy, combined with institutional integration within the Spanish constitutional state. The margin of uncertainty reflects the shifting balance between grassroots dynamics and institutional representation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": -42,
+      "margin_left": 12,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido defiende un fuerte sector público, la protección de los servicios sociales y la intervención correctora del Estado en la economía frente a las políticas de austeridad. El margen refleja la coexistencia doctrinal entre la intervención pública ampliada y la aceptación del marco socioeconómico capitalista europeo.",
+      "justification_en": "The party advocates for a strong public sector, the protection of social services, and state intervention in the economy against austerity policies. The margin reflects the doctrinal coexistence between expanded public intervention and acceptance of the European capitalist socioeconomic framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": -38,
+      "margin_left": 11,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La formación aboga por la planificación estatal y el refuerzo de las infraestructuras y servicios públicos frente a la desregulación económica. El margen considera los matices tácticos en sus programas electorales sobre el grado de intervención sectorial en diferentes coyunturas.",
+      "justification_en": "The formation advocates for state planning and the reinforcement of public infrastructure and services as opposed to economic deregulation. The margin accounts for tactical nuances in their electoral programs regarding the degree of sectoral intervention across different contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sus propuestas iniciales y de trayectoria incluyeron la aplicación estricta de mandatos constitucionales sociales y la defensa del marco legal vigente frente a reformas restrictivas, operando plenamente dentro de la legalidad constitucional. El margen contempla las críticas recurrentes sobre su enfoque de los límites legales.",
+      "justification_en": "Their initial and ongoing proposals included the strict application of social constitutional mandates and the defense of the current legal framework against restrictive reforms, operating fully within constitutional legality. The margin accounts for recurring criticisms regarding their approach to legal limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La organización ha defendido históricamente el derecho a decidir y la celebración de referéndums de autodeterminación territorial, particularmente en Cataluña, aunque sin postularse como un movimiento independentista estricto. El margen abarca la ambigüedad estratégica entre el derecho de autodeterminación y la plurinacionalidad.",
+      "justification_en": "The organization has historically defended the right to decide and the holding of territorial self-determination referendums, particularly in Catalonia, without positioning itself as a strict separatist movement. The margin encompasses strategic ambiguity between the right to self-determination and plurinationality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": -35,
+      "margin_left": 12,
+      "margin_right": 14,
+      "provenance": "documented",
+      "justification_es": "El partido acepta y promueve las fuerzas de seguridad estatales bajo un marco democrático, aunque con posturas críticas hacia determinados cuerpos o prácticas policiales en el contexto de protestas sociales. El margen refleja las tensiones entre el discurso institucional gubernamental y la base activista tradicional.",
+      "justification_en": "The party accepts and promotes state security forces within a democratic framework, although with critical stances toward certain bodies or police practices in the context of social protests. The margin reflects tensions between governmental institutional discourse and the traditional activist base.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

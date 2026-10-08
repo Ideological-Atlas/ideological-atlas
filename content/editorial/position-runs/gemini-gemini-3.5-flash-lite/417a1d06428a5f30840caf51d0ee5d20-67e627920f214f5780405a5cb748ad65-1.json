@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "A partir de su adscripción a la izquierda política y su defensa de la regeneración democrática frente a la corrupción, la formación promueve mayores controles y exigencias de rendición de cuentas sobre los cargos públicos, inclinándose hacia la responsabilidad por actuaciones ilícitas, si bien no detalla explícitamente el alcance técnico de la responsabilidad civil individual en sus textos fundacionales. El margen de incertidumbre refleja la ausencia de pronunciamientos detallados específicos sobre este mecanismo judicial exacto.",
+      "justification_en": "Based on its left-wing political affiliation and its defense of democratic renewal against corruption, the party promotes greater controls and accountability for public officials, leaning toward responsibility for unlawful actions, although it does not explicitly detail the technical scope of individual civil liability in its foundational texts. The margin of uncertainty reflects the lack of detailed specific pronouncements on this exact judicial mechanism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como parte de su ideario de izquierda y su origen vinculado a movimientos sociales y de participación ciudadana contrarios a la represión, la organización defiende un modelo de seguridad pública con separación y control democrático estricto, oponiéndose a enfoques de carácter militarizado en la gestión policial civil. El margen se debe a la naturaleza general de su programa sobre las fuerzas de seguridad sin entrar en reformas técnicas profundas de separación entre defensa e interior.",
+      "justification_en": "As part of its left-wing ideology and its origin linked to social and citizen participation movements opposed to repression, the organization defends a public security model with strict democratic separation and control, opposing militarized approaches in civil police management. The margin is due to the general nature of its program regarding security forces without delving into deep technical reforms of separation between defense and interior.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "family",
+      "justification_es": "Debido a su postura de defensa estricta de las libertades civiles, los derechos fundamentales y la oposición a medidas punitivas de carácter generalizado sobre la ciudadanía, se infiere que la entidad rechazaría bases de datos genéticas universales y abogaría por la destrucción de muestras de personas no condenadas para proteger la privacidad. El margen cubre la posibilidad de excepciones menores previstas en protocolos procesales generales no especificados en los documentos principales.",
+      "justification_en": "Due to its stance of strict defense of civil liberties, fundamental rights, and opposition to generalized punitive measures on citizenship, it is inferred that the entity would reject universal genetic databases and advocate for the destruction of samples of non-convicted individuals to protect privacy. The margin covers the possibility of minor exceptions provided in general procedural protocols not specified in the main documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

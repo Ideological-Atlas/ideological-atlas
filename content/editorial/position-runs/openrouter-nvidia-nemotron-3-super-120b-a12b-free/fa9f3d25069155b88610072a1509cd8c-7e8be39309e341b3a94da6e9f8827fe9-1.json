@@ -1,0 +1,74 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza explícitamente la violencia de ETA y promueve una vía pacífica y política para alcanzar sus objetivos, lo que indica una oposición a la disuasión nuclear activa como instrumento de seguridad. Su ideología abertzale de izquierda y su enfoque en la democracia participativa y la no violencia sugieren una preferencia por el desarme, aunque sin un posicionamiento explícito sobre armas nucleares, lo que genera incertidumbre hacia la derecha del eje.",
+      "justification_en": "Sortu explicitly rejects ETA violence and promotes a peaceful, political path to its goals, indicating opposition to active nuclear deterrence as a security instrument. Its abertzale left ideology and focus on participatory democracy and non-violence suggest a preference for disarmament, though without an explicit stance on nuclear weapons, creating uncertainty toward the right of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza categóricamente la violencia, incluida la de ETA, y apuesta por vías exclusivamente pacíficas y políticas para alcanzar sus objetivos, lo que refleja un compromiso claro con el pacifismo institucional. Su ideología se basa en la lucha de masas, institucional e ideológica sin violencia, lo que respalda una posición cercana al extremo izquierdo del eje, aunque su aceptación de estructuras estatales para la independencia genera cierta incertidumbre hacia la derecha.",
+      "justification_en": "Sortu categorically rejects violence, including that of ETA, and advocates exclusively peaceful and political means to achieve its goals, reflecting a clear commitment to institutional pacifism. Its ideology is based on mass, institutional, and ideological struggle without violence, supporting a position near the left extreme of the axis, although its acceptance of state structures for independence creates some uncertainty toward the right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu busca la independencia del País Vasco dentro de un marco europeo y mediante canales pacíficos, sin alinearse con bloques militares ni promover intervenciones externas. Su enfoque en la soberanía nacional vasca y su rechazo a la violencia sugieren una preferencia por la no alineación y la autonomía en política exterior, aunque su participación en coaliciones como EH Bildu y su visión de una Europa más humana generan incertidumbre hacia la derecha del eje.",
+      "justification_en": "Sortu seeks Basque independence within a European framework and through peaceful channels, without aligning with military blocs or promoting external interventions. Its focus on Basque national sovereignty and rejection of violence suggest a preference for non-alignment and autonomy in foreign policy, although its participation in coalitions like EH Bildu and its vision of a more humane Europe create uncertainty toward the right of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu fue fundado tras un amplio debate interno en más de 250 asambleas con miles de participantes, donde se discutieron principios políticos y estrategias, lo que refleja un fuerte énfasis en la deliberación colectiva y el derecho a disentir dentro del movimiento. Su ideología valora la democracia participativa y la acumulación de fuerzas desde abajo, lo que respalda una posición favorable al derecho a la desobediencia consciente, aunque su compromiso con la legalidad y los canales institucionales genera incertidumbre hacia la izquierda del eje.",
+      "justification_en": "Sortu was founded after an extensive internal debate in over 250 assemblies with thousands of participants, where political principles and strategies were discussed, reflecting a strong emphasis on collective deliberation and the right to dissent within the movement. Its ideology values participatory democracy and grassroots mobilization, supporting a position favorable to the right to conscientious disobedience, although its commitment to legality and institutional channels creates uncertainty toward the left of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Sortu busca la constitución de un Estado vasco dentro del marco europeo, lo que indica una disposición a integrar aspectos de la defensa en estructuras supranacionales, aunque sin mencionar explícitamente un ejército federal europeo. Su enfoque en la cooperación europea y la paz sugiere una inclinación hacia la integración militar europea, pero su énfasis en la soberanía nacional vasca y la independencia incerta su posicionamiento, generando mayor incertidumbre hacia la derecha del eje.",
+      "justification_en": "Sortu seeks the constitution of a Basque state within a European framework, indicating a willingness to integrate defense aspects into supranational structures, although without explicitly mentioning a European federal army. Its focus on European cooperation and peace suggests a leaning toward European military integration, but its emphasis on Basque national sovereignty and independence creates uncertainty, increasing the margin toward the right of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

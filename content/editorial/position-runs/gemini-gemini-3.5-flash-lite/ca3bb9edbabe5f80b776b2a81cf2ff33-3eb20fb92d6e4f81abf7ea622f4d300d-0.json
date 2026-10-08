@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": 35,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El gobierno de José María Aznar se caracterizó por una política económica de contención del gasto público y liberalización, alejándose de esquemas de renta universal o asistencialismo desmedido y centrando sus prioridades en la estabilidad presupuestaria para cumplir los criterios de convergencia europea. El margen refleja que, aunque existieron coberturas sociales básicas propias de un estado de bienestar europeo, el sesgo fundamental fue la contención del gasto.",
+      "justification_en": "The government of José María Aznar was characterized by an economic policy of public spending containment and liberalization, moving away from universal income schemes or excessive welfarism and focusing priorities on budgetary stability to meet European convergence criteria. The margin reflects that, although basic social coverages typical of a European welfare state existed, the fundamental bias was spending restraint.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante este periodo se impulsó firmemente la privatización de numerosas empresas estatales y la desregulación económica, defendiendo firmemente el principio de la propiedad privada y la libre iniciativa empresarial frente al sector público. El margen acota la existencia previa de un entramado de empresas públicas que se fueron enajenando progresivamente a lo largo de las legislaturas.",
+      "justification_en": "During this period, the privatization of numerous state-owned companies and economic deregulation were strongly promoted, firmly defending the principle of private property and free business initiative against the public sector. The margin bounds the prior existence of a network of public enterprises that were progressively divested throughout the legislatures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Las políticas del ejecutivo liderado por el Partido Popular apostaron por la desregulación y la liberalización del mercado, favoreciendo dinámicas de flexibilidad en el ámbito laboral en consonancia con sus recetas de corte liberal-conservador. El margen responde a que persistió un marco general de negociación colectiva e intervención normativa estatal típica del modelo laboral español de la época.",
+      "justification_en": "The policies of the executive led by the People's Party opted for deregulation and market liberalization, favoring dynamics of flexibility in the labor sphere in line with their liberal-conservative prescriptions. The margin responds to the persistence of a general framework of collective bargaining and state regulatory intervention typical of the Spanish labor model of the time.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El régimen democrático y constitucional español bajo el gobierno de Aznar mantuvo el marco de libertades sindicales reconocido, sin proceder ni a la imposición de la afiliación ni a la abolición de las organizaciones sindicales, operando en un contexto de pluralismo sindical. El margen abarca la tensión política habitual entre el ejecutivo y los principales sindicatos durante las reformas laborales y huelgas generales.",
+      "justification_en": "The Spanish democratic and constitutional regime under Aznar's government maintained the recognized framework of union freedoms, neither imposing affiliation nor abolishing union organizations, operating in a context of union pluralism. The margin covers the usual political tension between the executive and major unions during labor reforms and general strikes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La orientación general de los gabinetes de Aznar priorizó la contención del gasto y la reducción de la intervención estatal en la economía, distanciándose de políticas de subsidios generalizados y apostando por la consolidación fiscal. El margen se debe a que el Estado mantuvo los servicios públicos fundamentales y las prestaciones sociales ordinarias del estado del bienestar.",
+      "justification_en": "The general orientation of Aznar's cabinets prioritized spending containment and the reduction of state intervention in the economy, distancing themselves from generalized subsidy policies and betting on fiscal consolidation. The margin is due to the state maintaining fundamental public services and ordinary social benefits of the welfare state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": -90,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Uno de los hitos principales de la primera etapa del gobierno fue el cumplimiento de los criterios de convergencia para la incorporación de España a la Unión Económica y Monetaria y la adopción de la moneda única europea, consolidando el control monetario institucional. El margen contempla la cesión de la soberanía monetaria al Banco Central Europeo tras la adopción de la divisa común.",
+      "justification_en": "One of the main milestones of the government's first stage was compliance with the convergence criteria for Spain's incorporation into the Economic and Monetary Union and the adoption of the single European currency, consolidating institutional monetary control. The margin contemplates the transfer of monetary sovereignty to the European Central Bank after adopting the common currency.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El modelo impulsado se fundamentó explícitamente en la liberalización de mercados, la desregulación económica y la privatización de corporaciones públicas, buscando reducir la intervención del Estado en la economía productiva. El margen considera la persistencia de regulaciones sectoriales y normativas administrativas propias del Estado miembro de la Unión Europea.",
+      "justification_en": "The promoted model was explicitly based on market liberalization, economic deregulation, and the privatization of public corporations, seeking to reduce state intervention in the productive economy. The margin considers the persistence of sectoral regulations and administrative norms typical of a European Union member state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante los mandatos de Aznar se llevaron a cabo reformas fiscales orientadas a la rebaja parcial de los impuestos sobre la renta y sociedades, bajo la premisa de incentivar la actividad económica, aunque manteniendo la estructura impositiva y redistributiva del Estado. El margen refleja que la presión fiscal y la redistribución continuaron operando a través de los presupuestos generales del Estado y las administraciones públicas.",
+      "justification_en": "During Aznar's terms, tax reforms aimed at the partial reduction of income and corporate taxes were carried out, under the premise of incentivizing economic activity, while maintaining the tax and redistributive structure of the State. The margin reflects that tax pressure and redistribution continued to operate through the general state budgets and public administrations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

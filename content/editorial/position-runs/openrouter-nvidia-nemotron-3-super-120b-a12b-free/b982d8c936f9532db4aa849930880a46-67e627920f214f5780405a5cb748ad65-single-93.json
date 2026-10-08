@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó gobiernos estatales tanto socialistas como del PP para estabilidad institucional, favoreciendo acuerdos que reforzaron la coordinación con fuerzas de seguridad estatales y no promovió la privatización de la seguridad. Su participación en pacts como el del Majestic con el PP incluyó el traspaso de competencias pero mantuvo el monopolio estatal policial como marco fundamental, lo que indica una preferencia por el modelo estatal sobre alternativas privadas, aunque con apertura a colaboración puntual sin desafiar el monopolio.",
+      "justification_en": "The entity supported both socialist and PP state governments for institutional stability, favoring agreements that reinforced coordination with state security forces and did not promote privatization of security. Its participation in pacts such as the Majestic with the PP included competence transfers but maintained the state police monopoly as a fundamental framework, indicating a preference for the state model over private alternatives, albeit with openness to punctual collaboration without challenging the monopoly.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

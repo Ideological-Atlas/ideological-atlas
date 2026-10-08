@@ -1,0 +1,30 @@
+{
+  "uuid": "81b2569c34a557b49aeb70f6790b15d8",
+  "language": "en",
+  "title": "Margaret Thatcher",
+  "expected": "person",
+  "checked": "2026-09-14",
+  "status": "verified",
+  "wikidata_id": "Q7416",
+  "wikipedia_urls": {
+    "en": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+    "es": "https://es.wikipedia.org/wiki/Margaret_Thatcher"
+  },
+  "canonical_title": "Margaret Thatcher",
+  "canonical_url": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+  "descriptions": {
+    "es": {
+      "language": "es",
+      "value": "política británica, primera ministra del Reino Unido"
+    },
+    "en": {
+      "language": "en",
+      "value": "Prime Minister of the United Kingdom from 1979 to 1990"
+    }
+  },
+  "pageimage": "Margaret_Thatcher_stock_portrait_(cropped).jpg",
+  "revision": 1374155341,
+  "classes": [
+    "Q5"
+  ]
+}

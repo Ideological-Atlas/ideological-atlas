@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la autonomía dentro del marco constitucional español y apoya la unidad de España, la Constitución y la monarquía, lo que implica una preferencia por el modelo monetario estatal establecido y una oposición a alternativas como la banca libre o las criptomonedas que podrían desafiar la soberanía monetaria nacional. Esta postura se deriva de su defensa explícita de la unidad de España y sus instituciones, incluyendo el sistema financiero y monetario estatal, como parte de su ideología nacionalista no independentista y progresista dentro del marco español.",
+      "justification_en": "The Canarian Coalition defends autonomy within the Spanish constitutional framework and supports the unity of Spain, the Constitution, and the monarchy, implying a preference for the established state monetary model and opposition to alternatives like free banking or cryptocurrencies that could challenge national monetary sovereignty. This stance derives from its explicit defense of Spanish unity and its institutions, including the state financial and monetary system, as part of its non-independentist nationalist and progressive ideology within the Spanish framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

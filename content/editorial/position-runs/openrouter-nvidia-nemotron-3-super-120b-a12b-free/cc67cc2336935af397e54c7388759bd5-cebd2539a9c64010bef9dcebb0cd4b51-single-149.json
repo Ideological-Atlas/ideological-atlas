@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y apoya políticas sociales como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una inclinación hacia la igualdad educativa y el acceso universal. Aunque inicialmente se opuso a algunas reformas sociales, su evolución reciente refleja un enfoque más inclusivo, sin llegar a defender una educación completamente comprensiva sin distinciones. La evidencia muestra un apoyo a políticas progresistas pero no una defensa explícita de la eliminación total de la selección académica.",
+      "justification_en": "Canarian Coalition defines itself as progressive and supports social policies such as the euthanasia law and the 'only yes means yes' law, indicating an inclination toward educational equality and universal access. Although it initially opposed some social reforms, its recent evolution reflects a more inclusive approach, without fully advocating for a completely comprehensive education without distinctions. The evidence shows support for progressive policies but not an explicit defense of the total elimination of academic selection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

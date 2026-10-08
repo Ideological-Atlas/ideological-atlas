@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante el gobierno del Partido Popular se impulsaron políticas de liberalización del mercado, desregulación económica y privatización de empresas estatales, lo que se alinea con un entorno favorable a la actuación de grupos de interés económicos y empresariales en el marco de una economía de mercado capitalista. El margen de incertidumbre se debe a que las fuentes aportadas no detallan de manera explícita la regulación jurídica específica sobre los lobbies ni su marco exacto de restricciones o libertades durante este período gubernamental en España.",
+      "justification_en": "During the government of the People's Party, policies of market liberalization, economic deregulation, and privatization of state-owned companies were promoted, which aligns with an environment favorable to the action of economic and business interest groups within a capitalist market economy. The margin of uncertainty is due to the fact that the provided sources do not explicitly detail the specific legal regulation regarding lobbies or their exact framework of restrictions or freedoms during this governmental period in Spain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 25,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "El gobierno estuvo liderado por el Partido Popular, una formación de centroderecha que tradicionalmente ha defendido esquemas de financiación mixta donde se combinan aportaciones públicas y privadas, rechazando tanto la exclusividad pública como la exclusividad puramente privada. El margen de incertidumbre responde a que el material adjunto describe los aspectos económicos generales, la política exterior y los acontecimientos políticos, pero no profundiza en la legislación específica sobre la financiación de los partidos políticos en esa etapa concreta.",
+      "justification_en": "The government was led by the People's Party, a centre-right political formation that has traditionally defended mixed funding schemes combining public and private contributions, rejecting both exclusive public funding and purely private exclusivity. The margin of uncertainty reflects the fact that the attached material describes general economic aspects, foreign policy, and political events, but does not delve into the specific legislation regarding the financing of political parties during that specific stage.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/José_María_Aznar",
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar"
+      ]
+    }
+  }
+}

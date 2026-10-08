@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": 50,
+      "margin_left": 30,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido una postura equilibrada respecto al turismo, apoyando su desarrollo como motor económico clave para Canarias mientras defiende medidas de ordenación y sostenibilidad. No ha impulsado prohibiciones totales ni desregulación absoluta, sino una gestión responsable que respete el medio ambiente y la calidad de vida de los residentes. Su enfoque se alinea con políticas de ordenación territorial y turismo responsable, evitando extremos ideológicos.",
+      "justification_en": "The Canarian Coalition has maintained a balanced stance on tourism, supporting its development as a key economic driver for the Canary Islands while advocating for regulatory measures and sustainability. It has not promoted total bans or absolute deregulation, but rather responsible management that respects the environment and residents' quality of life. Its approach aligns with territorial planning and sustainable tourism policies, avoiding ideological extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

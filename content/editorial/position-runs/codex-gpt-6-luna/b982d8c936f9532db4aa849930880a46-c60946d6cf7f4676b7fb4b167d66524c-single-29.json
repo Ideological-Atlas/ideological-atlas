@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 14,
+      "margin_left": 24,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido liberal y transversal que se constituyó durante la transición democrática, pero no documenta una postura propia sobre la monarquía. Ese contexto permite inferir una inclinación débil hacia una monarquía parlamentaria simbólica, sin atribuirle una posición declarada. El margen es amplio porque la evidencia no aclara su preferencia institucional concreta.",
+      "justification_en": "The material describes CDC as a liberal, broad-tent political party formed during the democratic transition, but it does not document a party position on monarchy. This context supports a weak inference in favour of a symbolic parliamentary monarchy, without treating that as a stated position. The margin is wide because the evidence does not establish its specific institutional preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

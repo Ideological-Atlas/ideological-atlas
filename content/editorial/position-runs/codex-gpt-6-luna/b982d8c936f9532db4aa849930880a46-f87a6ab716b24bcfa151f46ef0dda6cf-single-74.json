@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8a1d4c64f7e848faae399aacdf959b87": {
+      "value": -9,
+      "margin_left": 18,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido liberal, pero no documenta una postura sobre el cifrado, el anonimato ni las puertas traseras de vigilancia. Esa tradición permite inferir una inclinación leve hacia la protección de la privacidad; la falta de posiciones explícitas sobre libertades digitales deja amplio margen de incertidumbre, especialmente hacia la vigilancia preventiva.",
+      "justification_en": "The material describes CDC as a liberal party, but documents no position on encryption, anonymity, or surveillance backdoors. That tradition supports a slight inference in favour of protecting privacy; the absence of explicit positions on digital liberties leaves substantial uncertainty, especially toward preventive surveillance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

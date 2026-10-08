@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -35,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó políticas de gasto público y financiación autonómica durante el gobierno de Jordi Pujol, incluyendo acuerdos con el Estado para transferencias financieras a Cataluña, lo que indica una inclinación hacia mecanismos de redistribución y ayuda económica estructurada. Sin embargo, también promovió reformas de liberalización económica y fue descrita como de centroderecha en su componente CDC, lo que limita su apoyo a ayudas universales o perpetuas. El margen refleja incertidumbre sobre si sus políticas económicas incluían respaldo a un ingreso mínimo vital perpetuo, dado que el material no menciona explícitamente dicha propuesta.",
+      "justification_en": "Convergence and Union supported public spending and autonomous financing during Jordi Pujol's leadership, including financial transfer agreements with the State, indicating a leaning toward structured economic aid mechanisms. However, it also promoted economic liberalization reforms and was described as centre-right in its CDC component, limiting its support for universal or perpetual welfare. The margin reflects uncertainty about whether its economic policies included support for a perpetual minimum vital income, as the material does not explicitly mention such a proposal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

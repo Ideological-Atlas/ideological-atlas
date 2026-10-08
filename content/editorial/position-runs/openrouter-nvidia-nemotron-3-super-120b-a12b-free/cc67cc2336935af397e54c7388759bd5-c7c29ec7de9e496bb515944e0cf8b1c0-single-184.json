@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e953196434f145b1bca7558ad480890f": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas restrictivas en materia de inmigración, como el respaldo a la aplicación del artículo 155 en Cataluña, lo que refleja una preferencia por el control estatal y la gestión centralizada de asuntos sensibles, incluyendo la inmigración. Aunque no se pronuncia explícitamente sobre el modelo Ruanda, su enfoque centralista y su alianza histórica con el PP en temas de seguridad y fronteras sugieren una inclinación hacia el procesamiento exclusivo en suelo nacional, aunque con matices por su defensa de competencias autonómicas en otras áreas.",
+      "justification_en": "The Canarian Coalition has supported restrictive immigration measures, such as backing the application of Article 155 in Catalonia, reflecting a preference for state control and centralized management of sensitive matters, including immigration. While it does not explicitly pronounce on the Rwanda model, its centralist approach and historical alliance with the PP on security and border issues suggest an inclination toward exclusive processing on national soil, albeit with nuances due to its defense of autonomous competencies in other areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

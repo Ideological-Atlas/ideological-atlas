@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la integración europea y la adopción del euro, colaborando con gobiernos socialistas y del PP para avanzar en el Estado autonómico y la financiación autonómica, lo que refleja una preferencia por marcos supranacionales y comunitarios, aunque siempre dentro de los límites de la Constitución española y sin desafiar la supremacía del derecho nacional en asuntos esenciales.",
+      "justification_en": "The party supported European integration and the adoption of the euro, collaborating with socialist and PP governments to advance the autonomous state and financing, reflecting a preference for supranational and communal frameworks, while always operating within the Spanish Constitution and without challenging the supremacy of national law in essential matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

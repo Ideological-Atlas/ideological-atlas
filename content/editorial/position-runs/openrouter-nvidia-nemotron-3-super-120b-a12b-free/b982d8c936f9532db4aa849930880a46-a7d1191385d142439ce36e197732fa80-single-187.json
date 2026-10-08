@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": 52,
+      "margin_left": 18,
+      "margin_right": 22,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de liberalización económica y control presupuestario durante los gobiernos de Felipe González y José María Aznar, facilitando la adopción del euro y colaborando con el PP en medidas de financiación autonómica y supresión del servicio militar, lo que indica una postura favorable a la eficiencia global y la deslocalización industrial libre, aunque dentro de un marco de autonomía catalana y sin rechazar totalmente la intervención estatal en asuntos regionales.",
+      "justification_en": "The party supported economic liberalization and budgetary control during the governments of Felipe González and José María Aznar, facilitating euro adoption and cooperating with the PP on autonomic financing and military service abolition, indicating a favorable stance toward global efficiency and free industrial offshoring, albeit within a Catalan autonomy framework and without fully rejecting state intervention in regional matters.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

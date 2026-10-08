@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado medidas de control fronterizo en Ceuta y Melilla, como el respaldo a la aplicación del artículo 155 en Cataluña, lo que indica una postura favorable al refuerzo de barreras físicas en contextos de seguridad estatal, aunque sin pronunciamientos específicos sobre concertinas en Ceuta/Melilla, lo que genera incertidumbre moderada.",
+      "justification_en": "The Canarian Coalition has supported border control measures in Ceuta and Melilla, such as backing the application of Article 155 in Catalonia, indicating a favorable stance toward reinforcing physical barriers in state security contexts, despite lacking explicit statements on concertina wire in Ceuta/Melilla, leading to moderate uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://www.wikidata.org/wiki/Q1104327"
+      ]
+    }
+  }
+}

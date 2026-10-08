@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve una sociedad basada en la democracia participativa y rechaza el sistema capitalista y patriarcal, lo que implica una crítica estructural a las relaciones laborales explotadoras, incluyendo prácticas no remuneradas que precarizan el trabajo juvenil. Sus ponencias establecen objetivos de superación del capitalismo mediante la construcción de una sociedad diferente, lo que sugiere una postura favorable a regular o prohibir formas de trabajo no remunerado que perpetúan la desigualdad. Esto se alinea con su ideología de izquierda abertzale y su compromiso con el feminismo y el euskara como ejes de transformación social.",
+      "justification_en": "Sortu promotes a society based on participatory democracy and rejects the capitalist and patriarchal system, implying a structural critique of exploitative labor relations, including unpaid internships that precarize youth work. Its statutes establish the goal of overcoming capitalism by building a completely different society, suggesting a favorable stance toward regulating or prohibiting forms of unpaid labor that perpetuate inequality. This aligns with its abertzale left ideology and its commitment to feminism and the Basque language as axes of social transformation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

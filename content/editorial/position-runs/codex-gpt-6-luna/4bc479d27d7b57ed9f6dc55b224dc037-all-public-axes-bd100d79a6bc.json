@@ -1,0 +1,285 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e8a2e2a0de5c490399e5d78f289c51d4": {
+      "value": -18,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo identitario y su ubicación en la extrema derecha permiten inferir cierta afinidad con una organización laboral colectiva, pero el material no documenta una postura sobre convenios sectoriales o negociación por empresa. La evidencia indirecta deja amplio margen, especialmente hacia la negociación empresarial.",
+      "justification_en": "Its identitarian nationalism and far-right positioning allow a limited inference of affinity with collectively organised labour, but the material documents no position on sectoral agreements or company-level bargaining. This indirect evidence leaves a wide margin, especially toward company-level negotiation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": 4,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La información disponible identifica al partido como nacionalista de extrema derecha, pero no describe propuestas sobre protección laboral, flexibilidad contractual o plataformas de trabajo. Su familia política no permite ubicar con fiabilidad esta cuestión, por lo que la posición queda cerca del centro y con incertidumbre amplia en ambos sentidos.",
+      "justification_en": "The available information identifies the party as far-right and nationalist, but describes no proposals on labour protections, contractual flexibility, or work platforms. Its political family does not reliably settle this question, so the position stays near the centre with broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": 22,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no registra una propuesta de Democracia Nacional sobre afiliación sindical. Su procedencia de organizaciones de extrema derecha permite inferir desconfianza hacia el pluralismo sindical más que apoyo a la afiliación universal obligatoria, aunque no acredita que proponga prohibir los sindicatos; por ello la incertidumbre es amplia.",
+      "justification_en": "The material records no Democracia Nacional proposal on union membership. Its origins in far-right organisations permit an inference of distrust toward union pluralism more than support for compulsory universal membership, but do not establish that it advocates banning unions; uncertainty is therefore broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": 8,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "No consta una posición del partido sobre prácticas sin remuneración ni voluntariado corporativo. La identidad nacionalista y de extrema derecha descrita no determina esa regulación juvenil, así que la ubicación es provisional y próxima al centro, con margen amplio hacia la prohibición y hacia la libertad de voluntariado.",
+      "justification_en": "No party position on unpaid internships or corporate volunteering is documented. The described nationalist and far-right identity does not determine this youth policy, so the placement is provisional and near the centre, with a broad margin toward both prohibition and freedom to volunteer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -24,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El nacionalismo identitario y los referentes de extrema derecha permiten inferir una inclinación limitada hacia proteger la economía nacional frente a la apertura irrestricta. Sin embargo, el material no documenta una política de autarquía ni propuestas comerciales concretas, de modo que la incertidumbre sigue siendo considerable.",
+      "justification_en": "Identitarian nationalism and the party's far-right reference points permit a limited inference of favouring protection of the national economy over unrestricted openness. However, the material documents neither autarky nor specific trade proposals, so considerable uncertainty remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -13,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La descripción no recoge una postura sobre transferencias individuales ni sobre el Ingreso Mínimo Vital. El nacionalismo de extrema derecha puede combinar protección social para parte de la población con restricciones de acceso, pero ese patrón de familia política no prueba la posición del partido sobre una ayuda perpetua.",
+      "justification_en": "The description gives no position on individual transfers or the Minimum Vital Income. Far-right nationalism can combine social protection for some groups with limits on eligibility, but that political-family pattern does not establish the party's view of a perpetual benefit.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": -27,
+      "margin_left": 38,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El nacionalismo económico asociado a esta familia política puede favorecer la producción nacional y la reindustrialización, lo que apunta débilmente hacia el polo industrial. El material no menciona turismo, empleo sectorial ni un programa económico, por lo que no permite atribuir al partido una propuesta concreta.",
+      "justification_en": "Economic nationalism associated with this political family can favour domestic production and reindustrialisation, pointing weakly toward the industrial pole. The material mentions no tourism policy, sectoral employment, or economic programme, so it cannot establish a concrete party proposal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "e6af563515124b20b1858039240091ad": {
+      "value": 48,
+      "margin_left": 29,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "El partido se describe como nacionalista identitario y de extrema derecha, rasgos que permiten inferir una mayor afinidad con la familia tradicional que con el reconocimiento del poliamor legal. El material no aporta declaraciones específicas sobre matrimonio o familias multiparentales, así que la posición no se lleva al extremo.",
+      "justification_en": "The party is described as identitarian nationalist and far-right, traits that support an inference of greater affinity with traditional family norms than with legal recognition of polyamory. The material offers no specific statements on marriage or multiparent families, so the position is not placed at an extreme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": -18,
+      "margin_left": 35,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su identidad de extrema derecha permite inferir cierta prioridad de seguridad y control, lo que podría favorecer herramientas de investigación como una base genética amplia. Ninguna fuente aportada señala una propuesta sobre ADN ni garantías para personas no condenadas, por lo que esta lectura es débil y abierta en ambos sentidos.",
+      "justification_en": "Its far-right identity permits an inference of some priority for security and control, which could favour investigative tools such as a broad DNA database. No supplied source identifies a DNA proposal or safeguards for people not convicted, so this reading is weak and open in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": -31,
+      "margin_left": 37,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La ubicación del partido en la extrema derecha permite inferir una preferencia relativa por autoridad y disciplina institucional frente a una objeción individual amplia. El material no especifica doctrina militar, obediencia debida ni objeción de conciencia, por lo que la inferencia es limitada y admite alternativas importantes.",
+      "justification_en": "The party's far-right positioning permits a relative inference of preference for authority and institutional discipline over broad individual objection. The material specifies no military doctrine, duty to obey, or conscientious objection policy, so the inference is limited and substantial alternatives remain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 43,
+      "margin_left": 34,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo identitario y su énfasis político en la nación hacen más plausible la soberanía militar nacional que la integración en un ejército federal europeo. Las fuentes aportadas no describen su posición sobre defensa común o estructuras militares europeas, por lo que el margen sigue siendo amplio.",
+      "justification_en": "Its identitarian nationalism and political emphasis on the nation make national military sovereignty more plausible than integration into a federal European army. The supplied sources do not describe its position on common defence or European military structures, so the margin remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -8,
+      "margin_left": 42,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No hay en el material una posición sobre gasto público durante una recesión. La familia nacionalista de extrema derecha puede combinar promesas de protección social con disciplina presupuestaria, sin que esos rasgos permitan deducir qué respuesta elegiría el partido; por eso la posición queda casi centrada.",
+      "justification_en": "The material gives no position on public spending during a recession. The far-right nationalist family can combine promises of social protection with budget discipline, and those traits do not show which response this party would choose; the placement therefore remains close to the centre.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": -39,
+      "margin_left": 34,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La etiqueta de extrema derecha permite inferir una preferencia por orden público y capacidad coercitiva del Estado frente a abolir las fuerzas de seguridad. No demuestra apoyo a un estado policial: el material no expone propuestas policiales ni límites a la autoridad, lo que deja incertidumbre en ambos lados.",
+      "justification_en": "The far-right label permits an inference of preference for public order and state coercive capacity over abolishing security forces. It does not demonstrate support for a police state: the material gives no policing proposals or limits on authority, leaving uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": 14,
+      "margin_left": 39,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no identifican una propuesta fiscal del partido. Aunque su familia política puede favorecer impuestos al servicio de un Estado nacional fuerte, eso no permite inferir ni tributación confiscatoria ni financiación voluntaria; la ubicación cercana al centro refleja la falta de evidencia específica.",
+      "justification_en": "The sources identify no party tax proposal. Although its political family may favour taxation to support a strong national state, that does not establish either confiscatory taxation or voluntary funding; the near-centre placement reflects the lack of specific evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -21,
+      "margin_left": 35,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "El nacionalismo identitario permite inferir escepticismo ante proyectos políticos globales y una preferencia relativa por limitar compromisos externos. La descripción no aporta posiciones sobre intervenciones militares, alianzas o aislamiento diplomático, por lo que no permite una conclusión fuerte sobre este eje.",
+      "justification_en": "Identitarian nationalism permits an inference of scepticism toward global political projects and a relative preference for limiting external commitments. The description gives no positions on military interventions, alliances, or diplomatic isolation, so it does not support a strong conclusion on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": -19,
+      "margin_left": 35,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El énfasis nacionalista hace plausible una crítica a la integración supranacional y cierta preferencia por recuperar competencias. El material no aclara si Democracia Nacional defiende salir de la Unión Europea, ni si favorecería una salida inmediata o negociada, así que la inferencia es débil y el margen amplio.",
+      "justification_en": "The nationalist emphasis makes criticism of supranational integration and some preference for recovering powers plausible. The material does not clarify whether Democracia Nacional supports leaving the European Union, or whether it would favour an immediate or negotiated exit, so the inference is weak and the margin broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "fb2fe90fec7d4711a8e1f3592b8ad16e": {
+      "value": 6,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no aportan una postura sobre la financiación de medios públicos, y la referencia concreta del eje pertenece a otro país. La identidad política del partido no basta para inferir una preferencia sobre ese canon; la ubicación próxima al centro tiene incertidumbre amplia en ambos sentidos.",
+      "justification_en": "The sources provide no position on funding public media, and the specific reference in this axis concerns another country. The party's political identity is insufficient to infer a preference on that licence fee; the near-centre placement carries broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": -24,
+      "margin_left": 37,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El nacionalismo de extrema derecha suele dar prioridad al control de fronteras, lo que permite inferir cierta afinidad con externalizar el procesamiento de asilo. El material no registra una propuesta de Democracia Nacional sobre asilo, terceros países o garantías procesales, así que la conclusión es provisional.",
+      "justification_en": "Far-right nationalism commonly prioritises border control, permitting an inference of some affinity with processing asylum claims abroad. The material records no Democracia Nacional proposal on asylum, third countries, or procedural safeguards, so the conclusion is provisional.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": -16,
+      "margin_left": 34,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La orientación de extrema derecha puede implicar mayor apoyo a medidas estatales de control y seguridad que a un anonimato absoluto. Sin embargo, las fuentes no describen su postura sobre identidad digital, privacidad o redes sociales, de modo que la posición es una inferencia débil con margen amplio.",
+      "justification_en": "The far-right orientation may imply greater support for state control and security measures than for absolute anonymity. However, the sources describe no position on digital identity, privacy, or social networks, making this a weak inference with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 37,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El énfasis en la identidad nacional permite inferir preferencia por reforzar la lengua común del Estado en la educación. El material no especifica su postura sobre enseñanza bilingüe, lenguas cooficiales o idiomas extranjeros, por lo que la ubicación hacia el idioma nacional no debe leerse como una propuesta acreditada.",
+      "justification_en": "The emphasis on national identity permits an inference of preference for strengthening the state's common language in education. The material specifies no position on bilingual teaching, co-official languages, or foreign languages, so placement toward the national language should not be read as a documented proposal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -9,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no ofrece propuestas sanitarias ni define el papel que el partido atribuye al Estado en la provisión de servicios. El nacionalismo de extrema derecha, por sí solo, no determina si prefiere gestión pública exclusiva o privatización mediante seguros; la posición queda cerca del centro y muy incierta.",
+      "justification_en": "The material offers no health proposals and does not define the role the party assigns to the state in service provision. Far-right nationalism alone does not determine whether it prefers exclusive public management or insurance-based privatisation; the position stays near the centre and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": -5,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No consta una posición sobre duración del mandato judicial ni sobre garantías de independencia. La identidad de extrema derecha no basta para deducir si el partido prioriza la inamovilidad o la revocación periódica de jueces, así que la ubicación se mantiene cerca del centro con amplia incertidumbre.",
+      "justification_en": "No position is documented on judicial tenure or safeguards for independence. A far-right identity is insufficient to infer whether the party prioritises irremovability or periodic revocation of judges, so the placement remains near the centre with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 7,
+      "margin_left": 41,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan cajas de botín, regulación del juego ni libertades comerciales en videojuegos. Ningún rasgo documentado de la trayectoria o familia política permite resolver esta cuestión concreta; la posición casi central expresa falta de evidencia y conserva un margen amplio a ambos lados.",
+      "justification_en": "The sources mention no loot boxes, gambling regulation, or commercial freedoms in video games. No documented trait of the party's record or political family settles this specific question; the near-centre placement reflects missing evidence and retains a broad margin on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

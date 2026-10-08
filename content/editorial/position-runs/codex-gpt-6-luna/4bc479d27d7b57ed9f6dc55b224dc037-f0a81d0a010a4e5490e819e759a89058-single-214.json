@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen a Democracia Nacional como un partido de extrema derecha, pero no documentan una postura sobre la prohibición del telemarketing ni sobre la libertad comercial telefónica. Esa clasificación política, por sí sola, no permite inferir con fiabilidad una preferencia en este asunto; por ello la posición queda cerca del centro y el margen es amplio.",
+      "justification_en": "The sources describe National Democracy as a far-right party, but do not document a position on banning telemarketing or on telephone commercial freedom. That political classification alone does not reliably establish a preference on this issue, so the position remains near the midpoint with a broad margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

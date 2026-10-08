@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya la democracia representativa y las elecciones periódicas, como se evidencia en su participación en elecciones autonómicas, generales y locales desde su fundación en 1993, manteniendo el gobierno de Canarias mediante procesos electorales y mociones de censura dentro del marco constitucional. No defiende la eliminación de elecciones ni la democracia directa como sistema primario, sino que opera dentro de las instituciones democráticas españolas, lo que indica una posición intermedia entre la ausencia de elecciones y la democracia directa.",
+      "justification_en": "The Canarian Coalition supports representative democracy and periodic elections, as shown by its continuous participation in regional, national, and local elections since its founding in 1993, maintaining power in the Canary Islands through electoral processes and constitutional motions of no confidence. It does not advocate for abolishing elections or for direct democracy as a primary system, but operates within Spain’s democratic institutions, indicating an intermediate position between no elections and direct democracy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

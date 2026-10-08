@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b661dacb304439e885940ed3a39f699": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendió políticas fiscales moderadas, evitando tanto la confiscación total de herencias como su exención completa. Durante el periodo de Jordi Pujol, se mantuvo un enfoque equilibrado en la tributación sucesoria, alineado con el modelo autonómico español que permitía ciertas bonificaciones pero no la eliminación total del impuesto. Esto refleja su posición de centro-derecha fiscal, favorable a la propiedad privada pero dentro de un marco de contribución solidaria.",
+      "justification_en": "Convergence and Union upheld moderate fiscal policies, rejecting both total confiscation and full tax exemption of inheritances. Under Jordi Pujol’s leadership, it maintained a balanced approach to inheritance taxation, consistent with the Spanish autonomous model allowing certain deductions but not abolishing the tax entirely. This reflects its centre-right fiscal stance, supportive of private property but within a framework of solidarity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad se posicionó a favor de una mayor transparencia fiscal y cooperación con las autoridades estatales en materia de lucha contra el fraude, especialmente durante sus acuerdos de gobernabilidad con gobiernos nacionales. Aunque respetaba la privacidad financiera, CiU apoyó mecanismos de intercambio de información y control del patrimonio, alineándose con estándares europeos de cooperación fiscal, lo que indica una preferencia por la trazabilidad sobre el secreto absoluto.",
+      "justification_en": "The entity favoured greater fiscal transparency and cooperation with state authorities in combating fraud, particularly during its governability agreements with national governments. While respecting financial privacy, CiU supported information exchange mechanisms and asset monitoring, aligning with European standards of fiscal cooperation, indicating a preference for traceability over absolute secrecy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una posición moderada respecto a la tributación de los ingresos por alquiler, evitando tanto el gravamen elevado como la exención total. Su enfoque buscaba equilibrar el acceso a la vivienda con la sostenibilidad de las finanzas autonómicas, aplicando tipos impositivos intermedios y permitiendo ciertas deducciones vinculadas a la rehabilitación o alquiler social, sin llegar a la exención plena ni a la penalización excesiva.",
+      "justification_en": "Convergence and Union held a moderate stance on rental income taxation, avoiding both high taxation and total exemption. Its approach aimed to balance housing access with the sustainability of autonomous finances, applying intermediate tax rates and allowing certain deductions linked to rehabilitation or social renting, without reaching full exemption or excessive penalisation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "59cc433959e443a09d05011242661886": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU defendió claramente la generalización del sistema del Concierto o Cupo, rechazando la igualdad fiscal jacobina. Su posición fue consistentemente a favor de un modelo confederal de financiación autonómica, como se evidenció en sus negociaciones con gobiernos estatales y en su apoyo a modelos de financiación diferenciada para Cataluña, buscando mayor autonomía fiscal frente a la intervención centralista.",
+      "justification_en": "Convergence and Union clearly favoured the generalization of the Agreement or Quota system, rejecting Jacobin fiscal equality. Its position was consistently in favour of a confederal model of autonomous financing, as evidenced in its negotiations with central governments and its support for differentiated financing models for Catalonia, seeking greater fiscal autonomy vis-à-vis centralist intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La coalición respaldó mecanismos de cooperación fiscal internacional y se opuso a la competencia fiscal desenfrenada que favorezca los paraísos fiscales. Durante su participación en la gobernabilidad de España, CiU apoyó estándares de transparencia y échange d'informations, alineándose con iniciativas europeas contra la evasión fiscal, lo que indica una preferencia por la cooperación sobre la competencia desleal en materia fiscal.",
+      "justification_en": "The coalition supported international fiscal cooperation mechanisms and opposed unbridled fiscal competition favouring tax havens. During its role in Spain’s governability, CiU backed transparency standards and information exchange, aligning with European initiatives against tax evasion, indicating a preference for cooperation over unfair fiscal competition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU se opuso a la expansión de regímenes como el 'Non-Dom' que facilitan la atracción de residentes extranjeros mediante regímenes fiscales privilegiados. Su modelo de financiación autonómica se basó en la solidaridad y la equidad interna, rechazando crear ventajas competitivas mediante regímenes especiales para no residentes, alineándose con principios de justicia fiscal y cohesión social dentro de su proyecto autonómico.",
+      "justification_en": "Convergence and Union opposed the expansion of regimes such as 'Non-Dom' that facilitate attracting foreign residents through privileged tax regimes. Its autonomous financing model was based on solidarity and internal equity, rejecting competitive advantages via special regimes for non-residents, aligning with principles of tax justice and social cohesion within its autonoman project.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": 25,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad rechazó tanto el impuesto único sobre la tierra al estilo georgista como la eliminación total de cargas tributarias sobre la propiedad. Apoyó un sistema equilibrado de impuestos sobre la propiedad, incluyendo el IBI y otros tributos locales, con ciertos bonificaciones pero sin abolir su contribución al financiamiento de servicios públicos locales, reflejando una posición moderada y pragmática en fiscalidad inmobiliaria.",
+      "justification_en": "The entity rejected both a georgist-style single land tax and the total elimination of property tax burdens. It supported a balanced property taxation system, including the IBI and other local taxes, with certain deductions but without abolishing its contribution to funding local public services, reflecting a moderate and pragmatic stance on real estate taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU favoreció claramente un impuesto progresivo basado en el valor catastral actual (similar al Council Tax) frente al impuesto de capitación. Su modelo de financiación local rechazó la tasación fija por cabeza, considerada regresiva, y apoyó sistemas que atenúan la carga según la capacidad económica, alineándose con principios de equidad y progresividad en la tributación local, tal como se aplicó en Cataluña durante su periodo de gobierno.",
+      "justification_en": "Convergence and Union clearly favoured a progressive tax based on current cadastral value (similar to Council Tax) over a poll tax. Its local financing model rejected flat per-capita taxation, considered regressive, and supported systems that alleviate the burden according to economic capacity, aligning with principles of equity and progressivity in local taxation, as applied in Catalonia during its period in office.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

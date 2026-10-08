@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía una izquierda abertzale con raíces en movimientos sociales y okupas, favoreciendo la toma directa de espacios y resistiendo desahucios mediante acciones colectivas, lo que indica una preferencia por mecanismos que faciliten el desalojo administrativo rápido frente a garantías judiciales extensas.",
+      "justification_en": "Herri Batasuna defended a left-wing abertzale stance rooted in social movements and squatting, favoring direct action to occupy spaces and resist evictions through collective means, indicating a preference for mechanisms enabling swift administrative eviction over extensive judicial guarantees.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La organización mantuvo vínculos con ETA y apoyó la lucha armada, justificando el uso de violencia política y rechazando límites al empleo de la fuerza por parte de movimientos de liberación, lo que implica una posición favorable a autorizar proyectiles de impacto y agentes químicos en contextos de confrontación.",
+      "justification_en": "The organization maintained ties with ETA and supported armed struggle, justifying political violence and rejecting limits on the use of force by liberation movements, implying a favorable stance toward authorizing impact projectiles and chemical agents in confrontation contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna veía a la policía española como una fuerza de ocupación y represión al servicio del Estado español y de intereses contrainsurgentes, oponiéndose frontalmente a cualquier forma de policialización cercana y desarmada, prefiriendo la ausencia de policía o su confrontación directa.",
+      "justification_en": "Herri Batasuna viewed the Spanish police as an occupying and repressive force serving the Spanish state and counterinsurgent interests, opposing any form of community-based unarmed policing and preferring either absence of police or direct confrontation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyaba la defensa armada de espacios sociales y políticos frente a la represión estatal, considerando legítima la resistencia violenta sin deber de retirada, alineándose con una interpretación expansiva de la defensa legítima similar a la Doctrina del Castillo.",
+      "justification_en": "The entity supported armed defense of social and political spaces against state repression, considering violent resistance legitimate without a duty to retreat, aligning with an expansive interpretation of legitimate defense akin to the Castle Doctrine.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como organización de izquierda abertzale crítica con el capitalismo y el Estado español, Herri Batasuna se oponía a la privatización de funciones penitenciarias vista como extensión de la lógica neoliberal y represiva, aunque no existen registros explícitos de su posición sobre cárceles privadas.",
+      "justification_en": "As a left-wing abertzale organization critical of capitalism and the Spanish state, Herri Batasuna opposed the privatization of penitentiary functions seen as an extension of neoliberal and repressive logic, though no explicit records exist of its stance on private prisons.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna rechazó el monopolio de la violencia legítima por el Estado español y apoyó estructuras de autodefensa y seguridad popular, considerando legítimas formas de protección comunitaria fuera del control policial estatal, especialmente en contextos de conflicto.",
+      "justification_en": "Herri Batasuna rejected the Spanish state's monopoly on legitimate violence and supported self-defense and popular security structures, considering community-based protection outside state police control as legitimate, particularly in conflict contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Aunque la entidad valoraba la privacidad y se opuso a formas de vigilancia estatal asociadas a la lucha contra ETA, su énfasis en la transparencia interna de movimientos de liberación y la coordinación política no permite inferir una posición clara sobre vigilancia biométrica masiva versus anonimato total.",
+      "justification_en": "Although the entity valued privacy and opposed state surveillance associated with the fight against ETA, its emphasis on internal transparency in liberation movements and political coordination does not allow inferring a clear stance on mass biometric surveillance versus total anonymity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": -65,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna denunció repetidamente las identificaciones policiales arbitrarias y los registros preventivos como herramientas de represión política contra el movimiento vasco, apoyando el derecho a negarse a la identificación en contextos de protesta o control migratorio interno.",
+      "justification_en": "Herri Batasuna repeatedly denounced arbitrary police identifications and preventive searches as tools of political repression against the Basque movement, supporting the right to refuse identification in contexts of protest or internal migration control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

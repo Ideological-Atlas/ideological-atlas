@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de vivienda que favorecían la colaboración público-privada y la incentivación de la construcción protegida sin intervenir directamente en los precios de alquiler, priorizando la oferta sobre el control estricto, como se desprende de su enfoque liberal y moderado en materia económica durante la década de los ochenta.",
+      "justification_en": "The CDS supported housing policies favoring public-private collaboration and incentivizing protected construction without direct intervention in rental prices, prioritizing supply over strict control, as inferred from its liberal and moderate economic approach during the eighties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró una actitud favorable hacia la regulación técnica y de seguridad de los productos, incluyendo aspectos de durabilidad y reparabilidad, especialmente en sus propuestas de consumo responsable y defensa de usuarios, lo que sugiere una inclinación hacia facilitar el derecho a reparar frente a protecciones absolutas de propiedad intelectual.",
+      "justification_en": "The CDS showed a favorable attitude toward technical and safety product regulation, including durability and repairability, particularly in its proposals on responsible consumption and consumer defense, suggesting an inclination to facilitate the right to repair over absolute intellectual property protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición claramente a favor del Sistema Métrico Decimal, heredada del consenso político y técnico español desde la transición, sin mostrar jamás apoyo a medidas que reintrodujeran el Sistema Imperial, alineándose con estándares europeos e internacionales vigentes.",
+      "justification_en": "The CDS maintained a clearly favorable position toward the Decimal Metric System, inherited from the Spanish political and technical consensus since the transition, never showing support for measures reintroducing the Imperial System, aligning with prevailing European and international standards.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una postura moderada frente al juego, apoyando la regulación y el control público de las actividades de apuestas para prevenir efectos sociales negativos, pero sin prohibirlas totalmente, favoreciendo un marco legal que permitiera su funcionamiento bajo supervisión, según sus principios de ordenamiento liberal y responsabilidad social.",
+      "justification_en": "The CDS defended a moderate stance on gambling, supporting regulation and public control of betting activities to prevent negative social effects, but without total prohibition, favoring a legal framework allowing operation under supervision, in line with its liberal ordering and social responsibility principles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó garantías legales mínimas para los consumidores, alineándose con la normativa comunitaria europea de la época, pero impulsó además iniciativas de calidad y seguridad que superaban lo estrictamente contractual, especialmente en sectores como electrodomésticos y automóviles, reflejando un equilibrio entre protección mínima y mejora voluntaria.",
+      "justification_en": "The CDS supported minimum legal guarantees for consumers, aligning with contemporary European Community legislation, but also promoted quality and safety initiatives exceeding strict contractual requirements, especially in home appliances and automobiles, reflecting a balance between minimum protection and voluntary improvement.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 15,
+      "margin_left": 25,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS no mostró oposición de principio al telemarketing como herramienta comercial, considerando legítimo su uso dentro de límites razonables y respetuosos con la privacidad, favoreciendo la autorregulación y códigos de conducta frente a prohibiciones totales, según su enfoque liberal en materia de actividad económica y comunicación comercial.",
+      "justification_en": "The CDS did not show principled opposition to telemarketing as a commercial tool, considering its legitimate use within reasonable and privacy-respecting limits, favoring self-regulation and codes of conduct over total bans, according to its liberal approach to economic activity and commercial communication.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó el etiquetado nutricional como medida informativa útil para el consumidor, pero prefirió enfoques basados en la claridad y la educación nutricional frente a sistemas obligatorios de semáforo, considerando que la información voluntaria bien diseñada podía ser eficaz sin imponer cargas excesivas a los productores, según su enfoque de consenso y eficacia regulatoria.",
+      "justification_en": "The CDS supported nutritional labeling as a useful consumer information measure, but preferred approaches based on clarity and nutritional education over mandatory traffic-light systems, considering that well-designed voluntary information could be effective without imposing excessive burdens on producers, in line with its consensus and regulatory effectiveness approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró preocupación por prácticas comerciales que acortaban deliberadamente la vida útil de los productos, considerando necesario combatir la obsolescencia programada mediante medidas de transparencia y responsabilidad del productor, aunque sin llegar a proponerla como delito penal, favoreciendo sanciones administrativas y civiles dentro de un marco de protección al consumidor.",
+      "justification_en": "The CDS showed concern over commercial practices deliberately shortening product lifespan, considering it necessary to combat planned obsolescence through transparency and producer responsibility measures, though without proposing it as a criminal offense, favoring administrative and civil sanctions within a consumer protection framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

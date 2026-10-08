@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "39f74610e713487ab416996dd7e21ec3": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras del Gobierno de José María Aznar, que permitieron la incorporación de España al euro, y colaboró con gobiernos del PP y PSOE para formar gobierno estatal, mostrando una posición favorable al mercado y reformas económicas liberales. Esta alineación con políticas de liberalización económica y apoyo a gobiernos de centro-derecha sitúa al partido en un punto alto del eje, aunque no extremo, pues también buscó acuerdos transversales y no promovió una agenda abiertamente neoliberal en todos los ámbitos.",
+      "justification_en": "The party supported liberalizing measures under José María Aznar's government that enabled Spain's adoption of the euro, and collaborated with both PP and PSOE governments at the state level to facilitate governance, indicating a pro-market, economically liberal stance. This alignment with economic liberalization and support for center-right governments places the party high on the axis, though not extreme, as it also pursued cross-sectoral agreements and did not consistently promote an openly neoliberal agenda across all areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

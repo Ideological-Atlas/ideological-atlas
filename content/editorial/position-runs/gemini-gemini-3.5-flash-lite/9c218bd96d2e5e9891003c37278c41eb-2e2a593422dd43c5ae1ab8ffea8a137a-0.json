@@ -1,0 +1,102 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0de03c224ff346f4b5a15582d2b9180f": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad, de carácter separatista y socialista revolucionario, se organizaba mediante una rígida estructura paramilitar y jerárquica con férrea disciplina interna y exigencia de entrega total a su causa armada, lo cual se aleja radicalmente de los principios liberales de libertades civiles y autonomía individual que se recogen en el polo derecho del eje.",
+      "justification_en": "The entity, of a separatist and revolutionary socialist nature, was organized through a rigid paramilitary and hierarchical structure with strict internal discipline and a demand for total dedication to its armed cause, which is radically removed from the liberal principles of civil liberties and individual autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como organización que se proclamaba explícitamente socialista y anticapitalista, su ideario político abogaba por la colectivización y la ruptura con los modelos de acumulación de riqueza privada, situándose ideológicamente en contra de la transmisión exclusiva de patrimonios familiares.",
+      "justification_en": "As an organization that explicitly proclaimed itself socialist and anti-capitalist, its political ideology advocated for collectivization and a break with private wealth accumulation models, standing ideologically against the exclusive transmission of family estates.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material factual provisto no contiene menciones directas a las escalas salariales aplicadas a la juventud en el marco de una economía laboral formal, ya que el grupo operaba principalmente en la clandestinidad y la actividad armada, por lo que la estimación se deduce de su adscripción general a los marcos del socialismo abertzale.",
+      "justification_en": "The provided factual material contains no direct mentions of wage scales applied to youth within the framework of a formal labor economy, as the group operated primarily in clandestineness and armed activity, meaning the estimation is inferred from its general adherence to abertzale socialism frameworks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna"
+      ]
+    },
+    "3d3f8cb0b16944888d7d839a46f2ccfe": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Aunque no existen documentos específicos sobre deuda estudiantil en el corpus, el posicionamiento anticapitalista general de la izquierda abertzale y de la organización armada apunta hacia una desmercantilización de la educación superior, inclinándose hacia el alivio o supresión de cargas financieras universitarias.",
+      "justification_en": "Although there are no specific documents on student debt in the corpus, the general anti-capitalist stance of the abertzale left and the armed organization points towards the decommodification of higher education, leaning towards the relief or suppression of university financial burdens.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "6dd2a5bcaef84653a406748ee411208c": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El material no aborda políticas públicas específicas sobre movilidad académica internacional o programas de intercambio juvenil, centrando su relato en la confrontación política y armada, lo que deja esta dimensión fuera de su doctrina oficial documentada.",
+      "justification_en": "The material does not address specific public policies on international academic mobility or youth exchange programs, focusing its narrative on political and armed confrontation, which leaves this dimension outside its documented official doctrine.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna"
+      ]
+    },
+    "818e7026f4e043fb8099abde10e77227": {
+      "value": -40,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Enmarcada en corrientes de izquierda radical que demandaban intervención estatal y socialización de recursos, su doctrina implícitamente rechazaría el libre mercado inmobiliario sin regulación, aunque el foco de la entidad residía en la autodeterminación territorial más que en medidas sectoriales de vivienda juvenil.",
+      "justification_en": "Framed within radical left currents demanding state intervention and resource socialization, its doctrine would implicitly reject unregulated real estate free markets, although the entity's focus lay on territorial self-determination rather than sectoral youth housing measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Las fuentes disponibles detallan su actividad política, violenta y su vinculación con redes de expresión cultural y abertzale a través de infraestructuras propias (como locales y eventos populares), pero no tratan medidas administrativas universales de bonos culturales para jóvenes.",
+      "justification_en": "The available sources detail its political and violent activity and its connection with cultural and abertzale expression networks through its own infrastructures, but do not address universal administrative cultural bonus measures for youth.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La entidad surgió a partir de una escisión de organizaciones juveniles y mantuvo un componente generacional joven muy activo en su base militante, pero su discurso y estrategia general no priorizaban las disputas presupuestarias entre colectivos generacionales del Estado al que se oponían.",
+      "justification_en": "The entity emerged from a split of youth organizations and maintained a very active young generational component in its militant base, but its general discourse and strategy did not prioritize budgetary disputes between generational groups of the state it opposed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

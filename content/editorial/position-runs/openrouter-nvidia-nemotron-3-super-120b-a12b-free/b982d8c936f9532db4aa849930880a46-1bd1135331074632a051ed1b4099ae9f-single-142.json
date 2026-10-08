@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "916d62330d3046939f84497d096be5ba": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos socialistas y populares en España, lo que indica una postura favorable al diálogo y la negociación en conflictos laborales, sin llegar a posicionarse claramente a favor de la huelga irrestrict ni prohibirla. En su etapa de gobierno en Cataluña, mantuvo relaciones institucionales con sindicatos y patronal, priorizando la estabilidad sobre la confrontación. Esto sugiere una posición moderada a favor de regulaciones equilibradas, pero con tendencia a aceptar limitaciones razonables al derecho de huelga en interés de la gobernabilidad.",
+      "justification_en": "The party supported both socialist and popular governments in Spain, indicating a favorable stance toward dialogue and negotiation in labor conflicts, without clearly positioning itself in favor of unrestricted strikes or banning them. During its period in government in Catalonia, it maintained institutional relations with trade unions and employers' organizations, prioritizing stability over confrontation. This suggests a moderate position favoring balanced regulations, but with a tendency to accept reasonable limitations on the right to strike in the interest of governability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

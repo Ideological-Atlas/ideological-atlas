@@ -1,0 +1,117 @@
+{
+  "profile_uuid": "5529c23cf5e85d37aa65321c21e81a51",
+  "entity_uuid": "ca3f63a32ba05944a6e66dd9985d1a5e",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -20,
+      "margin_left": 38,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "La UGT se describe como un sindicato obrero que evolucionó hacia una orientación socialdemócrata, rasgos compatibles con apoyar ayudas públicas a las familias. No consta aquí una postura específica sobre incentivos por nacimiento, por lo que la inferencia es débil y el margen es amplio.",
+      "justification_en": "UGT is described as a workers’ union that evolved toward a social-democratic orientation, traits compatible with supporting public assistance for families. The material gives no specific position on birth incentives, so this is a weak inference and the uncertainty margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -28,
+      "margin_left": 42,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "Su orientación socialdemócrata y su defensa histórica de los trabajadores permiten inferir cierta preferencia por proteger el poder adquisitivo de las pensiones, en vez de limitarlas a los precios. No hay evidencia sobre la regla británica concreta, así que la posición es indirecta y muy incierta.",
+      "justification_en": "Its social-democratic orientation and historic worker advocacy support an inference in favour of protecting pension purchasing power rather than limiting increases to prices. There is no evidence about the specific British rule, so this position is indirect and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -48,
+      "margin_left": 34,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Como sindicato obrero de orientación socialdemócrata, la UGT parece más compatible con preservar y mejorar los ingresos de jubilación que con una congelación nominal. El material no recoge una propuesta propia sobre actualización de pensiones, por lo que queda una incertidumbre considerable.",
+      "justification_en": "As a social-democratic workers’ union, UGT appears more aligned with preserving and improving retirement incomes than with a nominal freeze. The material does not record a union position on pension uprating, leaving substantial uncertainty around this inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -30,
+      "margin_left": 44,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La trayectoria de la UGT como organización sindical ligada a la defensa de los trabajadores encaja mejor con garantías legales que protejan a las personas consumidoras que con depender solo de acuerdos contractuales. No se documenta una postura sobre servicios turísticos, de modo que la inferencia es tentativa.",
+      "justification_en": "UGT’s history as a union devoted to defending workers fits better with legal safeguards for consumers than with relying only on contractual terms. No position on tourism services is documented, so this is a tentative inference with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 8,
+      "margin_left": 45,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La UGT representa a trabajadores y trabajadoras, incluidos quienes pertenecen a la función pública, lo que podría inclinarla ligeramente a evitar demandas personales por actuaciones profesionales. El material no aborda la responsabilidad civil individual ni la inmunidad, así que apenas permite inferir una preferencia.",
+      "justification_en": "UGT represents workers, including public employees, which could incline it slightly toward shielding them from personal civil claims over professional conduct. The material does not address individual civil liability or immunity, so it offers little basis for inferring a preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "http://www.ugt.es"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -36,
+      "margin_left": 43,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La orientación socialdemócrata de la UGT es compatible con una fiscalidad que contribuya a financiar servicios y protección social, antes que con eximir por completo los ingresos del alquiler. No hay información sobre su propuesta tributaria concreta ni sobre este tipo de ingresos, así que la inferencia es incierta.",
+      "justification_en": "UGT’s social-democratic orientation is compatible with taxation that helps fund services and social protection rather than fully exempting rental income. The material gives no specific tax proposal and says nothing about this income category, so the inference remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -55,
+      "margin_left": 36,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Por su tradición socialista y su orientación socialdemócrata, la UGT parece más compatible con gravar los beneficios empresariales para sostener objetivos colectivos que con eximirlos. El material no ofrece una propuesta concreta sobre tipos o exenciones, por lo que hay incertidumbre sobre la intensidad de esa preferencia.",
+      "justification_en": "Given its socialist tradition and social-democratic orientation, UGT appears more compatible with taxing corporate profits to support collective aims than with exempting them. The material offers no specific proposal on rates or exemptions, leaving uncertainty about the strength of this inferred preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 20,
+      "margin_left": 52,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "La tradición socialista e internacionalista vinculada históricamente a la UGT permite inferir una inclinación leve hacia una solución que incluya la autodeterminación saharaui. Las fuentes aportadas no describen una postura de la organización sobre el Sáhara Occidental, así que la inferencia es muy incierta.",
+      "justification_en": "The socialist and internationalist tradition historically associated with UGT permits a slight inference in favour of a settlement that includes Sahrawi self-determination. The supplied sources do not describe the union’s position on Western Sahara, so this inference is highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -42,
+      "margin_left": 39,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La UGT es una organización sindical obrera de orientación socialdemócrata, una familia política generalmente compatible con financiar actividades de interés público. El material no menciona el deporte ni una propuesta de financiación, por lo que la preferencia por fondos públicos es inferida y conserva un margen amplio.",
+      "justification_en": "UGT is a social-democratic workers’ union, a political tradition generally compatible with funding activities of public interest. The material does not mention sport or a funding proposal, so support for public funding is inferred and retains a broad uncertainty margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_General_de_Trabajadores",
+        "https://en.wikipedia.org/wiki/Unión_General_de_Trabajadores"
+      ]
+    }
+  }
+}

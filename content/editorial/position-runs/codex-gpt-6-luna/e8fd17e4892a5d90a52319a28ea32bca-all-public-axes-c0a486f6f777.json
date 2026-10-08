@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "67c9a2d607a053ef87279b0dad4c75bd",
+  "entity_uuid": "e8fd17e4892a5d90a52319a28ea32bca",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": -27,
+      "margin_left": 24,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La remuneración según esfuerzo y sacrificio favorece vincular la recompensa al trabajo, pero el material no declara que las prestaciones sociales deban condicionarse a trabajar. La inferencia hacia la condición laboral es débil y deja amplia incertidumbre.",
+      "justification_en": "Remuneration according to effort and sacrifice favours linking reward to work, but the material does not say that social benefits should be conditional on working. The inference towards work conditions is weak and leaves substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La propuesta defiende equidad, solidaridad y autogestión, pero no aborda ayudas por nacimiento ni políticas demográficas. Esos valores no permiten inferir una preferencia concreta sobre incentivos públicos a la natalidad.",
+      "justification_en": "The proposal supports equity, solidarity and self-management, but does not address birth grants or demographic policy. Those values do not support a specific inference about public birth incentives.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -34,
+      "margin_left": 28,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su énfasis en equidad y remuneración equitativa es compatible con proteger el poder adquisitivo de las pensiones, lo que inclina hacia mantener una actualización generosa. La propuesta no fija reglas de pensiones ni se refiere al sistema británico.",
+      "justification_en": "Its emphasis on equity and equitable remuneration is consistent with protecting pensioners’ purchasing power, suggesting support for generous uprating. The proposal sets no pension rules and makes no reference to the British system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -49,
+      "margin_left": 26,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La prioridad que la propuesta concede a la equidad y a una distribución aceptable respalda preservar el valor real de las pensiones frente a una congelación nominal. No especifica una política de pensiones ni el nivel de actualización preferido.",
+      "justification_en": "The proposal’s priority on equity and acceptable distribution supports preserving the real value of pensions rather than freezing them in nominal terms. It does not specify a pension policy or a preferred uprating level.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -31,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La solidaridad y la equidad que orientan el modelo sugieren favorecer garantías legales para proteger a consumidores frente a desequilibrios contractuales. El material no trata de turismo ni establece una postura sobre el alcance de esas garantías.",
+      "justification_en": "The model’s emphasis on solidarity and equity suggests favouring legal guarantees that protect consumers from contractual imbalances. The material does not discuss tourism or establish a position on the scope of those guarantees.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La propuesta documenta valores de equidad, diversidad y autogestión, pero no trata de violencia de pareja ni de regímenes jurídicos diferenciados por sexo. Esos principios no resuelven la elección entre las dos alternativas legales.",
+      "justification_en": "The proposal documents values of equity, diversity and self-management, but does not address intimate partner violence or sex-specific legal regimes. Those principles do not settle the choice between the two legal approaches.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 35,
+      "margin_left": 37,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La autogestión y el rechazo de jerarquías económicas excesivas son compatibles con garantías procesales antes de privar a alguien de su vivienda. El material no formula una política de desalojo, por lo que la preferencia por autorización judicial es inferida.",
+      "justification_en": "Self-management and opposition to excessive economic hierarchy are consistent with procedural safeguards before depriving someone of housing. The material states no eviction policy, so support for prior judicial authorisation is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 47,
+      "margin_left": 35,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La economía participativa se describe como una visión económica anarquista que prioriza la autogestión y limita la jerarquía. Ese rasgo sugiere cautela ante medios coercitivos de dispersión, aunque no consta una postura expresa sobre equipos policiales.",
+      "justification_en": "Participatory economics is described as an anarchist economic vision that prioritises self-management and limits hierarchy. This suggests caution towards coercive crowd-control methods, although no explicit position on police equipment is given.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 42,
+      "margin_left": 35,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La autogestión y la rendición de cuentas en decisiones colectivas son compatibles con que los agentes respondan por actuaciones ilícitas. La propuesta no aborda responsabilidad civil de funcionarios, de modo que la inclinación hacia la responsabilidad personal es una inferencia limitada.",
+      "justification_en": "Self-management and accountability in collective decisions are consistent with officers being answerable for unlawful conduct. The proposal does not address civil liability for public officers, so support for personal liability remains a limited inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 57,
+      "margin_left": 32,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Los consejos de trabajadores y consumidores toman decisiones de forma participativa y autogestionada, lo que favorece la legitimidad de la participación frente a la designación tecnocrática. La propuesta económica no define cómo seleccionar un poder ejecutivo estatal.",
+      "justification_en": "Workers’ and consumers’ councils make decisions participatively and through self-management, favouring legitimacy through participation over technocratic appointment. The economic proposal does not define how a state executive should be selected.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -24,
+      "margin_left": 23,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La toma de decisiones participativa y la autogestión sugieren ampliar la inclusión en la vida democrática, lo que inclina moderadamente hacia reducir la edad mínima. El material no menciona edad electoral ni formula una regla para votar.",
+      "justification_en": "Participatory decision-making and self-management suggest widening inclusion in democratic life, which moderately favours lowering the voting age. The material does not mention voting age or set a rule for eligibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 58,
+      "margin_left": 29,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "La propuesta cuestiona la asignación de mercado y prioriza equidad, necesidades sociales y planificación participativa; esos rasgos son más compatibles con sostener o ampliar la acción pública ante una recesión. No describe una regla presupuestaria anticíclica concreta.",
+      "justification_en": "The proposal challenges market allocation and prioritises equity, social needs and participatory planning; these traits are more consistent with sustaining or expanding public action during a recession. It sets no specific countercyclical budget rule.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -39,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La crítica a la propiedad privada capitalista y la prioridad de una distribución equitativa hacen más plausible gravar los ingresos derivados de la propiedad inmobiliaria que eximirlos. No se especifican impuestos sobre alquileres ni un régimen de vivienda.",
+      "justification_en": "Criticism of capitalist private property and the priority given to equitable distribution make taxing income derived from property more plausible than exempting it. The material specifies neither rental taxation nor a housing regime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -68,
+      "margin_left": 24,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La economía participativa propone propiedad colectiva de los medios de producción y una distribución basada en equidad, en tensión con la exención de beneficios empresariales. No establece una tasa tributaria ni aclara cómo trataría empresas fuera de ese sistema.",
+      "justification_en": "Participatory economics proposes collective ownership of the means of production and distribution based on equity, which sits uneasily with exempting corporate profits. It sets no tax rate and does not clarify treatment of firms outside that system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 17,
+      "margin_left": 44,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La autogestión y el federalismo documentados son compatibles con que las comunidades decidan su futuro político, lo que ofrece una inclinación débil hacia una consulta que permita la independencia. El material no aborda el Sáhara Occidental ni el principio de autodeterminación territorial.",
+      "justification_en": "The documented commitments to self-management and federalism are consistent with communities deciding their political future, weakly favouring a referendum that includes independence. The material does not address Western Sahara or territorial self-determination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -42,
+      "margin_left": 36,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La propiedad colectiva y el compromiso con la equidad sugieren que el acceso al deporte no debería depender exclusivamente de financiación privada. La propuesta no contiene una política deportiva ni indica qué servicios deberían recibir financiación pública.",
+      "justification_en": "Collective ownership and a commitment to equity suggest that access to sport should not depend exclusively on private funding. The proposal contains no sports policy and does not say which services should receive public funding.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -11,
+      "margin_left": 43,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La propuesta promueve diversidad, igualdad y participación, valores que pueden ser compatibles con una ciudadanía inclusiva por nacimiento en el territorio. Sin embargo, no trata de nacionalidad, migración ni reglas de adquisición de ciudadanía, así que la inferencia es muy incierta.",
+      "justification_en": "The proposal promotes diversity, equality and participation, values that may be consistent with inclusive citizenship by birth in the territory. However, it does not address nationality, migration or citizenship rules, so the inference is highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El federalismo y la diversidad figuran entre los rasgos compatibles con la propuesta, pero no se refiere a educación, lenguas regionales ni lenguas estatales. No hay base suficiente para preferir una lengua vehicular sobre la otra.",
+      "justification_en": "Federalism and diversity are among the traits compatible with the proposal, but it does not address education, regional languages or state languages. There is not enough basis to favour one language of instruction over the other.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -46,
+      "margin_left": 34,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La equidad, la solidaridad y la distribución según necesidades apuntan a limitar barreras económicas para acceder a servicios esenciales, lo que favorece atención sin copago directo. La propuesta no define un sistema sanitario ni detalla su financiación.",
+      "justification_en": "Equity, solidarity and distribution according to needs point towards limiting financial barriers to essential services, favouring care without direct co-payments. The proposal does not define a healthcare system or specify how it would be funded.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -78,
+      "margin_left": 18,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La equidad, la solidaridad y el valor explícito de la diversidad respaldan garantizar igualdad de derechos con independencia de la pertenencia a una minoría. El material expresa esos principios, aunque no desarrolla medidas jurídicas concretas para cada grupo.",
+      "justification_en": "Equity, solidarity and the explicit value placed on diversity support guaranteeing equal rights regardless of minority status. The material states these principles, although it does not set out specific legal measures for each group.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -32,
+      "margin_left": 36,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La autogestión y la autonomía personal presentes en la visión libertaria son compatibles con reconocer la declaración de la persona sin exigir diagnóstico. La propuesta económica no formula posiciones sobre identidad de género ni sobre registros civiles.",
+      "justification_en": "Self-management and personal autonomy in the libertarian vision are consistent with recognising a person’s declaration without requiring a diagnosis. The economic proposal states no position on gender identity or civil registration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 66,
+      "margin_left": 28,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La equidad, la solidaridad y la diversidad como valores centrales respaldan impedir que un proveedor excluya a clientes por pertenecer a un grupo. El material no establece normas para servicios abiertos al público, por lo que el apoyo a una obligación legal se infiere.",
+      "justification_en": "Equity, solidarity and diversity as central values support preventing providers from excluding customers because of group membership. The material sets no rules for services open to the public, so support for a legal duty is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Economía_participativa",
+        "https://en.wikipedia.org/wiki/Participatory_economics"
+      ]
+    }
+  }
+}

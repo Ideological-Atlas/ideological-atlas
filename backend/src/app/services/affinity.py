@@ -24,7 +24,9 @@ class AffinityCalculator:
         self.data_a = data_a
         self.data_b = data_b
 
-    def calculate_detailed(self, *, include_axes: bool = True) -> dict[str, Any]:
+    def calculate_detailed(
+        self, *, include_axes: bool = True, strict_comparison: bool = False
+    ) -> dict[str, Any]:
         all_keys = set(self.data_a.keys()) | set(self.data_b.keys())
 
         hierarchy: dict[str, dict[str, Any]] = {}
@@ -68,7 +70,7 @@ class AffinityCalculator:
                 formatted_axes: list[dict[str, Any]] = []
 
                 for axis_key in axis_keys:
-                    score = self._calculate_axis_score(axis_key)
+                    score = self._calculate_axis_score(axis_key, strict_comparison)
                     if score is not None:
                         sec_sum += score
                         sec_count += 1
@@ -103,7 +105,11 @@ class AffinityCalculator:
 
             modifier = 0.0
             if base_affinity is not None:
-                modifier = self._calculate_conditioner_modifier(data["conditioners"])
+                modifier = (
+                    0.0
+                    if strict_comparison
+                    else self._calculate_conditioner_modifier(data["conditioners"])
+                )
 
             final_score = None
             if base_affinity is not None:
@@ -160,7 +166,11 @@ class AffinityCalculator:
 
         return final_bonus - final_penalty
 
-    def _calculate_axis_score(self, key: str) -> float | None:
+    def conditioner_modifier(self, conditioner_keys: set[str] | list[str]) -> float:
+        """Return the bounded context modifier for an explicit set of questions."""
+        return self._calculate_conditioner_modifier(list(conditioner_keys))
+
+    def _calculate_axis_score(self, key: str, strict_comparison: bool = False) -> float | None:
         item_a = self.data_a.get(key)
         item_b = self.data_b.get(key)
 
@@ -170,6 +180,8 @@ class AffinityCalculator:
         indifferent_a = item_a.is_indifferent or item_a.value is None
         indifferent_b = item_b.is_indifferent or item_b.value is None
 
+        if strict_comparison and (indifferent_a or indifferent_b):
+            return None
         if indifferent_a and indifferent_b:
             return self.MAX_AFFINITY
         if indifferent_a or indifferent_b:

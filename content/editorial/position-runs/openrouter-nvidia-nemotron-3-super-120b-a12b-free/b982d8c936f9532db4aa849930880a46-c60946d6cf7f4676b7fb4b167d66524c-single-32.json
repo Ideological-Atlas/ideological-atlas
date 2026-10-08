@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7e4c620a61334a348a2438248264fa22": {
+      "value": 45,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya defendió inicialmente un nacionalismo catalán dentro del marco constitucional español, apoyando gobiernos estatales de PSOE y PP mientras gobernaba Cataluña, lo que refleja una postura intermedia entre uninacionalismo y plurinacionalismo. Su evolución hacia el independentismo desde 2012 indica una inclinación hacia el plurinacionalismo, pero su historial de cooperación con el Estado impide ubicarla en el extremo derecho. El margen refleja incertidumbre por el cambio ideológico reciente.",
+      "justification_en": "Democratic Convergence of Catalonia initially advocated Catalan nationalism within the Spanish constitutional framework, supporting central governments from PSOE and PP while governing Catalonia, reflecting an intermediate stance between uninationalism and plurinationalism. Its evolution toward independence from 2012 shows a lean toward plurinationalism, but its history of cooperation with the State prevents placing it at the far right. The margin reflects uncertainty due to recent ideological change.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía de Canarias dentro de España y la Constitución, apoyando la monarquía y la unidad nacional, lo que indica una preferencia por la soberanía militar nacional absoluta sobre la integración en un ejército federal europeo. Sin embargo, su vocación europea y defensa de más competencias dentro de España sugieren cierta apertura a la cooperación europea, aunque sin ceder soberanía militar. Esto se refleja en su posicionamiento como partido nacionalista no independentista que trabaja dentro del marco estatal español.",
+      "justification_en": "The Canarian Coalition defends Canarian autonomy within Spain and the Constitution, supporting the monarchy and national unity, indicating a preference for absolute national military sovereignty over integration into a federal European army. However, its European vocation and defense of greater competencies within Spain suggest some openness to European cooperation, without ceding military sovereignty. This is reflected in its positioning as a non-independence nationalist party working within the Spanish state framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

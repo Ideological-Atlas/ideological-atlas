@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 63,
+      "margin_left": 4,
+      "margin_right": 11,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido una posición moderada en materia de aseguramiento sanitario, apoyando sistemas mixtos que combinan cobertura pública universal con opciones privadas voluntarias, tal como refleja su defensa de la autonomía sanitaria canaria dentro del Sistema Nacional de Salud español, que garantiza cobertura universal pero permite seguros privados complementarios. Su enfoque no es de aseguramiento exclusivamente voluntario ni de rechazo a la cobertura pública, sino de defensa de un modelo mixto con énfasis en la gestión autonómica. Esto se observa en su historial de gobierno en Canarias, donde ha administrado el servicio público de salud sin eliminarlo ni privatizarlo totalmente, sino reforzándolo con gestión insular y convenios con entidades privadas. No hay evidencia de que haya promovido la eliminación de la cobertura pública obligatoria ni de que haya defendido un sistema exclusivamente basado en seguros voluntarios individuales.",
+      "justification_en": "Canarian Coalition has maintained a moderate stance on health insurance, supporting mixed systems that combine universal public coverage with voluntary private options, as reflected in its defense of Canarian health autonomy within Spain's National Health System, which guarantees universal coverage while allowing complementary private insurance. Its approach is not exclusively voluntary insurance nor rejection of public coverage, but defense of a mixed model with emphasis on autonomous management. This is evident in its governance of the Canary Islands' public health service, which it has administered without abolishing or fully privatizing it, instead strengthening it through island-level management and agreements with private entities. There is no evidence it has promoted eliminating mandatory public coverage or advocating a system based solely on individual voluntary insurance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

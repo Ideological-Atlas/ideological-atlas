@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una inclinación hacia la intervención estatal en sanidad, aunque históricamente se opuso a medidas como el matrimonio homosexual o la interrupción voluntaria del embarazo, mostrando una evolución hacia posiciones más progresistas sin llegar a defender un sistema completamente socializado.",
+      "justification_en": "The Canarian Coalition supports progressive policies such as the euthanasia law and the 'only yes means yes' law, indicating a tendency toward state intervention in healthcare, although it historically opposed measures like same-sex marriage or voluntary abortion, showing an evolution toward more progressive positions without advocating a fully socialized system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna participa activamente en procesos electorales y busca alcanzar sus objetivos mediante vías democráticas y pacíficas, como se indica en su definición como partido socialdemócrata e independentista que opera dentro del marco de la Unión Europea y rechaza el terrorismo. Esto muestra una clara preferencia por la democracia representativa frente a un estado sin elecciones.",
+      "justification_en": "Eusko Alkartasun actively participates in electoral processes and seeks to achieve its goals through democratic and peaceful means, as indicated by its definition as a social-democratic and independentist party operating within the framework of the European Union and rejecting terrorism. This shows a clear preference for representative democracy over a stateless, election-free system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoya políticas de bienestar, educación pública y planificación territorial, como se evidencia en sus responsabilidades en gobiernos de coalición donde gestionó consejerías de Educación, Justicia y Ordenación del Territorio. Esto refleja una inclinación hacia la planificación estatal en áreas clave, aunque sin llegar a modelos de control absoluto, compatible con su ideología socialdemócrata.",
+      "justification_en": "The party supports welfare policies, public education, and territorial planning, as evidenced by its responsibilities in coalition governments where it managed the Education, Justice, and Territorial Planning departments. This reflects a tendency toward state planning in key areas, though not reaching models of absolute control, compatible with its social-democratic ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha asumido responsabilidades en la planificación de infraestructuras públicas, especialmente en vivienda y medio ambiente, como parte de sus funciones en gobiernos autonómicos. Esto indica una tendencia hacia la planificación estatal, aunque su ideología socialdemócrata también valora la participación social y el equilibrio con iniciativas locales, lo que reduce su posición hacia la planificación absoluta.",
+      "justification_en": "Eusko Alkartasun has assumed responsibilities in the planning of public infrastructure, particularly in housing and the environment, as part of its functions in autonomous governments. This indicates a tendency toward state planning, although its social-democratic ideology also values social participation and balance with local initiatives, reducing its position toward absolute planning.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido se define como aconfesional, pacifista y comprometido con los derechos y libertades democráticas, operando dentro del Estado de derecho español y francés. Su rechazo al terrorismo y su participación en gobiernos constitucionales demuestran un claro apoyo al Estado constitucionalista frente a un estado sin leyes.",
+      "justification_en": "The party defines itself as non-denominational, pacifist, and committed to democratic rights and freedoms, operating within the rule of law in Spain and France. Its rejection of terrorism and participation in constitutional governments demonstrate a clear support for the constitutionalist state over a lawless state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna es un partido independentista que busca la libertad nacional y social del País Vasco, e incluso ha impulsado iniciativas como el Plan Ibarretxe y buscado constituir un polo soberanista. Esto refleja una fuerte posición a favor del secesionismo promovido, aunque dentro de vías pacíficas y democráticas.",
+      "justification_en": "Eusko Alkartasun is an independentist party that seeks national and social freedom for the Basque Country, and has even promoted initiatives such as the Ibarretxe Plan and sought to establish a sovereignist pole. This reflects a strong position in favor of promoted secessionism, although through peaceful and democratic means.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido se define explícitamente como pacifista y ha apoyado acuerdos como el Pacto de Ajuria Enea por la paz y contra el terrorismo. Su rechazo a la violencia y su apuesta por vías políticas y democráticas indican una clara oposición al Estado policial y una preferencia por limitadas fuerzas de seguridad internas sujetas al control civil y legal.",
+      "justification_en": "The party explicitly defines itself as pacifist and has supported agreements such as the Ajuria Enea Pact for peace and against terrorism. Its rejection of violence and commitment to political and democratic routes indicate a clear opposition to the police state and a preference for limited internal security forces under civilian and legal control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoyó el Pacto de Ajuria Enea por la paz y contra el terrorismo, lo que indica una disposición a asumir responsabilidades civiles en el marco del Estado de derecho, aunque dentro de un contexto de búsqueda de paz y diálogo. Su postura no implica inmunidad amplia, pero tampoco una defensa de responsabilidad personal estricta en todos los casos, reflejando un equilibrio entre accountability y reconciliación.",
+      "justification_en": "Eusko Alkartasuna supported the Ajuria Enea Pact for peace and against terrorism, indicating a willingness to assume civil responsibilities within the rule of law, albeit within a context of peace-seeking and dialogue. Its stance does not imply broad immunity, nor does it advocate strict personal responsibility in all cases, reflecting a balance between accountability and reconciliation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -70,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y apoyó el Pacto de Ajuria Enea por la paz, rechazando explícitamente la violencia y el terrorismo. Su ideología y acciones históricas muestran una clara preferencia por la desmilitarización de la policía civil y la separación entre funciones de defensa e interior, alineándose con principios de convivencia pacífica y respeto a los derechos civiles.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and supported the Ajuria Enea Pact for peace, explicitly rejecting violence and terrorism. Its ideology and historical actions show a clear preference for the demilitarization of civil police and the separation between defense and internal functions, aligning with principles of peaceful coexistence and respect for civil rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna, como partido socialdemócrata y defensor de los derechos civiles, tiende a priorizar la protección de la privacidad y los derechos individuales sobre la recolección masiva de datos biológicos. Su historial de apoyo a políticas de paz y convivencia sugiere una postura crítica frente a bases de datos de ADN universales, favoreciendo la destrucción de muestras de no condenados como garantía contra abusos.",
+      "justification_en": "As a social-democratic party defending civil rights, Eusko Alkartasuna tends to prioritize privacy and individual rights over mass collection of biological data. Its record of supporting peace and coexistence policies suggests a critical stance toward universal DNA databases, favoring the destruction of samples from non-convicted individuals as a safeguard against abuse.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

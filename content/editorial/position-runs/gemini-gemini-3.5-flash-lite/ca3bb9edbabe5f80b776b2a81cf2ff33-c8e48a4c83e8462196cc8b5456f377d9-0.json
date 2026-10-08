@@ -1,0 +1,46 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes encabezados por el Partido Popular, la acción política se orientó hacia posturas de centroderecha tradicional en el plano social, combinando una línea democristiana y conservadora con la oposición a determinadas medidas progresistas. El margen de incertidumbre se debe a que la atención prioritaria de este período estuvo volcada en la economía, la lucha antiterrorista y la política exterior, dejando los debates morales en un plano secundario respecto a la agenda reformista económica.",
+      "justification_en": "During the cabinets led by the People's Party, political action was oriented towards traditional centre-right stances on social issues, combining a Christian-democratic and conservative line with opposition to certain progressive measures. The margin of uncertainty is due to the fact that the primary focus of this period was on the economy, counter-terrorism and foreign policy, leaving moral debates in a secondary plane compared to the economic reform agenda.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -75,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El primer período de gobierno se caracterizó de manera clara por la liberalización del mercado, la desregulación económica, la contención del gasto público y la privatización de numerosas empresas estatales, cumpliendo así los criterios para la incorporación a la eurozona. El margen refleja que, si bien se impulsó decididamente el libre mercado, el Estado mantuvo un rol regulador y no alcanzó una desregulación absoluta en todos los sectores económicos.",
+      "justification_en": "The first term of government was clearly characterized by market liberalization, economic deregulation, the containment of public spending and the privatization of numerous state-owned companies, thus meeting the criteria for entry into the eurozone. The margin reflects that, although the free market was decisively promoted, the state maintained a regulatory role and did not achieve absolute deregulation in all economic sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La administración actuó bajo los cauces institucionales de un Estado democrático occidental, ejerciendo la autoridad gubernamental a través de mayorías parlamentarias y gabinetes ministeriales estructurados, sin cuestionar el principio de legalidad ni inclinarse hacia planteamientos de carácter asambleario o descentralizado radical. El margen amplio contempla la tensión entre las políticas de descentralización autonómica preexistentes y la consolidación de un fuerte liderazgo ejecutivo centralizado en Madrid.",
+      "justification_en": "The administration acted within the institutional channels of a Western democratic state, exercising governmental authority through parliamentary majorities and structured ministerial cabinets, without questioning the principle of legality or leaning towards assembly-based or radically decentralized approaches. The broad margin accounts for the tension between pre-existing regional decentralization policies and the consolidation of a strong centralized executive leadership in Madrid.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar",
+        "https://www.wikidata.org/wiki/Q3111899"
+      ]
+    }
+  }
+}

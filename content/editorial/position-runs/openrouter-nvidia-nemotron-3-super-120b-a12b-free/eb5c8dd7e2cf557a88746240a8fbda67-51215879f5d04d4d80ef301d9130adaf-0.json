@@ -1,0 +1,107 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1287261bfae946c28bebb421226294d1": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y aconfesional, con un enfoque en la protección ambiental y el desarrollo sostenible, lo que sugiere una postura crítica hacia el turismo de masas, incluidos los megacruceros, por su impacto ambiental y social en territorios frágiles como el País Vasco.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and non-confessional, with a focus on environmental protection and sustainable development, suggesting a critical stance toward mass tourism, including megacruises, due to their environmental and social impact on fragile territories like the Basque Country.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoya políticas de ordenación del territorio y protección ambiental, como se refleja en sus responsabilidades gubernamentales en áreas de medio ambiente y vivienda, lo que indica una preferencia por la aplicación estricta de la Ley de Costas y la demolición de construcciones ilegales en primera línea.",
+      "justification_en": "The party supports territorial planning and environmental protection policies, as reflected in its governmental responsibilities in environment and housing, indicating a preference for strict application of the Coastal Law and demolition of illegal constructions on the shoreline.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna promueve un modelo de desarrollo sostenible y equilibrado, lo que incluye regulación del uso de viviendas para evitar la especulación y la masificación turística, por lo que se opone a la desregulación total del alquiler vacacional y favorece medidas restrictivas.",
+      "justification_en": "Eusko Alkartasuna promotes a sustainable and balanced development model, which includes regulation of housing use to prevent speculation and tourist overcrowding, thus opposing total deregulation of vacation rentals and favoring restrictive measures.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "ac5093375bc549409da36dc9113a0359": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido defiende la protección de los intereses locales y la soberanía sobre el territorio, lo que incluye una postura cautelosa frente a la apertura total del mercado inmobiliario a extranjeros, favoreciendo medidas que eviten la expulsión de residentes locales por la especulación.",
+      "justification_en": "The party defends local interests and territorial sovereignty, which includes a cautious stance toward full opening of the real estate market to foreigners, favoring measures that prevent the displacement of local residents due to speculation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "b4e840ea48ea454d940b0641e931e455": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la protección de espacios naturales y la gestión sostenible del territorio, lo que incluye el respaldo a límites de aforo en zonas sensibles para preservar el medio ambiente y la calidad de vida, frente al acceso libre sin restricciones.",
+      "justification_en": "Eusko Alkartasuna supports the protection of natural spaces and sustainable territorial management, which includes backing capacity limits in sensitive areas to preserve the environment and quality of life, as opposed to free access without restrictions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "ba8a3d16021d41418022873bfd4af197": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Aunque defiende la cooperación dentro de la Unión Europea y la libre circulación de personas en ese marco, su énfasis en la identidad vasca y la autogobernanza sugiere que no apoya la eliminación total de controles en fronteras internas, pero tampoco favorece visados excesivos para turistas de la UE.",
+      "justification_en": "Although it defends cooperation within the European Union and free movement of persons in that framework, its emphasis on Basque identity and self-governance suggests it does not support the total abolition of internal border controls, but neither does it favor excessive visas for EU tourists.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "bac26c7b9d9747a7837d869956fff20a": {
+      "value": -10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido promueve la responsabilidad individual y la educación en materia de consumo de alcohol, especialmente en contextos juveniles y festivos, prefiriendo enfoques preventivos y comunitarios sobre prohibiciones totales, aunque reconoce la necesidad de regulación en espacios públicos.",
+      "justification_en": "The party promotes individual responsibility and education regarding alcohol consumption, especially in youth and festive contexts, favoring preventive and community-based approaches over total bans, although it acknowledges the need for regulation in public spaces.",
+      "sources": [
+        "http://www.euskoalkartasuna.eus/",
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna tiene un fuerte compromiso con la sostenibilidad y la lucha contra el cambio climático, lo que incluye apoyo a medidas que reduzcan el transporte aéreo de corta distancia por su alto impacto ambiental, favoreciendo alternativas como el tren y el transporte público colectivo.",
+      "justification_en": "Eusko Alkartasuna has a strong commitment to sustainability and the fight against climate change, including support for measures that reduce short-distance air transport due to its high environmental impact, favoring alternatives such as rail and collective public transport.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/",
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

@@ -10,8 +10,36 @@ class RegisterTestCase(BaseTestCase):
         self.assertIn("access", payload)
         self.assertIn("refresh", payload)
         self.assertEqual(payload["user"]["email"], "user@example.com")
+        self.assertEqual(payload["user"]["username"], "user")
         self.assertFalse(payload["user"]["is_verified"])
         self.assertEqual(payload["user"]["auth_provider"], "internal")
+
+    def test_register_derives_username_from_email_and_resolves_collisions(self) -> None:
+        first = self.api().post(
+            "/api/register/",
+            json={"email": "Ada.Lovelace@example.com", "password": "Sup3rSecret!"},
+        )
+        second = self.api().post(
+            "/api/register/",
+            json={"email": "ada_lovelace@example.net", "password": "Sup3rSecret!"},
+        )
+        numeric = self.api().post(
+            "/api/register/",
+            json={"email": "user@another.example", "password": "Sup3rSecret!"},
+        )
+        numeric_collision = self.api().post(
+            "/api/register/",
+            json={"email": "user+second@another.example", "password": "Sup3rSecret!"},
+        )
+
+        self.assertEqual(first.status_code, 201, first.text)
+        self.assertEqual(second.status_code, 201, second.text)
+        self.assertEqual(numeric.status_code, 201, numeric.text)
+        self.assertEqual(numeric_collision.status_code, 201, numeric_collision.text)
+        self.assertEqual(first.json()["user"]["username"], "adalovelace")
+        self.assertEqual(second.json()["user"]["username"], "alovelace")
+        self.assertEqual(numeric.json()["user"]["username"], "user")
+        self.assertEqual(numeric_collision.json()["user"]["username"], "user2")
 
     def test_register_duplicate_email_returns_400(self) -> None:
         self.register_user()
@@ -204,6 +232,57 @@ class GoogleLoginTestCase(BaseTestCase):
         self.assertTrue(body["user"]["is_verified"])
         self.assertEqual(body["user"]["auth_provider"], "google")
         self.assertEqual(body["user"]["first_name"], "Ada")
+        self.assertEqual(body["user"]["username"], "adalovelace")
+
+    def test_google_username_uses_short_variant_when_base_is_taken(self) -> None:
+        self.register_user(email="ada.lovelace@example.com")
+
+        from unittest.mock import patch
+
+        with patch(
+            "app.api.routers.auth._fetch_google_profile",
+            return_value={
+                "email": "google@example.com",
+                "given_name": "Ada",
+                "family_name": "Lovelace",
+            },
+        ):
+            response = self.api().post("/api/login/google/", json={"token": "fake"})
+
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(response.json()["user"]["username"], "alovelace")
+
+    def test_google_username_falls_back_to_email(self) -> None:
+        from unittest.mock import patch
+
+        with patch(
+            "app.api.routers.auth._fetch_google_profile",
+            return_value={
+                "email": "ada.lovelace@example.com",
+                "given_name": "",
+                "family_name": "",
+            },
+        ):
+            response = self.api().post("/api/login/google/", json={"token": "fake"})
+
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(response.json()["user"]["username"], "adalovelace")
+
+    def test_google_username_removes_accents(self) -> None:
+        from unittest.mock import patch
+
+        with patch(
+            "app.api.routers.auth._fetch_google_profile",
+            return_value={
+                "email": "accented@example.com",
+                "given_name": "Áda",
+                "family_name": "Lövelace",
+            },
+        ):
+            response = self.api().post("/api/login/google/", json={"token": "fake"})
+
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(response.json()["user"]["username"], "adalovelace")
 
     def test_google_login_returns_existing_user(self) -> None:
         from unittest.mock import patch

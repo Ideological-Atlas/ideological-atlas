@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "ef571e82116152369546c0489896d979",
+  "entity_uuid": "f18034488c905c0587445b0a26ef1507",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 58,
+      "margin_left": 22,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Su identificación como partido socialdemócrata permite inferir una preferencia moderada por prestaciones accesibles sin exigir trabajo a cada beneficiario. El material no describe sus reglas concretas de acceso, por lo que persiste incertidumbre sobre el grado de condicionalidad que aceptaría.",
+      "justification_en": "Its identification as a social democratic party supports a moderate inference in favour of benefits that do not require every recipient to work. The material does not describe its specific eligibility rules, so there is uncertainty about how much conditionality it would accept.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -24,
+      "margin_left": 24,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La orientación socialdemócrata permite inferir cierta disposición a apoyar ayudas familiares públicas, aunque no acredita una política específica por nacimiento. La ausencia de medidas o declaraciones sobre natalidad deja amplio margen para que la preferencia real sea más limitada o más favorable a ayudas concretas.",
+      "justification_en": "Its social democratic orientation supports some inference of willingness to back public family assistance, but does not establish a specific birth grant policy. With no measures or statements on birth incentives in the material, its actual preference could be more limited or more supportive of targeted aid.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -34,
+      "margin_left": 30,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La caracterización socialdemócrata hace más plausible proteger el poder adquisitivo de las pensiones que limitar su actualización a los precios. Sin embargo, el material no menciona la regla británica ni una propuesta equivalente del partido, así que la inclinación concreta y su intensidad son inciertas.",
+      "justification_en": "The social democratic description makes protecting pension purchasing power more plausible than restricting uprating to prices alone. The material does not mention the British triple lock or an equivalent party proposal, so the specific preference and its strength remain uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -57,
+      "margin_left": 24,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La socialdemocracia suele favorecer pensiones que conserven su valor y permitan mejoras reales, lo que apunta hacia el crecimiento por encima de los precios. El material no aporta compromisos de ERC sobre revalorización, por lo que no permite precisar cuánto priorizaría esas mejoras frente a otras partidas.",
+      "justification_en": "Social democracy generally supports pensions that preserve their value and allow real gains, pointing toward increases above prices. The material gives no ERC commitment on uprating, so it cannot establish how strongly the party would prioritise such gains against other spending needs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -39,
+      "margin_left": 28,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "Una orientación socialdemócrata hace más probable que el partido prefiera garantías legales para proteger a consumidores frente a condiciones contractuales desiguales. Las fuentes aportadas no recogen propuestas sobre servicios turísticos, así que hay dudas sobre el alcance de esas garantías y sobre posibles excepciones.",
+      "justification_en": "A social democratic orientation makes it more likely that the party would favour legal guarantees to protect consumers from unequal contract terms. The supplied material contains no proposals on tourism services, leaving uncertainty about the scope of such guarantees and any exceptions it might support.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 57,
+      "margin_left": 23,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Su adscripción socialdemócrata permite inferir apoyo a medidas públicas contra desigualdades de género y a una protección que atienda formas específicas de violencia contra las mujeres. El material no detalla su posición jurídica sobre violencia de pareja, por lo que el respaldo concreto y sus límites no quedan establecidos.",
+      "justification_en": "Its social democratic affiliation supports an inference in favour of public action against gender inequality and protection that addresses specific forms of violence against women. The material does not detail its legal position on intimate partner violence, so the precise form and limits of that support are uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 61,
+      "margin_left": 20,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "El carácter republicano y democrático descrito para el partido encaja mejor con garantías procesales y control judicial que con desalojos administrativos expeditivos. No se aportan propuestas de ERC sobre ocupación de viviendas, de modo que su equilibrio entre rapidez, propiedad y defensa judicial sigue siendo incierto.",
+      "justification_en": "The party's stated republican and democratic character fits better with due process and judicial oversight than with expedited administrative evictions. No ERC proposals on occupied housing are supplied, so its balance between speed, property rights and judicial protection remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 48,
+      "margin_left": 25,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "Su trayectoria descrita en la resistencia antifranquista y su identificación democrática permiten inferir cautela ante medios policiales capaces de causar lesiones en manifestaciones. El material no documenta una postura sobre proyectiles o agentes químicos, por lo que no se puede establecer si defendería una prohibición completa.",
+      "justification_en": "Its described history in anti-Francoist resistance and its democratic identity support an inference of caution about police equipment that can injure demonstrators. The material documents no position on impact projectiles or chemical agents, so it does not establish whether the party would favour a complete ban.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 59,
+      "margin_left": 22,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "La identidad republicana y democrática del partido hace más plausible exigir responsabilidad por actuaciones ilícitas que conceder inmunidad civil amplia a los agentes. No hay en el material una propuesta específica sobre responsabilidad individual, así que el alcance de las excepciones o protecciones permanece abierto.",
+      "justification_en": "The party's republican and democratic identity makes accountability for unlawful conduct more plausible than broad civil immunity for public officers. The material contains no specific proposal on individual liability, leaving the scope of any exceptions or protections unresolved.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 63,
+      "margin_left": 18,
+      "margin_right": 17,
+      "provenance": "family",
+      "justification_es": "El partido participa en elecciones y cuenta con representantes en parlamentos catalán, español y europeo, lo que respalda preferir un ejecutivo con mandato electoral frente a una designación tecnocrática. Ese historial no define todos los modelos ejecutivos posibles, por lo que queda una incertidumbre limitada sobre el diseño institucional concreto.",
+      "justification_en": "The party contests elections and has representatives in the Catalan, Spanish and European parliaments, supporting an elected executive mandate over technocratic appointment. That record does not settle every possible executive model, so some uncertainty remains about the specific institutional design it would favour.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q150068"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -22,
+      "margin_left": 26,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La tradición democrática y de participación política del partido permite inferir cierta apertura a ampliar el electorado, incluida una reducción de la edad mínima. El material no aporta una propuesta sobre edad de voto, así que la dirección es tentativa y no permite saber qué cambio específico respaldaría.",
+      "justification_en": "The party's democratic tradition and participation in electoral politics support some openness to broadening the electorate, including lowering the voting age. The material provides no proposal on voting age, so the direction is tentative and does not establish which specific change it would support.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 62,
+      "margin_left": 21,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "La socialdemocracia suele respaldar el uso del gasto público para sostener la actividad y el empleo durante una recesión, lo que apunta a una respuesta expansiva. Las fuentes no especifican la política fiscal de ERC ante una crisis, así que quedan dudas sobre la escala del estímulo y sus condiciones.",
+      "justification_en": "Social democracy generally supports public spending to sustain economic activity and employment during a recession, pointing toward an expansionary response. The sources do not specify ERC's fiscal policy in a downturn, leaving uncertainty about the scale of any stimulus and the conditions attached to it.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -43,
+      "margin_left": 27,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La orientación socialdemócrata hace más probable gravar los ingresos por alquiler que eximirlos, especialmente si se busca financiar servicios o redistribuir recursos. El material no incluye medidas fiscales sobre rentas inmobiliarias, de modo que la carga concreta y el trato a pequeños propietarios son inciertos.",
+      "justification_en": "A social democratic orientation makes taxation of rental income more plausible than an exemption, particularly where revenue or redistribution is at stake. The material includes no tax measures on property income, leaving the actual rate and treatment of small landlords uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -42,
+      "margin_left": 28,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La socialdemocracia suele admitir impuestos sobre beneficios empresariales para sostener servicios públicos y políticas redistributivas, lo que hace menos probable una exención general. No se aportan propuestas tributarias de ERC sobre sociedades, así que su nivel preferido y las excepciones posibles no están documentados.",
+      "justification_en": "Social democracy generally accepts taxes on corporate profits to fund public services and redistribution, making a blanket exemption less likely. No ERC proposals on corporate taxation are supplied, so its preferred rate and any exemptions are not documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 61,
+      "margin_left": 22,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "ERC defiende la independencia catalana y promueve una república catalana, lo que permite inferir simpatía por resolver disputas de soberanía mediante consulta que incluya la independencia. Esa posición sobre Cataluña no acredita una propuesta del partido para el Sáhara Occidental, así que la aplicación al caso es incierta.",
+      "justification_en": "ERC supports Catalan independence and promotes a Catalan republic, supporting an inference of sympathy for resolving sovereignty disputes through a vote that includes independence. That position on Catalonia does not establish a party proposal for Western Sahara, so applying it to this case remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -34,
+      "margin_left": 30,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La orientación socialdemócrata permite inferir aceptación de financiación pública para ampliar el acceso al deporte y sostener actividades comunitarias. El material no menciona financiación deportiva ni permite distinguir entre apoyo general y subvenciones selectivas, por lo que la intensidad de esa preferencia es incierta.",
+      "justification_en": "Its social democratic orientation supports an inference that it would accept public funding to widen access to sport and sustain community activities. The material does not mention sports funding or distinguish broad support from targeted grants, so the strength of this preference is uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -24,
+      "margin_left": 28,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "Su defensa de una comunidad política catalana basada también en lengua, cultura e historia hace algo más plausible una concepción cívica de pertenencia que dependa solo de la ascendencia. El material no recoge propuestas sobre nacionalidad por nacimiento, por lo que esta inferencia es débil y admite posiciones distintas.",
+      "justification_en": "Its advocacy of a Catalan political community also defined by language, culture and history makes a civic understanding of belonging somewhat more plausible than ancestry alone. The material contains no proposal on citizenship by birth, so this inference is weak and allows for other positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": -68,
+      "margin_left": 19,
+      "margin_right": 21,
+      "provenance": "family",
+      "justification_es": "La defensa de la independencia catalana y de los territorios vinculados por la lengua catalana hace probable que ERC favorezca un papel central del catalán en la enseñanza. El material no precisa el modelo lingüístico escolar ni el equilibrio con la lengua estatal, por lo que ese detalle genera incertidumbre.",
+      "justification_en": "Its support for Catalan independence and for territories connected by the Catalan language makes it likely that ERC would favour a central role for Catalan in education. The material does not specify a school language model or the balance with the state language, leaving uncertainty on that detail.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -58,
+      "margin_left": 23,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La orientación socialdemócrata hace más probable favorecer una atención sanitaria accesible sin copagos amplios que trasladar costes extensos al paciente. Las fuentes no describen las propuestas sanitarias de ERC ni sus posibles copagos específicos, así que la posición concreta no puede precisarse.",
+      "justification_en": "A social democratic orientation makes accessible healthcare without broad co-payments more plausible than shifting extensive costs to patients. The sources do not describe ERC's healthcare proposals or any specific co-payments it might support, so its precise position cannot be established.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -70,
+      "margin_left": 19,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "La identidad republicana y socialdemócrata del partido permite inferir apoyo a la igualdad jurídica y rechazo a restringir derechos por pertenencia a una minoría. El material no enumera sus posiciones sobre cada grupo ni sobre posibles medidas específicas, de modo que la aplicación concreta conserva cierta incertidumbre.",
+      "justification_en": "The party's republican and social democratic identity supports an inference in favour of legal equality and against restricting rights because of minority status. The material does not list its positions on each group or specific measures, so some uncertainty remains about how this principle would apply in particular cases.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -56,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Su orientación socialdemócrata y republicana hace más plausible una postura favorable a ampliar la autonomía civil de las personas que a exigir diagnóstico médico para modificar el registro. El material no recoge una posición de ERC sobre reconocimiento legal de género, por lo que la inferencia tiene incertidumbre apreciable.",
+      "justification_en": "Its social democratic and republican orientation makes support for personal civil autonomy more plausible than requiring a medical diagnosis to change official records. The material does not give ERC's position on legal gender recognition, so this inference carries substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 64,
+      "margin_left": 20,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "La identidad republicana y socialdemócrata permite inferir apoyo a que los servicios abiertos al público respeten la igualdad de trato, en vez de dar autonomía amplia para excluir clientela. El material no incluye una postura explícita sobre proveedores privados ni las excepciones que admitiría, por lo que queda incertidumbre.",
+      "justification_en": "The party's republican and social democratic identity supports an inference in favour of equal treatment in services open to the public rather than broad discretion to exclude customers. The material includes no explicit position on private providers or possible exceptions, leaving some uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+        "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+      ]
+    }
+  }
+}

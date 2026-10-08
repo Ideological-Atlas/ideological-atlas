@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "family",
+      "justification_es": "Durante la etapa de gobierno del Partido Popular, la normativa sobre el registro civil y los procedimientos médicos se enmarcaba en los estándares tradicionales de la centroderecha española, exigiendo habitualmente informes y requisitos clínicos establecidos por la normativa sanitaria y civil general. El margen de incertidumbre responde a que las fuentes aportadas no detallan de manera explícita leyes específicas sobre la materia de identidad de género para ese período.",
+      "justification_en": "During the government term of the People's Party, regulations regarding the civil registry and medical procedures aligned with the traditional standards of Spanish center-right politics, typically requiring clinical reports and medical prerequisites established by general health and civil laws. The margin of uncertainty reflects that the provided sources do not explicitly detail specific laws regarding gender identity matters for that period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El gabinete gubernamental mantuvo firmemente el monopolio estatal y el uso de la fuerza pública en el marco de sus políticas de seguridad y antiterroristas, combatiendo frontalmente a grupos armados como la organización separatista vasca. El margen estrecho a la derecha refleja el énfasis absoluto de la administración en la autoridad del Estado de derecho frente a la violencia.",
+      "justification_en": "The government cabinet firmly maintained the state monopoly and the use of public force within the framework of its security and counter-terrorism policies, frontally combating armed groups such as the Basque separatist organization. The narrow margin to the right reflects the administration's absolute emphasis on the authority of the rule of law against violence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "La administración conservadora acató y desarrolló los marcos legales antidiscriminación vigentes en el ordenamiento jurídico español y comunitario, garantizando la igualdad de trato en los servicios públicos y el mercado de acuerdo con el marco constitucional. El margen contempla la ausencia de discusiones específicas sobre la autonomía de provisión privada en el material textual.",
+      "justification_en": "The conservative administration complied with and developed the anti-discrimination legal frameworks in force within the Spanish and European legal systems, guaranteeing equal treatment in public services and the market according to the constitutional framework. The margin allows for the absence of specific discussions regarding private provision autonomy in the textual material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La postura oficial del gobierno se alineó con las leyes generales sobre derechos de expresión e información heredadas de la transición democrática, con los habituales límites legales sobre injurias y amenazas, sin posturas radicales a favor de la censura pero manteniendo el ordenamiento punitivo estándar. El margen abarca la variabilidad en la interpretación jurisprudencial del período.",
+      "justification_en": "The official stance of the government aligned with the general laws on freedom of expression and information inherited from the democratic transition, with the usual legal limits on slander and threats, without radical stances in favor of censorship while maintaining the standard punitive legal framework. The margin covers variability in jurisprudential interpretation during the period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Las administraciones del período se movieron dentro del marco regulatorio europeo y nacional tradicional sobre el tabaco, con restricciones moderadas a la publicidad y al consumo en determinados espacios cerrados, previas a las prohibiciones totales posteriores. El margen refleja la evolución gradual de las normativas de salud pública durante esos años.",
+      "justification_en": "The administrations of the period moved within the traditional European and national regulatory framework on tobacco, with moderate restrictions on advertising and consumption in certain enclosed spaces, prior to subsequent total bans. The margin reflects the gradual evolution of public health regulations during those years.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El gobierno mantuvo una política de seguridad y orden público basada en la legislación penal estricta frente al tráfico y consumo de sustancias ilegales, en consonancia con la línea general de los partidos de centroderecha de la época. El margen cubre las diferencias en la aplicación práctica de las leyes por parte de las autoridades judiciales y policiales.",
+      "justification_en": "The government maintained a security and public order policy based on strict penal legislation against the trafficking and consumption of illegal substances, consistent with the general line of center-right parties of the era. The margin covers differences in the practical enforcement of laws by judicial and police authorities.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como una organización de izquierda abertzale y socialista, con un fuerte énfasis en la paz y el desarme como parte de su programa político, especialmente tras los atentados de ETA y la represión estatal, lo que los inclinaba hacia posturas de desarme unilateral, aunque sin llegar a rechazos absolutos de toda defensa. La evidencia muestra su apoyo a iniciativas de paz y desarme en el contexto vasco, pero no una posición explícita y documentada sobre desarme nuclear unilateral total como principio absoluto.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale and socialist organization, with a strong emphasis on peace and disarmament as part of its political program, especially after ETA attacks and state repression, which inclined them toward unilateral disarmament postures, though not to an absolute rejection of all defense. Evidence shows their support for peace and disarmament initiatives in the Basque context, but not an explicit and documented position on total unilateral nuclear disarmament as an absolute principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna mantuvo una posición consistentemente pacifista institucional, rechazando el militarismo y la violencia estatal, incluso cuando su entorno estaba marcado por el conflicto armado de ETA y las respuestas policiales y militares españolas. Su discurso político y sus actos institucionales (como la refusión de ocupar escaños en instituciones que consideraban ilegítimas) reflejaban una preferencia por el desarme y la vía pacífica, aunque su entorno y su relación con ETA generaron ambiguedad. No obstante, su ideología declarada y su participación en procesos de paz los sitúan claramente hacia el polo del pacifismo institucional.",
+      "justification_en": "Herri Batasuna maintained a consistently institutional pacifist position, rejecting militarism and state violence, even when their environment was marked by ETA's armed conflict and Spanish police and military responses. Their political discourse and institutional acts (such as refusing to occupy seats in institutions they considered illegitimate) reflected a preference for disarmament and peaceful means, although their environment and relationship with ETA created ambiguity. Nevertheless, their declared ideology and participation in peace processes place them clearly toward the institutional pacifism pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna",
+        "https://www.wikidata.org/wiki/Q2748435"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía una posición de no alineación y neutralidad frente a las potencias militares globales, especialmente EE.UU. y la OTAN, criticando su intervención en asuntos internacionales y su apoyo a regímenes opresivos. Su ideología abertzale de izquierda incluía una crítica al imperialismo y una defensa de la autodeterminación sin dependencia de bloques militares, lo que los llevaba a rechazar el intervencionismo activo como política global, aunque su enfoque estaba más centrado en el conflicto vasco que en una política exterior global definida.",
+      "justification_en": "Herri Batasuna advocated for a position of non-alignment and neutrality vis-à-vis global military powers, especially the U.S. and NATO, criticizing their intervention in international affairs and their support for oppressive regimes. Their left-wing abertzale ideology included anti-imperialist critique and a defense of self-determination without military bloc dependency, leading them to reject active interventionism as a global policy, although their focus was more on the Basque conflict than on a defined global foreign policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía explícitamente el derecho a la desobediencia civil y la objeción de conciencia como herramientas legítimas de resistencia frente a leyes e instituciones que consideraban ilegítimas, especialmente el Estado español y sus instituciones democráticas, las cuales rechazaban como imposiciones coloniales. Su participación en elecciones fue táctica y su negativa a ocupar escaños en instituciones que no reconocían era una forma de desobediencia institucionalizada. Esta postura fue constante y documentada en sus declaraciones y acciones políticas.",
+      "justification_en": "Herri Batasuna explicitly defended the right to civil disobedience and conscientious objection as legitimate tools of resistance against laws and institutions they considered illegitimate, especially the Spanish State and its democratic institutions, which they rejected as colonial impositions. Their electoral participation was tactical, and their refusal to occupy seats in institutions they did not recognize was a form of institutionalized disobedience. This stance was constant and documented in their declarations and political actions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 75,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la soberanía militar nacional absoluta para Euskal Herria como parte esencial de su proyecto independentista, rechazando cualquier integración en estructuras militares extranjeras o supranacionales, incluido un hipotético Ejército Federal Europeo, al que veían como una extensión del poder estatal que oponían. Su ideología abertzale incluía la construcción de unas fuerzas armadas propias como atributo de la plena independencia, lo que los llevaba a posturas muy cercanas al extremo de la soberanía militar absoluta, aunque sin evidencia explícita de un programa militar detallado.",
+      "justification_en": "Herri Batasuna defended absolute national military sovereignty for Euskal Herria as an essential part of their independence project, rejecting any integration into foreign or supranational military structures, including a hypothetical Federal European Army, which they viewed as an extension of the state power they opposed. Their abertzale ideology included the building of their own armed forces as an attribute of full independence, leading them to positions very close to the extreme of absolute military sovereignty, although without explicit evidence of a detailed military program.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

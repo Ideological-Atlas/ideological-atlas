@@ -1,0 +1,179 @@
+{
+  "_readme": "Postura documentada por entidad, redactada por el proyecto para las fichas cuyo texto catalogado era solo una línea biográfica. La usa backend/scripts/rewrite_position_justifications.py para explicar el 'porqué' de cada posición.",
+  "Adolfo Suárez": {
+    "es": "Impulsó la Transición española desde el centrismo reformista: negoció la legalización de los partidos, la amnistía y la Constitución de 1978 desde dentro del aparato del Estado y contra la presión del inmovilismo.",
+    "en": "He drove the Spanish transition from reformist centrism, negotiating the legalisation of parties, the amnesty and the 1978 Constitution from within the state apparatus and against pressure from the hardline right."
+  },
+  "Felipe González": {
+    "es": "Representa la socialdemocracia modernizadora: integración europea y atlántica, reconversión industrial y universalización de la sanidad y la educación, combinadas con ajuste económico y disciplina de Gobierno.",
+    "en": "He represents modernising social democracy: European and Atlantic integration, industrial conversion and universal healthcare and education, combined with economic adjustment and government discipline."
+  },
+  "Alfonso Guerra": {
+    "es": "Encarna el ala clásica del PSOE: defensa de un Estado fuerte en la economía y en la redistribución, organización interna disciplinada, centralización territorial y desconfianza hacia los nacionalismos periféricos.",
+    "en": "He embodies the classic wing of the PSOE: a strong state in the economy and in redistribution, disciplined internal organisation, territorial centralisation and distrust of peripheral nationalisms."
+  },
+  "Julio Anguita": {
+    "es": "Defendió una izquierda comunista de confrontación: anticapitalismo, federalismo republicano, rechazo de la OTAN y crítica moral a la corrupción y al pensamiento único de la socialdemocracia.",
+    "en": "He defended a confrontational communist left: anti-capitalism, republican federalism, rejection of NATO and a moral critique of corruption and of social democratic orthodoxy."
+  },
+  "José María Aznar": {
+    "es": "Representa el liberal-conservadurismo español: privatizaciones y disciplina presupuestaria, atlantismo, dureza frente al terrorismo y centralización de la unidad nacional frente a los nacionalismos.",
+    "en": "He represents Spanish liberal conservatism: privatisation and budget discipline, Atlanticism, a hard line against terrorism and centralisation of national unity against peripheral nationalisms."
+  },
+  "José Luis Rodríguez Zapatero": {
+    "es": "Su perfil es el de una socialdemocracia de derechos civiles: retirada de Irak, matrimonio igualitario, ley de dependencia, memoria histórica y ampliación de libertades, con política social y territorial dialogante.",
+    "en": "His profile is that of civil-rights social democracy: withdrawal from Iraq, same-sex marriage, dependency care, historical memory and wider freedoms, with a social agenda and a dialogue-driven territorial policy."
+  },
+  "Mariano Rajoy": {
+    "es": "Encarna un conservadurismo pragmático: austeridad y estabilidad presupuestaria, reforma laboral, defensa de la unidad de España y gestión institucional sin grandes rupturas.",
+    "en": "He embodies pragmatic conservatism: austerity and budget stability, labour reform, defence of Spanish unity and institutional management without major ruptures."
+  },
+  "Alfredo Pérez Rubalcaba": {
+    "es": "Socialdemócrata institucional: interior y lucha antiterrorista, reformas educativas, negociación con los agentes sociales y defensa del Estado autonómico desde el acuerdo entre grandes partidos.",
+    "en": "An institutional social democrat: interior ministry and counter-terrorism, education reform, negotiation with social partners and defence of the autonomous state through agreement between the main parties."
+  },
+  "Soraya Sáenz de Santamaría": {
+    "es": "Perfil conservador institucional: coordinación del Gobierno, estabilidad, defensa de la unidad territorial y aplicación estricta del marco constitucional frente al desafío independentista.",
+    "en": "An institutional conservative profile: government coordination, stability, defence of territorial unity and strict application of the constitutional framework against the independence challenge."
+  },
+  "Pedro Sánchez": {
+    "es": "Presidente socialdemócrata: coalición con la izquierda, agenda social y fiscal, subida del salario mínimo, política feminista, europeísmo y gestión territorial mediante acuerdos con los nacionalismos.",
+    "en": "A social democratic president: coalition with the left, a social and tax agenda, minimum wage increases, feminist policy, Europeanism and territorial management through agreements with nationalist parties."
+  },
+  "Pablo Iglesias Turrión": {
+    "es": "Izquierda populista y de democracia radical: crítica al régimen del 78, feminismo, memoria histórica, medios públicos fuertes y defensa de lo común frente al mercado.",
+    "en": "Left populism and radical democracy: criticism of the 1978 settlement, feminism, historical memory, strong public media and defence of the commons against the market."
+  },
+  "Íñigo Errejón": {
+    "es": "Izquierda populista más moderada: disputa cultural y de hegemonía, municipalismo, feminismo y política social, con vocación de mayoría transversal frente al eje izquierda-derecha clásico.",
+    "en": "A more moderate left populism: cultural and hegemonic contest, municipalism, feminism and social policy, aiming at a broad majority beyond the classic left-right axis."
+  },
+  "Yolanda Díaz": {
+    "es": "Izquierda laborista y dialogante: revalorización del salario mínimo, reducción de la jornada, diálogo social, economía de cuidados y feminismo, con perfil más institucional que populista.",
+    "en": "A labour-oriented, dialogic left: higher minimum wage, shorter working hours, social dialogue, care economy and feminism, with a more institutional profile than a populist one."
+  },
+  "Isabel Díaz Ayuso": {
+    "es": "Derecha liberal-conservadora: bajada de impuestos, libertad económica y autonomía de Madrid frente al Gobierno central, con confrontación política constante y defensa de la sanidad privada concertada.",
+    "en": "Liberal-conservative right: tax cuts, economic freedom and Madrid's autonomy against the central government, with constant political confrontation and defence of subsidised private healthcare."
+  },
+  "Francisco Franco": {
+    "es": "Dictador nacionalcatólico: partido único, censura, anticomunismo, moral católica, centralismo y autarquía inicial, con represión sistemática de la oposición y de las nacionalidades periféricas.",
+    "en": "A national-Catholic dictator: one-party rule, censorship, anti-communism, Catholic morals, centralism and initial autarky, with systematic repression of opposition and peripheral nationalities."
+  },
+  "Joseph Stalin": {
+    "es": "Comunismo soviético de partido único: colectivización forzosa, industrialización acelerada, terror estatal y control absoluto del aparato, con una ideología de socialismo en un solo país.",
+    "en": "One-party Soviet communism: forced collectivisation, accelerated industrialisation, state terror and total control of the apparatus, with an ideology of socialism in one country."
+  },
+  "Alberto Núñez Feijóo": {
+    "es": "Conservadurismo moderado y de gestión: estabilidad institucional, perfil europeísta, defensa de la autonomía frente a la recentralización y gestión sanitaria y fiscal prudente.",
+    "en": "Moderate, managerial conservatism: institutional stability, a pro-European profile, defence of regional autonomy against recentralisation and prudent health and fiscal management."
+  },
+  "Albert Rivera": {
+    "es": "Liberalismo centrista: unidad del mercado nacional, anticatalanismo, regeneración institucional y reformas económicas liberales con un discurso de constitucionalismo firme.",
+    "en": "Centrist liberalism: a single national market, opposition to Catalan nationalism, institutional renewal and liberal economic reform with a firm constitutionalist discourse."
+  },
+  "Jordi Pujol": {
+    "es": "Nacionalismo catalán conservador: autonomía amplia y concierto con el Estado, defensa de la lengua y la familia, pacto con los gobiernos centrales y banca pública catalana.",
+    "en": "Conservative Catalan nationalism: broad autonomy and accommodation with the Spanish state, defence of language and family, pacts with central governments and a Catalan public bank."
+  },
+  "Xabier Arzalluz": {
+    "es": "Nacionalismo vasco soberanista: derecho a decidir, construcción nacional, euskera y presencia institucional, con un discurso de confrontación con el Estado y ambigüedad ante la violencia.",
+    "en": "Sovereigntist Basque nationalism: the right to decide, nation-building, the Basque language and institutional presence, with a confrontational discourse towards the state and ambiguity over violence."
+  },
+  "Carles Puigdemont": {
+    "es": "Independentismo catalán unilateralista: declaración de independencia, desobediencia al Estado, confrontación exterior y disputa por el liderazgo del movimiento, sin renunciar a la vía institucional cuando le conviene.",
+    "en": "Unilateralist Catalan independence: declaration of independence, disobedience to the state, external confrontation and a fight for leadership of the movement, without renouncing the institutional path when it suits."
+  },
+  "Oriol Junqueras": {
+    "es": "Independentismo catalán de izquierdas: república catalana, política social y cultural, negociación con el Estado y prioridad de la acumulación institucional sobre la confrontación total.",
+    "en": "Left-wing Catalan independence: a Catalan republic, social and cultural policy, negotiation with the state and institution-building over all-out confrontation."
+  },
+  "Arnaldo Otegi": {
+    "es": "Izquierda abertzale: independentismo vasco, soberanía, política social y de izquierdas, con abandono de la violencia y prioridad de la vía institucional y del acuerdo con el Estado.",
+    "en": "The abertzale left: Basque independence, sovereignty and a social left-wing agenda, having abandoned violence and prioritised the institutional path and agreement with the state."
+  },
+  "Juan José Ibarretxe": {
+    "es": "Nacionalismo vasco institucional: plan soberanista y derecho a decidir, concierto económico, autogobierno amplio y pactos con el Estado desde el Gobierno vasco.",
+    "en": "Institutional Basque nationalism: a sovereignty plan and the right to decide, the economic concert, broad self-government and pacts with the state from the Basque government."
+  },
+  "Manuel Azaña": {
+    "es": "Republicanismo reformista: laicismo, reforma agraria, Estado integral, educación pública y disciplina civil, con una visión de la República como proyecto cultural y democrático.",
+    "en": "Reformist republicanism: secularism, land reform, an integral state, public education and civilian discipline, with the Republic understood as a cultural and democratic project."
+  },
+  "Alejandro Lerroux": {
+    "es": "Republicanismo radical y anticlerical: movilización urbana y popular, laicismo agresivo, discurso españolista y práctica pragmática de pactos que desgastaron su credibilidad.",
+    "en": "Radical anti-clerical republicanism: urban popular mobilisation, aggressive secularism, Spanish nationalist rhetoric and a pragmatic pact-making practice that eroded his credibility."
+  },
+  "Santiago Carrillo": {
+    "es": "Comunismo eurocomunista: reconciliación nacional, condena del estalinismo, libertades formales, pacto por la democracia y aceptación de la monarquía parlamentaria en la Transición.",
+    "en": "Eurocommunism: national reconciliation, condemnation of Stalinism, formal freedoms, a pact for democracy and acceptance of parliamentary monarchy during the transition."
+  },
+  "Antonio García-Trevijano": {
+    "es": "Republicanismo crítico y antipartidista: defensa de la democracia directa, rechazo del régimen de partidos de 1978, exigencia de una constitución de libertades y ruptura con el sistema vigente.",
+    "en": "Critical anti-party republicanism: defence of direct democracy, rejection of the 1978 party regime, demand for a constitution of liberties and a break with the existing system."
+  },
+  "Miguel Ángel Revilla": {
+    "es": "Regionalismo cántabro de centroizquierda: defensa de la autonomía, inversión pública en infraestructuras, política social y crítica al centralismo sin independentismo.",
+    "en": "Centre-left Cantabrian regionalism: defence of autonomy, public investment in infrastructure, social policy and criticism of centralism without seeking independence."
+  },
+  "Esperanza Aguirre": {
+    "es": "Liberal-conservadurismo de mercado: bajada de impuestos, privatización de servicios, mano dura en seguridad y confrontación con la izquierda y con los nacionalismos.",
+    "en": "Market liberal conservatism: tax cuts, privatisation of services, a hard line on security and confrontation with the left and with nationalism."
+  },
+  "Susana Díaz": {
+    "es": "Socialdemocracia andaluza institucional: peso del partido y del poder autonómico, políticas sociales y agrarias, defensa del Estado autonómico y oposición interna al giro federal de su partido.",
+    "en": "Institutional Andalusian social democracy: the weight of the party and regional power, social and agricultural policy, defence of the autonomous state and internal opposition to her party's federal turn."
+  },
+  "Ada Colau": {
+    "es": "Municipalismo de izquierdas: derecho a la vivienda y freno a los desahucios, feminismo, ecología urbana, control del turismo y democracia participativa frente a los grandes intereses económicos.",
+    "en": "Left municipalism: the right to housing and a brake on evictions, feminism, urban ecology, tourism control and participatory democracy against large economic interests."
+  },
+  "Adolf Hitler": {
+    "es": "Nacionalsocialismo: racismo biológico y antisemitismo, partido único y terror estatal, rearme y expansionismo, con el objetivo de un imperio racial y el exterminio de los judíos europeos.",
+    "en": "National Socialism: biological racism and antisemitism, one-party rule and state terror, rearmament and expansionism, aiming at a racial empire and the extermination of European Jews."
+  },
+  "António de Oliveira Salazar": {
+    "es": "Autoritarismo nacionalcatólico: partido único, censura, corporativismo, colonialismo africano, defensa de la familia y de la doctrina social de la Iglesia con un Estado mínimo en lo económico.",
+    "en": "National-Catholic authoritarianism: one-party rule, censorship, corporatism, African colonialism, defence of the family and Catholic social doctrine with an economically minimal state."
+  },
+  "Augusto Pinochet": {
+    "es": "Dictadura militar anticomunista: represión y desapariciones, disolución de partidos y sindicatos, y aplicación pionera de un programa neoliberal de privatizaciones y apertura comercial.",
+    "en": "Anti-communist military dictatorship: repression and disappearances, dissolution of parties and unions, and a pioneering neoliberal programme of privatisation and trade opening."
+  },
+  "Alberto Fujimori": {
+    "es": "Populismo autoritario: autogolpe y cierre del Congreso, ajuste neoliberal y privatizaciones, lucha antiguerrillera con graves violaciones de derechos humanos y redes de corrupción.",
+    "en": "Authoritarian populism: self-coup and closure of Congress, neoliberal adjustment and privatisation, counter-insurgency with serious human rights violations and corruption networks."
+  },
+  "Vladimir Putin": {
+    "es": "Nacionalismo ruso personalista: concentración de poder, control de medios y oposición, conservadurismo social y religioso, intervencionismo exterior y economía de rentas energéticas.",
+    "en": "Personalist Russian nationalism: concentration of power, control of media and opposition, social and religious conservatism, foreign interventionism and an energy-rent economy."
+  },
+  "Recep Tayyip Erdoğan": {
+    "es": "Islamismo conservador y desarrollista: crecimiento económico e infraestructuras, centralización del poder, nacionalismo turco, papel religioso activo y deriva autoritaria tras 2016.",
+    "en": "Conservative developmentalist Islamism: economic growth and infrastructure, centralisation of power, Turkish nationalism, an active religious role and authoritarian drift after 2016."
+  },
+  "Hermanos Musulmanes": {
+    "es": "Islamismo de masas: predicación y acción social, islamización desde abajo, antiimperialismo y defensa de la ley islámica, con una larga historia de represión y de participación electoral.",
+    "en": "Mass Islamism: preaching and social action, Islamisation from below, anti-imperialism and defence of Islamic law, with a long history of repression and electoral participation."
+  },
+  "Néstor Kirchner": {
+    "es": "Peronismo de izquierda: reactivación del Estado tras la crisis de 2001, política de derechos humanos, obra pública, renegociación de la deuda y alineamiento regional sudamericano.",
+    "en": "Left Peronism: reactivating the state after the 2001 crisis, human rights policy, public works, debt renegotiation and South American regional alignment."
+  },
+  "Cristina Fernández de Kirchner": {
+    "es": "Peronismo de izquierda: ampliación del gasto social, nacionalizaciones y control cambiario, política de memoria y confrontación con el sector agrario, los medios y los fondos buitre.",
+    "en": "Left Peronism: expanded social spending, nationalisations and currency controls, memory policy and confrontation with the farming sector, media and vulture funds."
+  },
+  "Kirchnerismo": {
+    "es": "Corriente peronista de izquierda: Estado activo en la economía, programas sociales, memoria y derechos humanos, política exterior sudamericana y confrontación con los poderes económicos.",
+    "en": "A left-wing Peronist current: an active state in the economy, social programmes, memory and human rights, South American foreign policy and confrontation with economic powers."
+  },
+  "Margaret Thatcher": {
+    "es": "Conservadurismo liberal: privatizaciones, disciplina monetaria, recorte del gasto, debilitamiento de los sindicatos, soberanía británica frente a Bruselas y defensa del mercado interior.",
+    "en": "Liberal conservatism: privatisation, monetary discipline, spending cuts, weakening of the unions, British sovereignty against Brussels and defence of the single market."
+  },
+  "Nelson Mandela": {
+    "es": "Antiapartheid y reconciliación: igualdad racial y sufragio universal, negociación con el régimen anterior, reconstrucción y redistribución social y liderazgo moral del Congreso Nacional Africano.",
+    "en": "Anti-apartheid and reconciliation: racial equality and universal suffrage, negotiation with the previous regime, social reconstruction and redistribution, and the moral leadership of the African National Congress."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8a3da6af9fb5435098820f5a5aac49b3": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó tanto gobiernos socialistas como del PP en materia de financiación autonómica y medidas liberalizadoras, lo que indica una disposición a colaborar con el Estado en proyectos estructurales sin oponerse a la iniciativa privada. Su posición refleja un equilibrio entre coordinación estatal y autonomía económica, sin asumir un rol dirigista ni dejar todo al mercado. Esto se observa en su papel en el desarrollo del Estado autonómico y en acuerdos como el Pacto del Majestic, donde se combinaron iniciativas públicas con marcos de estabilidad presupuestaria favorables al sector privado.",
+      "justification_en": "The party supported both socialist and PP governments on autonomic financing and liberalizing measures, indicating a willingness to collaborate with the State on structural projects without opposing private initiative. Its position reflects a balance between State coordination and economic autonomy, without assuming a dirigist role nor leaving everything to the market. This is evident in its role in developing the autonomic State and in agreements like the Majestic Pact, which combined public initiatives with budgetary stability frameworks favorable to the private sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

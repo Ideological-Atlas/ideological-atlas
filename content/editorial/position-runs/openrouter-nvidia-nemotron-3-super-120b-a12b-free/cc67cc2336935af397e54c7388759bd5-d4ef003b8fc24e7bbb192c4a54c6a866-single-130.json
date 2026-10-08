@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende la descentralización política y el derecho de autogobierno como forma de gestionar los recursos de Canarias, considerando que la mejor manera es mediante la autonomía dentro de España, lo que indica una posición clara hacia la descentralización total de la gestión.",
+      "justification_en": "The entity advocates for political decentralization and self-government as the way to manage Canarian resources, considering autonomy within Spain as the best approach, indicating a clear position toward total management decentralization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad impulsó y consolidó un sistema democrático representativo con celebración de elecciones libres tras el período dictatorial previo, lo que la sitúa claramente en el polo favorable a la celebración de comicios frente a un Estado sin elecciones, manteniendo un margen debido al carácter tutelado inicial de la transición.",
+      "justification_en": "The entity promoted and consolidated a representative democratic system with the holding of free elections after the previous dictatorial period, clearly placing it in the pole favorable to holding elections against a state without elections, while maintaining a margin due to the initial tutored nature of the transition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": -30,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Agrupando a familias liberales y democristianas moderadas, el partido apostó por una economía de mercado y la intervención reguladora estatal propia de la socialdemocracia moderada, alejándose de la planificación absoluta pero sin rechazar la intervención pública, lo que justifica este nivel intermedio.",
+      "justification_en": "Grouping moderate liberal and Christian democratic families, the party opted for a market economy and the state regulatory intervention typical of moderate social democracy, moving away from absolute planning while not rejecting public intervention, which justifies this intermediate level.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización gubernamental diseñó y programó de manera consciente la arquitectura institucional y legal del nuevo Estado mediante pactos y reformas planificadas, inclinándose marcadamente hacia la infraestructura planificada frente al desarrollo puramente espontáneo.",
+      "justification_en": "The governmental organization consciously designed and programmed the institutional and legal architecture of the new state through pacts and planned reforms, leaning markedly towards planned infrastructure over purely spontaneous development.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como protagonista central de la transición, el partido lideró la redacción y aprobación de la norma fundamental del Estado, estableciendo un marco legal garantista y situándose con firmeza en el polo del Estado constitucionalista frente a la ausencia de leyes.",
+      "justification_en": "As a central protagonist of the transition, the party led the drafting and approval of the fundamental norm of the state, establishing a strong legal framework and placing itself firmly in the pole of the constitutionalist state versus the absence of laws.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre"
+      ]
+    },
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición gobernante abogó por la preservación de la unidad nacional y el marco constitucional territorial, promoviendo autonomías dentro de un esquema de integridad estatal más que el secesionismo, lo que otorga una puntuación moderada hacia el lado de la integridad.",
+      "justification_en": "The ruling coalition advocated for the preservation of national unity and the territorial constitutional framework, promoting autonomies within a scheme of state integrity rather than secessionism, which grants a moderate score towards the side of integrity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante su mandato, gestionó los cuerpos de seguridad heredados del régimen anterior mientras adaptaba las instituciones a los estándares democráticos, situándose en una postura intermedia que no busca la abolición policial pero modera el control autoritario previo.",
+      "justification_en": "During its term in office, it managed the security forces inherited from the previous regime while adapting institutions to democratic standards, placing itself in an intermediate stance that does not seek police abolition but moderates previous authoritarian control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    }
+  }
+}

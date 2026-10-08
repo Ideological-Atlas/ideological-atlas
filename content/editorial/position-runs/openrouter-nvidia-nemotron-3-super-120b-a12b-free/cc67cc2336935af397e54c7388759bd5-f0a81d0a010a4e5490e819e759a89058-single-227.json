@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas de regulación del juego en Canarias, como la Ley de Juego de Canarias de 2015, que establece límites a la instalación de casas de apuestas y requiere autorizaciones previas, mostrando una postura favorable a la regulación pero no a la prohibición total. Esto refleja un equilibrio entre la protección del orden público y el respeto a la actividad económica, sin llegar a prohibiciones absolutas ni a libertades ilimitadas.",
+      "justification_en": "The Canarian Coalition has supported regulatory measures on gambling in the Canary Islands, such as the Canary Islands Gambling Law of 2015, which sets limits on the installation of betting shops and requires prior authorizations, showing a favorable stance toward regulation but not total prohibition. This reflects a balance between public order protection and respect for economic activity, without reaching absolute bans or unlimited freedoms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió (CiU) actuó como un partido nacionalista catalán que buscó equilibrar la defensa de la autonomía con la participación en la gobernabilidad española, apoyando tanto a gobiernos del PSOE como del PP a cambio de concesiones para Cataluña, lo que refleja una preferencia por la alineación con marcos institucionales existentes en lugar de la ruptura unilateral. Esta actitud pragmática y de negociación dentro del sistema indica una inclinación hacia la alineación dinámica con estándares y acuerdos establecidos, aunque sin renunciar a su identidad nacionalista ni a su crítica ocasional al Estado central. El margen refleja la ambigüedad estratégica de la coalición, que mantuvo posiciones ambivalentes en el debate independentista, especialmente en sus últimos años, cuando sectores de CDC impulsaron la autodeterminación mientras UDC mantuvo una postura más cautelosa y pro-autonomista.",
+      "justification_en": "Convergence and Union (CiU) operated as a Catalan nationalist party that sought to balance the defense of autonomy with participation in Spanish governability, supporting both PSOE and PP governments in exchange for concessions for Catalonia, reflecting a preference for alignment with existing institutional frameworks rather than unilateral rupture. This pragmatic, negotiation-oriented approach within the system indicates an inclination toward dynamic alignment with established standards and agreements, without abandoning its nationalist identity or occasional criticism of the central state. The margin reflects the coalition's strategic ambiguity, which maintained ambivalent positions in the independence debate, especially in its later years when CDC sectors pushed for self-determination while UDC maintained a more cautious, pro-autonomist stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como una coalición de partidos nacionalistas de izquierda y participó activamente en alianzas electorales, como la formación de Euskal Herritarrok entre 1998 y 2001, lo que indica una postura favorable a las alianzas promocionadas, aunque mantuvo una posición crítica hacia las instituciones estatales españolas, lo que genera cierta incertidumbre hacia el aislacionismo.",
+      "justification_en": "Herri Batasuna defined itself as a coalition of left-wing nationalist parties and actively participated in electoral alliances, such as the formation of Euskal Herritarrok between 1998 and 2001, indicating a preference for promoted alliances, although it maintained a critical stance toward Spanish state institutions, introducing some uncertainty toward absolute isolationism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna abogaba por un proceso democrático y pacifista de independencia, rechazando públicamente la violencia estatal y militarizada, aunque su vinculación con ETA generó debates sobre su relación con el armamento; sin embargo, su discurso oficial y su participación en instituciones locales y parlamentarias respaldan una posición clara hacia un estado desarmado.",
+      "justification_en": "Herri Batasuna advocated for a democratic and pacifist process of independence, publicly rejecting state violence and militarization, although its link to ETA sparked debates about its relationship with armament; however, its official discourse and participation in local and parliamentary institutions support a clear position toward a disarmed state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna apoyaba la creación de fuerzas de defensa propias para un Euskal Herria independiente, como se refleja en su programa político y en las declaraciones de sus dirigentes, quienes consideraban necesaria una formación militar civil para garantizar la soberanía, aunque sin llegar a promover un ejército permanente en tiempos de paz, lo que justifica un valor alto pero no extremo en favor de la formación obligatoria.",
+      "justification_en": "Herri Batasuna supported the creation of defense forces for an independent Euskal Herria, as reflected in its political platform and statements by its leaders, who considered civil military training necessary to guarantee sovereignty, although without promoting a standing army in peacetime, justifying a high but not extreme value in favor of mandatory training.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se opuso a intervenciones militares externas de potencias como España o NATO, defendiendo la no-alineación y la soberanía de Euskal Herria, aunque su enfoque estaba centrado en la liberación nacional más que en el pacifismo absoluto; esto respalda una posición cercana a la neutralidad estricta en asuntos externos, con cierta flexibilidad por su apoyo a movimientos de liberación internacionales.",
+      "justification_en": "Herri Batasuna opposed external military interventions by powers such as Spain or NATO, defending non-alignment and the sovereignty of Euskal Herria, although its focus was on national liberation rather than absolute pacifism; this supports a position close to strict neutrality in external affairs, with some flexibility due to its support for international liberation movements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna buscaba la independencia de Euskal Herria, lo que implica una ruptura con el Estado español, pero no una expansión territorial más allá de lo que consideraba el territorio histórico del pueblo vasco; su objetivo era la autodeterminación, no el expansionismo, lo que sitúa su posición ligeramente hacia el expansionismo manifiesto por su rechazo a la subyugación, pero sin ambiciones imperialistas.",
+      "justification_en": "Herri Batasuna sought the independence of Euskal Herria, implying a rupture with the Spanish state, but not territorial expansion beyond what it considered the historical Basque territory; its goal was self-determination, not expansionism, placing its position slightly toward manifest expansionism due to its rejection of subjugation, but without imperialist ambitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

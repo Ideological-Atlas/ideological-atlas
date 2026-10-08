@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual proporcionado no aborda de manera explícita la posición de la organización sobre la responsabilidad civil individual de los agentes públicos frente a demandas civiles. Al tratarse de un partido de izquierda de larga trayectoria en España, su postura se infiere de su tradición comunista y de su defensa de los derechos democráticos, sin que exista una directriz específica detallada en el texto sobre este procedimiento judicial concreto. El margen amplio refleja la falta de fuentes directas en la documentación.",
+      "justification_en": "The provided factual material does not explicitly address the organization's stance on the individual civil liability of public officers against civil lawsuits. Being a long-standing left-wing party in Spain, its position is inferred from its communist tradition and defense of democratic rights, without a specific detailed directive in the text regarding this particular judicial procedure. The wide margin reflects the lack of direct sources in the documentation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 45,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Como fuerza de izquierda firmemente comprometida con el restablecimiento y la profundización de un marco parlamentario y democrático, la organización ha abogado tradicionalmente por el control civil de las instituciones de seguridad y una clara separación entre las funciones de defensa y las fuerzas de orden público, distanciándose de enfoques militaristas autoritarios. El margen moderado responde a la generalidad de los documentos sobre este aspecto técnico policial específico.",
+      "justification_en": "As a left-wing force firmly committed to the restoration and deepening of a parliamentary and democratic framework, the organization has traditionally advocated for civilian control of security institutions and a clear separation between defense functions and public order forces, distancing itself from authoritarian militarist approaches. The moderate margin corresponds to the generality of the documents regarding this specific police technical aspect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los textos históricos y estatutarios provistos no contienen referencias sobre la creación de bases de datos de ADN universales ni sobre el tratamiento procesal de las muestras biológicas de personas no condenadas. La asignación neutral y la amplitud de los márgenes obedecen estrictamente a la ausencia de información en la documentación oficial e histórica aportada sobre esta materia técnica contemporánea.",
+      "justification_en": "The historical and statutory texts provided contain no references regarding the creation of universal DNA databases or the procedural treatment of biological samples from non-convicted individuals. The neutral assignment and the width of the margins are strictly due to the lack of information in the provided official and historical documentation on this contemporary technical matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    }
+  }
+}

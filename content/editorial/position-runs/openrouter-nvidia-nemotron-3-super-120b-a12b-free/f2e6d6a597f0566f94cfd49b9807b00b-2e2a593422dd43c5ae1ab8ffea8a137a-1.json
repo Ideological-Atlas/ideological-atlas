@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, con fuerte compromiso en derechos laborales y sociales. Su participación en gobiernos progresistas y su apoyo a políticas que regulan prácticas laborales precarias indican una posición favorable a prohibir contratos de prácticas no remunerados como forma de luchar contra la explotación juvenil y laboral. Esta postura se alinea con su ideología progresista y su historial en coaliciones de izquierda que han impulsado reformas laborales protectoras.",
+      "justification_en": "Més-Compromís defines itself as a progressive, left-wing, ecologist and feminist organization with strong commitment to labor and social rights. Its participation in progressive governments and support for policies regulating precarious labor practices indicate a favorable stance toward banning unpaid internship contracts as a way to combat youth and labor exploitation. This aligns with its progressive ideology and history in left-wing coalitions that have promoted protective labor reforms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

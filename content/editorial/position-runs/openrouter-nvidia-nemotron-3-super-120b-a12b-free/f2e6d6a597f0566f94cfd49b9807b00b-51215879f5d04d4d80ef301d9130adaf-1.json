@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política unitaria del valencianismo progresista, de izquierdas, ecologista y feminista, con una trayectoria de participación en gobiernos de coalición que priorizan la sostenibilidad y el turismo responsable. Su programa electoral y alianzas con formaciones como Sumar y VerdsEquo reflejan una crítica al modelo turístico actual por su impacto ambiental y social, favoreciendo una transición hacia modelos menos dependientes del turismo de masas y más alineados con la ecología y el desarrollo local, lo que indica una posición próxima a la abolición del turismo insostenible, aunque sin llegar a su eliminación total.",
+      "justification_en": "Més-Compromís defines itself as a unitary organization of progressive Valencianism, left-wing, ecologist and feminist, with a history of participating in coalition governments that prioritize sustainability and responsible tourism. Its electoral programme and alliances with formations such as Sumar and VerdsEquo reflect a critique of the current tourism model due to its environmental and social impact, favouring a transition towards models less dependent on mass tourism and more aligned with ecology and local development, indicating a position close to the abolition of unsustainable tourism, although not reaching its total elimination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya la intervención pública y las garantías legales reforzadas en los servicios turísticos, coherente con su ideología de izquierdas, ecologista y feminista. Su participación en gobiernos autonómicos y su defensa de políticas públicas de protección ambiental y social indican una preferencia por marcos regulatorios estatales frente a acuerdos meramente contractuales, especialmente en sectores con externalidades negativas como el turismo, donde defiende una mayor responsabilidad pública para prevenir abusos y garantizar derechos básicos de usuarios y trabajadores.",
+      "justification_en": "The entity supports public intervention and reinforced legal guarantees in tourism services, consistent with its left-wing, ecologist and feminist ideology. Its participation in autonomous governments and its defence of public policies for environmental and social protection indicate a preference for state regulatory frameworks over mere contractual agreements, especially in sectors with negative externalities such as tourism, where it advocates greater public responsibility to prevent abuses and guarantee basic rights for users and workers.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": -55,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís critica el modelo turístico dominante por su impacto ambiental y su dependencia de sectores de bajo valor añadido, favoreciendo una transición económica hacia actividades más sostenibles y diversificadas. Su alineación con posiciones ecologistas y su participación en gobiernos que han impulsado planes de descarbonización y reequilibrio territorial sugieren una preferencia por reducir el peso relativo del turismo en la economía valenciana, no mediante su eliminación, sino mediante una reindustrialización verde y una apuesta por sectores productivos con mayor resiliencia y menor estacionalidad.",
+      "justification_en": "Més-Compromís criticises the dominant tourism model for its environmental impact and dependence on low added value sectors, favouring an economic transition towards more sustainable and diversified activities. Its alignment with ecologist positions and its participation in governments that have promoted decarbonisation and territorial rebalancing plans suggest a preference for reducing the relative weight of tourism in the Valencian economy, not through its elimination, but through green reindustrialisation and a bet on productive sectors with greater resilience and lower seasonality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://www.wikidata.org/wiki/Q108047697"
+      ]
+    }
+  }
+}

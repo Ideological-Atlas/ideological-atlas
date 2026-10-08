@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS se definió como un partido centrista y liberal, sin posicionarse claramente en debates sobre propiedad intelectual médica, lo que indica una postura de equidistancia entre los polos del eje. Su ideología moderada y su enfoque en la modernización económica sin rupturas radicales respaldan esta neutralidad.",
+      "justification_en": "The CDS defined itself as a centrist and liberal party, without taking a clear stance on medical intellectual property debates, indicating equidistance between the poles of this axis. Its moderate ideology and focus on economic modernization without radical breaks support this neutrality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió un papel activo del Estado en la provisión de servicios sociales y una distribución más equitativa del ingreso, como reflejó la defensa de Suárez de un mayor rol estatal en servicios sociales. Esto sitúa al partido cerca del polo de exclusividad de gestión pública, aunque sin llegar a extremos, pues también apoyó reformas económicas liberales y no rechazó toda forma de gestión mixta.",
+      "justification_en": "The CDS advocated an active role for the State in providing social services and a more equitable distribution of income, as reflected in Suárez’s defense of a greater State role in social services. This places the party near the public management exclusivity pole, though not at the extreme, as it also supported liberal economic reforms and did not wholly reject mixed management models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

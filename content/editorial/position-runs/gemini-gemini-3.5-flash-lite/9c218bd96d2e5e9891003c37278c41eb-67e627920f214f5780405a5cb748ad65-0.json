@@ -1,0 +1,106 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad se centró en la lucha armada independentista y el socialismo revolucionario, sin pronunciarse de forma sistematizada sobre los procedimientos de desalojo de viviendas, por lo que su posición se infiere de manera neutra a partir de su general ideario político de izquierda abertzale.",
+      "justification_en": "The entity focused on armed pro-independence struggle and revolutionary socialism without systematically addressing housing eviction procedures, therefore its position is neutrally inferred from its general abertzale left political ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como organización armada clandestina que combatía activamente a las fuerzas de seguridad del Estado, rechazaba frontalmente el uso de medios policiales de control y dispersión, abogando en su práctica por la confrontación violenta directa. El margen es mínimo debido a la contundencia de sus actos.",
+      "justification_en": "As a clandestine armed organization actively fighting state security forces, it firmly rejected the use of police control and dispersion means, advocating in practice for direct violent confrontation. The margin is minimal due to the sheer bluntness of its actions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La entidad operó mediante una violizaicón sistemática dirigida contra las fuerzas policiales y militares estatales a las que consideraba fuerzas de ocupación, combatiendo frontalmente su presencia armada. El margen reducido refleja la claridad de sus objetivos militares.",
+      "justification_en": "The entity operated through systematic violence directed against state police and military forces which it considered occupation forces, frontally fighting their armed presence. The reduced margin reflects the clarity of its military objectives.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": -100,
+      "margin_left": 0,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La organización justificaba el uso de la violencia armada ofensiva y letal contra sus objetivos designados, descartando la proporcionalidad estricta y aplicando tácticas paramilitares propias de la guerrilla clandestina. El margen es mínimo dado el registro histórico.",
+      "justification_en": "The organization justified the use of offensive and lethal armed violence against its designated targets, ruling out strict proportionality and applying paramilitary tactics typical of clandestine guerrilla warfare. The margin is minimal given the historical record.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": 50,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Aunque defensora de un modelo económico de corte socialista y revolucionario contrario al lucro capitalista privado, no existen registros de pronunciamientos específicos sobre la gestión de prisiones privadas. Su ubicación deriva de su general oposición al sector privado empresarial.",
+      "justification_en": "Although an advocate of an economic model rooted in socialism and revolution contrary to private capitalist profit, there are no records of specific statements regarding private prison management. Its placement stems from its general opposition to the private business sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Al combatir a la policía estatal y aspirar a constituir un nuevo Estado con sus propias fuerzas de seguridad y estructuras soberanas, impugnaba radicalmente el monopolio policial del Estado español al que combatía. El margen es muy estrecho por la naturaleza insurreccional.",
+      "justification_en": "By fighting the state police and aspiring to establish a new state with its own security forces and sovereign structures, it radically challenged the police monopoly of the Spanish state it fought. The margin is very narrow due to the insurrectional nature.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como estructura clandestina que operaba en la clandestinidad y el secreto absoluto para evadir la acción policial, dependía radicalmente de la ocultación, el anonimato y las redes de apoyo sectorial frente a los controles estatales. El margen contempla la necesidad táctica de seguridad.",
+      "justification_en": "As a clandestine structure operating in absolute secrecy and hiding to evade police action, it radically depended on concealment, anonymity, and sectoral support networks against state controls. The margin allows for tactical security needs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización rechazaba y combatía activamente la autoridad policial y los controles de identidad preventivos de las fuerzas de seguridad del Estado, a las que consideraba fuerzas ocupantes. El margen responde al enfoque de confrontación directa.",
+      "justification_en": "The organization rejected and actively fought police authority and preventive identity checks by state security forces, which it considered occupying forces. The margin responds to the direct confrontation approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

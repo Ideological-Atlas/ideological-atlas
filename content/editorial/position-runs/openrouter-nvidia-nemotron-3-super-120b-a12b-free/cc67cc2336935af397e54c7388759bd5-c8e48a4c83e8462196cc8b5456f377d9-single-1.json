@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un papel activo de las instituciones públicas en la gestión de los recursos insulares, como la creación de impuestos propios y la compensación por la lejanía al continente, lo que indica una postura orientada al dirigismo en materia económica y de autonomía. Sin embargo, su defensa de la monarquía, la constitución y el rechazo al independentismo, junto con pactos con partidos de centro-derecha como el PP, limitan su acercamiento a posturas acratas. La evidencia muestra intervención estatal meditada pero dentro del marco constitucional español.",
+      "justification_en": "The party advocates for an active role of public institutions in managing insular resources, such as creating its own taxes and seeking compensation for distance from the mainland, indicating a dirigist orientation in economic and autonomy matters. However, its defense of the monarchy, the constitution, and rejection of independence, along with pacts with centre-right parties like the PP, prevent alignment with acratic positions. The evidence shows measured state intervention within the Spanish constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

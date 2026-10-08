@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado medidas sanitarias progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', indicando una disposición a intervenir en materia de salud pública mediante normas estatales cuando se consideran avanzadas desde una perspectiva de derechos. Sin embargo, su defensa de la autonomía canaria y su rechazo al centralismo excesivo sugieren una resistencia a imposiciones uniformes desde el Estado, especialmente cuando afectan competencias que consideran propias de la comunidad autónoma. Esta tensión entre progresismo en ciertos temas y defensa de la autonomía institucional sitúa su posición en un punto intermedio pero ligeramente inclinado hacia la aceptación de medidas colectivas en salud, sin llegar al extremo de apoyar obligatoriedades generales sin matices territoriales.",
+      "justification_en": "The Canarian Coalition has supported progressive health measures such as the euthanasia law and the 'only yes means yes' law, showing a willingness to intervene in public health through state-wide norms when considered advanced from a rights perspective. However, its defense of Canarian autonomy and opposition to excessive centralism suggest resistance to uniform impositions from the State, especially when affecting competencies it considers belonging to the autonomous community. This tension between progressivism on certain issues and defense of institutional autonomy places its position in an intermediate point but slightly inclined toward accepting collective health measures, without reaching the extreme of supporting general mandates without territorial nuances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

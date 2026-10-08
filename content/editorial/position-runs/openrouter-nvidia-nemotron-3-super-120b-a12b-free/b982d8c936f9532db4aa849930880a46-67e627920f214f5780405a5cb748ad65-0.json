@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas de control presupuestario y liberalización económica durante los gobiernos de González y Aznar, lo que indica una preferencia por el orden y la estabilidad institucional frente al anonimato total. Sin embargo, su carácter transversal y su origen en movimientos sociales amplios sugieren una apertura a ciertos grados de privacidad y autonomía individual, especialmente en el contexto catalán de defensa de libertades frente al Estado central. Esta posición no es extrema, ya que nunca se pronunció explícitamente a favor de la vigilancia biométrica masiva ni en contra de toda forma de identificación pública.",
+      "justification_en": "The party supported budgetary control and economic liberalization measures during the González and Aznar governments, indicating a preference for order and institutional stability over total anonymity. However, its transversal character and origins in broad social movements suggest openness to certain degrees of privacy and individual autonomy, particularly in the Catalan context of defending liberties against the central state. This position is not extreme, as it never explicitly endorsed mass biometric surveillance nor opposed all forms of public identification.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

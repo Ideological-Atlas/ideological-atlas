@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El Bloque Nacionalista Galego se define como una fuerza de izquierda vinculada al nacionalismo gallego, lo que implica una postura favorable a la progresividad fiscal y a un mayor gravamen de las grandes rentas y beneficios empresariales para financiar los servicios públicos de la comunidad autónoma. Su trayectoria ideológica de izquierdas justifica una posición muy próxima al polo de gravamen elevado. El margen de incertidumbre responde a que sus programas específicos varían según la contienda electoral y los acuerdos institucionales vigentes.",
+      "justification_en": "The Galician Nationalist Bloc defines itself as a left-wing force linked to Galician nationalism, implying a favorable stance on fiscal progressivity and higher taxation on large incomes and corporate profits to fund public services in the autonomous community. Their left-wing ideological trajectory justifies a position very close to the high taxation pole. The margin of uncertainty reflects that their specific programs vary depending on the electoral contest and current institutional agreements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como formación de izquierda y frente patriótico, defiende la justicia social y la protección de los trabajadores y autónomos mediante mecanismos proporcionales a los ingresos reales, oponiéndose a tasas fijas que penalicen a las rentas más bajas. La cercanía a sindicatos gallegos refuerza esta perspectiva de proporcionalidad. El margen considera la adaptación táctica de sus propuestas en materia de autónomos y pequeños negocios a lo largo de los distintos periodos democráticos.",
+      "justification_en": "As a left-wing formation and patriotic front, it defends social justice and the protection of workers and self-employed individuals through mechanisms proportional to real incomes, opposing flat fees that penalize lower-income earners. Close ties to Galician trade unions reinforce this perspective of proportionality. The margin accounts for the tactical adaptation of their proposals regarding self-employed workers and small businesses throughout different democratic periods.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.wikidata.org/wiki/Q885433"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Su ideario progresista y ecologista apoya el uso de la fiscalidad para orientar conductas hacia la sostenibilidad ambiental y la defensa de los recursos propios de Galicia, lo que se alinea con la intervención fiscal de carácter disuasorio. No obstante, el material factual no detalla un programa exhaustivo de ingeniería fiscal extrema en todas las áreas económicas. El margen refleja la falta de especificación detallada en ciertos documentos programáticos sobre impuestos puramente pigouvianos.",
+      "justification_en": "Its progressive and environmentalist ideology supports using taxation to guide behaviors toward environmental sustainability and the defense of Galician resources, aligning with deterrent fiscal intervention. However, the factual material does not detail an exhaustive program of extreme fiscal engineering across all economic areas. The margin reflects the lack of detailed specification in certain programmatic documents regarding purely Pigouvian taxes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Su adscripción a la izquierda política y su defensa de un sector público fuerte para garantizar los derechos sociales y nacionales de Galicia descartan cualquier planteamiento de fiscalidad voluntaria. El partido aboga por la intervención del Estado y de las instituciones autonómicas mediante tributos obligatorios y progresivos. El estrecho margen se debe a la claridad absoluta de su rechazo a los modelos voluntarios de financiación pública.",
+      "justification_en": "Its political affiliation with the left and its defense of a strong public sector to guarantee social and national rights in Galicia rule out any approach of voluntary taxation. The party advocates for state and regional institutional intervention through mandatory and progressive taxes. The narrow margin is due to the absolute clarity of its rejection of voluntary public funding models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    }
+  }
+}

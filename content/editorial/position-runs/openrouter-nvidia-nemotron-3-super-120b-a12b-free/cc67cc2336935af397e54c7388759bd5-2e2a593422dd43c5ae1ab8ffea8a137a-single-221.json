@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una preferencia por intervenciones públicas que promuevan el acceso universal a derechos culturales y sociales, alineándose con la idea de un Bono Cultural Joven universal como medida de equidad y cohesión social.",
+      "justification_en": "The party supports progressive policies such as the euthanasia law and the 'only yes means yes' law, indicating a preference for public interventions that promote universal access to cultural and social rights, aligning with the idea of a universal Youth Cultural Bonus as a measure of equity and social cohesion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

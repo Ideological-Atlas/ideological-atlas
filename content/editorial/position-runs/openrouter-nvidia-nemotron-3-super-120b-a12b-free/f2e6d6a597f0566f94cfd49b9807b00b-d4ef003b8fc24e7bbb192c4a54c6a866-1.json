@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como progresista, de izquierdas, ecologista y feminista, lo que indica una postura crítica hacia las patentes farmacéuticas perpetuas y una inclinación hacia la flexibilización de la propiedad intelectual médica para garantizar el acceso a medicamentos, alineado con su programa de justicia social y salud pública. No hay evidencia explícita de apoyo a la abolición total, pero sí de reformas que limitan los abusos de patentes.",
+      "justification_en": "The entity defines itself as progressive, left-wing, ecologist and feminist, indicating a critical stance toward perpetual pharmaceutical patents and a tendency toward flexibilizing medical intellectual property to ensure access to medicines, aligned with its social justice and public health program. There is no explicit evidence of support for total abolition, but there is evidence of reforms limiting patent abuses.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya la gestión pública de la sanidad, como parte de su ideología de izquierdas y ecologista, y ha participado en gobiernos que han reforzado la sanidad pública valenciana, oponiéndose a la privatización y las concesiones privadas. Su participación en el gobierno valenciano entre 2015 y 2023 incluyó la reversión de externalizaciones y la defensa de un modelo sanitario público, universal y gratuito.",
+      "justification_en": "The entity supports public management of healthcare, as part of its left-wing and ecologist ideology, and has participated in governments that have strengthened Valencian public health, opposing privatization and private concessions. Its participation in the Valencian government between 2015 and 2023 included the reversal of outsourcing and the defense of a public, universal and free healthcare model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

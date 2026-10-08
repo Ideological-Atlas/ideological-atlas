@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "f713c8eef48850138763da981b349250",
+  "entity_uuid": "e17c3c06b8a8518b906d8b6a54be5674",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 58,
+      "margin_left": 22,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La entidad reivindica la Nación Española y afirma que busca fortalecer instituciones políticas y jurídicas comunes, lo que permite inferir una inclinación a limitar la secesión. No declara que deba constituir delito; esa falta de postura explícita amplía la incertidumbre, especialmente hacia el extremo penal.",
+      "justification_en": "The organisation advocates for the Spanish Nation and says it seeks to strengthen common political and legal institutions, supporting an inference in favour of limiting secession. It does not state that secession should be a crime; the absence of an explicit position widens uncertainty, especially toward the criminal penalty end.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 0,
+      "margin_left": 74,
+      "margin_right": 78,
+      "provenance": "family",
+      "justification_es": "La defensa de una nación común y de sus instituciones no establece qué papel debe tener la monarquía. Ese rasgo documentado permite inferir una orientación de unidad nacional, pero no distingue entre monarquía absolutista y simbólica, por lo que la posición queda muy abierta.",
+      "justification_en": "Advocacy for a common nation and its institutions does not establish what role the monarchy should have. This documented emphasis supports an inference about national unity, but does not distinguish between an absolutist and symbolic monarchy, leaving the position highly uncertain.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 0,
+      "margin_left": 85,
+      "margin_right": 87,
+      "provenance": "family",
+      "justification_es": "La fuente describe una organización centrada en la Nación Española, sus símbolos y sus instituciones, sin abordar la gestión de fronteras ni el papel de fuerzas militares o civiles. Ese perfil de defensa de la unidad nacional no permite inferir una preferencia concreta en este eje.",
+      "justification_en": "The source describes an organisation focused on the Spanish Nation, its symbols and its institutions, without addressing border management or the role of military or civilian forces. This profile of national unity advocacy does not support a specific inference on this axis.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 0,
+      "margin_left": 88,
+      "margin_right": 88,
+      "provenance": "family",
+      "justification_es": "La información disponible presenta una misión de reivindicación nacional y fortalecimiento institucional, pero no menciona inmigración irregular, regularizaciones ni deportaciones. Ese rasgo documentado no permite inferir una política migratoria concreta y deja ambas direcciones ampliamente abiertas.",
+      "justification_en": "The available information presents a mission of national advocacy and institutional strengthening, but does not mention irregular immigration, regularisation or deportation. This documented trait does not support an inference about a specific migration policy and leaves both directions broadly open.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 89,
+      "margin_right": 89,
+      "provenance": "family",
+      "justification_es": "La defensa de la Nación Española y de una identidad compartida no especifica criterios legales para adquirir la nacionalidad. La fuente no trata la ciudadanía por nacimiento territorial ni por ascendencia; el rasgo nacionalista documentado no basta para decidir entre esas opciones.",
+      "justification_en": "Advocacy for the Spanish Nation and a shared identity does not specify legal criteria for acquiring citizenship. The source does not address citizenship by territorial birth or ancestry; the documented national identity emphasis is insufficient to choose between these options.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 0,
+      "margin_left": 86,
+      "margin_right": 87,
+      "provenance": "family",
+      "justification_es": "La organización expresa una misión de defensa nacional, pero no formula propuestas sobre concertinas, muros o barreras en Ceuta y Melilla. Su énfasis documentado en la unidad política no permite deducir si apoyaría retirar o reforzar esas barreras físicas.",
+      "justification_en": "The organisation states a mission of national defence, but makes no proposals about concertina wire, walls or barriers in Ceuta and Melilla. Its documented emphasis on political unity does not show whether it would support removing or reinforcing those physical barriers.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": 0,
+      "margin_left": 89,
+      "margin_right": 89,
+      "provenance": "family",
+      "justification_es": "La fuente oficial no aborda la inmigración ni propone abrir o cerrar las fronteras. Su reivindicación de la Nación Española permite reconocer un enfoque de identidad nacional, pero ese rasgo no determina una política de admisión migratoria y deja la posición indeterminada.",
+      "justification_en": "The official source does not address immigration or propose opening or closing borders. Its advocacy for the Spanish Nation indicates a national identity focus, but that trait does not determine an immigration admission policy and leaves the position undetermined.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 87,
+      "margin_right": 88,
+      "provenance": "family",
+      "justification_es": "La información aportada no trata el asilo, su procesamiento ni la cooperación con terceros países. La orientación documentada hacia la defensa de instituciones comunes no permite inferir dónde debería tramitarse una solicitud de protección, así que ambas opciones permanecen plausibles.",
+      "justification_en": "The supplied information does not discuss asylum, its processing or cooperation with third countries. The documented orientation toward defending common institutions does not indicate where a protection claim should be processed, so both options remain plausible.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 0,
+      "margin_left": 83,
+      "margin_right": 84,
+      "provenance": "family",
+      "justification_es": "La presentación oficial invita a personas con distintos planteamientos ideológicos a encontrarse en torno a España, pero no expresa posiciones sobre costumbres, familia o derechos sociales. Ese carácter de punto de encuentro no permite inferir una postura conservadora o progresista concreta.",
+      "justification_en": "The official presentation invites people with different ideological views to meet around Spain, but states no positions on customs, family or social rights. This role as a meeting point does not support a specific inference of social conservatism or progressivism.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 0,
+      "margin_left": 88,
+      "margin_right": 88,
+      "provenance": "family",
+      "justification_es": "La misión descrita se refiere a identidad nacional, símbolos e instituciones políticas y jurídicas. No contiene propuestas sobre propiedad, mercados, impuestos ni intervención económica; por tanto, el rasgo institucional documentado no permite ubicar a la fundación en este eje.",
+      "justification_en": "The stated mission concerns national identity, symbols, and political and legal institutions. It contains no proposals on ownership, markets, taxation or economic intervention; the documented institutional focus therefore does not locate the foundation on this axis.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 0,
+      "margin_left": 86,
+      "margin_right": 86,
+      "provenance": "family",
+      "justification_es": "La fundación pretende movilizar a la sociedad civil y fortalecer instituciones comunes, pero no describe un modelo general de autoridad, gobierno o ausencia de gobierno. Ese rasgo documentado no permite trasladar una preferencia sobre organización estatal a los polos de este eje.",
+      "justification_en": "The foundation aims to mobilise civil society and strengthen common institutions, but does not describe a general model of authority, government or its absence. This documented trait does not establish a preference about state organisation on this axis.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 90,
+      "margin_right": 90,
+      "provenance": "family",
+      "justification_es": "La fuente no trata privacidad, reputación, eliminación de datos ni conservación de registros públicos. La defensa declarada de instituciones políticas y jurídicas comunes no permite inferir una preferencia sobre el derecho al olvido o la inmutabilidad de los registros.",
+      "justification_en": "The source does not address privacy, reputation, data deletion or the retention of public records. Its stated defence of common political and legal institutions does not support an inference about the right to be forgotten or immutable records.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 0,
+      "margin_left": 89,
+      "margin_right": 89,
+      "provenance": "family",
+      "justification_es": "El material no menciona inteligencia artificial, innovación tecnológica ni regulación preventiva. La orientación documentada de la fundación hacia la defensa de la Nación Española no aporta una base concreta para inferir si favorecería controles anticipados o un enfoque de mínima regulación.",
+      "justification_en": "The material does not mention artificial intelligence, technological innovation or preventive regulation. The foundation’s documented focus on defending the Spanish Nation gives no concrete basis to infer whether it would favour advance controls or minimal regulation.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 0,
+      "margin_left": 88,
+      "margin_right": 89,
+      "provenance": "family",
+      "justification_es": "La organización reivindica la Nación Española y sus instituciones, pero no aborda alojamiento de datos, nubes nacionales ni flujos internacionales de información. La referencia documentada a la soberanía política no basta para atribuirle una política específica de soberanía digital.",
+      "justification_en": "The organisation advocates for the Spanish Nation and its institutions, but does not discuss data hosting, national clouds or international information flows. Its documented reference to political sovereignty is insufficient to attribute a specific digital sovereignty policy.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 0,
+      "margin_left": 89,
+      "margin_right": 89,
+      "provenance": "family",
+      "justification_es": "La fuente oficial no aborda anonimato en internet, identificación obligatoria ni moderación de redes sociales. Aunque describe una entidad que busca movilizar a la sociedad civil, ese rasgo no permite deducir qué reglas apoyaría para la identidad digital de los usuarios.",
+      "justification_en": "The official source does not address online anonymity, mandatory identification or social network moderation. Although it describes an organisation seeking to mobilise civil society, that trait does not indicate which rules it would support for users’ digital identity.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 0,
+      "margin_left": 88,
+      "margin_right": 88,
+      "provenance": "family",
+      "justification_es": "La misión descrita no presenta propuestas educativas sobre selección académica temprana o enseñanza comprensiva. La defensa de una comunidad nacional compartida no permite determinar qué estructura escolar preferiría la entidad, por lo que la postura sigue siendo incierta en ambas direcciones.",
+      "justification_en": "The stated mission offers no education proposals about early academic selection or comprehensive schooling. Advocacy for a shared national community does not establish which school structure the organisation would prefer, leaving its position uncertain in both directions.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": 0,
+      "margin_left": 86,
+      "margin_right": 87,
+      "provenance": "family",
+      "justification_es": "La fundación no describe contenidos curriculares ni el reparto de competencias educativas. Su objetivo declarado de fortalecer instituciones comunes no prueba que prefiera un currículo centralizado, y tampoco permite inferir libertad curricular total para los centros.",
+      "justification_en": "The foundation does not describe curriculum content or the allocation of education powers. Its stated aim of strengthening common institutions does not show that it prefers a centralised curriculum, nor does it support an inference of total curricular freedom for schools.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": 0,
+      "margin_left": 88,
+      "margin_right": 88,
+      "provenance": "family",
+      "justification_es": "El material no formula una postura sobre escolarización obligatoria, educación estatal o enseñanza en el hogar. El compromiso documentado con la movilización de la sociedad civil no determina quién debería impartir la educación ni si esta debe ser obligatoria.",
+      "justification_en": "The material states no position on compulsory schooling, state education or home education. The documented commitment to mobilising civil society does not determine who should provide education or whether attendance should be compulsory.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 46,
+      "margin_left": 24,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La entidad reivindica la Nación Española, su realidad histórica y cultural, y la identificación con España pese a las distintas identidades regionales. Ese énfasis permite inferir cierta preferencia por la lengua estatal como elemento común, pero la fuente no propone una política educativa lingüística.",
+      "justification_en": "The organisation advocates for the Spanish Nation, its historical and cultural reality, and identification with Spain despite different regional identities. This emphasis supports an inference of some preference for the state language as a common element, but the source proposes no language policy for education.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 0,
+      "margin_left": 89,
+      "margin_right": 90,
+      "provenance": "family",
+      "justification_es": "La fuente no trata financiación universitaria, gratuidad, matrículas ni mecanismos de mercado. La reivindicación de una identidad y unas instituciones comunes no aporta evidencia para inferir cómo debería financiarse la universidad, así que no se puede asignar una preferencia concreta.",
+      "justification_en": "The source does not discuss university funding, free tuition, fees or market mechanisms. Advocacy for a shared identity and common institutions provides no evidence about how universities should be funded, so a specific preference cannot be inferred.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": 0,
+      "margin_left": 89,
+      "margin_right": 89,
+      "provenance": "family",
+      "justification_es": "El material disponible no menciona religión, laicidad ni educación confesional. La defensa de símbolos y lazos de unión nacionales no permite inferir una política religiosa para las escuelas, por lo que no hay base para inclinar la posición hacia ninguno de los extremos.",
+      "justification_en": "The available material does not mention religion, secularism or confessional education. Advocacy for national symbols and bonds of unity does not support an inference about religious policy in schools, leaving no basis to favour either end of the axis.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 68,
+      "margin_left": 18,
+      "margin_right": 23,
+      "provenance": "documented",
+      "justification_es": "La fundación declara que busca reivindicar la Nación Española, su realidad histórica, política, social y cultural, y los símbolos y lazos de unión del país. Esto respalda una orientación clara hacia valores nacionales; el margen recoge que no detalla una política educativa concreta.",
+      "justification_en": "The foundation says it seeks to advocate for the Spanish Nation, its historical, political, social and cultural reality, and the country’s symbols and bonds of unity. This supports a clear orientation toward national values; the margin reflects that it gives no specific education policy.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": 0,
+      "margin_left": 89,
+      "margin_right": 89,
+      "provenance": "family",
+      "justification_es": "La entidad no aborda el estatus benéfico de centros privados ni su financiación pública. Su misión de defender instituciones y símbolos comunes no permite inferir una preferencia sobre subvencionar o retirar ventajas fiscales a la educación de élite.",
+      "justification_en": "The organisation does not address charitable status for private schools or their public funding. Its mission to defend common institutions and symbols does not support an inference about subsidising elite education or removing its tax advantages.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 0,
+      "margin_left": 88,
+      "margin_right": 88,
+      "provenance": "family",
+      "justification_es": "La fuente no expresa opiniones sobre escuela concertada, financiación por alumno ni igualdad entre centros públicos y privados. El rasgo documentado de defensa de la comunidad nacional no permite decidir qué fórmula de financiación escolar preferiría la fundación.",
+      "justification_en": "The source states no views on state-subsidised private schools, per-pupil funding or equality between public and private schools. The documented emphasis on defending the national community does not indicate which school funding model the foundation would prefer.",
+      "sources": [
+        "https://nacionespanola.org/"
+      ]
+    }
+  }
+}

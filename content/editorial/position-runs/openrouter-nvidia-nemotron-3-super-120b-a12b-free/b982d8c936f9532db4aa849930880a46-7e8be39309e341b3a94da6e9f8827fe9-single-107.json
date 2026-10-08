@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "El material factual no menciona posturas explícitas de Convergència Democràtica de Catalunya sobre bases militares extranjeras ni sobre su expulsión total. El partido se centró en el nacionalismo catalán, el liberalismo y, posteriormente, en el independentismo, sin abordar la presencia de fuerzas extranjeras en su territorio como cuestión ideológica definitoria. Por ello, se considera una posición neutral dentro del eje, sin evidencia que incline la balanza hacia ninguno de los polos.",
+      "justification_en": "The factual material does not contain explicit positions of Democratic Convergence of Catalonia regarding foreign military bases allowed or total expulsion of foreign forces. The party focused on Catalan nationalism, liberalism, and later independence, without addressing foreign military presence on its territory as a defining ideological issue. Therefore, a neutral position is assigned on this axis, with no evidence favoring either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

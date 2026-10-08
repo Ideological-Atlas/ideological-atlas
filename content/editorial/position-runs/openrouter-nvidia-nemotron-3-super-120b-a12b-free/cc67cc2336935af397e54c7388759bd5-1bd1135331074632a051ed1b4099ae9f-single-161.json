@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "916d62330d3046939f84497d096be5ba": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado reformas laborales progresistas y ha mantenido relaciones de diálogo con sindicatos, sin impulsar restricciones al derecho de huelga. Su ideología se define como progresista y federal, alineada con posiciones que favorecen la negociación colectiva y el diálogo social, lo que la sitía cerca del polo de defensa del derecho a huelga, aunque no en su extremo máximo por su carácter pragmático y de pacto con fuerzas diversas.",
+      "justification_en": "The Canarian Coalition has supported progressive labor reforms and maintained dialogue with unions without imposing restrictions on the right to strike. Its ideology is defined as progressive and federal, aligned with positions favoring collective bargaining and social dialogue, placing it near the pole defending the right to strike, though not at the extreme due to its pragmatic character and alliances with diverse political forces.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

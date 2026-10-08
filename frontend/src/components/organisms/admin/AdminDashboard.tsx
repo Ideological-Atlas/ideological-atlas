@@ -2,11 +2,13 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import { useTranslations } from 'next-intl';
 
 import { ADMIN_RESOURCES, ADMIN_RESOURCE_ORDER } from '@/lib/admin/config';
 import { adminRequest } from '@/lib/admin/client';
 
 export function AdminDashboard({ locale }: { locale: string }) {
+  const t = useTranslations('Connected');
   const [counts, setCounts] = useState<Record<string, number>>({});
   const [error, setError] = useState<string | null>(null);
 
@@ -42,6 +44,13 @@ export function AdminDashboard({ locale }: { locale: string }) {
       ) : null}
 
       <div className="grid gap-3 md:grid-cols-3">
+        <Link
+          href={`/${locale}/admin/connected`}
+          className="border-primary bg-card rounded-lg border p-4 md:col-span-3"
+        >
+          <p className="font-semibold">{t('editorial')}</p>
+          <p className="text-muted-foreground mt-2 text-sm">{t('editorial_intro')}</p>
+        </Link>
         {ADMIN_RESOURCE_ORDER.map(key => {
           const resource = ADMIN_RESOURCES[key];
           return (

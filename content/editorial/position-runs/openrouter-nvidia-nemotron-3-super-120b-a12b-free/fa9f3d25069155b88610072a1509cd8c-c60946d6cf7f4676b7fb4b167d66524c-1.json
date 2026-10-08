@@ -1,0 +1,59 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu promueve la democracia participativa como base para construir una sociedad diferente, rechazando estructuras jerárquicas y centralizadas de poder. Sus ponencias destacan la acumulación de fuerzas desde lo local y la toma de decisiones mediante asambleas territoriales, lo que indica una preferencia clara por el poder repartido sobre el personalizado en un individuo.",
+      "justification_en": "Sortu promotes participatory democracy as the foundation for building a different society, rejecting hierarchical and centralized power structures. Its platforms emphasize grassroots accumulation of power and decision-making through territorial assemblies, indicating a clear preference for distributed power over individualized authority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu opera en territorios mayoritariamente católicos pero su ideología abertzale de izquierda es históricamente laica y crítica frente a instituciones religiosas que sostienen estructuras de poder estatales. No hay evidencia de apoyo al papado ni de subordinación a él; su enfoque es la construcción de un Estado vasco independiente de influencias externas, incluyendo religiosas.",
+      "justification_en": "Sortu operates in predominantly Catholic territories but its left-wing abertzale ideology is historically secular and critical of religious institutions that uphold state power structures. There is no evidence of support for the papacy or submission to it; its focus is on building an independent Basque state free from external influences, including religious ones.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 95,
+      "margin_left": 3,
+      "margin_right": 2,
+      "provenance": "documented",
+      "justification_es": "Sortu busca abiertamente la independencia de Euskal Herria mediante vías pacíficas y democráticas, considerando el secesionismo como un objetivo legítimo y central de su proyecto político. Sus ponencias establecen explícitamente la constitución de un Estado vasco como meta, lo que refleja una posición firme a favor del secesionismo permitido como vía política.",
+      "justification_en": "Sortu openly seeks the independence of Euskal Herria through peaceful and democratic means, considering secessionism as a legitimate and central goal of its political project. Its platforms explicitly establish the constitution of a Basque State as an objective, reflecting a firm position in favor of allowed secessionism as a political path.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza toda forma de monarquía, ya sea absolutista o simbólica, como parte de su compromiso con la construcción de un Estado vasco socialista, republicano y basado en la democracia participativa. Su ideología es claramente republicana y opuesta a cualquier forma de poder hereditario o no electo, incluyendo monarquías constitucionales.",
+      "justification_en": "Sortu rejects any form of monarchy, whether absolutist or symbolic, as part of its commitment to building a socialist, republican Basque State based on participatory democracy. Its ideology is clearly republican and opposed to any form of hereditary or non-elected power, including constitutional monarchies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu"
+      ]
+    }
+  }
+}

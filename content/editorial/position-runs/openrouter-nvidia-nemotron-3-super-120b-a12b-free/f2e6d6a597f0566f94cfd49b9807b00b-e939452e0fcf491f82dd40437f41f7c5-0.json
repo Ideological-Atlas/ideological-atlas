@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1acb371bc65643bca00336183130df8c": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, con participación en gobiernos que han impulsado la sanidad pública en la Comunidad Valenciana, rechazando la privatización total y defendiendo un sistema sanitario universal y gratuito como pilar del bienestar social.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecological and feminist party, participating in governments that have promoted public healthcare in the Valencian Community, opposing total privatization and defending a universal and free healthcare system as a pillar of social welfare.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad se autodefine como ecologista y forma parte de coaliciones que incluyen a VerdsEquo, impulsando políticas de transición ecológica, protección del territorio valenciano y lucha contra el cambio climático, rechazando modelos productivistas que ignoren los límites ecológicos.",
+      "justification_en": "The entity defines itself as ecological and is part of coalitions that include VerdsEquo, promoting ecological transition policies, protection of the Valencian territory and fight against climate change, rejecting productivist models that ignore ecological limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se declara feminista y defiende la igualdad jurídica de las minorías, incluyendo derechos LGBTI+, personas migrantes y grupos étnicos, con presencia activa en instituciones que han aprobado leyes antidiscriminación y de reconocimiento de identidades de género en la Comunidad Valenciana.",
+      "justification_en": "Més-Compromís declares itself feminist and defends legal equality of minorities, including LGBTI+ rights, migrants and ethnic groups, with active presence in institutions that have approved anti-discrimination laws and gender identity recognition in the Valencian Community.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya el aborto libre sin restricciones como parte de su plataforma feminista y de izquierdas, alineándose con movimientos que consideran el acceso al aborto un derecho fundamental, y ha respaldado iniciativas en este sentido dentro de las instituciones valencianas donde tiene representación.",
+      "justification_en": "The entity supports unrestricted free abortion as part of its feminist and left-wing platform, aligning with movements that consider abortion access a fundamental right, and has backed initiatives in this sense within Valencian institutions where it has representation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís impulsa la protección lingüística activa del valenciano en educación, administración y medios, promoviendo su uso y normalización frente al castellano, aunque sin imponerlo como único idioma obligatorio, defendiendo el bilingüismo y el respeto al plurilingüismo.",
+      "justification_en": "Més-Compromís promotes active linguistic protection of Valencian in education, administration and media, encouraging its use and normalization vis-à-vis Spanish, without imposing it as the sole mandatory language, defending bilingualism and respect for multilingualism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende la libertad de culto y la separación de Iglesia y Estado, oponiéndose a cualquier imposición religiosa en el ámbito público, y apoyando el laicismo como principio constitucional, conforme a su ideología progresista y de izquierdas.",
+      "justification_en": "The entity defends freedom of worship and the separation of Church and State, opposing any religious imposition in the public sphere, and supporting secularism as a constitutional principle, in line with its progressive and left-wing ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya la pensión garantizada como derecho social, formando parte de gobiernos que han mantenido y reforzado el sistema público de pensiones en la Comunidad Valenciana, rechazando su eliminación o privatización total como medida de ajuste económico.",
+      "justification_en": "Més-Compromís supports the guaranteed pension as a social right, being part of governments that have maintained and reinforced the public pension system in the Valencian Community, opposing its abolition or total privatization as an economic adjustment measure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -55,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende el multiculturalismo y el reconocimiento de la diversidad cultural en la Comunidad Valenciana, incluyendo comunidades migrantes y expresiones culturales diversas, rechazando el asimilacionismo y promoviendo la convivencia y el respeto mutuo como valores fundamentales de su proyecto político.",
+      "justification_en": "The entity defends multiculturalism and the recognition of cultural diversity in the Valencian Community, including migrant communities and diverse cultural expressions, rejecting assimilationism and promoting coexistence and mutual respect as fundamental values of its political project.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

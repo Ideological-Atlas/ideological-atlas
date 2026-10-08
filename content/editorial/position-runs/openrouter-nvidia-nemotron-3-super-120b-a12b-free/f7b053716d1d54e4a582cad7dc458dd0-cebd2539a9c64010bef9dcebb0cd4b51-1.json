@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía una educación pública, laica y gratuita, en consonancia con su ideología de izquierda abertzale y su oposición a los privilegios de la educación concertada sostenida por fondos públicos. Su programa político incluía la eliminación progresiva de los conciertos educativos como parte de su visión de igualdad y laicidad en la educación, tal como se refleja en sus declaraciones y documentos de época. El margen izquierdo es mayor debido a la posible existencia de matices tácticos en su participación institucional, aunque su posición ideológica clara apunta a la eliminación progresiva.",
+      "justification_en": "Herri Batasuna advocated for public, secular, and free education, aligned with its left-wing abertzale ideology and opposition to the privileges of state-subsidized private education. Its political program included the progressive elimination of educational agreements as part of its vision for equality and secularism in education, as reflected in its statements and documents from the period. The left margin is larger due to possible tactical nuances in its institutional participation, although its clear ideological stance points to progressive elimination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna promovía el uso y la normalización del euskera en todos los ámbitos públicos, incluida la educación, defendiendo la impartición de clases en euskera como lengua vehicular y obligatoria en el sistema educativo del País Vasco y Navarra. Esta posición estaba en línea con su proyecto de construcción nacional y su defensa de los derechos lingüísticos, frente a la imposición exclusiva del castellano. El margen izquierdo es menor porque su enfoque, aunque firme, permitía cierto grado de adaptación en contextos específicos, aunque siempre priorizando el euskera.",
+      "justification_en": "Herri Batasuna promoted the use and normalization of Euskara in all public spheres, including education, advocating for the teaching of classes in Euskara as a vehicular and mandatory language in the educational system of the Basque Country and Navarre. This stance aligned with its nation-building project and defense of linguistic rights, opposing the exclusive imposition of Spanish. The left margin is smaller because, although its stance was firm, it allowed some degree of adaptation in specific contexts, while always prioritizing Euskara.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

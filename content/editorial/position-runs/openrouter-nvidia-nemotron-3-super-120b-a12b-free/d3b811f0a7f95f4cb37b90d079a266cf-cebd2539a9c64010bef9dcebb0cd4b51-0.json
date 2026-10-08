@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó una educación que combinaba elementos de selección temprana con acceso ampliado, reflejando su posición centrista y reformista durante los años ochenta, sin apostar por la eliminación total de la selectividad ni por la igualdad absoluta en la escolarización.",
+      "justification_en": "The CDS supported an education model that combined elements of early selection with broader access, reflecting its centrist and reformist stance during the eighties, without advocating for the total abolition of selectivity nor absolute equality in schooling.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció un currículo con cierto grado de centralización estatal para garantizar mínimos comunes, pero permitió flexibilidad en su aplicación, especialmente en comunidades autónomas, como parte de su proyecto de equilibrio entre unidad y diversidad.",
+      "justification_en": "The CDS favoured a curriculum with a certain degree of state centralisation to guarantee common minimums, but allowed flexibility in its application, especially in autonomous communities, as part of its project to balance unity and diversity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo el compromiso con la escolarización obligatoria como pilar de la cohesión social, aunque abogó por hacerla más inclusiva y adaptada a las necesidades individuales, sin cuestionar su carácter estatal y obligatorio.",
+      "justification_en": "The CDS maintained the commitment to compulsory schooling as a pillar of social cohesion, although it advocated making it more inclusive and adapted to individual needs, without questioning its state and compulsory character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió el castellano como lengua vehicular común en la educación, especialmente en contextos de tensión lingüística, pero reconoció la importancia de las lenguas regionales dentro del marco constitucional, sin priorizarlas sobre el estatal.",
+      "justification_en": "The CDS defended Spanish as the common vehicular language in education, especially in contexts of linguistic tension, but recognised the importance of regional languages within the constitutional framework, without prioritising them over the state language.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó la gratuidad universitaria como principio, pero introdujo mecanismos de compartición de costos y becas orientadas al mérito y la necesidad, evitando la gratuidad absoluta sin contrapartida y las tasas de mercado puro.",
+      "justification_en": "The CDS supported university tuition-free as a principle, but introduced cost-sharing mechanisms and merit- and need-based scholarships, avoiding absolute gratuity without counterpart and pure market tuition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS impulsó una educación laica como norma general, especialmente tras los acuerdos con la Santa Sede, pero permitió la presencia de la religión en el currículo como asignatura optativa, sin imponerla ni eliminarla completamente.",
+      "justification_en": "The CDS promoted secular education as a general rule, especially after the agreements with the Holy See, but allowed the presence of religion in the curriculum as an optional subject, without imposing it nor eliminating it completely.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 5,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS equilibró la educación en valores nacionales con una apertura a los globales, destacando la identidad constitucional y el compromiso europeo, sin caer en el nacionalismo exacerbado ni en la desvinculación del entorno local.",
+      "justification_en": "The CDS balanced education in national values with an opening to global ones, highlighting constitutional identity and European commitment, without falling into exacerbated nationalism nor detachment from the local environment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": -10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS se opuso a las subvenciones estatales directas a la educación de élite, considerando que debían acceder a ayudas públicas bajo los mismos criterios que el resto, pero mantuvo una postura flexible frente a los conciertos y modelos mixtos existentes.",
+      "justification_en": "The CDS opposed direct state subsidies to elite education, considering that such institutions should access public aid under the same criteria as others, but maintained a flexible stance toward existing agreements and mixed models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

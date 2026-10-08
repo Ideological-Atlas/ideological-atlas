@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "56212bbac9db4d8b92787c3754ffdeda": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición moderada en favor de la autonomía durante la mayor parte de su historia, apoyando gobiernos estatales y evitando posturas independentistas explícitas hasta 2012, cuando declaró abiertamente el objetivo de alcanzar un estado propio. Aunque en su etapa final impulsó el independentismo, siempre lo hizo dentro de un marco de negociación y proceso democrático, sin romper unilateralmente con el Estado español, lo que indica una preferencia por una secesión blanda tras acuerdos y negociaciones, aunque con un sesgo hacia la firmeza en los últimos años.",
+      "justification_en": "The party maintained a moderate stance in favor of autonomy for most of its history, supporting state governments and avoiding explicit independentist positions until 2012, when it openly declared the goal of achieving a sovereign state. Although in its final phase it pushed for independence, it always did so within a framework of negotiation and democratic process, without unilaterally breaking with the Spanish state, indicating a preference for a soft secession after agreements and negotiations, albeit with a bias toward firmness in later years.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

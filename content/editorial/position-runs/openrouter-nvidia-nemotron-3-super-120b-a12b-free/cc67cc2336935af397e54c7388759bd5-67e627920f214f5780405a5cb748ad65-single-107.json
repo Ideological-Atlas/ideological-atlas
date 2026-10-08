@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": 63,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas que fortalecen las fuerzas de seguridad estatales en contextos de crisis, como su respaldo a la aplicación del artículo 155 en Cataluña, lo que indica una preferencia por el monopolio policial estatal sobre soluciones privadas de seguridad. Sin embargo, su defensa de la autonomía y descentralización sugiere una apertura a modelos de gestión territorial que podrían incluir elementos de seguridad local, lo que impide una posición extrema. El equilibrio se inclina hacia el derecho, pero con margen para interpretación debido a su enfoque pragmático y no ideológico en materia de orden público.",
+      "justification_en": "Canarian Coalition has supported measures strengthening state security forces during crises, such as backing the application of article 155 in Catalonia, indicating a preference for state police monopoly over private security solutions. However, its advocacy for autonomy and decentralization suggests openness to territorial management models that could include local security elements, preventing an extreme stance. The position leans right but allows margin due to its pragmatic, non-ideological approach to public order.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

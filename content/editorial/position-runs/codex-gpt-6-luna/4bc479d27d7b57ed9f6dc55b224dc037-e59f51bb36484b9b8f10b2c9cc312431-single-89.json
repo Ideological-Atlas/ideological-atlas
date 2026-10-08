@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -18,
+      "margin_left": 38,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "Su caracterización como partido de extrema derecha permite inferir, solo por asociación con esa familia política, una inclinación débil hacia el polo retributivo. El material no documenta propuestas del partido sobre castigo proporcional o reparación del daño, por lo que la posición es incierta y podría acercarse a cualquiera de los polos.",
+      "justification_en": "Its classification as a far-right party supports only a weak inference, based on political-family association, toward the retributive pole. The material does not document party positions on proportional punishment or reparation of harm, so the placement is uncertain and could lie closer to either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

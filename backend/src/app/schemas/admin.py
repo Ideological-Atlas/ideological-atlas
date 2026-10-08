@@ -68,6 +68,20 @@ class IdeologyPayload(BaseModel):
     description_neutral_es: str | None = None
     description_neutral_en: str | None = None
     color: str | None = None
+    entity_type: str = "pensamiento"
+    stage_label_es: str | None = None
+    stage_label_en: str | None = None
+    period_start: int | None = None
+    period_end: int | None = None
+    profile_status: str = "borrador"
+    wikidata_id: str | None = None
+    wikipedia_urls: dict[str, str] = Field(default_factory=dict)
+    image_alt_es: str | None = None
+    image_alt_en: str | None = None
+    image_source: str | None = None
+    image_credit: str | None = None
+    image_license: str | None = None
+    image_is_editorial: bool = True
     flag: str | None = None
     background: str | None = None
     visible: bool = True

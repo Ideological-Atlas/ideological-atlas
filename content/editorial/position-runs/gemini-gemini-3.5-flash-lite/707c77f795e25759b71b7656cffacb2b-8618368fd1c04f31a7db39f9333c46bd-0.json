@@ -1,0 +1,102 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": -22,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El gobierno socialista impulsó la modernización económica y la reconversión de sectores industriales, apostando por una economía de mercado abierta y homologable a Europa, aunque manteniendo un sector público relevante y la intervención estatal en áreas clave como la energía y los servicios sociales básicos. El margen refleja el equilibrio entre la ortodoxia de mercado y la tradición socialdemócrata.",
+      "justification_en": "The socialist government promoted economic modernization and the conversion of industrial sectors, opting for an open market economy comparable to Europe, while maintaining a relevant public sector and state intervention in key areas such as energy and basic social services. The margin reflects the balance between market orthodoxy and social democratic tradition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "0b41f11d15234bc999b24985739d5b57": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Los gabinetes socialistas consolidaron y ampliaron el sistema público de pensiones y la universalización de la protección social bajo criterios de reparto intergeneracional, constituyendo un pilar fundamental del Estado del bienestar implantado tras la transición. El margen atiende a las reformas paramétricas para garantizar la sostenibilidad financiera del sistema.",
+      "justification_en": "The socialist cabinets consolidated and expanded the public pension system and the universalization of social protection under criteria of intergenerational pay-as-you-go, constituting a fundamental pillar of the welfare state implemented after the transition. The margin accounts for parametric reforms to ensure the financial sustainability of the system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El modelo territorial defendido e implementado por el ejecutivo central se basó en el principio de solidaridad interterritorial y en los mecanismos comunes de financiación autonómica para el régimen general, diferenciándose de los regímenes forales. El margen refleja las tensiones negociadoras con comunidades con especificidades históricas durante la etapa democrática.",
+      "justification_en": "The territorial model defended and implemented by the central executive was based on the principle of interterritorial solidarity and common autonomic financing mechanisms for the general regime, differing from the charter regimes. The margin reflects negotiating tensions with communities having historical specificities during the democratic era.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    },
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": -70,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La política fiscal de los gobiernos de esta etapa se apoyó firmemente en la imposición directa y progresiva, impulsando la modernización y la suficiencia recaudatoria de la administración tributaria para financiar la expansión de los servicios públicos. El margen cubre los ajustes impositivos y la lucha contra el fraude fiscal desarrollados en el periodo.",
+      "justification_en": "The fiscal policy of the governments of this stage relied firmly on direct and progressive taxation, promoting the modernization and collection sufficiency of the tax administration to finance the expansion of public services. The margin covers the tax adjustments and the fight against tax fraud developed in the period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La gestión monetaria estuvo vinculada a la integración en las estructuras financieras europeas y a la posterior adopción de los criterios de convergencia, operando con dinero fiduciario y herramientas de política macroeconómica y cambiaria activas. El margen contempla las sucesivas devaluaciones de la moneda y la progresiva liberalización de los flujos de capital.",
+      "justification_en": "Monetary management was linked to integration into European financial structures and the subsequent adoption of convergence criteria, operating with fiat money and active macroeconomic and exchange rate policy tools. The margin contemplates successive currency devaluations and the progressive liberalization of capital flows.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Un eje prioritario de la acción exterior y económica fue la integración en la Comunidad Europea y la apertura comercial de la economía española al mercado internacional tras décadas de proteccionismo previo. El margen recoge la persistencia de medidas de reconversión industrial y aranceles de transición acordados con los socios europeos.",
+      "justification_en": "A priority axis of foreign and economic action was integration into the European Community and the commercial opening of the Spanish economy to the international market after decades of prior protectionism. The margin reflects the persistence of industrial conversion measures and transitional tariffs agreed with European partners.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": -55,
+      "margin_left": 18,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "El sistema financiero operó bajo los parámetros habituales de la banca comercial con reserva fraccionaria y bajo la supervisión del Banco de España, en un contexto de progresiva liberalización y modernización del sector. El margen refleja los cambios regulatorios orientados a alinear el sistema con los estándares comunitarios.",
+      "justification_en": "The financial system operated under the usual parameters of commercial banking with fractional reserves and under the supervision of the Bank of Spain, in a context of progressive liberalization and modernization of the sector. The margin reflects regulatory changes aimed at aligning the system with community standards.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La legislación laboral de la etapa combinó la regulación de los derechos de negociación colectiva con sucesivas reformas destinadas a flexibilizar la contratación y los costes laborales, lo que generó tensiones con los sindicatos y huelgas generales. El margen abarca las discrepancias entre la protección tradicional del empleo y las demandas de flexibilidad empresarial.",
+      "justification_en": "The labor legislation of the stage combined the regulation of collective bargaining rights with successive reforms aimed at making hiring and labor costs more flexible, which generated tensions with trade unions and general strikes. The margin encompasses the discrepancies between traditional employment protection and business flexibility demands.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

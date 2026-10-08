@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": -68,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza explícitamente la violencia de ETA y promueve un proceso democrático sin armas, pero su objetivo de construir un Estado vasco socialista implica una transformación estructural que incluye regulaciones fuertes sobre la economía, lo que sugiere una preferencia por limitar prácticas extractivas como la pesca de arrastre en favor de modelos sostenibles y participativos, aunque no prohíbe explícitamente todas las artes de pesca.",
+      "justification_en": "Sortu explicitly rejects ETA violence and promotes a democratic process without arms, but its goal of building a socialist Basque state implies structural economic transformation, suggesting a preference for restricting extractive practices like bottom trawling in favor of sustainable, participatory models, without explicitly banning all fishing gear.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

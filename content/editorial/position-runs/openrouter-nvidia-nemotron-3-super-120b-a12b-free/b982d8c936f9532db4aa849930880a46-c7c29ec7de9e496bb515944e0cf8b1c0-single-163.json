@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de Felipe González y José María Aznar, Convergència Democràtica de Catalunya apoyó medidas de control presupuestario y liberalización económica, incluyendo la adopción del euro, sin pronunciarse explícitamente a favor de la regularización masiva de inmigrantes ni de la deportación inmediata de irregulares. Su enfoque priorizó la estabilidad fiscal y la cooperación con los gobiernos estatales, lo que indica una posición moderada pero inclinada hacia el control migratorio más que hacia la regularización amplia. Esta valoración se basa en su historial de apoyo a políticas de ajuste y su falta de iniciativas destacadas en favor de la regularización masiva.",
+      "justification_en": "During the governments of Felipe González and José María Aznar, Democratic Convergence of Catalonia supported budgetary control and economic liberalization measures, including the adoption of the euro, without explicitly advocating for massive immigrant regularization or immediate deportation of irregulars. Its focus was on fiscal stability and cooperation with central governments, indicating a moderate position leaning toward migration control rather than broad regularization. This assessment is based on its record of supporting adjustment policies and the absence of notable initiatives in favor of massive regularization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

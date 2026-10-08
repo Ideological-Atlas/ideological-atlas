@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza explícitamente la violencia política, incluido el uso de la lucha armada, y apuesta por vías exclusivamente pacíficas y democráticas para alcanzar sus objetivos, lo que sugiere una desconfianza en los métodos de presión externa como los lobbies, aunque no establece una prohibición total explícita en sus documentos fundacionales. Su enfoque en la democracia participativa y la movilización popular implica una preferencia por la acción colectiva desde abajo plutôt que por la influencia institucional mediante grupos de presión, lo que posiciona al partido cercano pero no en el extremo de la prohibición total de lobbies.",
+      "justification_en": "Sortu explicitly rejects political violence, including armed struggle, and advocates exclusively peaceful and democratic channels to achieve its goals, suggesting a distrust of external pressure methods like lobbies, though it does not establish an explicit total ban in its founding documents. Its emphasis on participatory democracy and popular mobilization implies a preference for grassroots collective action rather than institutional influence via pressure groups, placing the party close to but not at the extreme of total lobbying prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu propone la superación del sistema capitalista y patriarcal, y sus objetivos incluyen la construcción de una sociedad basada en la democracia participativa, lo que indica una clara preferencia por un modelo de financiación pública o colectiva, alejado de los intereses privados. Aunque no establece explícitamente la financiación exclusivamente pública en sus estatutos, su ideología socialista y su rechazo al capitalismo como sistema opresivo respodan una financiación de partidos que minimice la influencia privada, situándolo claramente en el lado izquierdo del eje, aunque no en el extremo absoluto por falta de declaración explícita de exclusividad pública.",
+      "justification_en": "Sortu proposes overcoming the capitalist and patriarchal system, and its objectives include building a society based on participatory democracy, indicating a clear preference for a public or collective financing model, distant from private interests. Although it does not explicitly establish exclusively public funding in its statutes, its socialist ideology and rejection of capitalism as an oppressive system support a party financing model that minimizes private influence, placing it clearly on the left side of the axis, though not at the absolute extreme due to lack of explicit declaration of exclusive public funding.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

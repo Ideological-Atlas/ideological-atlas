@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, con participación en gobiernos que han implementado políticas sociales como el ingreso mínimo vital valenciano y medidas de redistribución, lo que indica apoyo a mecanismos de renta universal o similares, aunque no se pronuncie explícitamente por su abolición total ni por la eliminación de ayudas estatales.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecological and feminist party, participating in governments that have implemented social policies such as the Valencian minimum vital income and redistribution measures, indicating support for universal income-like mechanisms, without explicitly advocating for its total abolition or the elimination of state aid.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoya la regulación de la propiedad privada en interés social y ambiental, como se refleja en sus propuestas de vivienda pública, protección del territorio y economía social, sin advocating por su abolición total ni por su carácter absoluto, lo que posiciona su ideología en un punto intermedio cercano a la izquierda pero dentro del marco de propiedad privada regulada.",
+      "justification_en": "The party supports regulating private property in social and environmental interest, as reflected in its proposals for public housing, territorial protection, and social economy, without advocating for its total abolition or absolute character, positioning its ideology in an intermediate point close to the left but within the framework of regulated private property.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís ha respaldado convenios colectivos, aumento del salario mínimo y medidas de control sobre condiciones laborales en sus participaciones gubernamentales, rechazando la desregulación total del mercado laboral y favoreciendo la intervención pública para garantizar derechos laborales, lo que indica una clara preferencia por salarios estipulados sobre un mercado libre sin intervención.",
+      "justification_en": "Més-Compromís has supported collective agreements, minimum wage increases, and labor condition controls in its governmental participation, rejecting total labor market deregulation and favoring public intervention to guarantee labor rights, indicating a clear preference for stipulated wages over a free labor market without intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad ha defendido públicamente el papel de los sindicatos como actores sociales necesarios, ha participado en acuerdos con organizaciones sindicales y ha promovido leyes de diálogo social, sin ningún indicio de apoyo a la abolición sindical, lo que refleja una posición claramente a favor de la sindicación como mecanismo legítimo de representación laboral.",
+      "justification_en": "The entity has publicly defended the role of unions as necessary social actors, participated in agreements with union organizations, and promoted social dialogue laws, with no indication of support for union abolition, reflecting a clear position in favor of unionization as a legitimate mechanism for labor representation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís ha apoyado subsidios públicos a la vivienda, el transporte y la energía renovable en sus programas de gobierno, pero siempre dentro de criterios de eficiencia y sostenibilidad, rechazando tanto la subsidiarización total como la eliminación completa de ayudas, lo que posiciona su postura en un punto intermedio cercano a la izquierda pero con matices de selectivity.",
+      "justification_en": "Més-Compromís has supported public subsidies for housing, transport, and renewable energy in its government programs, but always within criteria of efficiency and sustainability, rejecting both total subsidization and complete elimination of aid, positioning its stance in an intermediate point close to the left but with selectivity nuances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido ha respaldado políticas de banca pública y control del crédito para financiar proyectos sociales y ecológicos, ha criticado la especulación financiera y ha apoyado la intervención estatal en mercados monetarios para estabilizar la economía, sin apoyar la banca libre o cripto como alternativa al monopolio monetario estatal, lo que indica una posición claramente a favor del control público sobre el sistema financiero.",
+      "justification_en": "The party has supported public banking policies and credit control to finance social and ecological projects, criticized financial speculation, and backed state intervention in monetary markets to stabilize the economy, without supporting free banking or crypto as an alternative to state monetary monopoly, indicating a clear position in favor of public control over the financial system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís ha defendido una economía orientada hacia la sostenibilidad, la planificación territorial y la intervención pública en sectores estratégicos como energía, transporte y vivienda, rechazando la ideología del libre mercado sin regulación y favoreciendo un modelo mixto con fuerte componente de dirección económica para alcanzar objetivos sociales y ecológicos, lo que posiciona su ideología claramente del lado de la economía dirigida.",
+      "justification_en": "Més-Compromís has advocated for an economy oriented toward sustainability, territorial planning, and public intervention in strategic sectors such as energy, transport, and housing, rejecting the ideology of the free market without regulation and favoring a mixed model with a strong component of economic planning to achieve social and ecological goals, positioning its ideology clearly on the side of the planned economy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -25,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoya la progresividad fiscal y la redistribución mediante impuestos para financiar servicios públicos y políticas sociales, pero nunca ha propuesto la abolición de impuestos ni la redistribución total de la riqueza, manteniendo una posición intermedia que reconoce la necesidad de recaudación para el bien común, sin extremos en ninguna de las dos direcciones.",
+      "justification_en": "The party supports progressive taxation and redistribution through taxes to fund public services and social policies, but has never proposed the abolition of taxes or total redistribution of wealth, maintaining an intermediate position that recognizes the need for revenue for the common good, without extremes in either direction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos se sitúa firmemente en favor de un gravamen elevado sobre los beneficios empresariales y las rentas altas, argumentando desde su fundación contra las políticas de austeridad y exigiendo una mayor intervención pública en la economía. Las referencias contextuales y sus programas recogen la necesidad de reforzar los ingresos fiscales para sostener y ampliar los servicios públicos.",
+      "justification_en": "Podemos firmly advocates for high taxation on corporate profits and high incomes, arguing since its inception against austerity policies and demanding greater public intervention in the economy. Contextual references and their manifestos emphasize the need to boost fiscal revenues to sustain and expand public services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La formación defiende modelos de progresividad fiscal y contribución ajustada a los recursos económicos reales, rechazando esquemas de cuotas fijas o regresivas que beneficien a las grandes fortunas o corporaciones. Su propuesta general busca siempre la redistribución de la riqueza desde posiciones de izquierda.",
+      "justification_en": "The party defends models of fiscal progressivity and contributions adjusted to real economic resources, rejecting flat or regressive fee schemes that benefit large fortunes or corporations. Its general proposal always aims at the redistribution of wealth from left-wing positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como actor político de la izquierda transformadora, apoya medidas impositivas con fines correctores o de ingeniería social en ámbitos medioambientales y de consumo, alineándose con las corrientes europeas que usan el sistema fiscal para desincentivar determinadas prácticas nocivas.",
+      "justification_en": "As a political actor of the transformative left, it supports tax measures with corrective or social engineering purposes in environmental and consumer fields, aligning with European trends that use the tax system to disincentivize harmful practices.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -95,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El partido rechaza radicalmente cualquier noción de fiscalidad voluntaria, defendiendo el carácter obligatorio, progresivo y coercitivo de los tributos para garantizar la financiación del Estado del bienestar y la soberanía fiscal frente a la elusión.",
+      "justification_en": "The party radically rejects any notion of voluntary taxation, defending the mandatory, progressive, and coercive nature of taxes to guarantee the financing of the welfare state and fiscal sovereignty against tax avoidance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

@@ -33,6 +33,9 @@ not hit DynamoDB on every request.
 
 ## Local setup
 
+The catalogue, connected media and fixture archives use Git LFS. Install Git LFS before cloning,
+or run `git lfs pull` in an existing checkout to download the complete files.
+
 ```bash
 cp .env-dist .env
 make install

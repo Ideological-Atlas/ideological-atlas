@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La información disponible describe al partido como de extrema derecha y nacionalista identitario, pero no documenta una postura sobre reparación de dispositivos ni propiedad intelectual. Ese perfil no permite inferir una preferencia concreta en este ámbito; la posición se mantiene abierta, con amplia incertidumbre en ambos sentidos.",
+      "justification_en": "The available information describes the party as far right and identity nationalist, but documents no position on device repair or intellectual property. That profile does not support a specific inference in this area, so the position remains open, with substantial uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

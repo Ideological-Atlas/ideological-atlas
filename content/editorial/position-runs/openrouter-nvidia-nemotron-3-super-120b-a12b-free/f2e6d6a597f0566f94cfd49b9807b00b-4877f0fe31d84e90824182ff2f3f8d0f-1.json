@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como organización política de izquierdas, progresista, ecologista y feminista, y forma parte de la coalición Compromís, que apoya políticas sociales como el Ingreso Mínimo Vital. Su participación en gobiernos autonómicos y su alineación con fuerzas de izquierda indican una preferencia por ayudas económicas individuales estructurales, aunque no se pronuncia explícitamente sobre su perpetuidad.",
+      "justification_en": "The entity defines itself as a progressive, left-wing, ecologist and feminist organization, and is part of the Compromís coalition, which supports social policies such as the Minimum Vital Income. Its participation in regional governments and alignment with left-wing forces indicate a preference for structured individual economic aid, although it does not explicitly pronounce on its perpetuity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

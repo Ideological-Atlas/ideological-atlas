@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa de gobierno en la Generalidad de Cataluña, Convergència Democràtica de Catalunya apoyó políticas que impulsaron tanto el desarrollo de la Alta Velocidad como el mantenimiento de servicios de cercanías, pero mostró una mayor disposición a priorizar proyectos de AVE como parte de su estrategia de modernización de infraestructuras, especialmente en acuerdos con gobiernos estatales del PP y el PSOE, sin abandonar por completo el equilibrio con el transporte regional. Esta posición refleja una tendencia a favorecer la AVE radial, aunque con margen para ajustes según contextos de financiación y competencia.",
+      "justification_en": "During its period in office in the Generalitat of Catalonia, Democratic Convergence of Catalonia supported policies that promoted both high-speed rail development and the maintenance of commuter services, but showed a greater willingness to prioritize AVE projects as part of its infrastructure modernization strategy, especially in agreements with central governments from the PP and the PSOE, without completely abandoning balance with regional transport. This position reflects a tendency to favor radial AVE, although with margin for adjustments depending on financing and competition contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

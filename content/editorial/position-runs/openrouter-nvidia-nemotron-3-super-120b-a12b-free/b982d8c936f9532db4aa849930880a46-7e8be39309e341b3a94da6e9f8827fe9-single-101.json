@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya mostró una posición de neutralidad estricta en asuntos de política exterior y defensa, priorizando la autonomía catalana y evitando compromisos militares internacionales. Durante su etapa en el gobierno de la Generalidad, no participó en operaciones militares extranjeras ni apoyó intervenciones armadas de España en el extranjero, manteniendo una línea de no alineación en conflictos globales. Su enfoque se centró en la gestión interna de Cataluña y la negociación con el Estado español, sin proyectar poder militar más allá de sus fronteras. Esta actitud se mantuvo incluso durante los gobiernos de coalición con el PSOE y el PP, donde su apoyo fue condicionado a asuntos internos como la financiación autonómica, no a políticas de defensa o intervención externa.",
+      "justification_en": "Democratic Convergence of Catalonia maintained a strict neutrality stance in foreign affairs and defense, prioritizing Catalan autonomy and avoiding international military commitments. While in power in the Generalitat, it did not participate in foreign military operations or support armed interventions by Spain abroad, upholding a non-alignment approach in global conflicts. Its focus remained on internal Catalan governance and negotiation with the Spanish state, without projecting military power beyond its borders. This stance persisted even during coalitions with the PSOE and PP, where its support was conditional on domestic issues like autonomous financing, not on defense or external intervention policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

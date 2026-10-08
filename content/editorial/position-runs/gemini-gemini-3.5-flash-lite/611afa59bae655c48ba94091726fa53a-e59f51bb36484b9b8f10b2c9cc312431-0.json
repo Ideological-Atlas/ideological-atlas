@@ -1,0 +1,97 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición agrupaba a diversas familias políticas como democristianos y liberales durante la transición, impulsando un marco constitucional que favoreció la configuración de un Estado de derecho con predominio de la ley civil y la separación de normativas religiosas, aunque manteniendo ciertos acuerdos con la jerarquía eclesiástica en el periodo democrático. El margen de incertidumbre se debe a la diversidad interna del partido.",
+      "justification_en": "The coalition brought together various political families such as Christian Democrats and liberals during the transition, promoting a constitutional framework that favored civil law while maintaining certain agreements with the ecclesiastical hierarchy in the democratic period. The uncertainty margin accounts for the internal ideological diversity of the party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Como principal fuerza de gobierno durante la transición, la organización propugnó la integración en organismos internacionales y europeos, lo que implicaba aceptar la primacía del derecho internacional y comunitario sobre los ordenamientos internos en los tratados suscritos. El margen refleja la complejidad de conciliar la soberanía nacional recién recuperada con los compromisos exteriores.",
+      "justification_en": "As the main governing force during the transition, the organization advocated integration into international and European bodies, implying the acceptance of international and community law primacy in signed treaties. The margin reflects the complexity of balancing newly regained national sovereignty with foreign commitments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante la tramitación de la normativa constitucional y las leyes penales del periodo democrático, el partido impulsó restricciones a la aplicación de sanciones extremas, alineándose con los estándares europeos modernos de derechos fundamentales. El margen responde al debate interno entre sectores moderados procedentes del régimen anterior y los liberales.",
+      "justification_en": "During the processing of constitutional regulations and penal laws in the democratic period, the party promoted restrictions on the application of extreme sanctions, aligning with modern European standards of fundamental rights. The margin responds to the internal debate between moderate sectors from the previous regime and liberals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 25,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La política exterior del gobierno estuvo orientada principalmente al respeto de la soberanía estatal y la no injerencia, propia del derecho internacional clásico, al tiempo que buscaba el reconocimiento exterior y la integración en occidente tras la dictadura. El margen abarca las distintas sensibilidades diplomáticas de sus familias fundadoras.",
+      "justification_en": "The government's foreign policy was primarily oriented toward respect for state sovereignty and non-interference, typical of classical international law, while seeking external recognition and integration into the West after the dictatorship. The margin covers the different diplomatic sensitivities of its founding families.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El diseño institucional y judicial promovido por los juristas y ponentes constitucionales vinculados a la formación apostó firmemente por un sistema de jueces profesionales y tribunales técnicos dentro de la tradición continental. El margen menor refleja el amplio consenso técnico de la época sobre esta materia.",
+      "justification_en": "The institutional and judicial design promoted by jurists and constitutional rapporteurs linked to the formation firmly opted for a system of professional judges and technical courts within the continental tradition. The smaller margin reflects the broad technical consensus of the era on this matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como parte de la tradición jurídica continental europea asumida por las élites reformistas y los liberales del partido, se priorizó la estabilidad y unificación de criterios a través de órganos superiores para garantizar la seguridad jurídica durante el cambio político. El margen denota la variedad de criterios entre los miembros procedentes del sector moderado.",
+      "justification_en": "As part of the continental European legal tradition assumed by the reformist elites and liberals of the party, stability and the unification of criteria through superior bodies were prioritized to ensure legal certainty during the political change. The margin denotes the variety of criteria among members from the moderate sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 90,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad defendió y consolidó un modelo de Estado centralizado con un monopolio judicial público y estatal, rechazando cualquier forma de arbitraje privado alternativo que sustituyera la jurisdicción ordinaria. El margen estrecho corrobora la uniformidad en la estructura judicial del Estado promulgada entonces.",
+      "justification_en": "The entity defended and consolidated a centralized state model with a public and state judicial monopoly, rejecting any form of alternative private arbitration replacing ordinary jurisdiction. The narrow margin corroborates the uniformity in the judicial structure of the State promulgated at the time.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 95,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La acción legislativa del partido se basó estrictamente en la tradición del derecho continental europeo mediante códigos escritos y leyes orgánicas y ordinarias aprobadas por las Cortes. El margen mínimo se debe a la abrumadora evidencia sobre la codificación legislativa de la Constitución y sus leyes desarrollo.",
+      "justification_en": "The legislative action of the party was strictly based on the continental European civil law tradition through written codes and organic and ordinary laws approved by the Cortes. The minimal margin is due to the overwhelming evidence regarding the legislative codification of the Constitution and its development laws.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático"
+      ]
+    }
+  }
+}

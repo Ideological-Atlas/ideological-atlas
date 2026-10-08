@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fb2fe90fec7d4711a8e1f3592b8ad16e": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El CDS fue un partido centrista que buscaba equilibrar entre progresismo y conservadurismo, sin una posición clara sobre modelos de financiación de medios públicos como la BBC, ya que su ideología se centró en la democracia liberal y el reformismo político, no en debates específicos sobre sistemas de licencias o financiación voluntaria de radiodifusión pública en el Reino Unido.",
+      "justification_en": "The CDS was a centrist party seeking to balance progressivism and conservatism, without a clear stance on BBC funding models, as its ideology focused on liberal democracy and political reform, not specific debates about license fees or voluntary funding of public broadcasting in the United Kingdom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

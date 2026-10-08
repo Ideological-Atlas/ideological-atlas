@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de financiación autonómica y colaboración con gobiernos estatales tanto socialistas como del PP, lo que indica aceptación de la fiscalidad estatal para financiar competencias transferidas, sin llegar a posiciones confiscatorias ni defensores de la donación voluntaria como único mecanismo. Su rol en pactos como el del Majestic muestra disposición a negociar financiación mediante mecanismos establecidos, no voluntarios.",
+      "justification_en": "The party supported autonomy financing and collaboration with both socialist and PP state governments, indicating acceptance of state taxation to fund transferred competencies, without reaching confiscatory positions or advocating voluntary donation as the sole mechanism. Its role in pacts like the Majestic shows willingness to negotiate financing through established mechanisms, not voluntary ones.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de Felipe González (1982-1996) y José María Aznar (1996-2004), CDC apoyó medidas de control presupuestario y liberalización económica, como la adopción del euro y la financiación autonómica, lo que indica una disposición a aceptar ajustes estructurales sin oponerse frontalmente a la reconfiguración del tejido productivo. Sin embargo, su rol como partido de gobierno también incluyó políticas de mantenimiento del empleo y diálogo social, especialmente en sectores estratégicos de la economía catalana, lo que evita posicionarlo claramente en favor de la destrucción creativa pura. La evidencia muestra un equilibrio entre apoyo a reformas y preocupación por la cohesión social.",
+      "justification_en": "During the governments of Felipe González (1982-1996) and José María Aznar (1996-2004), CDC supported budgetary control and economic liberalization measures, such as the adoption of the euro and autonomous financing, indicating a willingness to accept structural adjustments without outright opposition to productive reconfiguration. However, its role as a governing party also included employment maintenance policies and social dialogue, particularly in strategic sectors of the Catalan economy, preventing a clear positioning in favor of pure creative destruction. The evidence shows a balance between support for reforms and concern for social cohesion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

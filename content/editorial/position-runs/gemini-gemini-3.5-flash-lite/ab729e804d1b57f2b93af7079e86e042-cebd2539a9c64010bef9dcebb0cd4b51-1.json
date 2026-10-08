@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Teruel Existe es una formación regionalista centrada principalmente en la lucha contra la despoblación y la demanda de infraestructuras para su provincia, sin que las fuentes disponibles detallen una postura ideológica explícita o un posicionamiento programático claro sobre el modelo de financiación educativa o la disyuntiva entre la escuela concertada y el cheque escolar, lo que obliga a situarlo en una posición neutral con un amplio margen de incertidumbre en este eje.",
+      "justification_en": "Teruel Existe is a regionalist formation primarily focused on the fight against depopulation and demanding infrastructure for its province, without available sources detailing an explicit ideological stance or clear programmatic position on educational funding models or the dilemma between state-subsidized private schools and school vouchers, forcing a neutral placement with a wide margin of uncertainty on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Como agrupación de electores y posteriormente partido político de carácter territorial enfocado en los desequilibrios demográficos de la España vaciada, el movimiento no prioriza en su documentación fundacional ni en sus acuerdos programáticos debates lingüísticos territoriales de este tipo, de modo que la evidencia resulta neutral y se asigna una posición central con incertidumbre total en este aspecto.",
+      "justification_en": "As an electoral grouping and later a territorial political party focused on the demographic imbalances of empty Spain, the movement does not prioritize territorial linguistic debates of this type in its founding documentation or programmatic agreements, meaning the evidence is neutral and a central position with total uncertainty is assigned in this regard.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

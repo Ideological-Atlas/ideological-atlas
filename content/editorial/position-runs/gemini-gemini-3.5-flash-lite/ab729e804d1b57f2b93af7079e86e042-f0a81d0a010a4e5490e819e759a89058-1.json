@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad se centra fundamentalmente en la lucha contra la despoblación, el desarrollo territorial y las inversiones en infraestructuras y servicios para la provincia de Teruel y la España vaciada. Los documentos y fuentes oficiales de la formación no recogen pronunciamientos específicos sobre la prohibición de publicidad de alimentos nocivos ni sobre la libertad de expresión comercial en este ámbito, por lo que su posición se sitúa en un punto neutral por falta de evidencia directa.",
+      "justification_en": "The entity focuses primarily on the fight against depopulation, territorial development, and investments in infrastructure and services for the province of Teruel and empty Spain. Official documents and sources from the formation do not record specific statements regarding the ban on advertising for harmful foods or commercial speech freedom in this area, placing its position at a neutral point due to a lack of direct evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes disponibles detallan la trayectoria del movimiento ciudadano y del partido político en torno a reivindicaciones de comunicaciones, sanidad, servicios públicos y reequilibrio territorial. No existen rastros documentales ni menciones en su programa o actividad pública sobre la regulación de cajas de botín en videojuegos ni sobre la libertad comercial de mecanismos de azar, lo que obliga a adoptar una postura neutral con total incertidumbre.",
+      "justification_en": "Available sources detail the trajectory of the citizen movement and the political party around demands for communications, healthcare, public services, and territorial rebalancing. There are no documentary traces or mentions in their program or public activity regarding the regulation of loot boxes in video games or the commercial freedom of gambling mechanisms, requiring a neutral stance with total uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

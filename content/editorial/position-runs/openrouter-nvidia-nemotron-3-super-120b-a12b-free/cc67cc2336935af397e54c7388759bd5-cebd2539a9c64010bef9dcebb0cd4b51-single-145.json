@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas progresistas en materia educativa, como la defensa de la educación pública y la reducción de tasas universitarias, aunque sin llegar a defender la gratuidad total. En sus programas electorales y declaraciones públicas, ha priorizado el acceso equitativo a la universidad mediante becas y ayudas, pero ha aceptado modelos de financiación mixta que incluyen contribuciones públicas y privadas, posicionándose en un punto intermedio entre la gratuidad universal y las tasas de mercado.",
+      "justification_en": "The Canarian Coalition has supported progressive educational policies, such as defending public education and reducing university tuition fees, without advocating for full gratuity. In its electoral programs and public statements, it has prioritized equitable university access through scholarships and aid, but has accepted mixed financing models that include public and private contributions, placing itself in an intermediate position between universal free tuition and market-based fees.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,5 +1,7 @@
 import { expect, test } from "@playwright/test";
 
+test.use({ launchOptions: { args: ["--enable-unsafe-swiftshader"] } });
+
 for (const locale of ["es", "en"]) {
   for (const theme of ["light", "dark"]) {
     for (const width of [375, 1440]) {
@@ -19,13 +21,28 @@ for (const locale of ["es", "en"]) {
           await expect(page.locator("html")).toHaveClass(
             new RegExp(`\\b${theme}\\b`),
           );
-          const image = page.locator('img[src*="ideological-atlas-hero"]');
-          await expect(image).toHaveCount(1);
-          await expect(image).toHaveAttribute("alt", /\S+/);
-
-          if (width === 375 && path === `/${locale}`) {
-            await expect(image).toBeHidden();
+          if (path === `/${locale}`) {
+            const atlas = page.getByTestId("interactive-atlas");
+            await atlas.scrollIntoViewIfNeeded();
+            await expect(atlas).toHaveAttribute("data-state", "ready");
+            await expect(atlas.locator("canvas")).toBeVisible();
+            const next = page.getByRole("button", {
+              name: locale === "es" ? "Página siguiente" : "Next page",
+              exact: true,
+            });
+            await next.click();
+            await expect(atlas).toHaveAttribute("data-page", "1");
+            await expect(atlas).toHaveAttribute("aria-busy", "false");
+            await next.click();
+            await expect(atlas).toHaveAttribute("data-page", "2");
+            await expect(next).toBeDisabled();
+            await atlas.locator("canvas").focus();
+            await page.keyboard.press("ArrowLeft");
+            await expect(atlas).toHaveAttribute("data-page", "1");
           } else {
+            const image = page.locator('img[src*="ideological-atlas-hero"]');
+            await expect(image).toHaveCount(1);
+            await expect(image).toHaveAttribute("alt", /\S+/);
             await image.scrollIntoViewIfNeeded();
             await expect(image).toBeVisible();
             await expect
@@ -55,19 +72,108 @@ for (const locale of ["es", "en"]) {
           });
         }
 
-        if (width === 1440) {
-          await page.goto(`/${locale}`);
-          const link = page.locator("a").filter({
-            has: page.locator('img[src*="ideological-atlas-hero"]'),
-          });
-          await link.focus();
-          await expect(link).toBeFocused();
-          await page.keyboard.press("Enter");
-          await expect(page).toHaveURL(new RegExp(`/${locale}/about$`));
-          await expect(page.locator(".hero-image-transition")).toHaveCount(1);
-        }
         expect(pageErrors).toEqual([]);
       });
     }
   }
 }
+
+test("atlas remains usable without spatial animation", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/es");
+  const atlas = page.getByTestId("interactive-atlas");
+  await expect(atlas).toHaveAttribute("data-state", "ready");
+  await expect(
+    page.getByRole("button", { name: "Pausar la animación" }),
+  ).toHaveCount(0);
+  await page.getByRole("button", { name: "Página siguiente" }).click();
+  await expect(atlas).toHaveAttribute("data-page", "1");
+  await expect(atlas).toHaveAttribute("aria-busy", "false");
+  await page.getByRole("button", { name: "Página anterior" }).click();
+  await expect(atlas).toHaveAttribute("data-page", "0");
+});
+
+for (const locale of ["es", "en"]) {
+  test(`atlas ambient pause survives page and camera changes: ${locale}`, async ({
+    page,
+  }) => {
+    await page.goto(`/${locale}`);
+    const atlas = page.getByTestId("interactive-atlas");
+    await expect(atlas).toHaveAttribute("data-state", "ready");
+    const pause = page.getByRole("button", {
+      name: locale === "es" ? "Pausar la animación" : "Pause animation",
+      exact: true,
+    });
+    const resume = page.getByRole("button", {
+      name: locale === "es" ? "Reanudar la animación" : "Resume animation",
+      exact: true,
+    });
+    await pause.click();
+    await expect(resume).toBeVisible();
+    await page
+      .getByRole("button", {
+        name: locale === "es" ? "Página siguiente" : "Next page",
+        exact: true,
+      })
+      .click();
+    await expect(atlas).toHaveAttribute("data-page", "1");
+    await page
+      .getByRole("button", {
+        name: locale === "es" ? "Restaurar la vista" : "Reset the view",
+        exact: true,
+      })
+      .click();
+    await expect(resume).toBeVisible();
+    await resume.click();
+    await expect(pause).toBeVisible();
+    await expect(atlas).toHaveAttribute("aria-busy", "false");
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await expect(pause).toHaveCount(0);
+    await page.emulateMedia({ reducedMotion: "no-preference" });
+    await expect(pause).toBeVisible();
+  });
+}
+
+test("atlas recovers after losing its graphics context", async ({ page }) => {
+  await page.goto("/en");
+  const atlas = page.getByTestId("interactive-atlas");
+  await expect(atlas).toHaveAttribute("data-state", "ready");
+  await atlas.locator("canvas").evaluate((canvas: HTMLCanvasElement) => {
+    canvas
+      .getContext("webgl2")
+      ?.getExtension("WEBGL_lose_context")
+      ?.loseContext();
+  });
+  await expect(atlas).toHaveAttribute("data-state", "error");
+  await expect(atlas.locator("img")).toBeVisible();
+  await page.getByRole("button", { name: "Try again", exact: true }).click();
+  await expect(atlas).toHaveAttribute("data-state", "ready");
+  await page.getByRole("button", { name: "Next page", exact: true }).click();
+  await expect(atlas).toHaveAttribute("data-page", "1");
+});
+
+test("atlas keeps its illustration when WebGL is unavailable", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    const getContext = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (
+      this: HTMLCanvasElement,
+      type: string,
+      ...args: unknown[]
+    ) {
+      if (type === "webgl2" || type === "webgl") return null;
+      return Reflect.apply(getContext, this, [type, ...args]);
+    } as typeof getContext;
+  });
+  await page.goto("/es");
+  const atlas = page.getByTestId("interactive-atlas");
+  await expect(atlas).toHaveAttribute("data-state", "error");
+  await expect(atlas.locator("img")).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Página siguiente" }),
+  ).toBeDisabled();
+  await expect(
+    page.getByRole("link", { name: "Comenzar ahora" }),
+  ).toBeVisible();
+});

@@ -1,0 +1,76 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la postura del Centro Democrático y Social respecto al cambio de género en el registro civil. La ausencia de referencias a este tema obliga a inferir una posición neutral basada en su carácter centrista y liberal general, sin poder afirmar una inclinación específica hacia cualquiera de los polos.",
+      "justification_en": "No information is provided in the material about the Democratic and Social Centre's stance on gender changes in civil registration. The absence of references to this topic forces an inference of a neutral position based on its general centrist and liberal character, without being able to affirm a specific inclination toward either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró una posición escéptica frente al aumento de la intervención estatal en materia de seguridad, especialmente durante la presidencia de Adolfo Suárez, quien abogó por una mayor autonomía nacional y criticó la dependencia excesiva de aliados externos, lo que sugiere una preferencia por limitar el monopolio estatal de la violencia en favor de ciertas libertades individuales, aunque sin llegar a abogar por un derecho amplio al porte de armas.",
+      "justification_en": "The CDS showed a skeptical stance toward increased state intervention in security matters, especially during Adolfo Suárez's presidency, who advocated for greater national autonomy and criticized excessive reliance on foreign allies, suggesting a preference for limiting the state's monopoly on violence in favor of certain individual freedoms, although without advocating for a broad right to bear arms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió un equilibrio entre la autonomía de los proveedores de servicios y la necesidad de evitar discriminaciones injustas, especialmente en el acceso a servicios públicos como la educación y la sanidad, promoviendo medidas para corregir desigualdades sin eliminar totalmente la iniciativa privada, lo que indica una inclinación moderada hacia el deber legal de trato no discriminatorio.",
+      "justification_en": "The CDS advocated a balance between provider autonomy in services and the need to avoid unjust discrimination, especially in access to public services such as education and health, promoting measures to correct inequalities without eliminating private initiative, indicating a moderate inclination toward the legal duty of non-discriminatory treatment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": -10,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció una visión amplia de la libertad de expresión, especialmente en el contexto de la transición democrática, defendiendo el debate abierto y la crítica al gobierno como esenciales para la consolidación de la democracia, aunque sin llegar a apoyar expresiones de odio, lo que refleja una preferencia por la libertad irrestricta dentro de los límites del Estado de derecho.",
+      "justification_en": "The CDS favored a broad vision of freedom of expression, especially in the context of the democratic transition, defending open debate and criticism of the government as essential for democratic consolidation, without supporting hate speech, reflecting a preference for unrestricted expression within the limits of the rule of law.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El CDS no apoyó la prohibición del tabaco, sino que defendió regulaciones basadas en la información y la prevención, favoreciendo políticas que permitieran el consumo adulto con restricciones mínimas en espacios públicos, lo que indica una posición claramente inclinada hacia el mercado libre frente a la prohibición total del consumo.",
+      "justification_en": "The CDS did not support tobacco prohibition, but defended regulations based on information and prevention, favoring policies that allowed adult consumption with minimal restrictions in public spaces, indicating a clear inclination toward the free market over total prohibition of consumption.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": -50,
+      "margin_left": 30,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS rechazó tanto la legalización comercial de todas las sustancias como el prohibicionismo punitivo estricto, abogando por un enfoque basado en la reducción de daños, la prevención y el tratamiento, especialmente en lo relativo a drogas blandas, lo que coloca su posición claramente en el lado de la izquierda del eje, pero lejos del extremo de legalización total.",
+      "justification_en": "The CDS rejected both the commercial legalization of all substances and strict punitive prohibitionism, advocating a harm-reduction, prevention, and treatment-based approach, especially regarding soft drugs, placing its position clearly on the left side of the axis but far from the extreme of total legalization.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

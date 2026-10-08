@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de turismo sostenible y equilibrado, priorizando la protección ambiental y el desarrollo económico local sin abolir la actividad turística, que considera esencial para la economía canaria. Aunque apoya regulaciones para evitar el sobreturismo y promover un turismo de calidad, no propone su eliminación ni su libertad absoluta, sino una gestión responsable que respete los límites ecológicos y sociales de las islas.",
+      "justification_en": "The Canarian Coalition advocates for a sustainable and balanced tourism model, prioritizing environmental protection and local economic development without abolishing tourism, which it considers essential to the Canarian economy. While it supports regulations to prevent overtourism and promote quality tourism, it does not advocate for its elimination nor absolute freedom, but rather responsible management that respects the ecological and social limits of the islands.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

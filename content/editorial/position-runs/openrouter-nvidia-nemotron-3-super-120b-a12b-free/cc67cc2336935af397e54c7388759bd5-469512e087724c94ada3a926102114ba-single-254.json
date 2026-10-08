@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria se define como una organización centrista y progresista, con una ideología que combina elementos liberales, autonomistas y nacionalistas sin una posición clara en materia de intervención estatal en los precios de los alimentos. Su enfoque se centra en la autonomía canaria, la defensa de la Constitución y la monarquía, y en políticas progresistas recientes como el apoyo a la ley de eutanasia o al 'sólo sí es sí', pero no se pronuncia explícitamente sobre la fijación de precios mínimos en origen ni sobre la libertad de precios en la cadena alimentaria. Por tanto, su posición en este eje se infiere por su carácter centrista y pragmático, sin evidencia documental directa que respalde una inclinación específica hacia cualquiera de los polos.",
+      "justification_en": "The Canarian Coalition defines itself as a centrist and progressive organization, with an ideology combining liberal, autonomist, and nationalist elements, without a clear stance on state intervention in food prices. Its focus lies in Canarian autonomy, defense of the Constitution and monarchy, and recent progressive policies such as supporting the euthanasia law or the 'only yes means yes' law, but it does not explicitly pronounce itself on minimum price fixing at origin or on price freedom in the food chain. Therefore, its position on this axis is inferred from its centrist and pragmatic character, without direct documentary evidence supporting a specific inclination toward either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

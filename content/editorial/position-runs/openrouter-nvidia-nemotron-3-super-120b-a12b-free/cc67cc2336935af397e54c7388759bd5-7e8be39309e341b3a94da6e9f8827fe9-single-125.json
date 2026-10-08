@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoyó la aplicación del artículo 155 en Cataluña, lo que demuestra su oposición al derecho de autodeterminación y su alineación con el centralismo español. Esta posición se traduce en un fuerte respaldo a la unidad de España y a la defensa de la Constitución y la monarquía, rechazando cualquier forma de independencia o autodeterminación, incluso en contextos donde otras fuerzas nacionalistas podrían apoyar medidas de defensa o seguridad vinculadas a la integridad territorial. Su defensa de la autonomía dentro de España no implica apoyo a mecanismos de fuerza que puedan vulnerar el orden constitucional, sino más bien un compromiso con el marco legal estatal para garantizar la estabilidad. Por lo tanto, su postura es claramente a favor de la prohibición de robots de combate autónomos, entendida como una medida de control y prevención de usos ilegítimos de la fuerza, coherente con su defensa del Estado de derecho y la unidad nacional.",
+      "justification_en": "Canarian Coalition supported the application of Article 155 in Catalonia, demonstrating its opposition to the right to self-determination and alignment with Spanish centralism. This position reflects strong support for Spanish unity and defense of the Constitution and monarchy, rejecting any form of independence or self-determination, even in contexts where other nationalist forces might support defense or security measures linked to territorial integrity. Its defense of autonomy within Spain does not imply support for force mechanisms that could undermine constitutional order, but rather a commitment to the state legal framework to ensure stability. Therefore, its stance is clearly in favor of prohibiting autonomous combat robots, understood as a measure of control and prevention of illegitimate use of force, consistent with its defense of the rule of law and national unity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    }
+  }
+}

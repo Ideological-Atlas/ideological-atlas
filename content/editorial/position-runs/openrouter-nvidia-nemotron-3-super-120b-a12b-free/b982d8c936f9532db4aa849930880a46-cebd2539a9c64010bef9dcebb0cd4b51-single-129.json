@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido se definió como una formación transversal capaz de agrupar diversos sectores sociales desde la izquierda a la derecha, lo que indica una postura equilibrada en materia educativa sin inclinación clara hacia la selección académica temprana ni hacia la educación comprensiva igualitaria como principios ideológicos centrales. Su enfoque pragmático y de coalición sugiere una posición levemente favorable a modelos inclusivos, pero sin compromiso ideológico fuerte en este eje.",
+      "justification_en": "The party defined itself as a transversal formation capable of gathering various social sectors from left to right, indicating a balanced stance on educational policy without a clear inclination toward early academic selection or egalitarian comprehensive education as central ideological principles. Its pragmatic and coalition-oriented approach suggests a slight favorability toward inclusive models, but without strong ideological commitment on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

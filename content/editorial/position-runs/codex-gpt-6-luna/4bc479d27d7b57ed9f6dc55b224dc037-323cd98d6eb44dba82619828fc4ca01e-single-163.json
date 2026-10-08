@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": 6,
+      "margin_left": 12,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La información disponible identifica a Democracia Nacional como un partido de extrema derecha y nacionalista identitario, pero no documenta una postura sobre la propiedad o gestión de infraestructuras. Esa familia política permite inferir, con cautela, una inclinación leve hacia la gestión privada; la falta de una posición explícita deja amplio margen de incertidumbre.",
+      "justification_en": "The available information identifies National Democracy as a far-right, identitarian nationalist party, but does not document a position on infrastructure ownership or management. That political family permits a cautious inference of a slight preference for private management; the absence of an explicit position leaves substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

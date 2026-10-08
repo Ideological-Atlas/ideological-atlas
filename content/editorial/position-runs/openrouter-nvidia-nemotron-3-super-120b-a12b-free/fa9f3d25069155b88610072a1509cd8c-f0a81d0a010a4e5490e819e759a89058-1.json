@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 78,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza el sistema capitalista y patriarcal, proponiendo una sociedad basada en la democracia participativa y la superación del capitalismo, lo que indica una posición crítica hacia las prácticas comerciales que promueven el consumo de productos nocivos alineadas con intereses capitalistas. Su programa defiende una Europa más humana y alejada de intereses capitalistas, apoyando regulaciones que prioricen la salud pública sobre la libertad comercial absoluta.",
+      "justification_en": "Sortu rejects the capitalist and patriarchal system, proposing a society based on participatory democracy and overcoming capitalism, indicating a critical stance toward commercial practices promoting harmful consumption aligned with capitalist interests. Its program advocates for a more humane Europe distant from capitalist interests, supporting regulations prioritizing public health over absolute commercial freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -82,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Sortu se opone firmemente al sistema capitalista y patriarcal, considerando que mecanismos de azar como las cajas de botín explotan la vulnerabilidad humana para obtener beneficio, lo que contradice su objetivo de construir una sociedad basada en la democracia participativa y la justicia social. Su ideología abertzale de izquierda rechaza toda forma de explotación vinculada al capitalismo, incluyendo el juego comercial sin restricciones.",
+      "justification_en": "Sortu firmly opposes the capitalist and patriarchal system, considering mechanisms of chance like loot boxes exploit human vulnerability for profit, contradicting its goal of building a society based on participatory democracy and social justice. Its left-wing abertzale ideology rejects all forms of exploitation tied to capitalism, including unrestricted commercial gambling.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

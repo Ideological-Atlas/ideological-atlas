@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual aportado sobre el gobierno de José María España durante el período no proporciona elementos específicos ni declaraciones concretas sobre la cuestión del futuro político del Sáhara Occidental y sus opciones de autonomía o referéndum, por lo que la posición se sitúa de forma neutral en el centro debido a la ausencia de datos.",
+      "justification_en": "The provided factual material concerning Spain under the government of José María Aznar during the period does not offer specific elements or concrete statements regarding the political future of Western Sahara and its options for autonomy or a referendum, leading to a neutral central position due to lack of data.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 78,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Durante su segundo mandato, el gobierno alineó su política exterior con Estados Unidos, adoptando un enfoque neoconservador y participando activamente en las intervenciones militares internacionales en Afganistán e Irak tras los atentados de septiembre, lo que refleja un marcado intervencionismo global en lugar de un aislacionismo estricto. El margen responde a que, aunque hubo un claro despliegue exterior e involucración en conflictos internacionales, la política inicial del primer mandato se centró más en la consolidación económica europea.",
+      "justification_en": "During his second term, the government aligned its foreign policy with the United States, adopting a neoconservative approach and actively participating in international military interventions in Afghanistan and Iraq following the September attacks, which reflects a marked global interventionism rather than strict isolationism. The margin accounts for the fact that while there was a clear foreign deployment and involvement in international conflicts, the initial policy of the first term was more focused on European economic consolidation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual no contiene información sobre propuestas de salida de la Unión Europea por parte del ejecutivo durante el período, dado que la política oficial estuvo volcada en cumplir los criterios de convergencia y asegurar la incorporación y participación de España en la creación de la eurozona, por lo que no existen datos sobre salidas inmediatas o blandas del bloque comunitario.",
+      "justification_en": "The factual material contains no information regarding proposals for leaving the European Union by the executive during the period, given that official policy was focused on meeting convergence criteria and securing Spain's incorporation and participation in the creation of the eurozone, meaning there is no data on immediate or soft exits from the EU block.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

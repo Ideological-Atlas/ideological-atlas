@@ -1,0 +1,58 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización contaba inicialmente con una estructura jerárquica estricta, concentrando una parte relevante de la toma de decisiones directivas en su cúpula o figuras principales a lo largo de su existencia. El margen de incertidumbre responde a que en ciertos periodos sus estructuras internas sufrieron transformaciones y divisiones. Se ha documentado su funcionamiento a través de informes policiales que reflejan un mando fuertemente centralizado en varias de sus etapas históricas, aunque con comisiones operativas distribuidas.",
+      "justification_en": "The organization initially maintained a strict hierarchical structure, concentrating a relevant part of leadership decision-making power in its upper command or primary figures throughout its existence. The margin of uncertainty accounts for the internal transformations and divisions its structures underwent during certain periods. Police reports have documented a heavily centralized command in several historical stages, albeit paired with distributed operational cells.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como movimiento de carácter separatista, revolucionario y de inspiración socialista, la organización mantuvo una postura de total independencia y ruptura ideológica respecto a las instituciones religiosas tradicionales y al papado de Roma. No existen indicios en el material documental de vínculos de subordinación hacia la jerarquía católica, operando desde una perspectiva laica y radicalmente nacionalista. El margen refleja la ausencia absoluta de afinidad político-religiosa explícita en su corpus doctrinal.",
+      "justification_en": "As a separatist, revolutionary movement with socialist inspiration, the organization maintained a stance of complete independence and ideological rupture regarding traditional religious institutions and the Papacy of Rome. There is no evidence in the documentary material of subordination links towards the Catholic hierarchy, as it operated from a secular and radically nationalist perspective. The margin reflects the absolute absence of explicit political-religious affinity in its doctrinal corpus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "El fin supremo y fundacional de la entidad fue la creación de un Estado socialista independiente en el territorio de Euskal Herria, desgajándolo de España y Francia mediante la separación política total. Defendió radicalmente el derecho a la secesión y practicó la acción directa y armada para lograrlo, enfrentándose frontalmente al ordenamiento constitucional vigente de dichos Estados. No existe margen de duda sobre su rechazo absoluto a considerar la secesión como delito y su férrea defensa de la autodeterminación.",
+      "justification_en": "The supreme and foundational goal of the entity was the creation of an independent socialist state in the territory of Euskal Herria, breaking away from Spain and France through total political separation. It radically defended the right to secession and practiced direct, armed action to achieve this, confronting the constitutional order of those states head-on. There is no margin of doubt regarding its absolute rejection of viewing secession as a crime and its staunch defense of self-determination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad se posicionó de manera radicalmente contraria a la monarquía española, identificándola como parte central del Estado al que combatía y contra cuyas instituciones y figuras dirigió sus acciones armadas. Su objetivo republicano y socialista excluía cualquier aceptación de la monarquía, ya fuera absolutista o simbólica. El margen contempla que su discurso principal se centró en la ruptura independentista global más que en el debate sobre la forma concreta de la Jefatura del Estado español.",
+      "justification_en": "The entity took a radically opposed stance against the Spanish monarchy, identifying it as a central part of the state it fought against and against whose institutions and figures it directed its armed actions. Its republican and socialist goal excluded any acceptance of the monarchy, whether absolutist or symbolic. The margin considers that its main discourse focused on global independence rupture rather than debates over the specific form of the Spanish Head of State.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

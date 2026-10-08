@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "1554e3e8d8ed518c836f9d6ce787819a",
+  "entity_uuid": "dcf3cdbb23be5e228d64eddc4aa04237",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -18,
+      "margin_left": 32,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La democracia directa y la gestión comunitaria de los asuntos sociales favorecen resolver conflictos con participación local, pero el material no describe penas, reparación del daño ni una política judicial; la orientación hacia una justicia restaurativa es, por tanto, una inferencia amplia y con incertidumbre en ambos sentidos.",
+      "justification_en": "Direct democracy and community management of social affairs favour resolving disputes through local participation, but the material does not describe punishment, reparation, or judicial policy. Any tilt toward restorative justice is therefore a broad inference, with substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 24,
+      "margin_left": 42,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa de la democracia directa y de comunidades autogobernadas apunta débilmente a cargos sometidos a control ciudadano, pero las fuentes no especifican selección, duración ni revocación de mandatos judiciales; la posición sobre la inamovilidad de jueces sigue siendo incierta.",
+      "justification_en": "Support for direct democracy and self-governing communities weakly suggests offices subject to citizen oversight, but the sources do not specify judicial selection, term length, or recall. The position on judges’ irremovability remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "1acb371bc65643bca00336183130df8c": {
+      "value": -12,
+      "margin_left": 40,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La orientación municipalista favorece la gestión colectiva de asuntos comunes y cuestiona el poder corporativo, lo que permite una inclinación limitada hacia la provisión pública; el material no menciona sanidad ni determina quién debería financiarla o prestarla.",
+      "justification_en": "The municipalist outlook favours collective management of common affairs and challenges corporate power, allowing a limited inference toward public provision. The material does not mention healthcare or establish who should fund or deliver it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": -82,
+      "margin_left": 12,
+      "margin_right": 16,
+      "provenance": "documented",
+      "justification_es": "La vertiente libertaria municipalista propone una sociedad ecológica y presenta la ecología social como respuesta a la crisis ecológica, en contraste con sistemas de dominación y distribución actuales. Esto respalda con claridad el polo ecologista, aunque no fija una política productiva concreta.",
+      "justification_en": "The libertarian municipalist current envisages an ecological society and presents social ecology as a response to ecological crisis, challenging existing systems of domination and resource distribution. This clearly supports the environmentalist pole, while leaving specific production policies open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -22,
+      "margin_left": 30,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La democracia directa y la participación activa de la ciudadanía son compatibles con igualdad política, pero el material no trata derechos de minorías ni garantías jurídicas frente a la discriminación. La inclinación hacia la igualdad es una inferencia limitada, no una postura explícita sobre este asunto.",
+      "justification_en": "Direct democracy and active citizenship are compatible with political equality, but the material does not address minority rights or legal protections against discrimination. A tilt toward equality is a limited inference, not an explicit position on this issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen autonomía municipal, democracia directa y ecología social, pero no mencionan aborto, derechos reproductivos ni regulación de la interrupción del embarazo. Esos rasgos no permiten inferir de forma fundada una preferencia por la libertad sin restricciones o por la prohibición.",
+      "justification_en": "The sources describe municipal autonomy, direct democracy, and social ecology, but do not mention abortion, reproductive rights, or regulation of pregnancy termination. Those traits do not support a grounded inference for unrestricted access or prohibition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -24,
+      "margin_left": 34,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La defensa de comunidades locales autogobernadas y de la autonomía municipal es compatible con proteger decisiones culturales locales, incluidas las lingüísticas. Sin embargo, no se documentan medidas sobre lenguas ni se afirma que deba imponerse una protección activa.",
+      "justification_en": "Support for self-governing local communities and municipal autonomy is compatible with protecting local cultural decisions, including language. However, no language measures are documented, and the sources do not advocate active linguistic protection.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -12,
+      "margin_left": 34,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El autogobierno comunitario y la participación ciudadana sugieren que las decisiones colectivas se tomen localmente, pero el material no aborda religión, libertad de culto ni instituciones religiosas. La leve inclinación hacia la libertad de culto es inferencial y poco concluyente.",
+      "justification_en": "Community self-government and citizen participation suggest that collective decisions should be made locally, but the material does not address religion, freedom of worship, or religious institutions. The slight tilt toward freedom of worship is inferential and inconclusive.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -8,
+      "margin_left": 42,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo y la propuesta de gestionar directamente los asuntos sociales y económicos permiten una inclinación tenue hacia garantías colectivas. No se mencionan pensiones, sistemas de jubilación ni su financiación, por lo que la postura concreta queda abierta.",
+      "justification_en": "Criticism of corporate capitalism and the proposal to manage social and economic affairs directly allow a faint inference toward collective guarantees. Pensions, retirement systems, and their funding are not mentioned, so the specific position remains open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -26,
+      "margin_left": 32,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La red de comunidades interconectadas, cooperación y ayuda mutua es compatible con pluralismo cultural y convivencia entre grupos. Las fuentes no describen políticas migratorias, integración ni asimilación, así que la inclinación hacia el multiculturalismo no puede considerarse explícita.",
+      "justification_en": "The network of interconnected communities, cooperation, and mutual aid is compatible with cultural pluralism and coexistence among groups. The sources do not describe immigration, integration, or assimilation policies, so any tilt toward multiculturalism remains implicit.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -34,
+      "margin_left": 29,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo y la defensa de comunidades que gestionan directamente sus asuntos económicos apuntan a limitar la dependencia del mercado inmobiliario. No se mencionan alquileres, controles de precios ni vivienda, por lo que el apoyo a una regulación estricta es inferido.",
+      "justification_en": "Criticism of corporate capitalism and support for communities managing their economic affairs directly point toward limiting reliance on the property market. Rents, price controls, and housing are not mentioned, so support for strict regulation is inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": -42,
+      "margin_left": 26,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La propuesta de economía cooperativa y recursos compartidos, junto con la crítica al poder corporativo, encaja con facilitar el acceso comunitario a bienes y conocimientos. El material no trata reparaciones, repuestos ni propiedad intelectual, de modo que la preferencia por el derecho a reparar es indirecta.",
+      "justification_en": "The proposal for cooperative economics and shared resources, together with criticism of corporate power, fits with community access to goods and knowledge. The material does not address repair, spare parts, or intellectual property, so support for a right to repair is indirect.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La autonomía municipal, la democracia directa y la ecología social no guardan una relación documentada con imponer el sistema métrico o regresar al sistema imperial. El material no aporta una característica política pertinente para inferir una preferencia en este asunto.",
+      "justification_en": "Municipal autonomy, direct democracy, and social ecology have no documented connection to mandating the metric system or returning to imperial measures. The material offers no relevant political trait from which to infer a preference on this issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": -12,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo podría ser compatible con regular negocios por sus efectos sociales, pero las fuentes no mencionan apuestas, casas de juego ni prohibiciones comerciales. No hay base suficiente para atribuir al movimiento una postura concreta sobre su prohibición.",
+      "justification_en": "Criticism of corporate capitalism could be compatible with regulating businesses for their social effects, but the sources do not mention betting, gambling shops, or commercial bans. There is not enough basis to attribute a specific position on prohibition to the movement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": -18,
+      "margin_left": 36,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La crítica a las estructuras corporativas y la defensa de recursos compartidos son compatibles con proteger a consumidores frente a prácticas empresariales abusivas. No se habla de garantías de productos, durabilidad ni obligaciones contractuales, por lo que el apoyo a garantías más fuertes es solo una inferencia.",
+      "justification_en": "Criticism of corporate structures and support for shared resources are compatible with protecting consumers from abusive business practices. Product warranties, durability, and contractual duties are not discussed, so support for stronger guarantees is only an inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": -8,
+      "margin_left": 42,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La crítica al poder corporativo deja abierta una posible preferencia por regular prácticas comerciales intrusivas, pero el material no menciona telemarketing, llamadas no solicitadas ni libertades comerciales telefónicas. No permite sostener una prohibición específica.",
+      "justification_en": "Criticism of corporate power leaves room for a possible preference to regulate intrusive commercial practices, but the material does not mention telemarketing, unsolicited calls, or commercial telephone freedoms. It does not support a specific ban.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": -10,
+      "margin_left": 40,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La gestión ciudadana directa de los asuntos sociales es compatible con información accesible para tomar decisiones colectivas, pero no se menciona nutrición, etiquetado ni regulación del consumo. La preferencia por hacer obligatorio el etiquetado no está documentada.",
+      "justification_en": "Direct citizen management of social affairs is compatible with accessible information for collective decision-making, but nutrition, labelling, and consumer regulation are not mentioned. A preference for mandatory labelling is not documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": -18,
+      "margin_left": 36,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La oposición a estructuras de dominación corporativa y la defensa de recursos comunes podrían favorecer límites a diseños que perjudiquen a la comunidad. Sin embargo, no se menciona obsolescencia programada ni sanción penal, por lo que esta inclinación es débil e indirecta.",
+      "justification_en": "Opposition to corporate structures of domination and support for common resources could favour limits on designs that harm the community. However, planned obsolescence and criminal penalties are not mentioned, making this tilt weak and indirect.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -14,
+      "margin_left": 38,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La crítica al poder corporativo podría ser coherente con restringir publicidad que cause daños sociales, pero las fuentes no hablan de alimentos, publicidad, salud pública ni libertad de expresión comercial. No puede atribuirse una prohibición concreta a partir de esos rasgos generales.",
+      "justification_en": "Criticism of corporate power could be consistent with restricting advertising that causes social harm, but the sources do not discuss food, advertising, public health, or commercial speech. Those general traits do not establish support for a specific ban.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -10,
+      "margin_left": 41,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo permite imaginar cautela ante negocios que exploten a consumidores, pero el material no menciona videojuegos, cajas de botín, azar ni regulación de esos productos. La posición concreta sobre su prohibición no está documentada.",
+      "justification_en": "Criticism of corporate capitalism permits a possible caution toward businesses that exploit consumers, but the material does not mention video games, loot boxes, gambling, or regulation of those products. A specific position on prohibition is not documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -76,
+      "margin_left": 17,
+      "margin_right": 13,
+      "provenance": "documented",
+      "justification_es": "La propuesta de que los municipios se unan en confederaciones para abordar asuntos regionales respalda claramente la cooperación entre comunidades y se opone al aislamiento absoluto. Las fuentes no detallan alianzas entre Estados, por lo que la aplicación a relaciones exteriores conserva cierta incertidumbre.",
+      "justification_en": "The proposal for municipalities to join confederations to address regional issues clearly supports cooperation among communities and opposes absolute isolation. The sources do not detail alliances among states, so applying this to foreign relations retains some uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": -40,
+      "margin_left": 27,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La alternativa propuesta al Estado centralizado y la orientación libertaria sugieren desconfianza hacia la concentración coercitiva de poder, compatible con un Estado menos militarizado. El material no menciona fuerzas armadas, desarme ni defensa, así que el sentido de la inferencia es limitado.",
+      "justification_en": "The proposed alternative to the centralised state and the libertarian outlook suggest distrust of concentrated coercive power, compatible with a less militarised state. The material does not mention armed forces, disarmament, or defence, so the inference is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 24,
+      "margin_left": 42,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La crítica a la concentración estatal de poder y el énfasis en comunidades autogobernadas permiten inferir cierta oposición a una obligación militar impuesta desde el centro. Las fuentes no tratan formación militar civil, por lo que la inclinación hacia abolirla es tentativa.",
+      "justification_en": "Criticism of concentrated state power and emphasis on self-governing communities allow an inference of some opposition to a centrally imposed military obligation. The sources do not discuss civilian military training, so any tilt toward abolishing it is tentative.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 34,
+      "margin_left": 34,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La cooperación confederal se plantea para resolver asuntos regionales, pero no se describe intervención militar en conflictos externos. La crítica al poder centralizado permite una inclinación débil hacia la neutralidad; no basta para establecer una política exterior declarada.",
+      "justification_en": "Confederal cooperation is proposed for addressing regional affairs, but military intervention in external conflicts is not described. Criticism of centralised power permits a weak inference toward neutrality, but does not establish a declared foreign policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    }
+  }
+}

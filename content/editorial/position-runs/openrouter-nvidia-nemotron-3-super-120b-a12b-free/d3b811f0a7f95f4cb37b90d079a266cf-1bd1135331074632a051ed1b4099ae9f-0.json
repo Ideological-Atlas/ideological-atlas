@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1bc6112cc7dc4569a8173035aaffd57e": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas económicas moderadas que buscaban equilibrar la intervención estatal con la libertad de mercado, favoreciendo medidas sociales sin imponer topes salariales rígidos, como se observa en su defensa de una mayor redistribución del ingreso mediante el gasto público, pero sin eliminar la flexibilidad en la retribución ejecutiva, tal como se menciona en su plataforma durante la década de los ochenta cuando Suárez abogó por medidas económicas que mejoraran la situación de los pobres sin atacar directamente los salarios altos.",
+      "justification_en": "The CDS supported moderate economic policies seeking to balance state intervention with market freedom, favoring social measures without imposing rigid salary caps, as seen in its advocacy for greater income redistribution through public spending, but without eliminating flexibility in executive compensation, as mentioned in its platform during the eighties when Suárez advocated economic measures to improve the lot of the poor without directly attacking high salaries.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "5a0bb53fd8c1444ba70d76c90ae5de2e": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró una inclinación hacia políticas de igualdad de género, impulsando la presencia de mujeres en cargos internos y apoyando acciones afirmativas suaves, aunque sin llegar a defender cuotas obligatorias en consejos, como se refleja en la inclusión de figuras femeninas en su dirección y en su discurso sobre equidad durante los años ochenta y principios de los noventa, lo que indica una preferencia por corregir desequilibrios mediante incentivos más que por imposición rígida.",
+      "justification_en": "The CDS showed an inclination toward gender equality policies, promoting women's presence in internal positions and supporting soft affirmative actions, though without advocating mandatory quotas on boards, as reflected in the inclusion of female figures in its leadership and its discourse on equity during the eighties and early nineties, indicating a preference for correcting imbalances through incentives rather than rigid imposition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía prestaciones sociales vinculadas a la participación activa en el mercado laboral, priorizando políticas que incentivaran el trabajo sobre ayudas incondicionadas, como se evidencia en su enfoque durante los años ochenta de vincular ayudas sociales a la formación y la búsqueda activa de empleo, rechazando modelos de renta básica o ayudas sin contrapartida, lo que posiciona al partido claramente a favor de la condicionalidad laboral, aunque con matices de flexibilidad en su aplicación.",
+      "justification_en": "The CDS defended social benefits linked to active participation in the labor market, prioritizing policies that incentivized work over unconditional aid, as evidenced by its approach during the eighties of linking social aid to training and active job search, rejecting models of basic income or aid without counterpart, positioning the party clearly in favor of labor conditionality, although with nuances of flexibility in its application.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "7d0d7ab599474607a5af1249f482a2b1": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó una regulación moderada del trabajo temporal, rechazando tanto la prohibición absoluta de los contratos de horas cero como la total ausencia de límites, favoreciendo un marco que permitiera flexibilidad contractual con ciertas garantías básicas, como se refleja en su posición durante los años ochenta y noventa de adaptarse a las necesidades del mercado sin eliminar protecciones mínimas, lo que indica una preferencia clara por la flexibilidad pero con límites razonables.",
+      "justification_en": "The CDS supported moderate regulation of temporary work, rejecting both an absolute ban on zero-hour contracts and a total absence of limits, favoring a framework that allowed contractual flexibility with certain basic guarantees, as reflected in its position during the eighties and nineties of adapting to market needs without removing minimal protections, indicating a clear preference for flexibility but with reasonable limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "916d62330d3046939f84497d096be5ba": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición favorable al derecho a huelga, considerándolo un instrumento legítimo en las relaciones laborales, aunque abogando por su ejercicio responsable y dentro del marco del diálogo social, como se observa en su respaldo a la negociación colectiva y su rechazo a medidas que lo criminalizaran, posicionándose así ligeramente a favor de la irrestricción, pero con reconocimiento de la necesidad de límites razonables en su ejercicio.",
+      "justification_en": "The CDS maintained a favorable position toward the right to strike, considering it a legitimate instrument in labor relations, although advocating for its responsible exercise and within the framework of social dialogue, as observed in its support for collective bargaining and its rejection of measures that would criminalize it, thus positioning itself slightly in favor of unrestriction, but with recognition of the need for reasonable limits in its exercise.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "944c195c7b474edc8050f61506cb6d8f": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró una actitud equilibrada respecto a la jornada laboral, apoyando reformas que redujeran gradualmente la máxima jornada sin llegar a defender reducciones drásticas, y favoreciendo simultáneamente cierta flexibilidad en la organización del tiempo de trabajo mediante convenios sectoriales, lo que refleja una posición ligeramente a favor de la libertad horaria contractual, pero con apertura a reducciones moderadas negociadas.",
+      "justification_en": "The CDS showed a balanced attitude toward the working day, supporting reforms that gradually reduced the maximum working day without advocating drastic reductions, and simultaneously favoring some flexibility in the organization of working time through sectoral agreements, reflecting a slight preference for contractual time freedom, but with openness to moderately negotiated reductions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un modelo de empresa basado en la propiedad privada y la toma de decisiones por parte de la dirección y los accionistas, rechazando la cogestión obrera como modelo general, aunque reconociendo el valor de la participación laboral en ciertos ámbitos consultivos, como se observa en su alineación con principios liberales y su falta de apoyo a experiencias de autogestión durante los años ochenta y noventa, lo que posiciona al partido claramente a favor de la propiedad accionarial exclusiva, pero con matices de apertura al diálogo.",
+      "justification_en": "The CDS defended a company model based on private property and decision-making by management and shareholders, rejecting worker co-determination as a general model, although recognizing the value of worker participation in certain consultative areas, as observed in its alignment with liberal principles and its lack of support for self-management experiences during the eighties and nineties, positioning the party clearly in favor of exclusive shareholder ownership, but with nuances of openness to dialogue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e8a2e2a0de5c490399e5d78f289c51d4": {
+      "value": -25,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la negociación colectiva sectorial como instrumento fundamental para establecer condiciones de trabajo justas y uniformes, especialmente durante su periodo de mayor influencia en los ochenta, cuando defendió convenios que establecieran salarios y condiciones mínimas por encima del acuerdo individual, aunque sin llegar a opuestos a la flexibilidad empresarial en casos específicos, lo que indica una preferencia clara por lo sectorial pero con margen para la negociación de empresa en ciertos contextos.",
+      "justification_en": "The CDS supported sectoral collective bargaining as a fundamental instrument for establishing fair and uniform working conditions, especially during its period of greatest influence in the eighties, when it defended agreements setting minimum wages and conditions above individual agreement, although without opposing business flexibility in specific cases, indicating a clear preference for sectoral bargaining but with room for company-level negotiation in certain contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

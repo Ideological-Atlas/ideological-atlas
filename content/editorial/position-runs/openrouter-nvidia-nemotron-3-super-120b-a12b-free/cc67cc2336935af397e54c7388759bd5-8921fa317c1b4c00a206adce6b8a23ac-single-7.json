@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido gobiernos estables en Canarias durante décadas, apoyando el orden constitucional y la unidad de España, lo que indica una postura favorable al mantenimiento de las fuerzas de seguridad internas para garantizar la convivencia y el Estado de Derecho. No ha defendido su abolición ni ha mostrado simpatía por posturas que debiliten el monopolio legítimo de la violencia. Su defensa de la Constitución y la monarquía refuerza esta posición. El margen refleja incertidumbre sobre posibles críticas internas a políticas específicas de seguridad, aunque sin llegar a cuestionar su existencia.",
+      "justification_en": "The Canarian Coalition has maintained stable governments in the Canary Islands for decades, supporting constitutional order and the unity of Spain, indicating a favorable stance toward maintaining internal security forces to ensure coexistence and the rule of law. It has not advocated for their abolition nor shown sympathy for positions weakening the state's legitimate monopoly on violence. Its defense of the Constitution and the monarchy reinforces this position. The margin reflects uncertainty about possible internal criticism of specific security policies, without questioning their existence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

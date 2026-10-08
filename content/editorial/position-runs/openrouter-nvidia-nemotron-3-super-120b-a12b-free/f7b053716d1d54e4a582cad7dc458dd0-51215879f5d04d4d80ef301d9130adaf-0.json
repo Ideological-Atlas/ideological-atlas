@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1287261bfae946c28bebb421226294d1": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Herri Batasuna se centró en la lucha por la independencia y el socialismo en el País Vasco y Navarra, sin dejar constancia documental de una postura específica sobre la regulación de megacruceros o el turismo de cruceros. Su ideología priorizaba la soberanía nacional y la justicia social, pero no se pronunció sobre este tema concreto en el material proporcionado.",
+      "justification_en": "Herri Batasuna focused on the struggle for independence and socialism in the Basque Country and Navarre, without leaving documentary evidence of a specific stance on mega-cruise docking regulation or cruise tourism promotion. Its ideology prioritized national sovereignty and social justice, but did not pronounce on this specific topic in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la protección del territorio y los recursos naturales como parte de su proyecto soberanista y de izquierda, considerando que la especulación urbanística y el turismo masivo atentaban contra el entorno vasco y los intereses populares. Su crítica al desarrollo turístico descontrolado y su defensa del territorio frente a la agresión especulativa respaldan una posición cercana a la demolición de hoteles en primera línea como medida de protección ambiental y territorial.",
+      "justification_en": "Herri Batasuna defended the protection of territory and natural resources as part of its sovereignist and left-wing project, considering that urban speculation and mass tourism threatened the Basque environment and popular interests. Its criticism of uncontrolled tourism development and its defense of the territory against speculative aggression support a position close to the demolition of beachfront hotels as a measure of environmental and territorial protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": -80,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se opuso firmemente a la especulación inmobiliaria y al turismo de masas, considerando que la transformación de viviendas en pisos turísticos desnaturalizaba los barrios y expulsaba a las clases populares. Su defensa del derecho a la vivienda y su crítica al modelo turístico extractivista respaldan una posición cercana a la prohibición total de pisos turísticos como medida de protección social y territorial.",
+      "justification_en": "Herri Batasuna firmly opposed real estate speculation and mass tourism, considering that the transformation of housing into tourist apartments denaturalized neighborhoods and expelled the working classes. Its defense of the right to housing and its criticism of the extractivist tourism model support a position close to a total ban on tourist apartments as a measure of social and territorial protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "ac5093375bc549409da36dc9113a0359": {
+      "value": -60,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la soberanía sobre el territorio y los recursos, considerando que el acceso libre de extranjeros al mercado inmobiliario facilitaba la especulación y la expulsión de la población local. Su crítica al neoliberalismo y su énfasis en la protección del pueblo trabajador respaldan una posición favorable a restricciones en la compra de vivienda por extranjeros como medida de defensa del territorio y los intereses populares.",
+      "justification_en": "Herri Batasuna defended sovereignty over territory and resources, considering that free access by foreigners to the real estate market facilitated speculation and the expulsion of the local population. Its criticism of neoliberalism and emphasis on protecting the working class support a position favorable to restrictions on foreign housing purchases as a measure of territorial defense and popular interests.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "b4e840ea48ea454d940b0641e931e455": {
+      "value": -50,
+      "margin_left": 30,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la protección del medio ambiente y el territorio frente a la masificación turística y la especulación, considerando que el acceso libre sin cupos a espacios naturales y urbanos contribuía al deterioro ecológico y social. Su énfasis en la sostenibilidad y el respeto al entorno respaldan una posición favorable a limitaciones de aforo como medida de preservación colectiva.",
+      "justification_en": "Herri Batasuna defended the protection of the environment and territory from mass tourism and speculation, considering that free access without quotas to natural and urban spaces contributed to ecological and social deterioration. Its emphasis on sustainability and respect for the environment support a position favorable to capacity limits as a measure of collective preservation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "ba8a3d16021d41418022873bfd4af197": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Herri Batasuna defendía la libre circulación de personas como principio de solidaridad internacional y antiimperialista, pero su enfoque se centró en la lucha nacional y de clases más que en la movilidad turística específica. No hay evidencia documental de una postura explícita sobre visados para turistas de la UE, por lo que se infiere una posición moderadamente a favor de la libre circulación basada en su internacionalismo de izquierda, aunque con incertidumbre por falta de fuentes concretas.",
+      "justification_en": "Herri Batasuna defended the free movement of people as a principle of international solidarity and anti-imperialism, but its focus was on national and class struggle rather than specific tourist mobility. There is no documentary evidence of an explicit stance on visas for EU tourists, so a moderately favorable position toward free movement is inferred from its left-wing internationalism, although with uncertainty due to lack of concrete sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "bac26c7b9d9747a7837d869956fff20a": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Herri Batasuna promovía la autonomía individual y colectiva en la toma de decisiones, especialmente en asuntos de cultura y vida cotidiana, como parte de su proyecto de emancipación popular. Aunque no se pronunció explícitamente sobre zonas libres de alcohol en turismo, su énfasis en la responsabilidad política y social sugiere una preferencia por la responsabilidad individual en el consumo frente a prohibiciones impuestas, aunque con cierto margen por falta de fuentes específicas sobre este tema.",
+      "justification_en": "Herri Batasuna promoted individual and collective autonomy in decision-making, especially in cultural and everyday life matters, as part of its popular emancipation project. Although it did not explicitly pronounce on alcohol-free zones in tourism, its emphasis on political and social responsibility suggests a preference for individual responsibility in consumption over imposed bans, although with some margin due to lack of specific sources on this topic.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": -20,
+      "margin_left": 35,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna criticó el modelo de desarrollo basado en la contaminación y el desgaste ambiental, vinculándolo al capitalismo y al imperialismo. Su defensa de la sostenibilidad y su oposición a prácticas ecológicamente dañinas respaldan una posición desfavorable hacia la libertad de mercado aéreo sin restricciones, aunque su enfoque no se centró específicamente en la prohibición de vuelos cortos, lo que genera incertidumbre hacia la derecha del eje.",
+      "justification_en": "Herri Batasuna criticized the development model based on pollution and environmental wear, linking it to capitalism and imperialism. Its defense of sustainability and opposition to ecologically harmful practices support a position unfavorable to unrestricted air market freedom, although its focus was not specifically on banning short-haul flights, generating uncertainty toward the right side of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bac26c7b9d9747a7837d869956fff20a": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya la autonomía dentro de España y rechaza la independencia, defendiendo la Constitución y la monarquía, lo que indica una preferencia por marcos estatales estructurados sobre regulaciones locales restrictivas como zonas libres de alcohol en turismo. Su postura progresista en temas sociales recientes sugiere apertura a medidas de salud pública, pero su énfasis en la autogobierno y descentralización política implica que favorece soluciones basadas en la responsabilidad individual y el consenso insular antes que prohibiciones impuestas desde instituciones turísticas o autonómicas. Esto la posiciona hacia la derecha del eje, aunque no en extremo, pues reconoce competencias regionales en gestión de recursos y bienestar.",
+      "justification_en": "Canarian Coalition supports autonomy within Spain and rejects independence, defending the Constitution and the monarchy, indicating a preference for state-level frameworks over locally restrictive measures like alcohol-free zones in tourism. Its recent progressive stance on social issues suggests openness to public health measures, but its emphasis on self-government and political decentralization implies it favors solutions based on individual responsibility and island-level consensus rather than bans imposed by tourism or autonomous institutions. This positions it toward the right of the axis, though not extreme, as it acknowledges regional competencies in resource management and well-being.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

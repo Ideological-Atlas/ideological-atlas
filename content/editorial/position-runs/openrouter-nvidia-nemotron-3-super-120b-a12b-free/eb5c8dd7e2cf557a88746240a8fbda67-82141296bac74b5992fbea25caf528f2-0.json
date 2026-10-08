@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como un partido socialdemócrata que valora la participación democrática y la legitimidad derivada del voto popular, como se refleja en su participación en gobiernos de coalición y su enfoque en la acción política institucional. Sin embargo, también ha mostrado apertura a fórmulas de consenso técnico en áreas como educación y justicia, especialmente durante su presencia en el Gobierno Vasco, donde se priorizó la competencia técnica en ciertos cargos. Esto sugiere una preferencia por la elección mediante mandato electoral, pero con reconocimiento del rol de la cualificación técnica en la gestión pública.",
+      "justification_en": "Eusko Alkartasuna defines itself as a social-democratic party that values democratic participation and legitimacy derived from popular vote, as reflected in its participation in coalition governments and its focus on institutional political action. However, it has also shown openness to technical consensus formulas in areas such as education and justice, particularly during its presence in the Basque Government, where technical competence was prioritized in certain positions. This suggests a preference for selection by electoral mandate, but with recognition of the role of technical qualification in public management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha apoyado históricamente medidas orientadas a ampliar la participación democrática, incluyendo posturas favorables a la reducción de la edad mínima para votar en ciertos contextos juveniles y sociales, alineado con su ideología socialdemócrata y progresista. Aunque no existe un registro explícito de una propuesta concreta de EA sobre este tema, su entorno político y sus alianzas con fuerzas de izquierda abertzale y su defensa de la participación ciudadana sugieren una inclinación hacia la ampliación del sufragio, lo que se interpreta como una posición negativa en este eje.",
+      "justification_en": "Eusko Alkartasuna has historically supported measures aimed at broadening democratic participation, including favorable stances toward reducing the minimum voting age in certain youth and social contexts, aligned with its social-democratic and progressive ideology. While there is no explicit record of a concrete proposal by EA on this issue, its political environment and alliances with left-wing abertzale forces, along with its defense of citizen participation, suggest an inclination toward expanding suffrage, interpreted as a negative position on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha mostrado una tendencia hacia la flexibilidad en las listas electorales, especialmente en sus coaliciones como Euskal Herria Bildu, donde se han permitido fórmulas abiertas que favorecen el voto a la persona en lugar de la estricta disciplina de partido. Aunque mantiene una estructura organizativa definida, su praxis en elecciones locales y forales ha incluido acuerdos que priorizan la representación territorial y personal sobre la obediencia estricta a las indicaciones del partido, lo que indica una preferencia moderada por las listas abiertas.",
+      "justification_en": "Eusko Alkartasuna has shown a tendency toward flexibility in electoral lists, particularly in its coalitions such as Euskal Herria Bildu, where open formulas have been allowed that favor voting for the person rather than strict party discipline. Although it maintains a defined organizational structure, its praxis in local and foral elections has included agreements that prioritize territorial and personal representation over strict obedience to party indications, indicating a moderate preference for open lists.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como un partido aconfesional, pacifista y comprometido con la transparencia en su acción política, como se refleja en su participación en espacios de diálogo y pactos como el Pacto de Ajuria Enea. Su ideología socialdemócrata y su pertenencia a la Alianza Libre Europea sugieren un compromiso con la publicidad de las agendas políticas como mecanismo de rendición de cuentas y participación ciudadana. Aunque no se descarta la necesidad de reserva en ciertas negociaciones, su postura general favorece la transparencia sobre el secreto en las reuniones oficiales.",
+      "justification_en": "Eusko Alkartasuna defines itself as a non-confessional, pacifist party committed to transparency in its political action, as reflected in its participation in dialogue spaces and pacts such as the Pact of Ajuria Enea. Its social-democratic ideology and membership in the European Free Alliance suggest a commitment to the publicity of political agendas as a mechanism for accountability and citizen participation. While the need for discretion in certain negotiations is not ruled out, its general stance favors transparency over secrecy in official meetings.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna no ha promovido el voto obligatorio sancionable, sino que ha enfatizado la voluntariedad y la convicción en la participación democrática, coherente con su ideología pacifista y respetuosa de las libertades individuales. Su enfoque ha sido fomentar el voto mediante la persuasión política y el compromiso social, no mediante la coerción. Esto indica una preferencia por permitir la abstención activa como forma legítima de expresión política, situándolo en el lado derecho del eje, aunque sin llegar a extremos debido a su compromiso con el fortalecimiento de la democracia.",
+      "justification_en": "Eusko Alkartasuna has not promoted sanctionable mandatory voting, but has emphasized voluntariness and conviction in democratic participation, consistent with its pacifist ideology and respect for individual freedoms. Its approach has been to encourage voting through political persuasion and social commitment, not coercion. This indicates a preference for allowing active abstention as a legitimate form of political expression, placing it on the right side of the axis, although not reaching extremes due to its commitment to strengthening democracy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha condenado expresamente la corrupción y ha apoyado medidas de responsabilidad política, pero su tradición no ha favorecido la inhabilitación perpetua como medida esencial, sino plutôt mecanismos de rendición de cuentas y posible reinserción tras cumplir sanciones. Su enfoque se alinea con principios de justicia restaurativa y progresista, propios de su ideología socialdemócrata, que priorizan la posibilidad de enmienda sobre la expulsión definitiva del ámbito político, lo que indica una posición negativa en este eje, aunque con reconocimiento de la gravedad de los delitos de corrupción.",
+      "justification_en": "Eusko Alkartasuna has explicitly condemned corruption and supported measures of political responsibility, but its tradition has not favored perpetual disqualification as an essential measure, but rather accountability mechanisms and possible reintegration after serving sanctions. Its approach aligns with restorative and progressive justice principles, characteristic of its social-democratic ideology, which prioritize the possibility of amendment over definitive expulsion from the political sphere, indicating a negative position on this axis, although with recognition of the gravity of corruption offenses.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Eusko Alkartasuna es un partido vasco que opera principalmente en el contexto español y francés, donde la Cámara de los Lores no existe como institución. Por lo tanto, no tiene una posición declarada sobre este tema específico del sistema político británico. Su ubicación ideológica y su enfoque en la autodeterminación vasca no implican necesariamente una postura sobre la reforma de la Cámara de los Lores, por lo que se considera que la evidencia disponible no permite determinar una posición concreta, y se infiere una neutralidad basada en su contexto político y familiaridad con sistemas unitarios o descentralizados distintos al británico.",
+      "justification_en": "Eusko Alkartasuna is a Basque party operating mainly in the Spanish and French context, where the House of Lords does not exist as an institution. Therefore, it has no declared position on this specific topic of the British political system. Its ideological location and focus on Basque self-determination do not necessarily imply a stance on reforming the House of Lords, so the available evidence does not allow determining a concrete position, and neutrality is inferred based on its political context and familiarity with unitary or decentralized systems distinct from the British model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha defendido la igualdad ante la ley y ha criticado los privilegios judiciales que puedan favorecer a los políticos, especialmente en casos relacionados con la violencia política o la corrupción. Su participación en pactos como el de Ajuria Enea y su defensa del Estado de derecho sugieren una preferencia por reducir los aforamientos y evitar blindajes judiciales excesivos a los cargos públicos, alineado con su ideología socialdemócrata y pacifista que busca la transparencia y la responsabilidad. Esto indica una posición negativa en el eje, favoreciendo la eliminación total de aforamientos sobre el blindaje judicial total.",
+      "justification_en": "Eusko Alkartasuna has defended equality before the law and criticized judicial privileges that may favor politicians, especially in cases related to political violence or corruption. Its participation in pacts such as the Ajuria Enea Pact and its defense of the rule of law suggest a preference for reducing immunities and avoiding excessive judicial shielding for public officials, aligned with its social-democratic and pacifist ideology seeking transparency and accountability. This indicates a negative position on the axis, favoring the total elimination of immunity over total judicial shielding.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

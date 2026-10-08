@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "88a13b5c7efa58759db917689335a4d8",
+  "entity_uuid": "37e017614cb05a44a02c8d978b406123",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material describe una junta militar que buscó transformar el Estado, pero no aporta una norma de nacionalidad ni una postura sobre nacimiento territorial o ascendencia. Ese carácter estatal no permite inferir una preferencia concreta, por lo que la posición queda centrada y con incertidumbre amplia.",
+      "justification_en": "The material describes a military junta seeking to transform the state, but gives no nationality rule or position on birth in the territory versus descent. That state-focused character does not support a concrete preference, so the position remains centred with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mengistu_Haile_Mariam",
+        "https://en.wikipedia.org/wiki/Mengistu_Haile_Mariam"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 27,
+      "margin_left": 24,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El régimen gobernó mediante una junta central y promovió la modernización del país con políticas inspiradas en el modelo soviético; esos rasgos sugieren cierta prioridad de una lengua estatal en la enseñanza. El material no documenta una política lingüística educativa concreta, así que la inferencia es débil y conserva incertidumbre en ambos sentidos.",
+      "justification_en": "The regime governed through a central military junta and pursued national modernisation with policies inspired by the Soviet model; these traits suggest some preference for a state language in education. The material documents no specific language-of-instruction policy, so this inference is tentative and leaves uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mengistu_Haile_Mariam",
+        "https://en.wikipedia.org/wiki/Mengistu_Haile_Mariam"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -38,
+      "margin_left": 31,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La nacionalización y la redistribución de tierras muestran un programa marxista-leninista de transformación económica, compatible con una mayor provisión estatal de servicios y menor dependencia del pago directo. Las fuentes no describen copagos ni financiación sanitaria, por lo que esta inclinación es inferida y mantiene una incertidumbre considerable.",
+      "justification_en": "Nationalisation and land redistribution show a Marxist-Leninist programme of economic transformation, consistent with greater state provision of services and less reliance on direct payment. The sources describe no healthcare co-payments or financing rules, so this leaning is inferred and remains substantially uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mengistu_Haile_Mariam",
+        "https://en.wikipedia.org/wiki/Mengistu_Haile_Mariam"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 18,
+      "margin_left": 32,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La represión de disidentes y las campañas contra grupos opositores están documentadas, junto con guerras separatistas; esto sugiere un poder dispuesto a restringir derechos de colectivos enfrentados al régimen. No se acredita que la pertenencia a una minoría determinara esos derechos, por lo que la inferencia hacia la restricción es limitada y muy incierta.",
+      "justification_en": "Repression of dissidents and campaigns against opposition groups are documented, alongside separatist wars; this suggests a government willing to restrict the rights of groups confronting the regime. The material does not show that minority status determined those rights, so the inference toward restriction is limited and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mengistu_Haile_Mariam",
+        "https://en.wikipedia.org/wiki/Mengistu_Haile_Mariam"
+      ]
+    }
+  }
+}

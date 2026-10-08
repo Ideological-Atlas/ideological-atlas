@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -15,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de Felipe González se afrontó una situación de crisis económica grave heredada del periodo anterior, caracterizada por un fuerte desempleo, inflación elevada y déficit presupuestario desbocado. Aunque el programa del Partido Socialista Obrero Español prometía una amplia expansión de servicios sociales y la universalización de la sanidad, la educación y las pensiones, también impulsó políticas de ajuste y reconversión industrial orientadas a adecuar las estructuras productivas, lo que generó tensiones entre la expansión del gasto social y la contención fiscal. Margen amplio debido a la dualidad entre la ampliación del Estado del bienestar y la necesidad de reformas de ajuste.",
+      "justification_en": "During the governments of Felipe González, a severe economic crisis inherited from the previous period was faced, characterized by high unemployment, high inflation, and runaway budget deficits. Although the Spanish Socialist Workers' Party program promised a broad expansion of social services and the universalization of health care, education, and pensions, it also promoted adjustment and industrial restructuring policies aimed at adapting productive structures, generating tensions between social spending expansion and fiscal restraint. Broad margin due to the duality between the expansion of the welfare state and the need for adjustment reforms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

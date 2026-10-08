@@ -1,58 +1,109 @@
-import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
-import { useCatalog } from '@/hooks/useCatalog';
-import { useAffinityScores } from '@/hooks/useAffinityScores';
-import type { IdeologyAffinitySummary } from '@/lib/performance-client/models/IdeologyAffinitySummary';
+'use client';
+
+import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
+import { useLocale } from 'next-intl';
+import { useAuthStore } from '@/store/useAuthStore';
+import { useAtlasStore } from '@/store/useAtlasStore';
+import { requestScope } from '@/lib/catalog';
+import { PerformanceService } from '@/lib/performance-client/services/PerformanceService';
+import type { DiscoveryAffinityResponse } from '@/lib/performance-client/models/DiscoveryAffinityResponse';
 import { useConfetti } from '@/hooks/useConfetti';
 
-export function useDiscoveryController() {
-  const { ideologies, isLoading, error, retry } = useCatalog();
-  const { scores, progress, isCalculating, enabled } = useAffinityScores(ideologies.map(i => i.uuid));
-  const { triggerConfetti } = useConfetti();
-  const [dismissed, setDismissed] = useState(false);
-  const announced = useRef(false);
-  const getRelevantScore = useCallback(
-    (score?: IdeologyAffinitySummary | null): number | null => score?.relevant_affinity ?? null,
-    [],
+export const DISCOVERY_CATEGORIES = ['pensamiento', 'movimiento', 'organizacion', 'figura', 'regimen'] as const;
+export type DiscoveryCategory = (typeof DISCOVERY_CATEGORIES)[number];
+
+export function useComparisonSource() {
+  const answers = useAtlasStore(s => s.answers);
+  const conditioners = useAtlasStore(s => s.conditionerAnswers);
+  const remote = useAuthStore(s => s.isAuthenticated && Boolean(s.user?.is_verified));
+  const hydrated = useSyncExternalStore(
+    callback => useAtlasStore.persist.onFinishHydration(callback),
+    () => useAtlasStore.persist.hasHydrated(),
+    () => false,
   );
-  const sortedIdeologies = useMemo(
+  const source = useMemo(
     () =>
-      [...ideologies].sort(
-        (a, b) => (getRelevantScore(scores[b.uuid]) ?? -1) - (getRelevantScore(scores[a.uuid]) ?? -1),
-      ),
-    [ideologies, scores, getRelevantScore],
+      remote
+        ? {}
+        : {
+            answers: {
+              axis: Object.entries(answers).map(([uuid, answer]) => ({
+                uuid,
+                ...answer,
+                margin_left: answer.margin_left ?? 0,
+                margin_right: answer.margin_right ?? 0,
+                is_indifferent: answer.is_indifferent ?? false,
+              })),
+              conditioners: Object.entries(conditioners).map(([uuid, value]) => ({ uuid, value })),
+            },
+          },
+    [answers, conditioners, remote],
   );
-  const loadingMap = Object.fromEntries(ideologies.map(i => [i.uuid, enabled && scores[i.uuid] === undefined]));
+  return { source, hydrated, fingerprint: JSON.stringify([answers, conditioners, remote]) };
+}
 
-  const complete =
-    !isLoading &&
-    !isCalculating &&
-    enabled &&
-    progress === 100 &&
-    ideologies.length > 0 &&
-    ideologies.every(item => scores[item.uuid]);
-  const top = sortedIdeologies[0];
-  const winner = complete && top && (getRelevantScore(scores[top.uuid]) ?? 0) > 0 ? top : null;
-  const isModalOpen = Boolean(winner) && !dismissed;
+export function useDiscoveryController() {
+  const locale = useLocale();
+  const { source, hydrated, fingerprint } = useComparisonSource();
+  const answers = useAtlasStore(s => s.answers);
+  const [level, setLevel] = useState<string>();
+  const [attempt, setAttempt] = useState(0);
+  const [result, setResult] = useState<{ key: string; data?: DiscoveryAffinityResponse; error?: boolean }>();
+  const [celebration, setCelebration] = useState<{ key: string; colors: string[]; animated: boolean }>();
+  const { triggerConfetti } = useConfetti();
+  const key = JSON.stringify([requestScope(locale), fingerprint, level, attempt]);
   useEffect(() => {
-    if (winner && !announced.current) {
-      announced.current = true;
-      triggerConfetti(winner.color ? [winner.color] : undefined);
-    }
-  }, [winner, triggerConfetti]);
-
+    if (!hydrated) return;
+    let active = true;
+    const request = PerformanceService.discoveryAffinities({ requestBody: { ...source, complexity_uuid: level } });
+    request
+      .then(data => {
+        if (!active) return;
+        setResult({ key, data });
+        // Celebrate the new comparison as soon as its winners are known. The burst runs
+        // once per answer set and session; the result view always announces completion.
+        const winners = DISCOVERY_CATEGORIES.flatMap(category =>
+          (data.categories[category] ?? []).filter(row => row.rank === 1).map(row => row.entity.color ?? '#64748b'),
+        );
+        if (!winners.length) {
+          setCelebration(undefined);
+          return;
+        }
+        const completion = JSON.stringify([useAuthStore.getState().user?.uuid ?? 'anonymous', fingerprint]);
+        let animated = false;
+        try {
+          if (sessionStorage.getItem('atlas-discovery-celebrated') !== completion) {
+            animated = triggerConfetti(winners);
+            if (animated) sessionStorage.setItem('atlas-discovery-celebrated', completion);
+          }
+        } catch {
+          // Storage can be disabled; the burst may still run and the result stays usable.
+          animated = triggerConfetti(winners);
+        }
+        setCelebration({ key, colors: winners, animated });
+      })
+      .catch(() => {
+        if (active) setResult({ key, error: true });
+      });
+    return () => {
+      active = false;
+      request.cancel();
+    };
+  }, [hydrated, key, source, level, fingerprint, triggerConfetti]);
+  const current = result?.key === key ? result : undefined;
+  const data = current?.data;
+  const answered = useMemo(
+    () => Object.values(answers).filter(answer => typeof answer?.value === 'number').length,
+    [answers],
+  );
+  const retry = useCallback(() => setAttempt(value => value + 1), []);
   return {
-    state: {
-      ideologies: sortedIdeologies,
-      affinities: scores,
-      loadingMap,
-      isGlobalLoading: isLoading,
-      winner,
-      isModalOpen,
-      getRelevantScore,
-      progress,
-      isCalculating,
-      error,
-    },
-    actions: { closeModal: () => setDismissed(true), retry },
+    data,
+    loading: !current,
+    error: Boolean(current?.error),
+    retry,
+    setLevel,
+    answered,
+    celebration: data && celebration?.key === key ? celebration : undefined,
   };
 }

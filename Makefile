@@ -29,7 +29,8 @@ TOFU_VARS := TF_VAR_aws_account_id=$(AWS_ACCOUNT_ID) \
 	TF_VAR_base_site_url=$(BASE_SITE_URL) \
 	TF_VAR_media_base_url=$(MEDIA_BASE_URL)
 TOFU := $(TOFU_VARS) tofu -chdir=$(TOFU_DIR)
-BACKEND_COMPOSE := docker compose -f $(BACKEND_DIR)/compose.yml
+BACKEND_ENV_FILE := $(if $(wildcard .env),--env-file $(CURDIR)/.env,)
+BACKEND_COMPOSE := docker compose $(BACKEND_ENV_FILE) -f $(BACKEND_DIR)/compose.yml
 NODE_VERSION := $(shell tr -d 'v \n' < $(FRONTEND_DIR)/.nvmrc 2>/dev/null)
 NODE_BIN_DIR := $(HOME)/.nvm/versions/node/v$(NODE_VERSION)/bin
 CDK_ACCOUNT := $(if $(filter CHANGE-ME,$(AWS_ACCOUNT_ID)),,$(AWS_ACCOUNT_ID))
@@ -48,7 +49,7 @@ install: ## Install backend, frontend and infrastructure dependencies
 	@cd $(CDK_DIR) && uv sync
 
 dev: ## Start local DynamoDB, MinIO and Mailpit, then the backend
-	@cd $(BACKEND_DIR) && docker compose up -d
+	@$(BACKEND_COMPOSE) up -d
 	@echo "DynamoDB local on http://localhost:$(LOCAL_DYNAMODB_PORT), MinIO console on http://localhost:$(LOCAL_MINIO_CONSOLE_PORT), Mailpit on http://localhost:$(LOCAL_MAILPIT_UI_PORT)"
 
 frontend: ## Start the Next.js development server on http://localhost:$(FRONTEND_PORT)

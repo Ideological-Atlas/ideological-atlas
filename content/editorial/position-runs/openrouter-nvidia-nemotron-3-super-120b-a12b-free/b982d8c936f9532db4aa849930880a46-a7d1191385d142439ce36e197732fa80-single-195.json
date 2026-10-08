@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido se definió como una formación transversal capaz de agrupar sectores desde la izquierda a la derecha, apoyando tanto gobiernos socialistas como del PP en materia económica, lo que refleja una posición no alineada con la propiedad capitalista corporativa como eje central, sino con un nacionalismo catalán que priorizó la autonomía y la gobernabilidad sobre una agenda económica específica. Su apoyo a medidas liberalizadoras y de control presupuestario bajo Aznar indica aceptación de ciertos elementos del mercado, pero su carácter de 'gran tienda' y su origen en torno a Jordi Pujol como figura integradora sugieren una inclinación hacia modelos más cooperativos o participativos en la tradición del nacionalismo catalán de centro-izquierda, sin llegar a endorsar cooperativas industriales obligatorias.",
+      "justification_en": "The party defined itself as a transversal formation capable of grouping sectors from left to right, supporting both socialist and PP governments on economic matters, reflecting a position not aligned with corporate capitalist ownership as a central axis, but with Catalan nationalism prioritizing autonomy and governability over a specific economic agenda. Its support for liberalizing and budget control measures under Aznar indicates acceptance of certain market elements, but its character as a 'big tent' and its origins around Jordi Pujol as an integrating figure suggest an inclination toward more cooperative or participatory models in the tradition of center-left Catalan nationalism, without endorsing mandatory industrial cooperatives.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

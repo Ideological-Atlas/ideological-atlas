@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "1bc6112cc7dc4569a8173035aaffd57e": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como formación situada en la izquierda y la extrema izquierda nacida tras la crisis económica, la organización ha defendido tradicionalmente límites estrictos a las retribuciones elevadas y los altos cargos en el sector público y privado, criticando los salarios desproporcionados de las élites financieras. El margen se debe a ciertos debates internos sobre la modulación de estos topes según el sector productivo.",
+      "justification_en": "As a left-wing to far-left party born in the aftermath of the economic crisis, the organization has traditionally advocated for strict limits on high executive compensation in both the public and private sectors, criticizing disproportionate elite salaries. The margin accounts for internal debates on modulating these caps depending on the productive sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "5a0bb53fd8c1444ba70d76c90ae5de2e": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad sostiene principios feministas transversales y promueve la intervención pública y la discriminación positiva mediante cuotas obligatorias de género en ámbitos institucionales, empresariales y de representación para corregir desigualdades estructurales. El margen refleja matices sobre la aplicación de estas medidas en estructuras internas de menor tamaño.",
+      "justification_en": "The entity upholds transversal feminist principles and promotes public intervention and positive action through mandatory gender quotas in institutional, corporate, and representative spheres to correct structural inequalities. The margin reflects nuances regarding the implementation of these measures in smaller internal structures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Defiende la ampliación de los derechos sociales y la protección universal frente a la vulnerabilidad, impulsando medidas como rentas garantizadas de ciudadanía desvinculadas de exigencias de empleo inmediato o contraprestaciones laborales estrictas. El margen se reduce debido a la firmeza de sus propuestas de cobertura universal incondicional.",
+      "justification_en": "It advocates for the expansion of social rights and universal protection against vulnerability, promoting measures such as guaranteed citizen incomes decoupled from immediate employment requirements or strict labor conditions. The margin is reduced due to the firmness of its universal unconditional coverage proposals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "7d0d7ab599474607a5af1249f482a2b1": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Su programa laboral se centra en la estabilidad en el empleo y la protección frente a la precariedad, exigiendo la eliminación de modalidades contractuales abusivas, intermitentes o sin garantía horaria mínima. El margen menor responde al rechazo absoluto que muestran hacia la precariedad laboral extrema.",
+      "justification_en": "Its labor platform focuses on employment stability and protection against precarity, demanding the elimination of abusive, intermittent, or minimum-hour-unprotected contractual modalities. The narrower margin responds to their absolute rejection of extreme labor precarity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "916d62330d3046939f84497d096be5ba": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Históricamente vinculados a movimientos sociales y sindicales alternativos, respaldan activamente la capacidad de movilización y el derecho de los trabajadores a la huelga frente a restricciones legales o gubernamentales. El margen contempla la existencia de servicios mínimos obligatorios regulados por ley en sectores esenciales.",
+      "justification_en": "Historically linked to social movements and alternative trade unions, they actively support mobilization capacity and workers' right to strike against legal or governmental restrictions. The margin allows for the existence of legally regulated mandatory minimum services in essential sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "944c195c7b474edc8050f61506cb6d8f": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización ha hecho de la reducción de la jornada laboral máxima legal un eje central de su propuesta económica e institucional para repartir el trabajo y mejorar la calidad de vida, sin pérdida salarial. El margen estrecho refleja el consenso interno sobre la necesidad de esta medida.",
+      "justification_en": "The organization has made the reduction of the maximum legal working hours a central pillar of its economic and institutional proposal to share labor and improve quality of life without wage loss. The narrow margin reflects internal consensus on the necessity of this measure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Propugnan una mayor intervención pública en la economía y fórmulas de control o participación democrática de los trabajadores en la gestión empresarial, cuestionando el modelo de propiedad exclusivamente accionarial. El margen abarca la diversidad de propuestas entre la cogestión y la nacionalización de sectores estratégicos.",
+      "justification_en": "They advocate for greater public intervention in the economy and formulas for democratic control or worker participation in corporate management, questioning the exclusively shareholder-owned model. The margin covers the diversity of proposals ranging from co-management to the nationalization of strategic sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "e8a2e2a0de5c490399e5d78f289c51d4": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Han defendido la primacía de los convenios colectivos sectoriales frente a la atomización de la negociación en el ámbito de empresa, buscando evitar la devaluación salarial y la pérdida de derechos de los trabajadores. El margen estrecho subraya su firme oposición a la desregulación de la negociación colectiva.",
+      "justification_en": "They have defended the primacy of sector-wide collective agreements over the atomization of negotiation at the company level, seeking to prevent wage devaluation and the loss of workers' rights. The narrow margin underscores their firm opposition to the deregulation of collective bargaining.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

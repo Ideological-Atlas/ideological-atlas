@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "fdce6d6fa0ca5cd7ac09df6a456b063f",
+  "entity_uuid": "f2a5b236023c58a3933426cffc94217f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La defensa de acuerdos globales entre gobiernos no establece una postura sobre permitir la secesión ni sobre penalizarla; por eso la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "Support for global agreements between governments does not establish a position on allowing secession or criminalising it; the position is therefore centred, with broad uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe objetivos de justicia global y lucha contra la pobreza, pero no indica una preferencia sobre la monarquía; no hay base para inclinar la posición hacia ninguno de los polos.",
+      "justification_en": "The material describes goals of global justice and poverty reduction, but gives no preference on monarchy; there is no basis for leaning toward either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 19,
+      "margin_left": 25,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La defensa de personas refugiadas y el cierre de los centros de internamiento apuntan a una respuesta menos coercitiva en fronteras, aunque no describen el papel de fuerzas militares ni un modelo de control concreto; por eso persiste una incertidumbre amplia.",
+      "justification_en": "Advocacy for refugees and closure of detention centres point toward a less coercive approach at borders, though they do not describe military involvement or a specific control model; substantial uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -82,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La formación impulsó una iniciativa legislativa para la regularización extraordinaria de personas extranjeras y defiende la no discriminación por nacionalidad. Esto respalda con claridad la regularización frente a la expulsión inmediata, aunque no fija todos los detalles de elegibilidad.",
+      "justification_en": "The party promoted a legislative initiative for extraordinary regularisation of foreign residents and supports non-discrimination by nationality. This clearly favours regularisation over immediate deportation, while leaving eligibility details unspecified.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -18,
+      "margin_left": 30,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La no discriminación por nacionalidad y la defensa de personas de distintos orígenes sugieren una orientación inclusiva, pero las fuentes no especifican si apoya la nacionalidad por nacimiento en el territorio o por ascendencia; la inferencia es débil.",
+      "justification_en": "Non-discrimination by nationality and support for people of different origins suggest an inclusive orientation, but the sources do not say whether the party favours citizenship by birth in the territory or by descent; this is a weak inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -21,
+      "margin_left": 34,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su defensa de refugiados y su propuesta de cerrar los centros de internamiento muestran preocupación por el trato a personas migrantes, pero el material no aborda las barreras físicas de Ceuta y Melilla; cualquier inclinación hacia retirarlas es indirecta.",
+      "justification_en": "Its support for refugees and proposal to close detention centres show concern for the treatment of migrants, but the material does not address physical barriers at Ceuta and Melilla; any preference for removing them is indirect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -28,
+      "margin_left": 31,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La regularización extraordinaria, la no discriminación por nacionalidad y la campaña en favor de refugiados son compatibles con una política migratoria abierta. No equivalen a defender fronteras sin restricciones, así que la inclinación hacia la apertura es moderada e incierta.",
+      "justification_en": "Extraordinary regularisation, non-discrimination by nationality and a campaign supporting refugees are consistent with an open immigration policy. They do not amount to support for unrestricted borders, so the lean toward openness is moderate and uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 14,
+      "margin_left": 35,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La campaña contra el incumplimiento de compromisos de reubicación de refugiados muestra apoyo a su protección, pero no aclara dónde deberían tramitarse las solicitudes de asilo. La preferencia por procedimientos en suelo nacional es, por tanto, solo una inferencia débil.",
+      "justification_en": "The campaign against failures to meet refugee relocation commitments shows support for refugee protection, but does not clarify where asylum claims should be processed. A preference for processing on national soil is therefore only a weak inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -61,
+      "margin_left": 16,
+      "margin_right": 14,
+      "provenance": "documented",
+      "justification_es": "El partido sostiene la no discriminación hacia personas de diferentes nacionalidades, promueve la regularización de personas extranjeras y pide cerrar los centros de internamiento. Estas posiciones acreditan un perfil social progresista, aunque no describen todos los asuntos sociales.",
+      "justification_en": "The party supports non-discrimination toward people of different nationalities, promotes regularisation of foreign residents and calls for detention centres to close. These positions support a socially progressive profile, though they do not cover every social issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 37,
+      "margin_left": 24,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La formación reclama reglas fiscales y comerciales justas y un aumento de la ayuda oficial al desarrollo, lo que respalda un papel activo de las políticas públicas en la economía. El material no propone un control estatal general, por lo que la inclinación es moderada.",
+      "justification_en": "The party calls for fair fiscal and trade rules and increased official development assistance, supporting an active role for public policy in the economy. The material does not propose general state control, so the inclination is moderate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen objetivos de cooperación internacional y justicia social, pero no una preferencia entre dirección centralizada de la sociedad y ausencia de autoridad política. Esos objetivos no bastan para inferir una posición concreta en este eje.",
+      "justification_en": "The sources describe goals of international cooperation and social justice, but no preference between central direction of society and absence of political authority. Those goals are not enough to infer a concrete position on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "La publicación transparente de la contabilidad trata de rendición de cuentas del partido, no del borrado de historiales personales ni de registros públicos inmutables. El material no permite trasladar esa práctica a una postura general sobre privacidad digital.",
+      "justification_en": "Publishing the party's accounts transparently concerns its own accountability, not erasure of personal histories or immutable public records. The material does not support extending that practice into a general position on digital privacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El desarrollo de una herramienta matemática para estudiar la evolución de la pandemia muestra uso de modelos, pero no una postura sobre regular preventivamente la inteligencia artificial ni dejarla sin regulación. La posición permanece indeterminada.",
+      "justification_en": "Developing a mathematical tool to study the pandemic's evolution shows the use of models, but says nothing about preventive regulation of artificial intelligence or leaving it unregulated. The position remains undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La búsqueda de acuerdos globales y unas reglas fiscales y comerciales internacionales se refieren a cooperación política y económica, no a soberanía o circulación de datos. No hay evidencia suficiente para preferir una nube nacional obligatoria o el flujo libre global.",
+      "justification_en": "The pursuit of global agreements and international fiscal and trade rules concerns political and economic cooperation, not data sovereignty or data flows. There is insufficient evidence to prefer a mandatory national cloud or free global flows.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La transparencia contable descrita por el partido no informa sobre identidad obligatoria en redes sociales ni sobre anonimato en internet. Sin una propuesta relativa a identidad digital o privacidad en línea, no se puede sostener una inclinación concreta.",
+      "justification_en": "The party's described accounting transparency gives no information about mandatory identity on social networks or online anonymity. Without a proposal on digital identity or online privacy, no concrete preference can be supported.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 21,
+      "margin_left": 37,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La lucha declarada contra la pobreza y la desigualdad es compatible con una orientación educativa igualitaria, pero las fuentes no mencionan selección académica, admisión escolar ni organización comprensiva. La inclinación hacia la igualdad educativa es tentativa.",
+      "justification_en": "The stated fight against poverty and inequality is consistent with an egalitarian approach to education, but the sources mention no academic selection, school admissions or comprehensive system. The lean toward educational equality is tentative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan el currículo, la autonomía de los centros ni el reparto de competencias educativas. Los objetivos generales de justicia social no permiten decidir si la formación preferiría un currículo centralizado o libertad curricular amplia.",
+      "justification_en": "The sources do not discuss curriculum, school autonomy or the allocation of educational powers. General goals of social justice do not establish whether the party would prefer a centralised curriculum or broad curricular freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no indica si la formación apoya escolarización obligatoria, educación estatal, enseñanza privada en casa o aprendizaje sin escolarización. Sus propuestas sobre pobreza y cooperación global no bastan para inferir una posición en este asunto.",
+      "justification_en": "The material does not say whether the party supports compulsory schooling, state education, private home education or learning without school. Its proposals on poverty and global cooperation are not enough to infer a position on this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Aunque el partido se presenta en distintas comunidades y defiende acuerdos entre gobiernos, las fuentes no detallan sus propuestas sobre lenguas de enseñanza. No se puede deducir si prioriza una lengua regional o la lengua estatal.",
+      "justification_en": "Although the party contests elections in different regions and supports agreements between governments, the sources do not detail its proposals on languages of instruction. It is not possible to infer whether it prioritises a regional or state language.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No hay propuestas sobre financiación universitaria, gratuidad de la matrícula o tasas de mercado. La defensa general de igualdad y reducción de la pobreza puede ser compatible con varias opciones y no determina una preferencia concreta.",
+      "justification_en": "There are no proposals on university funding, free tuition or market fees. The general commitment to equality and poverty reduction is compatible with several options and does not establish a concrete preference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen una postura sobre educación laica, enseñanza religiosa ni presencia confesional obligatoria en las escuelas. Sus principios de derechos humanos y no discriminación no resuelven por sí solos este eje.",
+      "justification_en": "The sources describe no position on secular education, religious teaching or compulsory confessional instruction in schools. Its human rights and non-discrimination principles do not by themselves settle this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 76,
+      "margin_left": 12,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La formación sitúa la erradicación de la pobreza y la desigualdad mundial entre sus objetivos y defiende acuerdos globales entre gobiernos. Ese compromiso respalda con claridad valores de ciudadanía global frente a una prioridad exclusiva de valores nacionales.",
+      "justification_en": "The party places the eradication of global poverty and inequality among its goals and supports global agreements between governments. This commitment clearly favours global citizenship values over an exclusive priority for national values.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no menciona escuelas privadas de élite, su régimen fiscal o subvenciones para ellas. La defensa de reglas fiscales justas no aclara por sí misma qué tratamiento propone para este tipo de centros educativos.",
+      "justification_en": "The material does not mention elite private schools, their tax status or subsidies for them. Support for fair fiscal rules does not by itself clarify what treatment the party proposes for these schools.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -17,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La lucha contra la desigualdad y la pobreza es compatible con priorizar una oferta educativa pública común, pero el material no menciona centros concertados ni cheques escolares. La inclinación hacia limitar la financiación privada es débil e incierta.",
+      "justification_en": "The fight against inequality and poverty is consistent with prioritising a common public education system, but the material does not mention state-subsidised private schools or vouchers. A preference for limiting private funding is weak and uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    }
+  }
+}

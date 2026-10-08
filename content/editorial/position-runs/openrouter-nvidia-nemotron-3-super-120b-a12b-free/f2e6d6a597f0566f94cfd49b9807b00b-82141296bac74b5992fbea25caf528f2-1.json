@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya la regulación del lobismo para evitar la influencia excesiva de intereses económicos en la política, alineado con su enfoque progresista y de transparencia institucional, aunque no defiende una prohibición total, sino mecanismos de control y rendición de cuentas.",
+      "justification_en": "Més-Compromís supports lobbying regulation to prevent undue economic influence in politics, consistent with its progressive and transparency-focused stance, though it does not advocate a total ban, favoring oversight and accountability mechanisms instead.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende un modelo de financiación pública predominante para los partidos políticos, con límites estrictos a las donaciones privadas y apoyo a la financiación estatal condicionada a requisitos democráticos, conforme a su ideología de izquierdas y su crítica al influjo del poder económico en las instituciones.",
+      "justification_en": "The entity advocates for a predominant public funding model for political parties, with strict limits on private donations and support for state funding conditioned on democratic requirements, in line with its left-wing ideology and criticism of economic influence in institutions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://es.wikipedia.org/wiki/Més-Compromís"
+      ]
+    }
+  }
+}

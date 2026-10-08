@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad no tiene una posición documentada sobre la regulación de la publicidad de alimentos nocivos ni sobre la libertad de expresión comercial. Su ideología se centra en el nacionalismo catalán y la autonomía, sin pronunciamientos claros en materia de salud pública o regulación comercial específica. Por tanto, se infiere una posición neutral basada en su perfil político general como partido de centro-derecha con tendencias liberales y democristianas, que tiende a equilibrar intereses económicos con regulaciones moderadas.",
+      "justification_en": "The entity has no documented stance on regulating harmful food advertising versus absolute commercial speech freedom. Its ideology focuses on Catalan nationalism and autonomy, without clear pronouncements on public health or commercial regulation. Therefore, a neutral position is inferred based on its general profile as a centre-right party with liberal and Christian democratic tendencies, which tends to balance economic interests with moderate regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existe evidencia documental sobre la posición de Convergència i Unió respecto a la prohibición de cajas de botín o la libertad comercial absoluta en mecanismos de azar. Su agenda política se centró en la autonomía catalana, la gobernabilidad y, en sus últimos años, el independentismo, sin abordar temas de regulación de videojuegos o azar. Por ello, se asigna una posición neutral con márgenes amplios, derivada de su carácter como partido político de orientación nacionalista y centrista, sin especialización en políticas de consumo digital o juego.",
+      "justification_en": "There is no documented evidence regarding Convergència i Unió's stance on loot box bans versus absolute commercial freedom in gambling mechanisms. Its political agenda focused on Catalan autonomy, governability, and later independence, without addressing video game or gambling regulation. Thus, a neutral position is assigned with wide margins, derived from its character as a nationalist and centre-oriented party without specialization in digital consumption or gaming policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

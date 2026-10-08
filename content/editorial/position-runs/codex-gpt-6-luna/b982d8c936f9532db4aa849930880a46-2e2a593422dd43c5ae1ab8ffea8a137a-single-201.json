@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": -18,
+      "margin_left": 30,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La orientación liberal documentada de CDC permite inferir una inclinación débil hacia permitir un salario mínimo juvenil reducido. El material no recoge una postura del partido sobre esta medida y describe una formación transversal, por lo que la inferencia es incierta, especialmente hacia el salario universal.",
+      "justification_en": "CDC’s documented liberal orientation supports a weak inference in favour of allowing a reduced youth minimum wage. The material gives no party position on this specific policy and describes a broad, cross-spectrum formation, so the inference is uncertain, especially toward the universal-wage position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

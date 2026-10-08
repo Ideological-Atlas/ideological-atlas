@@ -1,0 +1,274 @@
+{
+  "profile_uuid": "0b2e088f3ccf5e1e82fafcbbc9ef95b6",
+  "entity_uuid": "68dc6655102c54f3a991fef8ad03a7f4",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe su activismo y su presidencia, pero no una postura sobre la lengua de enseñanza. Su trayectoria política y su época no permiten inferir con seguridad una preferencia entre imponer otra lengua y usar solo la nacional.",
+      "justification_en": "The material describes his activism and presidency, but gives no position on the language of instruction. His political career and historical period do not reliably indicate a preference between requiring another language and using only the national language.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": -31,
+      "margin_left": 22,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su gobierno se propuso combatir la pobreza y ampliar los servicios de salud, lo que apunta a respaldar el acceso sanitario con acción pública. El material no especifica subsidios para todas las especialidades, así que la preferencia concreta sigue siendo incierta.",
+      "justification_en": "His government aimed to combat poverty and expand health services, suggesting support for public action to improve access to care. The material does not specify subsidies for every medical specialty, so the precise policy preference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no indica que defendiera la vacunación obligatoria ni una libertad médica absoluta. Su labor contra la pobreza y a favor de ampliar la salud no basta para deducir una postura sobre la vacunación por ley.",
+      "justification_en": "The material does not say that he supported mandatory vaccination or absolute medical choice. His work against poverty and in favour of expanding health services is not enough to infer a position on vaccination by law.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -18,
+      "margin_left": 34,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La expansión de los servicios de salud bajo su gobierno sugiere interés en ampliar el acceso colectivo, pero no demuestra apoyo a un seguro universal obligatorio. No consta una postura concreta sobre cómo debía organizarse el aseguramiento.",
+      "justification_en": "The expansion of health services under his government suggests an interest in wider collective access, but does not establish support for compulsory universal insurance. No specific position on how insurance should be organised is given.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -21,
+      "margin_left": 31,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El propósito declarado de ampliar los servicios de salud es más compatible con reducir barreras económicas de acceso que con extender el copago. Sin embargo, el material no describe tarifas a pacientes ni una política concreta sobre pagos directos.",
+      "justification_en": "The stated aim of expanding health services is more consistent with reducing financial barriers to care than with broad patient co-payments. However, the material gives no details on patient charges or a specific policy on direct payments.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -24,
+      "margin_left": 28,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "Su administración amplió los servicios de salud y afrontó la pobreza, lo que sugiere un papel activo del Estado para facilitar la atención. Eso no prueba que defendiera gestión y provisión estatales completas frente al mercado sanitario.",
+      "justification_en": "His administration expanded health services and addressed poverty, suggesting an active state role in access to care. This does not prove that he supported complete state management and provision over a healthcare market.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "No se describe cómo se repartían las competencias sanitarias entre el gobierno nacional y otros niveles. La expansión de servicios durante su presidencia no basta para atribuirle una preferencia por la centralización absoluta o la descentralización total.",
+      "justification_en": "The material does not describe how health responsibilities were divided between national government and other levels. Expanding services during his presidency is not enough to attribute a preference for absolute centralisation or total decentralisation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material no concreta cómo se financiaba la atención sanitaria ni qué modelo prefería Mandela. Que su gobierno ampliara los servicios de salud no permite distinguir entre impuestos generales y seguros sociales.",
+      "justification_en": "The material does not specify how healthcare was funded or which model Mandela preferred. The fact that his government expanded health services does not distinguish between general taxation and social insurance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "No hay información sobre su posición respecto de la homeopatía, las terapias alternativas o los criterios de evidencia médica. Su labor contra el sida y a favor de la salud pública no determina por sí sola una preferencia en este eje.",
+      "justification_en": "There is no information about his views on homeopathy, alternative therapies, or standards of medical evidence. His work against AIDS and in favour of public health does not by itself establish a preference on this issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 12,
+      "margin_left": 38,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Su influencia marxista y su vínculo con el socialismo podrían inclinarlo hacia limitar la propiedad privada, pero el material no menciona patentes farmacéuticas ni propiedad intelectual médica. La orientación económica descrita solo permite una inferencia débil.",
+      "justification_en": "His Marxist influence and association with socialism could point towards limits on private property, but the material says nothing about pharmaceutical patents or medical intellectual property. The economic orientation described supports only a weak inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -17,
+      "margin_left": 35,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La ampliación de los servicios sanitarios indica que su gobierno asumía una responsabilidad pública en salud. El material no aclara quién gestionaba o prestaba esos servicios, por lo que no permite inferir exclusividad pública ni privatización total.",
+      "justification_en": "The expansion of health services indicates that his government accepted public responsibility for health. The material does not say who managed or delivered those services, so it cannot establish either exclusive public management or total privatisation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 43,
+      "margin_left": 29,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Mandela ejerció como abogado y su gobierno promulgó una nueva constitución, indicios de compromiso con instituciones jurídicas civiles. El material no aborda directamente la jurisdicción religiosa, así que la preferencia por la ley civil se infiere de esos rasgos institucionales.",
+      "justification_en": "Mandela practised as a lawyer, and his government promulgated a new constitution, indicating engagement with civil legal institutions. The material does not directly address religious jurisdiction, so the preference for civil law is inferred from those institutional traits.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -17,
+      "margin_left": 35,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Su actividad internacional, incluida su labor en el Movimiento de Países No Alineados y su mediación entre gobiernos, sugiere apertura a la cooperación más allá de las fronteras nacionales. No consta que defendiera la primacía jurídica internacional sobre la nacional.",
+      "justification_en": "His international activity, including work in the Non-Aligned Movement and mediation between governments, suggests openness to cooperation across national borders. The material does not say that he supported international law taking precedence over national law.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 58,
+      "margin_left": 22,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Su defensa de los derechos humanos y su apuesta por la reconciliación tras el apartheid son compatibles con restringir la pena de muerte. El material no indica su postura personal sobre esta pena, por lo que la dirección se infiere de esos valores y no de una declaración explícita.",
+      "justification_en": "His advocacy for human rights and his pursuit of reconciliation after apartheid are consistent with restricting the death penalty. The material does not state his personal position on capital punishment, so this direction is inferred from those values rather than an explicit declaration.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": -14,
+      "margin_left": 35,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Su mediación entre gobiernos y su actividad internacional apuntan a implicación diplomática más allá de una estricta no injerencia. No hay evidencia de una postura suya sobre persecución penal global ni sobre los límites de la soberanía estatal.",
+      "justification_en": "His mediation between governments and international work suggest diplomatic engagement beyond strict non-interference. There is no evidence of his position on global criminal prosecution or on the limits of state sovereignty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Aunque estudió Derecho y ejerció como abogado, el material no indica que defendiera el jurado popular obligatorio ni los juicios exclusivamente técnicos. Su experiencia jurídica no basta para inferir cuál de esos sistemas prefería.",
+      "justification_en": "Although he studied law and practised as a lawyer, the material does not say that he supported mandatory jury trials or exclusively technical trials. His legal experience is not enough to infer which system he preferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 8,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La promulgación de una nueva constitución durante su gobierno muestra apoyo a instituciones jurídicas formales, pero no aclara su postura sobre precedentes vinculantes o libertad interpretativa judicial. La posición queda casi indeterminada.",
+      "justification_en": "The promulgation of a new constitution under his government shows support for formal legal institutions, but does not clarify his views on binding precedent or judicial interpretive freedom. His position remains nearly undetermined.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 14,
+      "margin_left": 40,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Su presidencia impulsó una constitución nacional y un proceso institucional de reconciliación, rasgos compatibles con un sistema judicial público. El material no trata el arbitraje privado competitivo ni establece que defendiera un monopolio judicial absoluto.",
+      "justification_en": "His presidency advanced a national constitution and an institutional reconciliation process, traits compatible with a public judicial system. The material does not discuss competitive private arbitration or establish that he supported an absolute judicial monopoly.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material señala que estudió y ejerció Derecho, pero no identifica su preferencia entre derecho consuetudinario y codificación legislativa. Su trayectoria jurídica, sin información adicional sobre sus propuestas, no permite decidir este eje.",
+      "justification_en": "The material says that he studied and practised law, but does not identify a preference between customary law and legislative codification. His legal career, without further information about his proposals, does not settle this issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 39,
+      "margin_left": 22,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La comisión para la verdad y la reconciliación y su apuesta por superar la violencia del apartheid sugieren preferencia por respuestas orientadas a la reintegración. El material no registra una propuesta suya sobre cadena perpetua o límites máximos de pena.",
+      "justification_en": "The Truth and Reconciliation Commission and his effort to move beyond apartheid violence suggest a preference for responses oriented towards reintegration. The material records no proposal from him on life imprisonment or maximum sentence limits.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material no describe su postura sobre quién debe iniciar la acción penal. Haber sido abogado y procesado en el Juicio por Traición no permite inferir si prefería la acusación ciudadana o un monopolio de la fiscalía.",
+      "justification_en": "The material does not describe his position on who should initiate criminal proceedings. His work as a lawyer and prosecution in the Treason Trial do not show whether he preferred citizen accusations or a prosecutorial monopoly.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -71,
+      "margin_left": 15,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Mandela alcanzó notoriedad mediante campañas de desafío y activismo contra el apartheid, pese a arrestos y restricciones políticas. Esa trayectoria respalda con fuerza el derecho a manifestarse y es incompatible con prohibir totalmente las manifestaciones públicas.",
+      "justification_en": "Mandela rose to prominence through defiance campaigns and anti-apartheid activism despite arrests and political restrictions. That record strongly supports the right to demonstrate and is incompatible with a total ban on public demonstrations.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela",
+        "https://es.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La nueva constitución y el gobierno de coalición no detallan cómo debían nombrarse o gobernarse los jueces. El material no permite determinar si prefería control democrático del consejo judicial o autogobierno corporativo.",
+      "justification_en": "The new constitution and coalition government do not explain how judges should be appointed or governed. The material does not establish whether he preferred democratic control of the judicial council or corporate self-government.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no informa sobre el método que Mandela prefería para seleccionar jueces. Su compromiso con elecciones representativas para el poder ejecutivo no basta para inferir que apoyara elegir jueces por sufragio o designarlos parlamentariamente.",
+      "justification_en": "The material gives no information about Mandela's preferred method for selecting judges. His support for representative elections for the executive is not enough to infer whether he favoured electing judges or appointing them through parliament.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      ]
+    }
+  }
+}

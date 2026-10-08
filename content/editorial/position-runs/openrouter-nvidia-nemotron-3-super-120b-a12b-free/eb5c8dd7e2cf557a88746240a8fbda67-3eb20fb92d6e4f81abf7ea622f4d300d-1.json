@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y ha participado en gobiernos de coalición donde asumió responsabilidades en áreas como Educación, Justicia y Economía, lo que refleja una preferencia por la intervención estatal en el empleo y los servicios públicos en lugar de su abolición. Su ideología socialdemócrata apoya políticas de pleno empleo mediante acción pública, no la eliminación del funcionariado.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and has participated in coalition governments where it held responsibilities in Education, Justice and Economy, reflecting a preference for state intervention in employment and public services rather than abolition of the civil service. Its social-democratic ideology supports full employment through public action, not the elimination of the civil service.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende la creación de un País Vasco independiente dentro de la Unión Europea, lo que implica una apertura a marcos supranacionales pero con un fuerte énfasis en la autogobernanza y la soberanía nacional vasca. Esto refleja una posición intermedia entre autarquía y apertura total, inclinándose hacia la autonomía sin aislamiento económico completo.",
+      "justification_en": "Eusko Alkartasuna advocates for an independent Basque Country within the European Union, implying openness to supranational frameworks but with strong emphasis on Basque self-government and national sovereignty. This reflects an intermediate position between autarky and total openness, leaning toward autonomy without complete economic isolation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El Bloque Nacionalista Galego se define como una fuerza de izquierda vinculada a plataformas sindicales gallegas históricas, defendiendo tradicionalmente los derechos laborales consolidados y la intervención pública frente a la desregulación económica. El margen de incertidumbre responde a que en su seno confluyen diversas corrientes del nacionalismo gallego de izquierdas que debaten constantemente sobre el grado de rigidez normativa frente a nuevas formas de empleo flexible. Para el establecimiento de esta posición se han tenido en cuenta los documentos públicos e históricos de la organización política gallega.",
+      "justification_en": "The Galician Nationalist Bloc defines itself as a left-wing force closely tied to historical Galician trade unions, traditionally defending consolidated labor rights and public intervention against economic deregulation. The uncertainty margin accounts for the fact that various currents within left-wing Galician nationalism debate the exact degree of regulatory rigidity versus new forms of flexible employment. This position is established taking into account public and historical documents of the political organization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La formación política mantiene lazos estrechos y de colaboración histórica con centrales sindicales de la comunidad autónoma, apoyando firmemente el asociacionismo laboral y el sindicalismo combativo y de clase. Esto descarta posturas restrictivas sobre la libre sindicación y aboga por una alta participación sindical. El margen se debe a la evolución táctica del frente patriótico en distintos contextos electorales. La posición se fundamenta en los datos estructurados y los textos biográficos sobre la entidad política.",
+      "justification_en": "The political formation maintains close ties and historical collaboration with trade union centrals in the autonomous community, strongly supporting labor associationism and combative class unionism. This rules out restrictive stances on freedom of association and advocates for high union participation. The margin is due to the tactical evolution of the patriotic front across different electoral contexts. The position is based on structured data and biographical texts regarding the political entity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha mantenido gobiernos que incluyeron pactos con el Partido Popular, formación que históricamente ha apoyado reformas laborales flexibilizadoras, pero también ha negociado con fuerzas de izquierda que defienden mayor protección al trabajador. Su posición refleja un equilibrio entre estabilidad institucional y adaptación a acuerdos de gobierno, sin una defensa explícita ni sistemática del despido libre ni de su prohibición absoluta.",
+      "justification_en": "The Canarian Coalition has maintained governments that included pacts with the People's Party, which historically supported labor flexibilization reforms, but also negotiated with left-wing forces defending stronger worker protection. Its position reflects a balance between institutional stability and adaptation to governing agreements, without explicit or systematic defense of either free dismissal or its absolute prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

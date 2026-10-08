@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos estatales tanto socialistas como del PP, colaborando en la formación de gobiernos nacionales y respaldando políticas de seguridad estatal, lo que indica una posición favorable al monopolio estatal de la violencia y contraria al derecho individual a portar armas.",
+      "justification_en": "The party supported both socialist and PP national governments, collaborating in national government formation and backing state security policies, indicating a favorable stance toward the state monopoly on violence and opposition to individual gun rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

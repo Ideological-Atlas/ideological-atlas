@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El partido político no ha mostrado una postura programática específica sobre la abolición del turismo en sus documentos oficiales fundacionales ni en sus plataformas de acción política general. Su enfoque se centra en la defensa de los servicios públicos, la regulación de la vivienda y la oposición a las políticas de austeridad económica, dejando este asunto sin una definición precisa en los textos analizados.",
+      "justification_en": "The political party has not shown a specific programmatic stance on the abolition of tourism in its official foundational documents or general political action platforms. Its focus centers on the defense of public services, housing regulation, and opposition to economic austerity policies, leaving this matter without a precise definition in the analyzed texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -35,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Desde su surgimiento en el contexto de la crisis económica y los movimientos sociales, la formación ha abogado sistemáticamente por reforzar la intervención del Estado y la regulación estricta para proteger los derechos ciudadanos y sociales frente a los abusos del mercado. Aunque no detalla medidas sectoriales específicas sobre turismo en los fragmentos principales, su línea ideológica general prioriza la protección pública obligatoria frente a la autorregulación contractual entre partes.",
+      "justification_en": "Since its emergence in the context of the economic crisis and social movements, the political formation has systematically advocated for strengthening state intervention and strict regulation to protect citizen and social rights against market abuses. Although it does not detail specific sectoral measures on tourism in the main excerpts, its general ideological line prioritizes mandatory public protection over contractual self-regulation between parties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": -40,
+      "margin_left": 30,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El movimiento político ha puesto el foco en la diversificación económica, la protección de los sectores productivos y la crítica a los modelos basados exclusivamente en la temporalidad y la precariedad laboral. Pese a no proponer un desmantelamiento total del sector servicios, sus posturas críticas con el monocultivo turístico y su defensa de la intervención pública en la economía se inclinan moderadamente hacia la necesidad de reequilibrar el tejido productivo hacia una mayor industrialización y estabilidad laboral.",
+      "justification_en": "The political movement has focused on economic diversification, the protection of productive sectors, and criticism of models based exclusively on job temporariness and precariousness. Despite not proposing a total dismantling of the service sector, its critical stances regarding tourist monoculture and its defense of public intervention in the economy lean moderately towards the need to rebalance the productive fabric toward greater industrialization and labor stability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

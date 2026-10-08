@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13227616f348466883f795721335bae4": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña mantuvo una postura equilibrada respecto al currículo educativo, apoyando cierta autonomía para los centros educativos dentro del marco del sistema educativo catalán, sin llegar a exigir libertad total ni aceptar un centralismo rígido. Durante su etapa en el gobierno de la Generalidad, impulsó reformas que reforzaron la lengua y la cultura catalana en las escuelas, pero dentro de un marco de coordinación general. Esto refleja una preferencia por una autonomía curricular moderada, no absoluta.",
+      "justification_en": "Democratic Convergence of Catalonia held a moderate position on curriculum, supporting some educational autonomy for schools within the Catalan education system framework, without demanding total freedom nor accepting rigid centralism. While in government, it promoted reforms strengthening Catalan language and culture in schools, but within a general coordination framework. This reflects a preference for moderate curricular autonomy, not absolute.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

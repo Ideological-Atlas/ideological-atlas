@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización ecologista y progresista, con compromiso explícito en la protección del medio ambiente y el territorio valenciano. Su participación en coaliciones con partidos verdes y su postura frente a proyectos urbanísticos controvertidos indican una preferencia por la protección del Green Belt frente al desarrollo urbanístico descontrolado, aunque reconoce la necesidad de desarrollo sostenible y equilibrado.",
+      "justification_en": "Més-Compromís defines itself as an ecologist and progressive organization, with explicit commitment to environmental and territorial protection in the Valencian Community. Its participation in green coalitions and stance on controversial urban projects show a preference for Green Belt protection over uncontrolled urban development, while acknowledging the need for sustainable and balanced growth.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad tiene una posición claramente ecologista y progresista, considerando la contaminación como un problema grave que requiere regulación estricta. Su programa político incluye medidas para reducir la contaminación industrial y de transporte, alineándose con la visión de que incluso niveles mínimos de contaminación deben ser considerados delitos mayores cuando afectan gravemente al medio ambiente y la salud pública.",
+      "justification_en": "The organization has a clearly ecologist and progressive stance, considering pollution as a serious problem requiring strict regulation. Its political program includes measures to reduce industrial and transport pollution, aligning with the view that even minimal pollution levels should be considered major crimes when they severely affect the environment and public health.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se opone explícitamente a la energía nuclear, considerando que no es una solución sostenible ni segura para el modelo energético que promueve. Su alianza con partidos ecologistas y su apoyo a las energías renovables indican una posición cercana a la prohibición total de la energía nuclear, aunque reconoce la necesidad de transición energética justa.",
+      "justification_en": "Més-Compromís explicitly opposes nuclear energy, considering it neither sustainable nor safe for the energy model it promotes. Its alliance with ecologist parties and support for renewable energies indicate a position close to a total nuclear energy ban, while acknowledging the need for a just energy transition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Como organización feminista y progresista, Més-Compromís extiende su compromiso con los derechos a la consideración animal, aunque no llega a equipararlos plenamente con los humanos. Su postura refleja un antiespecismo moderado, favoreciendo el bienestar animal y la protección legal, pero sin adoptar una abolición total del uso animal en todos los contextos.",
+      "justification_en": "As a feminist and progressive organization, Més-Compromís extends its commitment to rights to animal consideration, though it does not fully equate them with human rights. Its stance reflects moderate anti-speciesism, favoring animal welfare and legal protection, but without adopting a total abolition of animal use in all contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": -65,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad promueve la movilidad sostenible y la reducción del tráfico privado, apoyando medidas que limitan los vehículos de combustión en zonas urbanas sensibles. Aunque no defiende una prohibición absoluta, su participación en coaliciones verdes y su enfoque en transporte público y activo indican una clara preferencia por restringir los vehículos de combustión frente a la libertad absoluta de transporte.",
+      "justification_en": "The organization promotes sustainable mobility and reduction of private traffic, supporting measures that limit combustion vehicles in sensitive urban areas. While not advocating an absolute ban, its participation in green coalitions and focus on public and active transport indicate a clear preference for restricting combustion vehicles over absolute transport freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": -55,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís critica el modelo de crecimiento económico ilimitado y defiende una transición hacia un modelo más sostenible y equitativo. Aunque no plantea un decrecimiento económico planificado como objetivo explícito, sus políticas de justicia social, transición ecológica y crítica al productivismo indican una preferencia por limitar el crecimiento cuando entra en conflicto con los límites ecológicos y la equidad social.",
+      "justification_en": "Més-Compromís criticizes the model of unlimited economic growth and advocates for a transition toward a more sustainable and equitable model. While it does not explicitly propose planned economic degrowth as a goal, its policies on social justice, ecological transition, and criticism of productivism indicate a preference for limiting growth when it conflicts with ecological limits and social equity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": -40,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La posición de Més-Compromís sobre la caza no es explícitamente abolitionista, pero su identidad ecologista y progresista sugiere una crítica a la caza deportiva como actividad no esencial y potencialmente dañina para la biodiversidad. No promueve la caza como tradición protegida, sino que prioriza la protección de ecosistemas y especies, lo que indica una tendencia a restringir la caza recreativa sin prohibirla totalmente en todos los contextos.",
+      "justification_en": "Més-Compromís's stance on hunting is not explicitly abolitionist, but its ecologist and progressive identity suggests criticism of recreational hunting as a non-essential and potentially harmful activity for biodiversity. It does not promote hunting as a protected tradition, but prioritizes ecosystem and species protection, indicating a tendency to restrict recreational hunting without totally banning it in all contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "En materia de política hidráulica, Més-Compromís ha mostrado pragmatismo, apoyando soluciones que incluyen tanto trasvases en situaciones de extrema necesidad como inversiones en desalación y eficiencia. Aunque valora la solidaridad hídrica, prioriza la autosuficiencia de cuenca y la reducción de la dependencia de trasvases, lo que indica una posición intermedia pero con leve inclinación hacia la gestión local y desalación.",
+      "justification_en": "On water policy, Més-Compromís has shown pragmatism, supporting solutions that include transfers in extreme necessity situations as well as investment in desalination and efficiency. While it values water solidarity, it prioritizes basin self-sufficiency and reducing dependence on transfers, indicating an intermediate position with a slight leaning toward local management and desalination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

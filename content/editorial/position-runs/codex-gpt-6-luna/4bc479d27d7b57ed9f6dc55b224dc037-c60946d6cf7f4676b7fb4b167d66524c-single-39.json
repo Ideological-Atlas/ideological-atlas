@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a3cde7ad50e64154a2b042d47d0368d1": {
+      "value": -18,
+      "margin_left": 35,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La información disponible identifica a Democracia Nacional como un partido de extrema derecha y nacionalismo identitario, pero no documenta una postura sobre límites de mandato. Su familia política permite inferir solo una leve inclinación hacia mandatos ilimitados; la falta de propuestas explícitas deja amplio margen de incertidumbre, especialmente hacia el polo opuesto.",
+      "justification_en": "The available information identifies National Democracy as a far-right, identitarian nationalist party, but documents no position on term limits. Its political family supports only a slight inference toward unlimited terms; the absence of explicit proposals leaves substantial uncertainty, particularly toward the opposite pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

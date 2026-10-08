@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material factual y las fuentes oficiales de la federación de partidos no recogen declaraciones específicas ni propuestas programáticas sobre la abolición o el mantenimiento perpetuo de patentes farmacéuticas médicas. Al tratarse de una fuerza de carácter regionalista y centrista centrada en la gestión de la autonomía autonómica y los recursos insulares, no existe una postura institucional documentada en este ámbito tecnológico o sanitario internacional. El margen amplio refleja la total ausencia de fuentes explícitas al respecto en el corpus proporcionado.",
+      "justification_en": "The factual material and official sources of the political federation do not contain specific statements or programmatic proposals regarding the abolition or perpetuation of medical pharmaceutical patents. As a regionalist and centrist force focused on autonomic administration and insular resources, there is no documented institutional stance in this international technological or health domain. The wide margin reflects the complete absence of explicit sources regarding this matter in the provided corpus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 25,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se sitúa en un espectro político centrista y liberal en lo económico, habiendo gobernado históricamente mediante pactos tanto con formaciones conservadoras como socialistas, adaptando la gestión pública de los servicios esenciales a la realidad insular. Aunque defiende el mantenimiento de los servicios públicos fundamentales en el archipiélago, sus posicionamientos ideológicos generales y sus alianzas históricas con sectores de centroderecha muestran una mayor apertura hacia modelos mixtos o de colaboración público-privada en la gestión frente a la exclusividad pública estricta. El margen refleja la variabilidad de sus pactos de gobierno a lo largo de su historia.",
+      "justification_en": "The Canarian Coalition is positioned within a centrist and economically liberal political spectrum, having historically governed through pacts with both conservative and socialist formations while adapting the public management of essential services to the island reality. Although it defends fundamental public services in the archipelago, its general ideological stances and historical alliances with center-right sectors show greater openness toward mixed models or public-private collaboration in management compared to strict public exclusivity. The margin reflects the variability of its government pacts throughout its history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "profile_uuid": "523728dda4b651629f5487908491f806",
+  "entity_uuid": "ce33236ad34d588eb95c043ddec7077f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "732dcd75cbc44895bdf4527f1addd333": {
+      "value": 8,
+      "margin_left": 38,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "FAES defiende la libertad económica y la economía de mercado, rasgos que permiten inferir cierta apertura a nuevas actividades productivas. El material no menciona la carne cultivada ni su regulación, así que la posición concreta es incierta y queda cerca del centro.",
+      "justification_en": "FAES supports economic freedom and a market economy, which suggests some openness to new forms of production. The material says nothing about cultivated meat or its regulation, so the specific position is uncertain and remains close to the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "95d193fac3c74f90b017e7fa7191835f": {
+      "value": 4,
+      "margin_left": 43,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Su defensa de la economía de mercado puede sugerir cautela ante restricciones económicas, pero no aclara cómo resolver los regadíos ilegales ni si apoyaría su legalización. Por falta de una postura específica, la inferencia es débil y próxima al centro.",
+      "justification_en": "Its support for a market economy may suggest caution about economic restrictions, but the material does not say how FAES would address illegal irrigation or whether it would support legalisation. The inference is weak and close to the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "abf430f76f114d9aa69cac1efe7531b1": {
+      "value": 17,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La defensa de la economía de mercado y de la libertad económica permite inferir cierta preferencia por mantener actividad empresarial, incluida la ganadería intensiva. No consta una posición de FAES sobre macrogranjas, por lo que la inferencia es limitada.",
+      "justification_en": "FAES's support for a market economy and economic freedom suggests some preference for allowing business activity, including intensive livestock farming. The material gives no position on mega-farms, so this inference is limited.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 14,
+      "margin_left": 36,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su defensa de la libertad económica da un indicio moderado a favor de permitir actividades productivas y sus medios, como distintas artes de pesca. El material no trata la pesca de arrastre ni la regulación pesquera, así que la postura concreta sigue incierta.",
+      "justification_en": "Its support for economic freedom offers a modest indication in favour of allowing productive activities and their methods, such as different fishing gear. The material does not address bottom trawling or fisheries regulation, so the specific position remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "1805a2a546f043e6817968efd9b8d797": {
+      "value": 22,
+      "margin_left": 35,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El perfil liberal conservador de FAES permite inferir más afinidad con la responsabilidad familiar y privada que con ampliar ampliamente los cuidados públicos. Sin embargo, el material no recoge propuestas concretas sobre dependencia, conciliación o servicios de cuidados.",
+      "justification_en": "FAES's liberal-conservative profile suggests greater affinity with family and private responsibility than with a broad expansion of public care. However, the material provides no specific proposals on dependency support, work-life balance or care services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -8,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Su orientación conservadora permite inferir cierta valoración de la familia y, de manera tentativa, simpatía por medidas que apoyen la natalidad. El material no menciona ayudas por nacimiento ni permite determinar su diseño o alcance, por lo que la incertidumbre es amplia.",
+      "justification_en": "Its conservative outlook suggests that FAES values the family and may, tentatively, favour measures supporting birth rates. The material does not mention birth grants or indicate their design or scope, so uncertainty is substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "2d33a475476e45198421068c4a89de0d": {
+      "value": 43,
+      "margin_left": 30,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "FAES declara su apoyo a la economía de mercado y a la libertad económica, lo que apunta a preferir soluciones de mercado frente a un parque público de vivienda de gran escala. No consta una propuesta específica sobre vivienda, así que la conclusión es indirecta.",
+      "justification_en": "FAES explicitly supports a market economy and economic freedom, which points towards market-based housing over a very large public housing stock. The material gives no specific housing proposal, so this conclusion is indirect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 18,
+      "margin_left": 40,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La defensa de la economía de mercado sugiere cautela ante compromisos permanentes de gasto público y cierta preferencia por ajustes sostenibles. No hay información sobre la regla británica de pensiones ni sobre cómo FAES vincularía las prestaciones a los precios.",
+      "justification_en": "Support for a market economy suggests caution about permanent public spending commitments and some preference for sustainable adjustments. The material says nothing about the British pension rule or how FAES would link benefits to prices.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "5df245eee2d04fed92c266c00c16dfef": {
+      "value": 36,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La defensa explícita de la economía de mercado y la libertad económica sugiere una preferencia por limitar el alcance de la provisión estatal frente a un bienestar público universal. El material no propone sustituirlo por caridad privada, por lo que no se infiere una posición extrema.",
+      "justification_en": "FAES's explicit support for a market economy and economic freedom suggests a preference for limiting the scope of state provision compared with universal public welfare. The material does not advocate replacing it with private charity, so no extreme position is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "618e7935baa84c618e1598382ee85409": {
+      "value": 25,
+      "margin_left": 37,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Su orientación liberal conservadora y su apoyo a la economía de mercado apuntan a prestaciones compatibles con incentivos laborales y control del gasto, antes que a una prestación indefinida. El material no describe su postura sobre el seguro de desempleo, así que la inferencia es moderada.",
+      "justification_en": "Its liberal-conservative outlook and support for a market economy point towards benefits compatible with work incentives and spending restraint rather than indefinite unemployment payments. The material does not describe its position on unemployment insurance, so the inference is moderate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "82690ba3760d4826ae10eec35de54835": {
+      "value": 31,
+      "margin_left": 34,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La defensa de la libertad económica y la orientación liberal conservadora permiten inferir más afinidad con ayudas vinculadas a la participación laboral que con prestaciones incondicionales. No se aporta una propuesta concreta de FAES sobre requisitos de empleo o protección social.",
+      "justification_en": "Support for economic freedom and a liberal-conservative outlook suggest greater affinity with aid linked to participation in work than with unconditional benefits. The material gives no specific FAES proposal on work requirements or social protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 22,
+      "margin_left": 39,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Su perfil favorable a la economía de mercado sugiere prudencia con aumentos permanentes del gasto por encima de la inflación. El material no aborda la revalorización de pensiones ni permite saber si FAES preferiría congelarlas, por lo que la posición es moderada e incierta.",
+      "justification_en": "Its market-oriented profile suggests caution about permanent spending increases above inflation. The material does not address pension uprating or show whether FAES would favour a nominal freeze, so the position is moderate and uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": 27,
+      "margin_left": 36,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La orientación liberal conservadora y el apoyo a la economía de mercado hacen más plausible una ayuda limitada o condicionada que un ingreso individual permanente. El material no menciona el ingreso mínimo ni excluye que FAES respalde redes de protección social.",
+      "justification_en": "FAES's liberal-conservative outlook and support for a market economy make limited or conditional aid more plausible than a permanent individual income. The material does not mention minimum income and does not rule out support for social safety nets.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "1287261bfae946c28bebb421226294d1": {
+      "value": 22,
+      "margin_left": 34,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La defensa de la libertad económica permite inferir cierta preferencia por mantener la actividad turística y evitar prohibiciones generales a su transporte. El material no se pronuncia sobre cruceros, límites portuarios ni los efectos locales del turismo, así que la conclusión es indirecta.",
+      "justification_en": "Support for economic freedom suggests some preference for maintaining tourism activity and avoiding broad bans on its transport. The material does not address cruise ships, port limits or local effects of tourism, so the conclusion is indirect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": 24,
+      "margin_left": 36,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "Su apoyo a la economía de mercado puede inclinar la inferencia hacia proteger la propiedad y evitar demoliciones generalizadas. No hay información sobre la Ley de Costas, construcciones ilegales o amnistías urbanísticas, por lo que el margen de incertidumbre es amplio.",
+      "justification_en": "Its support for a market economy may tilt the inference towards protecting property and avoiding broad demolitions. The material says nothing about coastal law, illegal buildings or planning amnesties, so uncertainty is substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": 32,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El respaldo de FAES a la libertad económica apunta a menor inclinación por prohibir completamente los alquileres turísticos y a cierta apertura a la actividad privada. El material no trata la vivienda turística ni el equilibrio entre alquiler residencial y turismo.",
+      "justification_en": "FAES's support for economic freedom points to less inclination to ban tourist rentals outright and some openness to private activity. The material does not address holiday lets or the balance between residential housing and tourism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "ac5093375bc549409da36dc9113a0359": {
+      "value": 40,
+      "margin_left": 32,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La defensa de la economía de mercado y de la libertad económica sugiere apertura a la inversión y a los intercambios transfronterizos, también en vivienda. No consta una postura específica sobre compradores extranjeros, efectos sobre precios o restricciones de compra.",
+      "justification_en": "Support for a market economy and economic freedom suggests openness to investment and cross-border exchange, including in housing. The material gives no specific position on foreign buyers, price effects or purchase restrictions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "b4e840ea48ea454d940b0641e931e455": {
+      "value": 20,
+      "margin_left": 37,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La orientación favorable a la libertad económica ofrece un indicio de preferencia por el acceso y la actividad sin restricciones generales. El material no aborda la gestión de aforos, la conservación de espacios naturales ni los impactos de la saturación turística.",
+      "justification_en": "Its orientation towards economic freedom offers some indication of a preference for access and activity without broad restrictions. The material does not address visitor limits, conservation of natural areas or the effects of overcrowding from tourism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "ba8a3d16021d41418022873bfd4af197": {
+      "value": -12,
+      "margin_left": 40,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "FAES defiende la idea de Europa como unión de naciones con valores compartidos, lo que sugiere cierta afinidad con la movilidad europea. Ese principio no determina su postura sobre visados turísticos, y el material no presenta una posición específica al respecto.",
+      "justification_en": "FAES supports the idea of Europe as a union of nations with shared values, suggesting some affinity with European mobility. That principle does not determine its stance on tourist visas, and the material gives no specific position on them.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "bac26c7b9d9747a7837d869956fff20a": {
+      "value": 35,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El perfil liberal conservador y la defensa de la libertad económica permiten inferir mayor afinidad con la responsabilidad individual que con prohibiciones generales de consumo. El material no aborda el alcohol, las zonas turísticas libres de alcohol ni medidas de salud pública relacionadas.",
+      "justification_en": "FAES's liberal-conservative profile and support for economic freedom suggest greater affinity with individual responsibility than with broad consumption bans. The material does not address alcohol, alcohol-free tourist zones or related public health measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": 38,
+      "margin_left": 33,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La defensa de la libertad económica y de la cooperación entre Europa y Estados Unidos apunta a preferir mercados conectados y actividad empresarial, lo que favorece cierta libertad aérea. El material no menciona vuelos cortos ni políticas climáticas de transporte.",
+      "justification_en": "Support for economic freedom and cooperation between Europe and the United States points towards connected markets and business activity, favouring some freedom in air travel. The material does not mention short-haul flights or climate policies for transport.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 39,
+      "margin_left": 33,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa de la economía de mercado y la libertad económica sugiere que FAES no favorecería abolir de forma general una actividad privada como el turismo. No se ofrecen posiciones sobre los límites del turismo, sus impactos sociales o ambientales, ni su gestión.",
+      "justification_en": "Support for a market economy and economic freedom suggests FAES would not favour broadly abolishing a private activity such as tourism. The material gives no positions on tourism limits, its social or environmental effects, or how it should be managed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 18,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La orientación liberal y el apoyo a la libertad económica sugieren cierta preferencia por acuerdos y elección privada, aunque dentro de un marco de derechos. El material no especifica qué garantías legales de consumo turístico defendería ni qué dejaría al contrato.",
+      "justification_en": "Its liberal outlook and support for economic freedom suggest some preference for private agreements and choice, within a framework of rights. The material does not specify which legal protections for tourist consumers it would support or leave to contract.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 42,
+      "margin_left": 31,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa explícita de la economía de mercado y la libertad económica apunta a mantener un sector privado de servicios como el turismo, antes que desmantelarlo para reindustrializar. El material no formula una política sectorial ni compara turismo e industria.",
+      "justification_en": "FAES's explicit support for a market economy and economic freedom points towards retaining a private services sector such as tourism rather than dismantling it to reindustrialise. The material sets out no sectoral policy or comparison between tourism and industry.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    }
+  }
+}

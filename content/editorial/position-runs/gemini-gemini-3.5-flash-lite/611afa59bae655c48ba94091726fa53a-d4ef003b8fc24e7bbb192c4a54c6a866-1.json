@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual provisto no contiene referencias ni debates específicos sobre patentes farmacéuticas o propiedad intelectual médica, ya que la entidad se centró en la transición política y la redacción constitucional en la época de los ochenta. Por consiguiente, la ubicación en este eje se infiere de manera neutral a partir de la ideología centrista general de la organización, situando la estimación en el punto medio exacto con una alta incertidumbre debido a la total ausencia de datos documentales concretos sobre esta materia en los textos analizados.",
+      "justification_en": "The provided factual material contains no specific references or debates regarding pharmaceutical patents or medical intellectual property, as the entity focused primarily on the political transition and constitutional drafting during the eighties. Consequently, the position on this axis is inferred neutrally from the organization's general centrist ideology, placing the estimation at the exact midpoint with high uncertainty due to the total absence of concrete documentary data on this matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los documentos facilitados sobre el partido y coalición política en el periodo histórico correspondiente detallan su papel en el gobierno y la transición democrática, pero omiten cualquier debate o postura formal sobre la privatización o exclusividad en la gestión sanitaria. Al carecer de fuentes específicas en este ámbito, se adopta una posición neutral y equidistante en el eje, reflejando la indefinición documental con un margen de incertidumbre amplio que abarca todo el espectro.",
+      "justification_en": "The provided documents regarding the political party and coalition during the corresponding historical period detail its role in government and the democratic transition, but omit any debate or formal stance on privatization or exclusivity in healthcare management. Lacking specific sources in this area, a neutral and equidistant position is adopted on the axis, reflecting the documentary vagueness with a wide margin of uncertainty spanning the entire spectrum.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    }
+  }
+}

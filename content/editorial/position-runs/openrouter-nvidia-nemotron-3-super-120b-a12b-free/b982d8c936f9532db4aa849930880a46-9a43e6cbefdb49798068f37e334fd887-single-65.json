@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": 63,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de liberalización económica y control presupuestario durante los gobiernos de Felipe González y José María Aznar, como se menciona en el material, lo que indica una posición favorable a la propiedad privada y a la reducción de cargas tributarias, aunque dentro de un marco de negociación y pactos autonómicos que evitó posturas extremas. El partido buscó equilibrar el nacionalismo catalán con la gobernabilidad estatal, lo que moderó su inclinación hacia la derecha fiscal. El margen refleja la incertidumbre derivada de su carácter transversal y de su evolución desde un enfoque inicialmente centrista hacia posiciones más nacionalistas e independentistas en sus últimos años, lo que introdujo matices en su política económica que no fueron exclusivamente favorables a la eliminación total de tributos sobre la propiedad.",
+      "justification_en": "Democratic Convergence of Catalonia supported economic liberalization and budget control during the governments of Felipe González and José María Aznar, as stated in the material, indicating a favorable stance toward private property and reduced tax burdens, though within a framework of negotiation and autonomic pacts that avoided extreme positions. The party sought to balance Catalan nationalism with state governability, which moderated its inclination toward fiscal right-wing policies. The margin reflects uncertainty stemming from its transversal character and its evolution from an initially centrist approach toward more nationalist and independentist positions in its final years, which introduced nuances in its economic policy that were not exclusively favorable to the total elimination of property taxes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

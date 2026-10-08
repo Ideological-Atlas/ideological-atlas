@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido nacionalista catalán y liberal, pero no documenta una postura sobre neutralidad de la red, priorización del tráfico o filtrado de contenidos. Esa orientación general no permite inferir con seguridad una preferencia concreta; por ello la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party, but does not document a position on net neutrality, traffic prioritization, or content filtering. That general orientation does not support a reliable inference about a specific preference, so the position is centred and the margin is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

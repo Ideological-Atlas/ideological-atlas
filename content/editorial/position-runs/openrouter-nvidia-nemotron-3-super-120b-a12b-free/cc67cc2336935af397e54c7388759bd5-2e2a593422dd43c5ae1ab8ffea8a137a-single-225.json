@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0de03c224ff346f4b5a15582d2b9180f": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende un modelo de autonomía y progresismo que incluye políticas sociales orientadas al bienestar colectivo, como el apoyo a la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una inclinación hacia medidas de cohesión social plutôt que hacia la absoluta libertad civil individualista. No apoya el servicio social obligatorio para jóvenes, pero sí impulsa intervenciones públicas en materia de derechos y protección social, lo que la posiciona en el lado izquierdo del eje sin llegar al extremo. La evidencia proviene de su evolución progresista mencionada en el material.",
+      "justification_en": "The Canarian Coalition supports an autonomist and progressive model that includes social policies oriented toward collective welfare, such as backing the euthanasia law and the 'only yes means yes' law, indicating a leaning toward social cohesion measures rather than absolute individual civil liberty. It does not support mandatory youth social service, but promotes public intervention in rights and social protection, placing it on the left side of the axis without reaching the extreme. The evidence comes from its progressive evolution mentioned in the material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

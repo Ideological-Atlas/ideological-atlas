@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria no tiene posicionamiento documentado respecto a la soberanía de chips ni a la dependencia del mercado global de semiconductores, ya que su ideología y actividades se centran en la autonomía canaria dentro de España, asuntos territoriales y progresismo social, sin referencias a políticas industriales o tecnológicas relacionadas con la producción de semiconductores. Su enfoque es político-institucional y no económico-tecnológico en ese ámbito específico.",
+      "justification_en": "The Canarian Coalition has no documented stance on chip sovereignty or dependence on the global semiconductor market, as its ideology and activities focus on Canarian autonomy within Spain, territorial affairs, and social progressivism, without references to industrial or technological policies related to semiconductor production. Its focus is political-institutional, not economic-technological in this specific area.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

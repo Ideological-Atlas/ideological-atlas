@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Aunque hubo casos de corrupción como el Caso Palau que afectaron a dirigentes del partido, no hubo inhabilitación política perpetua aplicada al partido como entidad ni a sus líderes principales como Jordi Pujol o Artur Mas, quienes mantuvieron actividad política tras los escándalos y fueron permitidos para reincorporarse en nuevas formaciones como el PDeCAT y Junts per Catalunya, lo que indica una postura permisiva hacia la reinserción política tras controversias.",
+      "justification_en": "Although corruption cases such as the Palau affair affected party officials, there was no permanent political disqualification imposed on the party as an entity or on its main leaders like Jordi Pujol or Artur Mas, who continued political activity after the scandals and were allowed to re-enter politics through new formations like PDeCAT and Junts per Catalunya, indicating a permissive stance toward political reintegration following controversies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

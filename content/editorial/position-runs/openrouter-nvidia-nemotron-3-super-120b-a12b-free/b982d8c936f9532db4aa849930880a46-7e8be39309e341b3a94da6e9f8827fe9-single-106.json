@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "89b207303f994df386b626010967374a": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en el gobierno con el PSOE (1982-1996) y el PP (1996-2004), CDC apoyó políticas de defensa que priorizaron la cooperación dentro de la OTAN y la integración europea, sin abrazar ni el libre comercio sin restricciones de armas ni el embargo total. Su posición reflejó un equilibrio entre la autonomía catalana y la lealtad al Estado español, favoreciendo acuerdos que permitieran exportaciones controladas bajo marcos internacionales, como se observa en su apoyo a la financiación autonómica y la cooperación en defensa durante los gobiernos de González y Aznar, sin evidencia de promoción de exportaciones sin límites ni de defensa de un embargo absoluto.",
+      "justification_en": "During its periods in government with the PSOE (1982-1996) and the PP (1996-2004), CDC supported defence policies that prioritised cooperation within NATO and European integration, without embracing either unrestricted arms exports or a total arms embargo. Its stance reflected a balance between Catalan autonomy and loyalty to the Spanish State, favouring agreements allowing controlled exports under international frameworks, as seen in its support for autonomic financing and defence cooperation under González and Aznar, with no evidence of promoting unlimited arms exports or advocating an absolute embargo.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña mostró una postura moderada y progresista en política económica durante su hegemonía, apoyando medidas de gasto público y cohesión social dentro del marco autonómico, como el desarrollo de la financiación autonómica iniciada con los gobiernos socialistas y el respaldo a políticas de gasto para infraestructuras y servicios públicos, lo que indica una inclinación hacia intervenciones estatales más que hacia su eliminación, aunque sin llegar a defender una renta universal explícita. La evidencia no muestra un apoyo explícito a la renta universal ni una rechazo total a las ayudas estatales, sino una posición intermedia con tendencia a favorecer cierta intervención pública para el desarrollo catalán.",
+      "justification_en": "Democratic Convergence of Catalonia demonstrated a moderate and progressive stance in economic policy during its hegemony, supporting public spending and social cohesion measures within the autonomous framework, such as the development of autonomous financing initiated under socialist governments and backing policies for public investment in infrastructure and services, indicating an inclination toward state intervention rather than its elimination, though without explicitly advocating for a universal basic income. The evidence does not show explicit support for universal income nor total rejection of state aid, but rather an intermediate position with a tendency to favor public intervention for Catalan development.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

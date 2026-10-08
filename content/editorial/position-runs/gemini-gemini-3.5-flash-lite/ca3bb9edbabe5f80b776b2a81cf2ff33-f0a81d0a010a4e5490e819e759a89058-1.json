@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes encabezados por José María Aznar, la política económica se orientó decididamente hacia la desregulación, la liberalización de los mercados y la privatización de empresas públicas, lo que refleja una marcada inclinación hacia la libertad de empresa y de comercio. Aunque el material aportado no menciona de manera específica leyes sobre la publicidad de alimentos nocivos, el enfoque general de sus mandatos favoreció la libre iniciativa privada y el dinamismo del mercado por encima del intervencionismo estatal. El margen de incertidumbre responde a que el gobierno centró sus reformas en los sectores macroeconómicos y en el cumplimiento de los criterios de convergencia europea, sin un debate explícito sobre la restricción publicitaria en materia alimentaria.",
+      "justification_en": "During the cabinets led by José María Aznar, economic policy was decisively oriented toward deregulation, market liberalization, and the privatization of state-owned enterprises, reflecting a strong inclination toward business and commercial freedom. Although the provided material does not explicitly mention laws regarding the advertising of harmful foods, the overall focus of his administration favored private initiative and market dynamism over state intervention. The uncertainty margin reflects the fact that the government concentrated its reforms on macroeconomic sectors and European convergence criteria without an explicit debate on food advertising restrictions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 42,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El período de los gobiernos de José María estuvo caracterizado por una profunda desregulación económica, la privatización de compañías estatales y el fomento de la liberalización de los mercados, principios alineados con una menor intervención del Estado en las actividades comerciales y de ocio. Si bien los textos aportados no abordan de forma concreta los mecanismos de azar ni las cajas de botín en los videojuegos —fenómenos tecnológicos posteriores—, la coherencia ideológica general del período apunta hacia la defensa de la libertad comercial y el libre mercado frente a nuevas prohibiciones administrativas. El margen elegido refleja la prudencia derivada de que la administración no se pronunció sobre este sector de entretenimiento digital específico.",
+      "justification_en": "The period of José María Aznar's governments was characterized by deep economic deregulation, the privatization of state companies, and the promotion of market liberalization, principles aligned with reduced state intervention in commercial and leisure activities. Although the provided texts do not specifically address gambling mechanisms or loot boxes in video games —later technological phenomena—, the general ideological coherence of the period points toward the defense of commercial freedom and the free market over new administrative bans. The chosen margin reflects the caution derived from the fact that the administration did not rule on this specific digital entertainment sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

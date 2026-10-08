@@ -1,5 +1,6 @@
+import re
 import time
-import uuid as uuid_module
+import unicodedata
 from typing import Any
 
 from app.core.security import hash_password
@@ -61,12 +62,49 @@ def to_public_user(user: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def generate_unique_username() -> str:
-    for _ in range(20):
-        candidate = uuid_module.uuid4().hex[:10]
+def _normalize_username_part(value: str) -> str:
+    ascii_value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]", "", ascii_value.lower())
+
+
+def _username_parts(email: str, first_name: str, last_name: str, auth_provider: str) -> list[str]:
+    if auth_provider == "google" and (first_name.strip() or last_name.strip()):
+        source_parts = [first_name, last_name]
+    else:
+        local_part = email.partition("@")[0].split("+", 1)[0]
+        source_parts = re.split(r"[._-]+", local_part)
+
+    return [part for part in (_normalize_username_part(value) for value in source_parts) if part]
+
+
+def _username_candidates(
+    email: str, first_name: str, last_name: str, auth_provider: str
+) -> list[str]:
+    parts = _username_parts(email, first_name, last_name, auth_provider)
+    if not parts:
+        return ["user"]
+
+    candidates = ["".join(parts)]
+    if len(parts) > 1:
+        candidates.extend((f"{parts[0][0]}{parts[-1]}", parts[0], parts[-1]))
+    return list(dict.fromkeys(candidates))
+
+
+def generate_unique_username(
+    email: str, first_name: str = "", last_name: str = "", auth_provider: str = "internal"
+) -> str:
+    candidates = _username_candidates(email, first_name, last_name, auth_provider)
+    for candidate in candidates:
         if not get_by_username(candidate):
             return candidate
-    return uuid_module.uuid4().hex[:16]
+
+    base = candidates[0]
+    suffix = 2
+    while True:
+        candidate = f"{base}{suffix}"
+        if not get_by_username(candidate):
+            return candidate
+        suffix += 1
 
 
 def get_by_uuid(user_uuid: str) -> dict[str, Any] | None:
@@ -115,7 +153,12 @@ def create_user(
     is_active: bool = True,
 ) -> dict[str, Any]:
     user_uuid = new_uuid()
-    identifier = username or generate_unique_username()
+    identifier = username or generate_unique_username(
+        email=email,
+        first_name=first_name,
+        last_name=last_name,
+        auth_provider=auth_provider,
+    )
     created = _now()
     verification_uuid = None if is_verified else new_uuid()
 

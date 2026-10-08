@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 0,
+      "margin_left": 85,
+      "margin_right": 85,
+      "provenance": "family",
+      "justification_es": "El material caracteriza al partido como de extrema derecha y nacionalismo identitario, pero no recoge propuestas sobre subvenciones agrícolas condicionadas al medio ambiente ni sobre su eliminación. Esa identidad no basta para deducir una preferencia concreta; mantengo el punto central y un margen amplio en ambos sentidos por falta de evidencia sectorial.",
+      "justification_en": "The material describes the party as far right and identitarian nationalist, but gives no proposals on environmentally conditioned agricultural subsidies or their removal. That identity alone does not support a specific preference; I use the midpoint and allow a wide margin in both directions because sector-specific evidence is absent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

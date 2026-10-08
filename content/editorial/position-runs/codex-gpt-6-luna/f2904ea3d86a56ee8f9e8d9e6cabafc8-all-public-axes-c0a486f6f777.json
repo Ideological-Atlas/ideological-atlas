@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "66ca39db51095cf3add58b1e172a033e",
+  "entity_uuid": "f2904ea3d86a56ee8f9e8d9e6cabafc8",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": -8,
+      "margin_left": 38,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Hezbolá mantiene una amplia red de servicios sociales, pero el material no indica si condicionaría prestaciones a trabajar. Su carácter islamista y su práctica de asistencia comunitaria permiten inferir, con poca seguridad, cierta preferencia por combinar apoyo social y deberes individuales; la postura concreta queda abierta.",
+      "justification_en": "Hezbollah maintains a broad social services network, but the material does not say whether it would condition benefits on work. Its Islamist character and community assistance allow a low confidence inference of some preference for combining social support with individual duties; its specific position remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -16,
+      "margin_left": 42,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no documenta una política de ayudas por nacimiento. La orientación islamista y la organización de servicios para su comunidad permiten inferir una posible simpatía por apoyar a las familias, aunque no prueban que Hezbolá prefiera incentivos específicos; por ello la incertidumbre es amplia.",
+      "justification_en": "The material documents no policy on birth grants. Its Islamist orientation and provision of services for its community allow a possible inference of sympathy for supporting families, but do not establish that Hezbollah prefers specific birth incentives; uncertainty is therefore broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen propuestas de Hezbolá sobre pensiones ni una preferencia equivalente a la regla británica de actualización. Su red de servicios sociales ofrece solo una pista general favorable al apoyo comunitario, insuficiente para decidir entre proteger más las pensiones o limitar su actualización.",
+      "justification_en": "The sources describe no Hezbollah proposals on pensions or preference equivalent to the British uprating rule. Its social services network offers only a general clue in favour of community support, which is insufficient to decide between stronger pension protection and limiting uprating.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 17,
+      "margin_left": 43,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "No consta una postura sobre el crecimiento de las pensiones. La amplia red social de Hezbolá y su énfasis en prestar servicios a su comunidad permiten inferir una inclinación débil hacia sostener el poder adquisitivo, pero no revelan cuánto gasto o actualización respaldaría.",
+      "justification_en": "No position on pension growth is documented. Hezbollah's extensive social network and emphasis on providing services to its community allow a weak inference in favour of sustaining purchasing power, but do not show how much spending or uprating it would support.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no aborda la regulación de servicios turísticos ni las garantías de consumo. La participación de Hezbolá en la política y su red de servicios sociales no permiten trasladar una preferencia concreta a este ámbito; la posición queda centrada por falta de indicios y con incertidumbre amplia.",
+      "justification_en": "The material does not address tourism services regulation or consumer guarantees. Hezbollah's participation in politics and its social services network do not establish a specific preference in this area; the position remains centred for lack of evidence, with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 26,
+      "margin_left": 42,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "No se documenta una propuesta de Hezbolá sobre el régimen jurídico de la violencia de pareja. Su identidad islamista permite inferir, con cautela, una inclinación hacia normas sociales tradicionales y menor énfasis en marcos diferenciados por sexo; el material no permite afirmar una política específica.",
+      "justification_en": "No Hezbollah proposal on the legal treatment of intimate partner violence is documented. Its Islamist identity permits a cautious inference of a tilt toward traditional social norms and less emphasis on sex-specific frameworks; the material does not establish a specific policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -4,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes no explican qué procedimiento de desalojo preferiría Hezbolá. Su condición de movimiento armado con influencia política puede sugerir cierta inclinación hacia la autoridad ejecutiva, pero no acredita una postura sobre garantías procesales en disputas de vivienda; la incertidumbre es elevada.",
+      "justification_en": "The sources do not explain which eviction procedure Hezbollah would prefer. Its status as an armed movement with political influence may suggest some tilt toward executive authority, but does not establish a position on procedural safeguards in housing disputes; uncertainty is high.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -9,
+      "margin_left": 45,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material describe una organización armada y su participación en conflictos, pero no una postura sobre el equipo policial para dispersar manifestaciones. Su énfasis en la resistencia y la capacidad coercitiva permite inferir débilmente más tolerancia al uso de la fuerza; no demuestra apoyo a medios policiales concretos.",
+      "justification_en": "The material describes an armed organization and its participation in conflicts, but no position on police equipment for dispersing demonstrations. Its emphasis on resistance and coercive capacity weakly suggests greater tolerance of force; this does not establish support for particular police methods.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -18,
+      "margin_left": 43,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No hay una postura documentada sobre la responsabilidad civil personal de agentes públicos. La estructura armada de Hezbolá y su influencia en instituciones estatales permiten inferir una inclinación limitada a proteger la autoridad y sus agentes, aunque no bastan para atribuirle una propuesta de inmunidad amplia.",
+      "justification_en": "No documented position addresses personal civil liability for public officers. Hezbollah's armed structure and influence in state institutions permit a limited inference in favour of protecting authority and its agents, though they do not establish support for broad immunity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 54,
+      "margin_left": 28,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "Hezbolá participa en la política libanesa, concurre mediante un bloque parlamentario y ha formado parte de gobiernos de unidad nacional. Esa actividad permite inferir preferencia por una selección con base electoral y representativa frente a la designación puramente técnica, aunque las fuentes no especifican cómo elegiría el poder ejecutivo.",
+      "justification_en": "Hezbollah participates in Lebanese politics, acts through a parliamentary bloc, and has taken part in national unity governments. This activity supports an inference favouring electoral and representative selection over purely technical appointment, though the sources do not specify how it would select the executive.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La participación electoral de Hezbolá está documentada, pero no hay información sobre la edad mínima para votar. Su actividad como partido parlamentario no determina si apoyaría ampliar o restringir el electorado por edad; por ello la inferencia se mantiene cerca del centro y con incertidumbre amplia.",
+      "justification_en": "Hezbollah's electoral participation is documented, but there is no information about the minimum voting age. Its activity as a parliamentary party does not determine whether it would expand or restrict the electorate by age; the inference therefore stays near the centre with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 31,
+      "margin_left": 38,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No se documenta una respuesta presupuestaria de Hezbolá ante una recesión. Su amplia red de servicios sociales y la influencia del modelo político iraní permiten inferir cierta disposición a sostener el gasto público, aunque no revelan sus prioridades fiscales ni su respuesta concreta a una crisis.",
+      "justification_en": "No Hezbollah fiscal response to a recession is documented. Its broad social services network and the influence of Iran's political model allow an inference of some willingness to sustain public spending, though they reveal neither its fiscal priorities nor its specific response to a crisis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes no contienen una postura sobre gravar los ingresos por alquiler. La actividad política de Hezbolá y su red social no permiten inferir con fundamento una preferencia sobre la tributación de propietarios; la posición queda cerca del centro por falta de evidencia específica y conserva un margen amplio.",
+      "justification_en": "The sources contain no position on taxing rental income. Hezbollah's political activity and social network do not support a grounded inference about its preference on landlord taxation; the position stays near the centre for lack of specific evidence and retains a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 8,
+      "margin_left": 43,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No aparece una propuesta de Hezbolá sobre impuestos a los beneficios empresariales. Su modelo político de inspiración iraní y su red social podrían ser compatibles con financiar servicios mediante ingresos públicos, pero no demuestran apoyo a gravámenes empresariales elevados; la incertidumbre es considerable.",
+      "justification_en": "No Hezbollah proposal on corporate profit taxes appears in the material. Its Iran-inspired political model and social network could be compatible with funding services through public revenue, but do not establish support for high business taxes; uncertainty is substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 68,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El manifiesto de Hezbolá rechaza la influencia occidental y caracteriza su lucha como resistencia frente a poderes externos; las fuentes no mencionan el Sáhara Occidental. Ese marco anticolonial permite inferir simpatía por una solución que incluya la autodeterminación, aunque no demuestra una postura declarada sobre la independencia saharaui.",
+      "justification_en": "Hezbollah's manifesto rejects Western influence and frames its struggle as resistance to external powers; the sources do not mention Western Sahara. This anti-colonial framework permits an inference of sympathy for a self-determination process, though it does not establish a declared position on Sahrawi independence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -4,
+      "margin_left": 42,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no describe políticas de financiación deportiva. La existencia de una extensa red de servicios sociales permite inferir una posible aceptación de provisión colectiva y apoyo público, pero no permite saber si Hezbolá trasladaría esa lógica al deporte; la postura queda cerca del centro.",
+      "justification_en": "The material describes no sports funding policies. The existence of an extensive social services network allows a possible inference of acceptance of collective provision and public support, but does not show whether Hezbollah would extend that approach to sport; its position stays near the centre.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 16,
+      "margin_left": 40,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura sobre adquirir nacionalidad por nacimiento o ascendencia. Hezbolá se presenta como una organización política libanesa con base comunitaria, rasgo que permite inferir una débil preferencia por vínculos de pertenencia heredados, pero no una propuesta concreta de ciudadanía.",
+      "justification_en": "No position on citizenship by birth or ancestry is documented. Hezbollah presents itself as a Lebanese political organization with a community base, a feature that allows a weak inference favouring inherited ties of belonging, but not a specific citizenship proposal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 41,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la lengua de enseñanza ni una disputa entre lengua regional y estatal. La identidad libanesa y el uso del árabe en la denominación y comunicación del movimiento no aclaran qué lengua priorizaría en la escuela; no hay base suficiente para alejarse del centro.",
+      "justification_en": "The sources do not address the language of instruction or a dispute between regional and state languages. Lebanese identity and the use of Arabic in the movement's name and communications do not show which language it would prioritise in schools; there is insufficient basis to move from the centre.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -32,
+      "margin_left": 34,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "Hezbolá mantiene una red amplia de servicios sociales, incluidos hospitales, según el material en inglés. Esa provisión permite inferir cierta preferencia por facilitar el acceso sanitario sin barreras de pago directo, aunque no se documenta su postura sobre copagos ni el modo de financiar la atención.",
+      "justification_en": "Hezbollah maintains a broad social services network, including hospitals, according to the English material. This provision allows an inference of some preference for healthcare access without direct payment barriers, though its position on co-payments and how to fund care is not documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -39,
+      "margin_left": 35,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El manifiesto actualizado de Hezbolá se opone al sectarismo político y busca ampliar la unidad nacional, y el grupo tiene apoyo en zonas cristianas además de su base chií. Estos rasgos apuntan a incluir a comunidades distintas, aunque no acreditan una política de igualdad jurídica en todos los ámbitos.",
+      "justification_en": "Hezbollah's updated manifesto opposes political sectarianism and seeks broader national unity, and the group has support in Christian areas as well as its Shia base. These features point toward including different communities, though they do not establish a policy of legal equality in every area.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 65,
+      "margin_left": 28,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material no aborda el reconocimiento registral de cambios de género. La orientación islamista de Hezbolá permite inferir una postura socialmente conservadora y, por tanto, mayor receptividad a requisitos médicos, pero las fuentes no describen una política sobre identidad de género; la incertidumbre sigue siendo amplia.",
+      "justification_en": "The material does not address civil registration of gender changes. Hezbollah's Islamist orientation permits an inference of social conservatism and thus greater receptivity to medical requirements, but the sources describe no policy on gender identity; uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -19,
+      "margin_left": 41,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No se documenta una postura sobre la obligación de trato no discriminatorio en servicios abiertos al público. La orientación islamista y conservadora permite inferir cierta preferencia por la autonomía de proveedores en cuestiones de valores, pero no prueba que Hezbolá apoye discriminar en la prestación de servicios.",
+      "justification_en": "No position is documented on duties of non-discriminatory treatment in publicly offered services. Hezbollah's Islamist and conservative orientation permits an inference of some preference for provider autonomy on matters of values, but does not show that it supports discrimination in service provision.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hezbollah",
+        "https://es.wikipedia.org/wiki/Hezbolá"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El Partido Comunista de España se define como un proyecto revolucionario enfocado en la superación del sistema capitalista y la construcción del socialismo, defendiendo históricamente los intereses de la clase trabajadora y la ampliación de los derechos sociales y económicos frente al liberalismo económico. Esta postura se alinea plenamente con el polo favorable a la intervención estatal y la protección social amplia, como reflejan sus estatutos y su trayectoria en la política española. El margen se debe a que la fuente no detalla una propuesta específica sobre la nomenclatura exacta del subsidio permanente pero sí sobre la redistribución y el papel protector del Estado.",
+      "justification_en": "The Communist Party of Spain defines itself as a revolutionary project focused on overcoming the capitalist system and building socialism, historically defending the interests of the working class and the expansion of social and economic rights against economic liberalism. This stance aligns fully with the pole favoring state intervention and broad social protection, as reflected in its statutes and its trajectory in Spanish politics. The margin is due to the source not detailing a specific proposal on the exact nomenclature of the permanent subsidy but rather on redistribution and the protective role of the state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain",
+        "http://www.pce.es"
+      ]
+    }
+  }
+}

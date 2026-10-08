@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos socialistas de la etapa democrática, el sistema educativo mantuvo y reguló la enseñanza privada concertada para garantizar la escolarización universal, priorizando el refuerzo de la red pública pero sin plantear la eliminación de esta modalidad subvencionada. Esto sitúa la política educativa en una postura intermedia de apoyo principal a la red pública pero de convivencia con la concertada, distando de los extremos del cheque escolar universal o de la supresión de la escuela concertada. El margen refleja las tensiones presupuestarias y los debates ideológicos internos sobre la financiación de centros privados.",
+      "justification_en": "During the socialist governments of the democratic period, the educational system maintained and regulated state-subsidized private education to ensure universal schooling, prioritizing the strengthening of the public network without proposing the elimination of this subsidized modality. This places educational policy in an intermediate stance of primary support for the public network while coexisting with subsidized private schools, far from the extremes of a universal voucher or the abolition of subsidized schools. The margin reflects budgetary tensions and internal ideological debates regarding the funding of private centers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La política lingüística y educativa del periodo impulsó la normalización de las lenguas cooficiales en las respectivas comunidades autónomas, al tiempo que el castellano se mantuvo como la lengua vehicular predominante y nacional en todo el territorio del Estado conforme al marco constitucional. No se impusieron clases obligatorias en un idioma ajeno al territorio ni se restringió la enseñanza al único idioma nacional de forma absoluta en las autonomías con lengua propia, situando la práctica gubernamental en un punto de equilibrio descentralizado. El margen abarca la diversidad de desarrollos normativos autonómicos.",
+      "justification_en": "The linguistic and educational policy of the period promoted the normalization of co-official languages in the respective autonomous communities, while Castilian remained the predominant and national vehicular language throughout the state territory according to the constitutional framework. Mandatory classes in a foreign language were not imposed, nor was education restricted exclusively to the national language in autonomies with their own language, placing governmental practice at a decentralized equilibrium point. The margin covers the diversity of regional regulatory developments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    }
+  }
+}

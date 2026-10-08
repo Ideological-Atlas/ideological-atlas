@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de liberalización económica y control presupuestario durante los gobiernos de Felipe González y José María Aznar, incluyendo medidas que facilitaron la adopción del euro y la reforma de la financiación autonómica, lo que refleja una inclinación hacia la privatización y la eficiencia de mercado sin llegar a posturas de privatización total. La justificación se basa en su colaboración con ambos partidos mayoritarios para formar gobierno y su apoyo a reformas estructurales orientadas a la estabilidad fiscal y la integración europea. El margen izquierdo refleja la ambigüedad en su discurso inicial de carácter transversal y su base nacionalista, que podía incluir simpatías por cierto control público estratégico, mientras que el margen derecho permite espacio por su respaldo explícito a políticas de liberalización y disciplina presupuestaria.",
+      "justification_en": "Democratic Convergence of Catalonia supported economic liberalization and budgetary control under Felipe González and José María Aznar, including measures that facilitated euro adoption and autonomous financing reform, reflecting a leaning toward privatization and market efficiency without advocating total privatization. This is based on its cooperation with both major parties to form government and its backing of structural reforms aimed at fiscal stability and European integration. The left margin reflects ambiguity in its early transversal discourse and nationalist base, which could allow for some sympathy toward strategic public control, while the right margin allows room for its explicit support of liberalization and fiscal discipline policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

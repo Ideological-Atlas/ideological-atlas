@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido nacionalista catalán y liberal, de carácter transversal y con sectores desde la izquierda hasta la derecha, pero no documenta una postura sobre tramitar solicitudes de asilo fuera del país o exclusivamente en suelo nacional. Su perfil general no permite inferir una preferencia clara en este asunto; por ello la posición queda centrada y el margen es amplio.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party with a broad, cross-spectrum character, but documents no position on processing asylum claims outside the country or exclusively on national soil. Its general profile does not support a clear inference on this issue, so the position is centred and the uncertainty margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

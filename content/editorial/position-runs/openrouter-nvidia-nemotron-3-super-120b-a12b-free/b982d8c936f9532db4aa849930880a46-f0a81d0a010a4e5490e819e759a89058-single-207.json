@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democràtica de Catalunya mostró una posición moderada en materia de propiedad intelectual, apoyando políticas de liberalización económica y adaptación tecnológica sin promover una protección absoluta ni una desregulación total, como se observa en su colaboración con gobiernos tanto socialistas como del PP para avanzar en la integración europea y la adopción del euro, lo que implicó equilibrios entre innovación y derechos de propiedad.",
+      "justification_en": "Democratic Convergence of Catalonia held a moderate stance on intellectual property, supporting economic liberalization and technological adaptation without advocating for absolute protection or total deregulation, as seen in its cooperation with both socialist and PP governments to advance European integration and euro adoption, which required balancing innovation and property rights.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -15,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes presididos por Felipe González, la política farmacéutica y de patentes se enmarcó dentro de los estándares habituales de la Comunidad Europea, sin proponer la abolición de la propiedad intelectual ni tampoco establecer patentes perpetuas, apostando por la modernización económica sin rupturas radicales con el marco de propiedad industrial occidental. El margen refleja la ausencia de un debate directo sobre la perpetuidad o abolición radical de los derechos intelectuales médicos en el periodo estudiado.",
+      "justification_en": "During the cabinets led by Felipe González, pharmaceutical and patent policy was framed within the usual standards of the European Community, without proposing the abolition of intellectual property nor establishing perpetual patents, opting for economic modernization without radical breaks with the Western industrial property framework. The margin reflects the absence of a direct debate on the perpetuity or radical abolition of medical intellectual rights in the studied period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El programa de gobierno del Partido Socialista Obrero Español en dicho periodo incluyó la universalización de la sanidad pública como uno de sus pilares fundamentales para lograr una sociedad más justa e igualitaria, consolidando un sistema de titularidad y gestión mayoritariamente pública frente a modelos de privatización total o aseguramiento privado. El margen de incertidumbre contempla que se mantuvieron conciertos y servicios complementarios con el sector privado en determinados ámbitos sanitarios.",
+      "justification_en": "The government program of the Spanish Socialist Workers' Party during that period included the universalization of public healthcare as one of its fundamental pillars to achieve a fairer and more egalitarian society, consolidating a system of predominantly public ownership and management against models of total privatization or private insurance. The margin of uncertainty accounts for the fact that agreements and complementary services with the private sector were maintained in certain healthcare areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    }
+  }
+}

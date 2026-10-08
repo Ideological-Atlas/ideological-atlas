@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-import { api, firstAxis, firstIdeologyUuid, registerAndVerify } from '../helpers/api';
+import { api, firstAxis, registerAndVerify } from '../helpers/api';
 import { loginViaUi } from '../helpers/session';
 
 test.describe('Atlas and affinity', () => {
@@ -13,10 +13,10 @@ test.describe('Atlas and affinity', () => {
     await expect(page.locator('body')).toContainText(/Atlas Ideológico/i, { timeout: 20_000 });
   });
 
-  test('saved answers are reflected in the affinity with an ideology', async ({ page }) => {
+  test('saved answers are reflected in a published profile comparison', async ({ page }) => {
     const credentials = await registerAndVerify('ui-affinity');
     const { axisUuid } = await firstAxis();
-    const ideologyUuid = await firstIdeologyUuid();
+    const profiles = await api<Array<{ uuid: string }>>('/api/profiles/');
 
     await api(`/api/answers/axis/${axisUuid}/`, {
       method: 'POST',
@@ -25,7 +25,7 @@ test.describe('Atlas and affinity', () => {
     });
 
     await loginViaUi(page, credentials.email, credentials.password);
-    await page.goto(`/es/encyclopedia/${ideologyUuid}/definitions`);
+    await page.goto(`/es/profiles/${profiles[0].uuid}`);
 
     await expect(page.locator('body')).toContainText(/%/, { timeout: 20_000 });
   });

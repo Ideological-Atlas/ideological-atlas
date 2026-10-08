@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha defendido políticas de acogida hacia migrantes, especialmente en el contexto de la llegada de personas en situación de vulnerabilidad a las costas canarias, apoyando medidas de integración y cooperación internacional, aunque sin promover una apertura total ni eliminar todos los controles fronterizos, lo que refleja una posición intermedia pero inclinada hacia la apertura.",
+      "justification_en": "The Canarian Coalition has supported welcoming policies toward migrants, particularly in the context of arrivals in vulnerable situations to the Canary Islands’ coasts, backing integration measures and international cooperation, without advocating for total open borders or removing all controls, reflecting an intermediate but openness-leaning position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas de descentralización y autogobierno, lo que implica una gestión más directa de los recursos insulares, pero no ha rechazado expresamente la colaboración privada en infraestructuras cuando se ha presentado como necesaria para el desarrollo de las islas, manteniendo una postura pragmática que favorece lo público pero permite lo mixto bajo control institucional.",
+      "justification_en": "The Canarian Coalition has supported decentralization and self-government measures, implying more direct insular management of resources, but has not explicitly rejected private collaboration in infrastructures when presented as necessary for island development, maintaining a pragmatic stance favoring public control while allowing mixed models under institutional oversight.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

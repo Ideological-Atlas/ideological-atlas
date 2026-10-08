@@ -1,0 +1,44 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no contiene información sobre la posición del CDS respecto al futuro político del Sáhara Occidental, por lo que se infiere una postura neutral basada en su carácter centrista y su época como partido político activo durante los años ochenta y noventa, cuando el tema no era central en su agenda.",
+      "justification_en": "The material does not contain information about the CDS's position on the political future of Western Sahara, so a neutral stance is inferred based on its centrist character and its activity during the eighties and nineties, when the issue was not central to its agenda.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una política exterior más independiente y menos dependiente de Estados Unidos, como se menciona en el material en inglés donde Suárez abogó por una política exterior más independiente, lo que indica una posición entre el aislacionismo y el intervencionismo, pero más cercana a una postura moderada y crítica de la dependencia externa, sin llegar al aislamiento total.",
+      "justification_en": "The CDS advocated for a more independent foreign policy and less dependence on the United States, as mentioned in the English material where Suárez advocated for a more independent foreign policy, indicating a position between isolationism and interventionism, but closer to a moderate stance critical of external dependence, without reaching total isolation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El CDS fue miembro del Grupo Liberal y Reformista en el Parlamento Europeo y de la Internacional Liberal, lo que refleja su compromiso con la integración europea y su oposición a salidas unilaterales o inmediatas de la UE, favoreciendo invece acuerdos y negociaciones dentro del marco comunitario, como se desprende de su alineación con partidos liberales europeos proeuropeos.",
+      "justification_en": "The CDS was a member of the Liberal Democratic and Reformist Group in the European Parliament and of the Liberal International, reflecting its commitment to European integration and opposition to unilateral or immediate EU exit, favoring instead agreements and negotiations within the EU framework, as inferred from its alignment with pro-European liberal parties.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    }
+  }
+}

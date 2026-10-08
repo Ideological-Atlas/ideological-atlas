@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El Centro Democrático y Social fue un partido centrista español activo entre 1982 y 2006, cuyo posicionamiento ideológico se centró en la moderación, el liberalismo progresista y la equidistancia entre los dos grandes bloques políticos. Dado que el eje plantea una dicotomía específica sobre divergencia regulatoria post-Brexit y alineación con estándares industriales de la UE, temas que surgieron décadas después de la existencia del partido y no forman parte de su historial ni de su discurso político documentado, no es posible determinar una postura concreta del CDS sobre esta cuestión. Por tanto, se considera que la entidad no tiene una posición declarada ni documentada en este eje, y se infiere una ubicación neutral basada en su carácter centrista y su época histórica, que no abarcó el periodo del Brexit ni los debates posteriores sobre estándares regulatorios en el Reino Unido.",
+      "justification_en": "The Democratic and Social Centre was a centrist Spanish political party active from 1982 to 2006, with an ideological positioning focused on moderation, progressive liberalism, and equidistance between the two major political blocs. Since the axis presents a specific dichotomy about post-Brexit regulatory divergence and dynamic alignment with EU industrial standards—topics that emerged decades after the party's existence and were not part of its historical record or political discourse—it is not possible to determine a concrete stance of the CDS on this issue. Therefore, the entity is considered to have no declared or documented position on this axis, and a neutral location is inferred based on its centrist character and historical period, which did not encompass the Brexit era or subsequent debates on regulatory standards in the United Kingdom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

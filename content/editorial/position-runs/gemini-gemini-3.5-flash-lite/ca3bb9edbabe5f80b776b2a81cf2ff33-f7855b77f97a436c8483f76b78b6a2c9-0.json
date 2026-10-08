@@ -1,0 +1,65 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El gobierno de José María Aznar impulsó de manera clara una política exterior de fuertes alianzas, especialmente alineando a España con Estados Unidos y la administración de turno tras los atentados de septiembre, alejándose por completo de cualquier aislacionismo y participando en coaliciones internacionales. Se otorga este valor alto hacia las alianzas debido a la intensa diplomacia prooccidental desplegada. El margen estrecho refleja la solidez documental sobre sus relaciones exteriores.",
+      "justification_en": "The government led by José María Aznar clearly promoted a foreign policy of strong alliances, especially by aligning Spain with the United States and its administration following the September attacks, completely moving away from any isolationism and participating in international coalitions. This high value towards alliances is granted due to the intense pro-Western diplomacy deployed. The narrow margin reflects the solid documentation regarding its foreign relations.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante este mandato, el ejecutivo incrementó su implicación en asuntos de defensa y seguridad mediante el despliegue de tropas en escenarios bélicos internacionales, lo que denota un perfil orientado hacia la proyección militar exterior. El valor positivo moderado responde a esta implicación en operaciones globales de defensa junto a socios estratégicos. El margen amplio contempla los debates internos que estas decisiones generaron en la sociedad española.",
+      "justification_en": "During this term, the executive increased its involvement in defense and security matters through the deployment of troops in international wartime scenarios, denoting a profile oriented towards external military projection. The moderate positive value corresponds to this involvement in global defense operations alongside strategic partners. The broad margin reflects the internal debates that these decisions generated within Spanish society.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Aunque el material factual no detalla reformas específicas sobre la formación militar civil obligatoria o su abolición durante estos gabinetes, la orientación general del periodo se enmarca en la profesionalización de las fuerzas armadas y la continuidad de las políticas de defensa vigentes en la etapa democrática. El valor cercano al centro refleja la ausencia de un foco directo en esta materia en los textos analizados. El margen es amplio debido a la inferencia contextual aplicada.",
+      "justification_en": "Although the factual material does not detail specific reforms regarding mandatory civil military training or its abolition during these cabinets, the general orientation of the period is framed within the professionalization of the armed forces and the continuity of defense policies in force during the democratic stage. The value close to the center reflects the absence of a direct focus on this matter in the analyzed texts. The margin is broad due to the applied contextual inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El régimen participó activamente y de manera directa en intervenciones militares en el exterior, respaldando sin ambages las invasiones lideradas por potencias extranjeras en regiones como Afganistán e Irak, lo que sitúa la posición muy cerca del extremo de intervención directa. El valor refleja la contundencia de los despliegues bélicos aprobados por el ejecutivo. El margen reducido se debe a la claridad probatoria de dichos acontecimientos históricos.",
+      "justification_en": "The regime participated actively and directly in external military interventions, unambiguously supporting the invasions led by foreign powers in regions such as Afghanistan and Iraq, which places the position very close to the extreme of direct intervention. The value reflects the forcefulness of the military deployments approved by the executive. The reduced margin is due to the evidential clarity of these historical events.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La política exterior se caracterizó por un fuerte acercamiento y alineamiento con la superpotencia estadounidense y su administración, lo que parte de la crítica pública interpretó como una subordinación diplomática en el plano internacional, aunque desde la óptica gubernamental se trataba de una alianza estratégica preferente. El valor negativo moderado mide esta dependencia táctica de decisiones tomadas en Washington. El margen amplio recoge la divergencia en la interpretación de dicha relación exterior.",
+      "justification_en": "Foreign policy was characterized by a strong rapprochement and alignment with the US superpower and its administration, which part of the public criticism interpreted as diplomatic subordination on the international stage, although from the governmental perspective it was a preferential strategic alliance. The moderate negative value measures this tactical dependence on decisions made in Washington. The wide margin captures the divergence in the interpretation of this foreign relationship.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

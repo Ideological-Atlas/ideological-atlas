@@ -1,0 +1,251 @@
+{
+  "profile_uuid": "a9939d7ee8e8521f9cdde3cdc67dabb6",
+  "entity_uuid": "f287f5458642584eb0b2c21982744f62",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material describe un régimen comunista con racionamiento, pero no especifica si las prestaciones dependían de trabajar. Ese rasgo económico permite una inferencia muy limitada y deja abierta la posibilidad de políticas distintas.",
+      "justification_en": "The material describes a communist regime with rationing, but does not say whether benefits depended on work. That economic feature supports only a very limited inference and leaves room for different policies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No se documentan ayudas específicas por nacimiento ni una política demográfica del gobierno. La orientación comunista del régimen no basta para inferir una postura concreta sobre este tipo de incentivos.",
+      "justification_en": "No specific birth grants or government population policy are documented. The regime's communist orientation alone is not enough to infer a concrete position on this type of incentive.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El eje trata de una regla de pensiones británica y el material no describe decisiones cubanas comparables sobre su actualización. La información disponible no permite trasladar una postura concreta a esa disyuntiva.",
+      "justification_en": "This axis concerns a British pension rule, and the material describes no comparable Cuban decisions on uprating. The available information does not support transferring a concrete position to that choice.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -34,
+      "margin_left": 30,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La alineación comunista y la economía sostenida en gran medida por subsidios soviéticos son compatibles con una protección pública de las pensiones, pero no se aporta una regla de actualización ni evidencia de crecimiento por encima de los precios.",
+      "justification_en": "Communist alignment and an economy largely supported by Soviet subsidies are consistent with public pension protection, but no uprating rule or evidence of increases above prices is provided.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no trata de garantías al consumidor en servicios turísticos ni de condiciones contractuales para esos servicios. La estructura política y económica descrita no permite decidir entre protección legal reforzada y autonomía contractual.",
+      "justification_en": "The material does not discuss consumer guarantees in tourism or contractual terms for those services. The political and economic structure described does not decide between stronger legal protection and contractual autonomy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No se aportan leyes ni prácticas sobre violencia de pareja, ni consta si el régimen distinguía entre protección general y específica para las mujeres. La información sobre el sistema político no resuelve esa cuestión jurídica.",
+      "justification_en": "No laws or practices concerning intimate partner violence are provided, and the material does not say whether the regime distinguished general protection from measures specific to women. The political system alone does not resolve this legal question.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -13,
+      "margin_left": 30,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las nacionalizaciones apuntan a un amplio control estatal de la propiedad, pero no describen procedimientos de desalojo ni garantías judiciales. Por ello, la posible preferencia administrativa es una inferencia débil, con considerable incertidumbre hacia las garantías procesales.",
+      "justification_en": "Nationalisations point to extensive state control of property, but the material does not describe eviction procedures or judicial safeguards. Any preference for administrative action is therefore a weak inference, with considerable uncertainty toward procedural guarantees.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No hay información sobre equipos policiales ni sobre el uso de proyectiles o agentes químicos para dispersar manifestaciones. El carácter de partido único no basta para establecer una política concreta sobre esos medios.",
+      "justification_en": "There is no information about police equipment or the use of projectiles or chemical agents to disperse demonstrations. A one-party system alone does not establish a concrete policy on those measures.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -42,
+      "margin_left": 27,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El sistema de partido único y la concentración del poder hacen plausible una rendición de cuentas individual limitada para los agentes públicos, aunque el material no informa sobre demandas civiles ni inmunidades legales concretas.",
+      "justification_en": "The one-party system and concentration of power make limited individual accountability for public officers plausible, although the material says nothing about civil suits or specific legal immunities.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -53,
+      "margin_left": 25,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El sistema de partido único descrito no ofrece una selección competitiva del ejecutivo mediante mandato electoral pluralista; favorece inferir una selección concentrada en las estructuras del régimen, sin que conste un requisito de cualificación técnica.",
+      "justification_en": "The one-party system described does not provide for competitive executive selection through a pluralist electoral mandate; it supports an inference of selection concentrated in regime structures, though no technical qualification requirement is documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "No se indica la edad mínima para votar ni se documentan cambios en esa regla durante el gobierno de Castro. La existencia de un sistema de partido único no permite deducir si se prefería reducir o aumentar la edad electoral.",
+      "justification_en": "The voting age and any changes to it under Castro are not stated. The existence of a one-party system does not show whether the government preferred a lower or higher voting age.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 47,
+      "margin_left": 32,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La economía planificada y las nacionalizaciones sugieren que el Estado recurriría a la dirección y al gasto públicos ante una crisis. Sin datos sobre una respuesta presupuestaria concreta a una recesión, la inferencia es moderada.",
+      "justification_en": "The planned economy and nationalisations suggest that the state would rely on public direction and spending in a crisis. Without evidence of a specific budget response to recession, this remains a moderate inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -28,
+      "margin_left": 31,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Las nacionalizaciones y la orientación comunista hacen plausible una tributación elevada de ingresos privados por alquiler, pero el material no especifica impuestos sobre alquileres ni permite saber cuánta propiedad residencial privada subsistió.",
+      "justification_en": "Nationalisations and communist orientation make high taxation of private rental income plausible, but the material gives no rental tax details and does not establish how much private residential property remained.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -71,
+      "margin_left": 20,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "Las nacionalizaciones y la adopción del comunismo indican que buena parte de la actividad empresarial pasó al control estatal, lo que es compatible con gravar fuertemente los beneficios privados restantes. No se aportan tipos impositivos concretos.",
+      "justification_en": "Nationalisations and the adoption of communism indicate that much business activity came under state control, which is consistent with heavily taxing any remaining private profits. No specific tax rates are provided.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no menciona el Sáhara Occidental ni una posición cubana sobre soberanía marroquí, autonomía o referéndum. La alineación soviética por sí sola no permite atribuir una preferencia concreta sobre su futuro político.",
+      "justification_en": "The material does not mention Western Sahara or a Cuban position on Moroccan sovereignty, autonomy, or a referendum. Soviet alignment alone does not support attributing a concrete preference on its political future.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -62,
+      "margin_left": 24,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La economía comunista dirigida por el Estado hace plausible una financiación pública amplia del deporte. El material no describe presupuestos deportivos, instalaciones ni la participación de fondos privados, así que la inferencia conserva incertidumbre.",
+      "justification_en": "A state-directed communist economy makes broad public funding of sport plausible. The material does not describe sports budgets, facilities, or private funding, so the inference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No se describen normas cubanas sobre ciudadanía por nacimiento o ascendencia. Ni las nacionalizaciones ni la alineación soviética aportan evidencia suficiente para inferir cuál de esos criterios prefería el régimen.",
+      "justification_en": "No Cuban rules on citizenship by birth or descent are described. Neither nationalisations nor Soviet alignment provides enough evidence to infer which criterion the regime preferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no examina la lengua de enseñanza ni una disputa entre lengua regional y estatal. La historia política resumida no permite inferir una preferencia concreta sobre el idioma vehicular de la educación.",
+      "justification_en": "The material does not discuss the language of instruction or any choice between a regional and state language. The political history summarised here does not support a concrete inference about educational language policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -58,
+      "margin_left": 25,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La orientación comunista y el amplio papel económico del Estado hacen plausible una atención sanitaria pública con poco copago directo. El material no describe el sistema sanitario ni sus tarifas, por lo que la posición es inferida, no declarada.",
+      "justification_en": "Communist orientation and the state's extensive economic role make publicly provided healthcare with low direct co-payments plausible. The material does not describe healthcare provision or charges, so this is an inference rather than a documented policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 0,
+      "margin_left": 41,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "No se especifican garantías o restricciones jurídicas para minorías concretas. El carácter comunista del régimen y sus organizaciones de masas no bastan para determinar la igualdad legal efectiva de todos los grupos.",
+      "justification_en": "No legal guarantees or restrictions affecting particular minorities are specified. The regime's communist character and mass organisations are not enough to establish the effective legal equality of all groups.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "No hay información sobre reconocimiento legal de cambios de género, diagnósticos médicos o registro civil. Los rasgos políticos y económicos descritos no permiten inferir una regla cubana concreta en esta materia.",
+      "justification_en": "There is no information about legal gender recognition, medical diagnoses, or civil registration. The political and economic features described do not support an inference about a specific Cuban rule in this area.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 0,
+      "margin_left": 37,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "El material no describe reglas antidiscriminatorias para servicios abiertos al público ni excepciones por autonomía del proveedor. La existencia de organizaciones de masas no acredita por sí sola un deber legal de trato igualitario en esos servicios.",
+      "justification_en": "The material does not describe anti-discrimination rules for public-facing services or exceptions based on provider autonomy. The existence of mass organisations alone does not establish a legal duty of equal treatment in those services.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Cuba"
+      ]
+    }
+  }
+}

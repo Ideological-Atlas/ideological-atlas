@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bc6d2247901e47b3a9ee15265fa600cd": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido gobiernos autonómicos desde 1993 sin promover la privatización exclusiva del deporte, apoyando políticas públicas de deporte base como parte de su agenda de bienestar social y cohesión territorial, aunque sin excluir la colaboración con entidades privadas en la gestión de instalaciones y eventos deportivos, lo que refleja una posición intermedia pero inclinada hacia lo público.",
+      "justification_en": "The Canarian Coalition has governed the Canary Islands since 1993 without advocating for the exclusive privatization of sport, supporting public grassroots sports policies as part of its social welfare and territorial cohesion agenda, while not ruling out collaboration with private entities in managing facilities and events, reflecting an intermediate position leaning toward the public sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

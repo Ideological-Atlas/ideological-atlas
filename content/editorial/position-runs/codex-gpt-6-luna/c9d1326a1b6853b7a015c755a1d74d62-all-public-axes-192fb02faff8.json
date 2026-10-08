@@ -1,0 +1,70 @@
+{
+  "profile_uuid": "228d3a2595d55151b5930c0f98979504",
+  "entity_uuid": "c9d1326a1b6853b7a015c755a1d74d62",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -68,
+      "margin_left": 18,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "Su orientación marxista y su objetivo de abolir las clases sociales permiten inferir prioridad al bienestar material de los trabajadores, compatible con aumentos de pensiones por encima de los precios. Las fuentes no recogen una postura específica sobre pensiones; por ello, el margen de incertidumbre es amplio.",
+      "justification_en": "Its Marxist orientation and aim of abolishing social classes support an inference that it would prioritise workers’ material welfare, consistent with pension increases above prices. The sources give no specific position on pensions, so the uncertainty margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Internacional_Comunista",
+        "https://en.wikipedia.org/wiki/Communist_International"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -56,
+      "margin_left": 24,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La defensa de objetivos colectivos frente al sistema capitalista permite inferir preferencia por garantías legales que protejan a las personas usuarias de servicios turísticos. No consta una posición concreta sobre protección turística, así que la incertidumbre es considerable en ambos sentidos.",
+      "justification_en": "Its advocacy of collective aims against the capitalist system supports an inference in favour of legal guarantees protecting people who use tourism services. No specific position on tourism protection is documented, so uncertainty remains considerable in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Internacional_Comunista",
+        "https://en.wikipedia.org/wiki/Communist_International"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -43,
+      "margin_left": 34,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La organización defendía la dictadura del proletariado y exigía disciplina a sus partidos miembros; esos rasgos permiten inferir una preferencia por la autoridad institucional antes que por la responsabilidad civil individual amplia. Las fuentes no tratan la responsabilidad personal de agentes públicos, por lo que el margen es amplio.",
+      "justification_en": "The organisation advocated proletarian dictatorship and imposed discipline on member parties; these features support an inference favouring institutional authority over broad individual civil liability. The sources do not address public officers’ personal liability, so the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Internacional_Comunista",
+        "https://en.wikipedia.org/wiki/Communist_International"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -88,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "family",
+      "justification_es": "Su objetivo declarado de derrocar el capitalismo y abolir las clases sociales apunta con fuerza a limitar la propiedad y los beneficios empresariales privados, lo que hace plausible un gravamen elevado. Las fuentes no especifican una política tributaria concreta, así que queda incertidumbre sobre el instrumento fiscal.",
+      "justification_en": "Its stated aim of overthrowing capitalism and abolishing social classes strongly points towards limiting private business ownership and profits, making high taxation plausible. The sources specify no concrete tax policy, leaving uncertainty about the fiscal instrument it would choose.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Internacional_Comunista",
+        "https://en.wikipedia.org/wiki/Communist_International",
+        "https://www.wikidata.org/wiki/Q163931"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 72,
+      "margin_left": 29,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Su internacionalismo revolucionario y su oposición al orden colonial permiten inferir simpatía por que la población del Sáhara Occidental pueda decidir su estatus, incluida la independencia. Las fuentes no documentan una postura de la Internacional sobre el Sáhara, por lo que la inferencia conserva un margen notable.",
+      "justification_en": "Its revolutionary internationalism and opposition to the colonial order support an inference of sympathy for the people of Western Sahara deciding their status, including independence. The sources document no Comintern position on Western Sahara, so the inference retains a substantial margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Internacional_Comunista",
+        "https://en.wikipedia.org/wiki/Communist_International"
+      ]
+    }
+  }
+}

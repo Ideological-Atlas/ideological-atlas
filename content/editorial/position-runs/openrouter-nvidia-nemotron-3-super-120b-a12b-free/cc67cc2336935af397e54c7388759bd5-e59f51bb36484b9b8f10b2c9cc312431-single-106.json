@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la Constitución española, la monarquía y la unidad de España, rechazando el independentismo y el derecho de autodeterminación, lo que indica una clara preferencia por el marco civil sobre cualquier jurisdicción religiosa o especial. Su ideología se centra en la autonomía dentro del Estado español, no en privilegios religiosos. La entidad ha apoyado leyes civiles progresistas como la eutanasia y el 'sólo sí es sí', mostrando alineación con el derecho civil moderno y secular.",
+      "justification_en": "The Canarian Coalition defends the Spanish Constitution, the monarchy, and the unity of Spain, rejecting separatism and self-determination, indicating a clear preference for civil law over religious or special jurisdiction. Its ideology focuses on autonomy within the Spanish state, not religious privileges. The party has supported progressive civil laws such as euthanasia and the 'only yes means yes' law, showing alignment with modern secular civil law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

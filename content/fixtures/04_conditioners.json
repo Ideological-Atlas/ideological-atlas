@@ -313,7 +313,7 @@
     "fields": {
       "accepted_values": [
         "Indiferente",
-        "Espa\u00f1a",
+        "España",
         "Reino Unido"
       ],
       "accepted_values_en": [
@@ -323,22 +323,24 @@
       ],
       "accepted_values_es": [
         "Indiferente",
-        "Espa\u00f1a",
+        "España",
         "Reino Unido"
       ],
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.459Z",
-      "description": "Define el marco nacional al que se aplica esta ideolog\u00eda o conjunto de ideas. Selecciona 'Indiferente' para ideolog\u00edas globalistas o internacionalistas.",
+      "description": "Define el marco nacional al que se aplica esta ideología o conjunto de ideas. Selecciona 'Indiferente' para ideologías globalistas o internacionalistas.",
       "description_en": "Defines the national framework to which this ideology or set of ideas applies. Select 'Indifferent' for globalist or internationalist ideologies.",
-      "description_es": "Define el marco nacional al que se aplica esta ideolog\u00eda o conjunto de ideas. Selecciona 'Indiferente' para ideolog\u00edas globalistas o internacionalistas.",
+      "description_es": "Define el marco nacional al que se aplica esta ideología o conjunto de ideas. Selecciona 'Indiferente' para ideologías globalistas o internacionalistas.",
       "modified": "2026-01-29T00:06:28.460Z",
       "name": "Contexto Nacional",
       "name_en": "National Context",
       "name_es": "Contexto Nacional",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "ea9aae1e-9fe9-42c1-8762-7ceb02673b94"
+      "uuid": "ea9aae1e-9fe9-42c1-8762-7ceb02673b94",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 12
@@ -347,16 +349,16 @@
     "fields": {
       "accepted_values": [
         "Indiferente",
-        "Cristianismo Cat\u00f3lico",
+        "Cristianismo Católico",
         "Cristianismo Ortodoxo",
         "Otra rama del cristianismo",
-        "Islam Sun\u00ed",
-        "Islam Chi\u00ed",
+        "Islam Suní",
+        "Islam Chií",
         "Otra rama del Islam",
         "Hinduismo",
         "Budismo",
         "Agnosticismo",
-        "Ate\u00edsmo"
+        "Ateísmo"
       ],
       "accepted_values_en": [
         "Indifferent",
@@ -373,30 +375,32 @@
       ],
       "accepted_values_es": [
         "Indiferente",
-        "Cristianismo Cat\u00f3lico",
+        "Cristianismo Católico",
         "Cristianismo Ortodoxo",
         "Otra rama del cristianismo",
-        "Islam Sun\u00ed",
-        "Islam Chi\u00ed",
+        "Islam Suní",
+        "Islam Chií",
         "Otra rama del Islam",
         "Hinduismo",
         "Budismo",
         "Agnosticismo",
-        "Ate\u00edsmo"
+        "Ateísmo"
       ],
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.462Z",
-      "description": "Identifica el marco espiritual o filos\u00f3fico con el que el usuario se identifica, lo cual puede influir en sus posturas sobre moralidad p\u00fablica, leyes sociales y la relaci\u00f3n entre Iglesia y Estado.",
+      "description": "Identifica el marco espiritual o filosófico con el que el usuario se identifica, lo cual puede influir en sus posturas sobre moralidad pública, leyes sociales y la relación entre Iglesia y Estado.",
       "description_en": "Identifies the spiritual or philosophical framework with which the user identifies, which may influence their stances on public morality, social laws, and the relationship between Church and State.",
-      "description_es": "Identifica el marco espiritual o filos\u00f3fico con el que el usuario se identifica, lo cual puede influir en sus posturas sobre moralidad p\u00fablica, leyes sociales y la relaci\u00f3n entre Iglesia y Estado.",
+      "description_es": "Identifica el marco espiritual o filosófico con el que el usuario se identifica, lo cual puede influir en sus posturas sobre moralidad pública, leyes sociales y la relación entre Iglesia y Estado.",
       "modified": "2026-01-29T00:06:28.463Z",
-      "name": "Religi\u00f3n preferencial",
+      "name": "Religión preferencial",
       "name_en": "Preferential religion",
-      "name_es": "Religi\u00f3n preferencial",
+      "name_es": "Religión preferencial",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "cbe736ea-a01d-46b4-90d0-ee91d2e12bb4"
+      "uuid": "cbe736ea-a01d-46b4-90d0-ee91d2e12bb4",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 13
@@ -405,22 +409,22 @@
     "fields": {
       "accepted_values": [
         "Indiferente",
-        "Andaluc\u00eda",
-        "Arag\u00f3n",
+        "Andalucía",
+        "Aragón",
         "Principado de Asturias",
         "Illes Balears",
         "Canarias",
         "Cantabria",
-        "Castilla y Le\u00f3n",
+        "Castilla y León",
         "Castilla-La Mancha",
-        "Catalu\u00f1a",
+        "Cataluña",
         "Comunitat Valenciana",
         "Extremadura",
         "Galicia",
         "Comunidad de Madrid",
-        "Regi\u00f3n de Murcia",
+        "Región de Murcia",
         "Comunidad Foral de Navarra",
-        "Pa\u00eds Vasco",
+        "País Vasco",
         "La Rioja",
         "Ceuta",
         "Melilla"
@@ -449,22 +453,22 @@
       ],
       "accepted_values_es": [
         "Indiferente",
-        "Andaluc\u00eda",
-        "Arag\u00f3n",
+        "Andalucía",
+        "Aragón",
         "Principado de Asturias",
         "Illes Balears",
         "Canarias",
         "Cantabria",
-        "Castilla y Le\u00f3n",
+        "Castilla y León",
         "Castilla-La Mancha",
-        "Catalu\u00f1a",
+        "Cataluña",
         "Comunitat Valenciana",
         "Extremadura",
         "Galicia",
         "Comunidad de Madrid",
-        "Regi\u00f3n de Murcia",
+        "Región de Murcia",
         "Comunidad Foral de Navarra",
-        "Pa\u00eds Vasco",
+        "País Vasco",
         "La Rioja",
         "Ceuta",
         "Melilla"
@@ -472,16 +476,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.465Z",
-      "description": "Especifica si consideras que una comunidad aut\u00f3noma es de gran importancia para la definici\u00f3n de tu ideolog\u00eda.",
+      "description": "Especifica si consideras que una comunidad autónoma es de gran importancia para la definición de tu ideología.",
       "description_en": "Specify whether you consider an autonomous community to be of great importance in defining your ideology.",
-      "description_es": "Especifica si consideras que una comunidad aut\u00f3noma es de gran importancia para la definici\u00f3n de tu ideolog\u00eda.",
+      "description_es": "Especifica si consideras que una comunidad autónoma es de gran importancia para la definición de tu ideología.",
       "modified": "2026-01-29T00:06:28.465Z",
-      "name": "Contexto Regional (Espa\u00f1a)",
+      "name": "Contexto Regional (España)",
       "name_en": "Regional Context (Spain)",
-      "name_es": "Contexto Regional (Espa\u00f1a)",
+      "name_es": "Contexto Regional (España)",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "ec70cacc-b5fd-4873-b2ff-876ff5d1fc51"
+      "uuid": "ec70cacc-b5fd-4873-b2ff-876ff5d1fc51",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 14
@@ -512,16 +518,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.467Z",
-      "description": "Determina si el posicionamiento ideol\u00f3gico es espec\u00edfico de una de las naciones del Reino Unido o aplica a la uni\u00f3n en general (Indiferente).",
+      "description": "Determina si el posicionamiento ideológico es específico de una de las naciones del Reino Unido o aplica a la unión en general (Indiferente).",
       "description_en": "Determines if the ideological stance is specific to one of the UK nations or applies to the union in general (Indifferent).",
-      "description_es": "Determina si el posicionamiento ideol\u00f3gico es espec\u00edfico de una de las naciones del Reino Unido o aplica a la uni\u00f3n en general (Indiferente).",
+      "description_es": "Determina si el posicionamiento ideológico es específico de una de las naciones del Reino Unido o aplica a la unión en general (Indiferente).",
       "modified": "2026-01-29T00:06:28.468Z",
-      "name": "Naci\u00f3n Constituyente (Reino Unido)",
+      "name": "Nación Constituyente (Reino Unido)",
       "name_en": "Constituent Nation (UK)",
-      "name_es": "Naci\u00f3n Constituyente (Reino Unido)",
+      "name_es": "Nación Constituyente (Reino Unido)",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "eb59329e-b904-4434-8d5a-03305a3b9508"
+      "uuid": "eb59329e-b904-4434-8d5a-03305a3b9508",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 15
@@ -529,15 +537,15 @@
   {
     "fields": {
       "accepted_values": [
-        "Primogenitura s\u00e1lica",
+        "Primogenitura sálica",
         "Primogenitura",
         "Ultimogenitura",
-        "Por antig\u00fcedad din\u00e1stica",
+        "Por antigüedad dinástica",
         "Electiva general",
         "Electiva militar",
-        "Electiva aristocr\u00e1tica",
-        "Electiva din\u00e1stica",
-        "Partici\u00f3n din\u00e1stica"
+        "Electiva aristocrática",
+        "Electiva dinástica",
+        "Partición dinástica"
       ],
       "accepted_values_en": [
         "Salic primogeniture",
@@ -551,29 +559,31 @@
         "Dynastic partition"
       ],
       "accepted_values_es": [
-        "Primogenitura s\u00e1lica",
+        "Primogenitura sálica",
         "Primogenitura",
         "Ultimogenitura",
-        "Por antig\u00fcedad din\u00e1stica",
+        "Por antigüedad dinástica",
         "Electiva general",
         "Electiva militar",
-        "Electiva aristocr\u00e1tica",
-        "Electiva din\u00e1stica",
-        "Partici\u00f3n din\u00e1stica"
+        "Electiva aristocrática",
+        "Electiva dinástica",
+        "Partición dinástica"
       ],
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.470Z",
-      "description": "Explora la preferencia sobre las reglas de transmisi\u00f3n de la jefatura del Estado en un sistema mon\u00e1rquico, desde modelos tradicionales hereditarios hasta variantes electivas.",
+      "description": "Explora la preferencia sobre las reglas de transmisión de la jefatura del Estado en un sistema monárquico, desde modelos tradicionales hereditarios hasta variantes electivas.",
       "description_en": "Explores the preference regarding the rules of transmission of the head of state in a monarchical system, from traditional hereditary models to elective variants.",
-      "description_es": "Explora la preferencia sobre las reglas de transmisi\u00f3n de la jefatura del Estado en un sistema mon\u00e1rquico, desde modelos tradicionales hereditarios hasta variantes electivas.",
+      "description_es": "Explora la preferencia sobre las reglas de transmisión de la jefatura del Estado en un sistema monárquico, desde modelos tradicionales hereditarios hasta variantes electivas.",
       "modified": "2026-01-29T00:06:28.470Z",
-      "name": "Tipo de sucesi\u00f3n mon\u00e1rquica deseada",
+      "name": "Tipo de sucesión monárquica deseada",
       "name_en": "Desired type of monarchical succession",
-      "name_es": "Tipo de sucesi\u00f3n mon\u00e1rquica deseada",
+      "name_es": "Tipo de sucesión monárquica deseada",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "376f2d19-28a8-4912-9d19-fb4d51f86466"
+      "uuid": "376f2d19-28a8-4912-9d19-fb4d51f86466",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 16
@@ -595,16 +605,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.472Z",
-      "description": "Cuestiona la relevancia y continuidad de la organizaci\u00f3n poscolonial que agrupa a antiguos territorios brit\u00e1nicos, evaluando su utilidad geopol\u00edtica actual.",
+      "description": "Cuestiona la relevancia y continuidad de la organización poscolonial que agrupa a antiguos territorios británicos, evaluando su utilidad geopolítica actual.",
       "description_en": "Questions the relevance and continuity of the post-colonial organization grouping former British territories, evaluating its current geopolitical utility.",
-      "description_es": "Cuestiona la relevancia y continuidad de la organizaci\u00f3n poscolonial que agrupa a antiguos territorios brit\u00e1nicos, evaluando su utilidad geopol\u00edtica actual.",
+      "description_es": "Cuestiona la relevancia y continuidad de la organización poscolonial que agrupa a antiguos territorios británicos, evaluando su utilidad geopolítica actual.",
       "modified": "2026-01-29T00:06:28.473Z",
-      "name": "\u00bfDeber\u00eda disolverse la Mancomunidad de Naciones?",
+      "name": "¿Debería disolverse la Mancomunidad de Naciones?",
       "name_en": "Should the Commonwealth of Nations be dissolved?",
-      "name_es": "\u00bfDeber\u00eda disolverse la Mancomunidad de Naciones?",
+      "name_es": "¿Debería disolverse la Mancomunidad de Naciones?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "3157691c-c65e-4fa0-bfe4-4af57bda4ddb"
+      "uuid": "3157691c-c65e-4fa0-bfe4-4af57bda4ddb",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 17
@@ -632,16 +644,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.474Z",
-      "description": "Indaga en la estructura preferida para el poder ejecutivo en ausencia de monarqu\u00eda, diferenciando entre modelos donde el presidente ostenta el poder real o funciones ceremoniales.",
+      "description": "Indaga en la estructura preferida para el poder ejecutivo en ausencia de monarquía, diferenciando entre modelos donde el presidente ostenta el poder real o funciones ceremoniales.",
       "description_en": "Inquires into the preferred structure for the executive power in the absence of monarchy, differentiating between models where the president holds real power or ceremonial functions.",
-      "description_es": "Indaga en la estructura preferida para el poder ejecutivo en ausencia de monarqu\u00eda, diferenciando entre modelos donde el presidente ostenta el poder real o funciones ceremoniales.",
+      "description_es": "Indaga en la estructura preferida para el poder ejecutivo en ausencia de monarquía, diferenciando entre modelos donde el presidente ostenta el poder real o funciones ceremoniales.",
       "modified": "2026-01-29T00:06:28.475Z",
-      "name": "Tipo de rep\u00fablica deseada",
+      "name": "Tipo de república deseada",
       "name_en": "Desired type of republic",
-      "name_es": "Tipo de rep\u00fablica deseada",
+      "name_es": "Tipo de república deseada",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "27e5a6a5-b9d3-4b53-8d8e-120cdcad40cd"
+      "uuid": "27e5a6a5-b9d3-4b53-8d8e-120cdcad40cd",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 18
@@ -669,16 +683,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.477Z",
-      "description": "Define el modelo de organizaci\u00f3n administrativa del Estado, determinando el grado de autonom\u00eda o centralizaci\u00f3n que deben tener las regiones frente al gobierno central.",
-      "description_en": "Defines the model of administrative organization of the State, determining the degree of autonomy or centralization that regions should have vis-\u00e0-vis the central government.",
-      "description_es": "Define el modelo de organizaci\u00f3n administrativa del Estado, determinando el grado de autonom\u00eda o centralizaci\u00f3n que deben tener las regiones frente al gobierno central.",
+      "description": "Define el modelo de organización administrativa del Estado, determinando el grado de autonomía o centralización que deben tener las regiones frente al gobierno central.",
+      "description_en": "Defines the model of administrative organization of the State, determining the degree of autonomy or centralization that regions should have vis-à-vis the central government.",
+      "description_es": "Define el modelo de organización administrativa del Estado, determinando el grado de autonomía o centralización que deben tener las regiones frente al gobierno central.",
       "modified": "2026-01-29T00:06:28.477Z",
       "name": "Estructura Territorial",
       "name_en": "Territorial Structure",
       "name_es": "Estructura Territorial",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "794e82a6-c443-4d74-bd6f-1b1abe0dfdb1"
+      "uuid": "794e82a6-c443-4d74-bd6f-1b1abe0dfdb1",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 19
@@ -700,16 +716,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.479Z",
-      "description": "Eval\u00faa la posici\u00f3n directa sobre la secesi\u00f3n de Catalu\u00f1a respecto a Espa\u00f1a, un tema central en la pol\u00edtica territorial espa\u00f1ola.",
+      "description": "Evalúa la posición directa sobre la secesión de Cataluña respecto a España, un tema central en la política territorial española.",
       "description_en": "Evaluates the direct position on the secession of Catalonia from Spain, a central issue in Spanish territorial politics.",
-      "description_es": "Eval\u00faa la posici\u00f3n directa sobre la secesi\u00f3n de Catalu\u00f1a respecto a Espa\u00f1a, un tema central en la pol\u00edtica territorial espa\u00f1ola.",
+      "description_es": "Evalúa la posición directa sobre la secesión de Cataluña respecto a España, un tema central en la política territorial española.",
       "modified": "2026-01-29T00:06:28.480Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Catalu\u00f1a?",
+      "name": "¿Estás a favor de la independencia de Cataluña?",
       "name_en": "Are you in favor of the independence of Catalonia?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Catalu\u00f1a?",
+      "name_es": "¿Estás a favor de la independencia de Cataluña?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "3db68ce9-b749-4250-bc93-900cd66b1d56"
+      "uuid": "3db68ce9-b749-4250-bc93-900cd66b1d56",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 20
@@ -731,16 +749,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.482Z",
-      "description": "Sondea la opini\u00f3n sobre la soberan\u00eda plena del Pa\u00eds Vasco, considerando su historia particular y movimientos nacionalistas.",
+      "description": "Sondea la opinión sobre la soberanía plena del País Vasco, considerando su historia particular y movimientos nacionalistas.",
       "description_en": "Probes the opinion on the full sovereignty of the Basque Country, considering its particular history and nationalist movements.",
-      "description_es": "Sondea la opini\u00f3n sobre la soberan\u00eda plena del Pa\u00eds Vasco, considerando su historia particular y movimientos nacionalistas.",
+      "description_es": "Sondea la opinión sobre la soberanía plena del País Vasco, considerando su historia particular y movimientos nacionalistas.",
       "modified": "2026-01-29T00:06:28.482Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Euskadi?",
+      "name": "¿Estás a favor de la independencia de Euskadi?",
       "name_en": "Are you in favor of the independence of the Basque Country?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Euskadi?",
+      "name_es": "¿Estás a favor de la independencia de Euskadi?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "106c5908-f28e-43ce-a786-6d01588444c5"
+      "uuid": "106c5908-f28e-43ce-a786-6d01588444c5",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 21
@@ -762,16 +782,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.484Z",
-      "description": "Pregunta por la posible constituci\u00f3n de Galicia como estado independiente, midiendo el apoyo al nacionalismo gallego.",
+      "description": "Pregunta por la posible constitución de Galicia como estado independiente, midiendo el apoyo al nacionalismo gallego.",
       "description_en": "Asks about the possible constitution of Galicia as an independent state, measuring support for Galician nationalism.",
-      "description_es": "Pregunta por la posible constituci\u00f3n de Galicia como estado independiente, midiendo el apoyo al nacionalismo gallego.",
+      "description_es": "Pregunta por la posible constitución de Galicia como estado independiente, midiendo el apoyo al nacionalismo gallego.",
       "modified": "2026-01-29T00:06:28.485Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Galicia?",
+      "name": "¿Estás a favor de la independencia de Galicia?",
       "name_en": "Are you in favor of the independence of Galicia?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Galicia?",
+      "name_es": "¿Estás a favor de la independencia de Galicia?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "98290dae-6506-4513-aa42-a1c49e0f4b39"
+      "uuid": "98290dae-6506-4513-aa42-a1c49e0f4b39",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 22
@@ -793,16 +815,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.487Z",
-      "description": "Considera la opci\u00f3n de soberan\u00eda para el archipi\u00e9lago canario, teniendo en cuenta su situaci\u00f3n geogr\u00e1fica y particularidades insulares.",
+      "description": "Considera la opción de soberanía para el archipiélago canario, teniendo en cuenta su situación geográfica y particularidades insulares.",
       "description_en": "Considers the option of sovereignty for the Canary Islands archipelago, taking into account its geographical situation and insular particularities.",
-      "description_es": "Considera la opci\u00f3n de soberan\u00eda para el archipi\u00e9lago canario, teniendo en cuenta su situaci\u00f3n geogr\u00e1fica y particularidades insulares.",
+      "description_es": "Considera la opción de soberanía para el archipiélago canario, teniendo en cuenta su situación geográfica y particularidades insulares.",
       "modified": "2026-01-29T00:06:28.488Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Canarias?",
+      "name": "¿Estás a favor de la independencia de Canarias?",
       "name_en": "Are you in favor of the independence of the Canary Islands?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Canarias?",
+      "name_es": "¿Estás a favor de la independencia de Canarias?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "c5489f97-81bb-4309-8f1b-f5cc43d13a4a"
+      "uuid": "c5489f97-81bb-4309-8f1b-f5cc43d13a4a",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 23
@@ -824,16 +848,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.489Z",
-      "description": "Eval\u00faa el deseo de autodeterminaci\u00f3n para las Islas Baleares, separ\u00e1ndolas de la administraci\u00f3n estatal espa\u00f1ola.",
+      "description": "Evalúa el deseo de autodeterminación para las Islas Baleares, separándolas de la administración estatal española.",
       "description_en": "Evaluates the desire for self-determination for the Balearic Islands, separating them from the Spanish state administration.",
-      "description_es": "Eval\u00faa el deseo de autodeterminaci\u00f3n para las Islas Baleares, separ\u00e1ndolas de la administraci\u00f3n estatal espa\u00f1ola.",
+      "description_es": "Evalúa el deseo de autodeterminación para las Islas Baleares, separándolas de la administración estatal española.",
       "modified": "2026-01-29T00:06:28.490Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Baleares?",
+      "name": "¿Estás a favor de la independencia de Baleares?",
       "name_en": "Are you in favor of the independence of the Balearic Islands?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Baleares?",
+      "name_es": "¿Estás a favor de la independencia de Baleares?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "d4470532-dee9-47a7-a2d0-0c37a3617d87"
+      "uuid": "d4470532-dee9-47a7-a2d0-0c37a3617d87",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 24
@@ -855,16 +881,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.492Z",
-      "description": "Plantea un escenario hipot\u00e9tico y espec\u00edfico de secesi\u00f3n para la regi\u00f3n capitalina, vinculado a un liderazgo pol\u00edtico concreto.",
+      "description": "Plantea un escenario hipotético y específico de secesión para la región capitalina, vinculado a un liderazgo político concreto.",
       "description_en": "Poses a hypothetical and specific secession scenario for the capital region, linked to specific political leadership.",
-      "description_es": "Plantea un escenario hipot\u00e9tico y espec\u00edfico de secesi\u00f3n para la regi\u00f3n capitalina, vinculado a un liderazgo pol\u00edtico concreto.",
+      "description_es": "Plantea un escenario hipotético y específico de secesión para la región capitalina, vinculado a un liderazgo político concreto.",
       "modified": "2026-01-29T00:06:28.492Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Madrid bajo Ayuso?",
+      "name": "¿Estás a favor de la independencia de Madrid bajo Ayuso?",
       "name_en": "Are you in favor of the independence of Madrid under Ayuso?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Madrid bajo Ayuso?",
+      "name_es": "¿Estás a favor de la independencia de Madrid bajo Ayuso?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "887d419d-993e-49f3-a8b9-7415df18eda9"
+      "uuid": "887d419d-993e-49f3-a8b9-7415df18eda9",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 25
@@ -886,16 +914,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.494Z",
-      "description": "Mide el apoyo a la disoluci\u00f3n de la uni\u00f3n entre Escocia y el resto del Reino Unido, un tema recurrente en la pol\u00edtica brit\u00e1nica.",
+      "description": "Mide el apoyo a la disolución de la unión entre Escocia y el resto del Reino Unido, un tema recurrente en la política británica.",
       "description_en": "Measures support for the dissolution of the union between Scotland and the rest of the United Kingdom, a recurring theme in British politics.",
-      "description_es": "Mide el apoyo a la disoluci\u00f3n de la uni\u00f3n entre Escocia y el resto del Reino Unido, un tema recurrente en la pol\u00edtica brit\u00e1nica.",
+      "description_es": "Mide el apoyo a la disolución de la unión entre Escocia y el resto del Reino Unido, un tema recurrente en la política británica.",
       "modified": "2026-01-29T00:06:28.495Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Escocia?",
+      "name": "¿Estás a favor de la independencia de Escocia?",
       "name_en": "Are you in favor of the independence of Scotland?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Escocia?",
+      "name_es": "¿Estás a favor de la independencia de Escocia?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "e00603f1-9fd1-4df6-ad42-26768ec41fac"
+      "uuid": "e00603f1-9fd1-4df6-ad42-26768ec41fac",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 26
@@ -917,16 +947,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.497Z",
-      "description": "Consulta sobre la posibilidad de que Gales se constituya como una naci\u00f3n soberana fuera del Reino Unido.",
+      "description": "Consulta sobre la posibilidad de que Gales se constituya como una nación soberana fuera del Reino Unido.",
       "description_en": "Consults on the possibility of Wales constituting itself as a sovereign nation outside the United Kingdom.",
-      "description_es": "Consulta sobre la posibilidad de que Gales se constituya como una naci\u00f3n soberana fuera del Reino Unido.",
+      "description_es": "Consulta sobre la posibilidad de que Gales se constituya como una nación soberana fuera del Reino Unido.",
       "modified": "2026-01-29T00:06:28.497Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Gales?",
+      "name": "¿Estás a favor de la independencia de Gales?",
       "name_en": "Are you in favor of the independence of Wales?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Gales?",
+      "name_es": "¿Estás a favor de la independencia de Gales?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "37bbb9b4-0358-4242-a08b-21f8fdb2c461"
+      "uuid": "37bbb9b4-0358-4242-a08b-21f8fdb2c461",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 27
@@ -948,16 +980,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.499Z",
-      "description": "Aborda la compleja cuesti\u00f3n territorial de Irlanda del Norte, implicando su salida del Reino Unido y posible reunificaci\u00f3n con Irlanda.",
+      "description": "Aborda la compleja cuestión territorial de Irlanda del Norte, implicando su salida del Reino Unido y posible reunificación con Irlanda.",
       "description_en": "Addresses the complex territorial issue of Northern Ireland, implying its exit from the United Kingdom and possible reunification with Ireland.",
-      "description_es": "Aborda la compleja cuesti\u00f3n territorial de Irlanda del Norte, implicando su salida del Reino Unido y posible reunificaci\u00f3n con Irlanda.",
+      "description_es": "Aborda la compleja cuestión territorial de Irlanda del Norte, implicando su salida del Reino Unido y posible reunificación con Irlanda.",
       "modified": "2026-01-29T00:06:28.499Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Irlanda del Norte?",
+      "name": "¿Estás a favor de la independencia de Irlanda del Norte?",
       "name_en": "Are you in favor of the independence of Northern Ireland?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Irlanda del Norte?",
+      "name_es": "¿Estás a favor de la independencia de Irlanda del Norte?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "28bd0c20-dbc9-4d0a-a524-50f5e6154795"
+      "uuid": "28bd0c20-dbc9-4d0a-a524-50f5e6154795",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 28
@@ -979,16 +1013,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.501Z",
-      "description": "Eval\u00faa el apoyo al movimiento regionalista de Cornualles y su aspiraci\u00f3n a ser reconocido como naci\u00f3n celta independiente.",
+      "description": "Evalúa el apoyo al movimiento regionalista de Cornualles y su aspiración a ser reconocido como nación celta independiente.",
       "description_en": "Evaluates support for the Cornish regionalist movement and its aspiration to be recognized as an independent Celtic nation.",
-      "description_es": "Eval\u00faa el apoyo al movimiento regionalista de Cornualles y su aspiraci\u00f3n a ser reconocido como naci\u00f3n celta independiente.",
+      "description_es": "Evalúa el apoyo al movimiento regionalista de Cornualles y su aspiración a ser reconocido como nación celta independiente.",
       "modified": "2026-01-29T00:06:28.502Z",
-      "name": "\u00bfEst\u00e1s a favor de la independencia de Cornualles?",
+      "name": "¿Estás a favor de la independencia de Cornualles?",
       "name_en": "Are you in favor of the independence of Cornwall?",
-      "name_es": "\u00bfEst\u00e1s a favor de la independencia de Cornualles?",
+      "name_es": "¿Estás a favor de la independencia de Cornualles?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "6d574608-e534-4d84-96ac-a4ca2c7cf373"
+      "uuid": "6d574608-e534-4d84-96ac-a4ca2c7cf373",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 29
@@ -1010,16 +1046,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.504Z",
-      "description": "Cuestiona la pertenencia a la alianza militar atl\u00e1ntica, reflejando posturas sobre defensa com\u00fan, soberan\u00eda militar y alineamiento geopol\u00edtico occidental.",
+      "description": "Cuestiona la pertenencia a la alianza militar atlántica, reflejando posturas sobre defensa común, soberanía militar y alineamiento geopolítico occidental.",
       "description_en": "Questions membership in the Atlantic military alliance, reflecting stances on common defense, military sovereignty, and Western geopolitical alignment.",
-      "description_es": "Cuestiona la pertenencia a la alianza militar atl\u00e1ntica, reflejando posturas sobre defensa com\u00fan, soberan\u00eda militar y alineamiento geopol\u00edtico occidental.",
+      "description_es": "Cuestiona la pertenencia a la alianza militar atlántica, reflejando posturas sobre defensa común, soberanía militar y alineamiento geopolítico occidental.",
       "modified": "2026-01-29T00:06:28.504Z",
-      "name": "\u00bfDeber\u00eda tu pa\u00eds salir de la OTAN?",
+      "name": "¿Debería tu país salir de la OTAN?",
       "name_en": "Should your country leave NATO?",
-      "name_es": "\u00bfDeber\u00eda tu pa\u00eds salir de la OTAN?",
+      "name_es": "¿Debería tu país salir de la OTAN?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "96407dea-57cd-43cd-9bd1-dc0a72cf1d52"
+      "uuid": "96407dea-57cd-43cd-9bd1-dc0a72cf1d52",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 30
@@ -1041,16 +1079,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.506Z",
-      "description": "Plantea la opci\u00f3n del 'exit' para Espa\u00f1a, evaluando el escepticismo hacia la integraci\u00f3n europea y la preferencia por la soberan\u00eda nacional plena.",
+      "description": "Plantea la opción del 'exit' para España, evaluando el escepticismo hacia la integración europea y la preferencia por la soberanía nacional plena.",
       "description_en": "Poses the 'exit' option for Spain, evaluating skepticism towards European integration and the preference for full national sovereignty.",
-      "description_es": "Plantea la opci\u00f3n del 'exit' para Espa\u00f1a, evaluando el escepticismo hacia la integraci\u00f3n europea y la preferencia por la soberan\u00eda nacional plena.",
+      "description_es": "Plantea la opción del 'exit' para España, evaluando el escepticismo hacia la integración europea y la preferencia por la soberanía nacional plena.",
       "modified": "2026-01-29T00:06:28.507Z",
-      "name": "\u00bfDeber\u00eda tu pa\u00eds salir de la Uni\u00f3n Europea?",
+      "name": "¿Debería tu país salir de la Unión Europea?",
       "name_en": "Should your country leave the European Union?",
-      "name_es": "\u00bfDeber\u00eda tu pa\u00eds salir de la Uni\u00f3n Europea?",
+      "name_es": "¿Debería tu país salir de la Unión Europea?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "47a93f3d-e5ae-4d53-9008-5ba5b75f0d26"
+      "uuid": "47a93f3d-e5ae-4d53-9008-5ba5b75f0d26",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 31
@@ -1072,16 +1112,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.508Z",
-      "description": "Reeval\u00faa la decisi\u00f3n del Brexit, preguntando si el Reino Unido deber\u00eda revertir su salida y buscar la reintegraci\u00f3n en el bloque comunitario.",
+      "description": "Reevalúa la decisión del Brexit, preguntando si el Reino Unido debería revertir su salida y buscar la reintegración en el bloque comunitario.",
       "description_en": "Reevaluates the Brexit decision, asking if the United Kingdom should reverse its exit and seek reintegration into the community bloc.",
-      "description_es": "Reeval\u00faa la decisi\u00f3n del Brexit, preguntando si el Reino Unido deber\u00eda revertir su salida y buscar la reintegraci\u00f3n en el bloque comunitario.",
+      "description_es": "Reevalúa la decisión del Brexit, preguntando si el Reino Unido debería revertir su salida y buscar la reintegración en el bloque comunitario.",
       "modified": "2026-01-29T00:06:28.509Z",
-      "name": "\u00bfDeber\u00eda Reino Unido volver a la Uni\u00f3n Europea?",
+      "name": "¿Debería Reino Unido volver a la Unión Europea?",
       "name_en": "Should the United Kingdom rejoin the European Union?",
-      "name_es": "\u00bfDeber\u00eda Reino Unido volver a la Uni\u00f3n Europea?",
+      "name_es": "¿Debería Reino Unido volver a la Unión Europea?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "17ea00be-62e1-4a7a-afa2-9fa747461d33"
+      "uuid": "17ea00be-62e1-4a7a-afa2-9fa747461d33",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 32
@@ -1103,16 +1145,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.511Z",
-      "description": "Se enfoca en la soberan\u00eda monetaria, cuestionando la pertenencia a la moneda \u00fanica europea y la posibilidad de recuperar una divisa nacional propia.",
+      "description": "Se enfoca en la soberanía monetaria, cuestionando la pertenencia a la moneda única europea y la posibilidad de recuperar una divisa nacional propia.",
       "description_en": "Focuses on monetary sovereignty, questioning membership in the single European currency and the possibility of regaining a national currency.",
-      "description_es": "Se enfoca en la soberan\u00eda monetaria, cuestionando la pertenencia a la moneda \u00fanica europea y la posibilidad de recuperar una divisa nacional propia.",
+      "description_es": "Se enfoca en la soberanía monetaria, cuestionando la pertenencia a la moneda única europea y la posibilidad de recuperar una divisa nacional propia.",
       "modified": "2026-01-29T00:06:28.511Z",
-      "name": "\u00bfDeber\u00eda tu pa\u00eds abandonar la Eurozona?",
+      "name": "¿Debería tu país abandonar la Eurozona?",
       "name_en": "Should your country leave the Eurozone?",
-      "name_es": "\u00bfDeber\u00eda tu pa\u00eds abandonar la Eurozona?",
+      "name_es": "¿Debería tu país abandonar la Eurozona?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "8a49592e-9f0f-48e5-9e05-e4cbbd175092"
+      "uuid": "8a49592e-9f0f-48e5-9e05-e4cbbd175092",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 33
@@ -1121,7 +1165,7 @@
     "fields": {
       "accepted_values": [
         "Sionismo/Pro-Israel",
-        "Soluci\u00f3n de dos estados",
+        "Solución de dos estados",
         "Pro-Palestina/Antisionismo",
         "Neutralidad estricta"
       ],
@@ -1133,23 +1177,25 @@
       ],
       "accepted_values_es": [
         "Sionismo/Pro-Israel",
-        "Soluci\u00f3n de dos estados",
+        "Solución de dos estados",
         "Pro-Palestina/Antisionismo",
         "Neutralidad estricta"
       ],
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.513Z",
-      "description": "Define el posicionamiento diplom\u00e1tico y moral respecto al conflicto israel\u00ed-palestino, una de las divisiones m\u00e1s marcadas en la pol\u00edtica internacional.",
+      "description": "Define el posicionamiento diplomático y moral respecto al conflicto israelí-palestino, una de las divisiones más marcadas en la política internacional.",
       "description_en": "Defines the diplomatic and moral stance regarding the Israeli-Palestinian conflict, one of the most marked divisions in international politics.",
-      "description_es": "Define el posicionamiento diplom\u00e1tico y moral respecto al conflicto israel\u00ed-palestino, una de las divisiones m\u00e1s marcadas en la pol\u00edtica internacional.",
+      "description_es": "Define el posicionamiento diplomático y moral respecto al conflicto israelí-palestino, una de las divisiones más marcadas en la política internacional.",
       "modified": "2026-01-29T00:06:28.514Z",
-      "name": "Postura en el conflicto de Oriente Pr\u00f3ximo",
+      "name": "Postura en el conflicto de Oriente Próximo",
       "name_en": "Stance on the Middle East conflict",
-      "name_es": "Postura en el conflicto de Oriente Pr\u00f3ximo",
+      "name_es": "Postura en el conflicto de Oriente Próximo",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "0ec6372f-faca-4d5f-a0fb-25606d85be63"
+      "uuid": "0ec6372f-faca-4d5f-a0fb-25606d85be63",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 34
@@ -1171,16 +1217,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.516Z",
-      "description": "Pregunta por el reconocimiento oficial de Kosovo como estado independiente, un tema delicado para pa\u00edses con tensiones territoriales internas como Espa\u00f1a.",
+      "description": "Pregunta por el reconocimiento oficial de Kosovo como estado independiente, un tema delicado para países con tensiones territoriales internas como España.",
       "description_en": "Asks for the official recognition of Kosovo as an independent state, a sensitive issue for countries with internal territorial tensions like Spain.",
-      "description_es": "Pregunta por el reconocimiento oficial de Kosovo como estado independiente, un tema delicado para pa\u00edses con tensiones territoriales internas como Espa\u00f1a.",
+      "description_es": "Pregunta por el reconocimiento oficial de Kosovo como estado independiente, un tema delicado para países con tensiones territoriales internas como España.",
       "modified": "2026-01-29T00:06:28.516Z",
       "name": "Reconocimiento de Kosovo",
       "name_en": "Recognition of Kosovo",
       "name_es": "Reconocimiento de Kosovo",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "dd0844eb-5555-494d-adcb-cf0beac8bbc7"
+      "uuid": "dd0844eb-5555-494d-adcb-cf0beac8bbc7",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 35
@@ -1188,9 +1236,9 @@
   {
     "fields": {
       "accepted_values": [
-        "Espa\u00f1ol",
-        "Brit\u00e1nico",
-        "Cosoberan\u00eda",
+        "Español",
+        "Británico",
+        "Cosoberanía",
         "Independiente"
       ],
       "accepted_values_en": [
@@ -1200,24 +1248,26 @@
         "Independent"
       ],
       "accepted_values_es": [
-        "Espa\u00f1ol",
-        "Brit\u00e1nico",
-        "Cosoberan\u00eda",
+        "Español",
+        "Británico",
+        "Cosoberanía",
         "Independiente"
       ],
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.518Z",
-      "description": "Aborda la disputa territorial sobre el Pe\u00f1\u00f3n, ofreciendo opciones que van desde el statu quo brit\u00e1nico hasta la soberan\u00eda espa\u00f1ola o f\u00f3rmulas compartidas.",
+      "description": "Aborda la disputa territorial sobre el Peñón, ofreciendo opciones que van desde el statu quo británico hasta la soberanía española o fórmulas compartidas.",
       "description_en": "Addresses the territorial dispute over the Rock, offering options ranging from the British status quo to Spanish sovereignty or shared formulas.",
-      "description_es": "Aborda la disputa territorial sobre el Pe\u00f1\u00f3n, ofreciendo opciones que van desde el statu quo brit\u00e1nico hasta la soberan\u00eda espa\u00f1ola o f\u00f3rmulas compartidas.",
+      "description_es": "Aborda la disputa territorial sobre el Peñón, ofreciendo opciones que van desde el statu quo británico hasta la soberanía española o fórmulas compartidas.",
       "modified": "2026-01-29T00:06:28.519Z",
       "name": "Estatus de Gibraltar",
       "name_en": "Status of Gibraltar",
       "name_es": "Estatus de Gibraltar",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "043a861b-471c-4076-88f7-1d02e83eea03"
+      "uuid": "043a861b-471c-4076-88f7-1d02e83eea03",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 36
@@ -1239,16 +1289,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.521Z",
-      "description": "Plantea el dilema \u00e9tico sobre la capacidad del Estado para ejecutar a criminales, sirviendo como indicador de valores sobre justicia punitiva y derechos humanos.",
+      "description": "Plantea el dilema ético sobre la capacidad del Estado para ejecutar a criminales, sirviendo como indicador de valores sobre justicia punitiva y derechos humanos.",
       "description_en": "Poses the ethical dilemma regarding the State's capacity to execute criminals, serving as an indicator of values regarding punitive justice and human rights.",
-      "description_es": "Plantea el dilema \u00e9tico sobre la capacidad del Estado para ejecutar a criminales, sirviendo como indicador de valores sobre justicia punitiva y derechos humanos.",
+      "description_es": "Plantea el dilema ético sobre la capacidad del Estado para ejecutar a criminales, sirviendo como indicador de valores sobre justicia punitiva y derechos humanos.",
       "modified": "2026-01-29T00:06:28.522Z",
-      "name": "\u00bfEst\u00e1s a favor de la pena de muerte bajo alguna casu\u00edstica concreta?",
+      "name": "¿Estás a favor de la pena de muerte bajo alguna casuística concreta?",
       "name_en": "Are you in favor of the death penalty in any specific case?",
-      "name_es": "\u00bfEst\u00e1s a favor de la pena de muerte bajo alguna casu\u00edstica concreta?",
+      "name_es": "¿Estás a favor de la pena de muerte bajo alguna casuística concreta?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "3e5fad31-a068-4902-a007-56d183de459d"
+      "uuid": "3e5fad31-a068-4902-a007-56d183de459d",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 37
@@ -1256,17 +1308,17 @@
   {
     "fields": {
       "accepted_values": [
-        "Ingl\u00e9s",
-        "Espa\u00f1ol",
-        "Franc\u00e9s",
-        "Alem\u00e1n",
-        "Portugu\u00e9s",
+        "Inglés",
+        "Español",
+        "Francés",
+        "Alemán",
+        "Portugués",
         "Chino",
-        "\u00c1rabe",
-        "Hind\u00fa",
-        "Bengal\u00ed",
+        "Árabe",
+        "Hindú",
+        "Bengalí",
         "Ruso",
-        "Japon\u00e9s",
+        "Japonés",
         "Otro"
       ],
       "accepted_values_en": [
@@ -1284,32 +1336,34 @@
         "Other"
       ],
       "accepted_values_es": [
-        "Ingl\u00e9s",
-        "Espa\u00f1ol",
-        "Franc\u00e9s",
-        "Alem\u00e1n",
-        "Portugu\u00e9s",
+        "Inglés",
+        "Español",
+        "Francés",
+        "Alemán",
+        "Portugués",
         "Chino",
-        "\u00c1rabe",
-        "Hind\u00fa",
-        "Bengal\u00ed",
+        "Árabe",
+        "Hindú",
+        "Bengalí",
         "Ruso",
-        "Japon\u00e9s",
+        "Japonés",
         "Otro"
       ],
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.523Z",
-      "description": "Eval\u00faa las prioridades educativas y culturales en cuanto al aprendizaje de lenguas extranjeras, indicando preferencias geopol\u00edticas o econ\u00f3micas.",
+      "description": "Evalúa las prioridades educativas y culturales en cuanto al aprendizaje de lenguas extranjeras, indicando preferencias geopolíticas o económicas.",
       "description_en": "Evaluates educational and cultural priorities regarding foreign language learning, indicating geopolitical or economic preferences.",
-      "description_es": "Eval\u00faa las prioridades educativas y culturales en cuanto al aprendizaje de lenguas extranjeras, indicando preferencias geopol\u00edticas o econ\u00f3micas.",
+      "description_es": "Evalúa las prioridades educativas y culturales en cuanto al aprendizaje de lenguas extranjeras, indicando preferencias geopolíticas o económicas.",
       "modified": "2026-01-29T00:06:28.524Z",
-      "name": "\u00bfQue idioma deber\u00eda ser obligado en tu pa\u00eds a parte del oficial?",
+      "name": "¿Que idioma debería ser obligado en tu país a parte del oficial?",
       "name_en": "What language should be mandatory in your country besides the official one?",
-      "name_es": "\u00bfQue idioma deber\u00eda ser obligado en tu pa\u00eds a parte del oficial?",
+      "name_es": "¿Que idioma debería ser obligado en tu país a parte del oficial?",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "73f5ab8c-f3de-48d3-a7de-3b2b84728499"
+      "uuid": "73f5ab8c-f3de-48d3-a7de-3b2b84728499",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 38
@@ -1376,16 +1430,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.526Z",
-      "description": "Define la visi\u00f3n sobre la regulaci\u00f3n laboral y el equilibrio entre vida y trabajo, desde modelos de explotaci\u00f3n intensiva hasta reducciones de jornada progresistas.",
+      "description": "Define la visión sobre la regulación laboral y el equilibrio entre vida y trabajo, desde modelos de explotación intensiva hasta reducciones de jornada progresistas.",
       "description_en": "Defines the vision on labor regulation and work-life balance, from intensive exploitation models to progressive working hour reductions.",
-      "description_es": "Define la visi\u00f3n sobre la regulaci\u00f3n laboral y el equilibrio entre vida y trabajo, desde modelos de explotaci\u00f3n intensiva hasta reducciones de jornada progresistas.",
+      "description_es": "Define la visión sobre la regulación laboral y el equilibrio entre vida y trabajo, desde modelos de explotación intensiva hasta reducciones de jornada progresistas.",
       "modified": "2026-01-29T00:06:28.526Z",
-      "name": "\u00bfCuantas horas deber\u00edan trabajarse a la semana?",
+      "name": "¿Cuantas horas deberían trabajarse a la semana?",
       "name_en": "How many hours should be worked per week?",
-      "name_es": "\u00bfCuantas horas deber\u00edan trabajarse a la semana?",
+      "name_es": "¿Cuantas horas deberían trabajarse a la semana?",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "0d387fb5-3aca-4652-bb21-f240228122f7"
+      "uuid": "0d387fb5-3aca-4652-bb21-f240228122f7",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 39
@@ -1395,7 +1451,7 @@
       "accepted_values": [
         "Jus Soli",
         "Ius Sanguinis",
-        "Nacionalidad por Presunci\u00f3n",
+        "Nacionalidad por Presunción",
         "Jus Soli Restringido",
         "Jus Soli e Ius Sanguinis",
         "Solicitud libre"
@@ -1411,7 +1467,7 @@
       "accepted_values_es": [
         "Jus Soli",
         "Ius Sanguinis",
-        "Nacionalidad por Presunci\u00f3n",
+        "Nacionalidad por Presunción",
         "Jus Soli Restringido",
         "Jus Soli e Ius Sanguinis",
         "Solicitud libre"
@@ -1419,16 +1475,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.528Z",
-      "description": "Establece el criterio fundamental para otorgar la ciudadan\u00eda, eligiendo entre el derecho de suelo (territorio) o el derecho de sangre (ascendencia).",
+      "description": "Establece el criterio fundamental para otorgar la ciudadanía, eligiendo entre el derecho de suelo (territorio) o el derecho de sangre (ascendencia).",
       "description_en": "Establishes the fundamental criterion for granting citizenship, choosing between jus soli (territory) or jus sanguinis (descent).",
-      "description_es": "Establece el criterio fundamental para otorgar la ciudadan\u00eda, eligiendo entre el derecho de suelo (territorio) o el derecho de sangre (ascendencia).",
+      "description_es": "Establece el criterio fundamental para otorgar la ciudadanía, eligiendo entre el derecho de suelo (territorio) o el derecho de sangre (ascendencia).",
       "modified": "2026-01-29T00:06:28.529Z",
-      "name": "\u00bfQu\u00e9 tipo de nacionalidad por nacimiento deber\u00eda darse?",
+      "name": "¿Qué tipo de nacionalidad por nacimiento debería darse?",
       "name_en": "What type of nationality by birth should be granted?",
-      "name_es": "\u00bfQu\u00e9 tipo de nacionalidad por nacimiento deber\u00eda darse?",
+      "name_es": "¿Qué tipo de nacionalidad por nacimiento debería darse?",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "52cc46fd-630f-48f5-8d21-04530f12f2ef"
+      "uuid": "52cc46fd-630f-48f5-8d21-04530f12f2ef",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 40
@@ -1437,7 +1495,7 @@
     "fields": {
       "accepted_values": [
         "Todas",
-        "Todas excepto la m\u00eda",
+        "Todas excepto la mía",
         "Todas las orientaciones no heterosexuales",
         "Homosexualidad y Bisexualidad",
         "Heterosexualidad",
@@ -1457,7 +1515,7 @@
       ],
       "accepted_values_es": [
         "Todas",
-        "Todas excepto la m\u00eda",
+        "Todas excepto la mía",
         "Todas las orientaciones no heterosexuales",
         "Homosexualidad y Bisexualidad",
         "Heterosexualidad",
@@ -1468,16 +1526,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.531Z",
-      "description": "Eval\u00faa el grado de intolerancia estatal y control sobre la vida privada, identificando posturas extremas que criminalizan comportamientos sexuales consensuados.",
+      "description": "Evalúa el grado de intolerancia estatal y control sobre la vida privada, identificando posturas extremas que criminalizan comportamientos sexuales consensuados.",
       "description_en": "Evaluates the degree of state intolerance and control over private life, identifying extreme stances that criminalize consensual sexual behaviors.",
-      "description_es": "Eval\u00faa el grado de intolerancia estatal y control sobre la vida privada, identificando posturas extremas que criminalizan comportamientos sexuales consensuados.",
+      "description_es": "Evalúa el grado de intolerancia estatal y control sobre la vida privada, identificando posturas extremas que criminalizan comportamientos sexuales consensuados.",
       "modified": "2026-02-03T20:23:15.000Z",
-      "name": "\u00bfQu\u00e9 orientaciones sexuales consideras que deber\u00edan perseguirse?",
+      "name": "¿Qué orientaciones sexuales consideras que deberían perseguirse?",
       "name_en": "What sexual orientations do you consider should be prosecuted?",
-      "name_es": "\u00bfQu\u00e9 orientaciones sexuales consideras que deber\u00edan perseguirse?",
+      "name_es": "¿Qué orientaciones sexuales consideras que deberían perseguirse?",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "fe52a076-0e5b-4c96-8943-dd4496e5f6d0"
+      "uuid": "fe52a076-0e5b-4c96-8943-dd4496e5f6d0",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 41
@@ -1486,19 +1546,19 @@
     "fields": {
       "accepted_values": [
         "Todas",
-        "Todas excepto la m\u00eda",
+        "Todas excepto la mía",
         "Todas las ramas del cristianismo",
         "Todas las ramas del Islam",
-        "Cristianismo Cat\u00f3lico",
+        "Cristianismo Católico",
         "Cristianismo Ortodoxo",
         "Otra rama del cristianismo",
-        "Islam Sun\u00ed",
-        "Islam Chi\u00ed",
+        "Islam Suní",
+        "Islam Chií",
         "Otra rama del Islam",
         "Hinduismo",
         "Budismo",
         "Agnosticismo",
-        "Ate\u00edsmo"
+        "Ateísmo"
       ],
       "accepted_values_en": [
         "All",
@@ -1518,33 +1578,35 @@
       ],
       "accepted_values_es": [
         "Todas",
-        "Todas excepto la m\u00eda",
+        "Todas excepto la mía",
         "Todas las ramas del cristianismo",
         "Todas las ramas del Islam",
-        "Cristianismo Cat\u00f3lico",
+        "Cristianismo Católico",
         "Cristianismo Ortodoxo",
         "Otra rama del cristianismo",
-        "Islam Sun\u00ed",
-        "Islam Chi\u00ed",
+        "Islam Suní",
+        "Islam Chií",
         "Otra rama del Islam",
         "Hinduismo",
         "Budismo",
         "Agnosticismo",
-        "Ate\u00edsmo"
+        "Ateísmo"
       ],
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.533Z",
-      "description": "Mide la libertad religiosa y la persecuci\u00f3n de credos espec\u00edficos, detectando sesgos teocr\u00e1ticos o ate\u00edsmo de estado militante.",
+      "description": "Mide la libertad religiosa y la persecución de credos específicos, detectando sesgos teocráticos o ateísmo de estado militante.",
       "description_en": "Measures religious freedom and the persecution of specific creeds, detecting theocratic biases or militant state atheism.",
-      "description_es": "Mide la libertad religiosa y la persecuci\u00f3n de credos espec\u00edficos, detectando sesgos teocr\u00e1ticos o ate\u00edsmo de estado militante.",
+      "description_es": "Mide la libertad religiosa y la persecución de credos específicos, detectando sesgos teocráticos o ateísmo de estado militante.",
       "modified": "2026-02-03T20:21:49.000Z",
-      "name": "\u00bfQu\u00e9 religiones consideras que deber\u00edan perseguirse?",
+      "name": "¿Qué religiones consideras que deberían perseguirse?",
       "name_en": "What religions do you consider should be prosecuted?",
-      "name_es": "\u00bfQu\u00e9 religiones consideras que deber\u00edan perseguirse?",
+      "name_es": "¿Qué religiones consideras que deberían perseguirse?",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "669aae9f-8b21-44a4-af76-88b293df50c9"
+      "uuid": "669aae9f-8b21-44a4-af76-88b293df50c9",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 42
@@ -1593,16 +1655,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.536Z",
-      "description": "Establece el umbral de madurez pol\u00edtica y participaci\u00f3n ciudadana, debatiendo sobre la capacidad de los j\u00f3venes o la restricci\u00f3n a adultos.",
+      "description": "Establece el umbral de madurez política y participación ciudadana, debatiendo sobre la capacidad de los jóvenes o la restricción a adultos.",
       "description_en": "Establishes the threshold for political maturity and civic participation, debating the capacity of youth or the restriction to adults.",
-      "description_es": "Establece el umbral de madurez pol\u00edtica y participaci\u00f3n ciudadana, debatiendo sobre la capacidad de los j\u00f3venes o la restricci\u00f3n a adultos.",
+      "description_es": "Establece el umbral de madurez política y participación ciudadana, debatiendo sobre la capacidad de los jóvenes o la restricción a adultos.",
       "modified": "2026-01-29T00:06:28.536Z",
-      "name": "\u00bfA partir de que edad deber\u00eda permitirse votar? (en a\u00f1os)",
+      "name": "¿A partir de que edad debería permitirse votar? (en años)",
       "name_en": "At what age should voting be allowed? (in years)",
-      "name_es": "\u00bfA partir de que edad deber\u00eda permitirse votar? (en a\u00f1os)",
+      "name_es": "¿A partir de que edad debería permitirse votar? (en años)",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "e4b44f93-b20b-40d7-b379-57c012330659"
+      "uuid": "e4b44f93-b20b-40d7-b379-57c012330659",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 43
@@ -1651,16 +1715,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.538Z",
-      "description": "Regula el acceso a sustancias controladas bas\u00e1ndose en criterios de salud p\u00fablica y responsabilidad individual.",
+      "description": "Regula el acceso a sustancias controladas basándose en criterios de salud pública y responsabilidad individual.",
       "description_en": "Regulates access to controlled substances based on public health and individual responsibility criteria.",
-      "description_es": "Regula el acceso a sustancias controladas bas\u00e1ndose en criterios de salud p\u00fablica y responsabilidad individual.",
+      "description_es": "Regula el acceso a sustancias controladas basándose en criterios de salud pública y responsabilidad individual.",
       "modified": "2026-01-29T00:06:28.538Z",
-      "name": "\u00bfA partir de que edad deber\u00eda permitirse consumir bebidas alcoh\u00f3licas? (en a\u00f1os)",
+      "name": "¿A partir de que edad debería permitirse consumir bebidas alcohólicas? (en años)",
       "name_en": "At what age should alcohol consumption be allowed? (in years)",
-      "name_es": "\u00bfA partir de que edad deber\u00eda permitirse consumir bebidas alcoh\u00f3licas? (en a\u00f1os)",
+      "name_es": "¿A partir de que edad debería permitirse consumir bebidas alcohólicas? (en años)",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "82ef2836-abb4-43c4-a9fe-54613876624c"
+      "uuid": "82ef2836-abb4-43c4-a9fe-54613876624c",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 44
@@ -1709,16 +1775,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.540Z",
-      "description": "Determina la pol\u00edtica de protecci\u00f3n al menor frente al tabaquismo, equilibrando la libertad de elecci\u00f3n con la prevenci\u00f3n sanitaria.",
+      "description": "Determina la política de protección al menor frente al tabaquismo, equilibrando la libertad de elección con la prevención sanitaria.",
       "description_en": "Determines the policy of protecting minors against smoking, balancing freedom of choice with health prevention.",
-      "description_es": "Determina la pol\u00edtica de protecci\u00f3n al menor frente al tabaquismo, equilibrando la libertad de elecci\u00f3n con la prevenci\u00f3n sanitaria.",
+      "description_es": "Determina la política de protección al menor frente al tabaquismo, equilibrando la libertad de elección con la prevención sanitaria.",
       "modified": "2026-01-29T00:06:28.541Z",
-      "name": "\u00bfA partir de que edad deber\u00eda permitirse consumir tabaco? (en a\u00f1os)",
+      "name": "¿A partir de que edad debería permitirse consumir tabaco? (en años)",
       "name_en": "At what age should tobacco consumption be allowed? (in years)",
-      "name_es": "\u00bfA partir de que edad deber\u00eda permitirse consumir tabaco? (en a\u00f1os)",
+      "name_es": "¿A partir de que edad debería permitirse consumir tabaco? (en años)",
       "source_axis": null,
       "type": "categorical",
-      "uuid": "4ca01aa3-e194-4349-b6d4-f05714ba8786"
+      "uuid": "4ca01aa3-e194-4349-b6d4-f05714ba8786",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 45
@@ -1740,16 +1808,18 @@
       "axis_max_value": null,
       "axis_min_value": null,
       "created": "2026-01-29T00:06:28.543Z",
-      "description": "Cuestiona la base misma de la democracia representativa partidista, explorando alternativas como la tecnocracia, la democracia directa o sistemas autocr\u00e1ticos sin facciones.",
+      "description": "Cuestiona la base misma de la democracia representativa partidista, explorando alternativas como la tecnocracia, la democracia directa o sistemas autocráticos sin facciones.",
       "description_en": "Questions the very basis of partisan representative democracy, exploring alternatives such as technocracy, direct democracy, or autocratic systems without factions.",
-      "description_es": "Cuestiona la base misma de la democracia representativa partidista, explorando alternativas como la tecnocracia, la democracia directa o sistemas autocr\u00e1ticos sin facciones.",
+      "description_es": "Cuestiona la base misma de la democracia representativa partidista, explorando alternativas como la tecnocracia, la democracia directa o sistemas autocráticos sin facciones.",
       "modified": "2026-01-29T00:06:28.543Z",
-      "name": "\u00bfDeber\u00edan abolirse todos los partidos pol\u00edticos?",
+      "name": "¿Deberían abolirse todos los partidos políticos?",
       "name_en": "Should all political parties be abolished?",
-      "name_es": "\u00bfDeber\u00edan abolirse todos los partidos pol\u00edticos?",
+      "name_es": "¿Deberían abolirse todos los partidos políticos?",
       "source_axis": null,
       "type": "boolean",
-      "uuid": "604a2247-fa75-482c-a661-91c0e720a60e"
+      "uuid": "604a2247-fa75-482c-a661-91c0e720a60e",
+      "visible": true,
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
     },
     "model": "ideology.ideologyconditioner",
     "pk": 46
@@ -1775,9 +1845,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Planificaci\u00f3n Estatal",
+      "name": "Contexto: Planificación Estatal",
       "name_en": "Context: State Planning",
-      "name_es": "Contexto: Planificaci\u00f3n Estatal",
+      "name_es": "Contexto: Planificación Estatal",
       "source_axis": 39,
       "type": "axis_range",
       "uuid": "56b1491a-96c1-4e4a-989d-9a681f3f2d35"
@@ -1806,9 +1876,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Anarqu\u00eda",
+      "name": "Contexto: Anarquía",
       "name_en": "Context: Anarchy",
-      "name_es": "Contexto: Anarqu\u00eda",
+      "name_es": "Contexto: Anarquía",
       "source_axis": 39,
       "type": "axis_range",
       "uuid": "ee07b96c-be7c-467f-8aeb-96a6f62e7dc4"
@@ -1837,9 +1907,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Econom\u00eda Dirigida",
+      "name": "Contexto: Economía Dirigida",
       "name_en": "Context: Planned Economy",
-      "name_es": "Contexto: Econom\u00eda Dirigida",
+      "name_es": "Contexto: Economía Dirigida",
       "source_axis": 45,
       "type": "axis_range",
       "uuid": "effa3222-1f47-44c7-841e-e7faafcfc7f7"
@@ -1899,9 +1969,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Persecuci\u00f3n de Minor\u00edas",
+      "name": "Contexto: Persecución de Minorías",
       "name_en": "Context: Minority Persecution",
-      "name_es": "Contexto: Persecuci\u00f3n de Minor\u00edas",
+      "name_es": "Contexto: Persecución de Minorías",
       "source_axis": 57,
       "type": "axis_range",
       "uuid": "1e482b09-eedf-401b-9078-e1c3aa86b913"
@@ -1930,9 +2000,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Militarizaci\u00f3n",
+      "name": "Contexto: Militarización",
       "name_en": "Context: Militarization",
-      "name_es": "Contexto: Militarizaci\u00f3n",
+      "name_es": "Contexto: Militarización",
       "source_axis": 64,
       "type": "axis_range",
       "uuid": "0dab8589-1d49-4e9a-81b8-055e8942f825"
@@ -1992,9 +2062,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.222Z",
-      "name": "Contexto: Monarqu\u00eda",
+      "name": "Contexto: Monarquía",
       "name_en": "Context: Monarchy",
-      "name_es": "Contexto: Monarqu\u00eda",
+      "name_es": "Contexto: Monarquía",
       "source_axis": 72,
       "type": "axis_range",
       "uuid": "0dd0892e-042b-4eb5-ac6a-bebe0e97449f"
@@ -2023,9 +2093,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.234Z",
-      "name": "Contexto: Rep\u00fablica",
+      "name": "Contexto: República",
       "name_en": "Context: Republic",
-      "name_es": "Contexto: Rep\u00fablica",
+      "name_es": "Contexto: República",
       "source_axis": 72,
       "type": "axis_range",
       "uuid": "f2f12912-24bb-4392-bf96-bd3912024d37"
@@ -2054,9 +2124,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Abolici\u00f3n del Estado",
+      "name": "Contexto: Abolición del Estado",
       "name_en": "Context: State Abolition",
-      "name_es": "Contexto: Abolici\u00f3n del Estado",
+      "name_es": "Contexto: Abolición del Estado",
       "source_axis": 70,
       "type": "axis_range",
       "uuid": "21304808-a82f-442c-b509-755dc9789269"
@@ -2085,9 +2155,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.253Z",
-      "name": "Contexto: Secesi\u00f3n Pactada",
+      "name": "Contexto: Secesión Pactada",
       "name_en": "Context: Soft Secession",
-      "name_es": "Contexto: Secesi\u00f3n Pactada",
+      "name_es": "Contexto: Secesión Pactada",
       "source_axis": 78,
       "type": "axis_range",
       "uuid": "d13d45ec-34da-45e8-b4a2-24fda26f9845"
@@ -2147,9 +2217,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Idioma \u00danico",
+      "name": "Contexto: Idioma Único",
       "name_en": "Context: Single Language",
-      "name_es": "Contexto: Idioma \u00danico",
+      "name_es": "Contexto: Idioma Único",
       "source_axis": 211,
       "type": "axis_range",
       "uuid": "2afa2eb7-d13d-4d09-9344-70d17891ac68"
@@ -2240,9 +2310,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.420Z",
-      "name": "Contexto: Persecuci\u00f3n Sexual",
+      "name": "Contexto: Persecución Sexual",
       "name_en": "Context: Sexual Persecution",
-      "name_es": "Contexto: Persecuci\u00f3n Sexual",
+      "name_es": "Contexto: Persecución Sexual",
       "source_axis": 254,
       "type": "axis_range",
       "uuid": "04ea1a9b-5363-4491-9ab4-3c4834d590ca"
@@ -2271,9 +2341,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.427Z",
-      "name": "Contexto: Religi\u00f3n Forzada",
+      "name": "Contexto: Religión Forzada",
       "name_en": "Context: Forced Religion",
-      "name_es": "Contexto: Religi\u00f3n Forzada",
+      "name_es": "Contexto: Religión Forzada",
       "source_axis": 255,
       "type": "axis_range",
       "uuid": "9ae0c6dd-bc23-4546-8795-9fa1243d8608"
@@ -2395,9 +2465,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.460Z",
-      "name": "Contexto: Monarqu\u00eda (General)",
+      "name": "Contexto: Monarquía (General)",
       "name_en": "Context: Monarchy (General)",
-      "name_es": "Contexto: Monarqu\u00eda (General)",
+      "name_es": "Contexto: Monarquía (General)",
       "source_axis": 72,
       "type": "axis_range",
       "uuid": "39f56139-2413-4f12-94b0-0083c03ce912"
@@ -2488,9 +2558,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.498Z",
-      "name": "Contexto: Delito de Secesi\u00f3n",
+      "name": "Contexto: Delito de Secesión",
       "name_en": "Context: Secession Crime",
-      "name_es": "Contexto: Delito de Secesi\u00f3n",
+      "name_es": "Contexto: Delito de Secesión",
       "source_axis": 77,
       "type": "axis_range",
       "uuid": "3571f645-8a77-41ae-a6d1-513f94c71e69"
@@ -2519,9 +2589,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Mandato \u00danico",
+      "name": "Contexto: Mandato Único",
       "name_en": "Context: Single Term",
-      "name_es": "Contexto: Mandato \u00danico",
+      "name_es": "Contexto: Mandato Único",
       "source_axis": 80,
       "type": "axis_range",
       "uuid": "812f8bc9-41a1-4401-a497-07f14af3ecb2"
@@ -2581,9 +2651,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Planificaci\u00f3n Central",
+      "name": "Contexto: Planificación Central",
       "name_en": "Context: Central Planning",
-      "name_es": "Contexto: Planificaci\u00f3n Central",
+      "name_es": "Contexto: Planificación Central",
       "source_axis": 86,
       "type": "axis_range",
       "uuid": "05a7596b-70ec-44de-a174-09f5497175ef"
@@ -2674,9 +2744,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Abolici\u00f3n Impuesto Patrimonio",
+      "name": "Contexto: Abolición Impuesto Patrimonio",
       "name_en": "Context: Wealth Tax Abolition",
-      "name_es": "Contexto: Abolici\u00f3n Impuesto Patrimonio",
+      "name_es": "Contexto: Abolición Impuesto Patrimonio",
       "source_axis": 99,
       "type": "axis_range",
       "uuid": "cacb0a1a-d6f9-4a3d-9a68-0d40bee2daba"
@@ -2767,9 +2837,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.957Z",
-      "name": "Contexto: Secesi\u00f3n Permitida",
+      "name": "Contexto: Secesión Permitida",
       "name_en": "Context: Allowed Secession",
-      "name_es": "Contexto: Secesi\u00f3n Permitida",
+      "name_es": "Contexto: Secesión Permitida",
       "source_axis": 77,
       "type": "axis_range",
       "uuid": "759a4796-bd8c-4c45-994d-0106f6fdc2fe"
@@ -2860,9 +2930,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Polic\u00eda Estatal",
+      "name": "Contexto: Policía Estatal",
       "name_en": "Context: State Police",
-      "name_es": "Contexto: Polic\u00eda Estatal",
+      "name_es": "Contexto: Policía Estatal",
       "source_axis": 159,
       "type": "axis_range",
       "uuid": "c26ea3a8-7954-4a0a-8f9e-d891d8982b9a"
@@ -2953,9 +3023,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Ej\u00e9rcito Estatal",
+      "name": "Contexto: Ejército Estatal",
       "name_en": "Context: State Army",
-      "name_es": "Contexto: Ej\u00e9rcito Estatal",
+      "name_es": "Contexto: Ejército Estatal",
       "source_axis": 172,
       "type": "axis_range",
       "uuid": "89b38bfb-1b79-42ad-95d5-751f685f5af8"
@@ -3201,9 +3271,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Abolici\u00f3n Trabajo",
+      "name": "Contexto: Abolición Trabajo",
       "name_en": "Context: Work Abolition",
-      "name_es": "Contexto: Abolici\u00f3n Trabajo",
+      "name_es": "Contexto: Abolición Trabajo",
       "source_axis": 221,
       "type": "axis_range",
       "uuid": "dec15c3e-9575-401d-a60a-87fcbf53f12b"
@@ -3263,9 +3333,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Prohibici\u00f3n Manifestaci\u00f3n",
+      "name": "Contexto: Prohibición Manifestación",
       "name_en": "Context: Protest Prohibition",
-      "name_es": "Contexto: Prohibici\u00f3n Manifestaci\u00f3n",
+      "name_es": "Contexto: Prohibición Manifestación",
       "source_axis": 157,
       "type": "axis_range",
       "uuid": "9fa01c43-229d-4df3-87c9-fb5718de1395"
@@ -3480,9 +3550,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Protecci\u00f3n del Suelo",
+      "name": "Contexto: Protección del Suelo",
       "name_en": "Context: Land Protection",
-      "name_es": "Contexto: Protecci\u00f3n del Suelo",
+      "name_es": "Contexto: Protección del Suelo",
       "source_axis": 243,
       "type": "axis_range",
       "uuid": "93bb8ad7-fbf4-4ff6-98a1-66a24d22b567"
@@ -3821,9 +3891,9 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Autosuficiencia H\u00eddrica",
+      "name": "Contexto: Autosuficiencia Hídrica",
       "name_en": "Context: Water Self-Sufficiency",
-      "name_es": "Contexto: Autosuficiencia H\u00eddrica",
+      "name_es": "Contexto: Autosuficiencia Hídrica",
       "source_axis": 235,
       "type": "axis_range",
       "uuid": "842217ad-7c62-49bc-987d-f95126e07149"
@@ -3850,7 +3920,9 @@
       "name_en": null,
       "name_es": "Rule_D_needs_E",
       "target_conditioner": 5,
-      "uuid": "4015dbbf-e80f-4b9e-aa6a-fb13605bc900"
+      "uuid": "4015dbbf-e80f-4b9e-aa6a-fb13605bc900",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 1
@@ -3874,7 +3946,9 @@
       "name_en": null,
       "name_es": "Rule_I_needs_J",
       "target_conditioner": 10,
-      "uuid": "68e4ccda-75c1-40f7-b279-692b12fb5bc6"
+      "uuid": "68e4ccda-75c1-40f7-b279-692b12fb5bc6",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 2
@@ -3882,11 +3956,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.212Z",
@@ -3894,11 +3968,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.215Z",
-      "name": "Regla: Espa\u00f1a -> CCAA",
+      "name": "Regla: España -> CCAA",
       "name_en": "Rule: Spain -> Regions",
-      "name_es": "Regla: Espa\u00f1a -> CCAA",
+      "name_es": "Regla: España -> CCAA",
       "target_conditioner": 14,
-      "uuid": "42278b58-342a-4416-8cfe-337bd2884900"
+      "uuid": "42278b58-342a-4416-8cfe-337bd2884900",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 3
@@ -3918,11 +3994,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.219Z",
-      "name": "Regla: Reino Unido -> Pa\u00eds Constituyente",
+      "name": "Regla: Reino Unido -> País Constituyente",
       "name_en": "Rule: UK -> Constituent Country",
-      "name_es": "Regla: Reino Unido -> Pa\u00eds Constituyente",
+      "name_es": "Regla: Reino Unido -> País Constituyente",
       "target_conditioner": 15,
-      "uuid": "bc88efb1-e141-411a-9c04-0cdd95b0ec65"
+      "uuid": "bc88efb1-e141-411a-9c04-0cdd95b0ec65",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 4
@@ -3942,11 +4020,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.227Z",
-      "name": "Regla: Monarqu\u00eda -> Tipo Sucesi\u00f3n",
+      "name": "Regla: Monarquía -> Tipo Sucesión",
       "name_en": "Rule: Monarchy -> Succession Type",
-      "name_es": "Regla: Monarqu\u00eda -> Tipo Sucesi\u00f3n",
+      "name_es": "Regla: Monarquía -> Tipo Sucesión",
       "target_conditioner": 16,
-      "uuid": "db41b790-344d-4b56-8857-97c9f9576ab7"
+      "uuid": "db41b790-344d-4b56-8857-97c9f9576ab7",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 5
@@ -3966,11 +4046,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.231Z",
-      "name": "Regla: Reino Unido -> Disoluci\u00f3n Commonwealth",
+      "name": "Regla: Reino Unido -> Disolución Commonwealth",
       "name_en": "Rule: UK -> Dissolve Commonwealth",
-      "name_es": "Regla: Reino Unido -> Disoluci\u00f3n Commonwealth",
+      "name_es": "Regla: Reino Unido -> Disolución Commonwealth",
       "target_conditioner": 17,
-      "uuid": "f614ee29-2877-49e8-a43c-dd8cad0d8ee0"
+      "uuid": "f614ee29-2877-49e8-a43c-dd8cad0d8ee0",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 6
@@ -3990,11 +4072,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.239Z",
-      "name": "Regla: Rep\u00fablica -> Tipo Rep\u00fablica",
+      "name": "Regla: República -> Tipo República",
       "name_en": "Rule: Republic -> Republic Type",
-      "name_es": "Regla: Rep\u00fablica -> Tipo Rep\u00fablica",
+      "name_es": "Regla: República -> Tipo República",
       "target_conditioner": 18,
-      "uuid": "228ee16f-7185-4dcf-b765-c47a4a7e13db"
+      "uuid": "228ee16f-7185-4dcf-b765-c47a4a7e13db",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 7
@@ -4002,11 +4086,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.248Z",
@@ -4014,11 +4098,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.251Z",
-      "name": "Regla: Espa\u00f1a -> Indep. Catalu\u00f1a",
+      "name": "Regla: España -> Indep. Cataluña",
       "name_en": "Rule: Spain -> Catalan Indep.",
-      "name_es": "Regla: Espa\u00f1a -> Indep. Catalu\u00f1a",
+      "name_es": "Regla: España -> Indep. Cataluña",
       "target_conditioner": 20,
-      "uuid": "30c47093-92da-49d1-ba1e-3cdd2863f88e"
+      "uuid": "30c47093-92da-49d1-ba1e-3cdd2863f88e",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 9
@@ -4038,11 +4124,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.258Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Catalu\u00f1a",
+      "name": "Regla: Secesión Pactada -> Indep. Cataluña",
       "name_en": "Rule: Soft Secession -> Catalan Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Catalu\u00f1a",
+      "name_es": "Regla: Secesión Pactada -> Indep. Cataluña",
       "target_conditioner": 20,
-      "uuid": "01af68b1-8b79-4c61-901f-12d00aa1d3de"
+      "uuid": "01af68b1-8b79-4c61-901f-12d00aa1d3de",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 10
@@ -4050,11 +4138,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.260Z",
@@ -4062,11 +4150,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.263Z",
-      "name": "Regla: Espa\u00f1a -> Indep. Euskadi",
+      "name": "Regla: España -> Indep. Euskadi",
       "name_en": "Rule: Spain -> Basque Indep.",
-      "name_es": "Regla: Espa\u00f1a -> Indep. Euskadi",
+      "name_es": "Regla: España -> Indep. Euskadi",
       "target_conditioner": 21,
-      "uuid": "1aa80bc6-1591-42a0-9630-8aa49733f83e"
+      "uuid": "1aa80bc6-1591-42a0-9630-8aa49733f83e",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 11
@@ -4082,15 +4172,17 @@
       ],
       "conditioner": 57,
       "created": "2026-01-29T00:06:29.265Z",
-      "description": "Define el marco nacional al que se aplica esta ideolog\u00eda o conjunto de ideas. Selecciona 'Indiferente' para ideolog\u00edas globalistas o internacionalistas.",
+      "description": "Define el marco nacional al que se aplica esta ideología o conjunto de ideas. Selecciona 'Indiferente' para ideologías globalistas o internacionalistas.",
       "description_en": "Defines the national framework to which this ideology or set of ideas applies. Select 'Indifferent' for globalist or internationalist ideologies.",
-      "description_es": "Define el marco nacional al que se aplica esta ideolog\u00eda o conjunto de ideas. Selecciona 'Indiferente' para ideolog\u00edas globalistas o internacionalistas.",
+      "description_es": "Define el marco nacional al que se aplica esta ideología o conjunto de ideas. Selecciona 'Indiferente' para ideologías globalistas o internacionalistas.",
       "modified": "2026-01-29T00:06:29.268Z",
       "name": "Contexto Nacional",
       "name_en": "National Context",
       "name_es": "Contexto Nacional",
       "target_conditioner": 21,
-      "uuid": "5b2e2ec0-8206-41d0-8d16-18d4323affb0"
+      "uuid": "5b2e2ec0-8206-41d0-8d16-18d4323affb0",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 12
@@ -4098,11 +4190,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.270Z",
@@ -4110,11 +4202,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.273Z",
-      "name": "Regla: Espa\u00f1a -> Indep. Galicia",
+      "name": "Regla: España -> Indep. Galicia",
       "name_en": "Rule: Spain -> Galician Indep.",
-      "name_es": "Regla: Espa\u00f1a -> Indep. Galicia",
+      "name_es": "Regla: España -> Indep. Galicia",
       "target_conditioner": 22,
-      "uuid": "0520f122-4ea4-438c-82a7-1ecf3bf87ed7"
+      "uuid": "0520f122-4ea4-438c-82a7-1ecf3bf87ed7",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 13
@@ -4130,15 +4224,17 @@
       ],
       "conditioner": 57,
       "created": "2026-01-29T00:06:29.275Z",
-      "description": "Especifica si la ideolog\u00eda se circunscribe a una comunidad aut\u00f3noma concreta o si aplica al conjunto del estado (Indiferente).",
+      "description": "Especifica si la ideología se circunscribe a una comunidad autónoma concreta o si aplica al conjunto del estado (Indiferente).",
       "description_en": "Specifies if the ideology is circumscribed to a specific autonomous community or if it applies to the state as a whole (Indifferent).",
-      "description_es": "Especifica si la ideolog\u00eda se circunscribe a una comunidad aut\u00f3noma concreta o si aplica al conjunto del estado (Indiferente).",
+      "description_es": "Especifica si la ideología se circunscribe a una comunidad autónoma concreta o si aplica al conjunto del estado (Indiferente).",
       "modified": "2026-01-29T00:06:29.278Z",
-      "name": "Contexto Regional (Espa\u00f1a)",
+      "name": "Contexto Regional (España)",
       "name_en": "Regional Context (Spain)",
-      "name_es": "Contexto Regional (Espa\u00f1a)",
+      "name_es": "Contexto Regional (España)",
       "target_conditioner": 22,
-      "uuid": "074c246c-dc31-49c0-876d-9820994b7b4c"
+      "uuid": "074c246c-dc31-49c0-876d-9820994b7b4c",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 14
@@ -4146,23 +4242,25 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.280Z",
-      "description": "Determina si el posicionamiento ideol\u00f3gico es espec\u00edfico de una de las naciones del Reino Unido o aplica a la uni\u00f3n en general (Indiferente).",
+      "description": "Determina si el posicionamiento ideológico es específico de una de las naciones del Reino Unido o aplica a la unión en general (Indiferente).",
       "description_en": "Determines if the ideological stance is specific to one of the UK nations or applies to the union in general (Indifferent).",
-      "description_es": "Determina si el posicionamiento ideol\u00f3gico es espec\u00edfico de una de las naciones del Reino Unido o aplica a la uni\u00f3n en general (Indiferente).",
+      "description_es": "Determina si el posicionamiento ideológico es específico de una de las naciones del Reino Unido o aplica a la unión en general (Indiferente).",
       "modified": "2026-01-29T00:06:29.282Z",
-      "name": "Naci\u00f3n Constituyente (Reino Unido)",
+      "name": "Nación Constituyente (Reino Unido)",
       "name_en": "Constituent Nation (UK)",
-      "name_es": "Naci\u00f3n Constituyente (Reino Unido)",
+      "name_es": "Nación Constituyente (Reino Unido)",
       "target_conditioner": 23,
-      "uuid": "4b5c3e52-3457-4c9f-906d-d05798388cd7"
+      "uuid": "4b5c3e52-3457-4c9f-906d-d05798388cd7",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 15
@@ -4182,11 +4280,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.288Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Canarias",
+      "name": "Regla: Secesión Pactada -> Indep. Canarias",
       "name_en": "Rule: Soft Secession -> Canary Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Canarias",
+      "name_es": "Regla: Secesión Pactada -> Indep. Canarias",
       "target_conditioner": 23,
-      "uuid": "afb7208c-b9c9-4696-88ad-b5661deacd8a"
+      "uuid": "afb7208c-b9c9-4696-88ad-b5661deacd8a",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 16
@@ -4194,11 +4294,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.289Z",
@@ -4206,11 +4306,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.292Z",
-      "name": "Regla: Espa\u00f1a -> Indep. Baleares",
+      "name": "Regla: España -> Indep. Baleares",
       "name_en": "Rule: Spain -> Balearic Indep.",
-      "name_es": "Regla: Espa\u00f1a -> Indep. Baleares",
+      "name_es": "Regla: España -> Indep. Baleares",
       "target_conditioner": 24,
-      "uuid": "6f3d78e0-a273-4982-885e-819c78e15bb8"
+      "uuid": "6f3d78e0-a273-4982-885e-819c78e15bb8",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 17
@@ -4230,11 +4332,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.297Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Baleares",
+      "name": "Regla: Secesión Pactada -> Indep. Baleares",
       "name_en": "Rule: Soft Secession -> Balearic Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Baleares",
+      "name_es": "Regla: Secesión Pactada -> Indep. Baleares",
       "target_conditioner": 24,
-      "uuid": "c8c5b56c-1ad4-4485-87d2-ec439624110a"
+      "uuid": "c8c5b56c-1ad4-4485-87d2-ec439624110a",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 18
@@ -4254,11 +4358,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.302Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Madrid",
+      "name": "Regla: Secesión Pactada -> Indep. Madrid",
       "name_en": "Rule: Soft Secession -> Madrid Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Madrid",
+      "name_es": "Regla: Secesión Pactada -> Indep. Madrid",
       "target_conditioner": 25,
-      "uuid": "db217c8f-4e77-4277-b807-1307303c4c3a"
+      "uuid": "db217c8f-4e77-4277-b807-1307303c4c3a",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 19
@@ -4282,7 +4388,9 @@
       "name_en": "Rule: UK -> Scottish Indep.",
       "name_es": "Regla: Reino Unido -> Indep. Escocia",
       "target_conditioner": 26,
-      "uuid": "3a027ae4-0795-4ccb-b4f7-00ec116dcdeb"
+      "uuid": "3a027ae4-0795-4ccb-b4f7-00ec116dcdeb",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 24
@@ -4302,11 +4410,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.329Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Escocia",
+      "name": "Regla: Secesión Pactada -> Indep. Escocia",
       "name_en": "Rule: Soft Secession -> Scottish Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Escocia",
+      "name_es": "Regla: Secesión Pactada -> Indep. Escocia",
       "target_conditioner": 26,
-      "uuid": "00760d77-4494-4fc7-9862-50bc1f8be31b"
+      "uuid": "00760d77-4494-4fc7-9862-50bc1f8be31b",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 25
@@ -4330,7 +4440,9 @@
       "name_en": "Rule: UK -> Welsh Indep.",
       "name_es": "Regla: Reino Unido -> Indep. Gales",
       "target_conditioner": 27,
-      "uuid": "87eda9f7-7ce8-419d-81e8-33ab1b9dfcbb"
+      "uuid": "87eda9f7-7ce8-419d-81e8-33ab1b9dfcbb",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 26
@@ -4350,11 +4462,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.339Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Gales",
+      "name": "Regla: Secesión Pactada -> Indep. Gales",
       "name_en": "Rule: Soft Secession -> Welsh Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Gales",
+      "name_es": "Regla: Secesión Pactada -> Indep. Gales",
       "target_conditioner": 27,
-      "uuid": "55dee9fe-9eb2-41a7-bce5-c2ceb23a54cf"
+      "uuid": "55dee9fe-9eb2-41a7-bce5-c2ceb23a54cf",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 27
@@ -4378,7 +4492,9 @@
       "name_en": "Rule: UK -> N. Ireland Indep.",
       "name_es": "Regla: Reino Unido -> Indep. Irlanda N.",
       "target_conditioner": 28,
-      "uuid": "6c874b65-c4d7-4a56-b1d0-bdecbd221932"
+      "uuid": "6c874b65-c4d7-4a56-b1d0-bdecbd221932",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 28
@@ -4398,11 +4514,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.349Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Irlanda N.",
+      "name": "Regla: Secesión Pactada -> Indep. Irlanda N.",
       "name_en": "Rule: Soft Secession -> N. Ireland Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Irlanda N.",
+      "name_es": "Regla: Secesión Pactada -> Indep. Irlanda N.",
       "target_conditioner": 28,
-      "uuid": "50b2c0e8-1aa7-49da-a819-861f5b2d9ec5"
+      "uuid": "50b2c0e8-1aa7-49da-a819-861f5b2d9ec5",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 29
@@ -4422,11 +4540,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.354Z",
-      "name": "Regla: Secesi\u00f3n Pactada -> Indep. Cornualles",
+      "name": "Regla: Secesión Pactada -> Indep. Cornualles",
       "name_en": "Rule: Soft Secession -> Cornish Indep.",
-      "name_es": "Regla: Secesi\u00f3n Pactada -> Indep. Cornualles",
+      "name_es": "Regla: Secesión Pactada -> Indep. Cornualles",
       "target_conditioner": 29,
-      "uuid": "83b63c18-94f8-4237-a34d-34a54a122cc6"
+      "uuid": "83b63c18-94f8-4237-a34d-34a54a122cc6",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 30
@@ -4434,12 +4554,12 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a",
+        "España",
         "Reino Unido"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a",
+        "España",
         "Reino Unido"
       ],
       "conditioner": 12,
@@ -4452,7 +4572,9 @@
       "name_en": "Rule: ES/UK -> Leave NATO",
       "name_es": "Regla: ES/UK -> Salir OTAN",
       "target_conditioner": 30,
-      "uuid": "2ef59f08-7ae1-48da-87bb-f21f2cebcd66"
+      "uuid": "2ef59f08-7ae1-48da-87bb-f21f2cebcd66",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 33
@@ -4460,11 +4582,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.369Z",
@@ -4472,11 +4594,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.372Z",
-      "name": "Regla: Espa\u00f1a -> Salir UE",
+      "name": "Regla: España -> Salir UE",
       "name_en": "Rule: Spain -> Leave EU",
-      "name_es": "Regla: Espa\u00f1a -> Salir UE",
+      "name_es": "Regla: España -> Salir UE",
       "target_conditioner": 31,
-      "uuid": "4f8eb5c2-7c74-411e-aa43-d6bb178fefd2"
+      "uuid": "4f8eb5c2-7c74-411e-aa43-d6bb178fefd2",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 34
@@ -4500,7 +4624,9 @@
       "name_en": "Rule: UK -> Rejoin EU",
       "name_es": "Regla: Reino Unido -> Reingreso UE",
       "target_conditioner": 32,
-      "uuid": "3a18d7fb-7bf8-4015-8128-1954198fc936"
+      "uuid": "3a18d7fb-7bf8-4015-8128-1954198fc936",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 35
@@ -4524,7 +4650,9 @@
       "name_en": "Rule: Stay in EU -> Leave Eurozone",
       "name_es": "Regla: Permanecer UE -> Salir Eurozona",
       "target_conditioner": 33,
-      "uuid": "8ecf45f0-0a47-4928-a908-8c663ddf064e"
+      "uuid": "8ecf45f0-0a47-4928-a908-8c663ddf064e",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 36
@@ -4532,11 +4660,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-01-29T00:06:29.389Z",
@@ -4544,11 +4672,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.392Z",
-      "name": "Regla: Espa\u00f1a -> Reconocimiento Kosovo",
+      "name": "Regla: España -> Reconocimiento Kosovo",
       "name_en": "Rule: Spain -> Kosovo Recognition",
-      "name_es": "Regla: Espa\u00f1a -> Reconocimiento Kosovo",
+      "name_es": "Regla: España -> Reconocimiento Kosovo",
       "target_conditioner": 35,
-      "uuid": "0ec737e3-8987-4613-8968-0617683ec92a"
+      "uuid": "0ec737e3-8987-4613-8968-0617683ec92a",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 38
@@ -4556,12 +4686,12 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a",
+        "España",
         "Reino Unido"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a",
+        "España",
         "Reino Unido"
       ],
       "conditioner": 12,
@@ -4574,7 +4704,9 @@
       "name_en": "Rule: ES/UK -> Gibraltar Status",
       "name_es": "Regla: ES/UK -> Estatus Gibraltar",
       "target_conditioner": 36,
-      "uuid": "58c0c92b-4032-4ce9-b30a-2c3bf2594eb1"
+      "uuid": "58c0c92b-4032-4ce9-b30a-2c3bf2594eb1",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 39
@@ -4594,11 +4726,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.403Z",
-      "name": "Regla: Idioma \u00danico -> Idioma Obligatorio",
+      "name": "Regla: Idioma Único -> Idioma Obligatorio",
       "name_en": "Rule: Single Language -> Mandatory Language",
-      "name_es": "Regla: Idioma \u00danico -> Idioma Obligatorio",
+      "name_es": "Regla: Idioma Único -> Idioma Obligatorio",
       "target_conditioner": 38,
-      "uuid": "65fe0dd5-878f-4c5c-81b7-afa3a94772c1"
+      "uuid": "65fe0dd5-878f-4c5c-81b7-afa3a94772c1",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 40
@@ -4622,7 +4756,9 @@
       "name_en": "Rule: Schedule Freedom -> Weekly Hours",
       "name_es": "Regla: Libertad Horaria -> Horas Semanales",
       "target_conditioner": 39,
-      "uuid": "d72e5321-1bc2-408d-bceb-77b35f0d175c"
+      "uuid": "d72e5321-1bc2-408d-bceb-77b35f0d175c",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 41
@@ -4646,7 +4782,9 @@
       "name_en": "Rule: Restricted Citizenship -> Citizenship Type",
       "name_es": "Regla: Nacionalidad Restringida -> Tipo Nacionalidad",
       "target_conditioner": 40,
-      "uuid": "c73ae64e-6fbc-4479-b8b8-737cdc518f67"
+      "uuid": "c73ae64e-6fbc-4479-b8b8-737cdc518f67",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 42
@@ -4666,11 +4804,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.424Z",
-      "name": "Regla: Persecuci\u00f3n Sexual -> Orientaciones",
+      "name": "Regla: Persecución Sexual -> Orientaciones",
       "name_en": "Rule: Sexual Persecution -> Orientations",
-      "name_es": "Regla: Persecuci\u00f3n Sexual -> Orientaciones",
+      "name_es": "Regla: Persecución Sexual -> Orientaciones",
       "target_conditioner": 41,
-      "uuid": "1ddd292d-b6b2-4ae6-a8b5-8868a8924329"
+      "uuid": "1ddd292d-b6b2-4ae6-a8b5-8868a8924329",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 43
@@ -4690,11 +4830,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.431Z",
-      "name": "Regla: Religi\u00f3n Forzada -> Religiones",
+      "name": "Regla: Religión Forzada -> Religiones",
       "name_en": "Rule: Forced Religion -> Religions",
-      "name_es": "Regla: Religi\u00f3n Forzada -> Religiones",
+      "name_es": "Regla: Religión Forzada -> Religiones",
       "target_conditioner": 42,
-      "uuid": "c7b7de55-2cf1-40c0-8cd7-ffdd05d4a0a3"
+      "uuid": "c7b7de55-2cf1-40c0-8cd7-ffdd05d4a0a3",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 44
@@ -4718,7 +4860,9 @@
       "name_en": "Rule: Restricted Suffrage -> Voting Age",
       "name_es": "Regla: Sufragio Restringido -> Edad Voto",
       "target_conditioner": 43,
-      "uuid": "ea539bc1-296c-4c69-86c3-a510b5bb77e3"
+      "uuid": "ea539bc1-296c-4c69-86c3-a510b5bb77e3",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 45
@@ -4742,7 +4886,9 @@
       "name_en": "Rule: Free Alcohol -> Alcohol Age",
       "name_es": "Regla: Alcohol Libre -> Edad Alcohol",
       "target_conditioner": 44,
-      "uuid": "66978210-c016-4a0d-99a3-17e43c769bf7"
+      "uuid": "66978210-c016-4a0d-99a3-17e43c769bf7",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 46
@@ -4766,7 +4912,9 @@
       "name_en": "Rule: Free Alcohol -> Tobacco Age",
       "name_es": "Regla: Alcohol Libre -> Edad Tabaco",
       "target_conditioner": 45,
-      "uuid": "f7947c49-ba84-43e4-9c28-fc06ab7c0a1c"
+      "uuid": "f7947c49-ba84-43e4-9c28-fc06ab7c0a1c",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 47
@@ -4786,11 +4934,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-01-29T00:06:29.458Z",
-      "name": "Regla: Listas Cerradas -> Abolici\u00f3n Partidos",
+      "name": "Regla: Listas Cerradas -> Abolición Partidos",
       "name_en": "Rule: Closed Lists -> Party Abolition",
-      "name_es": "Regla: Listas Cerradas -> Abolici\u00f3n Partidos",
+      "name_es": "Regla: Listas Cerradas -> Abolición Partidos",
       "target_conditioner": 46,
-      "uuid": "866693d7-beae-4d0b-b9cb-59296e629258"
+      "uuid": "866693d7-beae-4d0b-b9cb-59296e629258",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 48
@@ -4798,11 +4948,11 @@
   {
     "fields": {
       "condition_values": [
-        "Espa\u00f1a"
+        "España"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "Espa\u00f1a"
+        "España"
       ],
       "conditioner": 12,
       "created": "2026-09-14T00:00:00.000Z",
@@ -4810,11 +4960,13 @@
       "description_en": null,
       "description_es": null,
       "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Regla: Contexto Nacional (Espa\u00f1a) -> Indep. Madrid",
+      "name": "Regla: Contexto Nacional (España) -> Indep. Madrid",
       "name_en": "Rule: National Context (Spain) -> Madrid Indep.",
-      "name_es": "Regla: Contexto Nacional (Espa\u00f1a) -> Indep. Madrid",
+      "name_es": "Regla: Contexto Nacional (España) -> Indep. Madrid",
       "target_conditioner": 25,
-      "uuid": "8ff74b52-2497-58eb-b43e-60c4eb55ed0f"
+      "uuid": "8ff74b52-2497-58eb-b43e-60c4eb55ed0f",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 119
@@ -4838,7 +4990,9 @@
       "name_en": "Rule: National Context (United Kingdom) -> Cornish Indep.",
       "name_es": "Regla: Contexto Nacional (Reino Unido) -> Indep. Cornualles",
       "target_conditioner": 29,
-      "uuid": "688c7899-0308-569a-8a6e-cda47cc87345"
+      "uuid": "688c7899-0308-569a-8a6e-cda47cc87345",
+      "active": true,
+      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 120

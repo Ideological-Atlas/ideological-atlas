@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS abogó por una mayor intervención estatal en servicios sociales y una distribución más equitativa del ingreso, como se menciona en el material en inglés donde se destaca su llamado a un mayor papel del Estado en la provisión de servicios sociales y una distribución más equitativa del ingreso, lo que indica una preferencia por financiación pública en lugar de privada exclusivamente. Este posicionamiento se mantuvo durante su periodo de mayor influencia en la década de los ochenta, aunque con matices según las alianzas posteriores.",
+      "justification_en": "The CDS advocated for greater state involvement in social services and a more equitable distribution of income, as noted in the English material highlighting its call for a larger role of the state in providing social services and ensuring a more equitable distribution of income, indicating a preference for public funding over exclusively private financing. This stance was maintained during its peak influence in the nineteen-eighties, though with nuances in later alliances.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

@@ -12,6 +12,8 @@ from app.repositories import content as content_repo
 from app.schemas.performance import (
     AffinityBatchRequest,
     AffinityBatchResponse,
+    DiscoveryAffinityRequest,
+    DiscoveryAffinityResponse,
     PersonalAnswers,
     StructureBootstrap,
 )
@@ -93,7 +95,10 @@ def personal_answers(
 
 
 def source_answers(
-    payload: AffinityBatchRequest, request: Request, language: Language, content: Content
+    payload: AffinityBatchRequest | DiscoveryAffinityRequest,
+    request: Request,
+    language: Language,
+    content: Content,
 ) -> dict[str, Any]:
     if payload.answers is not None:
         return completed_repo.map_answers_for_calculation(
@@ -160,3 +165,23 @@ def ideology_affinities(
             }
         )
     return {"version": content.version, "results": results, "errors": errors}
+
+
+@router.post(
+    "/api/affinities/discovery/",
+    response_model=DiscoveryAffinityResponse,
+    operation_id="discoveryAffinities",
+)
+def discovery_affinities(
+    payload: DiscoveryAffinityRequest,
+    request: Request,
+    response: Response,
+    language: Language = Depends(get_language),
+) -> dict[str, Any]:
+    from app.services.discovery import discover
+
+    private_response(response)
+    content = get_content()
+    source = source_answers(payload, request, language, content)
+    requested = normalize_uuid(payload.complexity_uuid) if payload.complexity_uuid else None
+    return discover(content, source, language.code, requested)

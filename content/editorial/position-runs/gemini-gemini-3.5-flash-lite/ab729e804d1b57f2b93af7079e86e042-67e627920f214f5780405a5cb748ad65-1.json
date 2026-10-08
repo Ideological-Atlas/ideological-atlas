@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El movimiento político y agrupación de electores centrado en la lucha contra la despoblación de la provincia no ha desarrollado posturas públicas ni iniciativas específicas conocidas sobre el régimen de responsabilidad civil individual de los agentes públicos. Al tratarse de una formación de carácter eminentemente regionalista y transversal dedicada a las infraestructuras y servicios rurales, las cuestiones sobre inmunidad o responsabilidad de funcionarios quedan fuera de su ámbito programático principal, por lo que se asigna una posición neutral con amplio margen de incertidumbre basado en la falta de referencias documentales directas en su plataforma oficial.",
+      "justification_en": "The political movement and electoral grouping focused on fighting depopulation in the province has not developed public stances or specific known initiatives regarding the individual civil liability regime of public officers. As an eminently regionalist and cross-cutting formation dedicated to rural infrastructure and services, issues concerning official immunity or liability fall outside their main programmatic scope, thus assigning a neutral position with a wide margin of uncertainty based on the lack of direct documentary references in their official platform.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "En los documentos oficiales, programas electorales y trayectoria parlamentaria de la formación regionalista no constan posicionamientos doctrinales ni propuestas legislativas en torno a la militarización o la desmilitarización estricta de los cuerpos policiales civiles. Su acción política se circunscribe estrictamente a la defensa de los intereses socioeconómicos de la provincia y la lucha contra la despoblación, por lo que cualquier ubicación en este eje responde a una estimación neutral y simétrica ante la ausencia total de debate interno o pronunciamiento público sobre la materia.",
+      "justification_en": "The official documents, electoral manifestos, and parliamentary trajectory of the regionalist formation contain no doctrinal stances or legislative proposals regarding the militarization or strict demilitarization of civil police forces. Their political action is strictly confined to defending the socioeconomic interests of the province and fighting depopulation, so any placement on this axis reflects a neutral and symmetric estimate given the total absence of internal debate or public pronouncements on the matter.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La organización carece de antecedentes, declaraciones públicas o iniciativas parlamentarias relativas a la creación de bases de datos de ADN universales o a la destrucción de muestras biológicas de personas no condenadas. Su plataforma programática se concentra de manera exclusiva en corregir los desequilibrios territoriales, la falta de infraestructuras y la despoblación en el ámbito provincial y autonómico, motivando una asignación estrictamente neutral con la máxima amplitud de margen debido a la inexistencia de fuentes documentales que aborden esta cuestión.",
+      "justification_en": "The organization lacks background, public statements, or parliamentary initiatives related to the creation of universal DNA databases or the destruction of biological samples from non-convicted individuals. Its programmatic platform focuses exclusively on correcting territorial imbalances, lack of infrastructure, and depopulation at the provincial and regional levels, prompting a strictly neutral assignment with maximum margin width due to the absence of documentary sources addressing this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://www.wikidata.org/wiki/Q6143433"
+      ]
+    }
+  }
+}

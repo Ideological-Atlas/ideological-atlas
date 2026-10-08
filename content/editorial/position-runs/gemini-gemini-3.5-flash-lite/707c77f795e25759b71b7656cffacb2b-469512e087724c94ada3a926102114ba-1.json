@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual aportado sobre los gobiernos de Felipe González se centra exclusivamente en la consolidación institucional de la democracia, la modernización económica, la integración europea y la superación de la crisis heredada de la transición, sin mencionar en ningún momento regulaciones específicas sobre la pesca de arrastre ni sobre las artes de pesca permitidas o prohibidas. Por esta razón, la posición en este eje neutral e indiferente se infiere por completo del silencio documental de la entidad analizada en materia pesquera.",
+      "justification_en": "The factual material provided regarding the governments of Felipe González focuses exclusively on the institutional consolidation of democracy, economic modernization, European integration, and overcoming the crisis inherited from the transition, without mentioning any specific regulations on bottom trawling or permitted fishing gear. For this reason, the neutral position on this axis is entirely inferred from the documentary silence of the analyzed entity regarding fisheries.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "54f69821d7b14fdabb5b0827311932ec": {
+      "value": 85,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha defendido consistentemente la Constitución española y la monarquía, rechazando la independencia y apoyando el marco de derechos y libertades establecido en España, incluyendo la adhesión al Convenio Europeo de Derechos Humanos como parte del ordenamiento jurídico estatal. Su participación en gobiernos autonómicos y nacionales ha supuesto el respeto a los tratados internacionales suscritos por España, sin haber mostrado jamás una postura de salida del CEDH.",
+      "justification_en": "The Canarian Coalition has consistently defended the Spanish Constitution and monarchy, rejecting independence and supporting the framework of rights and liberties established in Spain, including adherence to the European Convention on Human Rights as part of the state legal order. Its participation in regional and national governments has entailed respect for international treaties signed by Spain, without ever showing a position of exiting the ECHR.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

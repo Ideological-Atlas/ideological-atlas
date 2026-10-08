@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "6de13280e12a53bca5256b3912b34a87",
+  "entity_uuid": "de311705d4bc5006b6ee5adb1e12c0d2",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": -22,
+      "margin_left": 28,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Su orientación comunista y su objetivo socialista permiten inferir cierta afinidad con una ayuda pública universal para jóvenes, aunque no consta una postura sobre bonos culturales ni sobre ayudas según la edad. La incertidumbre es amplia, especialmente hacia la cultura sin subvenciones.",
+      "justification_en": "Its communist orientation and socialist goal suggest some affinity with universal public support for young people, but no position on cultural bonuses or age-based benefits is documented. Uncertainty is broad, particularly toward culture without subsidies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El carácter comunista y socialista del grupo no permite determinar si habría priorizado el gasto para jóvenes o para pensionistas. Su programa conocido no aporta una comparación entre esos colectivos, por lo que ambas direcciones conservan una incertidumbre semejante.",
+      "justification_en": "The group’s communist and socialist character does not establish whether it would have prioritised spending on young people or pensioners. Its documented programme provides no comparison between these groups, leaving similar uncertainty in either direction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -52,
+      "margin_left": 25,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "Su identidad marxista y anticapitalista permite inferir mayor afinidad con proteger a trabajadores jóvenes frente al trabajo gratuito que con permitir el voluntariado corporativo. No consta una propuesta específica sobre prácticas laborales, así que queda margen para posiciones menos tajantes.",
+      "justification_en": "Its Marxist and anti-capitalist identity suggests greater affinity with protecting young workers from unpaid work than with corporate volunteering. No specific position on internships is documented, leaving room for less categorical views.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 42,
+      "margin_left": 37,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "El objetivo socialista y la oposición al capitalismo permiten inferir preferencia por conservar la vivienda pública como recurso colectivo, lo que se acerca al alquiler social frente al derecho individual a comprarla. No consta una política de vivienda concreta.",
+      "justification_en": "The socialist goal and opposition to capitalism suggest a preference for keeping public housing as a collective resource, closer to social rent than to an individual right to buy. No specific housing policy is documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -76,
+      "margin_left": 18,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "Su ideología marxista-leninista y su objetivo de instaurar un Estado socialista apuntan a la provisión pública de infraestructura, frente a los peajes y la gestión privada. La orientación general está clara, aunque no hay una declaración específica sobre infraestructuras.",
+      "justification_en": "Its Marxist-Leninist ideology and goal of establishing a socialist state point toward public infrastructure provision rather than tolls and private management. The broad orientation is clear, though no specific infrastructure position is documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 69,
+      "margin_left": 25,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La aspiración a un Estado socialista permite inferir que el suelo estaría sujeto a planificación y control público, en lugar de liberalización sin restricciones. No se documenta una postura propia sobre protección territorial, por lo que el extremo estatal no queda justificado.",
+      "justification_en": "The aspiration to a socialist state suggests land would be subject to public planning and control rather than unrestricted liberalisation. No specific position on land conservation is documented, so the strongest state-protection position is not established.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 18,
+      "margin_left": 38,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La organización defendía un Estado socialista, pero no consta que comparase la alta velocidad radial con los trenes de cercanías o media distancia. La planificación pública no determina por sí sola qué modalidad habría priorizado, así que la posición es muy incierta.",
+      "justification_en": "The organisation advocated a socialist state, but no comparison between radial high-speed rail and commuter or regional trains is documented. Public planning alone does not establish which service it would have prioritised, so the position remains highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 12,
+      "margin_left": 45,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Su rechazo al capitalismo no permite saber si habría apoyado completar una gran línea ferroviaria o cancelar proyectos de esa escala. No se documenta una posición sobre el ferrocarril británico ni sobre grandes inversiones ferroviarias, por lo que la inferencia es débil.",
+      "justification_en": "Opposition to capitalism does not establish whether it would have supported completing a major rail line or cancelling projects of that scale. No position on British rail or large railway investments is documented, making this inference weak.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -73,
+      "margin_left": 22,
+      "margin_right": 21,
+      "provenance": "family",
+      "justification_es": "Su proyecto de instaurar un Estado socialista y su marco marxista-leninista permiten inferir una preferencia por la planificación estatal frente al urbanismo libre. No hay una propuesta urbanística propia que permita afirmar una planificación absoluta.",
+      "justification_en": "Its project of establishing a socialist state and its Marxist-Leninist framework suggest a preference for state planning over free urbanism. No specific urban policy supports a claim in favour of absolute planning.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -42,
+      "margin_left": 33,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La orientación comunista y el objetivo socialista son compatibles con ayudas económicas amplias, pero no acreditan apoyo a una renta universal incondicional. La posición probable se inclina hacia la intervención pública y mantiene incertidumbre sobre una prestación universal concreta.",
+      "justification_en": "The communist orientation and socialist goal are compatible with broad economic assistance, but do not establish support for an unconditional universal income. The likely position leans toward public intervention while remaining uncertain about this specific benefit.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 88,
+      "margin_left": 12,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "La organización se define como marxista-leninista y anticapitalista, y perseguía instaurar un Estado socialista; esos rasgos sostienen una posición muy favorable a limitar o abolir la propiedad privada económica. El margen restante refleja que no consta una formulación específica sobre toda forma de propiedad.",
+      "justification_en": "The organisation is described as Marxist-Leninist and anti-capitalist, and sought to establish a socialist state; these facts support a strong position in favour of limiting or abolishing private economic property. Remaining uncertainty reflects the lack of a specific statement on every form of property.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 62,
+      "margin_left": 28,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "Su orientación marxista-leninista y anticapitalista apunta a regular colectivamente las relaciones laborales, más que a dejar los salarios al mercado libre. No consta una propuesta concreta de fijación salarial, por lo que la intensidad de esa regulación es incierta.",
+      "justification_en": "Its Marxist-Leninist and anti-capitalist orientation points toward collectively regulating labour relations rather than leaving wages to the free market. No specific wage-setting proposal is documented, so the extent of regulation remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": -29,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La tradición comunista concede un papel destacado a la organización obrera, lo que hace más plausible favorecer los sindicatos que abolirlos. Sin embargo, no consta una postura del grupo sobre afiliación obligatoria, de modo que la inclinación es limitada y muy incierta.",
+      "justification_en": "Communist tradition gives organised labour a prominent role, making support for unions more plausible than their abolition. However, no position on compulsory membership is documented, so the inclination is limited and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -49,
+      "margin_left": 34,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El objetivo socialista y el rechazo al capitalismo permiten inferir mayor disposición a usar subsidios públicos que a eliminarlos. No consta apoyo a subvencionar toda actividad, por lo que la posición queda lejos del extremo de subsidiarlo todo.",
+      "justification_en": "The socialist goal and opposition to capitalism suggest greater willingness to use public subsidies than to eliminate them. Support for subsidising every activity is not documented, so the position remains well short of the all-subsidised extreme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 66,
+      "margin_left": 27,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "Su apuesta por un Estado socialista y una economía contraria al capitalismo hace más probable el control público de la moneda que la banca libre o las criptomonedas. No consta una postura monetaria explícita, así que la inferencia conserva un margen amplio.",
+      "justification_en": "Its commitment to a socialist state and an economic order opposed to capitalism makes public monetary control more likely than free banking or cryptocurrency. No explicit monetary position is documented, so the inference retains a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": 84,
+      "margin_left": 16,
+      "margin_right": 13,
+      "provenance": "documented",
+      "justification_es": "La organización era marxista-leninista y anticapitalista, y buscaba un Estado socialista. Esa orientación respalda claramente una economía dirigida frente al libre mercado, aunque no permite precisar hasta qué punto habría centralizado toda la actividad económica.",
+      "justification_en": "The organisation was Marxist-Leninist and anti-capitalist, and sought a socialist state. This orientation clearly supports a directed economy over a free market, though it does not establish how fully all economic activity would have been centralised.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -68,
+      "margin_left": 24,
+      "margin_right": 21,
+      "provenance": "family",
+      "justification_es": "La ideología comunista y el propósito socialista apuntan a redistribuir recursos mediante instituciones públicas, no a abolir los impuestos. No se documenta una propuesta fiscal concreta ni una redistribución total, por lo que queda incertidumbre sobre el grado.",
+      "justification_en": "The communist ideology and socialist objective point toward redistributing resources through public institutions, not abolishing taxes. No specific tax proposal or commitment to total redistribution is documented, leaving uncertainty about the degree.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -48,
+      "margin_left": 34,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Su objetivo de instaurar un Estado socialista hace más plausible la intervención estatal en el empleo y la administración pública que la abolición del funcionariado. No consta una política de pleno empleo, por lo que la inclinación es moderada.",
+      "justification_en": "Its goal of establishing a socialist state makes state involvement in employment and public administration more plausible than abolishing the civil service. A full-employment policy is not documented, so the inclination is moderate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -31,
+      "margin_left": 37,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "Su oposición al imperialismo sugiere recelo ante la dependencia externa y cierta afinidad con la soberanía económica. No equivale a una defensa documentada de la autarquía, así que la posición se inclina poco hacia ese polo y mantiene gran incertidumbre.",
+      "justification_en": "Its opposition to imperialism suggests distrust of external dependence and some affinity with economic sovereignty. This is not documented support for autarky, so the position leans only modestly toward that pole and remains highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "La identidad marxista-leninista y anticapitalista no determina una postura sobre organismos modificados genéticamente ni sobre su cultivo. El material disponible no vincula al grupo con políticas agrícolas o tecnológicas, por lo que no hay base para inclinarlo hacia ninguno de los polos.",
+      "justification_en": "A Marxist-Leninist and anti-capitalist identity does not determine a position on genetically modified organisms or their cultivation. The available material does not connect the group with agricultural or technology policy, so there is no basis to favour either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": -38,
+      "margin_left": 36,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su oposición al imperialismo y al capitalismo permite inferir cierta preferencia por la soberanía frente a la dependencia del mercado global de alimentos. No consta una posición sobre agricultura, comercio alimentario o autosuficiencia, por lo que la inferencia es incierta.",
+      "justification_en": "Its opposition to imperialism and capitalism suggests some preference for sovereignty over dependence on global food markets. No position on agriculture, food trade, or self-sufficiency is documented, making this inference uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 12,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El objetivo socialista permite considerar plausible el uso de apoyo público a la producción y al consumo, pero no informa sobre la carne ni sobre impuestos climáticos. La posición queda cerca del centro porque no hay evidencia específica para ninguno de los dos polos.",
+      "justification_en": "The socialist goal makes public support for production and consumption plausible, but says nothing about meat or climate taxes. The position remains near the centre because there is no specific evidence for either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": 71,
+      "margin_left": 23,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La orientación anticapitalista y favorable a una economía dirigida hace más plausible regular precios para proteger a productores que dejar libre la cadena alimentaria. No consta una propuesta sobre precios agrarios, así que el apoyo concreto a mínimos en origen es inferido.",
+      "justification_en": "The anti-capitalist orientation and preference for a directed economy make price regulation to protect producers more plausible than leaving the food chain unrestricted. No agricultural pricing proposal is documented, so support for minimum prices at origin is inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": -41,
+      "margin_left": 36,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "Su preferencia inferida por la intervención estatal y los subsidios hace más probable algún apoyo público a la agricultura que la ausencia total de ayudas. No consta que condicionara esas ayudas a objetivos ambientales, por lo que el margen hacia ambos polos es amplio.",
+      "justification_en": "Its inferred preference for state intervention and subsidies makes some public agricultural support more likely than eliminating all aid. No environmental conditions for such support are documented, so uncertainty toward both poles remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups",
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    }
+  }
+}

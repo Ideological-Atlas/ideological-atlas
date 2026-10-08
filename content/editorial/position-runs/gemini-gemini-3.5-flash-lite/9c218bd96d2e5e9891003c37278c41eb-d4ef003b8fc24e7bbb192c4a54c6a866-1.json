@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La organización no centró su actividad histórica en el debate sobre patentes farmacéuticas o la propiedad intelectual médica, sino en la lucha armada por la independencia y el socialismo vasco. Por pertenecer a la izquierda abertzale radical, se infiere una postura genérica de rechazo al capitalismo global y a la privatización de derechos, pero no hay declaraciones específicas sobre este asunto.",
+      "justification_en": "The organization did not focus its historical activity on the debate regarding pharmaceutical patents or medical intellectual property, but rather on armed struggle for Basque independence and socialism. Because it belongs to the radical Basque nationalist left, a generic stance against global capitalism and the privatization of rights can be inferred, but there are no specific statements on this matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad mantuvo un ideario de carácter marxista y socialista revolucionario en lo económico, orientado hacia la ruptura con el sistema capitalista y la creación de un Estado socialista, sin pronunciarse de forma concreta sobre los modelos específicos de gestión sanitaria pública frente a la privatización de seguros.",
+      "justification_en": "The entity maintained a Marxist and revolutionary socialist ideology regarding economic matters, oriented towards breaking with the capitalist system and creating a socialist state, without making specific pronouncements on particular models of public health management versus insurance privatization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

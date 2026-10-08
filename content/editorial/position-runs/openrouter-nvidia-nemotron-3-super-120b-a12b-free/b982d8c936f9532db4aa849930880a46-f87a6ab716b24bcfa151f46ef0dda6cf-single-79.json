@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "54f69821d7b14fdabb5b0827311932ec": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos socialistas y del PP en materia de financiación autonómica y reformas estructurales, como la adopción del euro, indicando adhesión al marco legal estatal y europeo, incluyendo compromisos con derechos humanos. Su participación en coaliciones que respaldaron políticas alineadas con el CEDH refleja una posición de adhesión estricta, aunque con cierta autonomía en asuntos catalanes que genera incertidumbre hacia la izquierda del eje.",
+      "justification_en": "The party supported socialist and PP governments on autonomic financing and structural reforms, such as euro adoption, indicating adherence to the state and European legal framework, including human rights commitments. Its participation in coalitions backing policies aligned with the ECHR reflects a strict adherence position, though with some autonomy in Catalan affairs creating uncertainty toward the left of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

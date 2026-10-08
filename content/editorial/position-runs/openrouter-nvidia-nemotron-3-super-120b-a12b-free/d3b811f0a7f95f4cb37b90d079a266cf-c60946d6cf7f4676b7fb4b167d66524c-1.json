@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS se estructuró como un partido con liderazgo personal destacado de Adolfo Suárez, pero también con órganos colegiados como el Comité Nacional y congresos periódicos que decidían liderazgos y líneas políticas, mostrando un equilibrio entre autoridad personal y distribución de poder institucional.",
+      "justification_en": "The CDS featured prominent personal leadership under Adolfo Suárez, yet operated through collective bodies like the National Committee and periodic congresses that determined leadership and policy, reflecting a balance between personal authority and institutional power distribution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS fue un partido laico y constitucional que no mantuvo vinculación orgánica ni doctrinal con la Iglesia católica ni con el papado, operando dentro del marco de la no confesionalidad del Estado español establecido tras la transición democrática.",
+      "justification_en": "The CDS was a secular and constitutional party with no organic or doctrinal ties to the Catholic Church or the papacy, operating within Spain's post-transition framework of state non-confessionalism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía la unidad de España y la integridad territorial como principios constitucionales, oponiéndose explícitamente a cualquier intento de secesión, que consideraba incompatible con el Estado de las Autonomías pactado en la transición.",
+      "justification_en": "The CDS upheld Spanish national unity and territorial integrity as constitutional principles, explicitly opposing secessionist attempts as incompatible with the State of Autonomies agreed upon during the transition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó firmemente la monarquía parlamentaria establecida en la Constitución de 1978, considerando al rey como símbolo de unidad y continuidad democrática, sin atribuirle poderes políticos discrecionales ni advocating por una monarquía con autoridad absoluta o ejecutiva.",
+      "justification_en": "The CDS firmly supported the parliamentary monarchy established by the 1978 Constitution, viewing the king as a symbol of unity and democratic continuity, without granting him discretionary political power or advocating for a monarchy with absolute or executive authority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "El material proporcionado no menciona ninguna postura de Convergència Democràtica de Catalunya respecto a la minería extractiva, ni apoya una posición de máximo extracción ni de prohibición total. La ideología del partido se centra en el nacionalismo catalán, el liberalismo y, posteriormente, el independentismo, sin referencia a políticas mineras. Por ello, se asume una posición neutral en este eje, con un margen amplio que refleja la ausencia de información específica sobre el tema en las fuentes consultadas.",
+      "justification_en": "The provided material does not mention any stance of Convergència Democràtica de Catalunya on extractive mining, nor does it support a position of maximum extraction or total ban. The party's ideology centers on Catalan nationalism, liberalism, and later independence, with no reference to mining policies. Therefore, a neutral position is assumed on this axis, with a wide margin reflecting the lack of specific information on the topic in the consulted sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

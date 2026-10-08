@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó la construcción del Estado de las Autonomías y colaboró con gobiernos centrales para la estabilidad institucional, favoreciendo un registro público de sus acuerdos y no impulsando el borrado de su historial político, como se observa en su papel durante la Transición y los pactos con Suárez, González y Aznar.",
+      "justification_en": "Convergence and Union supported the building of the State of Autonomies and collaborated with central governments for institutional stability, favoring a public record of its agreements and not promoting the erasure of its political history, as seen in its role during the Transition and pacts with Suárez, González and Aznar.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad mostró cautela hacia innovaciones tecnológicas no probadas, priorizando la estabilidad institucional y el acuerdo previo con actores sociales y económicos, lo que sugiere una preferencia por regulación preventiva en áreas de cambio rápido, sin llegar a posturas extremas.",
+      "justification_en": "The entity showed caution toward unproven technological innovations, prioritizing institutional stability and prior agreement with social and economic actors, suggesting a preference for preventive regulation in fast-changing areas, without reaching extreme positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendió una mayor autonomía fiscal y administrativa para Cataluña, buscando que las decisiones sobre datos y recursos se tomaran dentro del marco autonómico, lo que indica una inclinación hacia la soberanía de datos sin llegar a exigir una nube nacional obligatoria.",
+      "justification_en": "Convergence and Union defended greater fiscal and administrative autonomy for Catalonia, seeking that decisions about data and resources be taken within the autonomous framework, indicating an inclination toward data sovereignty without demanding a mandatory national cloud.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La formación valoró la responsabilidad pública y la trazabilidad en la gestión institucional, favoreciendo mecanismos de identificación en entornos oficiales para prevenir el fraude y garantizar la transparencia, sin apoyar el anonimato absoluto en redes sociales como principio.",
+      "justification_en": "The formation valued public responsibility and traceability in institutional management, favoring identification mechanisms in official settings to prevent fraud and guarantee transparency, without supporting absolute anonymity on social networks as a principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

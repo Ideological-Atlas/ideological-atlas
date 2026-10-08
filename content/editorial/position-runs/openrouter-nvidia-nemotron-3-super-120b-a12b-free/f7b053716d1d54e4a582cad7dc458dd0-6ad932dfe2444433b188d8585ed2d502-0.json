@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un modelo de desarrollo vinculado a la justicia social y la autogestión, con énfasis en la protección del territorio frente a la especulación inmobiliaria, como parte de su crítica al modelo de crecimiento impulsado por el Estado español y las élites económicas vascas, favoreciendo una planificación territorial que priorizara las necesidades comunitarias sobre el desarrollo urbanístico indiscriminado.",
+      "justification_en": "Herri Batasuna advocated for a development model tied to social justice and self-management, emphasizing territorial protection against real estate speculation, as part of its critique of the growth model promoted by the Spanish state and Basque economic elites, favoring territorial planning that prioritized community needs over indiscriminate urban development.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La organización consideraba la protección ambiental como un componente esencial de su proyecto socialista y abertzale, vinculando la contaminación con el modelo productivista capitalista que denunciaba como explotador tanto de los recursos naturales como de las clases trabajadoras, por lo que cualquier daño ambiental significativo era visto como inaceptable y merecedor de sanción.",
+      "justification_en": "The organization considered environmental protection an essential component of its socialist and abertzale project, linking pollution to the capitalist productivist model it denounced as exploitative of both natural resources and the working class, so any significant environmental damage was seen as unacceptable and deserving of sanction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna no se opuso de forma absoluta a la energía nuclear, pero sí la criticó como parte de un modelo energético centralizado y controlado por intereses estatales y corporativos, favoreciendo alternativas descentralizadas y renovables alineadas con su visión de autogestión y soberanía energética para Euskal Herria, sin llegar a prohibirla totalmente en su programa.",
+      "justification_en": "Herri Batasuna did not absolutely oppose nuclear energy, but criticized it as part of a centralized energy model controlled by state and corporate interests, favoring decentralized and renewable alternatives aligned with its vision of self-management and energy sovereignty for Euskal Herria, without advocating a total ban in its program.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Aunque Herri Batasuna tenía una visión progresista y crítica con el antropocentrismo dominante, no existen fuentes en el material proporcionado que indiquen una postura explícita sobre los derechos animales o el antiespecismo; su enfoque se centró en la liberación nacional y la justicia social para las personas, por lo que su posición se interpreta como levemente antropocéntrica dentro de su marco de lucha de clases y liberación nacional.",
+      "justification_en": "Although Herri Batasuna had a progressive vision and was critical of dominant anthropocentrism, there are no sources in the provided material indicating an explicit stance on animal rights or anti-speciesism; its focus was on national liberation and social justice for people, so its position is interpreted as slightly anthropocentric within its framework of class struggle and national liberation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización sostenía una visión crítica del modelo de transporte basado en el coche privado y los combustibles fósiles, vinculándolo a la contaminación, la dependencia energética externa y el modelo de desarrollo capitalista que rechazaba, favoreciendo alternativas colectivas y sostenibles, aunque no se pronunció explícitamente a favor de una prohibición total de los vehículos de combustión en su plataforma.",
+      "justification_en": "The organization held a critical view of the transport model based on private cars and fossil fuels, linking it to pollution, external energy dependence, and the capitalist development model it rejected, favoring collective and sustainable alternatives, though it did not explicitly advocate for a total ban on combustion vehicles in its platform.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna rechazaba el modelo de crecimiento económico ilimitado impulsado por el capitalismo y el Estado español, denunciándolo como explotador y desigual, y defendía una transformación socialista de la economía que incluyera límites al consumo y la producción, alineada con principios de autogestión, justicia social y sostenibilidad territorial, aunque sin usar el término 'decrecimiento' en su época.",
+      "justification_en": "Herri Batasuna rejected the model of unlimited economic growth driven by capitalism and the Spanish state, denouncing it as exploitative and unequal, and advocated a socialist transformation of the economy that would include limits on consumption and production, aligned with principles of self-management, social justice, and territorial sustainability, though without using the term 'degrowth' at the time.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "No existen fuentes en el material proporcionado que indiquen una postura explícita de Herri Batasuna sobre la caza deportiva o su protección como actividad tradicional; su enfoque político se centró en la liberación nacional, el socialismo y los derechos de los pueblos, por lo que su posición se interpreta como levemente favorable a mantener prácticas culturales tradicionales como la caza, dentro de un marco de respeto a las costumbres populares vascas, sin endorsar explícitamente su fomento.",
+      "justification_en": "There are no sources in the provided material indicating an explicit stance by Herri Batasuna on recreational hunting or its protection as a traditional activity; its political focus was on national liberation, socialism, and the rights of peoples, so its position is interpreted as slightly favorable to maintaining traditional cultural practices like hunting, within a framework of respect for Basque popular customs, without explicitly endorsing its promotion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": -10,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la soberanía de Euskal Herria sobre sus recursos naturales, incluyendo el agua, y criticaba los trasvases hidrográficos impulsados por el Estado español como instrumentos de explotación y control territorial, favoreciendo la autosuficiencia de cuencas y la gestión comunitaria del agua, aunque sin oponerse en todos los casos a solidaridades hídricas voluntarias entre territorios hermanos.",
+      "justification_en": "Herri Batasuna defended Euskal Herria's sovereignty over its natural resources, including water, and criticized Spanish-state-driven water transfers as instruments of exploitation and territorial control, favoring basin self-sufficiency and community water management, though not opposing in all cases voluntary water solidarity between brother territories.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

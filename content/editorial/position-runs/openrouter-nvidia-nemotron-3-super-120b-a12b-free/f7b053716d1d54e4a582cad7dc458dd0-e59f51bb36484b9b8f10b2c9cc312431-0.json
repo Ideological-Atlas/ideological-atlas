@@ -1,0 +1,104 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía una visión laica y progresista de la sociedad, alineada con la izquierda abertzale, que priorizaba el Estado civil sobre cualquier influencia religiosa en la legislación y las instituciones, como se refleja en su apoyo a la Constitución española de 1978 y su participación en las instituciones democráticas vascas y españolas, rechazando el rol de la Iglesia en lo público.",
+      "justification_en": "Herri Batasuna promoted a secular and progressive vision of society, aligned with the left-wing abertzale movement, prioritizing civil law over religious influence in legislation and institutions, as shown by its support for the 1978 Spanish Constitution and participation in democratic Basque and Spanish institutions, rejecting the Church's role in public life.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna cuestionaba la legitimidad del marco constitucional español y defendía la soberanía de Euskal Herria, lo que implicaba una preferencia por normas internacionales o comunitarias que reconocieran el derecho a la autodeterminación, frente a la supremacía absoluta del derecho nacional español, especialmente en materia de derechos humanos y autogobierno.",
+      "justification_en": "Herri Batasuna questioned the legitimacy of the Spanish constitutional framework and defended the sovereignty of Euskal Herria, implying a preference for international or communal norms recognizing the right to self-determination, over the absolute supremacy of Spanish national law, particularly regarding human rights and self-government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se opuso firmemente a la pena de muerte en todos los casos, considerando que era incompatible con los derechos humanos y los principios de justicia social, como se desprende de su ideología de izquierda abertzale y su rechazo a la violencia estatal, incluso durante los años de plomo y la lucha contra ETA.",
+      "justification_en": "Herri Batasuna firmly opposed the death penalty in all cases, considering it incompatible with human rights and social justice principles, as derived from its left-wing abertzale ideology and rejection of state violence, even during the years of lead and the struggle against ETA.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna respaldó iniciativas de justicia internacional y solidaridad con pueblos oprimidos, apoyando principios de responsabilidad trasnacional por violaciones de derechos humanos, lo que refleja una inclinación hacia la justicia universal, aunque condicionada al contexto de la lucha por la liberación nacional y sin respaldar intervenciones militares externas.",
+      "justification_en": "Herri Batasuna supported international justice initiatives and solidarity with oppressed peoples, endorsing principles of transnational responsibility for human rights violations, reflecting an inclination toward universal justice, albeit conditioned on the national liberation context and without endorsing external military interventions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "No existe evidencia explícita en el material proporcionado sobre la postura de Herri Batasuna respecto al juicio por jurado popular o el juicio técnico exclusivo; su enfoque se centró en la acción política y institucional más amplia, no en reformas procesales concretas.",
+      "justification_en": "There is no explicit evidence in the provided material about Herri Batasuna's stance on popular jury trial versus technical trial; its focus was on broader political and institutional action, not specific procedural reforms.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q2748435"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna criticó frecuentemente las decisiones del Tribunal Supremo español, especialmente cuando lo consideraba un instrumento de represión política contra el movimiento abertzale, defendiendo una interpretación más independiente y progresista del derecho alineada con los derechos humanos y los principios democráticos, en contraste con una doctrina judicial vinculante y conservadora.",
+      "justification_en": "Herri Batasuna frequently criticized decisions of the Spanish Supreme Court, especially when viewed as an instrument of political repression against the abertzale movement, defending a more independent and progressive interpretation of the law aligned with human rights and democratic principles, in contrast to a binding and conservative judicial doctrine.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": -40,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna no defendió modelos de derecho policéntrico ni arbitraje privado competitivo; su visión jurídica estaba inscrita en el marco de un Estado democrático y de derecho, incluso si crítico, por lo que se inclinó hacia la defensa de un poder judicial público y unitario, frente a sistemas fragmentados o privatizados de resolución de conflictos.",
+      "justification_en": "Herri Batasuna did not advocate for polycentric law or competitive private arbitration; its legal vision was framed within a democratic rule-of-law state, even if critical, thus leaning toward defending a public and unitary judiciary, as opposed to fragmented or privatized dispute-resolution systems.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna operó dentro del sistema jurídico español, que pertenece a la tradición del Civil Law, y no promovió la consuetudinaria o el Common Law como base para su acción política o legal; su actividad se desarrolló mediante participación en instituciones estatales y uso de canales legales existentes, sin apelar a normas consuetudinarias no codificadas.",
+      "justification_en": "Herri Batasuna operated within the Spanish legal system, which belongs to the Civil Law tradition, and did not promote customary law or Common Law as a basis for its political or legal action; its activities unfolded through participation in state institutions and use of existing legal channels, without appealing to non-codified customary norms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

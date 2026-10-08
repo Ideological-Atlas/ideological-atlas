@@ -1,0 +1,258 @@
+{
+  "profile_uuid": "376b9f04858d5983bb2d34f664534dee",
+  "entity_uuid": "ea9eb21d8fd6568180e066169f4b7196",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": -24,
+      "margin_left": 19,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La reducción del gasto en bienestar social apunta débilmente a una preferencia por limitar las prestaciones, pero el material no indica si Modi condicionaría su cobro al trabajo. La relación entre ambas cosas es incierta, por lo que el margen es amplio.",
+      "justification_en": "Cuts to social welfare spending weakly suggest a preference for limiting benefits, but the material does not say whether Modi would make receipt conditional on work. The connection between these positions is uncertain, so the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material describe recortes de gasto social y una agenda nacionalista hindú, pero no aporta medidas ni declaraciones sobre ayudas específicas por nacimiento. Esos rasgos no permiten determinar su postura en esta cuestión, de modo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The material describes social spending cuts and a Hindu nationalist agenda, but provides no measures or statements about birth-specific benefits. Those traits do not establish his position on this issue, leaving substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://es.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 18,
+      "margin_left": 41,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Los recortes de gasto sanitario, educativo y social sugieren cierta cautela ante compromisos de gasto, lo que podría inclinarlo hacia una actualización de pensiones limitada a los precios. No hay evidencia sobre la regla británica ni sobre sus preferencias concretas en pensiones, así que la incertidumbre es alta.",
+      "justification_en": "Cuts to health, education and social spending suggest some caution about spending commitments, which could point toward pension increases limited to prices. There is no evidence about the British rule or his specific pension preferences, so uncertainty is high.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 19,
+      "margin_left": 40,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La reducción del gasto en prestaciones sociales permite inferir una inclinación débil hacia contener el gasto en pensiones, pero no documenta una congelación nominal ni una postura sobre su actualización. Por ello, el margen es amplio y también admite una preferencia distinta.",
+      "justification_en": "Reduced spending on social programmes permits a weak inference toward containing pension expenditure, but does not document support for a nominal freeze or a position on uprating. The margin is therefore broad and allows for a different preference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 26,
+      "margin_left": 35,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La orientación favorable a la inversión privada y la reducción de normas empresariales sugieren cierta preferencia por soluciones de mercado y condiciones pactadas. El material no aborda garantías legales para turistas, así que esta inferencia es limitada y el margen amplio.",
+      "justification_en": "Support for private investment and the weakening of business regulations suggest some preference for market solutions and negotiated terms. The material does not address legal guarantees for tourists, so this inference is limited and the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material menciona represión de activistas y violencia contra musulmanes, pero no describe la postura de Modi sobre normas específicas frente a la violencia de pareja. La evidencia disponible no permite escoger entre un régimen común y protecciones específicas, por lo que la incertidumbre es amplia.",
+      "justification_en": "The material mentions repression of activists and violence against Muslims, but does not describe Modi's position on specific laws addressing intimate partner violence. The available evidence cannot distinguish between a common legal regime and targeted protections, so uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://es.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -17,
+      "margin_left": 29,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La orientación de derecha y las críticas por restricciones a defensores de derechos humanos sugieren débilmente una prioridad por el control y la rapidez administrativa. No hay información sobre desalojos ni garantías judiciales en esta materia, así que el margen es amplio.",
+      "justification_en": "His right-wing alignment and the criticism over restrictions on human rights defenders weakly suggest a priority for control and administrative speed. There is no information about evictions or judicial safeguards in this area, so the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -22,
+      "margin_left": 34,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "Las críticas por la represión de defensores de derechos humanos y por la actuación policial durante disturbios permiten inferir una tolerancia algo mayor hacia medidas coercitivas de orden público. El material no menciona proyectiles ni agentes químicos, por lo que esta inferencia es incierta.",
+      "justification_en": "Criticism over the repression of human rights defenders and police conduct during riots permits an inference of somewhat greater tolerance for coercive public order measures. The material does not mention impact projectiles or chemical agents, so this inference is uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://es.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -16,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las críticas sobre complicidad policial en la violencia contra musulmanes y la represión de activistas apuntan a problemas de rendición de cuentas, pero no documentan la postura de Modi sobre responsabilidad civil personal de agentes. La conclusión es tentativa y el margen amplio.",
+      "justification_en": "Criticism of alleged police complicity in violence against Muslims and of activist repression points to accountability concerns, but does not document Modi's position on officers' personal civil liability. The conclusion is tentative and the margin broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://es.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 43,
+      "margin_left": 23,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "Modi llegó al gobierno mediante elecciones, lideró a su partido en varias victorias nacionales y ocupa un escaño parlamentario, lo que apunta a aceptar la selección electoral del ejecutivo. Las críticas por retroceso democrático dejan alguna duda sobre su compromiso con los límites de ese mandato.",
+      "justification_en": "Modi entered government through elections, led his party in several national victories and holds a parliamentary seat, pointing to acceptance of electoral selection for the executive. Criticism of democratic backsliding leaves some uncertainty about his commitment to the limits of that mandate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material no menciona propuestas ni declaraciones de Modi sobre la edad mínima para votar. Su trayectoria electoral y su afiliación política no bastan para inferir si apoyaría reducirla o aumentarla, así que la incertidumbre se mantiene amplia en ambos sentidos.",
+      "justification_en": "The material contains no proposals or statements by Modi about the minimum voting age. His electoral career and political affiliation are not enough to infer whether he would lower or raise it, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -31,
+      "margin_left": 23,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su administración redujo partidas de salud, educación y bienestar social, y se le atribuye una orientación económica favorable a la inversión y al empresariado. Esos hechos sugieren contención del gasto ante una recesión, aunque no documentan directamente su respuesta presupuestaria en ese escenario.",
+      "justification_en": "His administration cut health, education and social welfare spending, and is described as economically favourable to investment and business. These facts suggest spending restraint during a recession, though they do not directly document his budget response in that situation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://es.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 24,
+      "margin_left": 37,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La agenda de liberalización, inversión privada y reducción de normas empresariales sugiere cierta inclinación a limitar cargas fiscales sobre la actividad económica. El material no trata los ingresos por alquiler ni su tributación, así que no permite establecer una preferencia concreta y el margen es amplio.",
+      "justification_en": "The agenda of liberalisation, private investment and reduced business regulation suggests some inclination to limit tax burdens on economic activity. The material does not discuss rental income or its taxation, so it cannot establish a specific preference and the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 37,
+      "margin_left": 28,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El énfasis en atraer inversión extranjera y las críticas por debilitar leyes laborales y ambientales sugieren una orientación favorable a las empresas, compatible con gravar menos sus beneficios. El material no detalla la política tributaria corporativa, de modo que persiste incertidumbre considerable.",
+      "justification_en": "The emphasis on attracting foreign investment and criticism over weakening labour and environmental laws suggest a business-friendly orientation, compatible with lower taxes on corporate profits. The material does not detail corporate tax policy, leaving considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen la política india de Modi, pero no mencionan el Sáhara Occidental ni una posición sobre su futuro político. Su nacionalismo no determina por sí solo una preferencia entre soberanía marroquí y un referéndum con opción de independencia; la incertidumbre es máxima.",
+      "justification_en": "The sources describe Modi's Indian politics but do not mention Western Sahara or a position on its political future. His nationalism alone does not determine a preference between Moroccan sovereignty and a referendum including independence; uncertainty is very high.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "Aunque las fuentes mencionan recortes en algunos presupuestos públicos, no aportan información sobre financiación del deporte ni sobre su preferencia entre inversión pública y privada en ese ámbito. No hay base suficiente para trasladar esos recortes a esta cuestión concreta.",
+      "justification_en": "Although the sources mention cuts to some public budgets, they provide no information about sports funding or his preference between public and private investment in that area. There is not enough basis to extend those cuts to this specific issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 61,
+      "margin_left": 17,
+      "margin_right": 24,
+      "provenance": "documented",
+      "justification_es": "La Ley de Enmienda de Ciudadanía introdujo criterios de elegibilidad ligados a la religión para ciertos grupos migrantes, según las fuentes, y provocó protestas. Esto apunta a una idea de pertenencia condicionada por origen o identidad más que a la nacionalidad automática por nacimiento; el margen refleja que la medida no define toda la política de ciudadanía.",
+      "justification_en": "The Citizenship Amendment Act introduced religion-linked eligibility criteria for certain migrant groups, according to the sources, and prompted protests. This points toward belonging conditioned by origin or identity rather than automatic citizenship by birth; the margin reflects that the measure does not define the whole citizenship policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 24,
+      "margin_left": 36,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La afiliación de Modi al RSS y su nacionalismo hindú permiten inferir una posible preferencia por una identidad estatal común, que podría favorecer la lengua estatal en la enseñanza. No hay información sobre políticas lingüísticas o educativas de este tipo, así que la inferencia es débil.",
+      "justification_en": "Modi's RSS affiliation and Hindu nationalism permit an inference of possible preference for a shared state identity, which could favour the state language in education. There is no information about language policy of this kind, so the inference is weak.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 23,
+      "margin_left": 36,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La reducción del gasto público en salud sugiere menor prioridad para ampliar la financiación estatal, lo que podría ser compatible con más costes directos para pacientes. Sin embargo, las fuentes no mencionan copagos ni el diseño de la atención sanitaria, por lo que el margen es amplio.",
+      "justification_en": "Reduced public health spending suggests lower priority for expanding state funding, which could be compatible with greater direct patient costs. However, the sources do not mention co-payments or healthcare design, so the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 71,
+      "margin_left": 16,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La ley de ciudadanía descrita en las fuentes introdujo criterios religiosos que provocaron protestas, y los disturbios posteriores incluyeron ataques de turbas hindúes contra musulmanes. Estos hechos sostienen una preocupación por la igualdad jurídica de las minorías, aunque no prueban que toda política de Modi restrinja sus derechos.",
+      "justification_en": "The citizenship law described in the sources introduced religious criteria and prompted protests, while later riots included Hindu mob attacks on Muslims. These facts support concern about legal equality for minorities, although they do not prove that all Modi policies restrict their rights.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://es.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no ofrece declaraciones ni políticas de Modi sobre el cambio de género en el registro civil o sobre la necesidad de un diagnóstico médico. Su orientación nacionalista y económica no permite inferir una postura concreta sobre este procedimiento, así que el margen es amplio.",
+      "justification_en": "The material provides no statements or policies by Modi on gender changes in civil registration or the need for a medical diagnosis. His nationalist and economic orientation does not permit a specific inference about this procedure, so the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 18,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La política nacionalista y las críticas por el trato a minorías generan dudas sobre su compromiso con la protección frente a la discriminación, pero no informan de una postura sobre la autonomía de proveedores de servicios abiertos al público. La posición concreta queda indeterminada.",
+      "justification_en": "Nationalist politics and criticism over the treatment of minorities raise questions about his commitment to protection from discrimination, but do not establish a position on the autonomy of providers offering public services. His specific stance remains undetermined.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "https://es.wikipedia.org/wiki/Narendra_Modi"
+      ]
+    }
+  }
+}

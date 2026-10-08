@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "e0caa840e8445f45b53b5793ce3921e1",
+  "entity_uuid": "d8e2099d8dbb576c9675a5914cfa9620",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 24,
+      "margin_left": 58,
+      "margin_right": 67,
+      "provenance": "family",
+      "justification_es": "El movimiento defendió la seguridad social y amplió sus reivindicaciones hacia el bienestar, lo que sugiere cierta preferencia por prestaciones accesibles. El material no aclara si estas deberían exigir trabajo; por eso la posición hacia prestaciones sin esa condición es tentativa y admite alternativas.",
+      "justification_en": "The movement defended social security and broadened its claims to include welfare, suggesting some preference for accessible benefits. The material does not say whether benefits should require work, so the position favouring benefits without that condition is tentative and allows for alternatives.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 2,
+      "margin_left": 66,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material describe reivindicaciones laborales, sindicales y de bienestar, pero no menciona ayudas vinculadas al nacimiento ni políticas demográficas. No hay base para inclinar la posición hacia ayudas específicas o hacia su ausencia, de modo que la respuesta queda cerca del centro y con amplia incertidumbre.",
+      "justification_en": "The material describes labour, trade union and welfare claims, but does not mention birth grants or demographic policies. There is no basis for favouring specific birth incentives or their absence, so the position remains near the centre with substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -18,
+      "margin_left": 63,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "La defensa de la seguridad social y del bienestar es compatible con proteger el poder adquisitivo de las pensiones, lo que apunta débilmente a conservar una actualización generosa. El material no trata la regla británica de actualización ni compara sus alternativas, así que la inferencia es incierta.",
+      "justification_en": "Support for social security and welfare is compatible with protecting pension purchasing power, weakly pointing towards generous uprating. The material does not discuss the British uprating rule or compare its alternatives, so this inference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -43,
+      "margin_left": 47,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El movimiento amplió sus reivindicaciones hacia la seguridad social, el bienestar y la distribución de la renta, rasgos compatibles con evitar que las pensiones pierdan poder adquisitivo. No consta una posición explícita sobre aumentos reales frente a congelaciones nominales, por lo que queda margen considerable.",
+      "justification_en": "The movement broadened its claims to social security, welfare and income distribution, which is consistent with preventing pensions from losing purchasing power. No explicit position on real increases versus nominal freezes is given, leaving considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 1,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen negociación colectiva, derechos laborales y trato justo en el empleo, pero no regulaciones para consumidores de servicios turísticos. Esos rasgos no permiten escoger entre garantías legales reforzadas y garantías pactadas, así que la posición permanece neutral y muy abierta.",
+      "justification_en": "The sources describe collective bargaining, labour rights and fair treatment at work, but say nothing about consumer rules for tourism services. Those traits do not determine a preference between stronger legal guarantees and contractually agreed ones, so the position remains neutral and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 4,
+      "margin_left": 64,
+      "margin_right": 64,
+      "provenance": "family",
+      "justification_es": "El material no aborda violencia de pareja, legislación penal ni medidas específicas por sexo. La defensa general de derechos laborales y sociales no basta para deducir qué régimen jurídico preferiría el movimiento en este ámbito; por ello la posición queda cerca del centro y con gran incertidumbre.",
+      "justification_en": "The material does not address intimate partner violence, criminal law or sex-specific measures. General support for labour and social rights is not enough to infer which legal regime the movement would favour here, so the position remains near the centre with substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 8,
+      "margin_left": 63,
+      "margin_right": 61,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan desalojos ni procedimientos de recuperación de viviendas. La historia de organización obrera bajo persecución no establece una postura concreta sobre rapidez administrativa o autorización judicial; cualquier inclinación hacia garantías procesales sería una inferencia débil, no una posición declarada.",
+      "justification_en": "The sources do not discuss evictions or procedures for recovering housing. The history of worker organisation under repression does not establish a specific position on administrative speed or prior judicial approval; any preference for procedural safeguards would be a weak inference, not a stated position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 18,
+      "margin_left": 57,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "El material relata huelgas, movilización y represión de organizaciones obreras, pero no especifica qué medios policiales deberían permitirse para dispersar manifestaciones. Esa historia hace plausible cierta cautela frente a la coerción, aunque no determina una postura sobre proyectiles o agentes químicos.",
+      "justification_en": "The material recounts strikes, mobilisation and repression of worker organisations, but does not specify which police methods should be allowed to disperse demonstrations. That history makes some caution towards coercion plausible, though it does not establish a position on impact projectiles or chemical agents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_obrero",
+        "https://en.wikipedia.org/wiki/Labour_movement"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 9,
+      "margin_left": 61,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen reglas de responsabilidad civil para agentes públicos. La defensa obrera frente al poder de empleadores y gobiernos no permite concluir si el movimiento apoyaría inmunidad amplia o responsabilidad personal por actuaciones ilícitas; la valoración queda prácticamente abierta.",
+      "justification_en": "The sources do not describe civil liability rules for public officers. Worker advocacy against employer and government power does not establish whether the movement would support broad immunity or personal liability for unlawful conduct; the assessment remains largely open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 72,
+      "margin_left": 18,
+      "margin_right": 17,
+      "provenance": "documented",
+      "justification_es": "El cartismo presionó al parlamento por derechos políticos y formuló un programa democrático basado en el sufragio masculino; el material también presenta la democracia como objetivo temprano del movimiento. Esto respalda claramente la selección electoral del ejecutivo frente a una designación basada solo en cualificación técnica.",
+      "justification_en": "Chartism pressed Parliament for political rights and set out a democratic programme based on male suffrage; the material also identifies democracy as an early movement goal. This clearly supports choosing the executive through elections rather than appointment based solely on technical qualifications.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_obrero",
+        "https://en.wikipedia.org/wiki/Labour_movement"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -19,
+      "margin_left": 53,
+      "margin_right": 62,
+      "provenance": "family",
+      "justification_es": "La defensa histórica del sufragio y de la ampliación de derechos políticos sugiere apertura a extender la participación electoral. Sin embargo, las fuentes solo mencionan el sufragio masculino y no fijan una edad mínima ni una postura sobre reducirla, por lo que la inferencia es limitada.",
+      "justification_en": "The historical defence of suffrage and broader political rights suggests openness to widening electoral participation. However, the sources mention only male suffrage and give no voting age or position on lowering it, so the inference is limited.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Movimiento_obrero",
+        "https://en.wikipedia.org/wiki/Labour_movement"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 54,
+      "margin_left": 45,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La defensa de servicios públicos, bienestar y seguridad social, junto con las reivindicaciones sobre distribución de la renta, encaja con sostener la actividad mediante gasto público durante una recesión. El material no analiza respuestas presupuestarias a crisis, así que esa aplicación concreta sigue siendo inferida.",
+      "justification_en": "Support for public services, welfare and social security, alongside claims about income distribution, is consistent with sustaining activity through public spending during a recession. The material does not analyse budgetary responses to downturns, so this specific application remains inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -34,
+      "margin_left": 54,
+      "margin_right": 57,
+      "provenance": "family",
+      "justification_es": "La preocupación documentada por la distribución de la riqueza y de los ingresos apunta a que las rentas de la propiedad no queden completamente exentas de contribución. Las fuentes no se refieren a alquileres ni a sus tipos impositivos, así que la preferencia por gravarlos más es una inferencia amplia.",
+      "justification_en": "The documented concern with wealth and income distribution suggests that property income would not be wholly exempt from taxation. The sources do not address rental income or its tax rates, so a preference for higher taxation is a broad inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -68,
+      "margin_left": 31,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La oposición histórica al capitalismo, la defensa de la propiedad cooperativa y el interés por redistribuir riqueza e ingresos apuntan a exigir una contribución relevante a los beneficios empresariales. El material no formula una política fiscal concreta, por lo que no justifica llevar la posición al extremo.",
+      "justification_en": "Historical opposition to capitalism, advocacy of cooperative ownership and concern with redistributing wealth and income point towards requiring a substantial contribution from corporate profits. The material gives no specific tax policy, so it does not justify an extreme position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 69,
+      "margin_right": 69,
+      "provenance": "family",
+      "justification_es": "El material no menciona el Sáhara Occidental, Marruecos, la autodeterminación de ese territorio ni una posición sobre referendos de independencia. Las tradiciones internacionalistas del movimiento no permiten decidir entre autonomía bajo soberanía marroquí y un referéndum, así que no se atribuye preferencia.",
+      "justification_en": "The material does not mention Western Sahara, Morocco, self-determination there or a position on independence referendums. The movement's internationalist traditions do not determine a choice between autonomy under Moroccan sovereignty and a referendum, so no preference is attributed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -3,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "Las fuentes aluden a servicios públicos y cooperativas, pero no al deporte ni a su financiación. Esa orientación general no permite inferir si el movimiento respaldaría financiación pública amplia o exclusiva financiación privada, por lo que la posición permanece neutral y muy incierta.",
+      "justification_en": "The sources refer to public services and cooperatives, but not to sport or its funding. That general orientation does not show whether the movement would support broad public funding or exclusively private funding, so the position remains neutral and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 68,
+      "margin_right": 68,
+      "provenance": "family",
+      "justification_es": "El material no trata nacionalidad, ciudadanía, migración ni las reglas de adquisición por nacimiento o ascendencia. La organización internacional de trabajadores no determina por sí misma cuál de esos criterios legales debería prevalecer; por tanto, no hay base para una inclinación concreta.",
+      "justification_en": "The material does not discuss nationality, citizenship, migration or rules for acquisition by birth or descent. The international organisation of workers does not by itself determine which of those legal criteria should prevail, so there is no basis for a specific preference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 68,
+      "margin_right": 68,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen organizaciones y reivindicaciones obreras en varios países, pero no preferencias sobre lengua de enseñanza ni sobre lenguas regionales o estatales. El internacionalismo obrero no resuelve ese debate educativo, de modo que la posición se mantiene neutral y con alta incertidumbre.",
+      "justification_en": "The sources describe worker organisations and claims across several countries, but no preferences on the language of instruction or on regional and state languages. Labour internationalism does not settle that education debate, so the position remains neutral with high uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -62,
+      "margin_left": 36,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La ampliación de las reivindicaciones hacia servicios públicos como la sanidad, junto con el apoyo al bienestar y a la seguridad social, favorece una atención menos dependiente del pago directo del paciente. El material no especifica copagos, por lo que la preferencia es inferida y no absoluta.",
+      "justification_en": "The expansion of the movement's claims to public services such as health care, alongside support for welfare and social security, favours care less dependent on direct patient payments. The material does not specify co-payments, so this preference is inferred rather than absolute.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -8,
+      "margin_left": 59,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "El movimiento reivindicó derechos laborales, sufragio y trato justo, pero el material no aborda igualdad jurídica de minorías ni restricciones basadas en pertenencia. Esos principios generales no bastan para establecer una postura específica; la posición cercana a la igualdad es una inferencia débil.",
+      "justification_en": "The movement claimed labour rights, suffrage and fair treatment, but the material does not address legal equality for minorities or restrictions based on group membership. Those general principles do not establish a specific position; the slight preference for equality is a weak inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://es.wikipedia.org/wiki/Movimiento_obrero"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 68,
+      "margin_right": 68,
+      "provenance": "family",
+      "justification_es": "El material no trata identidad de género, registros civiles, diagnósticos médicos ni requisitos para modificar datos personales. La defensa de derechos sociales y laborales no permite atribuir una postura concreta sobre este procedimiento, por lo que no se infiere preferencia entre las dos opciones.",
+      "justification_en": "The material does not discuss gender identity, civil registration, medical diagnoses or requirements for changing personal records. Advocacy for social and labour rights does not establish a position on this procedure, so no preference between the two options is inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 24,
+      "margin_left": 53,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La defensa de un trato justo y de derechos laborales, junto con la búsqueda de protección mediante leyes, sugiere cierta afinidad con exigir trato no discriminatorio en servicios abiertos al público. Las fuentes no tratan selección de clientela ni regulación de proveedores, así que la inferencia sigue siendo limitada.",
+      "justification_en": "Advocacy for fair treatment and labour rights, together with seeking protection through laws, suggests some affinity with requiring non-discriminatory treatment in publicly offered services. The sources do not discuss customer selection or provider regulation, so the inference remains limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Labour_movement",
+        "https://www.wikidata.org/wiki/Q208701"
+      ]
+    }
+  }
+}

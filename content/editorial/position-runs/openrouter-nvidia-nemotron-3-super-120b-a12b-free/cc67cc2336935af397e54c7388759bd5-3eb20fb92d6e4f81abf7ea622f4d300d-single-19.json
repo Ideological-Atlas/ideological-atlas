@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha promovido la abolición de sindicatos ni ha defendido posiciones extremas en contra de la organización sindical. Su ideología se centra en el autonomismo y el progresismo, sin enfrentamientos declarados contra el movimiento obrero. La falta de menciones a políticas sindicales radicales en su historial de gobierno o programas indica una postura moderada, inclinada hacia el respeto de las instituciones laborales existentes, aunque sin impulsar activamente la sindicación obligatoria.",
+      "justification_en": "The Canarian Coalition has not advocated for the abolition of unions nor taken extreme anti-union stances. Its ideology focuses on autonomism and progressivism, without declared confrontations against the labor movement. The absence of references to radical union policies in its governance history or programs indicates a moderate stance, leaning toward respect for existing labor institutions, without actively promoting mandatory unionization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

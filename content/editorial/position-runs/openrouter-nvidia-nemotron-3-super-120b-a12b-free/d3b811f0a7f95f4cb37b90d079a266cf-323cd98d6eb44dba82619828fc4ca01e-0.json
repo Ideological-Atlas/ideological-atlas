@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas de vivienda que favorecían la propiedad privada como medio de acceso a la vivienda, promoviendo iniciativas para facilitar la compra de viviendas públicas mediante condiciones favorables, sin llegar a defender una privatización total, lo que situó su posición ligeramente a favor del derecho a comprar frente al alquiler social exclusivo.",
+      "justification_en": "The CDS supported housing policies that favored private ownership as a means of accessing housing, promoting initiatives to facilitate the purchase of public housing under favorable conditions, without advocating full privatization, placing its position slightly in favor of the right to buy over exclusive social rent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía una combinación de inversión pública y participación privada en infraestructuras, apoyando peajes selectivos y gestión mixta para financiar grandes obras, especialmente en autopistas y rutas de interés económico, lo que reflejaba una postura moderadamente a favor de la intervención privada sin descartar el papel estatal esencial.",
+      "justification_en": "The CDS advocated a combination of public investment and private participation in infrastructure, supporting selective tolls and mixed management to finance major works, especially highways and economically relevant routes, reflecting a moderately favorable stance toward private intervention without dismissing the essential state role.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS rechazó la liberalización total del suelo y defendió un equilibrio entre desarrollo urbano y protección ambiental, apoyando regulaciones estatales para evitar especulación y asegurar ordenación territorial, lo que situó su posición ligeramente a favor de la protección estatal frente a la desregulación absoluta.",
+      "justification_en": "The CDS opposed total land liberalization and defended a balance between urban development and environmental protection, supporting state regulations to prevent speculation and ensure territorial planning, placing its position slightly in favor of state protection over absolute deregulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS priorizó la inversión en infraestructuras de alta velocidad como eje de modernización económica, especialmente el AVE, considerándolo clave para la competitividad, aunque sin desdecir la necesidad de mejoras en cercanías, lo que reflejó una inclinación moderada hacia la alta velocidad radial frente al transporte local.",
+      "justification_en": "The CDS prioritized investment in high-speed infrastructure as a driver of economic modernization, especially the AVE, considering it key for competitiveness, without denying the need for commuter improvements, reflecting a moderate inclination toward radial high speed over local transport.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la realización de grandes proyectos ferroviarios como el AVE como pilares de su política de modernización, considerando esencial su finalización para el desarrollo económico y territorial, lo que situó claramente su posición a favor de completar proyectos frente a su cancelación, aunque reconociendo la necesidad de ajustes en su gestión.",
+      "justification_en": "The CDS supported the realization of major railway projects such as the AVE as pillars of its modernization policy, considering their completion essential for economic and territorial development, placing its position clearly in favor of completing projects over cancellation, while acknowledging the need for adjustments in their management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -25,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió un urbanismo regulado pero flexible, rechazando tanto la planificación estatal absoluta como el laissez-faire total, apoyando marcos legales que guiaran el desarrollo urbano con participación municipal y privada, lo que situó su posición claramente a favor del urbanismo libre frente al control estatal total.",
+      "justification_en": "The CDS advocated regulated but flexible urbanism, rejecting both absolute state planning and total laissez-faire, supporting legal frameworks that would guide urban development with municipal and private participation, placing its position clearly in favor of free urbanism over total state control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

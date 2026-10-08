@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de inmigración moderadas durante su etapa en CiU, colaborando con gobiernos socialistas y populares sin promover fronteras abiertas ni cierre total, favoreciendo la integración dentro del marco autonómico y estatal español.",
+      "justification_en": "The party supported moderate immigration policies during its CiU period, cooperating with socialist and popular governments without advocating open borders or total closure, favoring integration within the Spanish autonomous and state framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

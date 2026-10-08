@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo económico mixto que combina iniciativa privada con intervención pública para corregir desigualdades territoriales y promover el desarrollo sostenible en las islas. Apoya políticas de estímulo a la inversión y al turismo, pero también defiende la intervención pública en sectores estratégicos como el transporte interinsular, la energía y la formación profesional, especialmente para compensar las desventajas de la ultraperifericidad. No abraza el laissez-faire absoluto ni la planificación centralizada, sino un equilibrio pragmático orientado a la autonomía y la cohesión social.",
+      "justification_en": "The Canarian Coalition advocates a mixed economic model combining private initiative with public intervention to correct territorial inequalities and promote sustainable development in the islands. It supports stimulus policies for investment and tourism, but also defends public intervention in strategic sectors such as inter-island transport, energy, and vocational training, especially to offset the disadvantages of ultraperiphery. It does not embrace absolute laissez-faire nor centralized planning, but a pragmatic balance oriented toward autonomy and social cohesion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

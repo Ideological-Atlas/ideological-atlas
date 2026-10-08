@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en la federación Convergència i Unió, el partido apoyó gobiernos estatales tanto socialistas como del PP, lo que indica una disposición a colaborar con el sistema judicial y político existente sin blindaje absoluto. Sin embargo, en su fase final, tras la ruptura de CiU y el impulso hacia la independencia, hubo tensiones con el poder judicial estatal, especialmente por el proceso soberanista, lo que sugiere una crítica al trato judicial pero no una demanda de eliminación total de aforamientos. La evidencia muestra cooperación institucional previa y confrontación posterior, sin un posicionamiento claro y sostenido hacia la eliminación total de privilegios judiciales.",
+      "justification_en": "During its time in the Convergence and Union federation, the party supported both socialist and PP-led state governments, indicating a willingness to collaborate with the existing judicial and political system without absolute shielding. However, in its final phase, after the CiU split and the push for independence, tensions arose with the Spanish judiciary, particularly over the sovereignty process, suggesting criticism of judicial treatment but not a demand for total removal of immunities. The evidence shows prior institutional cooperation and later confrontation, without a clear and sustained position toward total elimination of judicial privileges.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "89b207303f994df386b626010967374a": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad no ha manifestado una posición explícita sobre el comercio de armas, por lo que se infiere una postura neutral basada en su enfoque centrado en la autonomía regional, el progresismo y la defensa de la Constitución española, sin vinculación conocida a debates sobre exportación o embargo de armas.",
+      "justification_en": "The entity has not expressed an explicit stance on arms trade, so a neutral position is inferred based on its focus on regional autonomy, progressivism, and defense of the Spanish Constitution, with no known linkage to debates on arms exports or embargoes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

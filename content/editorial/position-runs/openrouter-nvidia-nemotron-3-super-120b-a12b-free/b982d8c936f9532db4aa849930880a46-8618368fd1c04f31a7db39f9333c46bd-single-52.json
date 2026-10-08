@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "680a0821816d400bba7b0f6b1c6e84a8": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de cooperación con gobiernos estatales tanto socialistas como del PP, incluyendo el desarrollo del Estado autonómico y la financiación autonómica iniciada bajo Felipe González, así como el respaldo a medidas liberalizadoras y de control presupuestario del Gobierno de José María Aznar que facilitaron la adopción del euro. Esta trayectoria refleja una preferencia por la alineación con marcos regulatorios europeos y nacionales en lugar de una desregulación competitiva al estilo de Singapur del Támesis, aunque su defensa de la autonomía fiscal y su eventual giro independentista introducen cierta ambigüedad que justifica el margen.",
+      "justification_en": "Democratic Convergence of Catalonia supported cooperation with both socialist and PP-led state governments, including the development of the autonomic state and the initiation of autonomic financing under Felipe González, as well as backing liberalizing and budget control measures under José María Aznar that facilitated euro adoption. This reflects a preference for alignment with European and national regulatory frameworks over competitive deregulation à la Singapore-on-Thames, though its defense of fiscal autonomy and eventual shift toward independence introduce ambiguity justifying the margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

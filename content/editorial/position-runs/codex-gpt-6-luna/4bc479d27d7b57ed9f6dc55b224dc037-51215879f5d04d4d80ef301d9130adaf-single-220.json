@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a Democracia Nacional como un partido de extrema derecha y nacionalista identitario, pero no documenta una postura sobre hoteles en primera línea ni sobre amnistía urbanística costera. Esos rasgos políticos no permiten deducir una preferencia concreta, así que la posición queda centrada y con amplia incertidumbre en ambos sentidos.",
+      "justification_en": "The available information describes National Democracy as a far-right, identitarian nationalist party, but does not document a position on beachfront hotels or coastal planning amnesty. Those political traits do not establish a specific preference, so the position is centred with substantial uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

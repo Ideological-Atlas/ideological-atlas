@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9b6e3caa817243a488134ecdf2c127c0": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición de defensa del Estado autonómico y cooperación con gobiernos estatales tanto socialistas como del PP durante décadas, apoyando acuerdos como el Pacto del Majestic y la financiación autonómica, lo que refleja una preferencia por la disolución blanda tras negociaciones plutôt que una ruptura inmediata. Sin embargo, desde 2012 declaró abiertamente el objetivo de la independencia, indicando una evolución hacia posturas más rupturistas, aunque sin llegar a extremos en su fase final.",
+      "justification_en": "The party defended the autonomous state and cooperated with both socialist and PP governments for decades, supporting agreements like the Majestic Pact and autonomous financing, reflecting a preference for soft dissolution through negotiation rather than immediate rupture. However, from 2012 it openly declared independence as a goal, indicating an evolution toward more rupturist positions, though not reaching extremes in its final phase.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

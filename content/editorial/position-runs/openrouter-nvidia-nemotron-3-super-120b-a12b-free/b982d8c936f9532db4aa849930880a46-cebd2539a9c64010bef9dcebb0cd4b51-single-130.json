@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición favorable al uso del catalán en la educación y las administraciones públicas, pero no llegó a exigir la exclusividad absoluta del catalán ni la eliminación completa del castellano. En su etapa de CiU, defendió un modelo bilingüe con presencia garantizada de ambas lenguas, lo que sitúa su postura más cerca del polo de clases únicamente en idioma nacional, aunque con apertura al catalán como lengua vehicular. Esta posición se reflejó en sus acuerdos de gobierno y en su apoyo a leyes de normalización lingüística que no prohibían el castellano.",
+      "justification_en": "The party maintained a favorable stance toward the use of Catalan in education and public administrations, but did not demand absolute exclusivity of Catalan or the complete elimination of Spanish. During its CiU phase, it advocated a bilingual model with guaranteed presence of both languages, placing its position closer to the pole of classes solely in the national language, though with openness to Catalan as a vehicular language. This stance was reflected in its government agreements and support for linguistic normalization laws that did not prohibit Spanish.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización muestra una trayectoria conservadora y regionalista en la comunidad foral, defendiendo modelos educativos que preservan la red concertada tradicional frete a posturas de la izquierda que propugnan su supresión progresiva. El margen refleja la falta de un programa detallado sobre la implantación de un cheque escolar universal absoluto, situándose en una preferencia moderada favorable a la coexistencia y apoyo a la enseñanza concertada.",
+      "justification_en": "The organization shows a conservative and regionalist trajectory in the foral community, defending educational models that preserve the traditional subsidized private network against leftist positions advocating its progressive elimination. The margin reflects the lack of a detailed program regarding the implementation of an absolute universal school voucher, placing itself in a moderate preference favorable to coexistence and support for subsidized education.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 75,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Como partido de carácter profundamente regionalista y conservador, centrado en la defensa de la identidad diferenciada de la comunidad frente al nacionalismo vasco, promueve de manera firme la primacía y oficialidad del castellano y del propio régimen foral, rechazando la imposición de lenguas cooficiales en todo el territorio. El margen se debe a la existencia de matices normativos locales sobre zonas lingüísticas, aunque su tendencia general rechaza con rotundidad las clases obligatorias en otro idioma.",
+      "justification_en": "As a deeply regionalist and conservative party focused on defending the differentiated identity of the community against Basque nationalism, it firmly promotes the primacy and official status of Spanish and the foral regime itself, rejecting the imposition of co-official languages throughout the territory. The margin is due to the existence of local regulatory nuances regarding linguistic zones, although its general trend strongly rejects mandatory classes in another language.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

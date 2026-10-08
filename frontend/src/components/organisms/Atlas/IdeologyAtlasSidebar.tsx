@@ -16,11 +16,19 @@ interface IdeologyAtlasSidebarProps {
   actions: ControllerData['actions'];
   user: AuthUser;
   onOpenDrawer: () => void;
+  onRestartTutorial: () => void;
 }
 
-export function IdeologyAtlasSidebar({ state, actions, user, onOpenDrawer }: IdeologyAtlasSidebarProps) {
+export function IdeologyAtlasSidebar({
+  state,
+  actions,
+  user,
+  onOpenDrawer,
+  onRestartTutorial,
+}: IdeologyAtlasSidebarProps) {
   const t = useTranslations('Atlas');
   const tEnc = useTranslations('Encyclopedia');
+  const tOnboarding = useTranslations('Onboarding');
 
   const ideologyName = state.ideologyData?.name || 'Ideology';
   const ideologyColor = state.ideologyData?.color || 'var(--muted-foreground)';
@@ -75,6 +83,15 @@ export function IdeologyAtlasSidebar({ state, actions, user, onOpenDrawer }: Ide
       </div>
 
       <div className="border-border/50 border-t pt-6">
+        <Button
+          variant="ghost"
+          size="sm"
+          onClick={onRestartTutorial}
+          className="text-muted-foreground hover:text-primary mb-3 w-full justify-center text-xs"
+        >
+          <span className="material-symbols-outlined mr-2 text-[16px]">help</span>
+          {tOnboarding('restart_tutorial')}
+        </Button>
         <Link href="/encyclopedia" className="block w-full">
           <Button
             variant="ghost"

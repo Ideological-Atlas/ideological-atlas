@@ -1,0 +1,48 @@
+{
+  "profile_uuid": "c0952b2fbcd45f0b9309c70a44eb26cf",
+  "entity_uuid": "a89a9df654025ce3adbbb476450b9579",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La entidad analizada centra su actuación principal en el ámbito de los denominados Países Catalanes y la independencia de Cataluña, sin que el material aportado recoja pronunciamientos públicos o actividad política relevante acerca del futuro político del territorio norteafricano mencionado. La estimación se infiere de su pertenencia a la izquierda independentista y socialista, situándose en un punto neutral por absoluta carencia de posicionamiento documental sobre esta materia específica en sus estatutos o programas.",
+      "justification_en": "The analyzed entity focuses its main activity on the Catalan Countries and Catalan independence, without the provided material containing public statements or relevant political activity regarding the political future of the aforementioned North African territory. The estimation is inferred from its membership in the independentist and socialist left, placing it at a neutral point due to the absolute lack of documentary positioning on this specific matter in its statutes or programs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy",
+        "http://www.cup.cat"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido se adscribe al anticapitalismo y al antimilitarismo, abogando explícitamente en sus programas y declaraciones por la salida de una hipotética Cataluña independiente de la Organización del Tratado del Atlántico Norte y de bloques militares supranacionales. Este rechazo a las alianzas militares globales y a la intervención exterior sitúa a la organización muy cerca del aislamiento respecto a estructuras de defensa imperialistas o globales, con un margen moderado derivado de la evolución de sus debates internos sobre política internacional.",
+      "justification_en": "The party is ascribed to anti-capitalism and anti-militarism, explicitly advocating in its programs and statements for the exit of a hypothetical independent Catalonia from the North Atlantic Treaty Organization and supranational military blocs. This rejection of global military alliances and foreign intervention places the organization very close to isolation regarding imperialist or global defense structures, with a moderate margin derived from the evolution of its internal debates on international politics.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy",
+        "http://www.cup.cat"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": -90,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización contempla en su plataforma política la defensa de la salida de la Unión Europea de forma clara y directa, enmarcada en su rechazo a los marcos institucionales capitalistas europeos y a la sujeción a los tratados comunitarios. La exigencia de ruptura con la estructura europea no contempla procesos de negociación reformista blanda dentro de la misma, sino una desconexión frontal, lo que justifica la asignación de un valor negativo muy elevado.",
+      "justification_en": "The organization includes in its political platform the defense of exiting the European Union in a clear and direct manner, framed within its rejection of European capitalist institutional frameworks and subjection to community treaties. The demand for a break with the European structure does not contemplate soft reformist negotiation processes within it, but rather a frontal disconnection, which justifies assigning a very high negative value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy",
+        "http://www.cup.cat"
+      ]
+    }
+  }
+}

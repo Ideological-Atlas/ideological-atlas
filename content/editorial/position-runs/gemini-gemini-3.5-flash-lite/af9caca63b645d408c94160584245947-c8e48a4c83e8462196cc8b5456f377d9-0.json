@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La formación se define como un partido regionalista y conservador, centrado en la defensa de las tradiciones locales y la identidad diferenciada, lo que lo sitúa claramente en el ámbito del conservadurismo social en su contexto territorial. El margen de incertidumbre responde a que su principal eje doctrinal ha girado en torno al navarrismo frente al nacionalismo vasco más que a un debate de valores morales puros, permitiendo cierta oscilación interpretativa.",
+      "justification_en": "The political organization is defined as a regionalist and conservative party, focused on the defense of local traditions and a distinct identity, placing it clearly within social conservatism in its regional context. The margin of uncertainty reflects that its core doctrine has revolved around regionalism against Basque nationalism rather than purely moral value debates, allowing some interpretative oscillation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -20,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "A lo largo de su historia electoral y sus pactos estables con formaciones de centroderecha de ámbito estatal, la entidad ha mantenido una postura favorable a la economía de mercado y a la limitación de la intervención pública en la actividad económica. El margen refleja que su perfil programático principal prioriza la cuestión foral e institucional por encima de detallados debates teóricos sobre intervención económica.",
+      "justification_en": "Throughout its electoral history and stable pacts with state-wide center-right formations, the entity has maintained a stance favorable to the market economy and the limitation of public intervention in economic activity. The margin reflects that its main programmatic profile prioritizes the regional and institutional question over detailed theoretical debates on economic intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido de gobierno autonómico y municipal durante largos periodos, la organización defiende firmemente el marco institucional, el régimen foral y la autoridad de las administraciones públicas democráticas frente a rupturas o desórdenes sistémicos. El margen se establece para contemplar que su práctica política combina la gestión institucional con la oposición a modelos estatales centralistas o soberanistas contrarios a su visión.",
+      "justification_en": "As a party of regional and municipal government for long periods, the organization firmly defends the institutional framework, the charter regime, and the authority of democratic public administrations against systemic disruptions or breakdowns. The margin is established to account for the fact that its political practice combines institutional management with opposition to centralist or sovereignist state models contrary to its vision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    }
+  }
+}

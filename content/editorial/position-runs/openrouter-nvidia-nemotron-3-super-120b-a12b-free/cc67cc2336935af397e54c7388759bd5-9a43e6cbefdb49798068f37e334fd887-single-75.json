@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "59cc433959e443a09d05011242661886": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una mayor autonomía financiera para Canarias dentro de España, apoyando un sistema que reconozca sus especificidades históricas y económicas, lo que se alinea con la idea de un concierto económico adaptado a su realidad insular, sin renunciar a la solidaridad interterritorial ni a la unidad constitucional. Esto la posiciona cerca del polo de generalización del sistema de concierto, aunque con matices progresistas y de cohesión que suavizan su enfoque exclusivamente fiscalista.",
+      "justification_en": "The Canarian Coalition advocates for greater financial autonomy for the Canary Islands within Spain, supporting a system that recognizes their historical and economic specificities, aligning with the idea of an adapted economic agreement, without renouncing interterritorial solidarity or constitutional unity. This positions it near the pole of generalization of the agreement system, although with progressive and cohesion nuances that soften its purely fiscal approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

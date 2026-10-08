@@ -1,0 +1,61 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como un partido socialdemócrata e independentista que promueve la participación ciudadana y la toma de decisiones colectivas, como se refleja en su estructura interna y en su defensa de un modelo de gobierno basado en la autonomía y la solidaridad, no en el liderazgo personalista. Su enfoque en coaliciones y pactos, como los gobiernos de coalición en el País Vasco y Navarra, muestra una preferencia por el poder repartido sobre el poder personalizado en un individuo.",
+      "justification_en": "Eusko Alkartasuna defines itself as a social-democratic and independentist party promoting citizen participation and collective decision-making, reflected in its internal structure and advocacy for a government model based on autonomy and solidarity, not personalist leadership. Its focus on coalitions and pacts, such as coalition governments in the Basque Country and Navarra, shows a preference for distributed power over personalized power in an individual.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define explícitamente como aconfesional, lo que indica una desconexión política con instituciones religiosas como el papado de Roma. Su ideología socialdemócrata y su enfoque en la identidad nacional vasca, sin vinculación a autoridades religiosas, respaldan una posición cercana a la desconexión total, aunque no se pronuncia explícitamente contra el papado en términos políticos.",
+      "justification_en": "Eusko Alkartasuna explicitly defines itself as non-denominational, indicating a political disconnection from religious institutions such as the Papacy of Rome. Its social-democratic ideology and focus on Basque national identity, without ties to religious authorities, support a position close to total disconnection, though it does not explicitly pronounce against the Papacy in political terms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna es un partido independentista que busca alcanzar la libertad nacional y social para el País Vasco mediante medios democráticos y pacíficos, dentro del marco de la Unión Europea y mediante la participación en instituciones estatales y europeas. Su apoyo a vías legales y pactadas, como el Plan Ibarretxe y su participación en coaliciones gubernamentales, indica una posición favorable al secesionismo permitido, aunque no extremo, ya que trabaja dentro del sistema legal español y francés.",
+      "justification_en": "Eusko Alkartasuna is an independentist party seeking national and social freedom for the Basque Country through democratic and peaceful means, within the framework of the European Union and via participation in state and European institutions. Its support for legal and agreed-upon paths, such as the Ibarretxe Plan and participation in coalition governments, indicates a favorable stance toward permitted secessionism, though not extreme, as it operates within the Spanish and French legal systems.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como un partido socialdemócrata, independentista, pacifista y aconfesional, con una ideología de centroizquierda que rechaza estructuras autoritarias y jerárquicas. Su defensa de un modelo de Estado basado en la solidaridad, la igualdad y la autogobernanza, junto con su rechazo al poder personalista y su participación en gobiernos de coalición, refleja una preferencia por una monarquía simbólica o incluso por formas republicanas, aunque no se pronuncia explícitamente sobre la monarquía.",
+      "justification_en": "Eusko Alkartasuna defines itself as a social-democratic, independentist, pacifist, and non-denominational party with a centre-left ideology rejecting authoritarian and hierarchical structures. Its advocacy for a state model based on solidarity, equality, and self-governance, along with its rejection of personalist leadership and participation in coalition governments, reflects a preference for a symbolic monarchy or even republican forms, though it does not explicitly pronounce on monarchy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

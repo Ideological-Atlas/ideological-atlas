@@ -1,0 +1,107 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1acb371bc65643bca00336183130df8c": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y progresista, lo que implica una fuerte defensa de los servicios públicos, incluyendo la sanidad. Su participación en gobiernos de coalición donde apoyó políticas de fortalecimiento del sistema público de salud, junto con su ideología progresista, indica una clara preferencia por la sanidad pública frente a la privada, aunque no se declara a favor de un modelo exclusivamente público en todos los casos, lo que justifica el margen.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and progressive, implying strong support for public services, including healthcare. Its participation in coalition governments where it backed policies strengthening the public health system, combined with its progressive ideology, indicates a clear preference for public over private healthcare, although it does not advocate an exclusively public model in all cases, justifying the margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoya políticas ambientales progresistas y ha promovido la protección del medio ambiente dentro de sus agendas de gobierno, como en la consejería de Ordenación del Territorio, Vivienda y Medio Ambiente. Su ideología socialdemócrata incluye un enfoque equilibrado entre desarrollo sostenible y protección ambiental, lo que lo posiciona claramente hacia el ecologismo, aunque sin llegar a posturas radicales que rechacen cualquier forma de desarrollo, lo que explica el margen hacia la derecha.",
+      "justification_en": "The party supports progressive environmental policies and has promoted environmental protection within its government agendas, such as in the Department of Territorial Planning, Housing and Environment. Its social-democratic ideology includes a balanced approach between sustainable development and environmental protection, positioning it clearly toward environmentalism, although not reaching radical positions that reject any form of development, explaining the margin to the right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.wikidata.org/wiki/Q1125061"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define explícitamente como un partido que defiende los derechos de las minorías, especialmente en el contexto lingüístico y cultural vasco. Su ideología independentista y su participación en coaliciones que promueven la igualdad de derechos, junto con su rechazo a cualquier forma de discriminación por identidad nacional o cultural, lo sitúa claramente en favor de la igualdad jurídica garantizada para las minorías, con muy poca incertidumbre debido a sus declaraciones estatutarias y acciones públicas.",
+      "justification_en": "Eusko Alkartasuna explicitly defines itself as a party defending the rights of minorities, especially in the linguistic and cultural Basque context. Its independentist ideology and participation in coalitions promoting equal rights, together with its rejection of any form of discrimination based on national or cultural identity, clearly place it in favor of guaranteed legal equality for minorities, with minimal uncertainty due to its statutory declarations and public actions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido socialdemócrata y progresista, Eusko Alkartasuna apoya los derechos reproductivos y ha histórico-mente favorecido la despenalización y el acceso al aborto en casos de riesgo fetal o materno, aunque no se pronuncia explícitamente a favor del aborto libre sin restricciones en todos los casos. Su posición está alineada con las políticas progresistas europeas que permiten el aborto bajo ciertas condiciones, lo que lo sitúa claramente hacia la izquierda, pero no en el extremo absoluto, justificando el margen.",
+      "justification_en": "As a social-democratic and progressive party, Eusko Alkartasuna supports reproductive rights and has historically favored decriminalization and access to abortion in cases of fetal or maternal risk, although it does not explicitly advocate for unrestricted abortion in all cases. Its position aligns with progressive European policies permitting abortion under certain conditions, placing it clearly toward the left, but not at the absolute extreme, justifying the margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido promueve activamente la protección del euskara como lengua cooficial y trabaja para su normalización en educación, administración y medios. Su ideología independentista incluye la defensa de la identidad lingüística como elemento central de la nación vasca. Esto lo posiciona claramente a favor de la protección lingüística activa, aunque no llega a prohibir otras lenguas, lo que explica el pequeño margen hacia la derecha, ya que reconoce el plurilingüismo en ciertos contextos.",
+      "justification_en": "The party actively promotes the protection of Euskara as a co-official language and works for its normalization in education, administration, and media. Its independentist ideology includes the defense of linguistic identity as a central element of the Basque nation. This clearly positions it in favor of active linguistic protection, although it does not seek to prohibit other languages, explaining the small margin to the right, as it recognizes plurilingualism in certain contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -95,
+      "margin_left": 3,
+      "margin_right": 2,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define explícitamente como aconfesional y defiende la libertad de culto como principio fundamental. Su ideología progresista y su rechazo a cualquier imposición religiosa estatal lo sitúan claramente en favor de la libertad de culto, con mínima incertidumbre debido a sus declaraciones estatutarias y su histórica oposición al confesionalismo en las instituciones públicas vascas.",
+      "justification_en": "Eusko Alkartasuna explicitly defines itself as non-denominational and defends freedom of worship as a fundamental principle. Its progressive ideology and rejection of any state religious imposition clearly place it in favor of freedom of worship, with minimal uncertainty due to its statutory declarations and historical opposition to confessionalism in Basque public institutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido socialdemócrata, Eusko Alkartasuna apoya políticas de bienestar social, incluyendo pensiones garantizadas como parte del Estado de bienestar. Su participación en gobiernos que mantuvieron y ampliaron prestaciones sociales, junto con su ideología progresista, indica una clara preferencia por la pensión garantizada, aunque no se pronuncia a favor de un sistema exclusivamente público en todos los regímenes, lo que justifica el margen hacia la derecha.",
+      "justification_en": "As a social-democratic party, Eusko Alkartasuna supports social welfare policies, including guaranteed pensions as part of the welfare state. Its participation in governments that maintained and expanded social benefits, together with its progressive ideology, indicates a clear preference for guaranteed pensions, although it does not advocate for an exclusively public system in all regimes, justifying the margin to the right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -65,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna defiende la coexistencia de culturas y la identidad vasca dentro de un marco respetuoso de la diversidad, especialmente en el contexto de Navarra y el País Vasco, donde reconoce múltiples identidades. Su ideología independentista no implica asimilacionismo, sino la construcción de una nación inclusiva. Esto lo posiciona claramente hacia el multiculturalismo, aunque con cierto matiz hacia la cohesión nacional vasca, lo que explica el margen hacia la derecha, ya que prioriza la unidad cultural vasca sin rechazar otras expresiones culturales.",
+      "justification_en": "Eusko Alkartasuna defends the coexistence of cultures and Basque identity within a framework respectful of diversity, especially in the context of Navarre and the Basque Country, where it recognizes multiple identities. Its independentist ideology does not imply assimilationism, but the construction of an inclusive nation. This clearly positions it toward multiculturalism, although with a certain nuance toward Basque national cohesion, explaining the margin to the right, as it prioritizes Basque cultural unity without rejecting other cultural expressions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

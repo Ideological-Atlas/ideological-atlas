@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas progresistas y defiende la autonomía dentro de España, lo que incluye una visión favorable a intervenciones públicas en sectores como la agricultura para promover sostenibilidad y equidad territorial, aunque sin posturas explícitas sobre subsidios condicionados al medio ambiente. Su enfoque federalista y progresista sugiere una inclinación hacia medidas que condicionen ayudas a criterios ecológicos, pero sin evidencia directa de apoyo a ELMS ni rechazo total a subsidios agrícolas. La incertidumbre proviene de la ausencia de pronunciamientos claros en su programa electoral o declaraciones públicas sobre este tema específico.",
+      "justification_en": "Canarian Coalition supports progressive policies and defends autonomy within Spain, which includes a favorable view of public intervention in sectors like agriculture to promote sustainability and territorial equity, although without explicit positions on environmentally conditioned subsidies. Its federalist and progressive stance suggests an inclination toward measures that condition aid on ecological criteria, but without direct evidence of support for ELMS or total rejection of agricultural subsidies. The uncertainty stems from the lack of clear statements in its electoral programs or public declarations on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

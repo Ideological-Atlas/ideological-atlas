@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y ha formado parte de gobiernos de coalición que incluyeron al Partido Socialista de Euskadi-Euskadiko Ezkerra, lo que indica una preferencia por fortalecer la educación pública y reducir la dependencia de la escuela concertada. Su participación en coaliciones con fuerzas de izquierda respalda una postura crítica hacia la escolaridad concertada, aunque sin llegar a una eliminación total, ya que también ha pactado con el PNV, que defiende un modelo mixto. La evidencia no muestra un apoyo explícito al cheque escolar universal, por lo que se sitúa en el lado izquierdo del eje, pero con margen amplio debido a la falta de declaraciones directas sobre este tema específico.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and has participated in coalition governments that included the Socialist Party of the Basque Country-Euskadiko Ezkerra, indicating a preference for strengthening public education and reducing reliance on state-subsidized private schools. Its participation in left-wing coalitions supports a critical stance toward concerted schooling, though not a total elimination, as it has also governed with the PNV, which defends a mixed model. The evidence does not show explicit support for a universal school voucher, so it is placed on the left side of the axis, but with a wide margin due to the lack of direct statements on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna promueve activamente el uso del euskera en la educación y la administración, como parte de su proyecto de normalización lingüística y soberanía cultural. Su participación en gobiernos donde se impulsaron políticas de educación bilingüe y su defensa del euskera como lengua cooficial y vehículo de integración social indican una clara preferencia por clases obligatorias en otro idioma (el euskera), no solo en el idioma nacional (español o francés). Esto se refleja en su historial de apoyo a modelos educativos que priorizan el euskera, aunque con márgenes que reconocen la variabilidad territorial y la necesidad de adaptación en contextos como Iparralde o Navarra, donde el uso del euskera es menos extendido.",
+      "justification_en": "Eusko Alkartasuna actively promotes the use of Basque in education and administration as part of its linguistic normalization and cultural sovereignty project. Its participation in governments that implemented bilingual education policies and its defense of Basque as a co-official language and vehicle for social integration indicate a clear preference for mandatory classes in another language (Basque), not solely in the national language (Spanish or French). This is reflected in its historical support for educational models that prioritize Basque, although with margins acknowledging territorial variability and the need for adaptation in contexts like Iparralde or Navarre, where Basque usage is less widespread.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

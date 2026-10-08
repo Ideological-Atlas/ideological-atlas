@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bc6d2247901e47b3a9ee15265fa600cd": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la creación de infraestructuras deportivas públicas y programas de acceso universal al deporte durante sus gobiernos en la Generalidad, especialmente en la década de los ochenta y noventa, como parte de su modelo de cohesión social. Sin embargo, también mantuvo acuerdos con entidades privadas para la gestión de instalaciones, lo que refleja una posición intermedia pero inclinada hacia lo público. El margen refleja incertidumbre sobre la proporción exacta entre apoyo público y privado en distintas etapas.",
+      "justification_en": "The party supported public sports infrastructure and universal access programs during its governments in the Generalitat, especially in the eighties and nineties, as part of its social cohesion model. However, it also maintained agreements with private entities for facility management, reflecting an intermediate position leaning toward public. The margin reflects uncertainty about the exact proportion of public versus private support across different periods.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CDC defendió consistentemente la financiación pública del deporte como herramienta de cohesión territorial y social, especialmente durante sus gobiernos en la Generalidad, donde aumentó las inversiones en instalaciones deportivas de uso público y programas escolares. Aunque aceptó colaboraciones puntuales con el sector privado, nunca promovió la privatización exclusiva ni la eliminación de la financiación pública. El margen refleja que algunas gestiones privadas de servicios deportivos fueron acordadas, lo que introduce variabilidad en su posición.",
+      "justification_en": "CDC consistently defended public funding of sport as a tool for territorial and social cohesion, especially during its governments in the Generalitat, where it increased investments in public sports facilities and school programs. Although it accepted occasional private sector collaborations, it never promoted exclusive privatization or the elimination of public funding. The margin reflects that some private management of sports services was agreed upon, introducing variability in its position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

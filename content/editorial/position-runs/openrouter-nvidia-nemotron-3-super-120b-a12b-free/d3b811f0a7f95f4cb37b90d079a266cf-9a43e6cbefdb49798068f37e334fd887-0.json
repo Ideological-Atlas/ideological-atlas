@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b661dacb304439e885940ed3a39f699": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición moderada en materia fiscal, sin apoyar medidas extremas como la confiscación total de herencias ni defender su exención total. En los años ochenta, el partido defendió una reforma tributaria progresiva pero equilibrada, evitando tanto el intervencionismo excesivo como el liberalismo fiscal radical, lo que situó su postura ligeramente a favor de la regulación hereditaria sin llegar a la prohibición ni a la libertad total.",
+      "justification_en": "The CDS held a moderate stance on fiscal matters, neither supporting total inheritance confiscation nor advocating full tax exemption. During the eighties, the party promoted a progressive but balanced tax reform, avoiding both excessive interventionism and radical fiscal liberalism, placing its position slightly in favor of inheritance regulation without reaching prohibition or total freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó una mayor transparencia financiera y cooperación internacional en materia fiscal, especialmente durante su participación en la Internacional Liberal y su apoyo a políticas europeas de armonización tributaria. Aunque no llegó a defender la eliminación del efectivo, favoreció mecanismos de trazabilidad para evitar el fraude, situándose claramente del lado de la responsabilidad fiscal frente al secreto absoluto.",
+      "justification_en": "The CDS supported greater financial transparency and international fiscal cooperation, especially during its participation in Liberal International and backing of European tax harmonization policies. While it did not advocate abolishing cash, it favored traceability mechanisms to prevent fraud, placing itself clearly on the side of fiscal responsibility rather than absolute secrecy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "En materia de tributación de los ingresos por alquiler, el CDS defendió un enfoque equilibrado: ni gravamen elevado ni exención total. Durante los ochenta, formó parte de coaliciones que mantenían el IRPF como base tributaria, gravar los rendimientos inmobiliarios pero con deducciones y bonificaciones para incentivar el alquiler, especialmente en zonas tensionadas, lo que situó su posición ligeramente a favor de una tributación moderada.",
+      "justification_en": "Regarding taxation of rental income, the CDS advocated a balanced approach: neither high taxation nor total exemption. During the eighties, it was part of coalitions maintaining IRPF as the tax base, taxing real estate income but with deductions and incentives to encourage rentals, especially in strained areas, placing its position slightly in favor of moderate taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "59cc433959e443a09d05011242661886": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró un claro respaldo al sistema de concierto y convenios económicos, especialmente evidente en su apoyo al régimen foral navarro y vasco. Durante los gobiernos autonómicos donde participó, como en Canarias, defendió el respeto a las competencias tributarias históricas y se opuso a la uniformidad jacobina, posicionándose a favor de la generalización de modelos confederalistas en materia fiscal, aunque sin llegar al máximo extremo.",
+      "justification_en": "The CDS clearly supported the agreement system and economic pacts, evident in its backing of the Navarre and Basque foral regimes. During the autonomous governments it participated in, such as in Canarias, it defended respect for historical tax competencies and opposed Jacobin uniformity, positioning itself in favor of generalizing confederalist fiscal models, though not at the maximum extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -25,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó la cooperación internacional en lucha contra el fraude fiscal y participó activamente en foros liberales que promovían estándares de transparencia, como los posteriores a las directivas europeas sobre ahorro fiscal. Aunque no se posicionó como defensor de medidas extraterritoriales extremas, sí favoreció el intercambio de información y la lucha contra los paraísos fiscales, situándose claramente en contra de la competencia fiscal desenfrenada.",
+      "justification_en": "The CDS supported international cooperation against tax fraud and actively participated in liberal forums promoting transparency standards, such as post-European savings directives. While not advocating extreme extraterritorial measures, it favored information exchange and the fight against tax havens, placing itself clearly against unrestrained fiscal competition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS se opuso claramente a convertir España en un paraíso fiscal para residentes extranjeros mediante mecanismos como el estatus Non-Dom. Durante los ochenta y noventa, formó parte de gobiernos que impulsaban la cohesión fiscal y la igualdad tributaria, rechazando regímenes de preferential treatment para no residentes, lo que situó su posición claramente en contra de la expansión de tais regímenes y a favor de su limitación o abolición.",
+      "justification_en": "The CDS clearly opposed turning Spain into a tax haven for foreign residents via mechanisms like Non-Dom status. During the eighties and nineties, it was part of governments promoting fiscal cohesion and tax equality, rejecting preferential regimes for non-residents, positioning itself clearly against the expansion of such schemes and in favor of their limitation or abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": 5,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "En relación con el impuesto único sobre la tierra (georgismo), el CDS mantuvo una posición neutra-leve a la derecha: no apoyó la expropiación de la renta del suelo mediante un único tributo, pero tampoco defendió la propiedad totalmente libre de cargas. Su enfoque fue reformar el IBIC y otros tributos locales dentro de un sistema mixto, lo que situó su postura ligeramente favorable a la propiedad con cargas moderadas, cerca del centro.",
+      "justification_en": "Regarding the single land tax (Georgism), the CDS held a neutral-slightly-right position: it did not support expropriating land rent via a sole tax, nor did it advocate property totally free of burdens. Its approach was to reform IBI and other local taxes within a mixed system, placing its stance slightly favorable to property with moderate charges, near the center.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS rechazó claramente el impuesto de capitación (Poll Tax) como modelo tributario, considerándolo regresivo y socialmente injusto. Durante los ochenta, defendió sistemas progresivos basados en el valor catastral y la capacidad contributiva, especialmente en sus propuestas de reforma del IBIC y otros tributos locales, posicionándose firmemente del lado de la progresividad y en contra de la tasación fija por individuo.",
+      "justification_en": "The CDS clearly rejected the poll tax as a fiscal model, considering it regressive and socially unjust. During the eighties, it defended progressive systems based on cadastral value and contributory capacity, especially in its proposals to reform IBI and other local taxes, firmly placing itself on the side of progressivity and against flat per-individual taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

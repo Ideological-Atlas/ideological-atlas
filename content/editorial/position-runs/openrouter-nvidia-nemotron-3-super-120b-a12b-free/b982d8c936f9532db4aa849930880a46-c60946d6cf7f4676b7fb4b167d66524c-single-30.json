@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "aafefdc35a504a6095ae2acc3a3badf7": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una postura de colaboración con el Estado español y sus instituciones monárquicas durante la mayor parte de su historia, apoyando gobiernos tanto del PSOE como del PP y participando en acuerdos como el Pacto del Majestic, lo que indica una preferencia por esperar reformas institucionales mediante el diálogo y la vía autonómica antes que por una ruptura inmediata con la monarquía. Solo en su etapa final, tras 2012, adoptó una postura independentista que incluía la cuestión monárquica, pero esto no representó la línea mayoritaria ni sostenida del partido. Por ello, se sitúa cerca del polo de esperar al retiro del monarca, aunque con cierta incertidumbre hacia la izquierda debido a su evolución posterior.",
+      "justification_en": "The party maintained a stance of collaboration with the Spanish State and its monarchical institutions for most of its history, supporting both PSOE and PP governments and participating in agreements such as the Pact of Majestic, indicating a preference for institutional reform through dialogue and the autonomous route rather than an immediate rupture with the monarchy. Only in its final stage, after 2012, did it adopt an independentist stance that included the monarchical question, but this did not represent the majority or sustained line of the party. Therefore, it is placed near the pole of waiting for the monarch's retirement, albeit with some uncertainty toward the left due to its later evolution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

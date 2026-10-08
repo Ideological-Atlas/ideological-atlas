@@ -1,0 +1,56 @@
+{
+  "profile_uuid": "c0952b2fbcd45f0b9309c70a44eb26cf",
+  "entity_uuid": "a89a9df654025ce3adbbb476450b9579",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": -12,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "A partir de la adscripción ideológica de la organización a la izquierda anticapitalista y su defensa histórica de la soberanía y los movimientos sociales frente a los aparatos estatales, se infiere una mayor sintonía con la protección de los derechos de la persona frente a registros permanentes, aunque no exista un pronunciamiento tecnológico específico sobre el derecho al olvido en el periodo analizado. Este margen refleja la incertidumbre derivada de la ausencia de textos programáticos dedicados expresamente a la gestión de datos históricos en internet.",
+      "justification_en": "Based on the organization's ideological affiliation with anti-capitalist the left and its historical defense of sovereignty and social movements against state apparatuses, a greater alignment with the protection of individual rights against permanent registries is inferred, although there is no specific technological pronouncement on the right to be forgotten in the analyzed period. This margin reflects uncertainty arising from the lack of programmatic texts expressly dedicated to the management of historical data on the internet.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -35,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza de carácter socialista y anticapitalista que desconfía de las grandes estructuras de poder económico y corporativo, la organización tiende por afinidad ideológica a posturas de cautela regulatoria ante desarrollos tecnológicos desregulados, priorizando el control público o social. El margen contempla que el núcleo de su acción política histórica se ha centrado en el ámbito municipal y la soberanía nacional, prestando menor atención doctrinal directa al software de inteligencia artificial en su etapa fundacional.",
+      "justification_en": "As a socialist and anti-capitalist force that distrusts large economic and corporate power structures, the organization tends by ideological affinity towards positions of regulatory caution in the face of unregulated technological developments, prioritizing public or social control. The margin considers that the core of its historical political action has focused on the municipal sphere and national sovereignty, paying less direct doctrinal attention to artificial intelligence software in its foundational stage.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -78,
+      "margin_left": 12,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización defiende de manera explícita la soberanía nacional y la ruptura con marcos supranacionales centralizados, abogando históricamente por la nacionalización de sectores estratégicos y el control público frente a la integración globalizadora neoliberal. Este posicionamiento soberanista y anticapitalista se proyecta coherentemente hacia la necesidad de un control territorial de los recursos estratégicos, justificando una valoración marcadamente favorable a la soberanía de datos frente al libre flujo global. El margen cubre las dudas sobre la concreción tecnológica específica de esta postura en el periodo.",
+      "justification_en": "The organization explicitly defends national sovereignty and the break with centralized supranational frameworks, historically advocating for the nationalization of strategic sectors and public control against neoliberal globalizing integration. This sovereignist and anti-capitalist stance projects coherently towards the need for territorial control of strategic resources, justifying a markedly favorable assessment of data sovereignty over global free flow. The margin covers doubts about the specific technological implementation of this stance during the period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy",
+        "http://www.cup.cat"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 40,
+      "margin_left": 18,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Desde los principios de democracia participativa y el arraigo en los movimientos sociales alternativos, la cultura política de esta familia de la izquierda radical suele valorar la privacidad frente al control estatal y policial en las comunicaciones digitales, inclinándose hacia el anonimato o la protección frente a la vigilancia gubernamental. El margen amplio refleja que la documentación analizada no detalla regulaciones técnicas sobre la obligatoriedad de credenciales en redes sociales durante el periodo histórico estudiado.",
+      "justification_en": "From the principles of participatory democracy and deep roots in alternative social movements, the political culture of this radical left family tends to value privacy against state and police control in digital communications, leaning towards anonymity or protection against governmental surveillance. The wide margin reflects that the analyzed documentation does not detail technical regulations on the mandatory nature of credentials in social networks during the historical period studied.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular"
+      ]
+    }
+  }
+}

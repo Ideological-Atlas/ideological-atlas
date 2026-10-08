@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado históricamente los derechos laborales y la negociación colectiva, como parte de su ideología progresista y de centro-izquierda en asuntos sociales, aunque sin llegar a defender la sindicación forzada. Su posicionamiento refleja un apoyo moderado a la organización sindical dentro del marco legal español, rechazando tanto la imposición como la prohibición total.",
+      "justification_en": "Canarian Coalition has historically supported labor rights and collective bargaining, in line with its progressive and centre-left stance on social issues, without advocating forced unionization. Its position reflects moderate support for union organization within the Spanish legal framework, rejecting both imposition and total prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

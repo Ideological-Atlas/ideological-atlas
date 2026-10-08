@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5df245eee2d04fed92c266c00c16dfef": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la financiación autonómica iniciada por gobiernos socialistas y colaboró con medidas de control presupuestario del PP, indicando aceptación de intervenciones estatales en bienestar, aunque dentro de un marco de autonomía fiscal. Su posición no fue de expansión del Estado del Bienestar universal, sino de gestión autonómica con responsabilidad presupuestaria, lo que lo sitúa ligeramente a favor del Estado del Bienestar pero con límites claros.",
+      "justification_en": "The party supported the autonomic financing initiated by socialist governments and collaborated with budgetary control measures under the PP, indicating acceptance of state intervention in welfare, albeit within a fiscal autonomy framework. It did not advocate for universal welfare expansion, but for autonomic management with budgetary responsibility, placing it slightly in favor of the Welfare State but with clear limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

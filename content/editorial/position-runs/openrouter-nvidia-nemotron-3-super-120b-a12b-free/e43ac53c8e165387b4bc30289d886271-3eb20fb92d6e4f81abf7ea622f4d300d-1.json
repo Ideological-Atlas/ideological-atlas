@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -10,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó políticas de modernización y eficiencia en la administración pública catalana sin defender la abolición del funcionariado, sino una gestión profesional y estable del empleo público, como parte de su enfoque de autonomía dentro del Estado español.",
+      "justification_en": "CiU supported modernization and efficiency in Catalan public administration without advocating abolition of the civil service, instead promoting professional and stable public employment as part of its autonomy-focused approach within the Spanish state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CiU defendió una Cataluña abierta a la cooperación económica y institucional con España y Europa, rechazando el aislamiento y promoviendo la integración en marcos supranacionales, especialmente durante la etapa de Pujol, aunque con un creciente énfasis en la autonomía fiscal y política en sus últimos años.",
+      "justification_en": "CiU advocated for an open Catalonia engaged in economic and institutional cooperation with Spain and Europe, rejecting isolation and promoting integration into supranational frameworks, especially under Pujol, though with increasing emphasis on fiscal and political autonomy in later years.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

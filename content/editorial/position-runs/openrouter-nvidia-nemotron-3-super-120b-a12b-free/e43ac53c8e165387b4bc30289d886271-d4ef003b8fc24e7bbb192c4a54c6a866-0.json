@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó un modelo de autonomía financiera que incluía mayor control sobre recursos sanitarios, lo que implicaba una financiación parcial mediante copagos y participación del paciente en ciertos servicios, sin llegar a eliminar totalmente las subvenciones públicas. Esto refleja una posición intermedia entre subvención total y ausencia de ellas, favoreciendo una mezcla de financiación pública y responsabilidad individual.",
+      "justification_en": "CiU supported a model of fiscal autonomy that included greater control over health resources, implying partial financing through copayments and patient participation in certain services, without eliminating public subsidies entirely. This reflects an intermediate position between total subsidy and no subsidy, favoring a mix of public funding and individual responsibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una postura favorable a las vacunaciones dentro del sistema de salud pública, apoyando campañas de inmunización rutinarias como parte de la atención preventiva, aunque sin imponer obligatoriedad legal generalizada, prefiriendo la vía de la educación y el acceso libre al servicio. Esto indica una inclinación hacia la vacunación promovida pero no forzada por ley.",
+      "justification_en": "CiU maintained a favorable stance toward vaccinations within the public health system, supporting routine immunization campaigns as part of preventive care, though without imposing generalized legal obligation, preferring education and free access to services. This indicates a leaning toward promoted but not legally enforced vaccination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://www.wikidata.org/wiki/Q150398"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió un modelo de sanidad catalana con fuerte peso público y gestión autonómica, pero siempre dentro del marco del Sistema Nacional de Salud español, rechazando la privatización total y defendiendo la cobertura universal como derecho, aunque permitiendo fórmulas mixtas de gestión. Esto sitúa a la coalición cerca del lado izquierdo, pero con apertura a elementos no totalmente forzosos.",
+      "justification_en": "CiU defended a Catalan health model with strong public weight and autonomous management, but always within the framework of the Spanish National Health System, rejecting total privatization and defending universal coverage as a right, while allowing mixed management formulas. This places the coalition near the left side, but with openness to non-compulsory elements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 25,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos de CiU se introdujeron copagos moderados en servicios farmacéuticos y de prótesis, justificados como medidas de sostenibilidad financiera, especialmente en periodos de presión económica. Estos copagos nunca fueron amplios ni universales, pero sí significativos en ciertos colectivos, reflejando una aceptación limitada del principio de copago por el paciente.",
+      "justification_en": "During CiU governments, moderate copayments were introduced in pharmaceutical and prosthetic services, justified as financial sustainability measures, especially during periods of economic pressure. These copays were never broad or universal, but significant in certain groups, reflecting a limited acceptance of patient cost-sharing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://www.wikidata.org/wiki/Q150398"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -15,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo el modelo de sanidad pública catalana como pilar del bienestar social, rechazando una privatización al estilo de mercado libre estricto, pero introduciendo reformas de gestión que incluían elementos de eficiencia y participación privada en servicios complementarios, sin abandonar la provisión estatal básica. Esto refleja una posición ligeramente a favor de lo público pero con aperturas al mercado.",
+      "justification_en": "CiU maintained the Catalan public health model as a pillar of social welfare, rejecting strict free-market privatization, but introducing management reforms that included efficiency elements and private participation in complementary services, without abandoning basic state provision. This reflects a slightly pro-public stance with openings to the market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU impulsó repetidamente la descentralización de la gestión sanitaria a nivel catalán, asumiendo competencias plenas en sanidad mediante el Estatuto de Autonomía y desarrollando una red propia de gestión (CatSalut), rechazando la centralización madrileña y defendiendo la autonomía en organización, financiación y provisión de servicios.",
+      "justification_en": "CiU repeatedly pushed for decentralization of healthcare management to the Catalan level, assuming full health competences through the Statute of Autonomy and developing its own management network (CatSalut), rejecting Madrid-centralization and defending autonomy in organization, financing, and service provision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://www.wikidata.org/wiki/Q150398"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU defendió la financiación de la sanidad catalana mediante impuestos generales autonómicos y transferencias del Estado, rechazando modelos de seguros sociales tipo Bismarck, y apostando por un sistema solidario financiado vía fiscalidad progresiva, especialmente tras alcanzar mayores niveles de autonomía financiera.",
+      "justification_en": "CiU defended the financing of Catalan healthcare through autonomous general taxes and state transfers, rejecting Bismarck-type social insurance models, and favoring a solidarity-based system financed via progressive taxation, especially after achieving greater financial autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una posición claramente favorable a la medicina basada en evidencia científica, especialmente en las etapas de gobierno de Jordi Pujol y Artur Mas, apoyando la integración de innovaciones farmacológicas y tecnológicas validadas, y mostrando escepticismo frente a terapias no contrastadas como la homeopatía, que nunca fueron incorporadas de forma sistemática en el catálogo de servicios públicos.",
+      "justification_en": "CiU maintained a clearly favorable stance toward evidence-based medicine, especially during the governments of Jordi Pujol and Artur Mas, supporting the integration of validated pharmacological and technological innovations, and showing skepticism toward unproven therapies like homeopathy, which were never systematically incorporated into the public service catalog.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://www.wikidata.org/wiki/Q150398"
+      ]
+    }
+  }
+}

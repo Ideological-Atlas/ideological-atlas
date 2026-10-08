@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante este periodo el ejecutivo aplicó políticas de liberalización económica y desregulación, promoviendo la iniciativa privada en diversos sectores económicos, lo cual se alinea con la defensa de la economía de mercado y la libertad de empresa. No se aportaron datos específicos sobre la prohibición del turismo, sino sobre la apertura económica general. El margen refleja que la evidencia sobre un sector particular es limitada en los textos facilitados.",
+      "justification_en": "During this period the executive applied policies of economic liberalization and deregulation, promoting private initiative in various economic sectors, which aligns with the defense of market economy and enterprise freedom. No specific data were provided regarding the ban on tourism, but rather on general economic openness. The margin reflects that evidence on a particular sector is limited in the provided texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 25,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La ideología del partido gobernante y su tendencia hacia la liberalización y la reducción de la intervención estatal sugieren una preferencia por acuerdos contractuales entre partes, aunque las directrices europeas exigieron estándares mínimos de protección al consumidor. El margen amplio se debe a que el material textual no aborda de manera detallada las políticas específicas de protección en materia turística o de consumo.",
+      "justification_en": "The governing party's ideology and its tendency toward liberalization and reduction of state intervention suggest a preference for contractual agreements between parties, although European directives required minimum standards of consumer protection. The wide margin is due to the text material not addressing in detail specific consumer or tourism protection policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El modelo económico del periodo impulsó la privatización de empresas estatales y la desregulación, favoreciendo el dinamismo del sector servicios y el crecimiento económico general ligado a la economía de mercado y la construcción, en lugar de un intervencionismo industrial. El margen se establece porque los textos no plantean explícitamente una estrategia de desmantelamiento industrial frente al sector servicios.",
+      "justification_en": "The economic model of the period promoted the privatization of state-owned companies and deregulation, favoring the dynamism of the service sector and general economic growth linked to the market economy and construction, rather than industrial interventionism. The margin is established because the texts do not explicitly propose an industrial dismantling strategy versus the service sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

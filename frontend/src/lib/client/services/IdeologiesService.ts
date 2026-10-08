@@ -8,6 +8,7 @@ import type { IdeologyAxisDefinitionUpsertRequest } from '../models/IdeologyAxis
 import type { IdeologyConditionerDefinition } from '../models/IdeologyConditionerDefinition';
 import type { IdeologyConditionerDefinitionUpsertRequest } from '../models/IdeologyConditionerDefinitionUpsertRequest';
 import type { IdeologyDetail } from '../models/IdeologyDetail';
+import type { EntityRelationships } from '../models/EntityRelationships';
 import type { PaginatedIdeologyAxisDefinitionList } from '../models/PaginatedIdeologyAxisDefinitionList';
 import type { PaginatedIdeologyConditionerDefinitionList } from '../models/PaginatedIdeologyConditionerDefinitionList';
 import type { PaginatedIdeologyListList } from '../models/PaginatedIdeologyListList';
@@ -17,6 +18,15 @@ import type { CancelablePromise } from '../core/CancelablePromise';
 import { OpenAPI } from '../core/OpenAPI';
 import { request as __request } from '../core/request';
 export class IdeologiesService {
+  /** Connected-atlas relationships for an entity. */
+  public static entitiesRelationshipsList(uuid: string): CancelablePromise<EntityRelationships> {
+    return __request(OpenAPI, {
+      method: 'GET',
+      url: '/api/entities/{uuid}/relationships/',
+      path: { uuid },
+    });
+  }
+
   /**
    * List all ideologies
    * Returns a paginated list of ideologies with at least 15 axis definitions. Supports filtering by related entities and text search.
@@ -27,6 +37,10 @@ export class IdeologiesService {
    * @param religion Filter by Religion UUID
    * @param search Search by name or descriptions
    * @param tag Filter by Tag UUID
+   * @param tipo Filter by ideology type
+   * @param alcance Filter by scope
+   * @param epoca Filter by era
+   * @param ordering Sort by localized ideology name
    * @returns PaginatedIdeologyListList
    * @throws ApiError
    */
@@ -38,6 +52,10 @@ export class IdeologiesService {
     religion?: string,
     search?: string,
     tag?: string,
+    tipo?: string,
+    alcance?: string,
+    epoca?: string,
+    ordering?: 'name_asc' | 'name_desc',
   ): CancelablePromise<PaginatedIdeologyListList> {
     return __request(OpenAPI, {
       method: 'GET',
@@ -50,6 +68,10 @@ export class IdeologiesService {
         religion: religion,
         search: search,
         tag: tag,
+        tipo: tipo,
+        alcance: alcance,
+        epoca: epoca,
+        ordering: ordering,
       },
     });
   }

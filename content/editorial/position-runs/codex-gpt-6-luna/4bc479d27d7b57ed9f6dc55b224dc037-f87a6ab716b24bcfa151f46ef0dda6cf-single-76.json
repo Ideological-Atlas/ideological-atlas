@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": 8,
+      "margin_left": 42,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La información disponible sitúa al partido en la extrema derecha y el nacionalismo identitario, pero no documenta una postura sobre el derecho a portar armas ni sobre el monopolio estatal de la violencia. La leve inclinación hacia el monopolio es una inferencia débil a partir de esa familia política; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The available material places the party on the far right and in identity nationalism, but documents no position on the right to bear arms or the state monopoly on violence. The slight lean toward the state monopoly is a weak inference from that political family; uncertainty remains broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

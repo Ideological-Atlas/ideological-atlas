@@ -6,9 +6,8 @@ import { Button } from '@/components/atoms/Button';
 import { Link } from '@/components/atoms/SmartLink';
 import { MagneticBackground } from '@/components/molecules/MagneticBackground';
 import { SectionHeader } from '@/components/molecules/SectionHeader';
-import { TiltImageCard } from '@/components/molecules/TiltImageCard';
+import { InteractiveAtlas } from '@/components/organisms/InteractiveAtlas/InteractiveAtlas';
 import { useSmartRouter } from '@/hooks/useSmartRouter';
-import { HERO_IMAGE_SRC } from '@/lib/brand';
 
 export function Hero() {
   const t = useTranslations('Hero');
@@ -55,12 +54,7 @@ export function Hero() {
               </motion.div>
             </div>
 
-            <TiltImageCard
-              href={`/${locale}/about`}
-              imageSrc={HERO_IMAGE_SRC}
-              imageAlt={tCommon('atlas_illustration_alt')}
-              linkLabel={tCommon('atlas_illustration_link')}
-            />
+            <InteractiveAtlas />
           </div>
         </div>
       </div>

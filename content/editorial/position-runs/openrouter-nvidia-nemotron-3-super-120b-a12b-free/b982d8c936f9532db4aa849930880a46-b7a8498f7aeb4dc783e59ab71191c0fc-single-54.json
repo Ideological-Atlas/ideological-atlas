@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4a3db9d7a04240f89c4cd460594ea9a4": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó la integración de España en las estructuras occidentales, incluyendo la cooperación con gobiernos del PP y el PSOE que mantuvieron la alineación con la OTAN. Durante los gobiernos de Felipe González y José María Aznar, CDC respaldó políticas de defensa alineadas con los aliados occidentales, sin plantear la salida inmediata de la OTAN. Su posición favoreció la continuidad dentro del marco atlántico mediante acuerdos y negociaciones, como se refleja en su apoyo a la modernización de las Fuerzas Armadas y la cooperación en defensa dentro del marco de la UE y la OTAN, lo que indica una preferencia por una salida blanda tras acuerdos plutôt que una ruptura inmediata.",
+      "justification_en": "Democratic Convergence of Catalonia supported Spain's integration into Western structures, including cooperation with PP and PSOE governments that maintained NATO alignment. During the Felipe González and José María Aznar administrations, CDC backed defence policies aligned with Western allies, without advocating for immediate NATO withdrawal. Its position favoured continuity within the Atlantic framework through agreements and negotiations, as seen in its support for military modernization and defence cooperation within the EU and NATO framework, indicating a preference for a soft exit via agreements rather than an immediate rupture.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

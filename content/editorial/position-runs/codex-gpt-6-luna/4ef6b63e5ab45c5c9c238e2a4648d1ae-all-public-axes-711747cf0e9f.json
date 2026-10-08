@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "0435f5418dd95f5080aed6396c543fbf",
+  "entity_uuid": "4ef6b63e5ab45c5c9c238e2a4648d1ae",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen regulación estatal de la economía y subordinación de la actividad económica al fortalecimiento del Estado, pero no indican si las prestaciones sociales deberían condicionarse al trabajo. Ese intervencionismo no permite deducir una postura concreta sobre las condiciones laborales, por lo que la posición queda ampliamente abierta.",
+      "justification_en": "The sources describe state regulation of the economy and the subordination of economic activity to strengthening the state, but do not say whether social benefits should depend on work. That interventionism does not establish a concrete position on work requirements, so the position remains broadly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mercantilismo",
+        "https://en.wikipedia.org/wiki/Mercantilism"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "Las fuentes presentan el mercantilismo como una corriente de intervención económica y fortalecimiento estatal, sin tratar el cambio de género en el registro civil ni los requisitos médicos. Esos rasgos económicos no permiten inferir una postura concreta sobre esta cuestión de derechos civiles, por lo que la posición queda ampliamente abierta.",
+      "justification_en": "The sources present mercantilism as an approach centred on economic intervention and strengthening the state, without addressing gender changes in civil registration or medical requirements. Those economic traits do not support a concrete inference about this civil rights issue, so the position remains broadly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mercantilismo",
+        "https://en.wikipedia.org/wiki/Mercantilism"
+      ]
+    }
+  }
+}

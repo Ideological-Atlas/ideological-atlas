@@ -1,0 +1,101 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": -45,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Los gobiernos presididos por Felipe González impulsaron un proceso de modernización y la universalización de la sanidad pública, buscando equiparar las estructuras sociales a las de otras democracias avanzadas y prestando servicios sanitarios amplios a la población, lo que sitúa la posición hacia la subvención y cobertura general de especialidades con un margen moderado derivado de las limitaciones presupuestarias de la época.",
+      "justification_en": "The governments led by Felipe González promoted a process of modernization and the universalization of public healthcare, seeking to align social structures with those of other advanced democracies and providing broad health services to the population, placing the position towards general subsidy and coverage of specialties with a moderate margin derived from budgetary limitations of the time.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Durante la etapa socialista en el gobierno se priorizó la estructuración de políticas públicas sanitarias y de bienestar general sin que consten debates explícitos en el material sobre la imposición de leyes de vacunación estricta frente a la libertad total individual en este ámbito concreto, lo que justifica una posición próxima al centro con una incertidumbre amplia en ambas direcciones.",
+      "justification_en": "During the socialist period in government, the structuring of public health and general welfare policies was prioritized without explicit debates in the material regarding the imposition of strict vaccination laws versus total individual freedom in this specific area, justifying a position close to the center with wide uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -85,
+      "margin_left": 8,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El programa político del partido y sus gabinetes incluyó explícitamente entre sus metas alcanzar una sociedad más justa e igualitaria mediante la universalización de la sanidad, comprometiéndose a reformar el sistema para garantizar la cobertura a toda la ciudadanía, lo que se alinea fuertemente con la opción de cobertura universal obligatoria y financiada públicamente.",
+      "justification_en": "The political program of the party and its cabinets explicitly included among its goals achieving a more just and egalitarian society through the universalization of healthcare, committing to reform the system to guarantee coverage for all citizens, strongly aligning with the option of mandatory universal coverage.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La orientación socialdemócrata del ejecutivo de Felipe González se centró en la creación de un sistema de sanidad pública universal y accesible, alejándose de modelos de copago elevado para los pacientes, aunque la gestión de la crisis económica obligó a constantes ajustes presupuestarios que justifican un margen intermedio.",
+      "justification_en": "The social-democratic orientation of Felipe González's executive focused on the creation of a universal and accessible public health system, moving away from high patient co-payment models, although the management of the economic crisis forced constant budgetary adjustments that justify an intermediate margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -55,
+      "margin_left": 14,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "El proyecto gubernamental priorizó la modernización de las estructuras públicas y la universalización de servicios básicos como la sanidad y la educación bajo la gestión del Estado, buscando superar las deficiencias heredadas del periodo anterior, lo que inclina la postura hacia la medicina socializada con ciertos márgenes de gestión e integración.",
+      "justification_en": "The government project prioritized the modernization of public structures and the universalization of basic services such as healthcare and education under state management, seeking to overcome deficiencies inherited from the previous period, which tilts the stance towards socialized medicine with certain management and integration margins.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Si bien el gobierno central retuvo competencias clave durante su mandato, la estructura del Estado español en dicho período avanzó paulatinamente hacia la transferencia de competencias a las comunidades autónomas recién constituidas tras la transición, lo que sitúa la postura en una tendencia descentralizadora moderada.",
+      "justification_en": "Although the central government retained key powers during its mandate, the structure of the Spanish State in that period progressively moved towards the transfer of competences to the newly constituted autonomous communities after the transition, placing the stance in a moderate decentralizing trend.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La implantación de servicios universales como la sanidad y la educación públicas se sustentó fundamentalmente en la reforma fiscal y en los presupuestos generales del Estado para garantizar la equidad y la suficiencia financiera, apartándose del modelo exclusivo de seguros sociales de cuota contributiva.",
+      "justification_en": "The implementation of universal services such as public health and education was based fundamentally on tax reform and general state budgets to ensure equity and financial sufficiency, moving away from the exclusive model of contributory social insurance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 35,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Los gabinetes socialistas se orientaron hacia la modernización científica y técnica del país y la homologación con los estándares de Europa occidental, estructurando los servicios públicos sanitarios en base a criterios de la ciencia médica oficial, sin que consten iniciativas de integración de terapias alternativas en el núcleo del sistema.",
+      "justification_en": "The socialist cabinets oriented towards the scientific and technical modernization of the country and alignment with Western European standards, structuring public health services based on official medical science criteria, with no records of initiatives to integrate alternative therapies into the core of the system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    }
+  }
+}

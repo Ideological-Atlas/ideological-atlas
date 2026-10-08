@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "La entidad analizada fue una organización armada, nacionalista vasca y separatista centrada en la consecución de la independencia y de un Estado socialista mediante tácticas paramilitares y políticas, sin constar en los textos aportados posicionamientos concretos sobre la regulación de la pesca de arrastre ni sobre los métodos de actividad pesquera. El margen refleja la total ausencia de referencias relativas a esta materia en su ideario y trayectoria histórica documentados.",
+      "justification_en": "The analyzed entity was an armed, Basque nationalist and separatist organization focused on achieving independence and a socialist state through paramilitary and political tactics, with no specific stances on the regulation of bottom trawling or fishing methods appearing in the provided texts. The margin reflects the complete absence of references regarding this matter in its documented ideology and historical trajectory.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

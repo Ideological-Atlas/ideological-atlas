@@ -185,6 +185,8 @@ def build_fixtures() -> dict[str, list[dict]]:
                 margin_left="5",
                 margin_right="5",
                 is_indifferent="False",
+                justification_es="Justificación en español suficientemente detallada para el eje.",
+                justification_en="A sufficiently detailed English justification for the axis.",
                 created=CREATED,
                 modified=MODIFIED,
             ),
@@ -198,6 +200,10 @@ def build_fixtures() -> dict[str, list[dict]]:
                 margin_left="0",
                 margin_right="0",
                 is_indifferent="True",
+                justification_es=(
+                    "La ideología deja esta dimensión abierta por razones doctrinales."
+                ),
+                justification_en="The ideology leaves this dimension open for doctrinal reasons.",
                 created=CREATED,
                 modified=MODIFIED,
             ),
@@ -210,6 +216,8 @@ def build_fixtures() -> dict[str, list[dict]]:
                 ideology=1,
                 conditioner=1,
                 answer="Indiferente",
+                justification_es="El contexto no define la aplicación de esta ideología.",
+                justification_en="The context does not define how this ideology is applied.",
                 created=CREATED,
                 modified=MODIFIED,
             )
@@ -292,6 +300,58 @@ def build_fixtures() -> dict[str, list[dict]]:
 
 
 class ImportContentTestCase(BaseTestCase):
+    def test_connected_import_is_idempotent_and_preserves_disabled_rules(self) -> None:
+        from app.cli.import_content import main
+        from app.services.content_cache import get_content
+        from tests.test_connected_discovery import profile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            self._write_fixtures(directory)
+            data = {
+                "entities": [
+                    {
+                        "uuid": "entity",
+                        "entity_type": "pensamiento",
+                        "name_es": "Pensamiento",
+                        "name_en": "Thought",
+                        "description_es": "Descripción",
+                        "description_en": "Description",
+                        "status": "published",
+                    }
+                ],
+                "profiles": [profile("entity", "profile", {AXIS_UUID.replace("-", ""): 30})],
+                "sources": [
+                    {
+                        "uuid": "source",
+                        "title": "Evidence",
+                        "url": "https://example.org/source",
+                        "publisher": "Test",
+                        "accessed": "2026-09-14",
+                    }
+                ],
+                "relations": [],
+            }
+            (directory / "13_connected_catalogue.json").write_text(json.dumps(data))
+            # An archive is not another source for the ordinary importer.
+            (directory / "archive").mkdir()
+            (directory / "archive/13_connected_catalogue.json").write_text("invalid legacy data")
+            axes = json.loads((directory / "03_axes.json").read_text())
+            for row in axes:
+                if row["model"] == "ideology.ideologyaxisconditioner":
+                    row["fields"]["active"] = False
+            (directory / "03_axes.json").write_text(json.dumps(axes))
+            args = ["--fixtures", str(directory), "--skip-media"]
+            self.assertEqual(main(args), 0)
+            self.assertEqual(main(args), 0)
+            content = get_content(force_reload=True)
+            self.assertEqual(set(content.entities), {"entity"})
+            from app.services.content_cache import ensure_profiles
+
+            self.assertEqual(set(ensure_profiles(content)), {"profile"})
+            self.assertEqual(set(content.sources), {"source"})
+            self.assertFalse(content.axis_rules)
+
     def _write_fixtures(self, directory: Path) -> None:
         for name, payload in build_fixtures().items():
             (directory / name).write_text(json.dumps(payload), encoding="utf-8")
@@ -349,6 +409,18 @@ class ImportContentTestCase(BaseTestCase):
         indifferent = [item for item in definitions if item["is_indifferent"]]
         self.assertEqual(len(indifferent), 1)
         self.assertIsNone(indifferent[0]["value"])
+        self.assertEqual(
+            indifferent[0]["justification_es"],
+            "La ideología deja esta dimensión abierta por razones doctrinales.",
+        )
+
+        conditioner_definitions = table().query_all(
+            pk=f"IDEOLOGY#{ideology_uuid}", sk_prefix="CONDDEF#"
+        )
+        self.assertEqual(
+            conditioner_definitions[0]["justification_en"],
+            "The context does not define how this ideology is applied.",
+        )
 
         version = table().get(pk="CONTENT", sk="VERSION")
         self.assertTrue(version and version.get("version"))

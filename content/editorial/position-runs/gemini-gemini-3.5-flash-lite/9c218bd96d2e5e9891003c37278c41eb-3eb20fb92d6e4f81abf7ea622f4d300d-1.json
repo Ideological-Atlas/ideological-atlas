@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización se proclamaba socialista y revolucionaria, persiguiendo la creación de un Estado socialista mediante la intervención estatal y la colectivización, lo que la sitúa en una posición contraria a la abolición del funcionariado y favorable a un fuerte rol del sector público. El margen refleja que su prioridad principal fue la independencia territorial y la lucha armada sobre un programa económico sistemático detallado, aunque sus bases ideológicas iniciales y declaradas eran anticapitalistas y de izquierda radical.",
+      "justification_en": "The organization proclaimed itself socialist and revolutionary, pursuing the creation of a socialist state through state intervention and collectivization, placing it in a position contrary to the abolition of the civil service and favorable to a strong role for the public sector. The margin reflects that its main priority was territorial independence and armed struggle over a detailed systematic economic program, although its initial and declared ideological bases were anti-capitalist and radical left.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como movimiento nacionalista vasco radical y separatista de orientación socialista, propugnaba la soberanía económica y la ruptura con los marcos estatales de España y Francia, lo cual se alinea con una visión de menor integración capitalista global y cierta inclinación hacia el control soberano de los recursos, distanciándose del modelo de apertura económica internacional total. El margen se debe a que el foco principal de su actividad fue la confrontación política y militar más que la formulación de políticas comerciales o arancelarias concretas.",
+      "justification_en": "As a radical Basque nationalist and separatist movement with a socialist orientation, it advocated for economic sovereignty and a break with the state frameworks of Spain and France, which aligns with a vision of lesser global capitalist integration and a certain inclination towards sovereign control of resources, distancing itself from the model of total international economic openness. The margin is due to the fact that the main focus of its activity was political and military confrontation rather than the formulation of specific trade or tariff policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como un partido liberal y transversal, pero no documenta una postura sobre leyes de igualdad o diversidad ni sobre su abolición. Esa identidad política no permite inferir una preferencia clara en este eje; por ello, la posición queda centrada y el margen es amplio.",
+      "justification_en": "The material describes CDC as a liberal, broad-tent party, but documents no position on equality or diversity laws or their abolition. That political identity does not support a clear inference on this axis, so the position is centred and the uncertainty range is wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

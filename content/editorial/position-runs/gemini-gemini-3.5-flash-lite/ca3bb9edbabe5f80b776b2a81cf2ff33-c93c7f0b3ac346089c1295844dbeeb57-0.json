@@ -1,0 +1,55 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos liderados por el Partido Popular, la política económica se centró en la desregulación, la contención del gasto y la apertura de mercados, lo que se alinea con una preferencia por la estabilidad de los registros institucionales y mercantiles frente a la intervención sobre la información histórica. El margen de incertidumbre refleja la ausencia de debates tecnológicos contemporáneos específicos sobre el borrado digital en dicho periodo.",
+      "justification_en": "During the administrations led by the People's Party, economic policy focused on deregulation, spending restraint, and market openness, aligning with a preference for institutional and market record stability over intervention in historical information. The margin of uncertainty reflects the absence of specific contemporary technological debates on digital erasure during that period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El modelo de gestión económica aplicado en esta etapa gubernamental se caracterizó por una fuerte orientación hacia la liberalización de mercados y la privatización de empresas estatales, favoreciendo dinámicas de libre empresa. Aunque no existían regulaciones sobre inteligencia artificial en esa época, la filosofía económica general se inclinaba hacia la menor intervención estatal posible. El margen contempla la falta de registros directos sobre tecnologías avanzadas.",
+      "justification_en": "The economic management model applied during this governmental stage was characterized by a strong orientation towards market liberalization and the privatization of state-owned companies, favoring free enterprise dynamics. Although there were no regulations on artificial intelligence at that time, the general economic philosophy leaned towards minimal state intervention. The margin allows for the lack of direct records on advanced technologies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La política exterior y económica del ejecutivo estuvo marcada por la integración europea y la apertura a los flujos internacionales de capital y comercio, consolidando la participación en la eurozona. Esto sugiere una afinidad general con la integración transnacional y el intercambio global, si bien la soberanía nacional de datos no era un debate estructurado en la agenda de aquellos años. El margen refleja esta distancia temporal y temática.",
+      "justification_en": "The foreign and economic policy of the executive was marked by European integration and openness to international flows of capital and trade, consolidating participation in the eurozone. This suggests a general affinity with transnational integration and global exchange, although national data sovereignty was not a structured debate on the agenda of those years. The margin reflects this temporal and thematic distance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Las fuentes biográficas e históricas no recogen ninguna directriz ni debate sobre la identidad digital obligatoria o el anonimato en redes, ya que internet y las plataformas sociales tenían un desarrollo muy incipiente durante ese mandato. Por ello, se infiere una posición neutral derivada de la falta absoluta de menciones documentales sobre la materia en el periodo analizado. El margen amplio cubre la completa ausencia de datos directos.",
+      "justification_en": "Biographical and historical sources do not record any guidelines or debates regarding mandatory digital identity or anonymity on networks, since the internet and social platforms had a very incipient development during that term. Therefore, a neutral position is inferred from the absolute lack of documentary mentions on the subject in the analyzed period. The wide margin covers the complete absence of direct data.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar",
+        "https://www.wikidata.org/wiki/Q3111899"
+      ]
+    }
+  }
+}

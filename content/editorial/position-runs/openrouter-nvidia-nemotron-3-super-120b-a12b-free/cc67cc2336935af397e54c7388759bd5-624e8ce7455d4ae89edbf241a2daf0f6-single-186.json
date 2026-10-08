@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado progresivamente medidas de igualdad y derechos civiles, como la ley de eutanasia y la ley del 'sólo sí es sí', indicando un respaldo a marcos legales que promueven la inclusión y la no discriminación. Aunque inicialmente se opuso a leyes como la del matrimonio homosexual, su evolución hacia posiciones progresistas sugiere una tendencia al cumplimiento de principios de igualdad, sin llegar a una defensa activa y explícita de la 'Equality Act' como norma específica.",
+      "justification_en": "Canarian Coalition has progressively supported equality and civil rights measures, such as the euthanasia law and the 'only yes means yes' law, indicating support for legal frameworks promoting inclusion and non-discrimination. Although it initially opposed laws like same-sex marriage, its shift toward progressive positions suggests a tendency to uphold equality principles, without explicitly advocating for the 'Equality Act' as a specific norm.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

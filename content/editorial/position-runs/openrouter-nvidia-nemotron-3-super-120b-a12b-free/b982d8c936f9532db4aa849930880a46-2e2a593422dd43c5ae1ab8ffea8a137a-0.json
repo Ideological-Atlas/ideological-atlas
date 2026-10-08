@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña mantuvo una posición moderada en materia de gasto público, favoreciendo políticas de crecimiento económico y estabilidad presupuestaria sin priorizar explícitamente ni a jóvenes ni a pensionistas. Durante su etapa en la Generalidad, apoyó reformas estructurales y acuerdos con gobiernos estatales tanto socialistas como del PP, lo que reflejó un enfoque equilibrado entre inversión en futuro y sostenibilidad de los sistemas de protección social. Esta neutralidad relativa se reflejó en su participación en pactos como el del Majestic, que incluía ajustes presupuestarios sin excluir a ningún grupo social de forma discriminatoria.",
+      "justification_en": "Democratic Convergence of Catalonia maintained a moderate stance on public spending, favouring economic growth and budget stability without explicitly prioritising either youth or pensioners. During its time in government, it supported structural reforms and agreements with both socialist and PP-led central governments, reflecting a balanced approach between investment in the future and sustainability of social protection systems. This relative neutrality was reflected in its participation in pacts such as the Majestic Pact, which included budget adjustments without discriminating against any social group.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

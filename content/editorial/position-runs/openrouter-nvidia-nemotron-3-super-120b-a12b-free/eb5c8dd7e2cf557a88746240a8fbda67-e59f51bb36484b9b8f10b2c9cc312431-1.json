@@ -1,0 +1,94 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y apoyó el Pacto de Ajuria Enea por la paz y contra el terrorismo, lo que indica una preferencia por medidas de reinserción y límites a penas perpetuas, aunque sin rechazar completamente la posibilidad de prisión revisable en casos excepcionales.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and supported the Ajuria Enea Pact for peace and against terrorism, indicating a preference for reintegration measures and limits on life sentences, although not completely rejecting the possibility of reviewable imprisonment in exceptional cases.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoya mecanismos de participación ciudadana y ha promovido consultas populares, como en el caso del Plan Ibarretxe, lo que refleja una inclinación hacia la acusación popular libre, aunque dentro de un marco legal y respetuoso de las instituciones judiciales.",
+      "justification_en": "The party supports citizen participation mechanisms and has promoted popular consultations, as in the case of the Ibarretxe Plan, reflecting an inclination toward free popular accusation, although within a legal framework and respectful of judicial institutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y apoya el derecho a manifestarse como expresión legítima del nacionalismo vasco, como se vio en su apoyo a movilizaciones por la independencia y contra el terrorismo, rechazando cualquier prohibición total de manifestaciones públicas.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and supports the right to demonstrate as a legitimate expression of Basque nationalism, as seen in its support for mobilizations for independence and against terrorism, rejecting any total prohibition of public demonstrations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido defiende un control democrático sobre las instituciones judiciales, alineado con su ideología socialdemócrata y su deseo de transformar las estructuras estatales desde dentro, lo que implica una politización del Consejo del Poder Judicial como mecanismo de control democrático, no de autogobierno corporativo.",
+      "justification_en": "The party defends democratic control over judicial institutions, aligned with its social-democratic ideology and its desire to transform state structures from within, implying a politicization of the Judicial Council as a mechanism of democratic control, not corporate self-government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque Eusko Alkartasuna valora la participación ciudadana, no ha propuesto explícitamente la elección de jueces por sufragio universal; su enfoque se centra más en la democratización de las instituciones mediante representación parlamentaria y consenso, lo que sugiere una posición intermedia pero leaning hacia la designación parlamentaria como más realista en su contexto.",
+      "justification_en": "Although Eusko Alkartasuna values citizen participation, it has not explicitly proposed the election of judges by universal suffrage; its approach focuses more on democratizing institutions through parliamentary representation and consensus, suggesting an intermediate position but leaning toward parliamentary designation as more realistic in its context.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna, como partido socialdemócrata y pacifista, prioriza la reparación del daño y la reconciliación sobre el castigo proporcional, especialmente en el contexto del conflicto vasco, donde ha apoyado iniciativas de paz y reinserción social en lugar de medidas puramente retributivas.",
+      "justification_en": "Eusko Alkartasuna, as a social-democratic and pacifist party, prioritizes reparation of harm and reconciliation over proportional punishment, especially in the context of the Basque conflict, where it has supported peace initiatives and social reintegration rather than purely retributive measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido no apoya la inamovilidad total de los jueces, sino que defiende mecanismos de responsabilidad y rendición de cuentas dentro del poder judicial, coherente con su visión de un Estado democrático y social, lo que implica un mandato judicial revocable o temporal como preferencia, aunque sin excluir estabilidad mínima para garantizar independencia.",
+      "justification_en": "The party does not support life judicial tenure, but advocates for mechanisms of accountability and responsibility within the judiciary, consistent with its vision of a democratic and social state, implying a preference for revocable or temporary judicial tenure, although not excluding minimal stability to guarantee independence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

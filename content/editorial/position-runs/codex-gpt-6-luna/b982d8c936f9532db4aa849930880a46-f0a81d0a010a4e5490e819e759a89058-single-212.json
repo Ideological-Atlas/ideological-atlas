@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La información describe a CDC como un partido nacionalista catalán y liberal, pero no documenta su postura sobre la duración de las garantías de productos ni sobre los derechos de garantía de los consumidores. Esos rasgos no permiten inferir una preferencia concreta en este asunto, por lo que el margen de incertidumbre es amplio en ambos sentidos.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party, but does not document its position on the duration of product warranties or consumer warranty rights. Those traits do not support a specific inference on this issue, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

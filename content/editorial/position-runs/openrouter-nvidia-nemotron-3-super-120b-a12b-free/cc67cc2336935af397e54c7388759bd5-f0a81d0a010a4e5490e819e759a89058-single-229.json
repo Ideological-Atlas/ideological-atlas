@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización nacionalista, autonomista y progresista que defiende la autonomía dentro de España y rechaza la independencia. Su ideología progresista y su defensa de la descentralización política sugieren una inclinación hacia regulaciones que protejan intereses colectivos, lo que podría incluir posturas favorables a limitar prácticas como la obsolescencia programada, aunque no hay evidencia explícita en el material sobre esta cuestión específica.",
+      "justification_en": "The Canarian Coalition defines itself as a nationalist, autonomist, and progressive organization that defends autonomy within Spain and rejects independence. Its progressive ideology and support for political decentralization suggest a tendency to favor regulations protecting collective interests, which could include positions favorable to limiting practices like planned obsolescence, although there is no explicit evidence in the material on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

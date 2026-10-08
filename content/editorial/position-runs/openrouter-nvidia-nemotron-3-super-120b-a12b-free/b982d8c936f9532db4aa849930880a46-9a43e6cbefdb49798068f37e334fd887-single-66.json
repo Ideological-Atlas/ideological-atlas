@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CDC apoyó políticas de cooperación fiscal con el Estado español durante las décadas de los ochenta y noventa, favoreciendo acuerdos de financiación autonómica y colaborando con gobiernos tanto socialistas como del PP en materia presupuestaria y de integración europea, lo que indica una posición moderada frente a la competencia fiscal desenfrenada, aunque sin apoyar medidas de persecución fiscal extraterritorial como el modelo FATCA.",
+      "justification_en": "CDC supported fiscal cooperation with the Spanish state during the eighties and nineties, favoring autonomic financing agreements and collaborating with both socialist and PP governments on budgetary and European integration matters, indicating a moderate stance against unbridled fiscal competition, without supporting extraterritorial fiscal persecution models like FATCA.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

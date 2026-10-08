@@ -1,0 +1,178 @@
+{
+  "profile_uuid": "1554e3e8d8ed518c836f9d6ce787819a",
+  "entity_uuid": "dcf3cdbb23be5e228d64eddc4aa04237",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa de la autonomía municipal y la descentralización trata del gobierno local, pero no expresa una posición sobre someterse a potencias exteriores ni sobre expandirse. Por eso la ubicación queda cerca del centro; la falta de referencias a política exterior deja incertidumbre en ambos sentidos.",
+      "justification_en": "The defence of municipal autonomy and decentralisation concerns local government, but says nothing about subordination to foreign powers or expansionism. This supports a position near the centre; the absence of foreign policy evidence leaves uncertainty on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "0d689625877e46cd926b144c36c5a2c4": {
+      "value": -8,
+      "margin_left": 22,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La democracia directa y la organización comunitaria sugieren una preferencia por la participación política local, pero el material no aborda leyes de memoria ni justicia transicional. La leve inclinación hacia la derogación es una inferencia débil desde ese énfasis participativo, con amplia incertidumbre hacia ambos polos.",
+      "justification_en": "Direct democracy and community organisation suggest a preference for local political participation, but the material does not address memory laws or transitional justice. The slight lean toward repeal is a weak inference from that participatory emphasis, with substantial uncertainty toward either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "19f5eb37671b4f3299c998ee0c1d8e87": {
+      "value": -17,
+      "margin_left": 19,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La primacía de la ciudadanía activa y la gestión directa de los asuntos sociales apuntan débilmente hacia la autonomía personal, pero no hay una postura expresa sobre el suicidio asistido. La inclinación hacia permitirlo es una inferencia limitada y queda abierta la posibilidad de posiciones distintas.",
+      "justification_en": "The emphasis on active citizenship and direct management of social affairs weakly points toward personal autonomy, but there is no stated position on assisted suicide. The lean toward allowing it is limited inference, and other positions remain plausible.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "275ff59315eb4b38996a4f9080dbe84a": {
+      "value": 14,
+      "margin_left": 27,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La corriente descrita no trata el alcohol ni propone regular su consumo. Su crítica al capitalismo corporativo tampoco determina una política sobre bebidas; la leve inclinación al mercado libre se infiere de la desconfianza hacia la regulación centralizada, aunque esa conexión es incierta.",
+      "justification_en": "The described current does not discuss alcohol or propose rules for its consumption. Its critique of corporate capitalism also does not settle alcohol policy; the slight lean toward a free market is inferred from distrust of centralised regulation, though that connection is uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "29e096cb836946f2a8dae8a96f21a8d6": {
+      "value": -12,
+      "margin_left": 23,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La autogestión local y la democracia directa pueden ser compatibles con respetar decisiones individuales, pero el material no se refiere al trabajo sexual ni a su abolición. La inclinación moderada hacia permitirlo es una inferencia desde la autonomía personal, con dudas considerables por falta de evidencia específica.",
+      "justification_en": "Local self-management and direct democracy can be compatible with respecting individual choices, but the material does not address sex work or abolition. The modest lean toward allowing it is inferred from personal autonomy, with considerable uncertainty because specific evidence is absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "54f69821d7b14fdabb5b0827311932ec": {
+      "value": 9,
+      "margin_left": 30,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La defensa de comunidades locales confederadas muestra cooperación entre municipios, pero no establece una postura sobre el Convenio Europeo de Derechos Humanos. La pequeña inclinación hacia la adhesión se infiere del valor atribuido a la cooperación; la evidencia no permite deducir un compromiso jurídico concreto.",
+      "justification_en": "Support for confederated local communities indicates cooperation among municipalities, but does not establish a position on the European Convention on Human Rights. The small lean toward adherence is inferred from the value placed on cooperation; the evidence cannot establish a specific legal commitment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "55f56177b14347ee8ccf7169711b2c27": {
+      "value": -9,
+      "margin_left": 28,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La orientación libertaria y la defensa de la autogestión sugieren cierta afinidad con la autonomía corporal, pero la crítica al capitalismo corporativo no permite inferir una defensa de mercados para órganos o gestación subrogada. La inclinación hacia la propiedad corporal es leve y muy incierta.",
+      "justification_en": "The libertarian orientation and support for self-management suggest some affinity with bodily autonomy, but criticism of corporate capitalism does not imply support for markets in organs or surrogacy. The lean toward bodily ownership is slight and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "63e4ecb4acfd43c0a2878219ed492ffd": {
+      "value": -24,
+      "margin_left": 18,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo y el énfasis en comunidades autogobernadas sugieren cautela ante la concentración privada de poder sobre infraestructuras. Esto permite inferir una inclinación hacia la neutralidad de la red, aunque el material no menciona internet ni establece reglas de tráfico.",
+      "justification_en": "Criticism of corporate capitalism and emphasis on self-governing communities suggest wariness about private concentration of power over infrastructure. This supports an inference toward net neutrality, although the material does not mention the internet or set traffic rules.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "8a1d4c64f7e848faae399aacdf959b87": {
+      "value": -13,
+      "margin_left": 22,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La descentralización y el rechazo de estructuras de dominación centralizadas ofrecen una afinidad general con limitar la vigilancia concentrada. No hay referencias a cifrado, anonimato digital ni seguridad pública, de modo que la inclinación hacia proteger la privacidad es tentativa y admite bastante incertidumbre.",
+      "justification_en": "Decentralisation and opposition to centralised structures of domination provide a general affinity with limiting concentrated surveillance. There is no reference to encryption, digital anonymity, or public security, so the lean toward protecting privacy is tentative and substantially uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -16,
+      "margin_left": 21,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La prioridad concedida a la ciudadanía activa y a la autogestión es compatible con reconocer decisiones personales sobre la identidad. Sin embargo, el material no trata el cambio de género ni los requisitos registrales; la inclinación hacia la declaración personal es una inferencia limitada.",
+      "justification_en": "The priority given to active citizenship and self-management is compatible with recognising personal decisions about identity. However, the material does not address gender changes or registration requirements; the lean toward self-declaration is a limited inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": -6,
+      "margin_left": 30,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "El municipalismo libertario propone organizar directamente la vida pública local, lo que deja espacio conceptual para formas comunitarias de decisión sobre seguridad. No formula una postura sobre armas ni sobre el monopolio estatal de la violencia, así que la ligera inclinación al polo individual es muy incierta.",
+      "justification_en": "Libertarian municipalism proposes organising local public life directly, leaving conceptual room for community decision-making about security. It states no position on firearms or the state monopoly on violence, so the slight lean toward the individual-right pole is highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 19,
+      "margin_left": 26,
+      "margin_right": 21,
+      "provenance": "family",
+      "justification_es": "La defensa de una esfera pública local, la ciudadanía activa y la cooperación comunitaria apunta débilmente a asegurar que las personas puedan participar sin exclusiones. El material no especifica obligaciones para proveedores de servicios abiertos al público, por lo que el apoyo inferido al trato igualitario sigue siendo incierto.",
+      "justification_en": "Support for a local public sphere, active citizenship, and community cooperation weakly points toward enabling people to participate without exclusion. The material does not specify duties for providers of public services, so inferred support for equal treatment remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "b718705fd9d141bba2305147a410e471": {
+      "value": -18,
+      "margin_left": 21,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La propuesta de revitalizar la esfera pública y la ciudadanía activa requiere intercambio político local, lo que sugiere cierta preferencia por proteger la expresión. No se ofrece una postura sobre discurso de odio ni límites legales; la inclinación hacia una libertad amplia es una inferencia y no una posición declarada.",
+      "justification_en": "The proposal to revitalise the public sphere and active citizenship entails local political exchange, suggesting some preference for protecting expression. No position is given on hate speech or legal limits; the lean toward broad freedom is an inference, not a stated position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 11,
+      "margin_left": 27,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "El material no menciona el tabaco ni propone prohibiciones o mercados sin restricciones. La orientación descentralizadora permite inferir una leve cautela ante prohibiciones impuestas centralmente, pero no resuelve cómo regular el consumo; la incertidumbre documental es amplia.",
+      "justification_en": "The material does not mention tobacco or propose bans or unrestricted markets. The decentralising orientation supports a slight inference of caution toward centrally imposed bans, but does not settle how consumption should be regulated; documentary uncertainty is substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": -7,
+      "margin_left": 28,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La tradición libertaria y el énfasis en la autogestión permiten inferir cierta reserva ante el castigo estatal estricto, pero no hay una posición explícita sobre sustancias, legalización comercial o políticas de salud. La ligera inclinación hacia la legalización es tentativa y la incertidumbre es amplia.",
+      "justification_en": "The libertarian tradition and emphasis on self-management allow an inference of some reservation toward strict state punishment, but there is no explicit position on substances, commercial legalisation, or health policy. The slight lean toward legalisation is tentative, with substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    }
+  }
+}

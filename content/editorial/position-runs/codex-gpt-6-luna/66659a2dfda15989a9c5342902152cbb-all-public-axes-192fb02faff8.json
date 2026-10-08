@@ -1,0 +1,69 @@
+{
+  "profile_uuid": "23741637826b5ce686c640a09302ab41",
+  "entity_uuid": "66659a2dfda15989a9c5342902152cbb",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La OMC administra acuerdos comerciales y negocia reglas entre Estados; el material no atribuye a la organización una postura sobre la actualización de pensiones. Su mandato no permite inferir una preferencia concreta en este ámbito, por lo que la posición queda centrada y con incertidumbre amplia en ambos sentidos.",
+      "justification_en": "The WTO administers trade agreements and negotiates rules among states; the material gives it no position on pension uprating. Its mandate does not support a concrete preference in this area, so the position remains centred with broad uncertainty in both directions.",
+      "sources": [
+        "https://wto.org",
+        "https://es.wikipedia.org/wiki/Organización_Mundial_del_Comercio"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material describe a la OMC como una organización que establece reglas para el comercio internacional, sin indicar que regule garantías de consumidores en servicios turísticos. Ese mandato no permite deducir una preferencia entre garantías legales y contractuales; por ello, la posición es neutral y la incertidumbre es amplia.",
+      "justification_en": "The material describes the WTO as an organization that sets rules for international trade, without indicating that it regulates consumer guarantees in tourism services. That mandate does not establish a preference between statutory and contractual guarantees, so the position is neutral and uncertainty is broad.",
+      "sources": [
+        "https://wto.org",
+        "https://en.wikipedia.org/wiki/World_Trade_Organization"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La OMC es una organización intergubernamental que trata normas comerciales y disputas entre sus miembros; el material no aborda la responsabilidad civil personal de agentes públicos. No cabe trasladar sus mecanismos de solución de diferencias a esa cuestión, así que la posición permanece centrada con incertidumbre amplia.",
+      "justification_en": "The WTO is an intergovernmental organization concerned with trade rules and disputes among its members; the material does not address public officers’ personal civil liability. Its dispute settlement arrangements do not establish a position on that question, so the position remains centred with broad uncertainty.",
+      "sources": [
+        "https://wto.org",
+        "https://en.wikipedia.org/wiki/World_Trade_Organization"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La organización promueve reglas y negociaciones para el comercio internacional, pero el material no documenta una postura sobre gravar los beneficios empresariales ni sobre exenciones tributarias. La orientación comercial no determina por sí sola esa política fiscal, por lo que la posición es neutral y conserva incertidumbre amplia.",
+      "justification_en": "The organization promotes rules and negotiations for international trade, but the material documents no position on taxing corporate profits or granting tax exemptions. A trade-oriented mandate alone does not determine that fiscal policy, so the position is neutral with broad uncertainty.",
+      "sources": [
+        "https://wto.org",
+        "https://en.wikipedia.org/wiki/World_Trade_Organization"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material expone el mandato comercial de la OMC y su función en disputas comerciales, pero no registra una postura sobre la soberanía o el futuro político del Sáhara Occidental. Su carácter intergubernamental no permite inferir una preferencia entre las opciones indicadas; la posición queda centrada con mucha incertidumbre.",
+      "justification_en": "The material describes the WTO’s trade mandate and role in trade disputes, but records no position on the sovereignty or political future of Western Sahara. Its intergovernmental character does not support a preference between the stated options, so the position remains centred with substantial uncertainty.",
+      "sources": [
+        "https://wto.org",
+        "https://en.wikipedia.org/wiki/World_Trade_Organization"
+      ]
+    }
+  }
+}

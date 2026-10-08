@@ -1,0 +1,111 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como aconfesional, lo que indica una clara preferencia por la separación entre religión y Estado, favoreciendo la ley civil sobre cualquier jurisdicción religiosa en asuntos públicos y legales.",
+      "justification_en": "Eusko Alkartasuna defines itself as non-confessional, indicating a clear preference for the separation of religion and State, favoring civil law over religious jurisdiction in public and legal matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoya la creación de un País Vasco independiente dentro del marco de la Unión Europea, lo que refleja una preferencia por el derecho comunitario/internacional sobre la supremacía absoluta del derecho nacional español o francés.",
+      "justification_en": "The party supports the creation of an independent Basque Country within the framework of the European Union, reflecting a preference for community/international law over absolute supremacy of Spanish or French national law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y ha apoyado explícitamente iniciativas como el Pacto de Ajuria Enea por la paz y contra el terrorismo, rechazando cualquier forma de pena de muerte.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and has explicitly supported initiatives such as the Ajuria Enea Pact for peace and against terrorism, rejecting any form of the death penalty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido impulsa la justicia universal en materia de derechos humanos y libertades nacionales, buscando superar la soberanía westfaliana mediante mecanismos de cooperación internacional y tribunales supranacionales para garantizar derechos colectivos.",
+      "justification_en": "The party promotes universal justice in human rights and national freedoms, seeking to overcome Westphalian sovereignty through international cooperation mechanisms and supranational courts to guarantee collective rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Como partido socialdemócrata dentro de la tradición europea, Eusko Alkartasuna tiende a favorecer un equilibrio entre participación popular y garantías técnicas en la justicia, aunque sin pronunciamientos explícitos sobre el juicio por jurado, se infiere una posición moderada-profesional por su alineación con partidos progresistas que valoran la especialización judicial.",
+      "justification_en": "As a social-democratic party within the European tradition, Eusko Alkartasuna tends to favor a balance between popular participation and technical guarantees in justice, though without explicit statements on jury trials, a moderate-professional position is inferred from its alignment with progressive parties that value judicial specialization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "La militancia de Eusko Alkartasuna en la Alianza Libre Europea y su enfoque progresista sugieren una preferencia por cierta flexibilidad en la interpretación judicial frente a una unificación rígida de doctrina, aunque sin posturas explícitas sobre el Tribunal Supremo vinculante, se infiere una inclinación hacia la independencia judicial moderada.",
+      "justification_en": "Eusko Alkartasuna's membership in the European Free Alliance and its progressive stance suggest a preference for some flexibility in judicial interpretation over a rigid unification of doctrine, though without explicit positions on a binding Supreme Court, a moderate inclination toward judicial independence is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "No hay evidencia de que Eusko Alkartasuna propugne sistemas de arbitraje privado competitivo ni de que rechace el monopolio judicial estatal; por su adscripción al constitucionalismo democrático y al Estado de derecho, se infiere una aceptación funcional del monopolio judicial absoluto, albeit con demandas de democratización y descentralización territorial.",
+      "justification_en": "There is no evidence that Eusko Alkartasuna advocates for competitive private arbitration systems or rejects the state judicial monopoly; given its adherence to democratic constitutionalism and the rule of law, a functional acceptance of absolute judicial monopoly is inferred, albeit with demands for democratization and territorial decentralization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido opera dentro de los marcos legales de España y Francia, ambos sistemas de derecho civil codificado, y no ha expresado apoyo al derecho consuetudinario o common law, sino que respeta y trabaja dentro de los sistemas legislativos existentes.",
+      "justification_en": "The party operates within the legal frameworks of Spain and France, both civil law systems with strict legislative codification, and has not expressed support for customary law or common law, instead respecting and working within existing legal systems.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

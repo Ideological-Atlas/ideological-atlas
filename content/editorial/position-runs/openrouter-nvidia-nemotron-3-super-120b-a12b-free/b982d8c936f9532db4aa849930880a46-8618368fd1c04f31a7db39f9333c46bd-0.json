@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1f2c1749cae41c1974b128a6fbab671": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante la etapa de gobierno de la Generalidad con CiU (1980-2003 y 2010-2015), CDC defendió una mayor financiación autonómica y competencias fiscales para Cataluña, apoyando pactos como el del Majestic con el PP que impulsaban la descentralización financiera y la supresión de cargas centrales como el servicio militar, lo que refleja una preferencia por la competencia fiscal regional frente a la armonización centralizada. Esta posición se mantuvo incluso al colaborar con gobiernos estatales de distinto signo, siempre condicionando su apoyo a avances en la financiación autonómica.",
+      "justification_en": "During its period in power via the CiU alliance (1980–2003 and 2010–2015), CDC advocated for greater fiscal autonomy and expanded financial competencies for Catalonia, supporting pacts such as the Majestic agreement with the PP that advanced financial decentralisation and reduced central fiscal burdens like compulsory military service, indicating a preference for regional fiscal competition over central harmonisation. This stance persisted even when cooperating with central governments of different ideological orientations, always conditioning support on progress in autonomous financing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "profile_uuid": "50a3ade4b6bd51baa52c61f2866a5032",
+  "entity_uuid": "e83e9ec7f36b5af0989408d55e134985",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 42,
+      "margin_left": 30,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "PxC se oponía a la independencia catalana, pero el material no indica que defendiera tipificar la secesión como delito. Su oposición al independentismo sugiere cierta inclinación hacia el polo derecho, aunque deja dudas considerables sobre la respuesta legal concreta.",
+      "justification_en": "PxC opposed Catalan independence, but the material does not say it supported making secession a crime. Its opposition to independence suggests some leaning toward the right pole, while leaving substantial uncertainty about the specific legal position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 0,
+      "margin_left": 66,
+      "margin_right": 66,
+      "provenance": "family",
+      "justification_es": "El material describe a PxC como partido de extrema derecha, pero no aporta una postura sobre la monarquía. Ese rasgo político general no permite inferir con seguridad si prefería una corona absolutista o simbólica, por lo que la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The material describes PxC as a far-right party but gives no position on the monarchy. That general political characteristic does not reliably show whether it preferred an absolutist or symbolic crown, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 18,
+      "margin_left": 27,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La formación centraba su agenda en controlar la inmigración, sin que el material mencione el uso de fuerzas militares en las fronteras. Ese énfasis permite inferir una preferencia limitada por controles civiles o administrativos, con incertidumbre sobre los medios concretos.",
+      "justification_en": "The party centred its agenda on controlling immigration, but the material does not mention using military forces at borders. That emphasis permits a limited inference toward civil or administrative controls, with uncertainty about the specific methods.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 32,
+      "margin_left": 25,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "PxC defendía controlar la inmigración, pero el material no precisa su política sobre regularización ni sobre deportaciones. Ese objetivo apunta hacia una postura más restrictiva, aunque no permite atribuirle apoyo a la expulsión inmediata de todas las personas irregulares.",
+      "justification_en": "PxC advocated immigration control, but the material does not specify its policy on regularisation or deportations. That objective points toward a more restrictive position, though it does not establish support for immediately deporting all irregular migrants.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 24,
+      "margin_left": 38,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El partido se identificaba con una política restrictiva de inmigración y era descrito como nacionalista y xenófobo, pero no consta su postura sobre la nacionalidad por nacimiento o ascendencia. Esos rasgos sugieren una inclinación débil hacia la ascendencia, con mucha incertidumbre.",
+      "justification_en": "The party was associated with restrictive immigration politics and described as nationalist and xenophobic, but its position on citizenship by birth or descent is not given. Those traits suggest a weak leaning toward descent, with substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 23,
+      "margin_left": 37,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La agenda de PxC buscaba controlar la inmigración, pero las fuentes no describen su posición sobre concertinas ni barreras físicas en Ceuta y Melilla. El énfasis restrictivo permite inferir una inclinación leve al refuerzo, sin atribuirle una propuesta concreta.",
+      "justification_en": "PxC sought to control immigration, but the sources do not describe its position on concertina wire or physical barriers in Ceuta and Melilla. Its restrictive emphasis permits a slight inference toward reinforcement, without attributing a specific proposal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": 48,
+      "margin_left": 29,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El control de la inmigración era el centro de la agenda de PxC, lo que sugiere apoyo a limitar la entrada. El material no respalda, sin embargo, un cierre total de fronteras; por eso la posición se acerca al polo restrictivo, con margen para alternativas menos extremas.",
+      "justification_en": "Immigration control was central to PxC’s agenda, suggesting support for limiting entry. The material does not, however, support a total border closure, so the position leans toward the restrictive pole while allowing for less extreme alternatives.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 57,
+      "margin_right": 57,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen el control de la inmigración, pero no explican dónde proponía PxC tramitar las solicitudes de asilo. Su perfil de extrema derecha no basta para decidir entre procesamiento en terceros países y en suelo nacional, así que ambas direcciones quedan abiertas.",
+      "justification_en": "The sources describe immigration control but do not say where PxC proposed asylum claims should be processed. Its far-right profile alone does not settle the choice between third-country processing and processing on national soil, leaving both directions open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 61,
+      "margin_left": 29,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Las fuentes califican a PxC de extrema derecha y describen su oposición al islam y su carácter xenófobo. Esos rasgos sugieren conservadurismo social, aunque el material no detalla posiciones sobre otros asuntos sociales y deja margen de incertidumbre.",
+      "justification_en": "The sources classify PxC as far right and describe its opposition to Islam and its xenophobic character. Those traits suggest social conservatism, though the material does not detail its positions on other social issues and leaves room for uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material se ocupa de la inmigración y la identidad nacional, pero no recoge una política económica que permita ubicar a PxC entre el libre mercado y el intervencionismo. Su etiqueta de extrema derecha no resuelve por sí sola esa cuestión, por lo que la incertidumbre es amplia.",
+      "justification_en": "The material focuses on immigration and national identity but gives no economic policy that would place PxC between free markets and interventionism. Its far-right label alone does not resolve that question, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -13,
+      "margin_left": 42,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material presenta a PxC como partido de extrema derecha y describe una organización partidaria, pero no informa de su posición sobre dirección estatal o acracia. Su orientación política permite apenas una inferencia débil hacia el orden dirigido, con incertidumbre en ambos sentidos.",
+      "justification_en": "The material presents PxC as a far-right party with a party organisation, but says nothing about its position on state direction or acracy. Its political orientation permits only a weak inference toward directed order, with uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 59,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "No hay información sobre privacidad, borrado de historiales o registros públicos inmutables. El perfil de extrema derecha de PxC no determina por sí mismo una postura en este ámbito digital, así que no se puede inferir una preferencia clara hacia ninguno de los polos.",
+      "justification_en": "There is no information about privacy, history erasure, or immutable public records. PxC’s far-right profile does not by itself determine a position in this digital area, so no clear preference for either pole can be inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 0,
+      "margin_left": 52,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "El material no menciona inteligencia artificial ni regulación tecnológica. La orientación de extrema derecha de PxC no aporta una señal suficiente para inferir si habría preferido regulación preventiva o libertad de mercado en ese campo, por lo que la incertidumbre es amplia.",
+      "justification_en": "The material does not mention artificial intelligence or technology regulation. PxC’s far-right orientation provides too little evidence to infer whether it would have preferred preventive regulation or market freedom in this area, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -9,
+      "margin_left": 44,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes no recogen propuestas de PxC sobre almacenamiento o circulación internacional de datos. Su énfasis documentado en la identidad nacional permite solo una inferencia débil hacia la soberanía de datos, sin demostrar que defendiera una nube nacional obligatoria.",
+      "justification_en": "The sources give no PxC proposals on data storage or international data flows. Its documented emphasis on national identity permits only a weak inference toward data sovereignty, without showing that it supported a mandatory national cloud.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": -8,
+      "margin_left": 45,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No consta que PxC defendiera identidad obligatoria en redes ni anonimato absoluto. Su perfil de extrema derecha ofrece una base muy débil para inferir preferencia por controles de identidad, sin evidencia de una política concreta y con incertidumbre sustancial.",
+      "justification_en": "There is no evidence that PxC supported mandatory identity on social networks or absolute anonymity. Its far-right profile offers a very weak basis for inferring a preference for identity controls, with no evidence of a specific policy and substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 0,
+      "margin_left": 54,
+      "margin_right": 54,
+      "provenance": "family",
+      "justification_es": "El material no describe propuestas educativas ni criterios de selección escolar. La condición de partido de extrema derecha no permite establecer si PxC habría favorecido la selección académica temprana o una educación comprensiva igualitaria, así que ambas opciones siguen abiertas.",
+      "justification_en": "The material describes no education proposals or school selection criteria. Being a far-right party does not establish whether PxC would have favoured early academic selection or egalitarian comprehensive education, so both options remain open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": -12,
+      "margin_left": 44,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "PxC se oponía a la independencia catalana, pero las fuentes no indican qué currículo escolar defendía ni qué nivel de autonomía concedería a los centros. Su orientación nacionalista sugiere débilmente una preferencia por mayor centralización, sin documentar una propuesta educativa.",
+      "justification_en": "PxC opposed Catalan independence, but the sources do not say what school curriculum it supported or how much autonomy it would give schools. Its nationalist orientation weakly suggests a preference for greater centralisation, without documenting an education proposal.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "No se aporta información sobre escolarización obligatoria, educación estatal o enseñanza en el hogar. El perfil de extrema derecha no permite inferir una posición concreta de PxC en esta cuestión, de modo que la incertidumbre abarca ampliamente ambos polos.",
+      "justification_en": "No information is provided about compulsory schooling, state education, or home education. PxC’s far-right profile does not reveal a specific position on this issue, so uncertainty spans both poles broadly.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 17,
+      "margin_left": 34,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "PxC nació en Cataluña y se oponía a su independencia, pero el material no explica qué lengua priorizaba en la enseñanza. Esa oposición permite inferir una preferencia leve por la lengua estatal frente a la regional, aunque no prueba una política lingüística escolar.",
+      "justification_en": "PxC was rooted in Catalonia and opposed its independence, but the material does not say which language it prioritised in education. That opposition permits a slight inference toward the state language over the regional one, though it does not establish a school language policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 0,
+      "margin_left": 54,
+      "margin_right": 54,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen las propuestas de PxC sobre financiación universitaria, gratuidad o tasas. Su perfil de extrema derecha no basta para deducir qué modelo habría preferido, por lo que no hay una dirección documentada entre universidad gratuita y matrícula de mercado.",
+      "justification_en": "The sources do not describe PxC proposals on university funding, free tuition, or fees. Its far-right profile is not enough to deduce which model it would have preferred, so there is no documented direction between free university and market tuition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": -8,
+      "margin_left": 43,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se documentan propuestas de PxC sobre laicismo escolar ni enseñanza confesional obligatoria. Su oposición al islam no demuestra una preferencia por excluir toda religión de la educación, por lo que solo permite una inferencia débil y mantiene amplio margen de duda.",
+      "justification_en": "No PxC proposals on school secularism or compulsory religious education are documented. Its opposition to Islam does not prove a preference for excluding all religion from education, so it permits only a weak inference and leaves substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": -49,
+      "margin_left": 31,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "PxC se describía como partido de extrema derecha, contrario a la independencia catalana y centrado en la identidad nacional y el control migratorio. Ese perfil apunta a priorizar valores nacionales sobre ciudadanía global, aunque el material no presenta un programa educativo específico.",
+      "justification_en": "PxC was described as far right, opposed to Catalan independence, and focused on national identity and immigration control. That profile points toward prioritising national values over global citizenship, though the material provides no specific education programme.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia",
+        "https://www.wikidata.org/wiki/Q2737634"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": 0,
+      "margin_left": 56,
+      "margin_right": 56,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan las escuelas privadas de élite, su estatus benéfico ni subvenciones educativas. El perfil de extrema derecha de PxC no permite fijar una preferencia concreta sobre estos instrumentos, así que la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The sources do not mention elite private schools, their charitable status, or education subsidies. PxC’s far-right profile does not establish a specific preference on these measures, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "No hay información sobre la escuela concertada, los cheques escolares o la relación entre centros públicos y privados. La orientación de extrema derecha de PxC no basta para inferir una propuesta concreta de financiación escolar, por lo que ambos polos siguen siendo plausibles.",
+      "justification_en": "There is no information about state-subsidised private schools, school vouchers, or the relationship between public and private schools. PxC’s far-right orientation is not enough to infer a specific school funding proposal, so both poles remain plausible.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platform_for_Catalonia"
+      ]
+    }
+  }
+}

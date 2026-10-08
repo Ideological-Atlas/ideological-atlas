@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la nacionalidad española y la unidad de España dentro de un marco constitucional, pero apoya políticas inclusivas que facilitan la integración de residentes nacidos en Canarias sin importar el origen de sus progenitores, reflejando un equilibrio entre territorialidad y vínculos familiares.",
+      "justification_en": "The party upholds Spanish nationality and national unity within the constitutional framework, yet supports inclusive policies that facilitate integration of those born in the Canary Islands regardless of parental origin, reflecting a balance between territoriality and familial ties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

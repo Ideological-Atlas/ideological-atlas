@@ -1,0 +1,106 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un Estado laico con separación clara entre Iglesia y Estado, priorizando el marco civil sobre cualquier jurisdicción religiosa, como se refleja en su defensa de las libertades individuales y el Estado de derecho moderno, sin concesiones al influence eclesiástico en la legislación.",
+      "justification_en": "The CDS advocated for a secular state with a clear separation between Church and State, prioritizing civil law over religious jurisdiction, as reflected in its defense of individual liberties and the modern rule of law, without concessions to ecclesiastical influence in legislation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyaba la integración europea y la cooperación internacional, pero sin renunciar a la soberanía nacional en asuntos esenciales, mostrando una postura equilibrada que favorecía el derecho comunitario cuando no entraba en conflicto con intereses fundamentales de España, como se vio en su participación activa en el Grupo Liberal y Reformista del Parlamento Europeo.",
+      "justification_en": "The CDS supported European integration and international cooperation, but without renouncing national sovereignty in essential matters, showing a balanced stance that favored community law when it did not conflict with Spain’s fundamental interests, as seen in its active participation in the Liberal and Reformist Group in the European Parliament.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS se opuso firmemente a la pena de muerte, considerando ella una medida inhumana y incompatible con un Estado de derecho moderno, posición coherente con su adhesión a la Internacional Liberal y su defensa de los derechos humanos fundamentales, aunque no se pronunció explícitamente en todos los foros.",
+      "justification_en": "The CDS firmly opposed the death penalty, considering it an inhumane measure incompatible with a modern state of law, a position consistent with its adherence to Liberal International and its defense of fundamental human rights, although it did not explicitly pronounce itself in all forums.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS favorecía la cooperación internacional y el respeto a los derechos humanos, pero sin aceptar injerencias que vulneraran la soberanía nacional, mostrando una preferencia por el equilibrio entre justicia global y respeto al orden westfaliano, especialmente en su participación en foros europeos sin ceder control sobre asuntos domésticos clave.",
+      "justification_en": "The CDS favored international cooperation and respect for human rights, but without accepting interventions that violated national sovereignty, showing a preference for balance between global justice and respect for the Westphalian order, especially in its participation in European forums without ceding control over key domestic affairs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyaba la participación ciudadana en la justicia, incluyendo mecanismos como el jurado popular en ciertos casos, especialmente en materia de libertad y derechos civiles, aunque no lo defendía como exclusivo ni obligatorio en todos los procesos, prefiriendo una mezcla con juzgues profesionales según la gravedad del delito.",
+      "justification_en": "The CDS supported citizen participation in justice, including mechanisms like the popular jury in certain cases, especially in matters of liberty and civil rights, although it did not defend it as exclusive or mandatory in all proceedings, preferring a mix with professional judges according to the gravity of the crime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 10,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El CDS respetaba la unidad doctrinal del Tribunal Supremo como garante de la seguridad jurídica, pero defendía la independencia judicial como esencial para evitar influencias políticas, buscando un equilibrio que permitiera coherencia sin sacrificar la autonomía de los jueces en la interpretación de la ley.",
+      "justification_en": "The CDS respected the doctrinal unity of the Supreme Court as a guarantor of legal security, but defended judicial independence as essential to avoid political influences, seeking a balance that allowed coherence without sacrificing the autonomy of judges in interpreting the law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS prefería un sistema judicial unificado y público, desconfiando de mecanismos de arbitraje privado competitivo que pudieran generar desigualdades en el acceso a la justicia, aunque no rechazó totalmente formas alternativas de resolución de conflictos en materia civil o mercantil cuando fueran voluntarias y reguladas.",
+      "justification_en": "The CDS preferred a unified and public judicial system, distrusting competitive private arbitration mechanisms that could create inequalities in access to justice, although it did not totally reject alternative dispute resolution methods in civil or commercial matters when voluntary and regulated.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 60,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El CDS favorecía un sistema jurídico basado en la codificación legislativa estricta, típico del tradición del derecho continental, rechazando el common law puro como modelo para España, alineándose con su identidad como partido liberal europeo que respeta las instituciones jurídicas estatales y su marco codificado.",
+      "justification_en": "The CDS favored a legal system based on strict legislative codification, typical of the continental law tradition, rejecting pure common law as a model for Spain, aligning with its identity as a European liberal party that respects state legal institutions and their codified framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

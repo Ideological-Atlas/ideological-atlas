@@ -1,0 +1,1164 @@
+{
+  "tool": "built-in image_gen",
+  "status": "paused_for_style_selection",
+  "attempts": [
+    {
+      "id": "a8f233251182509a985d5bd4fd632ab9",
+      "prompt": "Use case: identity-preserve. Create one refined editorial portrait of Adolfo Suárez for an educational political encyclopedia, using the supplied photograph as the identity reference. Preserve his actual face, hairline, hairstyle, nose, eyes, jaw, age, expression and suit. A highly recognizable carefully drawn black-and-white monochrome portrait with realistic facial proportions, fine ink shading and nuanced grayscale modelling; clear eyes, nose and mouth, detailed face rather than a solid silhouette. Isolated head and shoulders, centered square composition, full hair visible, slight space above the head, shoulders tapering naturally at the bottom. Truly transparent background with actual alpha; no white rectangle, no checkerboard drawn into image, no scenery, no text, no border, no watermark, no colour. Keep white and light gray facial details opaque. Calm neutral documentary treatment.",
+      "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-9c03021c-36c8-4475-9f29-96fe3200f890.png",
+      "saved_path": "content/fixtures/connected-media/a8f233251182509a985d5bd4fd632ab9-portrait-2026-v1.png",
+      "status": "generated"
+    },
+    {
+      "id": "5fa9826273b55038a11a5fe21cb27f9a",
+      "prompt": "Use case: identity-preserve. Create one refined editorial portrait of Felipe González for an educational political encyclopedia, using the supplied photograph as the identity reference. Preserve the actual face, hairline, hairstyle, nose, eyes, jaw, age, expression, facial hair and glasses if present, and clothing. Highly recognizable carefully drawn black-and-white monochrome portrait with realistic facial proportions, fine ink shading and nuanced grayscale modelling; clear eyes, nose and mouth, detailed face rather than a solid silhouette. Isolated head and shoulders only, centered square composition, full hair visible with space above, shoulders tapering naturally at bottom. Truly transparent background with actual alpha; no white rectangle, no checkerboard drawn into image, no scenery, other people, text, border, watermark or colour. White and light gray facial details must remain opaque. Calm neutral documentary treatment.",
+      "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-848cce01-219e-4757-a7aa-e6c6c19d8be6.png",
+      "saved_path": "content/fixtures/connected-media/5fa9826273b55038a11a5fe21cb27f9a-portrait-2026-v1.png",
+      "status": "generated"
+    },
+    {
+      "id": "a0c69ebf70845593b0337e4cda63ebea",
+      "prompt": "Use case: identity-preserve. Create one refined editorial portrait of Alfonso Guerra for an educational political encyclopedia, using the supplied photograph as the identity reference. Preserve the actual face, hairline, hairstyle, nose, eyes, jaw, age, expression, facial hair and glasses if present, and clothing. Highly recognizable carefully drawn black-and-white monochrome portrait with realistic facial proportions, fine ink shading and nuanced grayscale modelling; clear eyes, nose and mouth, detailed face rather than a solid silhouette. Isolated head and shoulders only, centered square composition, full hair visible with space above, shoulders tapering naturally at bottom. Truly transparent background with actual alpha; no white rectangle, no checkerboard drawn into image, no scenery, other people, text, border, watermark or colour. White and light gray facial details must remain opaque. Calm neutral documentary treatment.",
+      "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-f6491543-bb13-4a06-a9f2-e4fc5390e5c8.png",
+      "saved_path": "content/fixtures/connected-media/a0c69ebf70845593b0337e4cda63ebea-portrait-2026-v1.png",
+      "status": "needs_alpha_retry"
+    },
+    {
+      "id": "b0db4615bab2541d86fe37e1aa32facc",
+      "prompt": "Use case: identity-preserve. Create one refined editorial portrait of Julio Anguita for an educational political encyclopedia, using the supplied photograph as the identity reference. Preserve the actual face, hairline, hairstyle, nose, eyes, jaw, age, expression, facial hair and glasses if present, and clothing. Highly recognizable carefully drawn black-and-white monochrome portrait with realistic facial proportions, fine ink shading and nuanced grayscale modelling; clear eyes, nose and mouth, detailed face rather than a solid silhouette. Isolated head and shoulders only, centered square composition, full hair visible with space above, shoulders tapering naturally at bottom. Truly transparent background with actual alpha; no white rectangle, no checkerboard drawn into image, no scenery, other people, text, border, watermark or colour. White and light gray facial details must remain opaque. Calm neutral documentary treatment.",
+      "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-f441de00-b7e4-40e0-89b9-c02178719449.png",
+      "saved_path": "content/fixtures/connected-media/b0db4615bab2541d86fe37e1aa32facc-portrait-2026-v1.png",
+      "status": "generated"
+    }
+  ],
+  "inventory": [
+    {
+      "entity_uuid": "a8f233251182509a985d5bd4fd632ab9",
+      "name": "Adolfo Suárez",
+      "reference": "Connected/a8f233251182509a985d5bd4fd632ab9-original.jpg",
+      "previous_path": "Connected/a8f233251182509a985d5bd4fd632ab9-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "5fa9826273b55038a11a5fe21cb27f9a",
+      "name": "Felipe González",
+      "reference": "Connected/5fa9826273b55038a11a5fe21cb27f9a-original.jpg",
+      "previous_path": "Connected/5fa9826273b55038a11a5fe21cb27f9a-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "a0c69ebf70845593b0337e4cda63ebea",
+      "name": "Alfonso Guerra",
+      "reference": "Connected/a0c69ebf70845593b0337e4cda63ebea-original.jpeg",
+      "previous_path": "Connected/a0c69ebf70845593b0337e4cda63ebea-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "b0db4615bab2541d86fe37e1aa32facc",
+      "name": "Julio Anguita",
+      "reference": "Connected/b0db4615bab2541d86fe37e1aa32facc-original.jpg",
+      "previous_path": "Connected/b0db4615bab2541d86fe37e1aa32facc-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "11738c5292cd51b2a6db50942b053598",
+      "name": "José María Aznar",
+      "reference": "Connected/11738c5292cd51b2a6db50942b053598-reference-1996.jpg",
+      "previous_path": "Connected/11738c5292cd51b2a6db50942b053598-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "e6400cdbe7e95f2fa2cddaf191e89bd4",
+      "name": "José Luis Rodríguez Zapatero",
+      "reference": "Connected/e6400cdbe7e95f2fa2cddaf191e89bd4-original.jpg",
+      "previous_path": "Connected/e6400cdbe7e95f2fa2cddaf191e89bd4-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "f73a46a5c8be598e99f73a83fd4bf7b4",
+      "name": "Mariano Rajoy",
+      "reference": "Connected/f73a46a5c8be598e99f73a83fd4bf7b4-original.jpg",
+      "previous_path": "Connected/f73a46a5c8be598e99f73a83fd4bf7b4-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "b576e73120fd5c2a8b31b6a5f902bd89",
+      "name": "Alfredo Pérez Rubalcaba",
+      "reference": "Connected/b576e73120fd5c2a8b31b6a5f902bd89-original.jpg",
+      "previous_path": "Connected/b576e73120fd5c2a8b31b6a5f902bd89-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "31ec666fe2fc579fa969fa9300b66ac1",
+      "name": "Soraya Sáenz de Santamaría",
+      "reference": "Connected/31ec666fe2fc579fa969fa9300b66ac1-original.jpg",
+      "previous_path": "Connected/31ec666fe2fc579fa969fa9300b66ac1-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "832ae05bd3fb588da20fbd6f05448307",
+      "name": "Pedro Sánchez",
+      "reference": "Connected/832ae05bd3fb588da20fbd6f05448307-original.jpg",
+      "previous_path": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "375b04fc8bb75edaadc7965d33f8b682",
+      "name": "Pablo Iglesias Turrión",
+      "reference": "Connected/375b04fc8bb75edaadc7965d33f8b682-original.jpg",
+      "previous_path": "Connected/375b04fc8bb75edaadc7965d33f8b682-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ca31e74e9ccd5b6db5ed18c1d7131969",
+      "name": "Íñigo Errejón",
+      "reference": "Connected/ca31e74e9ccd5b6db5ed18c1d7131969-original.png",
+      "previous_path": "Connected/ca31e74e9ccd5b6db5ed18c1d7131969-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ee9bbb99415a58058beadcb482b3f87b",
+      "name": "Yolanda Díaz",
+      "reference": "Connected/ee9bbb99415a58058beadcb482b3f87b-original.jpg",
+      "previous_path": "Connected/ee9bbb99415a58058beadcb482b3f87b-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "7a73b59a4a395bd4988ab658a47f4af0",
+      "name": "Isabel Díaz Ayuso",
+      "reference": "Connected/7a73b59a4a395bd4988ab658a47f4af0-original.jpg",
+      "previous_path": "Connected/7a73b59a4a395bd4988ab658a47f4af0-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "d477972721af50d9b5909e55ea9b1574",
+      "name": "Santiago Abascal",
+      "reference": "Connected/d477972721af50d9b5909e55ea9b1574-original.jpg",
+      "previous_path": "Connected/d477972721af50d9b5909e55ea9b1574-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "acb145354b975155a90d69032351116c",
+      "name": "Francisco Franco",
+      "reference": "Connected/acb145354b975155a90d69032351116c-original.jpg",
+      "previous_path": "Connected/acb145354b975155a90d69032351116c-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "75827532c5ee5e7a825711970eda22d9",
+      "name": "Joseph Stalin",
+      "reference": "Connected/75827532c5ee5e7a825711970eda22d9-original.jpg",
+      "previous_path": "Connected/75827532c5ee5e7a825711970eda22d9-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "d69f694d4d7956809fb9383164211e4e",
+      "name": "Alberto Núñez Feijóo",
+      "reference": "Connected/d69f694d4d7956809fb9383164211e4e-reference-2018.jpg",
+      "previous_path": "Connected/d69f694d4d7956809fb9383164211e4e-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "bc07faa411fa5a70a64bc29fbbbc878e",
+      "name": "Albert Rivera",
+      "reference": "Connected/bc07faa411fa5a70a64bc29fbbbc878e-original.jpg",
+      "previous_path": "Connected/bc07faa411fa5a70a64bc29fbbbc878e-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "9688413339ac5e86a1b637fc9232bd91",
+      "name": "Jordi Pujol",
+      "reference": "Connected/9688413339ac5e86a1b637fc9232bd91-original.jpg",
+      "previous_path": "Connected/9688413339ac5e86a1b637fc9232bd91-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "61cf3f5a34b25c32a0b186ada35e6a08",
+      "name": "Xabier Arzalluz",
+      "reference": "Connected/61cf3f5a34b25c32a0b186ada35e6a08-original.jpg",
+      "previous_path": "Connected/61cf3f5a34b25c32a0b186ada35e6a08-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "1e0b94c1ae4356cc980a196f04d87fe9",
+      "name": "Carles Puigdemont",
+      "reference": "Connected/1e0b94c1ae4356cc980a196f04d87fe9-original.jpg",
+      "previous_path": "Connected/1e0b94c1ae4356cc980a196f04d87fe9-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "bf27f66775315fdf95ad7cb9a1c9cb35",
+      "name": "Oriol Junqueras",
+      "reference": "Connected/bf27f66775315fdf95ad7cb9a1c9cb35-original.jpg",
+      "previous_path": "Connected/bf27f66775315fdf95ad7cb9a1c9cb35-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "07b3f1d472325123ba4cd6707c394d2b",
+      "name": "Arnaldo Otegi",
+      "reference": "Connected/07b3f1d472325123ba4cd6707c394d2b-original.jpg",
+      "previous_path": "Connected/07b3f1d472325123ba4cd6707c394d2b-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "eb7e6f958bd153ffa2530a967dcd8e7c",
+      "name": "Juan José Ibarretxe",
+      "reference": "Connected/eb7e6f958bd153ffa2530a967dcd8e7c-original.jpg",
+      "previous_path": "Connected/eb7e6f958bd153ffa2530a967dcd8e7c-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2889eaee06e65a28815ccab82a4f24a0",
+      "name": "Manuel Azaña",
+      "reference": "Connected/2889eaee06e65a28815ccab82a4f24a0-original.jpg",
+      "previous_path": "Connected/2889eaee06e65a28815ccab82a4f24a0-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "780262683c1657e0bfc2f03404c23ce5",
+      "name": "Alejandro Lerroux",
+      "reference": "Connected/780262683c1657e0bfc2f03404c23ce5-original.jpg",
+      "previous_path": "Connected/780262683c1657e0bfc2f03404c23ce5-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "88a830d93d885afebd67c90379e72171",
+      "name": "Santiago Carrillo",
+      "reference": "Connected/88a830d93d885afebd67c90379e72171-original.jpg",
+      "previous_path": "Connected/88a830d93d885afebd67c90379e72171-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2aeab8a2f0825d24909f10a8d74acaef",
+      "name": "Antonio García-Trevijano",
+      "reference": "Connected/2aeab8a2f0825d24909f10a8d74acaef-original.jpg",
+      "previous_path": "Connected/2aeab8a2f0825d24909f10a8d74acaef-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "6f2badaf833858f9b56c8d8cef6d3bd2",
+      "name": "Miguel Ángel Revilla",
+      "reference": "Connected/6f2badaf833858f9b56c8d8cef6d3bd2-original.jpg",
+      "previous_path": "Connected/6f2badaf833858f9b56c8d8cef6d3bd2-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "e86cc86fefac5a64a3f1b2eaf4f09aa2",
+      "name": "Esperanza Aguirre",
+      "reference": "Connected/e86cc86fefac5a64a3f1b2eaf4f09aa2-original.jpg",
+      "previous_path": "Connected/e86cc86fefac5a64a3f1b2eaf4f09aa2-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "e302da5775185697b8e977f6c67c1b46",
+      "name": "Susana Díaz",
+      "reference": "Connected/e302da5775185697b8e977f6c67c1b46-original.jpg",
+      "previous_path": "Connected/e302da5775185697b8e977f6c67c1b46-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "88f7dfc342a35db2baefb9866c91e036",
+      "name": "Ada Colau",
+      "reference": "Connected/88f7dfc342a35db2baefb9866c91e036-original.jpg",
+      "previous_path": "Connected/88f7dfc342a35db2baefb9866c91e036-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ceab605665615d1c9131432fcc4298b6",
+      "name": "Adolf Hitler",
+      "reference": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v2.png",
+      "previous_path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "00a5ece91f0756e293a5904c36db6f16",
+      "name": "António de Oliveira Salazar",
+      "reference": "Connected/00a5ece91f0756e293a5904c36db6f16-original.jpg",
+      "previous_path": "Connected/00a5ece91f0756e293a5904c36db6f16-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "4e9e31575cf45050a561d768b993e628",
+      "name": "Augusto Pinochet",
+      "reference": "Connected/4e9e31575cf45050a561d768b993e628-original.jpg",
+      "previous_path": "Connected/4e9e31575cf45050a561d768b993e628-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "563b1914a3775848ae03cf1636143d8b",
+      "name": "Alberto Fujimori",
+      "reference": "Connected/563b1914a3775848ae03cf1636143d8b-original.jpg",
+      "previous_path": "Connected/563b1914a3775848ae03cf1636143d8b-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2ebb478e02d15cdcb03126e7cbea46bf",
+      "name": "Vladimir Putin",
+      "reference": "Connected/2ebb478e02d15cdcb03126e7cbea46bf-original.jpg",
+      "previous_path": "Connected/2ebb478e02d15cdcb03126e7cbea46bf-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "8d3f68d7f5a55c4e99662d77eab9b0d9",
+      "name": "Recep Tayyip Erdoğan",
+      "reference": "Connected/8d3f68d7f5a55c4e99662d77eab9b0d9-original.jpg",
+      "previous_path": "Connected/8d3f68d7f5a55c4e99662d77eab9b0d9-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2dd286a6f4bc58e9bd0310fce949a241",
+      "name": "Néstor Kirchner",
+      "reference": "Connected/2dd286a6f4bc58e9bd0310fce949a241-original.jpg",
+      "previous_path": "Connected/2dd286a6f4bc58e9bd0310fce949a241-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ac59418e2c7b56c39bcc8c5e4018fed1",
+      "name": "Cristina Fernández de Kirchner",
+      "reference": "Connected/ac59418e2c7b56c39bcc8c5e4018fed1-original.jpg",
+      "previous_path": "Connected/ac59418e2c7b56c39bcc8c5e4018fed1-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "43edee0799b552388ca2e1941d91828a",
+      "name": "Hugo Chávez",
+      "reference": "Connected/43edee0799b552388ca2e1941d91828a-original.jpg",
+      "previous_path": "Connected/43edee0799b552388ca2e1941d91828a-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "81b2569c34a557b49aeb70f6790b15d8",
+      "name": "Margaret Thatcher",
+      "reference": "Connected/81b2569c34a557b49aeb70f6790b15d8-original.jpg",
+      "previous_path": "Connected/81b2569c34a557b49aeb70f6790b15d8-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "68dc6655102c54f3a991fef8ad03a7f4",
+      "name": "Nelson Mandela",
+      "reference": "Connected/68dc6655102c54f3a991fef8ad03a7f4-original.jpg",
+      "previous_path": "Connected/68dc6655102c54f3a991fef8ad03a7f4-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "cfd527f4bf195f7fb1db794c37aa04b8",
+      "name": "Vladímir Lenin",
+      "reference": "Connected/cfd527f4bf195f7fb1db794c37aa04b8-reference.jpg",
+      "previous_path": "Connected/cfd527f4bf195f7fb1db794c37aa04b8-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "f7687fc487e65cc08c0ce3ee5453279f",
+      "name": "Mao Zedong",
+      "reference": "Connected/f7687fc487e65cc08c0ce3ee5453279f-reference.jpg",
+      "previous_path": "Connected/f7687fc487e65cc08c0ce3ee5453279f-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "24b17ffe9b415610b497504b5e33f4dc",
+      "name": "Fidel Castro",
+      "reference": "Connected/24b17ffe9b415610b497504b5e33f4dc-reference.jpg",
+      "previous_path": "Connected/24b17ffe9b415610b497504b5e33f4dc-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "599f6afb8a6f552ca0ed5f1d2c07c884",
+      "name": "Salvador Allende",
+      "reference": "Connected/599f6afb8a6f552ca0ed5f1d2c07c884-reference.jpg",
+      "previous_path": "Connected/599f6afb8a6f552ca0ed5f1d2c07c884-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "f362026ba0185529bff5ec403fb2d284",
+      "name": "Juan Domingo Perón",
+      "reference": "Connected/f362026ba0185529bff5ec403fb2d284-reference.jpg",
+      "previous_path": "Connected/f362026ba0185529bff5ec403fb2d284-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "7a0c830ac58f54df8d6c3641a63338d1",
+      "name": "Getúlio Vargas",
+      "reference": "Connected/7a0c830ac58f54df8d6c3641a63338d1-reference.jpg",
+      "previous_path": "Connected/7a0c830ac58f54df8d6c3641a63338d1-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "d64a2bc4bf165c9bb6b16229e0793d1f",
+      "name": "Winston Churchill",
+      "reference": "Connected/d64a2bc4bf165c9bb6b16229e0793d1f-reference.jpg",
+      "previous_path": "Connected/d64a2bc4bf165c9bb6b16229e0793d1f-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2cb5c6fdaedd56499d7afc029ab0ddf3",
+      "name": "Charles de Gaulle",
+      "reference": "Connected/2cb5c6fdaedd56499d7afc029ab0ddf3-reference.jpg",
+      "previous_path": "Connected/2cb5c6fdaedd56499d7afc029ab0ddf3-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "7e781f71084a54578b07643c2058d785",
+      "name": "Ronald Reagan",
+      "reference": "Connected/7e781f71084a54578b07643c2058d785-reference.jpg",
+      "previous_path": "Connected/7e781f71084a54578b07643c2058d785-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "70d6ba8f32de58cf98ce0c08f01b1ed6",
+      "name": "Barack Obama",
+      "reference": "Connected/70d6ba8f32de58cf98ce0c08f01b1ed6-reference.jpg",
+      "previous_path": "Connected/70d6ba8f32de58cf98ce0c08f01b1ed6-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2ce6cd6a62f759048bfd0f0436eab712",
+      "name": "Angela Merkel",
+      "reference": "Connected/2ce6cd6a62f759048bfd0f0436eab712-reference.jpg",
+      "previous_path": "Connected/2ce6cd6a62f759048bfd0f0436eab712-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "3aa1e8f57e525a929f0b41c8bce65a36",
+      "name": "Emmanuel Macron",
+      "reference": "Connected/3aa1e8f57e525a929f0b41c8bce65a36-reference.jpg",
+      "previous_path": "Connected/3aa1e8f57e525a929f0b41c8bce65a36-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ab80e6078e3554af8f42032e65c64c69",
+      "name": "Giorgia Meloni",
+      "reference": "Connected/ab80e6078e3554af8f42032e65c64c69-reference.jpg",
+      "previous_path": "Connected/ab80e6078e3554af8f42032e65c64c69-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ea9eb21d8fd6568180e066169f4b7196",
+      "name": "Narendra Modi",
+      "reference": "Connected/ea9eb21d8fd6568180e066169f4b7196-reference.png",
+      "previous_path": "Connected/ea9eb21d8fd6568180e066169f4b7196-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "0e89fa07dad253238f6bb05dab0b6f01",
+      "name": "Gamal Abdel Nasser",
+      "reference": "Connected/0e89fa07dad253238f6bb05dab0b6f01-reference.jpg",
+      "previous_path": "Connected/0e89fa07dad253238f6bb05dab0b6f01-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ac77e2d1a39c5df8937c38b49cedeffe",
+      "name": "Mustafa Kemal Atatürk",
+      "reference": "Connected/ac77e2d1a39c5df8937c38b49cedeffe-reference.jpg",
+      "previous_path": "Connected/ac77e2d1a39c5df8937c38b49cedeffe-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "f06d9445b3a15f1bacf0f5e8d50f3f75",
+      "name": "Ruhollah Jomeini",
+      "reference": "Connected/f06d9445b3a15f1bacf0f5e8d50f3f75-reference.jpg",
+      "previous_path": "Connected/f06d9445b3a15f1bacf0f5e8d50f3f75-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "4a31acdcc651550abb017a368f3f3433",
+      "name": "Luiz Inácio Lula da Silva",
+      "reference": "Connected/4a31acdcc651550abb017a368f3f3433-reference.jpg",
+      "previous_path": "Connected/4a31acdcc651550abb017a368f3f3433-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "e22820729e4f5f62bad7f8ef7b531817",
+      "name": "Jair Bolsonaro",
+      "reference": "Connected/e22820729e4f5f62bad7f8ef7b531817-reference.jpg",
+      "previous_path": "Connected/e22820729e4f5f62bad7f8ef7b531817-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "670981cd766659dbb0e9c6c0ee5a2611",
+      "name": "Evo Morales",
+      "reference": "Connected/670981cd766659dbb0e9c6c0ee5a2611-reference.jpg",
+      "previous_path": "Connected/670981cd766659dbb0e9c6c0ee5a2611-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "9eb0fd94de955ccfb4cda0a8fba6b4cd",
+      "name": "Irene Montero",
+      "reference": "Connected/9eb0fd94de955ccfb4cda0a8fba6b4cd-reference.jpg",
+      "previous_path": "Connected/9eb0fd94de955ccfb4cda0a8fba6b4cd-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "fc4a5db4d0115e2db635b3548003fed9",
+      "name": "Manuela Carmena",
+      "reference": "Connected/fc4a5db4d0115e2db635b3548003fed9-reference.jpg",
+      "previous_path": "Connected/fc4a5db4d0115e2db635b3548003fed9-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "3efe009722145424a539747200ca4612",
+      "name": "Juan Carlos I",
+      "reference": "Connected/3efe009722145424a539747200ca4612-reference.jpg",
+      "previous_path": "Connected/3efe009722145424a539747200ca4612-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "8df75166dafe52a0a8c9ceea2cd634f5",
+      "name": "Felipe VI",
+      "reference": "Connected/8df75166dafe52a0a8c9ceea2cd634f5-reference.jpg",
+      "previous_path": "Connected/8df75166dafe52a0a8c9ceea2cd634f5-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "1a2be2492477559ab008f4578b5cce90",
+      "name": "Leopoldo Calvo-Sotelo",
+      "reference": "Connected/1a2be2492477559ab008f4578b5cce90-reference.jpg",
+      "previous_path": "Connected/1a2be2492477559ab008f4578b5cce90-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "10f28ed44b035cb89e6875bbc9886c82",
+      "name": "Torcuato Fernández-Miranda",
+      "reference": "Connected/10f28ed44b035cb89e6875bbc9886c82-reference.jpg",
+      "previous_path": "Connected/10f28ed44b035cb89e6875bbc9886c82-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "139bda37d4cd571b8ee5a8c694304e89",
+      "name": "Landelino Lavilla",
+      "reference": "Connected/139bda37d4cd571b8ee5a8c694304e89-reference.jpg",
+      "previous_path": "Connected/139bda37d4cd571b8ee5a8c694304e89-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "74ddb7bf644d5993b944122421837894",
+      "name": "José Pedro Pérez-Llorca",
+      "reference": "Connected/74ddb7bf644d5993b944122421837894-reference.jpg",
+      "previous_path": "Connected/74ddb7bf644d5993b944122421837894-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "e32656edd1625d708d0116fe3e1e0bf7",
+      "name": "Fernando Abril Martorell",
+      "reference": "Connected/e32656edd1625d708d0116fe3e1e0bf7-reference.jpeg",
+      "previous_path": "Connected/e32656edd1625d708d0116fe3e1e0bf7-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "09656969861651eca9fb02380870a1b2",
+      "name": "Rodolfo Martín Villa",
+      "reference": "Connected/09656969861651eca9fb02380870a1b2-reference.jpg",
+      "previous_path": "Connected/09656969861651eca9fb02380870a1b2-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "8e9e2de59f315e94a89edc40d6c6b089",
+      "name": "Manuel Gutiérrez Mellado",
+      "reference": "Connected/8e9e2de59f315e94a89edc40d6c6b089-reference.jpg",
+      "previous_path": "Connected/8e9e2de59f315e94a89edc40d6c6b089-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "f8f622c95efd5bb8b6249caad5a582e5",
+      "name": "Joaquín Ruiz-Giménez",
+      "reference": "Connected/f8f622c95efd5bb8b6249caad5a582e5-reference.tif",
+      "previous_path": "Connected/f8f622c95efd5bb8b6249caad5a582e5-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "207e417e96fc502ab600e0b99dc9dcfc",
+      "name": "Gabriel Cisneros",
+      "reference": "Connected/207e417e96fc502ab600e0b99dc9dcfc-reference.jpeg",
+      "previous_path": "Connected/207e417e96fc502ab600e0b99dc9dcfc-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "014ef87abc00518eb08cb9d86382e2fd",
+      "name": "Miguel Herrero y Rodríguez de Miñón",
+      "reference": "Connected/014ef87abc00518eb08cb9d86382e2fd-reference.jpg",
+      "previous_path": "Connected/014ef87abc00518eb08cb9d86382e2fd-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "bdf7e82399f25e28b6f46460e38a610b",
+      "name": "Miquel Roca",
+      "reference": "Connected/bdf7e82399f25e28b6f46460e38a610b-reference.jpg",
+      "previous_path": "Connected/bdf7e82399f25e28b6f46460e38a610b-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "513144eae779540fa41cae2bd05e5bb5",
+      "name": "Jordi Solé Tura",
+      "reference": "Connected/513144eae779540fa41cae2bd05e5bb5-reference.jpeg",
+      "previous_path": "Connected/513144eae779540fa41cae2bd05e5bb5-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "aefbfc54cc12542b825925e843e771b8",
+      "name": "Gregorio Peces-Barba",
+      "reference": "Connected/aefbfc54cc12542b825925e843e771b8-reference.jpg",
+      "previous_path": "Connected/aefbfc54cc12542b825925e843e771b8-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "da75964a0cba5ca386e132fc17dcc042",
+      "name": "Enrique Tierno Galván",
+      "reference": "Connected/da75964a0cba5ca386e132fc17dcc042-reference.jpg",
+      "previous_path": "Connected/da75964a0cba5ca386e132fc17dcc042-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "e56bbb032d115126b320d9aee4e0a6d1",
+      "name": "Manuel Fraga Iribarne",
+      "reference": "Connected/e56bbb032d115126b320d9aee4e0a6d1-reference.jpg",
+      "previous_path": "Connected/e56bbb032d115126b320d9aee4e0a6d1-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "94087bcc30035055bff430ea9bb64b72",
+      "name": "Dolores Ibárruri",
+      "reference": "Connected/94087bcc30035055bff430ea9bb64b72-reference.jpg",
+      "previous_path": "Connected/94087bcc30035055bff430ea9bb64b72-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "a212e2c43d355ff3891794b46d654c81",
+      "name": "Marcelino Camacho",
+      "reference": "Connected/a212e2c43d355ff3891794b46d654c81-reference.jpg",
+      "previous_path": "Connected/a212e2c43d355ff3891794b46d654c81-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "398468d858745a6c96616fe0a743e5b5",
+      "name": "Nicolás Redondo",
+      "reference": "Connected/398468d858745a6c96616fe0a743e5b5-reference.jpeg",
+      "previous_path": "Connected/398468d858745a6c96616fe0a743e5b5-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "ce483fe2086a5888b95cbf58040e0e84",
+      "name": "Javier Solana",
+      "reference": "Connected/ce483fe2086a5888b95cbf58040e0e84-reference.jpg",
+      "previous_path": "Connected/ce483fe2086a5888b95cbf58040e0e84-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "fbac9f5c9ef5582c9c4360d83057faae",
+      "name": "Carlos Solchaga",
+      "reference": "Connected/fbac9f5c9ef5582c9c4360d83057faae-reference.jpg",
+      "previous_path": "Connected/fbac9f5c9ef5582c9c4360d83057faae-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "aa17531f318154fe8c27d35f36953f41",
+      "name": "Josep Borrell",
+      "reference": "Connected/aa17531f318154fe8c27d35f36953f41-reference.jpg",
+      "previous_path": "Connected/aa17531f318154fe8c27d35f36953f41-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "085cc4094e515479b33cd22caaec9fe7",
+      "name": "Carme Chacón",
+      "reference": "Connected/085cc4094e515479b33cd22caaec9fe7-reference.jpg",
+      "previous_path": "Connected/085cc4094e515479b33cd22caaec9fe7-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "d6805ffeb3315ca0b4bad536d8be44fc",
+      "name": "Salvador Illa",
+      "reference": "Connected/d6805ffeb3315ca0b4bad536d8be44fc-reference.jpg",
+      "previous_path": "Connected/d6805ffeb3315ca0b4bad536d8be44fc-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "836bac2bea8058dcb5d0d7dcdf955e57",
+      "name": "Emiliano García-Page",
+      "reference": "Connected/836bac2bea8058dcb5d0d7dcdf955e57-reference.jpg",
+      "previous_path": "Connected/836bac2bea8058dcb5d0d7dcdf955e57-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "f87a1adbe093541390528e7e22e64257",
+      "name": "María Jesús Montero",
+      "reference": "Connected/f87a1adbe093541390528e7e22e64257-reference.jpg",
+      "previous_path": "Connected/f87a1adbe093541390528e7e22e64257-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "9d4372ede9365b52b6b402c5aae945ed",
+      "name": "Félix Bolaños",
+      "reference": "Connected/9d4372ede9365b52b6b402c5aae945ed-reference.jpg",
+      "previous_path": "Connected/9d4372ede9365b52b6b402c5aae945ed-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "5c5e574e8ec050d89bc20f7c0583f744",
+      "name": "Teresa Ribera",
+      "reference": "Connected/5c5e574e8ec050d89bc20f7c0583f744-reference.jpg",
+      "previous_path": "Connected/5c5e574e8ec050d89bc20f7c0583f744-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "8595175a545850c18877dca85de77697",
+      "name": "Nadia Calviño",
+      "reference": "Connected/8595175a545850c18877dca85de77697-reference.jpg",
+      "previous_path": "Connected/8595175a545850c18877dca85de77697-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "c7d5b84d43c95bf893481ee66e8f9d7f",
+      "name": "Javier Arenas",
+      "reference": "Connected/c7d5b84d43c95bf893481ee66e8f9d7f-reference.jpg",
+      "previous_path": "Connected/c7d5b84d43c95bf893481ee66e8f9d7f-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "77d419ee8d425e6cbc6c1179d5fcb6b5",
+      "name": "María Dolores de Cospedal",
+      "reference": "Connected/77d419ee8d425e6cbc6c1179d5fcb6b5-reference.jpg",
+      "previous_path": "Connected/77d419ee8d425e6cbc6c1179d5fcb6b5-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "39f218dffa6850b4b7dc717a064837c6",
+      "name": "Rodrigo Rato",
+      "reference": "Connected/39f218dffa6850b4b7dc717a064837c6-reference.jpg",
+      "previous_path": "Connected/39f218dffa6850b4b7dc717a064837c6-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "be6cda6909db5efbbc6a8bb69f4467fe",
+      "name": "Cristóbal Montoro",
+      "reference": "Connected/be6cda6909db5efbbc6a8bb69f4467fe-reference.jpg",
+      "previous_path": "Connected/be6cda6909db5efbbc6a8bb69f4467fe-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "7c593d32ba5a50afa1c50d2ff7221eea",
+      "name": "Pablo Casado",
+      "reference": "Connected/7c593d32ba5a50afa1c50d2ff7221eea-reference.jpg",
+      "previous_path": "Connected/7c593d32ba5a50afa1c50d2ff7221eea-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "c03be6b4b09c515498d6fe0c5925d65b",
+      "name": "Cayetana Álvarez de Toledo",
+      "reference": "Connected/c03be6b4b09c515498d6fe0c5925d65b-reference.jpg",
+      "previous_path": "Connected/c03be6b4b09c515498d6fe0c5925d65b-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "aa46a1c3193c5f0dada7ede93bd239f4",
+      "name": "José Luis Martínez-Almeida",
+      "reference": "Connected/aa46a1c3193c5f0dada7ede93bd239f4-reference.jpg",
+      "previous_path": "Connected/aa46a1c3193c5f0dada7ede93bd239f4-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "16fe58c7267f5ef681a0135500e752a9",
+      "name": "Juanma Moreno",
+      "reference": "Connected/16fe58c7267f5ef681a0135500e752a9-reference.jpg",
+      "previous_path": "Connected/16fe58c7267f5ef681a0135500e752a9-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "b2434141ddf35fb5af02d1c1bec04cfb",
+      "name": "Carlos Mazón",
+      "reference": "Connected/b2434141ddf35fb5af02d1c1bec04cfb-reference.jpg",
+      "previous_path": "Connected/b2434141ddf35fb5af02d1c1bec04cfb-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "0e4252637bf55c628c7f49310b52c2f0",
+      "name": "Jorge Azcón",
+      "reference": "Connected/0e4252637bf55c628c7f49310b52c2f0-reference.jpg",
+      "previous_path": "Connected/0e4252637bf55c628c7f49310b52c2f0-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "20820e17b0335478a289c03d9e981277",
+      "name": "Marga Prohens",
+      "reference": "Connected/20820e17b0335478a289c03d9e981277-reference.jpg",
+      "previous_path": "Connected/20820e17b0335478a289c03d9e981277-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "069b8de1c3a653cc9cbf4b7a0a6cec30",
+      "name": "Alfonso Rueda",
+      "reference": "Connected/069b8de1c3a653cc9cbf4b7a0a6cec30-reference.jpg",
+      "previous_path": "Connected/069b8de1c3a653cc9cbf4b7a0a6cec30-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "1a81e54dcf4f5fb78f8915f086ce2b9d",
+      "name": "Rosa Díez",
+      "reference": "Connected/1a81e54dcf4f5fb78f8915f086ce2b9d-reference.jpg",
+      "previous_path": "Connected/1a81e54dcf4f5fb78f8915f086ce2b9d-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "d955ed2db6a45799b30ecf480f2dbb43",
+      "name": "Javier Ortega Smith",
+      "reference": "Connected/d955ed2db6a45799b30ecf480f2dbb43-reference.jpg",
+      "previous_path": "Connected/d955ed2db6a45799b30ecf480f2dbb43-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "40b3b7fc12155c0d9d069370e3cefc54",
+      "name": "Rocío Monasterio",
+      "reference": "Connected/40b3b7fc12155c0d9d069370e3cefc54-reference.jpg",
+      "previous_path": "Connected/40b3b7fc12155c0d9d069370e3cefc54-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2a4ba2df534353bf874016ec0ce1e699",
+      "name": "Macarena Olona",
+      "reference": "Connected/2a4ba2df534353bf874016ec0ce1e699-reference.jpg",
+      "previous_path": "Connected/2a4ba2df534353bf874016ec0ce1e699-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "377f31c55e145c62b12e9df0ae011708",
+      "name": "Inés Arrimadas",
+      "reference": "Connected/377f31c55e145c62b12e9df0ae011708-reference.jpg",
+      "previous_path": "Connected/377f31c55e145c62b12e9df0ae011708-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "fcb3f280c2ef5fae86f6ebe4e0022a30",
+      "name": "Gaspar Llamazares",
+      "reference": "Connected/fcb3f280c2ef5fae86f6ebe4e0022a30-reference.jpg",
+      "previous_path": "Connected/fcb3f280c2ef5fae86f6ebe4e0022a30-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "2597c47a8bab5bf9816c940133bcda31",
+      "name": "Cayo Lara",
+      "reference": "Connected/2597c47a8bab5bf9816c940133bcda31-reference.jpg",
+      "previous_path": "Connected/2597c47a8bab5bf9816c940133bcda31-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "871cfed6c6205960af2a1769c2f34981",
+      "name": "Alberto Garzón",
+      "reference": "Connected/871cfed6c6205960af2a1769c2f34981-reference.jpg",
+      "previous_path": "Connected/871cfed6c6205960af2a1769c2f34981-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "4004e66630dd538381617b6359d99b37",
+      "name": "Juan Carlos Monedero",
+      "reference": "Connected/4004e66630dd538381617b6359d99b37-reference.jpg",
+      "previous_path": "Connected/4004e66630dd538381617b6359d99b37-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "610c47bf96855b7e9668ffde8fdc71fa",
+      "name": "Ione Belarra",
+      "reference": "Connected/610c47bf96855b7e9668ffde8fdc71fa-reference.jpg",
+      "previous_path": "Connected/610c47bf96855b7e9668ffde8fdc71fa-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "3076ab0f5d9f5b0d922cef573bf74954",
+      "name": "Pablo Echenique",
+      "reference": "Connected/3076ab0f5d9f5b0d922cef573bf74954-reference.jpg",
+      "previous_path": "Connected/3076ab0f5d9f5b0d922cef573bf74954-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "76c31a13561c515686be8ae008e09067",
+      "name": "Mónica García",
+      "reference": "Connected/76c31a13561c515686be8ae008e09067-reference.jpg",
+      "previous_path": "Connected/76c31a13561c515686be8ae008e09067-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "3e956399a86258919454ea6d76683b33",
+      "name": "Teresa Rodríguez",
+      "reference": "Connected/3e956399a86258919454ea6d76683b33-reference.jpg",
+      "previous_path": "Connected/3e956399a86258919454ea6d76683b33-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "cb1d6482ecdc5838b9a9919c282c1afa",
+      "name": "Lidia Falcón",
+      "reference": "Connected/cb1d6482ecdc5838b9a9919c282c1afa-reference.jpg",
+      "previous_path": "Connected/cb1d6482ecdc5838b9a9919c282c1afa-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "b1bfa65651ce5b45abb4b5248e481e05",
+      "name": "Artur Mas",
+      "reference": "Connected/b1bfa65651ce5b45abb4b5248e481e05-reference.jpg",
+      "previous_path": "Connected/b1bfa65651ce5b45abb4b5248e481e05-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "81d206116bba5e178753d503ca985cc9",
+      "name": "Pasqual Maragall",
+      "reference": "Connected/81d206116bba5e178753d503ca985cc9-reference.jpg",
+      "previous_path": "Connected/81d206116bba5e178753d503ca985cc9-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "53648330d5fa57ff8d53aafe51a5890f",
+      "name": "Quim Torra",
+      "reference": "Connected/53648330d5fa57ff8d53aafe51a5890f-reference.jpg",
+      "previous_path": "Connected/53648330d5fa57ff8d53aafe51a5890f-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "198a1c57903554d59aad7cfc3ac078cc",
+      "name": "Pere Aragonès",
+      "reference": "Connected/198a1c57903554d59aad7cfc3ac078cc-reference.jpg",
+      "previous_path": "Connected/198a1c57903554d59aad7cfc3ac078cc-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "a3d7dabcb4ea570c8c916fede27fab3a",
+      "name": "Marta Rovira",
+      "reference": "Connected/a3d7dabcb4ea570c8c916fede27fab3a-reference.jpg",
+      "previous_path": "Connected/a3d7dabcb4ea570c8c916fede27fab3a-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "c7a9f7c737cc5567a4ecc966b78f3acb",
+      "name": "Jordi Turull",
+      "reference": "Connected/c7a9f7c737cc5567a4ecc966b78f3acb-reference.jpg",
+      "previous_path": "Connected/c7a9f7c737cc5567a4ecc966b78f3acb-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "73d2eac84c0353be90d6a490317c71fe",
+      "name": "Carme Forcadell",
+      "reference": "Connected/73d2eac84c0353be90d6a490317c71fe-reference.jpg",
+      "previous_path": "Connected/73d2eac84c0353be90d6a490317c71fe-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "be72134ddc1f5003848e4199e270be7c",
+      "name": "Gabriel Rufián",
+      "reference": "Connected/be72134ddc1f5003848e4199e270be7c-reference.jpg",
+      "previous_path": "Connected/be72134ddc1f5003848e4199e270be7c-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "fd65ca91c5be5c05b90af1a7184e4b46",
+      "name": "Josep Lluís Carod-Rovira",
+      "reference": "Connected/fd65ca91c5be5c05b90af1a7184e4b46-reference.jpg",
+      "previous_path": "Connected/fd65ca91c5be5c05b90af1a7184e4b46-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "cfe0cfbe3f8e515d93f902d763a4f911",
+      "name": "Iñigo Urkullu",
+      "reference": "Connected/cfe0cfbe3f8e515d93f902d763a4f911-reference.jpg",
+      "previous_path": "Connected/cfe0cfbe3f8e515d93f902d763a4f911-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "0123a1b574fe5e219e1f9b0e565ab7e8",
+      "name": "Imanol Pradales",
+      "reference": "Connected/0123a1b574fe5e219e1f9b0e565ab7e8-reference.jpg",
+      "previous_path": "Connected/0123a1b574fe5e219e1f9b0e565ab7e8-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "c90cd266778a5b6b857fee72a9e07564",
+      "name": "Pello Otxandiano",
+      "reference": "Connected/c90cd266778a5b6b857fee72a9e07564-reference.jpg",
+      "previous_path": "Connected/c90cd266778a5b6b857fee72a9e07564-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "7946480cf4dd5cd9b39b40cfd9ee906f",
+      "name": "Uxue Barkos",
+      "reference": "Connected/7946480cf4dd5cd9b39b40cfd9ee906f-reference.jpg",
+      "previous_path": "Connected/7946480cf4dd5cd9b39b40cfd9ee906f-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "f6b60ba90ac351f08e0a05520ce40697",
+      "name": "María Chivite",
+      "reference": "Connected/f6b60ba90ac351f08e0a05520ce40697-reference.jpg",
+      "previous_path": "Connected/f6b60ba90ac351f08e0a05520ce40697-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "6fb0baa321de5382bb16edd44df3d950",
+      "name": "Xosé Manuel Beiras",
+      "reference": "Connected/6fb0baa321de5382bb16edd44df3d950-reference.jpg",
+      "previous_path": "Connected/6fb0baa321de5382bb16edd44df3d950-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "e8b7f1c97f765bf49442780f709fa410",
+      "name": "Emilio Pérez Touriño",
+      "reference": "Connected/e8b7f1c97f765bf49442780f709fa410-reference.jpg",
+      "previous_path": "Connected/e8b7f1c97f765bf49442780f709fa410-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "09556594fe20551690828857f9d7dc82",
+      "name": "Ana Pontón",
+      "reference": "Connected/09556594fe20551690828857f9d7dc82-reference.jpg",
+      "previous_path": "Connected/09556594fe20551690828857f9d7dc82-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "c858a8b0283655c0ad736791b0a5963f",
+      "name": "Manuel Chaves",
+      "reference": "Connected/c858a8b0283655c0ad736791b0a5963f-reference.jpg",
+      "previous_path": "Connected/c858a8b0283655c0ad736791b0a5963f-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "b8aedc41e9195f59897f189ab4eeffae",
+      "name": "Ximo Puig",
+      "reference": "Connected/b8aedc41e9195f59897f189ab4eeffae-reference.jpg",
+      "previous_path": "Connected/b8aedc41e9195f59897f189ab4eeffae-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "99ffa628042b59b08a7750d24445bd7c",
+      "name": "Mónica Oltra",
+      "reference": "Connected/99ffa628042b59b08a7750d24445bd7c-reference.jpg",
+      "previous_path": "Connected/99ffa628042b59b08a7750d24445bd7c-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "94f3deb55cd150018288c5662cad2419",
+      "name": "José Bono",
+      "reference": "Connected/94f3deb55cd150018288c5662cad2419-reference.jpg",
+      "previous_path": "Connected/94f3deb55cd150018288c5662cad2419-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "a078596d59545b27bbad093db2ee9a3e",
+      "name": "Ignacio Fernández Toxo",
+      "reference": "Connected/a078596d59545b27bbad093db2ee9a3e-reference.jpg",
+      "previous_path": "Connected/a078596d59545b27bbad093db2ee9a3e-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "727380dff1e050a0b4aa114d764b8d1e",
+      "name": "Unai Sordo",
+      "reference": "Connected/727380dff1e050a0b4aa114d764b8d1e-reference.jpg",
+      "previous_path": "Connected/727380dff1e050a0b4aa114d764b8d1e-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "4afce02059a455368aa3dbeaed0cbeb8",
+      "name": "Pepe Álvarez",
+      "reference": "Connected/4afce02059a455368aa3dbeaed0cbeb8-reference.jpg",
+      "previous_path": "Connected/4afce02059a455368aa3dbeaed0cbeb8-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "99c6a8566e7c52829ebcc3184e3038cd",
+      "name": "José María Cuevas",
+      "reference": "Connected/99c6a8566e7c52829ebcc3184e3038cd-reference.jpeg",
+      "previous_path": "Connected/99c6a8566e7c52829ebcc3184e3038cd-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "410f296a58e058ddb2afd0a12d24be85",
+      "name": "Antonio Garamendi",
+      "reference": "Connected/410f296a58e058ddb2afd0a12d24be85-reference.jpg",
+      "previous_path": "Connected/410f296a58e058ddb2afd0a12d24be85-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "52cf8850690454cdad30a3242460eb16",
+      "name": "Maite Pagazaurtundúa",
+      "reference": "Connected/52cf8850690454cdad30a3242460eb16-reference.jpg",
+      "previous_path": "Connected/52cf8850690454cdad30a3242460eb16-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "64d70a1b25f75ddcb710b42bfc049451",
+      "name": "María San Gil",
+      "reference": "Connected/64d70a1b25f75ddcb710b42bfc049451-reference.jpg",
+      "previous_path": "Connected/64d70a1b25f75ddcb710b42bfc049451-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "83f5a7a67b0a581ba4dcce613514a7b4",
+      "name": "Consuelo Ordóñez",
+      "reference": "Connected/83f5a7a67b0a581ba4dcce613514a7b4-editorial.svg",
+      "previous_path": "Connected/83f5a7a67b0a581ba4dcce613514a7b4-editorial.svg",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "3b33d5f67bba51d08b244957cdc05dca",
+      "name": "Francisco Tomás y Valiente",
+      "reference": "Connected/3b33d5f67bba51d08b244957cdc05dca-reference.png",
+      "previous_path": "Connected/3b33d5f67bba51d08b244957cdc05dca-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "8803fa14ec11576dbb9eb5b93de0798c",
+      "name": "Gregorio Ordóñez",
+      "reference": "Connected/8803fa14ec11576dbb9eb5b93de0798c-reference.jpg",
+      "previous_path": "Connected/8803fa14ec11576dbb9eb5b93de0798c-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "5d2c1ad2e1675110a9370237d6731262",
+      "name": "Miguel Ángel Blanco",
+      "reference": "Connected/5d2c1ad2e1675110a9370237d6731262-reference.jpg",
+      "previous_path": "Connected/5d2c1ad2e1675110a9370237d6731262-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "8cd81466966150f684015f790297d9ae",
+      "name": "Fernando Savater",
+      "reference": "Connected/8cd81466966150f684015f790297d9ae-reference.jpg",
+      "previous_path": "Connected/8cd81466966150f684015f790297d9ae-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "5308a73710ee565b953b89e7ebc6be6e",
+      "name": "Mario Onaindia",
+      "reference": "Connected/5308a73710ee565b953b89e7ebc6be6e-reference.jpg",
+      "previous_path": "Connected/5308a73710ee565b953b89e7ebc6be6e-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "85f17b450b8e54cf8210ffb3cc4bd300",
+      "name": "Vicenç Navarro",
+      "reference": "Connected/85f17b450b8e54cf8210ffb3cc4bd300-reference.jpg",
+      "previous_path": "Connected/85f17b450b8e54cf8210ffb3cc4bd300-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "bc2087abaff95afd8f2e4460e4ade2d3",
+      "name": "Juan Linz",
+      "reference": "Connected/bc2087abaff95afd8f2e4460e4ade2d3-editorial.svg",
+      "previous_path": "Connected/bc2087abaff95afd8f2e4460e4ade2d3-editorial.svg",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "c8dadd56f3a656cbbb930c7a0997b0c6",
+      "name": "Pepe Beúnza",
+      "reference": "Connected/c8dadd56f3a656cbbb930c7a0997b0c6-reference.jpg",
+      "previous_path": "Connected/c8dadd56f3a656cbbb930c7a0997b0c6-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "a98f807882c05eb69928f603b989af60",
+      "name": "Armand de Fluvià",
+      "reference": "Connected/a98f807882c05eb69928f603b989af60-reference.jpg",
+      "previous_path": "Connected/a98f807882c05eb69928f603b989af60-silhouette-transparent-v3.png",
+      "status": "pending"
+    },
+    {
+      "entity_uuid": "0739087a81e05caa828cf305643a8029",
+      "name": "María Telo",
+      "reference": "Connected/0739087a81e05caa828cf305643a8029-reference.jpg",
+      "previous_path": "Connected/0739087a81e05caa828cf305643a8029-silhouette-transparent-v3.png",
+      "status": "pending"
+    }
+  ],
+  "user_feedback": "Too detailed. User requests recognizable simplified black-and-white silhouettes matching website, first five styles of one figure for selection."
+}

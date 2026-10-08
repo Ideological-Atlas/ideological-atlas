@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": -35,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democràtica de Catalunya apoyó políticas que promovieron el desarrollo turístico en Cataluña, como la participación en gobiernos que impulsaron infraestructuras y servicios vinculados al turismo, sin evidencia de propuestas para abolir el turismo. Su enfoque fue de impulso económico y apertura, no de restricción. La incertidumbre proviene de la falta de declaraciones explícitas sobre turismo en el material, aunque su trayectoria gubernamental sugiere una postura favorable al turismo libre.",
+      "justification_en": "Democratic Convergence of Catalonia supported policies that promoted tourism development in Catalonia, such as participating in governments that drove infrastructure and services linked to tourism, without evidence of proposals to abolish tourism. Their approach was economic impetus and openness, not restriction. Uncertainty arises from the lack of explicit statements on tourism in the material, although their governmental trajectory suggests a favorable stance toward free tourism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

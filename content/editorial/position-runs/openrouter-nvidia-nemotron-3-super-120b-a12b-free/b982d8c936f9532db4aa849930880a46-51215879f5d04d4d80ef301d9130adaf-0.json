@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b4e840ea48ea454d940b0641e931e455": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en el gobierno de la Generalidad (1980-2003 y 2010-2015), CDC promovió políticas de ordenamiento territorial que incluían planes de uso del suelo y regulación de espacios naturales, como el Plan Especial de Protección del Medio Natural de Montseny, reflejando una preferencia por la gestión estructurada del territorio frente al acceso libre sin restricciones.",
+      "justification_en": "During its period in office (1980-2003 and 2010-2015), CDC promoted territorial planning policies that included land-use plans and regulation of natural spaces, such as the Special Protection Plan for the Montseny Natural Environment, reflecting a preference for structured territorial management over unrestricted free access.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "ba8a3d16021d41418022873bfd4af197": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CDC mantuvo una posición crítica frente a la libre circulación sin condiciones, apoyando acuerdos de readmisión y cooperación policial en materia de fronteras internas de la UE, como se reflejó en su apoyo a los tratados de Schengen y en su participación en los debates sobre control migratorio durante los gobiernos de Felipe González y José María Aznar.",
+      "justification_en": "CDC maintained a critical stance toward unconditional free movement, supporting readmission agreements and police cooperation on internal EU borders, as reflected in its support for the Schengen treaties and participation in migration control debates during the Felipe González and José María Aznar governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "bac26c7b9d9747a7837d869956fff20a": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CDC respaldó regulaciones sobre el consumo de alcohol en espacios públicos y eventos festivos, como las restricciones implementadas durante las fiestas mayores de Barcelona y otros municipios catalanes bajo su influencia, favoreciendo zonas con control de consumo frente a la responsabilidad individual absoluta.",
+      "justification_en": "CDC supported regulations on alcohol consumption in public spaces and festive events, such as restrictions implemented during Barcelona's major festivals and other Catalan municipalities under its influence, favoring controlled consumption zones over absolute individual responsibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "CDC apoyó consistentemente la liberalización del mercado aéreo europeo, votando a favor de paquetes legislativos que eliminaron restricciones a rutas y tarifas, como el tercer paquete de liberalización aérea de la UE, y defendió la competencia como motor de eficiencia en los transportes durante su participación en gobiernos estatales.",
+      "justification_en": "CDC consistently supported the liberalization of the European air market, voting in favor of legislative packages that removed restrictions on routes and fares, such as the EU's third aviation liberalization package, and defended competition as a driver of efficiency in transport during its participation in state governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

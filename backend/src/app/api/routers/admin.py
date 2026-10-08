@@ -42,8 +42,10 @@ from app.services.content_cache import get_content, invalidate_content
 from app.services.media import media_url
 from app.services.serializers import (
     serialize_axis,
+    serialize_axis_definition,
     serialize_complexity,
     serialize_conditioner,
+    serialize_conditioner_definition,
     serialize_country,
     serialize_ideology_detail,
     serialize_ideology_list,
@@ -570,14 +572,7 @@ def put_axis_definition(
     axis_uuid = normalize_uuid(payload.axis_uuid) or payload.axis_uuid
     item = content_repo.put_axis_definition(ideology_uuid, axis_uuid, payload.model_dump())
     _audit(actor, "upsert", "ideology_axis_definition", item["uuid"])
-    return {
-        "uuid": item["uuid"],
-        "axis_uuid": item["axis_uuid"],
-        "value": item.get("value"),
-        "margin_left": item.get("margin_left"),
-        "margin_right": item.get("margin_right"),
-        "is_indifferent": bool(item.get("is_indifferent", False)),
-    }
+    return serialize_axis_definition(item, language.code)
 
 
 @router.delete(
@@ -609,11 +604,7 @@ def put_conditioner_definition(
     conditioner_uuid = normalize_uuid(payload.conditioner_uuid) or payload.conditioner_uuid
     item = content_repo.put_conditioner_definition(ideology_uuid, conditioner_uuid, payload.answer)
     _audit(actor, "upsert", "ideology_conditioner_definition", item["uuid"])
-    return {
-        "uuid": item["uuid"],
-        "conditioner_uuid": item["conditioner_uuid"],
-        "answer": item["answer"],
-    }
+    return serialize_conditioner_definition(item, language.code)
 
 
 @router.delete(

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4ae12ef9ed4244b98482bc26e0e01f77": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña mostró una postura progresista en temas de libertades individuales, incluyendo orientación sexual, durante su etapa en la transición democrática y los gobiernos de coalición con partidos de izquierda. El partido formó parte del Pacte Democràtic per Catalunya en 1977, que incluía formaciones de izquierda y defensoras de derechos civiles, y apoyó políticas de modernización social en Cataluña. Aunque no hubo declaraciones explícitas sobre orientación sexual en su programa, su alineación con corrientes liberales y su participación en gobiernos que avanzaron en derechos civiles sugieren una posición favorable a la libertad de orientación sexual, sin evidencia de apoyo a persecuciones penales.",
+      "justification_en": "Democratic Convergence of Catalonia showed a progressive stance on individual liberties, including sexual orientation, during the democratic transition and in coalition governments with left-wing parties. The party was part of the Democratic Pact for Catalonia in 1977, which included left-wing and civil rights-oriented formations, and supported social modernization policies in Catalonia. Although no explicit statements on sexual orientation appear in its programme, its alignment with liberal currents and participation in governments advancing civil rights suggest a favourable position toward sexual orientation freedom, without evidence of support for penal persecution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "0208b14277c35e5ea23f647c769de849",
+  "entity_uuid": "9eb0fd94de955ccfb4cda0a8fba6b4cd",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como figura prominente de Unidas Podemos y de la izquierda alternativa, la trayectoria y la ideología general de la entidad se alinean con la defensa de los servicios públicos, el acceso universal a la sanidad y el rechazo a la mercantilización de la salud y de los medicamentos, apoyando medidas de abolición o limitación severa de patentes médicas en beneficio del interés social. El margen refleja que la fuente oficial no menciona explícitamente las patentes farmacéuticas, deduciéndose su postura de su adscripción político-ideológica.",
+      "justification_en": "As a prominent figure of Unidas Podemos and the alternative left, the entity's trajectory and general ideology align with the defense of public services, universal access to healthcare, and the rejection of the commodification of health and medicines, supporting the abolition or severe limitation of medical patents for the public good. The margin reflects that the official source does not explicitly mention pharmaceutical patents, and this stance is inferred from her political-ideological affiliation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero",
+        "https://en.wikipedia.org/wiki/Irene_Montero",
+        "https://www.wikidata.org/wiki/Q21706297"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La trayectoria política de la entidad dentro de Podemos y su participación en gobiernos de coalición muestran un firme compromiso con la defensa de los servicios públicos y la sanidad gestionada de forma pública, oponiéndose frontalmente a los procesos de privatización y externalización sanitaria. El margen reducido denota la fuerte coherencia ideológica de la organización en este ámbito.",
+      "justification_en": "The entity's political career within Podemos and her participation in coalition governments show a firm commitment to the defense of public services and publicly managed healthcare, frontally opposing privatization and health outsourcing processes. The small margin denotes the strong ideological coherence of the organization in this area.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Irene_Montero",
+        "https://en.wikipedia.org/wiki/Irene_Montero",
+        "https://www.wikidata.org/wiki/Q21706297"
+      ]
+    }
+  }
+}

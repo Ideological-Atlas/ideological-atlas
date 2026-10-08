@@ -7,4 +7,5 @@ export type AxisAnswerInput = {
   value?: number | null;
   margin_left?: number;
   margin_right?: number;
+  is_indifferent?: boolean;
 };

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha promovido alianzas estratégicas con partidos estatales como el PSOE y el PP para gobernar Canarias, negociando recursos a cambio de apoyos parlamentarios, lo que refleja una orientación hacia la cooperación institucional y el diálogo con otras fuerzas políticas dentro del Estado español, evitando el aislamiento.",
+      "justification_en": "The Canarian Coalition has promoted strategic alliances with national parties such as the PSOE and the PP to govern the Canary Islands, negotiating resources in exchange for parliamentary support, reflecting a cooperative institutional orientation and dialogue with other political forces within the Spanish State, avoiding isolation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

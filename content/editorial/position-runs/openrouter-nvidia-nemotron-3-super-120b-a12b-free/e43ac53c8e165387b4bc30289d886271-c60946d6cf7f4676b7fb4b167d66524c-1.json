@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió fue una coalición/federación de partidos donde el poder se repartía entre sus dos componentes principales, CDC y UDC, con liderazgos negociados como el de Jordi Pujol y Artur Mas, sin un líder individual dominante que concentrara toda la autoridad. La estructura federativa implicaba poder distribuido entre las formaciones, aunque con influencia significativa de figuras individuales en su liderazgo.",
+      "justification_en": "Convergence and Union was a coalition/federation of parties where power was shared between its two main components, CDC and UDC, with negotiated leaderships like Jordi Pujol and Artur Mas, without a single individual dominating all authority. The federal structure implied distributed power between the formations, although with significant influence from individual figures in their leadership.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad, integrada por partidos como CDC (tendencia liberal) y UDC (democristiana), no mostró subordinación al papado de Roma en su actividad política; su enfoque fue el nacionalismo catalán y la autonomía dentro de España, sin vínculos institucionales con la Iglesia católica en sus decisiones de gobierno o ideología, priorizando lo civil sobre lo religioso en su accionar público.",
+      "justification_en": "The entity, composed of parties like CDC (liberal tendency) and UDC (Christian democratic), showed no subordination to the Papacy of Rome in its political activity; its focus was Catalan nationalism and autonomy within Spain, without institutional ties to the Catholic Church in its government decisions or ideology, prioritizing the civil over the religious in its public action.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 30,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante su existencia, Convergència i Unió no promovió el secesionismo como derecho permitido ni lo consideró delito; mantuvo una postura ambigua en el debate independentista, favoreciendo la autonomía y el diálogo con el Estado español, aunque en sus últimos años apoyó consultas y procesos hacia la autodeterminación sin declarar explícitamente la independencia como objetivo inmediato legalizable.",
+      "justification_en": "During its existence, Convergence and Union did not promote secessionism as an allowed right nor consider it a crime; it maintained an ambiguous stance in the independence debate, favoring autonomy and dialogue with the Spanish State, although in its later years it supported consultations and processes toward self-determination without explicitly declaring immediate independence as a legalizable goal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad no defendió una monarquía absolutista ni siquiera como preferencia teórica; su proyecto político se centró en el nacionalismo catalán dentro de un Estado español de autonomías, aceptando la monarquía parlamentaria existente como símbolo de unidad estatal, sin aspirar a cambiar su forma ni cuestionar su naturaleza constitucional en sus plataformas o acciones de gobierno.",
+      "justification_en": "The entity did not defend an absolutist monarchy even as a theoretical preference; its political project centered on Catalan nationalism within the Spanish State of autonomies, accepting the existing parliamentary monarchy as a symbol of state unity, without aspiring to change its form or question its constitutional nature in its platforms or government actions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

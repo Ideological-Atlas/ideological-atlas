@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas progresistas en materia ambiental, como la defensa de energías renovables y la protección de espacios naturales en las Islas Canarias, alineándose con posturas que favorecen una transición ecológica guiada por políticas públicas, lo que indica una inclinación hacia la industria verde obligatoria más que hacia la neutralidad tecnológica de mercado.",
+      "justification_en": "The Canarian Coalition has supported progressive environmental measures, such as defending renewable energies and protecting natural spaces in the Canary Islands, aligning with positions that favor an ecologically guided transition through public policies, indicating an inclination toward mandatory green industry over market technological neutrality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

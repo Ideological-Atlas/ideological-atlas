@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "La entidad evaluada es una organización armada y separatista vasca centrada en la independencia y el socialismo en el marco territorial de Euskal Herria, por lo que este eje sobre la divergencia regulatoria post-Brexit y los estándares industriales europeos resulta completamente ajeno a su naturaleza, objetivos históricos y trayectoria política documentada.",
+      "justification_en": "The evaluated entity is an armed Basque separatist organization focused on independence and socialism within the territorial framework of Euskal Herria, making this axis regarding post-Brexit regulatory divergence and European industrial standards completely unrelated to its nature, historical goals, and documented political trajectory.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

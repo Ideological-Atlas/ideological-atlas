@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo mixto en educación, apoyando tanto la mejora de la enseñanza pública como conciertos con centros privados concertados, sin apostar claramente por abolir el estatus benéfico ni por subvenciones estatales directas a élite educativa, según su enfoque de autonomía y progresismo moderado.",
+      "justification_en": "Canarian Coalition supports a mixed education model, advocating for public education improvement and agreements with privately funded schools, without clearly endorsing abolition of charitable status nor direct state subsidies for elite education, reflecting its moderate progressive and autonomy-focused stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

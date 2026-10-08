@@ -66,6 +66,22 @@ def ideology_association_key(ideology_uuid: str, association_uuid: str) -> dict[
     return {"pk": f"IDEOLOGY#{ideology_uuid}", "sk": f"ASSOC#{association_uuid}"}
 
 
+def entity_relation_key(relation_uuid: str) -> dict[str, str]:
+    return {"pk": "CONTENT#RELATION", "sk": f"RELATION#{relation_uuid}"}
+
+
+def justification_key(profile_uuid: str, section_uuid: str) -> dict[str, str]:
+    """Detailed position justifications live outside the profile item.
+
+    A full profile with long bilingual texts does not fit in DynamoDB's 400 KB
+    item limit, so each section is stored as its own item and read on demand.
+    """
+    return {
+        "pk": f"JUSTIFICATION#{profile_uuid}",
+        "sk": f"SECTION#{section_uuid}",
+    }
+
+
 def tag_key(tag_uuid: str) -> dict[str, str]:
     return {"pk": f"TAG#{tag_uuid}", "sk": "META"}
 

@@ -1,0 +1,31 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la construcción del Estado autonómico en España durante los gobiernos socialistas de Felipe González y colaboró con el PP de José María Aznar en medidas como la adopción del euro, mostrando un compromiso con el marco constitucional y legal del Estado español, incluso mientras impulsaba mayores competencias para Cataluña.",
+      "justification_en": "The party supported the building of the autonomous state in Spain during Felipe González's socialist governments and collaborated with José María Aznar's PP on measures such as euro adoption, showing commitment to Spain's constitutional and legal framework, even while pushing for greater Catalan competencies.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Desde el XVI congreso de CDC en 2012, el partido declaró abiertamente que su objetivo a medio plazo era la consecución del estado propio, es decir, la independencia de Cataluña, una posición que mantuvo tras la ruptura de CiU en 2015 y durante su refundación en 2016 como parte del proceso independentista.",
+      "justification_en": "From the XVI CDC congress in 2012, the party openly declared that its medium-term goal was the achievement of a sovereign state, meaning Catalan independence, a position it maintained after the CiU split in 2015 and during its 2016 refoundation as part of the pro-independence process.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

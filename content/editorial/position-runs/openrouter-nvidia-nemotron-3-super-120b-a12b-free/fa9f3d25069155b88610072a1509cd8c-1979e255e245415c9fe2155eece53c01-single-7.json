@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1478761e077c4fc68be980c2101772fc": {
+      "value": 37,
+      "margin_left": 15,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza explícitamente la violencia de ETA y apuesta por vías exclusivamente pacíficas y políticas para alcanzar sus objetivos, como se muestra en su fundación y declaraciones públicas. Esto indica una postura de compromiso con el marco institucional europeo y una preferencia por fortalecer la cooperación dentro de estructuras como la ESA mediante fondos destinados a proyectos comunes, más que por una salida inmediata.",
+      "justification_en": "Sortu explicitly rejects ETA violence and advocates for exclusively peaceful and political means to achieve its goals, as seen in its founding and public statements. This reflects a commitment to the European institutional framework and a preference for strengthening cooperation within structures like the ESA through funding for joint projects, rather than an immediate exit.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas progresistas en materia social, incluyendo la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una apertura a medidas de protección social que pueden incluir incentivos al nacimiento, aunque sin un enfoque explícito en ayudas específicas por nacimiento. Su ideología progresista y federalista sugiere una tendencia a favorecer intervenciones públicas en bienestar social, pero sin evidencia directa de que defienda ayudas específicas por nacimiento como prioridad política.",
+      "justification_en": "Canarian Coalition has supported progressive social policies such as the euthanasia law and the 'only yes means yes' law, indicating openness to social protection measures that could include birth incentives, though without an explicit focus on specific birth-related aid. Its progressive and federalist ideology suggests a tendency to favor public intervention in social welfare, but without direct evidence that it advocates for specific birth subsidies as a political priority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

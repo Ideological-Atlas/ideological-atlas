@@ -1,7 +1,6 @@
 """Integrity checks for the content fixtures shipped in content/fixtures."""
 
 import json
-import statistics
 import unittest
 from pathlib import Path
 from typing import Any
@@ -23,23 +22,6 @@ TAXONOMY_VALUES = {
     "alcance": {"universal", "nacional", "regional", "sectorial"},
     "epoca": {"clásica", "moderna", "contemporánea", "transhistórica"},
     "estado": {"vigente", "histórica"},
-}
-
-# Familias de ejes que miden lo mismo en niveles distintos: el segundo elemento es el eje
-# de referencia (el más específico) y el tercero el signo con el que se alinea.
-TWIN_FAMILIES: dict[str, tuple[list[tuple[int, int]], int]] = {
-    "social": ([(35, 1), (38, 1)], 38),
-    "economico": ([(37, 1), (45, 1), (86, 1)], 86),
-    "estado": ([(36, 1), (39, 1), (70, 1)], 70),
-    "religion": ([(59, 1), (255, 1)], 255),
-    "sanidad": ([(55, 1), (183, 1)], 183),
-    "militar-estructura": ([(64, 1), (170, 1)], 170),
-    "militar-intervencion": ([(68, -1), (171, 1)], 171),
-    "laboral-flexibilidad": ([(101, 1), (227, 1)], 227),
-    "laboral-salarios": ([(46, 1), (102, 1)], 102),
-    "fiscal-redistribucion": ([(52, 1), (117, 1)], 117),
-    "fiscal-herencias": ([(99, 1), (128, 1)], 128),
-    "territorio": ([(44, 1), (77, 1)], 77),
 }
 
 
@@ -78,15 +60,19 @@ class FixtureIntegrityTest(unittest.TestCase):
             if entry["model"] == CONDITIONER
         }
         cls.axis_rules = [
-            entry["fields"] for entry in cls.axes_entries if entry["model"] == AXIS_RULE
+            entry["fields"]
+            for entry in cls.axes_entries
+            if entry["model"] == AXIS_RULE and entry["fields"].get("active", True)
         ]
         cls.conditioner_rules = [
             entry["fields"]
             for entry in cls.conditioner_entries
-            if entry["model"] == CONDITIONER_RULE
+            if entry["model"] == CONDITIONER_RULE and entry["fields"].get("active", True)
         ]
         cls.section_rules = [
-            entry["fields"] for entry in load("02_sections.json") if entry["model"] == SECTION_RULE
+            entry["fields"]
+            for entry in load("02_sections.json")
+            if entry["model"] == SECTION_RULE and entry["fields"].get("active", True)
         ]
 
         cls.real_axes = [
@@ -100,6 +86,9 @@ class FixtureIntegrityTest(unittest.TestCase):
         for entry in cls.axis_definitions:
             fields = entry["fields"]
             cls.definition_by_ideology.setdefault(fields["ideology"], {})[fields["axis"]] = fields
+        cls.connected_catalogue = json.loads(
+            (fixtures_dir() / "13_connected_catalogue.json").read_text(encoding="utf-8")
+        )
 
     def informed_value(self, ideology: int, axis: int) -> int | None:
         fields = self.definition_by_ideology.get(ideology, {}).get(axis)
@@ -204,10 +193,10 @@ class FixtureIntegrityTest(unittest.TestCase):
                 f"context {pk} ({fields.get('name_es')}) covers {covered}/201 of its axis",
             )
 
-    def test_every_real_axis_scores_against_some_ideology(self) -> None:
+    def test_new_questions_do_not_inherit_legacy_scores(self) -> None:
         defined = {entry["fields"]["axis"] for entry in self.axis_definitions}
-        missing = [pk for pk in self.real_axes if pk not in defined]
-        self.assertEqual(missing, [], f"axes without any ideology definition: {missing}")
+        replacements = {pk for pk in self.real_axes if pk >= 1000}
+        self.assertFalse(defined & replacements, "Changed meanings must not inherit old scores")
 
     def test_no_conditioner_hides_a_whole_section(self) -> None:
         gated: dict[Any, list[int]] = {}
@@ -290,106 +279,159 @@ class FixtureIntegrityTest(unittest.TestCase):
 
     # ------------------------------------------------------------------ ideologías
 
-    def test_every_ideology_is_defined_across_every_level(self) -> None:
-        sections = {
-            entry["pk"]: entry["fields"]
-            for entry in load("02_sections.json")
-            if entry["model"] == "ideology.ideologysection"
+    def test_connected_catalogue_has_valid_references(self) -> None:
+        from app.schemas.connected import ConnectedCatalogue
+
+        self.assertTrue(ConnectedCatalogue.model_validate(load("13_connected_catalogue.json")))
+
+    def test_five_categories_have_published_independent_profiles(self) -> None:
+        catalogue = load("13_connected_catalogue.json")
+        entities = {entity["uuid"]: entity for entity in catalogue["entities"]}
+        published = [p for p in catalogue["profiles"] if p["status"] == "published"]
+        kinds = {entities[p["entity_uuid"]]["entity_type"] for p in published}
+        self.assertEqual(kinds, {"pensamiento", "movimiento", "organizacion", "figura", "regimen"})
+        self.assertLess(len({p["entity_uuid"] for p in published}), len(published))
+        for profile in published:
+            self.assertTrue(profile["source_ids"])
+            for position in profile["positions"]:
+                if position["status"] == "numeric":
+                    self.assertTrue(position["source_ids"])
+                    self.assertTrue(position["justification_es"].strip())
+                    self.assertTrue(position["justification_en"].strip())
+
+    def test_every_published_profile_answers_public_context_questions(self) -> None:
+        catalogue = self.connected_catalogue
+        public_contexts = {
+            fields["uuid"].replace("-", "")
+            for fields in self.conditioners.values()
+            if fields.get("visible") is True and fields.get("type") != "axis_range"
         }
-        level_axes = {}
-        for axis in self.real_axes:
-            complexity = sections[self.axes[axis]["section"]]["abstraction_complexity"]
-            level_axes.setdefault(complexity, []).append(axis)
-
-        for ideology in self.ideologies:
-            for complexity, axes in level_axes.items():
-                informed = sum(
-                    1 for axis in axes if self.informed_value(ideology, axis) is not None
-                )
-                share = informed / len(axes)
-                minimum = 0.85 if len(axes) > 100 else 0.9
-                self.assertGreaterEqual(
-                    share,
-                    minimum,
-                    f"{self.ideologies[ideology].get('name_es')} only covers {share:.0%} of level "
-                    f"{complexity}",
-                )
-
-    def test_twin_families_do_not_contradict_each_other(self) -> None:
-        for ideology in self.definition_by_ideology:
-            name = self.ideologies.get(ideology, {}).get("name_es", ideology)
-            for family, (members, reference) in TWIN_FAMILIES.items():
-                values = {
-                    axis: sign * self.informed_value(ideology, axis)
-                    for axis, sign in members
-                    if self.informed_value(ideology, axis) is not None
-                }
-                if len(values) < 2 or reference not in values:
-                    continue
-                if abs(values[reference]) < 25:
-                    # La referencia es neutra: no hay una dirección clara que exigir.
-                    continue
-                signs = {
-                    1 if value >= 25 else -1 if value <= -25 else 0 for value in values.values()
-                }
-                self.assertLessEqual(
-                    len({sign for sign in signs if sign}),
-                    1,
-                    f"{name} contradicts itself between {family} axes: {values}",
-                )
-
-    def test_most_values_keep_a_human_distribution(self) -> None:
-        values = [
-            fields["value"]
-            for definitions in self.definition_by_ideology.values()
-            for fields in definitions.values()
-            if not fields.get("is_indifferent") and fields.get("value") is not None
+        self.assertEqual(len(public_contexts), 35)
+        published = [
+            profile for profile in catalogue["profiles"] if profile["status"] == "published"
         ]
-        rounded = sum(1 for value in values if value % 5 == 0) / len(values)
-        extremes = sum(1 for value in values if abs(value) == 100) / len(values)
-        average = statistics.mean(abs(value) for value in values)
-
-        self.assertLessEqual(rounded, 0.8, f"{rounded:.0%} of the values are multiples of 5")
-        self.assertLessEqual(extremes, 0.06, f"{extremes:.0%} of the values sit on a pole")
-        self.assertGreaterEqual(average, 45)
-        self.assertLessEqual(average, 80)
-
-    def test_margins_follow_the_intensity_of_the_value(self) -> None:
-        entries = [
-            fields
-            for definitions in self.definition_by_ideology.values()
-            for fields in definitions.values()
-            if not fields.get("is_indifferent")
-            and fields.get("value") is not None
-            and fields.get("margin_left") is not None
-        ]
-        asymmetric = sum(
-            1 for fields in entries if fields["margin_left"] != fields["margin_right"]
-        ) / len(entries)
-        self.assertGreaterEqual(asymmetric, 0.3, "margins are too uniform")
-
-        def mean_margin(low: int, high: int) -> float:
-            selected = [fields for fields in entries if low <= abs(fields["value"]) < high]
-            return statistics.mean(
-                (fields["margin_left"] + fields["margin_right"]) / 2 for fields in selected
+        self.assertTrue(published)
+        for profile in published:
+            answers = profile.get("context_answers", {})
+            assessments = profile.get("context_assessments", {})
+            self.assertTrue(
+                answers or assessments,
+                f"profile {profile['uuid']} has no context answers or assessments",
             )
+            self.assertTrue(
+                set(answers).issubset(public_contexts),
+                f"profile {profile['uuid']} answers a non-public context question",
+            )
+            for conditioner_uuid, answer in answers.items():
+                conditioner = next(
+                    fields
+                    for fields in self.conditioners.values()
+                    if fields["uuid"].replace("-", "") == conditioner_uuid
+                )
+                accepted = (
+                    conditioner.get("accepted_values_es")
+                    or conditioner.get("accepted_values")
+                    or []
+                )
+                self.assertIn(answer, accepted, f"invalid answer for context {conditioner_uuid}")
 
-        self.assertGreater(
-            mean_margin(0, 20),
-            mean_margin(80, 101),
-            "central values must accept a wider range than the poles",
+    def test_context_catalogue_and_dependency_graph_are_complete(self) -> None:
+        real_contexts = [
+            fields
+            for fields in self.conditioners.values()
+            if fields.get("type") != "axis_range" and "[TEST" not in (fields.get("name_es") or "")
+        ]
+        self.assertEqual(len(real_contexts), 35)
+        self.assertEqual(len(self.axis_rules), 138)
+        self.assertEqual(len(self.conditioner_rules), 42)
+
+    def test_documented_context_assessments_follow_the_editorial_rules(self) -> None:
+        """Every applied assessment must be publishable as written."""
+        catalogue = self.connected_catalogue
+        conditions = {
+            fields["uuid"].replace("-", ""): fields
+            for fields in self.conditioners.values()
+            if fields.get("type") != "axis_range" and "[TEST" not in (fields.get("name_es") or "")
+        }
+        public_sources = {
+            source["uuid"]
+            for source in catalogue.get("sources", [])
+            if source["uuid"] not in {"legacy-fixture-positions", "legacy-fixture-context"}
+        }
+        reviewed = {
+            entity["uuid"]
+            for entity in catalogue["entities"]
+            if entity.get("name_es") == "Ada Colau"
+        }
+        seen = 0
+        for profile in catalogue["profiles"]:
+            assessments = profile.get("context_assessments") or {}
+            if profile["entity_uuid"] in reviewed:
+                self.assertTrue(assessments, "reviewed profile has no context assessments")
+            for uuid, assessment in assessments.items():
+                seen += 1
+                self.assertIn(uuid, conditions, f"unknown context question {uuid}")
+                status = assessment["status"]
+                self.assertIn(status, {"answered", "not_applicable", "no_evidence"})
+                if status != "answered":
+                    self.assertIsNone(assessment.get("answer"))
+                    continue
+                conditioner = conditions[uuid]
+                accepted = (
+                    conditioner.get("accepted_values_es")
+                    or conditioner.get("accepted_values")
+                    or []
+                )
+                self.assertIn(assessment["answer"], accepted)
+                sources = assessment.get("source_ids") or []
+                self.assertTrue(sources, "answered context needs sources")
+                self.assertTrue(
+                    set(sources) <= public_sources,
+                    f"answered context cites an unknown or internal source: {sources}",
+                )
+                for language in ("es", "en"):
+                    text = assessment[f"justification_{language}"]
+                    self.assertGreaterEqual(len(text), 200)
+                    self.assertLessEqual(len(text), 700)
+                    self.assertIsNone(
+                        next((char for char in text if char.isdigit()), None),
+                        f"justification_{language} contains digits: {text}",
+                    )
+        self.assertGreater(seen, 0, "no documented context assessments in the catalogue")
+
+    def test_planning_followups_are_hidden_until_planning_is_selected(self) -> None:
+        planning_followups = {40, 41}
+        planning_context = 47
+        rules = {
+            rule["axis"]: rule for rule in self.axis_rules if rule["axis"] in planning_followups
+        }
+
+        self.assertEqual(set(rules), planning_followups)
+        self.assertTrue(
+            all(
+                rule["conditioner"] == planning_context and rule["condition_values_es"] == ["true"]
+                for rule in rules.values()
+            )
+        )
+        self.assertFalse(
+            planning_followups & self.simulated_visible_axes({39: 0}),
+            "planning-only follow-ups must stay hidden at the neutral source value",
+        )
+        self.assertEqual(
+            planning_followups & self.simulated_visible_axes({39: -75}),
+            planning_followups,
         )
 
-    def test_indifference_stays_below_the_budget(self) -> None:
-        for ideology, definitions in self.definition_by_ideology.items():
-            indifferent = sum(1 for fields in definitions.values() if fields.get("is_indifferent"))
-            share = indifferent / len(definitions)
-            self.assertLessEqual(
-                share,
-                0.25,
-                f"{self.ideologies[ideology].get('name_es')} is indifferent "
-                f"on {share:.0%} of its axes",
-            )
+    def test_all_legacy_identities_have_traceable_destinations(self) -> None:
+        resolutions = json.loads(
+            (fixtures_dir().parent / "editorial/legacy-resolutions.json").read_text()
+        )
+        entities = {e["uuid"] for e in load("13_connected_catalogue.json")["entities"]}
+        self.assertEqual(len(resolutions), len(self.ideologies))
+        self.assertEqual(len({row["legacy_uuid"] for row in resolutions}), len(resolutions))
+        for row in resolutions:
+            self.assertTrue(row["reason"])
+            self.assertTrue(set(row["destinations"]) <= entities)
 
     def test_conditioner_answers_always_use_accepted_values(self) -> None:
         for entry in self.conditioner_definitions:
@@ -496,6 +538,71 @@ class FixtureIntegrityTest(unittest.TestCase):
                     0.9,
                     f"{self.ideologies[left].get('name_es')} and "
                     f"{self.ideologies[right].get('name_es')} are clones ({share:.0%} identical)",
+                )
+
+    def test_every_active_entity_has_a_complete_comparison_profile(self) -> None:
+        """Every active entity has a profile; published ones cover the public axes.
+
+        The Spanish expansion writes each profile as ``draft`` until the
+        documented axes are complete, so a draft record is a valid state while
+        the batch runs. A published profile must still cover the catalogue.
+        """
+        entities = {
+            item["uuid"]: item
+            for item in self.connected_catalogue["entities"]
+            if item["status"] != "retired"
+        }
+        profiles = list(self.connected_catalogue["profiles"])
+        published = [item for item in profiles if item["status"] == "published"]
+        profile_entities = {item["entity_uuid"] for item in profiles}
+        self.assertGreaterEqual(len(entities), 480)
+        self.assertTrue(set(entities) <= profile_entities)
+        self.assertTrue(all(len(item["positions"]) in {279, 280} for item in published))
+
+    def test_curated_additions_cover_every_required_category(self) -> None:
+        """The curated expansion keeps at least the requested volume per category."""
+        active = [
+            item for item in self.connected_catalogue["entities"] if item["status"] != "retired"
+        ]
+        counts: dict[str, int] = {}
+        for item in active:
+            counts[item["entity_type"]] = counts.get(item["entity_type"], 0) + 1
+        self.assertGreaterEqual(counts["movimiento"], 88)
+        self.assertGreaterEqual(counts["organizacion"], 56)
+        self.assertGreaterEqual(counts["figura"], 64)
+        self.assertGreaterEqual(counts["regimen"], 60)
+        published_general = {
+            item["entity_uuid"]
+            for item in self.connected_catalogue["profiles"]
+            if item["status"] == "published" and item["scope"] == "general"
+        }
+        published_any = {
+            item["entity_uuid"]
+            for item in self.connected_catalogue["profiles"]
+            if item["status"] == "published"
+        }
+        # The Spanish expansion writes each profile as draft until its documented
+        # axes are complete; those entities are checked by test_spain_expansion.
+        expansion_drafts = {
+            item["entity_uuid"]
+            for item in self.connected_catalogue["profiles"]
+            if item["status"] == "draft"
+            and str(item.get("editorial_version", "")).startswith("documented-spain")
+        }
+        for item in active:
+            if item["entity_type"] == "pensamiento":
+                continue
+            if item["uuid"] in expansion_drafts:
+                self.assertTrue(item["media"], f"Missing media: {item['name_es']}")
+                continue
+            # A few legacy identities only carry a thematic scope (for example Mandela);
+            # every other entity must have its own published general profile.
+            expected = published_any if item["name_es"] == "Nelson Mandela" else published_general
+            self.assertIn(item["uuid"], expected, f"Missing published profile: {item['name_es']}")
+            self.assertTrue(item["media"], f"Missing media: {item['name_es']}")
+            if item.get("wikipedia_urls"):
+                self.assertTrue(
+                    item.get("wikipedia_checked"), f"Unverified identity: {item['name_es']}"
                 )
 
 

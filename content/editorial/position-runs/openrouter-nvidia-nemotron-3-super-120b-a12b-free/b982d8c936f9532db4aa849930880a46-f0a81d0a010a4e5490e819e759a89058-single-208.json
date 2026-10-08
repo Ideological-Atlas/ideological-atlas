@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras del gobierno de José María Aznar, como la adopción del euro y el control presupuestario, lo que indica una postura favorable a la libertad de expresión comercial, aunque dentro de un marco de responsabilidad fiscal y autonomía, sin llegar a posiciones absolutas.",
+      "justification_en": "The party supported liberalizing measures under José María Aznar's government, such as euro adoption and budget control, indicating a favorable stance toward commercial speech freedom, though within a framework of fiscal responsibility and autonomy, not reaching absolutist positions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

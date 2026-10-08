@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "89e7702e669549b4a05999afa5d8f6a5": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende explícitamente la monarquía como forma de Estado dentro de España, rechazando la independencia y afirmando su lealtad a la Constitución y al Rey, lo que indica una posición favorable a la monarquía aunque no extrema, ya que su enfoque principal es la autonomía dentro del Estado español.",
+      "justification_en": "The Canarian Coalition explicitly defends the monarchy as the form of state within Spain, rejecting independence and affirming loyalty to the Constitution and the King, indicating a favorable position toward monarchy, though not extreme, as its main focus is autonomy within the Spanish state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "23e344643ab749c4860191cdd4127404": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una mayor intervención estatal en la provisión de servicios sociales y una distribución más equitativa del ingreso, como se refleja en su programa electoral de 1986 y en las declaraciones de Adolfo Suárez durante las campañas de los años ochenta, lo que indica una preferencia por la cultura subvencionada sobre la de mercado puro. Sin embargo, también apoyó reformas económicas liberales y una mayor independencia en política exterior, lo que muestra una postura centrista que no rechaza completamente el mercado, justificando un valor positivo pero moderado.",
+      "justification_en": "The CDS advocated for greater state intervention in social services and a more equitable distribution of income, as reflected in its 1986 electoral program and Adolfo Suárez’s campaign statements during the 1980s, indicating a preference for subsidized culture over pure market culture. However, it also supported economic liberalization and greater foreign policy independence, showing a centrist stance that does not fully reject the market, justifying a positive but moderate value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5dcc5a403a5b4c76a8ea620624d52360": {
+      "value": 8,
+      "margin_left": 42,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La información disponible sitúa a Democracia Nacional en la extrema derecha y el nacionalismo identitario, pero no documenta propuestas sobre financiación de I+D ni una preferencia por asumir riesgos estatales elevados. La leve inclinación hacia la financiación conservadora tradicional es una inferencia débil de su familia política; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The available information places National Democracy on the far right and in identity nationalism, but documents no proposals on R&D funding or preference for high-risk state investment. The slight lean toward traditional conservative funding is a weak inference from its political family; uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

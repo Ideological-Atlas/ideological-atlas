@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización progresista y de centro político, con raíces en formaciones centristas y liberales, lo que indica una predisposición hacia políticas de mercado más que hacia una economía dirigida. Aunque defiende la autonomía y la intervención pública en áreas específicas como compensaciones por insularidad, su apoyo a la Constitución, la monarquía y su historial de acuerdos con el PP sugieren una orientación favorable al libre mercado dentro del marco autonómico español.",
+      "justification_en": "The Canarian Coalition defines itself as a progressive and centrist organization, rooted in centrist and liberal formations, indicating a leaning toward market-oriented policies rather than a planned economy. While it advocates for autonomy and public intervention in specific areas such as compensation for insularity, its support for the Constitution, the monarchy, and its historical agreements with the PP suggest a favorable orientation toward free markets within the Spanish autonomous framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0de03c224ff346f4b5a15582d2b9180f": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió políticas sociales moderadas sin promover servicios obligatorios para jóvenes, favoreciendo la libertad individual y la iniciativa privada en lugar de imposiciones estatales, como se refleja en su enfoque liberal y centrista durante los ochenta y noventa.",
+      "justification_en": "The CDS supported moderate social policies without advocating mandatory youth service, favoring individual liberty and private initiative over state impositions, as reflected in its liberal and centrist approach during the eighties and nineties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición equilibrada en materia de herencia, respetando los derechos de propiedad privada y la transmisión familiar, sin apoyar una herencia básica universal ni abolir la herencia privada, alineándose con su ideología centrista y liberal.",
+      "justification_en": "The CDS maintained a balanced position on inheritance, respecting private property rights and family transmission, without supporting a universal basic inheritance nor abolishing private inheritance, aligning with its centrist and liberal ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró cierta flexibilidad hacia medidas que facilitaban el acceso al empleo juvenil, incluyendo posibles diferenciaciones salariales como incentivo a la contratación, sin oponerse frontalmente a un salario mínimo reducido para jóvenes en contextos de alta desempleo.",
+      "justification_en": "The CDS showed some flexibility toward measures facilitating youth employment access, including possible wage differentials as hiring incentives, without outright opposing a reduced minimum wage for youth in high unemployment contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "3d3f8cb0b16944888d7d839a46f2ccfe": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la responsabilidad individual en la financiación de la educación superior, oponiéndose a la condonación total de deuda estudiantil y apoyando sistemas de pago basado en la capacidad económica posterior, coherente con su enfoque liberal y de mérito.",
+      "justification_en": "The CDS defended individual responsibility in financing higher education, opposing total student debt forgiveness and supporting repayment systems based on post-education economic capacity, consistent with its liberal and merit-based approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "6dd2a5bcaef84653a406748ee411208c": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó programas de movilidad educativa con financiación pública parcial, como iniciativas similares a Erasmus, considerando que la inversión en formación y experiencia internacional beneficiaba el desarrollo profesional y la cohesión europea, sin exigir autofinanciación total.",
+      "justification_en": "The CDS supported educational mobility programs with partial public funding, such as Erasmus-like initiatives, considering that investment in training and international experience benefited professional development and European cohesion, without requiring full self-financing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "818e7026f4e043fb8099abde10e77227": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS favoreció políticas de acceso a la vivienda mediante incentivos fiscales y apoyo a la iniciativa privada, sin promover avales públicos al 100% para vivienda joven, confiando más en el ahorro previo y la responsabilidad individual que en la intervención estatal directa.",
+      "justification_en": "The CDS favored housing access policies through tax incentives and support for private initiative, without promoting 100% public guarantees for youth housing, relying more on prior savings and individual responsibility than direct state intervention.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó acciones culturales dirigidas a jóvenes, incluyendo bonos y subvenciones para acceso a actividades culturales, considerando que el apoyo estatal a la cultura juvenil fomentaba la participación social y el desarrollo personal, especialmente durante su auge en los ochenta.",
+      "justification_en": "The CDS supported cultural actions directed at youth, including bonuses and subsidies for access to cultural activities, considering that state support for youth culture fostered social participation and personal development, especially during its peak in the eighties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición equilibrada en prioridades presupuestarias, sin favorecer claramente a juventud ni pensionistas, ajustando sus propuestas según las circunstancias económicas y sociales, reflejando su carácter de partido de centro pragmático y negociador.",
+      "justification_en": "The CDS maintained a balanced position on budgetary priorities, without clearly favoring youth or pensioners, adjusting its proposals according to economic and social circumstances, reflecting its character as a pragmatic and negotiating centrist party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

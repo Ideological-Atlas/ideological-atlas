@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la financiación autonómica iniciada durante el gobierno socialista de Felipe González y la continuada bajo el PP de José María Aznar, favoreciendo acuerdos como el Pacto del Majestic que impulsaron la descentralización y el traspaso de competencias, lo que refleja una preferencia por un sistema judicial alineado con la autonomía y la revisibilidad institucional, sin llegar a posturas maximalistas.",
+      "justification_en": "The party supported the autonomy financing initiated under Felipe González’s socialist government and continued under José María Aznar’s PP, backing agreements like the Pact of Majestic that advanced decentralization and competence transfers, reflecting a preference for a judicial system aligned with autonomy and institutional reviewability, without reaching maximalist positions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "61de8a7324c150338d520e2c392e843a",
+  "entity_uuid": "facaa9cde9bc560193a3fc9e5c9db69f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El movimiento documentado se centró en oponerse a la guerra de Irak mediante movilizaciones; ese propósito no informa de sus preferencias sobre la lengua obligatoria de enseñanza. La posición queda en el centro por falta de una conexión documentada, con incertidumbre amplia hacia ambos polos.",
+      "justification_en": "The documented movement focused on opposing the Iraq War through demonstrations; that purpose does not reveal its preferences on mandatory language instruction. The position stays at the midpoint because no connection is documented, with broad uncertainty toward both poles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas contra la guerra y no propuestas sobre financiación de especialidades médicas. No hay un rasgo documentado que permita inferir una preferencia sanitaria concreta, así que el centro refleja ausencia de evidencia y el margen amplio cubre ambos sentidos posibles.",
+      "justification_en": "The sources describe protests against the war and provide no proposals on funding medical specialties. No documented trait supports an inference about a specific healthcare preference, so the midpoint reflects missing evidence and the broad margin covers either possible direction.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La oposición a la guerra de Irak, que constituye el rasgo documentado del movimiento, no establece una postura sobre la vacunación obligatoria ni sobre la libertad de elección médica. Sin vínculo probatorio entre ambos asuntos, se mantiene el centro y una incertidumbre amplia.",
+      "justification_en": "Opposition to the Iraq War, the movement's documented trait, does not establish a position on mandatory vaccination or freedom of medical choice. With no evidentiary link between these issues, the midpoint and a broad uncertainty margin are appropriate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material factual trata de movilizaciones contra una intervención militar y no de modelos de seguro médico. No permite atribuir al movimiento apoyo a cobertura obligatoria ni a seguros individuales, por lo que el centro expresa falta de información y el margen permanece amplio.",
+      "justification_en": "The factual material concerns demonstrations against a military intervention, not health insurance models. It does not support attributing either mandatory coverage or individual insurance to the movement, so the midpoint reflects missing information and the margin remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas documentan la oposición a la guerra y el alcance de las protestas, pero no abordan copagos ni acceso sanitario. No existe base para situar al movimiento en uno de esos polos; el centro y el margen amplio dejan constancia de esa incertidumbre.",
+      "justification_en": "The supplied sources document opposition to the war and the scale of the protests, but do not address co-payments or healthcare access. There is no basis for placing the movement at either pole; the midpoint and broad margin record that uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El movimiento está documentado por sus protestas contra la guerra, sin planteamientos sobre gestión estatal o mercado sanitario. Ese rasgo no permite inferir un modelo de provisión médica; la posición central señala falta de evidencia y el margen admite opciones en ambos sentidos.",
+      "justification_en": "The movement is documented through its protests against the war, with no statements on state management or healthcare markets. That trait does not support an inference about medical provision; the central position marks missing evidence and the margin allows either direction.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La coordinación de protestas en numerosas ciudades demuestra alcance internacional de la movilización, pero no revela una preferencia sobre centralización administrativa de la sanidad. Sin relación documentada con ese asunto, el centro es prudente y la incertidumbre es amplia.",
+      "justification_en": "The coordination of protests across many cities shows the movement's international reach, but does not reveal a preference on healthcare administration. With no documented link to that issue, the midpoint is cautious and uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen movilizaciones antibélicas, no sistemas de financiación sanitaria ni seguros sociales. No se puede deducir una preferencia fiscal o contributiva a partir de la oposición a la guerra; se conserva el centro con margen amplio por falta de evidencia.",
+      "justification_en": "The sources describe anti-war demonstrations, not healthcare funding systems or social insurance. A fiscal or contributory preference cannot be deduced from opposition to the war; the midpoint is retained with a broad margin because evidence is absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material no menciona terapias alternativas, homeopatía ni criterios de evidencia médica. La identidad antibélica documentada no permite inferir una postura sobre prácticas clínicas, de modo que el centro refleja desconocimiento y el margen cubre ambos polos.",
+      "justification_en": "The material does not mention alternative therapies, homeopathy, or standards of medical evidence. The documented anti-war identity does not support an inference about clinical practice, so the midpoint reflects lack of information and the margin covers both poles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las protestas descritas se refieren a la guerra de Irak y no a patentes farmacéuticas o propiedad intelectual médica. Ningún rasgo documentado conecta la movilización con esa cuestión; se asigna el centro y un margen amplio por incertidumbre sustancial.",
+      "justification_en": "The protests described concern the Iraq War, not pharmaceutical patents or medical intellectual property. No documented trait connects the movement to that issue; the midpoint and broad margin reflect substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La información disponible identifica un movimiento de protesta contra la guerra, pero no describe propuestas sobre propiedad o gestión de servicios sanitarios. No cabe inferir apoyo a la gestión pública exclusiva ni a la privatización total; el centro y el margen amplio expresan esa falta de base.",
+      "justification_en": "The available information identifies a protest movement against the war, but gives no proposals on healthcare ownership or management. Support for exclusive public management or total privatisation cannot be inferred; the midpoint and broad margin express that lack of basis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material no aborda jurisdicción religiosa, legislación civil ni organización judicial. La oposición a la guerra no permite atribuir al movimiento una preferencia sobre la fuente de autoridad legal; el centro evita inventar una postura y el margen amplio refleja la incertidumbre.",
+      "justification_en": "The material does not address religious jurisdiction, civil law, or judicial organisation. Opposition to the war does not establish the movement's preference on legal authority; the midpoint avoids inventing a position and the broad margin reflects uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La oposición a la invasión está documentada, pero las fuentes no identifican si las personas protestaban por la primacía del derecho internacional o por otros motivos antibélicos. Por ello no se atribuye una postura jurídica concreta y se mantiene una incertidumbre amplia hacia ambos polos.",
+      "justification_en": "Opposition to the invasion is documented, but the sources do not establish whether participants objected on grounds of international law or for other anti-war reasons. No specific legal position is attributed, and broad uncertainty toward both poles is retained.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes no relacionan las manifestaciones con la pena de muerte ni con políticas penales. El carácter antibélico documentado no basta para inferir una posición sobre castigos judiciales; el centro expresa falta de evidencia y el margen amplio admite ambas orientaciones.",
+      "justification_en": "The sources do not connect the demonstrations to capital punishment or penal policy. The documented anti-war character is insufficient to infer a position on judicial punishment; the midpoint reflects missing evidence and the broad margin allows either orientation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "La movilización fue internacional y se opuso a la guerra, pero eso no establece si sus participantes favorecían la persecución global de crímenes o la no injerencia soberana. La escala mundial de las protestas no equivale a una doctrina jurídica; el centro conserva esa ambigüedad.",
+      "justification_en": "The mobilisation was international and opposed the war, but this does not establish whether participants favoured global prosecution of crimes or sovereign non-interference. Worldwide protests do not amount to a legal doctrine; the midpoint preserves that ambiguity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material trata de acciones públicas contra la guerra y no de la composición de tribunales o la participación de jurados. No existe un vínculo documentado que permita asignar una preferencia procesal al movimiento, así que el centro y el margen amplio reflejan incertidumbre.",
+      "justification_en": "The material concerns public actions against the war, not court composition or jury participation. No documented link supports assigning the movement a procedural preference, so the midpoint and broad margin reflect uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas y coordinación entre ciudades, sin información sobre precedentes vinculantes o independencia interpretativa de los jueces. La actividad política del movimiento no permite deducir esa preferencia institucional; se mantiene el centro con margen amplio.",
+      "justification_en": "The sources describe protests and coordination across cities, with no information on binding precedent or judicial interpretive independence. The movement's political activity does not reveal that institutional preference; the midpoint is retained with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El movimiento documentado se ocupó de oponerse a una guerra, no de proponer arbitraje privado competitivo o un monopolio judicial estatal. No hay evidencia para trasladar su postura sobre política exterior a este eje institucional; el centro y el margen amplio reflejan esa distancia.",
+      "justification_en": "The documented movement opposed a war; it did not propose competitive private arbitration or a state judicial monopoly. There is no evidence for transferring its foreign policy stance to this institutional axis; the midpoint and broad margin reflect that distance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La información factual no trata de derecho consuetudinario, codificación legislativa ni tradiciones jurídicas. La oposición a una intervención militar no indica qué sistema legal preferían los manifestantes; el centro evita atribuciones no sustentadas y el margen deja abierta la incertidumbre.",
+      "justification_en": "The factual information does not concern customary law, legislative codification, or legal traditions. Opposition to a military intervention does not indicate which legal system protesters preferred; the midpoint avoids unsupported attribution and the margin leaves uncertainty open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes no presentan posiciones del movimiento sobre prisión perpetua, límites de condena o reinserción. Su oposición a la guerra no acredita una preferencia penal concreta; por ello el centro refleja la ausencia de datos y el margen amplio contempla posibles posiciones en ambos lados.",
+      "justification_en": "The sources present no movement positions on life imprisonment, sentence limits, or rehabilitation. Its opposition to the war does not establish a specific penal preference; the midpoint reflects the absence of data and the broad margin allows positions on either side.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las acciones colectivas descritas no informan sobre quién debe ejercer la acción penal ni sobre el papel de la fiscalía. Participar en protestas no demuestra una preferencia por la acusación popular o su monopolio, así que el centro y el margen amplio reflejan falta de evidencia.",
+      "justification_en": "The collective actions described provide no information on who should bring criminal proceedings or on the prosecutor's role. Taking part in protests does not show a preference for popular prosecution or its monopoly, so the midpoint and broad margin reflect missing evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -54,
+      "margin_left": 18,
+      "margin_right": 39,
+      "provenance": "documented",
+      "justification_es": "El movimiento organizó y sostuvo manifestaciones públicas contra la guerra en muchas ciudades, lo que respalda una inclinación favorable al ejercicio de ese derecho. La actividad no demuestra que el derecho sea inviolable ni precisa límites jurídicos, así que queda margen de incertidumbre en ambos sentidos.",
+      "justification_en": "The movement organised and sustained public demonstrations against the war in many cities, supporting an inclination in favour of exercising that right. Its activity does not establish that the right is inviolable or define legal limits, so uncertainty remains in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La documentación se refiere a movilizaciones contra la guerra y no al gobierno de consejos judiciales. No permite saber si el movimiento prefería control democrático o autogobierno corporativo de jueces; el centro y el margen amplio reconocen que ambas opciones quedan abiertas.",
+      "justification_en": "The documentation concerns demonstrations against the war, not the governance of judicial councils. It does not show whether the movement preferred democratic control or judicial self-government; the midpoint and broad margin recognise that both options remain open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "No hay en las fuentes información sobre cómo deberían seleccionarse los jueces. La participación en protestas contra la guerra no permite inferir apoyo a la elección por sufragio ni a la designación parlamentaria; se conserva el centro y un margen amplio por falta de evidencia.",
+      "justification_en": "The sources contain no information on how judges should be selected. Participation in anti-war protests does not support an inference in favour of election by universal suffrage or parliamentary appointment; the midpoint and broad margin are retained because evidence is lacking.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War"
+      ]
+    }
+  }
+}

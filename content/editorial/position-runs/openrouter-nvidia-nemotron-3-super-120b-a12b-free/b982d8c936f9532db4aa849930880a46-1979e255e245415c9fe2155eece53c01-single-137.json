@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6003d063f3f34d7abf49be13bedd70c5": {
+      "value": 70,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa de gobierno en la Generalidad de Cataluña, Convergència Democràtica de Catalunya apoyó políticas económicas liberales y de colaboración con los gobiernos estatales tanto socialistas como del PP, facilitando acuerdos que permitieron la integración de España en el euro y apoyando medidas de control presupuestario y liberalización, lo que indica una preferencia por enfoques de laissez-faire en la movilidad y la política económica plutôt que por intervenciones forzosas de retorno de talento.",
+      "justification_en": "During its period in government in Catalonia, Convergència Democràtica de Catalunya supported liberal economic policies and collaboration with both socialist and PP-led central governments, facilitating agreements that enabled Spain's adoption of the euro and backing budgetary control and liberalization measures, indicating a preference for laissez-faire approaches in mobility and economic policy rather than forced talent return schemes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

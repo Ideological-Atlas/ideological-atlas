@@ -1,0 +1,61 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna, como partido socialdemócrata y pacifista, ha participado en gobiernos de coalición y ha apoyado acuerdos como el Pacto de Ajuria Enea por la paz, lo que indica una preferencia por mecanismos de diálogo y transparencia institucional en lugar del borrado de historial. Su defensa de la participación democrática y su presencia en instituciones públicas sugieren un posicionamiento favorable al registro público inmutable como garantía de rendición de cuentas.",
+      "justification_en": "As a social-democratic and pacifist party, Eusko Alkartasuna has participated in coalition governments and supported agreements like the Ajuria Enea Pact for peace, indicating a preference for dialogue and institutional transparency over history erasure. Its defense of democratic participation and presence in public institutions suggests a favorable stance toward immutable public records as a guarantee of accountability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como progresista y de centro-izquierda, con una ideología socialdemócrata que tiende a favorecer la regulación para corregir desigualdades y proteger derechos colectivos. Su participación en gobiernos que han impulsado políticas de bienestar y su alineación con corrientes europeas progresistas sugieren una inclinación hacia la regulación preventiva de la IA como herramienta para asegurar un desarrollo ético y justo, aunque sin llegar a posiciones extremas.",
+      "justification_en": "Eusko Alkartasuna defines itself as progressive and centre-left, with a social-democratic ideology that tends to favor regulation to correct inequalities and protect collective rights. Its participation in governments that have promoted welfare policies and its alignment with European progressive currents suggest an inclination toward preventive AI regulation as a tool to ensure ethical and just development, though not reaching extreme positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la creación de un País Vasco independiente dentro del marco de la Unión Europea, lo que implica una visión de cooperación transfronteriza y apertura a estructuras supranacionales. Esta postura, enfocada en la interdependencia y la colaboración más allá de las fronteras estatales, sugiere una preferencia por el flujo libre de datos global como extensión de su compromiso con la integración y la cooperación internacional, aunque matizada por su énfasis en la soberanía nacional vasca.",
+      "justification_en": "Eusko Alkartasuna supports the creation of an independent Basque Country within the framework of the European Union, implying a vision of transborder cooperation and openness to supranational structures. This stance, focused on interdependence and collaboration beyond state borders, suggests a preference for global free flow of data as an extension of its commitment to integration and international cooperation, though tempered by its emphasis on Basque national sovereignty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como aconfesional, pacifista y defiende los derechos individuales y colectivos dentro de un marco democrático y progresista. Su enfoque en la libertad, la participación ciudadana y la protección de las libertades civiles, junto con su desconfianza hacia autoritarismos, indica una inclinación hacia el anonimato absoluto en la red como forma de preservar la privacidad y la libertad de expresión, especialmente en contextos de vigilancia estatal o corporativa.",
+      "justification_en": "Eusko Alkartasuna defines itself as non-denominational, pacifist, and defends individual and collective rights within a democratic and progressive framework. Its focus on freedom, citizen participation, and protection of civil liberties, along with its distrust of authoritarianism, indicates an inclination toward absolute online anonymity as a means to preserve privacy and freedom of expression, especially in contexts of state or corporate surveillance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

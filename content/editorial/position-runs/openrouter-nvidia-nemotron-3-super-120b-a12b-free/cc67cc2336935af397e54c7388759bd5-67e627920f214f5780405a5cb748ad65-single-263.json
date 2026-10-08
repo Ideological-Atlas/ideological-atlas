@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se opuso inicialmente a leyes progresistas como el matrimonio homosexual y la interrupción voluntaria del embarazo, lo que indica una posición más conservadora en cuestiones sociales. Sin embargo, en años recientes ha apoyado medidas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', mostrando una evolución hacia posturas más liberales. Esta dualidad sitúa su posición en el eje entre desalojo administrativo rápido y autorización judicial previa, con una tendencia moderada hacia la garantía procesal, pero sin llegar a extremos.",
+      "justification_en": "The Canarian Coalition initially opposed progressive laws such as same-sex marriage and voluntary abortion, indicating a more conservative stance on social issues. However, in recent years it has supported progressive measures like the euthanasia law and the 'only yes means yes' law, showing an evolution toward more liberal positions. This duality places its position on the axis between quick administrative eviction and judicial authorization with procedural guarantees, leaning moderately toward procedural guarantees but not reaching extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

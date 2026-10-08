@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6dd2a5bcaef84653a406748ee411208c": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha gobernado Canarias desde 1993 con políticas que incluyen acuerdos para financiar movilidad educativa y programas de intercambio dentro de España y Europa, alineándose con iniciativas como Erasmus mediante convenios institucionales y apoyo a la formación continua de residentes canarios en el extranjero mediante financiación pública. Esto refleja una inclinación hacia la movilidad financiada totalmente, aunque sin ser absoluta debido a su enfoque pragmático y de negociación con el Estado central.",
+      "justification_en": "The Canarian Coalition has governed the Canary Islands since 1993, promoting educational mobility through publicly funded exchange programs and agreements with European initiatives like Erasmus, supporting students and professionals with institutional financing. This reflects a preference for fully funded mobility, though not absolute, due to its pragmatic stance and negotiation-based approach with the central Spanish state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

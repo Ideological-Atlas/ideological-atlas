@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8a3da6af9fb5435098820f5a5aac49b3": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo mixto donde el Estado impulsa iniciativas estratégicas en sectores clave como la investigación aplicada a las necesidades insulares (energías renovables, biodiversidad, astrofísica), pero también apoya la participación privada y los incentivos a la innovación empresarial, tal como refleja su apuesta por el desarrollo tecnológico con fondos estructurales europeos y colaboración público-privada.",
+      "justification_en": "The party supports a mixed model where the State leads strategic initiatives in sectors vital to the islands (renewable energy, biodiversity, astrophysics), while also encouraging private participation and business innovation incentives, as seen in its support for technological development using European structural funds and public-private collaboration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

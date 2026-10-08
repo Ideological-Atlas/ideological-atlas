@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya un desarrollo urbanístico necesario para atender las necesidades de las islas, pero dentro de un marco de sostenibilidad y respeto al entorno natural, defendiendo políticas de ordenación territorial que equilibran crecimiento y protección ambiental, sin llegar a la prioridad absoluta del desarrollo sobre la conservación.",
+      "justification_en": "The Canarian Coalition supports necessary urban development to meet the islands' needs, but within a framework of sustainability and respect for the natural environment, advocating territorial planning policies that balance growth and environmental protection, without giving absolute priority to development over conservation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

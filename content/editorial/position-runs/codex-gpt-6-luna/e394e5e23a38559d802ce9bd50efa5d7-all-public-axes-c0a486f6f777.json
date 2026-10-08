@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "2c369ad1ebff572c9a04afed52e9522f",
+  "entity_uuid": "e394e5e23a38559d802ce9bd50efa5d7",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": -8,
+      "margin_left": 36,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La campaña defendía límites legales a la jornada para mejorar las condiciones obreras, pero el material no vincula las prestaciones sociales con la obligación de trabajar. Su orientación hacia la protección laboral permite una inferencia débil, sin revelar una postura sobre esa condición; por eso la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The campaign supported legal limits on working hours to improve workers’ conditions, but the material does not connect social benefits to an obligation to work. Its concern for labour protection offers only a weak inference and does not establish a position on that condition, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen una campaña por la jornada reducida y la protección de los trabajadores, sin información sobre ayudas por nacimiento. Ese rasgo de la agenda obrera no permite deducir una preferencia sobre incentivos a la natalidad, así que la posición queda abierta hacia ambos lados.",
+      "justification_en": "The sources describe a campaign for shorter working hours and worker protection, with no information about birth grants. That feature of the labour agenda does not support an inference about birth incentives, so the position remains open in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material trata de límites a la jornada laboral, no de pensiones británicas ni de sus reglas de actualización. La defensa de mejoras para los trabajadores no basta para inferir qué fórmula de aumento de pensiones habría apoyado el movimiento; queda incertidumbre amplia a ambos lados.",
+      "justification_en": "The material concerns limits on working hours, not British pensions or their uprating rules. Support for improving workers’ conditions is not enough to infer which pension uprating formula the movement would have favoured, leaving broad uncertainty on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan de pensiones ni de su poder adquisitivo. Aunque la campaña reclamaba mejoras para la clase obrera, ese objetivo general no determina si habría preferido aumentos reales o una congelación nominal; la evidencia deja amplio margen en ambas direcciones.",
+      "justification_en": "The sources do not address pensions or their purchasing power. Although the campaign sought improvements for the working class, that general aim does not establish whether it would have preferred real increases or a nominal freeze, leaving wide uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La campaña se centraba en la duración de la jornada y no describe derechos de viajeros ni contratos turísticos. Su defensa de límites legales en el ámbito laboral no permite trasladar una preferencia concreta a las garantías de servicios turísticos; la posición queda indeterminada.",
+      "justification_en": "The campaign focused on working hours and does not describe travellers’ rights or tourism contracts. Its support for legal limits in employment does not establish a specific preference about tourism guarantees, so the position remains undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no aborda violencia de pareja, igualdad jurídica por sexo ni protecciones específicas para mujeres. La defensa de mejores condiciones laborales, incluida la reducción de jornada para mujeres en algunos antecedentes, no revela qué régimen jurídico habría preferido el movimiento en este asunto.",
+      "justification_en": "The material does not address intimate partner violence, legal equality by sex, or specific protections for women. Support for better working conditions, including shorter hours for women in some historical precedents, does not reveal which legal regime the movement would have preferred on this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen reivindicaciones laborales y no regulan desalojos, ocupación de viviendas ni garantías procesales. El apoyo a la limitación legal de la jornada no permite atribuir al movimiento una preferencia entre rapidez administrativa y autorización judicial; ambas direcciones quedan abiertas.",
+      "justification_en": "The sources describe labour demands and do not address evictions, occupied housing, or procedural safeguards. Support for legal limits on working hours does not establish a preference between rapid administrative eviction and prior judicial authorisation, leaving both directions open.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La referencia a Haymarket sitúa el origen del Primero de Mayo, pero no establece una posición del movimiento sobre proyectiles, agentes químicos o tácticas de dispersión. La evidencia disponible no permite inferir una preferencia concreta sobre el equipo policial.",
+      "justification_en": "The reference to Haymarket locates the origins of May Day, but it does not establish the movement’s position on impact projectiles, chemical agents, or crowd-control tactics. The available evidence does not support a specific preference about police equipment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material se ocupa de la jornada laboral y de la acción colectiva obrera, sin tratar la responsabilidad civil de agentes públicos. Ningún rasgo documentado permite saber si el movimiento habría preferido inmunidad amplia o responsabilidad personal por actuaciones ilícitas.",
+      "justification_en": "The material concerns working hours and collective labour action, not the civil liability of public officers. No documented feature establishes whether the movement would have preferred broad immunity or personal liability for unlawful conduct.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen propuestas sobre cómo seleccionar al poder ejecutivo. La reivindicación de límites legales al trabajo expresa una campaña política y social, pero no indica si sus integrantes favorecían la designación técnica o la elección popular de gobernantes.",
+      "justification_en": "The sources do not describe proposals for selecting the executive. The demand for legal working-hour limits reflects a political and social campaign, but does not show whether its supporters favoured technical appointment or popular election of leaders.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no menciona edad electoral ni reformas del sufragio. La campaña por una jornada más corta y por la emancipación obrera no basta para inferir si sus integrantes querían ampliar o restringir el acceso de los jóvenes al voto; la incertidumbre es amplia.",
+      "justification_en": "The material does not mention voting age or suffrage reform. The campaign for shorter hours and workers’ emancipation is not enough to infer whether its supporters wanted to expand or restrict young people’s access to the vote, so uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -17,
+      "margin_left": 29,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La Asociación Internacional de los Trabajadores contrapuso la producción social bajo previsión colectiva a la dominación de la oferta y la demanda, y defendió límites legales a la jornada. Ese enfoque sugiere cierta afinidad con la intervención pública ante una recesión, aunque las fuentes no formulan una política presupuestaria.",
+      "justification_en": "The International Workingmen’s Association contrasted socially planned production with the dominance of supply and demand, and supported legal limits on working hours. This suggests some affinity with public intervention during a recession, although the sources state no budgetary policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan alquileres, propietarios ni impuestos sobre sus ingresos. La defensa de la clase obrera no determina por sí sola una postura sobre el gravamen de rentas inmobiliarias, de modo que no hay base para situar al movimiento hacia ninguno de los polos.",
+      "justification_en": "The sources do not mention rents, landlords, or taxes on rental income. Advocacy for the working class does not by itself establish a position on taxing property income, so there is no basis for placing the movement toward either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no propone impuestos sobre beneficios empresariales. Aunque critica la subordinación obrera a la oferta y la demanda y reclama regulación laboral, esos datos no fijan un nivel de tributación empresarial; la inferencia sobre este eje sería demasiado incierta.",
+      "justification_en": "The material proposes no tax on corporate profits. Although it criticises workers’ subordination to supply and demand and calls for labour regulation, those facts do not establish a corporate tax level, so any inference on this axis would remain highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan el Sáhara Occidental, la soberanía marroquí ni la autodeterminación. La campaña obrera descrita no aporta una posición sobre ese conflicto, así que no es posible inferir una preferencia entre autonomía y un referéndum que incluya la independencia.",
+      "justification_en": "The sources do not address Western Sahara, Moroccan sovereignty, or self-determination. The labour campaign described offers no position on that conflict, so a preference between autonomy and a referendum including independence cannot be inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no menciona deporte ni su financiación. La defensa de una jornada limitada y de mejoras laborales no permite trasladar una preferencia concreta a la financiación pública del deporte, por lo que la posición queda indeterminada en ambos sentidos.",
+      "justification_en": "The material does not mention sport or its funding. Support for limited working hours and better labour conditions does not establish a specific preference about public funding for sport, leaving the position undetermined in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no abordan ciudadanía, nacionalidad ni criterios de adquisición al nacer. La presencia de trabajadores de distintos países en una campaña internacional no revela una postura sobre nacionalidad territorial o por ascendencia; la evidencia no permite inclinar la posición.",
+      "justification_en": "The sources do not address citizenship, nationality, or rules for acquiring it at birth. The participation of workers from different countries in an international campaign does not reveal a position on territorial or descent-based citizenship, so the evidence gives no direction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no trata la enseñanza ni la lengua de instrucción. La organización internacional de trabajadores y su demanda común de una jornada limitada no indican si el movimiento habría priorizado una lengua regional o la lengua estatal en las escuelas.",
+      "justification_en": "The material does not concern education or the language of instruction. The international organisation of workers and their shared demand for shorter hours do not show whether the movement would have prioritised a regional or state language in schools.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen sistemas sanitarios, copagos ni financiación de la atención médica. Aunque documentan preocupación por la salud obrera frente a jornadas extensas, esto no permite deducir si el movimiento prefería atención sin pago directo o copagos amplios.",
+      "justification_en": "The sources do not describe healthcare systems, co-payments, or medical funding. Although they document concern for workers’ health under long hours, this does not establish whether the movement preferred care without direct charges or broad patient co-payments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material trata de trabajadores y condiciones laborales, pero no de igualdad jurídica de minorías ni de restricciones por pertenencia. La apelación a la emancipación de la clase obrera no especifica una política sobre derechos de minorías, por lo que la posición es incierta.",
+      "justification_en": "The material concerns workers and labour conditions, but not the legal equality of minorities or restrictions based on group membership. Its appeal to workers’ emancipation does not specify a policy on minority rights, leaving the position uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Las fuentes no abordan identidad de género, registros civiles ni requisitos médicos. La defensa de derechos laborales no basta para atribuir al movimiento una preferencia sobre la autodeterminación registral o la exigencia de diagnóstico; el eje permanece indeterminado.",
+      "justification_en": "The sources do not address gender identity, civil registration, or medical requirements. Advocacy for labour rights is not enough to attribute a preference on self-declared registration or required diagnosis, so the position remains undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no trata la selección de clientela ni las obligaciones antidiscriminatorias de proveedores. La defensa de regulación laboral no establece cómo habría resuelto el movimiento el equilibrio entre autonomía comercial y trato no discriminatorio en servicios abiertos al público.",
+      "justification_en": "The material does not address customer selection or anti-discrimination duties for providers. Support for labour regulation does not establish how the movement would have balanced commercial autonomy against non-discriminatory treatment in public-facing services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Jornada_de_ocho_horas",
+        "https://en.wikipedia.org/wiki/Eight-hour_day_movement"
+      ]
+    }
+  }
+}

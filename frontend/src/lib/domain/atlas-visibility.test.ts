@@ -111,10 +111,12 @@ describe('checkVisibility', () => {
     expect(checkVisibility(rules, { conda: 'true', condb: 'true' })).toBe(true);
   });
 
-  it('defaults axis_range rules to true when they carry no values', () => {
+  it('matches the explicit truth value for an axis_range dependency', () => {
     const conditioner = axisRangeConditioner('cond-range', 'axis-economy', 50, 100);
-    expect(checkVisibility([rule(conditioner)], { condrange: 'true' })).toBe(true);
-    expect(checkVisibility([rule(conditioner)], { condrange: 'false' })).toBe(false);
+    const rules = [rule(conditioner, ['true'])];
+
+    expect(checkVisibility(rules, { condrange: 'true' })).toBe(true);
+    expect(checkVisibility(rules, { condrange: 'false' })).toBe(false);
   });
 
   it('does not leak follow-up questions when the source axis is indifferent', () => {

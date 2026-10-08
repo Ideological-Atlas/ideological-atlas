@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 78,
+      "margin_left": 12,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de modernización económica y armonización con estándares europeos, incluyendo la adopción del euro y la financiación autonómica, lo que refleja una preferencia por sistemas estandarizados y técnicos como el Métrico, aunque sin rechazar explícitamente el Imperial en contextos específicos. Su alianza con gobiernos socialistas y populares en materia económica y su enfoque pragmático en la gestión pública indican una inclinación hacia la uniformidad técnica en lugar de la restauración de sistemas históricos.",
+      "justification_en": "The party supported economic modernization and alignment with European standards, including euro adoption and autonomous financing, reflecting a preference for standardized technical systems like the Metric System, without explicitly rejecting Imperial in specific contexts. Its alliances with socialist and popular governments on economic policy and its pragmatic approach to public management indicate a leaning toward technical uniformity over the restoration of historical systems.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "http://www.convergencia.cat/"
+      ]
+    }
+  }
+}

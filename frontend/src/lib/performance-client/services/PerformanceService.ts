@@ -4,6 +4,8 @@
 /* eslint-disable */
 import type { AffinityBatchRequest } from '../models/AffinityBatchRequest';
 import type { AffinityBatchResponse } from '../models/AffinityBatchResponse';
+import type { DiscoveryAffinityRequest } from '../models/DiscoveryAffinityRequest';
+import type { DiscoveryAffinityResponse } from '../models/DiscoveryAffinityResponse';
 import type { PersonalAnswers } from '../models/PersonalAnswers';
 import type { StructureBootstrap } from '../models/StructureBootstrap';
 import type { CancelablePromise } from '../core/CancelablePromise';
@@ -45,6 +47,26 @@ export class PerformanceService {
     return __request(OpenAPI, {
       method: 'POST',
       url: '/api/ideologies/affinities/',
+      body: requestBody,
+      mediaType: 'application/json',
+      errors: {
+        422: `Validation Error`,
+      },
+    });
+  }
+  /**
+   * Discovery Affinities
+   * @returns DiscoveryAffinityResponse Successful Response
+   * @throws ApiError
+   */
+  public static discoveryAffinities({
+    requestBody,
+  }: {
+    requestBody: DiscoveryAffinityRequest;
+  }): CancelablePromise<DiscoveryAffinityResponse> {
+    return __request(OpenAPI, {
+      method: 'POST',
+      url: '/api/affinities/discovery/',
       body: requestBody,
       mediaType: 'application/json',
       errors: {

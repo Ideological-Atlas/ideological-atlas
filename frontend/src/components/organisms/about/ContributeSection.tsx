@@ -17,7 +17,10 @@ export function ContributeSection() {
 
   return (
     <section className="bg-primary text-primary-foreground relative overflow-hidden rounded-3xl px-6 py-16 text-center shadow-2xl">
-      <div className="absolute inset-0 bg-[url('/noise.png')] opacity-10 mix-blend-soft-light" />
+      <div
+        className="absolute inset-0 opacity-10 mix-blend-soft-light"
+        style={{ backgroundImage: "url('/noise.svg')" }}
+      />
       <div className="relative z-10 mx-auto max-w-4xl">
         <h2 className="mb-6 text-3xl font-black">{t('contribute.title')}</h2>
         <p className="mb-10 text-xl opacity-90">{t('contribute.subtitle')}</p>

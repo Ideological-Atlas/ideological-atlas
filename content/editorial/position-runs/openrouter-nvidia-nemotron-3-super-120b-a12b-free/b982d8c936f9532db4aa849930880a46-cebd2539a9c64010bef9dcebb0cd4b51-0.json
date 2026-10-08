@@ -1,0 +1,31 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una postura moderada en educación, apoyando tanto la escuela concertada como políticas de financiación autonómica sin apostar por la abolición del estatus benéfico ni por subvenciones directas a la élite, priorizando el consenso y la estabilidad durante su hegemonía en la Generalidad.",
+      "justification_en": "The party maintained a moderate stance on education, supporting both state-subsidized private schools and autonomous financing policies without advocating for abolishing charitable status or direct state subsidies for elite education, prioritizing consensus and stability during its dominance in the Generalitat.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 10,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CDC defendió la continuidad y estabilidad del modelo de escuela concertada, oponiéndose a su eliminación progresiva y mostrando reticencia hacia el cheque escolar universal, prefiriendo un equilibrio que preservara la coexistencia público-privada sin igualdad total inmediata.",
+      "justification_en": "CDC defended the continuity and stability of the state-subsidized private school model, opposing its progressive elimination and showing reluctance toward universal school vouchers, preferring a balance that preserved public-private coexistence without immediate total equality.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

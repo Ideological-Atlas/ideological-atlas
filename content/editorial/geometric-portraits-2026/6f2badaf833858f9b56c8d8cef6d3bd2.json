@@ -1,0 +1,26 @@
+{
+  "entity_uuid": "6f2badaf833858f9b56c8d8cef6d3bd2",
+  "name": "Miguel Ángel Revilla",
+  "reference": "Connected/6f2badaf833858f9b56c8d8cef6d3bd2-original.jpg",
+  "previous_path": "Connected/6f2badaf833858f9b56c8d8cef6d3bd2-silhouette-transparent-v3.png",
+  "status": "generated",
+  "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Miguel Ángel Revilla.\nINPUT 1 is the IDENTITY reference for Miguel Ángel Revilla: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Miguel Ángel Revilla only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-7c56fb68-071f-44ba-a4f0-45ba65ece938.png",
+  "validation": {
+    "mode": "RGBA",
+    "size": [
+      1105,
+      1423
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "sha256": "df3710a50a1401ded4e57087a1b4579563b13f8a083203e3bb3857b46c31f8a3"
+  },
+  "path": "Connected/6f2badaf833858f9b56c8d8cef6d3bd2-silhouette-geometric-v1.png",
+  "tool": "built-in image_gen",
+  "style": "geometric",
+  "visual_review": "passed",
+  "reviewed_at": "2026-09-26"
+}

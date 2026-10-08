@@ -16,6 +16,7 @@ interface SliderProps {
   isIndifferent?: boolean;
   indifferentLabel?: string;
   isNotAnswered?: boolean;
+  isDraft?: boolean;
   notAnsweredLabel?: string;
   otherValue?: number | null;
   otherMarginLeft?: number | null;
@@ -47,6 +48,7 @@ export const Slider = ({
   isIndifferent,
   indifferentLabel,
   isNotAnswered,
+  isDraft = false,
   notAnsweredLabel,
   otherValue,
   otherMarginLeft,
@@ -185,6 +187,7 @@ export const Slider = ({
     <div className={twMerge('flex w-full flex-col select-none', readOnly && 'opacity-90', className)}>
       <div ref={containerRef} className="relative flex flex-col pt-6 pb-2">
         {hasOther &&
+          !isDraft &&
           !otherIsIndifferent &&
           !otherIsNotAnswered &&
           !isIndifferent &&
@@ -308,9 +311,9 @@ export const Slider = ({
         </div>
       </div>
 
-      <div className="text-muted-foreground/60 mt-2 flex justify-between px-1 text-[10px] font-bold tracking-widest uppercase">
-        <span>{leftLabel}</span>
-        <span>{rightLabel}</span>
+      <div className="text-muted-foreground mt-2 grid grid-cols-2 gap-4 px-1 text-[10px] font-bold tracking-wide uppercase">
+        <span className="min-w-0 break-words">{leftLabel}</span>
+        <span className="min-w-0 text-right break-words">{rightLabel}</span>
       </div>
     </div>
   );

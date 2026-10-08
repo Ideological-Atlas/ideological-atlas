@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -42,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización se articuló en torno al liderazgo político y la figura pública de Yolanda Díaz desde su fundación, siendo concebida explícitamente como una plataforma electoral de concentración de la izquierda bajo su impulso personal. El margen refleja que la coalición también integró a múltiples partidos federados y representantes de la sociedad civil con capacidad de decisión interna, equilibrando parcialmente el peso del liderazgo individual.",
+      "justification_en": "The organization was structured around the political leadership and public figure of Yolanda Díaz since its inception, being explicitly conceived as an electoral platform for the left under her personal impetus. The margin reflects that the coalition also integrated multiple federated parties and civil society representatives with internal decision-making capacity, partially balancing the weight of individual leadership.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 85,
+      "margin_left": 8,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como fuerza política de carácter progresista y de izquierdas en España, la plataforma se alinea con los principios constitucionales de un Estado laico y no mantiene vínculos institucionales o políticos de subordinación con la jerarquía eclesiástica de Roma. El margen estrecho atiende al consenso secular de su espacio político, aunque no constituya el eje principal de su discurso programático.",
+      "justification_en": "As a progressive and left-wing political force in Spain, the platform aligns with the constitutional principles of a secular state and maintains no institutional or political subordination ties with the ecclesiastical hierarchy in Rome. The narrow margin accounts for the secular consensus of its political space, even if it is not the main focus of its programmatic discourse.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición incluye fuerzas territoriales plurales y aboga por el diálogo político y la descentralización para abordar los conflictos territoriales en España, distanciándose de la tipificación penal estricta del secesionismo defendida por sectores conservadores, aunque integrando sensibilidades diversas dentro de su espacio federal. El margen cubre la amplitud de posturas de los partidos asociados.",
+      "justification_en": "The coalition includes plural territorial forces and advocates for political dialogue and decentralization to address territorial conflicts in Spain, distancing itself from the strict criminalization of secessionism defended by conservative sectors, while integrating diverse sensitivities within its federal space. The margin covers the breadth of stances among associated parties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 45,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "A pesar de que numerosos sectores y corrientes internos dentro de la confluencia de izquierdas se definen abiertamente como republicanos y críticos con la Jefatura del Estado, la organización opera institucionalmente bajo el marco de la monarquía parlamentaria española vigente. El margen refleja la tensión entre los ideales republicanos de sus bases y su participación en el gobierno monárquico constitucional.",
+      "justification_en": "Although numerous internal sectors and currents within the left-wing confluence define themselves openly as republican and critical of the Head of State, the organization operates institutionally under the framework of the current Spanish parliamentary monarchy. The margin reflects the tension between the republican ideals of its base and its participation in the constitutional monarchical government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    }
+  }
+}

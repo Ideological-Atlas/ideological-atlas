@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ac5093375bc549409da36dc9113a0359": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya (CDC) apoyó políticas de colaboración con gobiernos estatales tanto socialistas como del PP para facilitar la gobernabilidad y el desarrollo de competencias autonómicas, lo que implicó una postura favorable a la apertura económica y a la atracción de inversión, incluyendo en el sector inmobiliario, sin promover restricciones específicas a la compra de vivienda por extranjeros. Su ideología liberal y su papel en pactos como el del Majestic con el PP reflejan una tendencia a favorecer marcos legales abiertos y negociados, aunque dentro del marco del respeto a las competencias catalanas en vivienda. No hay evidencia de que haya impulsado activamente restricciones a extranjeros en el mercado inmobiliario, sino más bien de su participación en acuerdos que buscaban estabilidad y crecimiento económico mediante fórmulas de consenso.",
+      "justification_en": "Democratic Convergence of Catalonia (CDC) supported cooperation with both socialist and PP state governments to enable governability and autonomy development, implying a favorable stance toward economic openness and investment attraction, including in the real estate sector, without promoting specific restrictions on foreign home purchases. Its liberal ideology and role in pacts such as the Majestic agreement with the PP reflect a tendency to favor negotiated, open legal frameworks, albeit within respect for Catalan housing competencies. There is no evidence that it actively promoted restrictions on foreign buyers in the housing market; rather, it participated in agreements seeking stability and economic growth through consensus formulas.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

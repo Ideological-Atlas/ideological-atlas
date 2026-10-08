@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "944c195c7b474edc8050f61506cb6d8f": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas progresistas en materia laboral, como la defensa de la igualdad y los derechos de los trabajadores, aunque sin apostar claramente por la reducción de la jornada laboral máxima. Su enfoque ha sido más bien equilibrado, priorizando la autonomía y el diálogo social, lo que sugiere una posición moderada a favor de cierta flexibilidad contractual sin llegar al extremo de la libertad horaria total.",
+      "justification_en": "The Canarian Coalition has supported progressive labor measures, such as defending equality and workers' rights, without clearly advocating for a reduction in maximum working hours. Its approach has been balanced, prioritizing autonomy and social dialogue, suggesting a moderate position in favor of some contractual flexibility without reaching the extreme of total contractual time freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

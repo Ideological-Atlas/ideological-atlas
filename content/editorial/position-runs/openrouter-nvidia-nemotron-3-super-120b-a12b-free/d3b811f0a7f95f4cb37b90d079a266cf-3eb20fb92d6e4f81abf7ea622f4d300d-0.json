@@ -1,0 +1,99 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -10,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó políticas sociales moderadas, como la defensa de un papel activo del Estado en la provisión de servicios sociales y una distribución más equitativa del ingreso, sin llegar a defender una renta universal ni eliminar ayudas estatales. Esto se refleja en su defensa de medidas para mejorar el lot de los pobres y un mayor papel del Estado en servicios sociales, según se menciona en el material en inglés. El margen izquierdo refleja cierta incertidumbre sobre si apoyaban medidas más progresistas, mientras el derecho refleja dudas sobre su oposición a recortes sociales.",
+      "justification_en": "The CDS supported moderate social policies, advocating an active state role in social services and more equitable income distribution, without endorsing universal income or abolishing state aid. This is reflected in their advocacy for measures to improve the lot of the poor and a greater state role in social services, as mentioned in the English material. The left margin reflects uncertainty about whether they supported more progressive measures, while the right margin reflects doubts about their opposition to social cuts.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la propiedad privada como pilar del sistema económico, alineado con su ideología liberal y centrista, sin llegar a apoyos absolutos ni a cuestionarla. Esto se desprende de su pertenencia a la Internacional Liberal y su enfoque en estímulos económicos y mercado, según el material en inglés. El margen izquierdo refleja dudas sobre si aceptaban alguna regulación fuerte, mientras el derecho refleja incertidumbre sobre su oposición a reformas más radicales de propiedad.",
+      "justification_en": "The CDS defended private property as a pillar of the economic system, aligned with its liberal and centrist ideology, without endorsing absolute positions or questioning it. This is inferred from its membership in Liberal International and its focus on economic stimuli and market, according to the English material. The left margin reflects uncertainty about whether they accepted strong regulation, while the right margin reflects uncertainty about their opposition to more radical property reforms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS abogó por un equilibrio entre intervención estatal y libertad laboral, apoyando medidas para mejorar el empleo pero sin eliminar totalmente la regulación ni dejar el mercado completamente libre. Esto se refleja en su llamado a medidas económicas que mejoraran el lot de los pobres y su enfoque en estímulos, según el material en inglés. El margen izquierdo refleja dudas sobre su apoyo a salarios mínimos fuertes, mientras el derecho refleja incertidumbre sobre su apoyo a plena flexibilidad laboral.",
+      "justification_en": "The CDS advocated a balance between state intervention and labor freedom, supporting measures to improve employment without eliminating regulation entirely or leaving the market completely free. This is reflected in their call for economic measures to improve the lot of the poor and their focus on stimuli, according to the English material. The left margin reflects uncertainty about their support for strong minimum wages, while the right margin reflects uncertainty about their support for full labor flexibility.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 0,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición neutral respecto al sindicalismo, ni impulsando la sindicación obligada ni abogando por la abolición de sindicatos, tal como se desprende de su enfoque en diálogo social y concertación típica de partidos centristas liberales de la época. No hay menciones explícitas en el material sobre su postura sindical, lo que indica una posición intermedia. El margen amplio refleja la falta de evidencia directa sobre este tema específico.",
+      "justification_en": "The CDS maintained a neutral position regarding unionism, neither promoting forced unionization nor advocating for the abolition of unions, as inferred from its focus on social dialogue and concertation typical of centrist liberal parties of the era. There are no explicit mentions in the material about its union stance, indicating an intermediate position. The wide margin reflects the lack of direct evidence on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS rechazó tanto la idea de subsidiar todo como la de eliminar todos los subsidios, defendiendo una intervención estatal selectiva y focalizada en áreas sociales y económicas específicas, como se refleja en su defensa de medidas para mejorar el lot de los pobres y su papel del Estado en servicios sociales. Esto indica una posición ligeramente a favor de más subsidios que menos, pero moderada. El margen refleja igual incertidumbre en ambas direcciones debido a la falta de precisiones sobre qué sectores subsidiar o no.",
+      "justification_en": "The CDS rejected both the idea of subsidizing everything and eliminating all subsidies, advocating selective state intervention focused on specific social and economic areas, as reflected in their advocacy for measures to improve the lot of the poor and the state's role in social services. This indicates a slight preference for more subsidies over fewer, but moderate. The margin reflects equal uncertainty in both directions due to lack of precision on which sectors to subsidize or not.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 10,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mostró apertura hacia reformas financieras y mayor independencia económica, incluyendo una política exterior menos dependiente de Estados Unidos, lo que sugiere una actitud favorable a mayor competencia y menos control estatal absoluto en el ámbito monetario, sin llegar a defender la banca libre o cripto. Esto se refleja en su llamado a una política exterior más independiente según el material en inglés. El margen izquierdo refleja dudas sobre su apoyo a regulación monetaria fuerte, mientras el derecho refleja incertidumbre sobre su acercamiento a posturas más liberales en banca.",
+      "justification_en": "The CDS showed openness to financial reforms and greater economic independence, including a foreign policy less dependent on the United States, suggesting a favorable attitude toward greater competition and less absolute state control in the monetary sphere, without advocating free banking or crypto. This is reflected in their call for a more independent foreign policy according to the English material. The left margin reflects uncertainty about their support for strong monetary regulation, while the right margin reflects uncertainty about their rapprochement with more liberal banking positions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una economía de mercado con intervención estatal corregidora y orientada al bienestar social, alineada con su ideología liberal y centrista, rechazando tanto el laissez-faire absoluto como la economía planificada. Esto se refleja en su apoyo a medidas económicas que mejoraran el lot de los pobres y un papel activo pero no dominante del Estado, según el material en inglés. El margen izquierdo refleja dudas sobre su cercanía al libre mercado puro, mientras el derecho refleja incertidumbre sobre su oposición a más planificación.",
+      "justification_en": "The CDS advocated a market economy with corrective and welfare-oriented state intervention, aligned with its liberal and centrist ideology, rejecting both absolute laissez-faire and planned economy. This is reflected in their support for economic measures to improve the lot of the poor and an active but not dominant state role, according to the English material. The left margin reflects uncertainty about their proximity to pure free market, while the right margin reflects uncertainty about their opposition to more planning.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó una redistribución moderada de la riqueza mediante políticas fiscales progresivas y gasto social, sin llegar a defender la redistribución total ni la abolición de impuestos. Esto se refleja en su defensa de una distribución más equitativa del ingreso y medidas para mejorar el lot de los pobres, según el material en inglés. El margen izquierdo refleja incertidumbre sobre si apoyaban más redistribución, mientras el derecho refleja dudas sobre su oposición a recortes fiscales moderados.",
+      "justification_en": "The CDS supported moderate wealth redistribution through progressive fiscal policies and social spending, without advocating total redistribution or abolition of taxes. This is reflected in their advocacy for a more equitable income distribution and measures to improve the lot of the poor, according to the English material. The left margin reflects uncertainty about whether they supported more redistribution, while the right margin reflects uncertainty about their opposition to moderate tax cuts.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

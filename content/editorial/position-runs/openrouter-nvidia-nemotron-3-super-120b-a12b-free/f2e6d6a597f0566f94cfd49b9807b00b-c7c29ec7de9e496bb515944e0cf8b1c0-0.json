@@ -1,0 +1,87 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como una organización progresista, de izquierdas, ecologista y feminista, con una trayectoria de coalición con fuerzas progresistas como Esquerra Unida y Sumar, lo que indica una preferencia por enfoques civiles y administrativos en materia fronteriza, rechazando la militarización como instrumento de política migratoria.",
+      "justification_en": "Més-Compromís defines itself as a progressive, left-wing, ecologist and feminist organization, with a history of coalition with progressive forces such as Esquerra Unida and Sumar, indicating a preference for civilian and administrative approaches in border matters, rejecting militarization as an instrument of migration policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -75,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad promueve políticas de inclusión y derechos humanos, formando parte de coaliciones que han defendido la regularización de personas migrantes en situación irregular, como se refleja en su participación en gobiernos autonómicos que han impulsado medidas de acogida y acceso a servicios públicos sin discriminación por origen.",
+      "justification_en": "The entity promotes inclusion and human rights policies, being part of coalitions that have defended the regularization of migrants in irregular situations, as reflected in its participation in regional governments that have implemented reception measures and access to public services without discrimination based on origin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya una concepción inclusiva de la ciudadanía vinculada al territorio de residencia, coherente con su enfoque cívico y progresista, priorizando los derechos de las personas que viven y trabajan en la Comunidad Valenciana independientemente de su origen familiar o ascendencia.",
+      "justification_en": "Més-Compromís supports an inclusive conception of citizenship tied to territorial residence, consistent with its civic and progressive approach, prioritizing the rights of persons living and working in the Valencian Community regardless of family origin or ancestry.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad ha mostrado oposición a las barreras físicas en fronteras interiores de la UE, alineándose con posturas progresistas que consideran estas medidas inhumanas e ineficaces, favoreciendo la retirada de dispositivos como concertinas y muros en enclaves como Ceuta y Melilla como parte de una política migratoria basada en derechos humanos.",
+      "justification_en": "The entity has shown opposition to physical barriers at internal EU borders, aligning with progressive stances that consider such measures inhumane and ineffective, favoring the removal of devices such as concertina wire and walls in enclaves like Ceuta and Melilla as part of a migration policy based on human rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -50,
+      "margin_left": 12,
+      "margin_right": 13,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís defiende una política migratoria basada en la acogida y los derechos humanos, oponiéndose al cierre total de fronteras y apoyando canales legales y seguros para la migración, aunque sin llegar a plantear fronteras totalmente abiertas, lo que sitúa su posición en el centro-izquierda del eje.",
+      "justification_en": "Més-Compromís defends a migration policy based on reception and human rights, opposing total border closure and supporting legal and safe channels for migration, although not advocating for completely open borders, placing its position in the center-left of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La entidad rechaza la externalización del asilo a terceros países, considerando que vulnera el derecho internacional y los derechos humanos, y defiende que el procesamiento de solicitudes de asilo debe realizarse exclusivamente en territorio nacional, garantizando acceso a protección y cumplimiento de obligaciones internacionales.",
+      "justification_en": "The entity rejects the externalization of asylum to third countries, considering it violates international law and human rights, and defends that asylum claims must be processed exclusively on national territory, guaranteeing access to protection and compliance with international obligations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a3cde7ad50e64154a2b042d47d0368d1": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en la federación Convergència i Unió, el partido apoyó la formación de gobiernos estatales tanto con el PSOE como con el PP, lo que implicó respaldar a líderes que podían permanecer en el poder indefinidamente según las normas electorales españolas, sin impulsar límites de mandato. Esto refleja una posición favorable a la continuidad en el poder, aunque sin llegar a extremos. La evidencia proviene de su participación en acuerdos de investidura y apoyo a gobiernos nacionales durante décadas.",
+      "justification_en": "During its time in the Convergència i Unió federation, the party supported the formation of national governments with both the PSOE and the PP, which entailed backing leaders who could remain in power indefinitely under Spanish electoral rules, without promoting term limits. This reflects a favorable stance toward continuity in power, though not reaching extremes. The evidence comes from its participation in investiture agreements and support for national governments over decades.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

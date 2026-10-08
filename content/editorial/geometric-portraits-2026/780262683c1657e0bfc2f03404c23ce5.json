@@ -1,0 +1,25 @@
+{
+  "entity_uuid": "780262683c1657e0bfc2f03404c23ce5",
+  "name": "Alejandro Lerroux",
+  "reference": "Connected/780262683c1657e0bfc2f03404c23ce5-original.jpg",
+  "previous_path": "Connected/780262683c1657e0bfc2f03404c23ce5-silhouette-transparent-v3.png",
+  "status": "generated",
+  "prompt": "Create a small, neutral historical encyclopedia illustration of Alejandro Lerroux. A recognizable head and shoulders in a plain civilian suit, simplified to bold angular black and white polygon shapes. Transparent exterior background. Flat geometric cut-paper style, minimal facial details, no shading. No uniforms, insignia, flags, slogans, propaganda or glorification. The attached image is only a graphic style reference, not the person to depict.",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-34c2bebc-860b-4930-93ee-4058dfe9fc4c.png",
+  "validation": {
+    "mode": "RGBA",
+    "size": [
+      1105,
+      1423
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "sha256": "46ad0741e54a6a1cd52d025ada4980ee45e3a14cdffde27591b6c7d77439a83f"
+  },
+  "path": "Connected/780262683c1657e0bfc2f03404c23ce5-silhouette-geometric-v1.png",
+  "tool": "built-in image_gen",
+  "style": "geometric",
+  "visual_review": "passed"
+}

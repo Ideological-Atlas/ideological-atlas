@@ -5,7 +5,12 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const response = await fetch(`${process.env.CLIENT_SCHEMA_URL ?? 'http://localhost:3141/api/schema/'}`);
 if (!response.ok) throw new Error(`Schema request failed: ${response.status}`);
 const schema = await response.json();
-const paths = ['/api/structure/bootstrap/', '/api/answers/me/', '/api/ideologies/affinities/'];
+const paths = [
+  '/api/structure/bootstrap/',
+  '/api/answers/me/',
+  '/api/ideologies/affinities/',
+  '/api/affinities/discovery/',
+];
 schema.paths = Object.fromEntries(
   paths.map(path => {
     if (!schema.paths[path]) throw new Error(`Missing endpoint: ${path}`);

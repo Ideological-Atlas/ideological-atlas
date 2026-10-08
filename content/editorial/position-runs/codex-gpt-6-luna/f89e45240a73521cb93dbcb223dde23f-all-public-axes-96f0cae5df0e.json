@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "58b35267e5b95b07a75efcd60a729153",
+  "entity_uuid": "f89e45240a73521cb93dbcb223dde23f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": -18,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La existencia de una organización juvenil sitúa a la juventud dentro de la actividad política del partido, pero no acredita apoyo a un bono cultural universal ni permite conocer su alcance. La orientación marxista-leninista permite inferir cierta preferencia por la intervención pública; la duda es amplia.",
+      "justification_en": "The party’s youth organisation places young people within its political activity, but does not establish support for a universal cultural bonus or its scope. Its Marxist-Leninist orientation suggests some preference for public intervention; uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": -4,
+      "margin_left": 36,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material identifica una organización juvenil, pero no documenta cómo repartiría el gasto entre jóvenes y pensionistas. La tradición marxista-leninista permite inferir apoyo a políticas sociales, sin establecer qué grupo tendría prioridad; por eso la posición queda cerca del centro y es incierta.",
+      "justification_en": "The material identifies a youth organisation but does not document how the party would divide spending between young people and pensioners. Marxist-Leninist traditions suggest support for social policies, without establishing which group would take priority, so the position remains near the centre and uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -63,
+      "margin_left": 19,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La orientación marxista-leninista y la vinculación histórica descrita con el movimiento obrero hacen más probable que el partido favorezca proteger a quienes trabajan frente a prácticas laborales gratuitas. El material no recoge una postura expresa sobre contratos de prácticas, así que queda incertidumbre.",
+      "justification_en": "The Marxist-Leninist orientation and the described historical links to the labour movement make it more likely that the party would protect workers from unpaid work practices. The material gives no explicit position on internship contracts, so some uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 53,
+      "margin_left": 28,
+      "margin_right": 23,
+      "provenance": "family",
+      "justification_es": "La ideología marxista-leninista es compatible con priorizar la provisión pública de vivienda y limitar su tratamiento como mercancía, lo que apunta a mantenerla en alquiler social antes que facilitar su compra. El material no declara una política concreta de vivienda, por lo que la inferencia es moderada.",
+      "justification_en": "Marxist-Leninist ideology is compatible with prioritising public housing provision and limiting its treatment as a commodity, which points towards social rent over purchase schemes. The material states no specific housing policy, so this remains a moderate inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -72,
+      "margin_left": 19,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "La orientación marxista-leninista apunta a control colectivo y provisión pública de servicios e infraestructuras, lo que hace más probable rechazar su gestión privada y los peajes como regla general. El material no concreta modelos de financiación ni excepciones, de modo que no se justifica un extremo.",
+      "justification_en": "The Marxist-Leninist orientation points towards collective control and public provision of services and infrastructure, making opposition to private management and tolls as a general rule more likely. The material specifies no funding model or exceptions, so an extreme position is not warranted.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 69,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La preferencia inferida por planificación y control públicos es más compatible con proteger el suelo mediante decisiones estatales que con liberalizarlo sin restricciones. Las fuentes aportadas no describen una política territorial específica del partido, por lo que el margen refleja esa falta de evidencia directa.",
+      "justification_en": "An inferred preference for public planning and control is more compatible with state protection of land than with unrestricted liberalisation. The supplied sources describe no specific land-use policy from the party, so the margin reflects the absence of direct evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": -19,
+      "margin_left": 35,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La orientación favorable a la provisión pública hace algo más probable priorizar servicios ferroviarios de uso cotidiano y de alcance local que una línea radial de alta velocidad. No consta una preferencia del partido sobre esta comparación, así que la inferencia es débil y el margen amplio.",
+      "justification_en": "A preference for public provision makes prioritising everyday and local rail services somewhat more likely than a radial high-speed line. No party position on this comparison is documented, so the inference is weak and the margin broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 4,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no vincula al partido con el proyecto ferroviario citado ni documenta una postura sobre completar o cancelar grandes obras. Su defensa inferida de la provisión pública podría respaldar el ferrocarril, pero no resuelve si apoyaría este proyecto concreto; la posición queda casi neutral.",
+      "justification_en": "The material does not link the party to the named rail project or document a position on completing or cancelling major works. Its inferred support for public provision could favour rail, but does not settle whether it would support this specific project; the position remains nearly neutral.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "La ideología marxista-leninista y la preferencia inferida por dirigir la economía desde instituciones colectivas son compatibles con una planificación urbana estatal intensa. El material no define su alcance ni respalda que deba ser absoluta, por lo que la posición se aproxima a ese polo sin alcanzar el extremo.",
+      "justification_en": "Marxist-Leninist ideology and an inferred preference for directing the economy through collective institutions are compatible with extensive state urban planning. The material does not define its scope or support making it absolute, so the position approaches that pole without reaching its extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -46,
+      "margin_left": 28,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista permite inferir apoyo a la protección económica pública y a políticas redistributivas, lo que la acerca a establecer ayudas generales antes que a suprimirlas. Las fuentes no indican si el partido defiende una renta universal, así que la inferencia es limitada.",
+      "justification_en": "Marxist-Leninist traditions support an inference of public economic protection and redistributive policies, placing the party closer to broad assistance than to ending state aid. The sources do not say whether it supports a universal income, so the inference is limited.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 68,
+      "margin_left": 22,
+      "margin_right": 21,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista cuestiona la propiedad privada de los medios de producción y favorece su transformación colectiva, lo que la acerca al polo de abolición. Ese rasgo no equivale necesariamente a abolir toda propiedad personal, por lo que no respalda el extremo absoluto.",
+      "justification_en": "Marxist-Leninist tradition challenges private ownership of the means of production and favours collective transformation, placing the party closer to abolition. This does not necessarily mean abolishing all personal property, so the absolute extreme is not supported.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": -62,
+      "margin_left": 22,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La orientación marxista-leninista y su historia vinculada al movimiento obrero hacen más probable defender la intervención colectiva en las condiciones salariales que dejar estas enteramente al mercado laboral. El material no precisa cómo se fijarían los salarios, por lo que la inferencia conserva un margen.",
+      "justification_en": "The Marxist-Leninist orientation and the party’s links to the labour movement make collective intervention in wage conditions more likely than leaving them entirely to the labour market. The material does not specify how wages would be set, so the inference retains a margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": -48,
+      "margin_left": 31,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La trayectoria descrita en el movimiento obrero sugiere apoyo a la existencia de sindicatos y a la organización colectiva de trabajadores. Eso se acerca al primer polo frente a abolirlos, pero no demuestra apoyo a la afiliación obligatoria, de modo que la postura se mantiene moderada.",
+      "justification_en": "The party’s described labour-movement history suggests support for unions and collective worker organisation. That places it closer to the first pole than to abolishing unions, but does not establish support for compulsory membership, so the position remains moderate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -54,
+      "margin_left": 29,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La orientación marxista-leninista hace más probable respaldar subsidios públicos selectivos que rechazarlos por principio, por su compatibilidad con la intervención económica y la protección social. El material no sostiene que el partido quiera subvencionarlo todo, por lo que queda distancia respecto del extremo.",
+      "justification_en": "Marxist-Leninist orientation makes support for selective public subsidies more likely than rejecting them in principle, given their compatibility with economic intervention and social protection. The material does not show that the party would subsidise everything, leaving distance from the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": -60,
+      "margin_left": 24,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista es más compatible con orientar la moneda y el crédito mediante instituciones públicas que con la banca libre o las criptomonedas sin control estatal. Las fuentes no detallan una propuesta monetaria del partido, de modo que la posición se infiere de su familia ideológica.",
+      "justification_en": "Marxist-Leninist tradition is more compatible with directing money and credit through public institutions than with free banking or cryptocurrencies outside state control. The sources give no detailed monetary proposal from the party, so the position is inferred from its ideological family.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": 82,
+      "margin_left": 15,
+      "margin_right": 11,
+      "provenance": "family",
+      "justification_es": "La ideología marxista-leninista documentada sitúa al partido en una tradición favorable a la planificación económica y crítica con el libre mercado como principio rector. No consta aquí un diseño concreto del grado de planificación, por lo que la posición es fuerte pero no absoluta.",
+      "justification_en": "The documented Marxist-Leninist ideology places the party in a tradition favouring economic planning and critical of the free market as the governing principle. No specific design or degree of planning is provided here, so the position is strong but not absolute.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 19,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista favorece redistribuir recursos y sostener servicios colectivos mediante la acción pública, lo que la aproxima a la redistribución frente a abolir los impuestos. El calificativo de redistribución total rebasa lo que permiten afirmar las fuentes, así que el extremo no está justificado.",
+      "justification_en": "Marxist-Leninist tradition favours redistributing resources and sustaining collective services through public action, placing the party closer to redistribution than to abolishing taxes. The idea of total redistribution goes beyond what the sources establish, so the extreme is not justified.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -68,
+      "margin_left": 21,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "La preferencia inferida por planificación pública y empleo protegido resulta más compatible con que el Estado asuma responsabilidades laborales que con abolir la función pública. El material no formula una garantía de pleno empleo estatal, así que la inclinación no se lleva al extremo.",
+      "justification_en": "An inferred preference for public planning and protected employment is more compatible with the state taking responsibility for employment than with abolishing the civil service. The material makes no commitment to state-guaranteed full employment, so the inclination does not reach the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -12,
+      "margin_left": 40,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La soberanía económica puede ser compatible con la tradición marxista-leninista, pero el material no describe una postura del partido sobre autarquía o apertura comercial. Sus vínculos con partidos comunistas de otros países no bastan para concluir una preferencia comercial; por ello la posición es casi central.",
+      "justification_en": "Economic sovereignty can be compatible with Marxist-Leninist tradition, but the material gives no party position on autarky or trade openness. Its links with communist parties in other countries do not establish a trade preference, so the position remains close to the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen la ideología y la historia organizativa del partido, pero no su postura sobre organismos modificados genéticamente. La defensa inferida de planificación pública no permite decidir entre prohibirlos y permitir su cultivo, así que la posición queda neutral y con gran incertidumbre.",
+      "justification_en": "The sources describe the party’s ideology and organisational history but give no position on genetically modified organisms. Inferred support for public planning does not decide between banning them and allowing cultivation, so the position is neutral with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": -42,
+      "margin_left": 30,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El énfasis marxista-leninista en planificación y control colectivos hace algo más probable defender capacidad pública sobre la producción alimentaria que depender plenamente del mercado global. El material no especifica una política de soberanía alimentaria, así que esta inclinación es indirecta.",
+      "justification_en": "Marxist-Leninist emphasis on collective planning and control makes public capacity over food production somewhat more likely than full dependence on global markets. The material specifies no food-sovereignty policy, so this inclination is indirect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://www.wikidata.org/wiki/Q2386352"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no aborda impuestos a la carne ni ayudas para su consumo. Aunque una tradición favorable a la intervención pública podría admitir impuestos o subvenciones según su objetivo, no permite inferir cuál de estas medidas preferiría el partido; la posición queda neutral y muy incierta.",
+      "justification_en": "The material does not address meat taxes or subsidies for its consumption. Although a tradition favouring public intervention could allow taxes or subsidies depending on their purpose, it does not show which measure the party would prefer; the position remains neutral and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": -59,
+      "margin_left": 24,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "La tradición marxista-leninista y la vinculación descrita con el movimiento obrero hacen más probable regular los precios para proteger a productores y trabajadores que dejar toda la cadena a la libre fijación de precios. No consta una propuesta agraria concreta, por lo que la conclusión es inferencial.",
+      "justification_en": "Marxist-Leninist tradition and the described links to the labour movement make price regulation to protect producers and workers more likely than leaving the entire chain to free price setting. No specific agricultural proposal is documented, so this conclusion is inferential.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": -28,
+      "margin_left": 35,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La orientación favorable a la intervención pública hace algo más probable aceptar ayudas agrícolas que suprimirlas, pero no permite deducir que el partido las condicionaría específicamente a objetivos ambientales. Sin una postura agrícola o ecológica documentada, la inclinación es débil y el margen amplio.",
+      "justification_en": "A preference for public intervention makes accepting agricultural subsidies somewhat more likely than abolishing them, but does not establish that the party would attach specific environmental conditions. With no documented agricultural or environmental position, the inclination is weak and the margin broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_los_Pueblos_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_the_Peoples_of_Spain"
+      ]
+    }
+  }
+}

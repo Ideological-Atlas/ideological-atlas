@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha mostrado una postura equilibrada respecto a la caza, reconociendo su valor cultural y tradicional en las islas, especialmente en áreas rurales, sin promover su prohibición ni impulsar activamente su expansión como actividad deportiva. Su enfoque se centra en la sostenibilidad y el respeto al medio ambiente, alineado con su ideología progresista y federalista, lo que la lleva a una posición moderadamente a favor de la protección de la caza como práctica tradicional, pero con regulaciones que evitan excesos. Esta postura se infiere de su defensa del desarrollo sostenible y la gestión responsable de los recursos naturales, sin declaraciones explícitas a favor o en contra de la caza deportiva en sus programas electorales o manifiestos públicos recientes.",
+      "justification_en": "The Canarian Coalition has maintained a balanced stance on hunting, acknowledging its cultural and traditional value in rural areas of the islands without advocating for its prohibition or actively promoting its expansion as a sporting activity. Its approach emphasizes sustainability and environmental respect, consistent with its progressive and federalist ideology, leading to a moderately favorable position toward protecting hunting as a traditional practice, provided it is regulated to avoid excesses. This position is inferred from its defense of sustainable development and responsible natural resource management, without explicit declarations for or against sport hunting in its recent electoral programs or public manifestos.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

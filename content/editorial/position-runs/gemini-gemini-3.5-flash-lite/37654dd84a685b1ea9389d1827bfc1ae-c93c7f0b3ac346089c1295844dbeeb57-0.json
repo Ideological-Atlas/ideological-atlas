@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No se dispone en las fuentes institucionales de referencias textuales directas sobre las preferencias de esta federación respecto a la disyuntiva específica entre el derecho al olvido informático y el registro público inmutable. La estimación se infiere de forma neutral debido a la ausencia de posicionamientos partidistas explícitos en sus estatutos sobre este aspecto tecnológico concreto.",
+      "justification_en": "The institutional materials do not provide explicit textual references regarding this specific federation's preferences concerning the dilemma between the right to be forgotten and an immutable public record. The neutral estimate is inferred due to the lack of explicit party stances in their statutes on this specific technological aspect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -42,
+      "margin_left": 18,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "Como fuerza de carácter socialista y ecologista con una trayectoria de defensa de los servicios públicos y la intervención estatal, se infiere una tendencia hacia la regulación preventiva en materia tecnológica frente a posturas de libre mercado. El margen refleja la falta de debates sectoriales específicos sobre inteligencia artificial en los textos históricos principales.",
+      "justification_en": "As a socialist and ecologist force with a history of defending public services and state intervention, a tendency towards preventive regulation in technological matters compared to free-market stances is inferred. The margin reflects the lack of specific sector debates on artificial intelligence in the main historical texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://www.wikidata.org/wiki/Q623740"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -55,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Dada su línea ideológica centrada en la soberanía nacional y pública frente a la desregulación económica global, la federación suele decantarse por marcos de control estatal en sectores estratégicos. No obstante, el material disponible no detalla directrices concretas sobre nubes nacionales de datos.",
+      "justification_en": "Given its ideological line focused on national and public sovereignty against global economic deregulation, the federation tends to favor state control frameworks in strategic sectors. However, the available material does not detail concrete guidelines on national data clouds.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los documentos y estatutos analizados no contienen registros ni declaraciones públicas sobre la imposición de identidades digitales o la defensa del anonimato absoluto en las plataformas de redes sociales. Por ello, se adopta una posición neutral por defecto basada en la carencia de datos documentales.",
+      "justification_en": "The analyzed documents and statutes contain no records or public statements regarding the imposition of digital identities or the defense of absolute anonymity on social media platforms. Therefore, a default neutral position is adopted based on the lack of documentary data.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://www.wikidata.org/wiki/Q623740"
+      ]
+    }
+  }
+}

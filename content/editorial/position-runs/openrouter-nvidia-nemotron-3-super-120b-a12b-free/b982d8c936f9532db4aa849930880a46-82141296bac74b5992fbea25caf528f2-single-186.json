@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una tendencia a la publicidad en sus agendas políticas, especialmente durante su etapa de gobierno en la Generalidad, donde difundía programas y acuerdos mediante comunicados oficiales y participación en medios. Sin embargo, mantuvo reservas en reuniones internas de estrategia, como las relacionadas con el proceso independentista tras 2012, donde se limitó la difusión de detalles hasta su consolidación. Esta dualidad sitúa su posición más cerca de la publicidad total, pero con margen hacia la privacidad por la opacidad en fases decisivas.",
+      "justification_en": "The party showed a tendency toward publicity in its political agendas, especially during its time in government in the Generalitat, where it disseminated programs and agreements through official statements and media participation. However, it maintained reservations in internal strategy meetings, such as those related to the pro-independence process after 2012, where details were limited until consolidation. This duality places its position closer to total publicity, but with margin toward privacy due to opacity in decisive phases.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado la aplicación del artículo 155 en Cataluña, lo que indica una preferencia por el control estatal sobre las instituciones judiciales y una postura alineada con la unidad de España, lo que sugiere una inclinación hacia el autogobierno judicial corporativo, aunque su defensa de la autonomía canaria y su rechazo a la independencia muestran una cierta apertura a mecanismos de control democrático en el ámbito judicial, lo que sitúa su posición ligeramente a favor del autogobierno judicial corporativo pero no de forma extrema.",
+      "justification_en": "Canarian Coalition supported the application of article 155 in Catalonia, indicating a preference for state control over judicial institutions and alignment with Spanish unity, suggesting a leaning toward corporate judicial self-government, although its defense of Canarian autonomy and rejection of independence show some openness to democratic control mechanisms in the judiciary, placing its position slightly in favor of corporate judicial self-government but not extremist.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "a0c69ebf70845593b0337e4cda63ebea",
+  "name": "Alfonso Guerra",
+  "prompt": "Use case: background-extraction. Edit this portrait of Alfonso Guerra: remove the entire gray-and-white checkerboard background, including the visible background through the outer side of the eyeglass lens. Return an actual transparent RGBA PNG with alpha=0 outside the person. Preserve the portrait's face, glasses, hair, expression, monochrome pencil shading and suit exactly. Preserve opaque white facial details, skin and shirt. Do not paint a checkerboard or any coloured background. The output must have real transparency.",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-e8b7ee07-6ef6-4749-ab7b-c404daf7d8b8.png",
+  "tool": "built-in image_gen",
+  "status": "generated",
+  "version": 2
+}

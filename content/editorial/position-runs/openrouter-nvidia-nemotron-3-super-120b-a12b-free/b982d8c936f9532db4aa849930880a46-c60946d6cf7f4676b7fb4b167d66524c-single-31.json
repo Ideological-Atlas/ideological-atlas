@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "621a6e51d245420884770100767239ea": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democràtica de Catalunya defendía un modelo de Estado descentralizado con amplias competencias para Cataluña, apoyando acuerdos como el Pacto del Majestic que impulsaban la financiación autonómica y el traspaso de competencias, situándose claramente en favor del federalismo frente al centralismo estatal.",
+      "justification_en": "Democratic Convergence of Catalonia advocated for a decentralized state model with broad powers for Catalonia, supporting agreements like the Majestic Pact that promoted autonomous financing and competence transfers, positioning itself clearly in favor of federalism over state centralism.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

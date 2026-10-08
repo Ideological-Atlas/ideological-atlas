@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "da5ea884375055d697055a9a72cdc372",
+  "entity_uuid": "611afa59bae655c48ba94091726fa53a",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -12,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Unión de Centro Democrático abarcó diversas familias políticas moderadas y centristas que mantuvieron un modelo de administración pública de carácter funcionarial heredado, sin cuestionar las estructuras del empleo público estatal ni abogar por su abolición. Su gestión gubernamental se centró en la transición democrática y en la construcción del Estado de las Autonomías, manteniendo las bases del funcionariado y un rol regulador para el sector público. El margen de incertidumbre se debe a que la coalición integraba desde socialdemócratas hasta liberales con matices económicos divergentes.",
+      "justification_en": "The Union of the Democratic Centre encompassed various moderate and centrist political families that maintained a traditional civil service model without advocating for the abolition of state employment. Their governmental management focused on the democratic transition and the establishment of the autonomous regions, preserving the foundations of the public administration. The margin of uncertainty is due to the coalition integrating both social democrats and liberals with divergent economic nuances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://en.wikipedia.org/wiki/Union_of_the_Democratic_Centre"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 45,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El partido impulsó la apertura internacional de España y su integración en las corrientes políticas y económicas occidentales, culminando posteriormente la vía hacia las comunidades europeas y rompiendo con el aislamiento autárquico del régimen anterior. Su composición liberal y socialdemócrata propició una apertura comercial e institucional hacia el exterior. El margen refleja que coexistían sensibilidades más proteccionistas o estatistas dentro de las familias fundadoras de la coalición centrista.",
+      "justification_en": "The party promoted Spain's international openness and its integration into Western political and economic currents, moving away from the autarkic isolation of the previous regime. Its liberal and social-democratic composition fostered commercial and institutional openness abroad. The margin reflects that more protectionist or statist sensitivities coexisted within the founding families of the centrist coalition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+        "https://www.wikidata.org/wiki/Q549209"
+      ]
+    }
+  }
+}

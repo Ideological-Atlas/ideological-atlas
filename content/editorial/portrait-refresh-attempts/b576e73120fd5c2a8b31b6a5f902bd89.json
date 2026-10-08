@@ -1,0 +1,9 @@
+{
+  "id": "b576e73120fd5c2a8b31b6a5f902bd89",
+  "name": "Alfredo Pérez Rubalcaba",
+  "reference": "content/fixtures/connected-media/b576e73120fd5c2a8b31b6a5f902bd89-original.jpg",
+  "prompt": "Use case: identity-preserve. Create one refined editorial portrait of Alfredo Pérez Rubalcaba for an educational political encyclopedia, using the supplied photograph strictly as the identity reference. Preserve actual face shape, hairline, hairstyle, eyes, nose, mouth, age, expression, beard, glasses and clothing. Highly recognizable black-and-white portrait, realistic proportions, fine pencil and ink shading and grayscale tonal modelling. Isolated head and shoulders only. Square composition, centered bust with whole hair visible, generous 6% margin above and beside the head, shoulders tapering at the bottom. Detailed face, clearly readable at thumbnail size. Output transparent PNG with genuine alpha channel for ALL background pixels. Keep face, clothing, white highlights and grayscale subject fully opaque. No scenery, hands, microphones, other people, text, border or watermark. No coloured pixels. No checkerboard pattern or fake transparency.",
+  "tool": "built-in image_gen",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-b193c271-f1de-4eb3-a3ef-f722d1666b82.png",
+  "status": "generated"
+}

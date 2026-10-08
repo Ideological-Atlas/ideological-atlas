@@ -1,12 +1,15 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
+import { useLocale, useTranslations } from 'next-intl';
 import type { IdeologyList } from '@/lib/client/models/IdeologyList';
 import { IdeologyDrawerHeader } from './ideology/IdeologyDrawerHeader';
 import { IdeologyDrawerTabs, type TabType } from './ideology/IdeologyDrawerTabs';
 import { IdeologyDrawerContent } from './ideology/IdeologyDrawerContent';
 import { IdeologyDrawerFooter } from './ideology/IdeologyDrawerFooter';
+import { IdeologiesService } from '@/lib/client/services/IdeologiesService';
+import { Link } from '@/components/atoms/SmartLink';
 
 interface IdeologyDrawerProps {
   ideology: IdeologyList | null;
@@ -15,7 +18,25 @@ interface IdeologyDrawerProps {
 }
 
 export function IdeologyDrawer({ ideology, onClose, showExploreAction = true }: IdeologyDrawerProps) {
+  const locale = useLocale();
+  const t = useTranslations('Encyclopedia');
   const [activeTab, setActiveTab] = useState<TabType>('neutral');
+  const [relations, setRelations] = useState<Array<{ type: string; entity: IdeologyList }>>([]);
+
+  useEffect(() => {
+    if (!ideology) return;
+    let active = true;
+    IdeologiesService.entitiesRelationshipsList(ideology.uuid)
+      .then(payload => {
+        if (active) setRelations(payload.relations.map(relation => ({ type: relation.type, entity: relation.entity })));
+      })
+      .catch(() => {
+        if (active) setRelations([]);
+      });
+    return () => {
+      active = false;
+    };
+  }, [ideology]);
 
   if (!ideology) return null;
 
@@ -50,6 +71,22 @@ export function IdeologyDrawer({ ideology, onClose, showExploreAction = true }: 
           <div className="p-6 md:p-8">
             <IdeologyDrawerTabs activeTab={activeTab} onTabChange={setActiveTab} />
             <IdeologyDrawerContent activeTab={activeTab} description={currentDescription} />
+            {relations.length > 0 && (
+              <div className="border-border mt-8 border-t pt-6">
+                <h3 className="text-foreground mb-3 text-sm font-bold tracking-widest uppercase">{t('relations')}</h3>
+                <div className="flex flex-wrap gap-2">
+                  {relations.map(relation => (
+                    <Link
+                      key={`${relation.type}:${relation.entity.uuid}`}
+                      href={`/${locale}/encyclopedia/${relation.entity.uuid}/definitions`}
+                      className="bg-secondary text-secondary-foreground hover:bg-primary hover:text-primary-foreground rounded-full px-3 py-1 text-xs transition-colors"
+                    >
+                      {relation.entity.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </div>
 

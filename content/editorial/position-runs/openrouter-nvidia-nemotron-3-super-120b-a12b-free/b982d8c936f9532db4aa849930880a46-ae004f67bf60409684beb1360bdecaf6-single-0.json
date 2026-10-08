@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña se definió inicialmente como un partido de carácter transversal, capaz de agrupar sectores desde la izquierda hasta la derecha, lo que refleja una posición centrista con tendencias moderadamente progresistas en asuntos sociales y culturales, especialmente en su apoyo al autogobierno y las libertades civiles. Aunque mantuvo alianzas con fuerzas conservadoras a nivel estatal, su identidad catalanista y su defensa de las instituciones autonómicas lo sitúan en el lado progresista del eje, sin llegar a ser un partido de izquierda. El margen refleja la variabilidad a lo largo de su historia y la ambigüedad ideológica de su carácter transversal.",
+      "justification_en": "Democratic Convergence of Catalonia defined itself initially as a transversal party capable of gathering sectors from left to right, reflecting a centrist position with moderately progressive tendencies in social and cultural affairs, especially in its support for self-government and civil liberties. Although it maintained alliances with conservative forces at the state level, its Catalan identity and defense of autonomous institutions place it on the progressive side of the axis, without being a left-wing party. The margin reflects variability over its history and the ideological ambiguity of its transversal character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

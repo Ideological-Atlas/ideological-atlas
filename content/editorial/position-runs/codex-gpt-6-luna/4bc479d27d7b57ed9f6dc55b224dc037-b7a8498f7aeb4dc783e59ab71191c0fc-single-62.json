@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "21ff2f4953e84da3b4572b01aab74e74": {
+      "value": 16,
+      "margin_left": 35,
+      "margin_right": 54,
+      "provenance": "family",
+      "justification_es": "El nacionalismo identitario documentado sugiere cierta preferencia por preservar la autonomía nacional, lo que inclina débilmente hacia el polo de autonomía estratégica. No consta una postura concreta del partido sobre la relación con Estados Unidos, por lo que la inferencia es limitada y el margen es amplio.",
+      "justification_en": "The documented identitarian nationalism suggests some preference for preserving national autonomy, weakly tilting toward the strategic autonomy pole. No specific party position on relations with the United States is documented, so this is a limited inference and the uncertainty range is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

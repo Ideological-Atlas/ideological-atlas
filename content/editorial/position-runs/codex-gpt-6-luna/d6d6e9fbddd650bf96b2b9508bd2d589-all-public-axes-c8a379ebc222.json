@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "fbe96037fc025c018d0e176b091e8274",
+  "entity_uuid": "d6d6e9fbddd650bf96b2b9508bd2d589",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 3,
+      "margin_left": 48,
+      "margin_right": 56,
+      "provenance": "family",
+      "justification_es": "La información describe operaciones contra ETA y su entorno, pero no aborda trasvases, desalación ni gestión de cuencas. La naturaleza parapolicial de la organización aporta poco para inferir una preferencia hídrica, por lo que la posición queda cerca del centro y con amplio margen.",
+      "justification_en": "The material describes operations against ETA and its environment, but says nothing about water transfers, desalination, or basin management. The group’s paramilitary character offers little basis for inferring a water policy preference, so the position stays near the centre with a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": -2,
+      "margin_left": 52,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "Los datos no indican una postura sobre el servicio militar ni sobre un ejército profesional voluntario. Que la organización recurriera a agentes y mercenarios en operaciones clandestinas no permite deducir qué modelo de reclutamiento militar habría defendido; la incertidumbre es amplia.",
+      "justification_en": "The material gives no position on conscription or a voluntary professional army. The group’s use of operatives and mercenaries in covert actions does not establish which military recruitment model it would have supported, so uncertainty remains wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": -56,
+      "margin_left": 17,
+      "margin_right": 31,
+      "provenance": "documented",
+      "justification_es": "La organización empleó mercenarios extranjeros, algunos reclutados en la extrema derecha europea, en una campaña financiada por funcionarios del Estado. Ese recurso documenta una dimensión de defensa privatizada, aunque la financiación estatal impide equipararla a una defensa plenamente privada.",
+      "justification_en": "The group used foreign mercenaries, some recruited from the European far right, in a campaign funded by state officials. This documents a privatized element in its use of force, although state financing means it was not a wholly private defense operation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 7,
+      "margin_left": 48,
+      "margin_right": 53,
+      "provenance": "family",
+      "justification_es": "Las acciones del GAL cruzaron la frontera y se produjeron también en territorio francés, pero el material no establece una postura sobre bases militares extranjeras ni sobre la presencia de fuerzas de otros países. Esa actividad transfronteriza solo permite una inferencia débil y deja gran incertidumbre.",
+      "justification_en": "GAL operations crossed the border and also took place on French territory, but the material establishes no position on foreign military bases or the presence of foreign forces. This cross-border activity supports only a weak inference and leaves substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": 1,
+      "margin_left": 51,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen secuestros, torturas y ataques, pero no mencionan armas autónomas ni sistemas de combate basados en inteligencia artificial. El empleo de violencia por una organización clandestina no permite deducir una postura concreta sobre esas tecnologías, así que el margen es amplio.",
+      "justification_en": "The sources describe kidnappings, torture, and attacks, but do not mention autonomous weapons or artificial intelligence combat systems. A clandestine group’s use of violence does not establish a specific position on these technologies, leaving a wide margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": -1,
+      "margin_left": 50,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "El material no informa de una política de exportación de armas ni de embargos a terceros. El uso de mercenarios y la financiación atribuida a funcionarios describen cómo operó el grupo, no una posición sobre el comercio internacional de armamento; por ello la inferencia es mínima.",
+      "justification_en": "The material reports no arms export policy or embargoes on third parties. The use of mercenaries and the funding attributed to officials describe how the group operated, not its position on international arms trading, so the inference is minimal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": -3,
+      "margin_left": 52,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "No hay datos sobre el programa Trident, las armas nucleares ni el desarme unilateral. La campaña contra ETA y el nacionalismo vasco no aporta una conexión documentada con la política nuclear, de modo que cualquier inclinación sería una inferencia muy débil y sujeta a amplio margen.",
+      "justification_en": "There is no information about the Trident programme, nuclear weapons, or unilateral disarmament. The campaign against ETA and Basque nationalism has no documented connection to nuclear policy, so any leaning would be a very weak inference with a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": 2,
+      "margin_left": 49,
+      "margin_right": 51,
+      "provenance": "family",
+      "justification_es": "Las fuentes no atribuyen al GAL operaciones cibernéticas ni una doctrina sobre ataques preventivos digitales. Sus acciones fueron físicas y clandestinas, lo cual no basta para situar al grupo en un eje sobre ciberdefensa; la posición central refleja esa falta de indicios concretos.",
+      "justification_en": "The sources attribute no cyber operations or doctrine on digital preemptive attacks to GAL. Its actions were physical and clandestine, which is not enough to place the group on a cyberdefense axis; the near-central position reflects this lack of concrete evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": 42,
+      "margin_left": 24,
+      "margin_right": 23,
+      "provenance": "documented",
+      "justification_es": "Tras las investigaciones, varios policías y altos cargos fueron condenados e ingresaron en prisión, incluidos responsables del Ministerio del Interior. Ese desenlace documenta la intervención de la justicia ordinaria frente a los implicados, aunque no demuestra que el GAL defendiera esa opción como principio.",
+      "justification_en": "After investigations, several police officers and senior officials were convicted and imprisoned, including figures from the Interior Ministry. This outcome documents ordinary courts acting against those involved, although it does not show that GAL advocated this arrangement as a principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": -2,
+      "margin_left": 51,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no trata la disuasión nuclear ni el desarme unilateral. Las operaciones contra ETA y los objetivos nacionalistas no ofrecen una base documentada para deducir una política sobre arsenales nucleares; por eso la posición queda cerca del centro y el margen es extenso.",
+      "justification_en": "The material does not address nuclear deterrence or unilateral disarmament. Operations against ETA and nationalist targets provide no documented basis for inferring a policy on nuclear arsenals, so the position remains near the centre with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": 68,
+      "margin_left": 19,
+      "margin_right": 26,
+      "provenance": "documented",
+      "justification_es": "El GAL fue una organización parapolicial que recurrió a asesinatos, secuestros y torturas en una campaña violenta contra ETA y su entorno. Esa práctica se aleja claramente del pacifismo institucional y sustenta una inclinación hacia el polo militarista, aunque no prueba una defensa de militarizar toda la sociedad.",
+      "justification_en": "GAL was a paramilitary organization that used killings, kidnappings, and torture in a violent campaign against ETA and its environment. This clearly departs from institutional pacifism and supports a leaning toward the militarist pole, though it does not establish support for militarizing society as a whole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": 57,
+      "margin_left": 22,
+      "margin_right": 29,
+      "provenance": "documented",
+      "justification_es": "La organización actuó activamente contra ETA y objetivos nacionalistas, con ataques en territorio francés para presionar al Gobierno francés. Esa intervención violenta más allá de la frontera sostiene el polo intervencionista, aunque no equivale a una doctrina general de policía global.",
+      "justification_en": "The group actively targeted ETA and nationalist targets, with attacks in France intended to pressure the French government. This violent intervention beyond the border supports the interventionist pole, though it does not amount to a general doctrine of acting as a global policeman.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 19,
+      "margin_left": 37,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La financiación y participación de funcionarios en una operación ilegal sugiere que algunos implicados quebrantaron límites legales y jerárquicos. Eso no acredita una defensa de la objeción de conciencia, así que la inclinación hacia la desobediencia es solo contextual y conserva un margen amplio.",
+      "justification_en": "The funding and participation of officials in an illegal operation suggest that some involved breached legal and hierarchical constraints. This does not establish support for conscientious objection, so the leaning toward disobedience is contextual only and retains a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": -1,
+      "margin_left": 50,
+      "margin_right": 51,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican una postura del GAL sobre un ejército federal europeo ni sobre la soberanía militar nacional. Que la organización actuara a ambos lados de una frontera no permite inferir una preferencia sobre integración militar europea, por lo que la ubicación es casi neutral.",
+      "justification_en": "The sources give no GAL position on a federal European army or national military sovereignty. The group’s activity on both sides of a border does not establish a preference on European military integration, so the placement is nearly neutral.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 1,
+      "margin_left": 49,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "El material identifica vínculos con un Gobierno elegido y la implicación de altos funcionarios, pero no expone una postura del GAL sobre cómo seleccionar al poder ejecutivo. La relación con cargos gubernamentales no basta para atribuir preferencia entre cualificación técnica y mandato electoral.",
+      "justification_en": "The material identifies links to an elected government and the involvement of senior officials, but gives no GAL position on how to select the executive. Its relationship with government figures is not enough to attribute a preference between technical qualification and electoral mandate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": -2,
+      "margin_left": 51,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No consta que el GAL tratara la edad mínima para votar ni la participación electoral de jóvenes. Su carácter parapolicial y clandestino no permite deducir una política electoral concreta, por lo que la posición permanece cerca del centro con incertidumbre considerable.",
+      "justification_en": "There is no evidence that GAL addressed the minimum voting age or young people’s electoral participation. Its paramilitary and clandestine character does not support an inference about a specific voting policy, so the position remains near the centre with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": -1,
+      "margin_left": 50,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen propuestas sobre listas electorales abiertas ni cerradas. Aunque hubo implicación de miembros del aparato estatal, esa relación no demuestra una preferencia del grupo sobre el voto a personas o la disciplina de partido; el margen debe ser amplio.",
+      "justification_en": "The sources describe no proposals on open or closed electoral lists. Although members of the state apparatus were involved, that relationship does not establish the group’s preference on voting for individuals or party discipline, so the margin must remain wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": -2,
+      "margin_left": 48,
+      "margin_right": 54,
+      "provenance": "family",
+      "justification_es": "Las operaciones clandestinas, junto con la exposición periodística de su estructura y financiación, muestran secreto operativo, pero no una posición general sobre la publicidad de agendas políticas. La inferencia hacia la reserva es limitada y no debe confundirse con una doctrina declarada.",
+      "justification_en": "The clandestine operations and the journalistic exposure of the group’s structure and funding show operational secrecy, but not a general position on public access to political agendas. The inference toward secrecy is limited and should not be mistaken for a stated doctrine.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 1,
+      "margin_left": 51,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no menciona el voto obligatorio ni la abstención electoral. Las acciones violentas del GAL y sus vínculos con funcionarios no proporcionan una base concreta para inferir una postura sobre el deber individual de votar, así que la valoración queda casi centrada.",
+      "justification_en": "The material does not mention compulsory voting or electoral abstention. GAL’s violent actions and its links to officials provide no concrete basis for inferring a position on an individual duty to vote, so the assessment remains close to the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": -3,
+      "margin_left": 52,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Varios funcionarios implicados fueron condenados y encarcelados, pero las fuentes no indican qué postura mantenía la organización sobre la inhabilitación perpetua o la reinserción política. Los procesos judiciales describen consecuencias, no una política defendida por el GAL.",
+      "justification_en": "Several officials involved were convicted and imprisoned, but the sources do not say what position the organization held on permanent disqualification or political reintegration. The court cases describe consequences, not a policy advocated by GAL.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 2,
+      "margin_left": 50,
+      "margin_right": 51,
+      "provenance": "family",
+      "justification_es": "La Cámara de los Lores y su composición no aparecen en la información sobre el GAL. Sus vínculos con funcionarios españoles y sus operaciones contra ETA no aportan indicios para inferir una postura sobre una institución británica, por lo que la ubicación es central y muy incierta.",
+      "justification_en": "The House of Lords and its composition do not appear in the information about GAL. Its links to Spanish officials and its operations against ETA offer no evidence for inferring a position on a British institution, leaving a central placement with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -17,
+      "margin_left": 38,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La condena de policías y altos cargos muestra que algunos implicados afrontaron procesos judiciales, aunque las fuentes no aclaran la postura del grupo sobre aforamientos. Ese contexto permite una inclinación débil hacia la rendición de cuentas, con incertidumbre sobre la posición institucional concreta.",
+      "justification_en": "The convictions of police officers and senior officials show that some involved faced judicial proceedings, although the sources do not clarify the group’s position on legal immunity. This context supports only a weak leaning toward accountability, with uncertainty about its specific institutional stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -1,
+      "margin_left": 50,
+      "margin_right": 53,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen financiación estatal y vínculos con funcionarios, pero no un programa sobre grupos de presión o libertad de cabildeo. Esos vínculos no equivalen a una postura sobre el lobby, así que no hay base suficiente para alejarse del centro.",
+      "justification_en": "The sources describe state funding and links to officials, but no programme on pressure groups or lobbying freedom. Those links do not amount to a position on lobbying, so there is not enough evidence to move far from the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -2,
+      "margin_left": 51,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La financiación atribuida a funcionarios del Ministerio del Interior documenta apoyo con recursos estatales, pero no una postura general sobre la financiación de partidos. Esa financiación de operaciones clandestinas no permite concluir que el grupo defendiera un sistema exclusivamente público o privado.",
+      "justification_en": "Funding attributed to Interior Ministry officials documents support with state resources, but not a general position on party finance. Funding for clandestine operations does not establish that the group supported an exclusively public or private system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    }
+  }
+}

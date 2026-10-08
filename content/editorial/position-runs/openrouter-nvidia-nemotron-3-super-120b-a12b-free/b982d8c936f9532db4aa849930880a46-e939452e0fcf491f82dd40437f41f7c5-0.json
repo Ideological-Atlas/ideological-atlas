@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya defendía la libertad de culto como parte de su ideología liberal y pluralista, buscando agrupar sectores desde la izquierda a la derecha en la vida pública catalana, lo que implicaba respeto a la diversidad religiosa sin imponer cultos específicos. Su carácter transversal y su apoyo a políticas de modernización y autonomía reforzaban esta posición, aunque sin pronunciamientos explícitos contra el culto concreto obligatorio, lo que genera cierta incertidumbre hacia la derecha del eje.",
+      "justification_en": "Democratic Convergence of Catalonia defended freedom of worship as part of its liberal and pluralist ideology, aiming to gather sectors from left to right in Catalan public life, implying respect for religious diversity without imposing specific worship. Its transversal character and support for modernization and autonomy reinforced this stance, though lacking explicit opposition to mandatory specific worship, creating some uncertainty toward the right of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la sostenibilidad del sistema de pensiones mediante su participación en gobiernos que mantuvieron y reformaron el sistema público de pensiones, como durante los gobiernos socialistas de Felipe González y los acuerdos con el PP, sin advocating por su eliminación. Su posición refleja un respaldo al sistema de pensiones garantizado, aunque con matices de reforma y control presupuestario, lo que introduce incertidumbre hacia ambos lados, especialmente hacia la derecha por su enfoque en la responsabilidad fiscal.",
+      "justification_en": "The party supported the sustainability of the pension system through its participation in governments that maintained and reformed the public pension system, such as during Felipe González's socialist governments and agreements with the PP, without advocating for its abolition. Its stance reflects support for a guaranteed pension system, albeit with nuances of reform and budgetary control, introducing uncertainty toward both sides, especially toward the right due to its fiscal responsibility focus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

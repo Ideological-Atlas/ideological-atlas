@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante los gobiernos socialistas de la etapa democrática, el marco institucional español se orientó progresivamente hacia la rendición de cuentas de las administraciones públicas y el sometimiento de la acción estatal al imperio de la ley y a los tribunales ordinarios, aunque con tensiones propias de la consolidación del Estado de derecho. El margen refleja la complejidad de equilibrar la inmunidad tradicional y las nuevas exigencias de responsabilidad exigidas por la sociedad civil.",
+      "justification_en": "During the socialist governments of the democratic period, the Spanish institutional framework progressively moved towards the accountability of public administrations and the subjection of state action to the rule of law and ordinary courts, albeit with tensions inherent to the consolidation of the rule of law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 25,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Bajo la dirección del Partido Socialista Obrero Español se impulsó la modernización y la integración de las fuerzas de seguridad en un modelo civil y democrático homologable al de los socios de la Europa occidental, delimitando las funciones de defensa e interior. El margen responde al proceso gradual de reformas estructurales necesarias para superar inercias previas heredadas de la dictadura anterior.",
+      "justification_en": "Under the leadership of the Spanish Socialist Workers' Party, the modernization and integration of security forces into a civil and democratic model comparable to that of Western European partners was promoted, defining the functions of defense and interior.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "El material factual disponible no detalla la existencia de políticas específicas sobre bases de datos genéticas masivas en el período abordado, ya que estas tecnologías forenses no ocupaban el debate público de la época. Por ello, la postura se infiere de la pertenencia a una familia política reformista y democrática de corte europeo occidental, abierta a la evolución institucional.",
+      "justification_en": "The available factual material does not detail the existence of specific policies regarding massive genetic databases in the period covered, since these forensic technologies did not occupy the public debate of the time. Therefore, the stance is inferred from belonging to a reformist and democratic political family.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    }
+  }
+}

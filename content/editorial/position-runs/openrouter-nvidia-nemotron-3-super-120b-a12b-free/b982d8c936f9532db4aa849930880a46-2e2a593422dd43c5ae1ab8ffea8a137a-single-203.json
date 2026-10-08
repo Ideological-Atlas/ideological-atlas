@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democràtica de Catalunya apoyó medidas liberalizadoras y de control presupuestario durante el gobierno de José María Aznar, lo que indica una disposición a favorecer la flexibilidad en las relaciones laborales y el voluntariado corporativo como parte de su agenda económica pro-empresa. Esto se refleja en su colaboración con el PP para impulsar reformas estructurales, incluyendo aquellas que facilitaban la contratación y la reducción de cargas administrativas para las empresas. Sin embargo, su raíz en el nacionalismo catalán y su tradición de diálogo social impiden una postura totalmente a favor de la eliminación de regulaciones protectoras, manteniendo cierto equilibrio con principios de justicia social. Por ello, se posiciona ligeramente a favor de la libertad de voluntariado corporativo, pero con reservas que justifican un margen amplio hacia la izquierda debido a su historial de consenso y pactos con fuerzas de izquierda en gobiernos autonómicos anteriores.",
+      "justification_en": "Democratic Convergence of Catalonia supported liberalizing and budget control measures during José María Aznar's government, indicating a willingness to favor flexibility in labor relations and corporate volunteering as part of its pro-business economic agenda. This is reflected in its collaboration with the PP to promote structural reforms, including those facilitating hiring and reducing administrative burdens for companies. However, its roots in Catalan nationalism and tradition of social dialogue prevent a fully permissive stance on removing protective regulations, maintaining a balance with social justice principles. Thus, it leans slightly toward favoring corporate volunteering freedom, but with reservations justifying a wide margin toward the left due to its history of consensus and pacts with left-wing forces in previous autonomous governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c776916a17234198ab458881f269499b": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición moderada en materia económica durante su etapa de gobierno, apoyando tanto a gobiernos socialistas como populares en medidas de control presupuestario y financiación autonómica, sin mostrar una preferencia clara por la emisión de dinero privada ni por un estricto monopolio del Banco Central, lo que indica una postura cercana al centro con leve inclinación hacia la regulación monetaria convencional.",
+      "justification_en": "The party maintained a moderate economic stance during its period in government, supporting both socialist and popular governments in budgetary control and autonomous financing measures, without showing a clear preference for private money issuance or a strict central bank monopoly, indicating a position near the centre with a slight lean toward conventional monetary regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

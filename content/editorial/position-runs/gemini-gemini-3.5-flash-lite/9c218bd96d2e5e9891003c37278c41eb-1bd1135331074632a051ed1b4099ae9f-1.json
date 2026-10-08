@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La organización se proclamaba de carácter socialista y revolucionario, planteando objetivos de subversión del orden socioeconómico capitalista tradicional y la instauración de un Estado de corte socialista. No obstante, su actividad prioritaria giró en torno a la lucha armada y el separatismo territorial antes que al diseño detallado de una regulación laboral institucional o de un estatuto económico específico, lo que justifica una posición moderadamente inclinada hacia el intervencionismo estatal sin alcanzar el extremo absoluto.",
+      "justification_en": "The organization proclaimed itself to be socialist and revolutionary, outlining objectives aimed at subverting the traditional capitalist socio-economic order and establishing a socialist state. However, its primary activity revolved around armed struggle and territorial separatism rather than the detailed design of specific labor regulations or institutional economic statutes, which justifies a moderately inclined position toward state interventionism without reaching the absolute extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -60,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Formó parte del movimiento de liberación nacional vasco, articulando una red que incluía sindicatos afines y organizaciones de trabajadores orientadas a la movilización colectiva y la confrontación con el Estado, lo que se alinea fuertemente con la defensa de la sindicación combativa y rechaza por completo cualquier modelo de prohibición o restricción de la actividad sindical vinculada a su entorno político.",
+      "justification_en": "It was part of the Basque national liberation movement, articulating a network that included affiliated trade unions and worker organizations geared toward collective mobilization and confrontation with the state, which aligns strongly with the defense of militant unionization and entirely rejects any model of prohibition or restriction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    }
+  }
+}

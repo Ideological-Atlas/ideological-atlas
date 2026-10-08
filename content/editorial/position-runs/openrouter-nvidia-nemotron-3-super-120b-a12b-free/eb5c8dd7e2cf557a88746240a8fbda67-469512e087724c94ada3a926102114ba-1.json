@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No se encuentra en el material factual ninguna mención a la postura de Eusko Alkartasuna respecto a la pesca de arrastre ni a las artes de pesca. Su ideología declarada se centra en el independentismo vasco, el socialdemocratismo y el pacifismo, sin referencias a políticas marítimas o de pesca. Por tanto, no se puede inferir una posición definida en este eje, y se recurre a la inferencia por rasgos generales de su orientación progresista y de centroizquierda, lo que podría sugerir una tendencia hacia regulaciones ambientales, pero sin evidencia directa que permita asignar un valor distinto de cero.",
+      "justification_en": "The factual material contains no mention of Eusko Alkartasuna's stance on bottom trawling or fishing gear freedom. Its declared ideology focuses on Basque nationalism, social democracy, and pacifism, with no references to maritime or fisheries policy. Therefore, no definitive position can be inferred on this axis, and inference is based on general traits of its progressive and centre-left orientation, which might suggest a tendency toward environmental regulation, but without direct evidence to assign a value other than zero.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

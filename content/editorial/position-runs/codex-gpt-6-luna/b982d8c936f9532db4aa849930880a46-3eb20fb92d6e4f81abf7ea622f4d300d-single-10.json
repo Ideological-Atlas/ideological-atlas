@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 17,
+      "margin_left": 24,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El partido se describe como liberal y apoyó medidas liberalizadoras y de control presupuestario, rasgos que apuntan débilmente hacia el polo de abolición del funcionariado. El material no documenta una postura concreta sobre empleo estatal o la función pública, así que la posición se infiere de su orientación política y mantiene un margen amplio.",
+      "justification_en": "The party is described as liberal and supported liberalizing measures and budgetary control, traits that weakly point toward the civil-service-abolition pole. The material documents no specific position on state employment or the civil service, so this placement is inferred from its political orientation and retains a broad margin of uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

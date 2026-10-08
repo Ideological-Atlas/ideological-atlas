@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la responsabilidad civil personal por actuaciones ilícitas de agentes públicos, especialmente en relación con las acciones del Estado español como los GAL, considerando que no debían disfrutar de inmunidad frente a demandas por violaciones de derechos humanos. Esta postura se derivó de su denuncia activa del terrorismo de Estado y su apoyo a las víctimas de represalias ilegales.",
+      "justification_en": "Herri Batasuna advocated for personal civil liability of public officers for illegal acts, particularly regarding Spanish state actions like the GAL death squads, arguing they should not enjoy immunity from civil suits for human rights violations. This stance came from its active denunciation of state terrorism and support for victims of illegal reprisals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna mostraba una tendencia a ver con preocupación la militarización de la policía civil, especialmente por su experiencia con los GAL y otras fuerzas paramilitares estatales, aunque no llegó a abogar por una desmilitarización estricta como principio absoluto, manteniendo una posición crítica pero pragmática frente al modelo de seguridad interno.",
+      "justification_en": "Herri Batasuna showed concern about the militarization of civil police, particularly due to its experience with the GAL and other state paramilitary forces, though it did not advocate for strict demilitarization as an absolute principle, maintaining a critical but pragmatic stance toward internal security models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se inclinaba hacia la destrucción de muestras de ADN de no condenados, alineándose con su defensa de las libertades individuales y su desconfianza en los archivos estatales, especialmente tras los episodios de vigilancia y persecución política que sufrió su militancia, aunque sin llegar a una posición absoluta en contra de cualquier registro.",
+      "justification_en": "Herri Batasuna leaned toward destruction of DNA samples from non-convicted individuals, aligning with its defense of individual liberties and distrust of state databases, especially after episodes of surveillance and political persecution its members endured, though without adopting an absolute stance against any form of registry.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

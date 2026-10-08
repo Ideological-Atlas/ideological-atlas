@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "23e344643ab749c4860191cdd4127404": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de financiación autonómica y desarrollo del Estado de las autonomías, colaborando con gobiernos socialistas y populares para impulsar transferencias de competencias y recursos a Cataluña, lo que refleja una preferencia por la intervención pública en el ámbito cultural y social. Aunque también respaldó medidas liberalizadoras y de control presupuestario, su trayectoria en la Generalidad incluyó impulsar políticas de apoyo a la lengua y cultura catalanas mediante financiación pública, como se desprende de su papel en la creación de estructuras autonómicas y su participación en acuerdos que desarrollaron la financiación autonómica iniciada en la etapa socialista.",
+      "justification_en": "Democratic Convergence of Catalonia supported autonomic financing policies and the development of the State of Autonomies, collaborating with socialist and popular governments to promote transfers of competencies and resources to Catalonia, reflecting a preference for public intervention in cultural and social spheres. Although it also endorsed liberalizing and budgetary control measures, its trajectory in the Generalidad included promoting policies supporting the Catalan language and culture through public funding, as evidenced by its role in creating autonomic structures and participating in agreements that developed the autonomic financing initiated during the socialist period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

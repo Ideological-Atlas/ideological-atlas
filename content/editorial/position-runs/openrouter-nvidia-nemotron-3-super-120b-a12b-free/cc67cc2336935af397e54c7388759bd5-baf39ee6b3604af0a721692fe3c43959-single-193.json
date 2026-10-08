@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fb2fe90fec7d4711a8e1f3592b8ad16e": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria no tiene una posición declarada sobre la financiación de la BBC, ya que es un partido político español centrado en asuntos autonómicos y regionales de Canarias. Su ideología y programa se orientan hacia la autonomía canaria dentro de España, la defensa de la Constitución y la monarquía, y políticas progresistas en materia social, sin referencia a medios de comunicación británicos o modelos de financiación de la BBC. Dado que el tema es ajeno a su ámbito de actuación y no se menciona en las fuentes proporcionadas, no es posible inferir una postura concreta basada en sus principios documentados.",
+      "justification_en": "The Canarian Coalition has no declared position on BBC funding, as it is a Spanish political party focused on Canarian autonomy and regional affairs within Spain. Its ideology and programme centre on greater autonomy for the islands within Spain, defence of the Constitution and monarchy, and progressive social policies, with no reference to British media or BBC funding models. Since the issue falls outside its scope of action and is not mentioned in the provided sources, no concrete stance can be inferred from its documented principles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

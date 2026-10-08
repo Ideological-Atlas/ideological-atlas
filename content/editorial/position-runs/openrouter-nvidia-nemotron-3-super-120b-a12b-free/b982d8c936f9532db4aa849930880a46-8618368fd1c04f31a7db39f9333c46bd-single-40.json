@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó políticas de liberalización económica y cooperación con gobiernos estatales tanto socialistas como del PP, incluyendo el respaldo a medidas que facilitaron la adopción del euro y la financiación autonómica, lo que indica una posición favorable al libre comercio dentro de un marco de autonomía catalana, aunque manteniendo ciertos proteccionismos sectoriales para proteger intereses económicos regionales. El margen refleja incertidumbre sobre la intensidad de su proteccionismo en áreas como agricultura o industria frente a su claro apoyo a la integración económica europea y estatal.",
+      "justification_en": "Democratic Convergence of Catalonia supported economic liberalization and cooperation with both socialist and PP-led Spanish governments, backing measures that facilitated euro adoption and autonomous financing, indicating a pro-free trade stance within a Catalan autonomy framework, while maintaining some sectoral protectionism to safeguard regional economic interests. The margin reflects uncertainty about the intensity of its protectionism in areas like agriculture or industry versus its clear support for European and state economic integration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

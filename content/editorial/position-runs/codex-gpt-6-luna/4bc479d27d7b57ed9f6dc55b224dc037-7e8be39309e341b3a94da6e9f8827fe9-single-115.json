@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 22,
+      "margin_left": 25,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo identitario y su ubicación en la extrema derecha permiten inferir una inclinación moderada a restringir la presencia militar extranjera, pero el material no documenta una postura del partido sobre bases o expulsión de fuerzas. La inferencia es débil y deja amplio margen, especialmente hacia una posición más restrictiva.",
+      "justification_en": "Its identitarian nationalism and far-right classification support a modest inference in favour of restricting foreign military presence, but the material does not document a party position on bases or the expulsion of forces. This inference is weak and leaves substantial uncertainty, especially towards a more restrictive position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

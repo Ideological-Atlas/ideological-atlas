@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Durante la etapa de gobierno del Partido Socialista Obrero Español en España, la agenda política e institucional se centró de manera prioritaria en la consolidación democrática, la modernización de las estructuras económicas y la integración europea, sin que consten iniciativas normativas específicas relativas a la regulación publicitaria de alimentos en el material provisto. El margen amplio refleja la ausencia absoluta de debate o medidas documentadas sobre este asunto particular durante el periodo.",
+      "justification_en": "During the period of government by the Spanish Socialist Workers' Party in Spain, the political and institutional agenda focused primarily on democratic consolidation, economic modernization, and European integration, with no specific regulatory initiatives regarding food advertising present in the provided material. The wide margin reflects the total absence of documented debate or measures on this particular issue during the period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El contexto histórico de los gabinetes presididos por el dirigente socialista se desarrolló en un marco temporal previo a la existencia de la industria moderna de los videojuegos y de sus dinámicas comerciales asociadas al azar, como las cajas de botín. Por consiguiente, los documentos históricos no recogen posicionamiento alguno sobre esta materia tecnológica y de consumo digital. El margen extenso muestra la imposibilidad de extraer una preferencia directa del material factual.",
+      "justification_en": "The historical context of the cabinets led by the socialist leader took place in a temporal framework prior to the existence of the modern video game industry and its commercial dynamics associated with chance, such as loot boxes. Consequently, historical documents do not record any stance on this technological and digital consumption matter. The extensive margin shows the impossibility of extracting a direct preference from the factual material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://www.wikidata.org/wiki/Q17333777"
+      ]
+    }
+  }
+}

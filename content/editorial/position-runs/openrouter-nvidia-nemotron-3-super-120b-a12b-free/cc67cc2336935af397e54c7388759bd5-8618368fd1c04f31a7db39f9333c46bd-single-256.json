@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha gobernado Canaria ha apoyado medidas de gasto público para compensar la insularidad y desarrollar infraestructuras en las Islas Canarias, como leyes de compensación por distancia y financiación autonómica, lo que indica una posición favorable a la expansión del gasto en contextos de necesidad estructural, aunque dentro de un marco de responsabilidad presupuestaria y sin llegar a posturas expansivas extremas.",
+      "justification_en": "The Canarian Coalition has supported public spending measures to offset insularity and develop infrastructure in the Canary Islands, such as compensation laws for distance and autonomous financing, indicating a favorable stance toward spending expansion in structural need contexts, albeit within a framework of budgetary responsibility and without reaching extreme expansive positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El partido, desde su fundación, mantuvo una postura laica y separada de la influencia religiosa en la política, especialmente tras la transición democrática, al articularse como un movimiento transversal que agrupaba sectores desde izquierda a derecha sin vinculación confesional. Su ideología nacionalista y liberal no incluyó referencias al papado como elemento estructurante, y su acción política se centró en la autogestión catalana y los derechos civiles, no en la subordinación a autoridades religiosas. La evidencia muestra que su actividad fue siempre en el marco del Estado español laico, sin alianzas formales con la Iglesia católica en materia de gobierno o legislación.",
+      "justification_en": "From its foundation, the party maintained a secular stance, separating political activity from religious influence, especially after the democratic transition, by positioning itself as a cross-cutting movement uniting sectors from left to right without confessional ties. Its nationalist and liberal ideology did not include the papacy as a structural element, and its political action focused on Catalan self-government and civil rights, not submission to religious authorities. The evidence shows its activity occurred within the secular Spanish state, without formal alliances with the Catholic Church in governance or legislation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

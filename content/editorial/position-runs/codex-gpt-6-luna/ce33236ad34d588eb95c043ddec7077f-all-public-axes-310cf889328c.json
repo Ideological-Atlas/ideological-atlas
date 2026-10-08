@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "523728dda4b651629f5487908491f806",
+  "entity_uuid": "ce33236ad34d588eb95c043ddec7077f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe una fundación liberal conservadora y demócrata cristiana, pero no expone una postura sobre la lengua de enseñanza ni sobre la obligación de impartir clases en otro idioma. Esa identidad política no permite deducir una preferencia concreta; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The material describes a liberal-conservative and Christian-democratic foundation, but gives no position on the language of instruction or on requiring classes in another language. That political identity does not establish a specific preference, so uncertainty remains broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 7,
+      "margin_left": 49,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La defensa de la economía de mercado sugiere cierta cautela ante la ampliación de subvenciones públicas, pero el material no trata la financiación de especialidades médicas. La inferencia desde su orientación económica es débil y deja abierta tanto la cobertura pública como su ausencia.",
+      "justification_en": "Its support for a market economy suggests some caution about expanding public subsidies, but the material says nothing about funding medical specialties. The inference from its economic outlook is weak and leaves both public support and its absence plausible.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 12,
+      "margin_left": 48,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La fundación reivindica la libertad individual y una democracia representativa, rasgos que pueden inclinar hacia la elección médica individual frente a la obligación legal. No consta una posición suya sobre vacunación, por lo que esa lectura es indirecta y conserva una incertidumbre considerable.",
+      "justification_en": "The foundation champions individual freedom and representative democracy, traits that may lean toward individual medical choice over a legal mandate. No position on vaccination is provided, so this reading is indirect and retains considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 9,
+      "margin_left": 48,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Su defensa de la libertad económica y de la economía de mercado permite inferir una inclinación limitada hacia la elección individual en los seguros. Sin embargo, las fuentes no indican si apoya cobertura sanitaria universal obligatoria ni un sistema voluntario, por lo que el margen es amplio.",
+      "justification_en": "Its support for economic freedom and a market economy permits a limited inference toward individual choice in insurance. However, the sources do not say whether it supports mandatory universal health coverage or a voluntary system, so the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 8,
+      "margin_left": 47,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La defensa de la economía de mercado puede apuntar débilmente a aceptar una mayor participación individual en los costes, pero no hay información sobre copagos sanitarios. La orientación general no permite fijar una postura concreta y deja abiertas alternativas de atención sin copago.",
+      "justification_en": "Support for a market economy may weakly point toward accepting greater individual participation in costs, but there is no information about healthcare co-payments. The general outlook does not establish a specific position and leaves no-copayment care as a live possibility.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": 18,
+      "margin_left": 43,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La fundación defiende explícitamente la economía de mercado y la libertad económica, lo que inclina su perfil hacia una mayor participación del mercado sanitario. Eso no demuestra apoyo a la provisión privada estricta ni rechazo de la gestión pública, así que la incertidumbre sigue siendo alta.",
+      "justification_en": "The foundation explicitly supports a market economy and economic freedom, which tilts its profile toward a greater role for markets in healthcare. This does not establish support for strict private provision or rejection of public management, so uncertainty remains high.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material no presenta una propuesta sobre quién debe gestionar la sanidad ni sobre la distribución territorial de esa competencia. Su vínculo con un partido nacional y su defensa de la democracia no bastan para inferir centralización o descentralización sanitaria; ambas direcciones mantienen incertidumbre similar.",
+      "justification_en": "The material presents no proposal on who should manage healthcare or how that responsibility should be distributed territorially. Its link to a national party and support for democracy are insufficient to infer centralisation or decentralisation in healthcare, leaving similar uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": 4,
+      "margin_left": 48,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "La preferencia expresa por una economía de mercado no determina cómo financiar la sanidad y puede coexistir con impuestos generales o seguros sociales. Como el material no identifica una propuesta de financiación sanitaria, cualquier inclinación es muy débil y la incertidumbre resulta amplia.",
+      "justification_en": "An expressed preference for a market economy does not determine how healthcare should be funded and can coexist with general taxation or social insurance. Since the material identifies no healthcare funding proposal, any lean is very weak and uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes no abordan terapias alternativas, homeopatía ni criterios de evidencia médica. La defensa general del humanismo occidental y de la libertad no permite deducir una posición sobre estas prácticas, así que no hay base suficiente para inclinarse hacia ninguno de los polos.",
+      "justification_en": "The sources do not address alternative therapies, homeopathy, or standards of medical evidence. General support for Western humanism and freedom does not establish a position on these practices, leaving no sufficient basis to lean toward either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "http://www.fundacionfaes.org/"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 13,
+      "margin_left": 44,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La defensa de la economía de mercado y de la libertad económica es compatible con proteger la propiedad intelectual y puede inclinar débilmente contra su abolición. No hay una declaración sobre patentes farmacéuticas ni sobre su duración, por lo que la preferencia concreta permanece incierta.",
+      "justification_en": "Support for a market economy and economic freedom is compatible with protecting intellectual property and may weakly lean against abolishing it. There is no statement on pharmaceutical patents or their duration, so the specific preference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 17,
+      "margin_left": 44,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "Su defensa explícita de la economía de mercado y de la libertad económica sugiere apertura a una mayor participación privada en la gestión sanitaria. El material no propone privatización total ni exclusividad pública, de modo que la inferencia es moderada y el margen amplio.",
+      "justification_en": "Its explicit support for a market economy and economic freedom suggests openness to greater private participation in healthcare management. The material proposes neither total privatisation nor exclusive public management, so the inference is moderate and the margin broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 28,
+      "margin_left": 42,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La fundación se define como demócrata cristiana y reivindica la democracia y los derechos individuales, rasgos compatibles con un marco jurídico civil común. No formula una postura sobre jurisdicciones religiosas, por lo que la inclinación hacia la ley civil es indirecta y no concluyente.",
+      "justification_en": "The foundation identifies as Christian democratic and champions democracy and individual rights, traits compatible with a common civil legal framework. It states no position on religious jurisdictions, so the lean toward civil law is indirect and inconclusive.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": 18,
+      "margin_left": 43,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La defensa de Europa como unión de naciones vinculadas por valores comunes apunta a cooperación supranacional, pero también resalta a las naciones como unidades políticas. Como no se especifica qué derecho debe prevalecer en caso de conflicto, la inclinación hacia la primacía nacional es limitada.",
+      "justification_en": "Its vision of Europe as a union of nations bound by shared values points to supranational cooperation while also emphasising nations as political units. Since it does not specify which law should prevail in a conflict, any lean toward national primacy is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material no menciona la pena de muerte, su alcance ni las penas máximas. La defensa declarada de la democracia y de los derechos individuales no basta para precisar una postura sobre este castigo, por lo que la incertidumbre es amplia y equilibrada.",
+      "justification_en": "The material does not mention the death penalty, its scope, or maximum sentences. Declared support for democracy and individual rights is insufficient to establish a position on this punishment, leaving broad and balanced uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 17,
+      "margin_left": 43,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La fundación apoya una alianza entre Europa y Estados Unidos y entiende Europa como unión de naciones, lo que sugiere cooperación internacional junto con respeto por la soberanía estatal. No expresa una doctrina de jurisdicción universal o de no injerencia, así que la posición es incierta.",
+      "justification_en": "The foundation supports an alliance between Europe and the United States and sees Europe as a union of nations, suggesting international cooperation alongside respect for state sovereignty. It states no doctrine on universal jurisdiction or non-interference, so its position remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si la fundación prefiere jurados populares o jueces profesionales en exclusiva. Su defensa de la democracia representativa no resuelve cómo deben juzgarse los casos, por lo que no permite asignar una inclinación concreta y deja incertidumbre similar en ambos sentidos.",
+      "justification_en": "The sources do not indicate whether the foundation prefers popular juries or professional judges alone. Its support for representative democracy does not settle how cases should be tried, so it establishes no specific lean and leaves similar uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material no aborda la relación entre precedentes del tribunal supremo e independencia interpretativa de los jueces. La defensa de la democracia y del Estado de derecho no permite resolver ese equilibrio institucional, por lo que ambas preferencias siguen siendo plausibles.",
+      "justification_en": "The material does not address the relationship between supreme court precedent and judges' interpretive independence. Support for democracy and the rule of law does not resolve that institutional balance, leaving both preferences plausible.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 21,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La fundación defiende la democracia representativa y presenta programas de acción política, rasgos que presuponen instituciones públicas con autoridad jurídica. Esto permite una inclinación hacia un sistema judicial público, pero no demuestra que apoye un monopolio absoluto ni descarta el arbitraje privado.",
+      "justification_en": "The foundation supports representative democracy and develops programmes for political action, traits that presuppose public institutions with legal authority. This permits a lean toward a public judicial system, but does not establish support for an absolute monopoly or rule out private arbitration.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 32,
+      "margin_left": 37,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La entidad es una fundación española que trabaja sobre instituciones constitucionales y el Estado de derecho; ese contexto es compatible con la tradición codificada del derecho civil. No formula una preferencia explícita entre codificación y derecho consuetudinario, por lo que la inferencia contextual tiene alcance limitado.",
+      "justification_en": "The organisation is a Spanish foundation that works on constitutional institutions and the rule of law; that context is compatible with the codified civil-law tradition. It states no explicit preference between codification and customary law, so this contextual inference has limited reach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": -9,
+      "margin_left": 43,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La defensa de los valores democráticos y de los derechos individuales puede sugerir cierta cautela ante penas irrevisables, aunque la orientación conservadora también puede ser compatible con sanciones severas. No hay una postura expresa sobre prisión permanente o reinserción, así que la evidencia indirecta es débil.",
+      "justification_en": "Support for democratic values and individual rights may suggest some caution toward irreducible sentences, although a conservative outlook can also be compatible with severe penalties. There is no stated position on permanent imprisonment or reintegration, so the indirect evidence is weak.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material no presenta una posición sobre quién debe iniciar la acción penal ni sobre la acusación popular. La defensa de la democracia representativa no determina cómo repartir esa facultad procesal, por lo que no hay base para distinguir entre participación ciudadana y monopolio fiscal.",
+      "justification_en": "The material presents no position on who should initiate criminal proceedings or on popular prosecution. Support for representative democracy does not determine how that procedural power should be allocated, so there is no basis to distinguish citizen participation from prosecutorial monopoly.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -19,
+      "margin_left": 42,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La defensa explícita de la libertad política y de la democracia representativa es compatible con proteger el derecho de manifestación, no con prohibirlo por completo. No consta cómo entiende sus límites o requisitos, por lo que la inclinación favorable a la libertad de reunión es moderada.",
+      "justification_en": "Explicit support for political freedom and representative democracy is compatible with protecting the right to demonstrate, rather than banning demonstrations outright. The material does not specify limits or conditions, so the lean toward freedom of assembly is moderate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FAES",
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Las fuentes no explican cómo deberían elegirse los miembros del órgano de gobierno judicial ni cuánto control político considera apropiado. La defensa general de la democracia no resuelve la tensión entre rendición de cuentas y autogobierno judicial, por lo que la postura queda indeterminada.",
+      "justification_en": "The sources do not explain how members of the judicial governing body should be selected or how much political oversight it considers appropriate. General support for democracy does not resolve the tension between accountability and judicial self-government, leaving its position undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material no propone elegir jueces por sufragio ni designarlos mediante decisión parlamentaria. Su compromiso con la democracia representativa y el Estado de derecho no basta para decidir entre ambos procedimientos, de modo que la incertidumbre es amplia y no favorece un polo concreto.",
+      "justification_en": "The material proposes neither electing judges by universal suffrage nor appointing them through parliamentary decision. Its commitment to representative democracy and the rule of law is insufficient to choose between these procedures, leaving broad uncertainty without a clear lean.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Fundación_para_el_Análisis_y_los_Estudios_Sociales",
+        "https://en.wikipedia.org/wiki/FAES"
+      ]
+    }
+  }
+}

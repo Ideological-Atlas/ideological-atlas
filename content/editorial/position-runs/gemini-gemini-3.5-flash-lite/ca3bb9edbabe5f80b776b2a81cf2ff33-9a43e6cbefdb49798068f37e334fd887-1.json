@@ -1,0 +1,56 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes encabezados por el Partido Popular, la política económica se orientó hacia la liberalización, la contención del gasto y la privatización de empresas públicas, lo cual se alinea con una moderada reducción o contención de la presión fiscal corporativa respecto a posturas de gravamen elevado. El margen de incertidumbre responde a que la política impositiva general no supuso una exención radical sino ajustes graduales para cumplir con los criterios de convergencia europea. Fuentes: https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar y https://en.wikipedia.org/wiki/José_María_Aznar",
+      "justification_en": "During the cabinets led by the People's Party, economic policy focused on market liberalization, expenditure containment, and the privatization of state-owned enterprises, aligning with a moderate containment of corporate tax burdens rather than heavy taxation. The margin reflects that the tax policy did not imply a radical exemption but rather gradual adjustments to meet European convergence criteria. Sources: https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar and https://en.wikipedia.org/wiki/José_María_Aznar",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Al tratarse de una administración de centroderecha centrada en la ortodoxia presupuestaria y la estabilidad macroeconómica para adherirse al euro, su esquema institucional se apoyó en los sistemas de cotización contributiva habituales de la seguridad social y no en cuotas fijas universales de carácter asistencial simple. El margen contempla la falta de mención explícita a debates específicos sobre cotizaciones mínimas en el material, infiriéndose de su adscripción a la familia político-económica liberal-conservadora. Fuentes: https://en.wikipedia.org/wiki/José_María_Aznar",
+      "justification_en": "Being a center-right administration focused on budgetary orthodoxy and macroeconomic stability to join the euro, its institutional framework relied on standard contributory social security contribution systems rather than universal fixed welfare fees. The margin covers the lack of explicit mention of specific contribution debates in the material, inferred from its liberal-conservative political-economic family. Sources: https://en.wikipedia.org/wiki/José_María_Aznar",
+      "sources": [
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 30,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Las prioridades declaradas de los ejecutivos del periodo se centraron en la desregulación económica, la apertura de mercados y la liberalización general, distanciándose de la intervención mediante ingeniería social a través de gravámenes punitivos y buscando una mayor neutralidad u ortodoxia de mercado. El margen refleja que persistieron diversas regulaciones sectoriales heredadas. Fuentes: https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar y https://en.wikipedia.org/wiki/José_María_Aznar",
+      "justification_en": "The declared priorities of the cabinets of the period focused on economic deregulation, market opening, and general liberalization, distancing themselves from social engineering intervention through punitive taxes and seeking greater market neutrality. The margin reflects that various inherited sectoral regulations persisted. Sources: https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar and https://en.wikipedia.org/wiki/José_María_Aznar",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -85,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "El modelo de gestión económica del gobierno estuvo firmemente anclado en la recaudación tributaria formal y reglada del Estado para cumplir con los compromisos de déficit y convergencia europea, descartando por completo cualquier esquema de fiscalidad voluntaria. El margen estrecho denota la solidez de la estructura fiscal estatal documentada en el periodo. Fuentes: https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar y https://en.wikipedia.org/wiki/José_María_Aznar",
+      "justification_en": "The government's economic management model was firmly anchored in formal and regulated state tax collection to comply with deficit and European convergence commitments, completely ruling out any voluntary taxation schemes. The narrow margin denotes the strength of the state fiscal structure documented during the period. Sources: https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar and https://en.wikipedia.org/wiki/José_María_Aznar",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

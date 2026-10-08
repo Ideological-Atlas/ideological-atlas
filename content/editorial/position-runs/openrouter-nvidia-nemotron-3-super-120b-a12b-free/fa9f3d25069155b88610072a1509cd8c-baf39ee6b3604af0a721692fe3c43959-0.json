@@ -1,0 +1,82 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "23e344643ab749c4860191cdd4127404": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende una Euskal Herria libre, socialista, feminista y euskaldún, con objetivos de superar el sistema capitalista y patriarcal mediante la democracia participativa, lo que implica un apoyo a la cultura subvencionada como herramienta de emancipación y cohesión social, tal como se desprende de sus ponencias y su participación en coaliciones como Euskal Herria Bildu, que promueven políticas públicas de cultura vinculadas al bienestar colectivo.",
+      "justification_en": "Sortu advocates for a free, socialist, feminist and Basque-speaking Euskal Herria, aiming to overcome capitalism and patriarchy through participatory democracy, which implies support for subsidized culture as a tool for emancipation and social cohesion, as evident in its statutes and participation in coalitions like Euskal Herria Bildu, which promote public cultural policies linked to collective well-being.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "39f74610e713487ab416996dd7e21ec3": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu se posiciona claramente en contra de la tauromaquia, considerando que forma parte de un sistema patriarcal y violento que debe ser superado. Su ideología feminista y su rechazo a toda forma de violencia, incluida la institucionalizada como la tauromaquia, lo sitúan en favor de su abolición total, alineado con su objetivo de construir una sociedad basada en la democracia participativa y el respeto a la vida.",
+      "justification_en": "Sortu clearly opposes bullfighting, viewing it as part of a patriarchal and violent system that must be overcome. Its feminist ideology and rejection of all forms of violence, including institutionalized violence like bullfighting, place it in favor of total abolition, aligned with its goal of building a society based on participatory democracy and respect for life.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "8e043d8b655c4e7bb91900e6e04158e3": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Sortu valora el patrimonio histórico como parte de la identidad vasca, pero prioriza la transformación social y la modernización al servicio de la emancipación colectiva, sin llegar a la demolición indiscriminada. Su enfoque está en la reconstrucción de una sociedad vasca socialista y euskaldún, lo que implica una reinterpretación crítica del patrimonio, no su intangibilidad absoluta ni su destrucción total.",
+      "justification_en": "Sortu values historical heritage as part of Basque identity, but prioritizes social transformation and modernization in service of collective emancipation, without indiscriminate demolition. Its focus is on reconstructing a socialist and Basque-speaking Basque society, implying a critical reinterpretation of heritage, neither absolute inviolability nor total destruction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "bc6d2247901e47b3a9ee15265fa600cd": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu apoya el deporte base estatal gratuito como medio de inclusión social, salud colectiva y fomento de valores como la cooperación y la igualdad, en línea con su visión de una sociedad socialista y participativa. Rechaza la exclusividad de los clubes privados, que considera instrumentos de segregación de clase y género, y defiende el acceso universal al deporte como derecho público.",
+      "justification_en": "Sortu supports free state grassroots sport as a means of social inclusion, collective health, and promotion of values like cooperation and equality, in line with its vision of a socialist and participatory society. It rejects the exclusivity of private clubs, which it sees as instruments of class and gender segregation, and advocates universal access to sport as a public right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende una financiación pública amplia del deporte como parte de su compromiso con la igualdad, la cohesión social y el acceso universal a derechos básicos. Considera que el deporte debe ser un servicio público, no una mercancía, y su financiación privada exclusivamente contradiría su objetivo de superar el sistema capitalista y construir una sociedad basada en la democracia participativa y la justicia social.",
+      "justification_en": "Sortu advocates broad public funding of sport as part of its commitment to equality, social cohesion, and universal access to basic rights. It views sport as a public service, not a commodity, and believes private-only financing would contradict its goal of overcoming capitalism and building a society based on participatory democracy and social justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "fb2fe90fec7d4711a8e1f3592b8ad16e": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu apoya modelos de financiación pública y colectiva para los medios de comunicación, considerando que la información debe ser un bien común y no una mercancía sometida a la lógica del mercado. Su visión de una Euskal Herria socialista y democrática implica rechazar la financiación exclusivamente privada o voluntaria de la BBC, que consideraría una reproducción de lógicas capitalistas en la esfera pública de la comunicación.",
+      "justification_en": "Sortu supports public and collective funding models for media, considering information a common good, not a commodity subject to market logic. Its vision of a socialist and democratic Euskal Herria implies rejecting exclusively private or voluntary funding of the BBC, which it would view as a reproduction of capitalist logics in the public sphere of communication.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

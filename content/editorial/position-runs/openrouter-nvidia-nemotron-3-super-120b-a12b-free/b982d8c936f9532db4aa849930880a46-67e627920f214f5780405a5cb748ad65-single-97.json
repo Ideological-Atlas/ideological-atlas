@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya (CDC) apoyó durante décadas gobiernos estatales tanto del PSOE como del PP, colaborando en medidas de control presupuestario y liberalización económica, como el Pacto del Majestic con el PP para desarrollar la financiación autonómica y suprimir el servicio militar obligatorio, lo que refleja una postura favorable a soluciones de gestión mixta en sectores públicos, incluyendo posibles fórmulas de colaboración privada en servicios como penitenciarios, sin llegar a endorsar explícitamente la privatización con fines de lucro, pero rechazando una prohibición total como medida ideológica.",
+      "justification_en": "Democratic Convergence of Catalonia (CDC) supported both PSOE and PP governments for decades, collaborating on budgetary control and economic liberalization measures, such as the Majestic Pact with the PP to develop autonomous financing and abolish compulsory military service, indicating a preference for mixed-management solutions in public sectors, including possible private collaboration in services like prisons, without explicitly endorsing for-profit privatization, but rejecting total prohibition as an ideological stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

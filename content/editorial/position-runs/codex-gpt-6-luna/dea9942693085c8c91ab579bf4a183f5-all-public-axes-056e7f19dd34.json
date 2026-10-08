@@ -1,0 +1,277 @@
+{
+  "profile_uuid": "2b6afa9e79d359d8be5cb8f092f59aea",
+  "entity_uuid": "dea9942693085c8c91ab579bf4a183f5",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe demandas nacionales, culturales y autonómicas, pero no expone posiciones sobre castigo proporcional ni reparación del daño. La diversidad del movimiento deja amplio margen de incertidumbre.",
+      "justification_en": "The material describes national, cultural, and autonomy claims, but gives no position on proportional punishment or repairing harm. The movement’s diversity leaves substantial uncertainty in either direction.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican preferencias sobre la duración o revocabilidad del mandato judicial. Las propuestas de autonomía y federalismo no permiten deducir una postura concreta sobre esta cuestión institucional.",
+      "justification_en": "The sources give no preference about the length or revocability of judicial tenure. Proposals for autonomy and federalism do not establish a specific position on this institutional question.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "1acb371bc65643bca00336183130df8c": {
+      "value": -18,
+      "margin_left": 28,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "La tradición histórica incluye a Blas Infante, descrito como socialista, y un programa de reforma agraria y social; eso permite inferir cierta afinidad con servicios públicos, pero no una política sanitaria concreta.",
+      "justification_en": "The historical tradition includes Blas Infante, described as a socialist, and a programme of agrarian and social reform; this suggests some affinity with public services but establishes no specific healthcare policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no presenta propuestas ambientales ni una posición sobre producción y conservación. El carácter agrario de parte de la tradición no basta para atribuirle ecologismo o productivismo.",
+      "justification_en": "The material presents no environmental proposals or position on production and conservation. The agrarian character of part of the tradition is insufficient to attribute environmentalism or productivism.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La afirmación de una identidad andaluza diferenciada no aclara la postura ante la igualdad jurídica de minorías. El material no documenta propuestas sobre derechos individuales basados en pertenencia grupal.",
+      "justification_en": "The assertion of a distinct Andalusian identity does not clarify the position on legal equality for minorities. The material documents no proposals on individual rights based on group membership.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se aportan declaraciones ni propuestas sobre aborto. Las referencias al socialismo, la autonomía y la identidad andaluza no determinan una postura en esta cuestión moral y jurídica.",
+      "justification_en": "No statements or proposals on abortion are provided. References to socialism, autonomy, and Andalusian identity do not determine a position on this moral and legal question.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -72,
+      "margin_left": 9,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "El material señala expresamente que existe una corriente que defiende el andaluz como lengua propia y diferenciada del español, lo que respalda la protección lingüística activa; no prueba que todo el movimiento comparta esa postura.",
+      "justification_en": "The material explicitly identifies a current that defends Andalusian as a language of its own, distinct from Spanish, supporting active language protection; it does not show that the entire movement shares this position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la libertad religiosa ni el establecimiento de un culto obligatorio. Las propuestas federales y autonomistas no permiten inferir una política concreta sobre religión.",
+      "justification_en": "The sources do not address religious freedom or the establishment of a mandatory worship. Federal and autonomist proposals do not support an inference about a specific religious policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": -22,
+      "margin_left": 27,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "La tradición incluye un referente socialista y objetivos de reforma social, rasgos compatibles con protección colectiva; el material, sin embargo, no menciona pensiones ni permite fijar una política específica.",
+      "justification_en": "The tradition includes a socialist figure and social reform goals, traits compatible with collective protection; however, the material does not mention pensions or establish a specific policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -19,
+      "margin_left": 25,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El movimiento promueve la unidad cultural andaluza y una identidad propia, lo que sugiere reconocimiento de una comunidad diferenciada; eso no basta para acreditar una postura general sobre multiculturalismo o asimilación.",
+      "justification_en": "The movement promotes Andalusian cultural unity and a distinct identity, suggesting recognition of a differentiated community; this does not establish a general position on multiculturalism or assimilation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism",
+        "https://www.wikidata.org/wiki/Q564999"
+      ]
+    },
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -14,
+      "margin_left": 31,
+      "margin_right": 53,
+      "provenance": "family",
+      "justification_es": "El antecedente socialista y agrario de parte de la tradición permite inferir cierta aceptación de intervención económica, pero las fuentes no describen propuestas sobre alquileres ni regulación inmobiliaria.",
+      "justification_en": "The socialist and agrarian background of part of the tradition suggests some acceptance of economic intervention, but the sources describe no proposals on rents or property regulation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No hay información sobre reparación de productos, acceso a piezas o propiedad intelectual. La defensa de autonomía política y cultural no permite establecer una preferencia sobre estas reglas comerciales.",
+      "justification_en": "There is no information about product repair, access to parts, or intellectual property. Advocacy of political and cultural autonomy does not establish a preference on these commercial rules.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no aborda sistemas de medida ni regulación de su uso. Las referencias a símbolos e identidad andaluza no implican una preferencia por el sistema imperial o el métrico.",
+      "justification_en": "The material does not address measurement systems or rules for their use. References to Andalusian symbols and identity imply no preference for imperial or metric measures.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se describen propuestas sobre apuestas, establecimientos de juego o libertad empresarial en ese sector. La orientación socialista de parte de la tradición no resuelve esta cuestión concreta.",
+      "justification_en": "No proposals are described concerning betting, gambling venues, or business freedom in that sector. The socialist orientation of part of the tradition does not settle this specific issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no contienen posiciones sobre garantías comerciales ni obligaciones de fabricantes. Los objetivos de reforma agraria y educativa no permiten trasladar una postura a esta materia.",
+      "justification_en": "The sources contain no positions on commercial warranties or manufacturers’ obligations. Goals involving agrarian and educational reform do not establish a position on this subject.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no menciona telemarketing, llamadas comerciales ni límites a la publicidad directa. No hay un rasgo documentado que permita inferir una preferencia en este eje.",
+      "justification_en": "The material does not mention telemarketing, commercial calls, or limits on direct advertising. No documented trait supports an inference about this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se ofrece información sobre etiquetado nutricional ni obligaciones de información alimentaria. Las posiciones históricas sobre tierra y educación no determinan una respuesta a esta cuestión.",
+      "justification_en": "No information is provided about nutritional labelling or food information requirements. Historical positions on land and education do not determine a response to this question.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la duración de los productos ni las obligaciones de diseño de fabricantes. La crítica histórica a políticas económicas no basta para inferir una postura concreta sobre obsolescencia.",
+      "justification_en": "The sources do not address product lifespans or manufacturers’ design obligations. Historical criticism of economic policies is insufficient to infer a specific position on planned obsolescence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No hay declaraciones sobre publicidad de alimentos ni sobre límites a la expresión comercial. Las fuentes no aportan políticas de salud pública que permitan inclinar la posición hacia ningún polo.",
+      "justification_en": "There are no statements about food advertising or limits on commercial speech. The sources provide no public health policies that would place the position toward either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no trata videojuegos, cajas de botín ni regulación del azar. Las características políticas e históricas documentadas no ofrecen base suficiente para inferir una preferencia en este ámbito.",
+      "justification_en": "The material does not address video games, loot boxes, or gambling regulation. The documented political and historical features provide no adequate basis for inferring a preference in this area.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -11,
+      "margin_left": 24,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La tradición federalista y confederal descrita favorece acuerdos políticos entre territorios, por lo que sugiere disposición a cooperar. No aporta una política concreta sobre alianzas exteriores ni excluye corrientes diversas.",
+      "justification_en": "The described federalist and confederal tradition favours political arrangements among territories, suggesting willingness to cooperate. It gives no specific foreign alliance policy and does not exclude diverse currents.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se describen posiciones sobre fuerzas armadas, gasto militar o desarme. Las propuestas de autonomía dentro de un estado federal no permiten inferir el grado de militarización preferido.",
+      "justification_en": "No positions are described on armed forces, military spending, or disarmament. Proposals for autonomy within a federal state do not reveal a preferred degree of militarisation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no hacen referencia a formación militar obligatoria para civiles. El federalismo y el autonomismo documentados no bastan para inferir una postura sobre este requisito.",
+      "justification_en": "The sources make no reference to compulsory military training for civilians. The documented federalism and autonomism are insufficient to infer a position on this requirement.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No hay información sobre intervención militar en conflictos externos ni sobre neutralidad. Las corrientes separatistas y autonomistas descritas no determinan una política exterior de defensa.",
+      "justification_en": "There is no information about military intervention in external conflicts or neutrality. The described separatist and autonomist currents do not determine a foreign defence policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andalusian_nationalism"
+      ]
+    }
+  }
+}

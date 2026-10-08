@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende una autonomía dentro de España y apoya políticas progresistas como la ley de eutanasia y el 'sólo sí es sí', lo que indica una preferencia por un sistema fiscal que finance servicios públicos mediante contribuciones obligatorias, aunque no extremas, rechazando tanto la confiscatoria como la totalmente voluntaria. Su historial de gobierno incluye acuerdos para financiar infraestructuras insulares mediante impuestos y transferencias estatales, mostrando una posición intermedia pero inclinada hacia la financiación pública estructurada.",
+      "justification_en": "The Canarian Coalition supports autonomy within Spain and progressive policies such as euthanasia law and 'only yes means yes', indicating a preference for a fiscal system that funds public services through mandatory contributions, though not extreme, rejecting both confiscatory and fully voluntary models. Its governance record includes agreements to finance insular infrastructure via taxes and state transfers, reflecting an intermediate position leaning toward structured public financing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

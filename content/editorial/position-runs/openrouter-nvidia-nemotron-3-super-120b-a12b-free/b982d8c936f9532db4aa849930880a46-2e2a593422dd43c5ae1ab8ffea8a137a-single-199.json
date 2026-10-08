@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de financiación autonómica y colaboró con gobiernos tanto socialistas como del PP para estabilizar las cuentas públicas, lo que refleja una disposición a aceptar intervenciones públicas orientadas al desarrollo cultural y económico sin rechazar el papel del Estado. Esto se evidencia en su participación en acuerdos como el Pacto del Majestic y su respaldo a la financiación autonómica iniciada bajo el gobierno de Felipe González, lo que sugiere una posición favorable a mecanismos de apoyo público, aunque condicionados a criterios de eficacia y responsabilidad fiscal. La evidencia no especifica una postura directa sobre bonos culturales juveniles universales ni sobre la eliminación total de subvenciones etarias, por lo que se interpreta una posición moderada a favor de intervenciones públicas estructuradas pero no universalistas en su diseño.",
+      "justification_en": "The party supported autonomy financing policies and collaborated with both socialist and PP governments to stabilize public accounts, reflecting a willingness to accept public interventions aimed at cultural and economic development without rejecting the State's role. This is evidenced by its participation in agreements such as the Majestic Pact and its support for autonomy financing initiated under Felipe González's government, suggesting a favorable stance toward public support mechanisms, albeit conditioned on efficiency and fiscal responsibility. The evidence does not specify a direct position on universal youth cultural bonuses or the complete elimination of age-based subsidies, so a moderate position in favor of structured public interventions — but not universalist in design — is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como una coalición de partidos de izquierda abertzale con estructura colectiva y toma de decisiones basada en asambleas y consenso entre sus organizaciones miembros, lo que indica un modelo de poder repartido más que personalizado. Aunque tuvo figuras destacadas como Santiago Brouard o Josu Muguruza, su funcionamiento interno enfatizó la dirección colegiada y la responsabilidad compartida, no el liderazgo carismático centralizado. Esto se refleja en su origen como coalición y en su negativa a ocupar instituciones tras ganar escaños, priorizando la unidad del movimiento sobre el protagonismo individual. El margen izquierdo es menor porque hay algunas referencias a líderes visibles, mientras el derecho es mayor por la documentación explícita de su estructura colectiva y federalista interna.",
+      "justification_en": "Herri Batasuna defined itself as a coalition of left-wing abertzale parties with collective decision-making based on assemblies and consensus among its member organizations, indicating a distributed power model rather than personalized leadership. Although it had prominent figures like Santiago Brouard or Josu Muguruza, its internal functioning emphasized collegial leadership and shared responsibility, not centralized charismatic authority. This is reflected in its origins as a coalition and its refusal to occupy institutions after winning seats, prioritizing movement unity over individual prominence. The left margin is smaller due to some references to visible leaders, while the right margin is larger due to explicit documentation of its collective and federalist internal structure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se posicionó claramente en contra de cualquier influencia del papado romano en asuntos políticos, especialmente en el contexto vasco donde la identidad nacional y religiosa histórica estaba vinculada al catolicismo pero separada de la autoridad vaticana. Su ideología abertzale de izquierda incluía una crítica tanto al centralismo español como a las instituciones religiosas externas que pudieran interferir en la autodeterminación de Euskal Herria. Aunque no promovió el anticlericalismo militante, mantuvo una desconexión política total con el papado, considerando que la soberanía del pueblo vasco debía ser independiente de cualquier autoridad externa, religiosa o política. El margen izquierdo es pequeño porque su secularismo político es explícito en sus documentos fundacionales y discursos, mientras el derecho es ligeramente mayor por la ausencia de pronunciamientos doctrinales sobre teología pura, enfocándose solo en el ámbito político.",
+      "justification_en": "Herri Batasuna clearly opposed any influence of the Roman Papacy in political affairs, especially in the Basque context where national and historical religious identity was tied to Catholicism but separated from Vatican authority. Its left-wing abertzale ideology included criticism of both Spanish centralism and external religious institutions that could interfere in the self-determination of Euskal Herria. Although it did not promote militant anticlericalism, it maintained a total political disconnection from the Papacy, considering that Basque popular sovereignty must be independent of any external authority, religious or political. The left margin is small because its political secularism is explicit in foundational documents and speeches, while the right margin is slightly larger due to the absence of doctrinal pronouncements on pure theology, focusing solely on the political sphere.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía explícitamente el derecho à la autodeterminación y a la independencia de Euskal Herria, considerando el secesionismo como un principio legítimo y no como un delito. Su actividad política estuvo orientada a lograr la independencia mediante medios democráticos y políticos, participando en elecciones y advocating por un proceso constituyente vasco. Aunque su asociación posterior con ETA generó controversia, durante su existencia como partido legal (1978-2001) mantuvo una estrategia formalmente electoral y política, no violenta, para alcanzar sus objetivos secesionistas. El margen izquierdo es mayor porque su postura independentista fue clara y constante, mientras el derecho es menor por el debate posterior sobre su vínculo con ETA, aunque no hubo sentencia que calificara su mera defensa de la independencia como delito durante su periodo de actividad legal.",
+      "justification_en": "Herri Batasuna explicitly defended the right to self-determination and independence for Euskal Herria, considering secessionism as a legitimate principle and not as a crime. Its political activity was oriented toward achieving independence through democratic and political means, participating in elections and advocating for a Basque constituent process. Although its later association with ETA generated controversy, during its existence as a legal party (1978-2001) it maintained a formally electoral and political strategy, not violent, to achieve its secessionist goals. The left margin is larger because its pro-independence stance was clear and constant, while the right margin is smaller due to subsequent debate about its link with ETA, although no ruling classified its mere defense of independence as a crime during its legal activity period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se opuso firmemente a cualquier forma de monarquía, ya sea absolutista o simbólica, como parte de su proyecto de construcción de un Estado vasco independiente basado en principios republicanos y socialistas. Su ideología abertzale de izquierda incluía la rechazo a instituciones monárquicas españolas, considerando que la soberanía de Euskal Herria debía expresarse en una forma republicana, no monárquica. Aunque no hubo un debate interno específico sobre modelos monárquicos alternativos, su participación en el rechazo a la Constitución española de 1978 (que establecía una monarquía parlamentaria) y su defensa de la independencia implicaban una oposición estructural a la monarquía como forma de Estado vinculada a España. El margen izquierdo es mayor por su republicanismo explícito, mientras el derecho es mayor por la ausencia de pronunciamientos sobre modelos monárquicos hipotéticos en un contexto vasco independiente.",
+      "justification_en": "Herri Batasuna firmly opposed any form of monarchy, whether absolutist or symbolic, as part of its project to build an independent Basque State based on republican and socialist principles. Its left-wing abertzale ideology included rejection of Spanish monarchical institutions, considering that Basque sovereignty should be expressed in a republican form, not monarchical. Although there was no specific internal debate about alternative monarchical models, its participation in the rejection of the 1978 Spanish Constitution (which established a parliamentary monarchy) and its defense of independence implied a structural opposition to monarchy as a form of state linked to Spain. The left margin is larger due to its explicit republicanism, while the right margin is larger due to the absence of pronouncements on hypothetical monarchical models in an independent Basque context.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

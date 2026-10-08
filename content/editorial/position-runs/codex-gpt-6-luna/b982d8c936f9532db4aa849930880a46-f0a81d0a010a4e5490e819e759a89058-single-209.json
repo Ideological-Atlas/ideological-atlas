@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La información disponible describe a CDC como un partido nacionalista catalán y liberal, pero no documenta una postura sobre sistemas de medida. Su actividad política en Cataluña permite situarlo en un contexto europeo donde se emplea el sistema métrico, aunque eso no demuestra una preferencia propia del partido. Por ello, la posición queda cerca del centro y el margen es amplio en ambos sentidos.",
+      "justification_en": "The available information describes CDC as a Catalan nationalist and liberal party, but does not document a position on measurement systems. Its political activity in Catalonia places it in a European context where the metric system is used, though this does not establish a preference held by the party itself. The position therefore stays near the centre, with broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

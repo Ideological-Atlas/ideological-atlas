@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay evidencia explícita en las fuentes sobre la posición de Coalición Canaria respecto a la cogestión obrera frente a la propiedad exclusiva de los accionistas. El partido se centra en temas autonómicos, nacionalistas canarios y progresismo social, sin abordar la democracia en la empresa como eje central de su ideología. Su afiliación al Partido Demócrata Europeo y su carácter centrista sugieren una posición intermedia, pero sin declaración clara que permita un valor distinto de cero.",
+      "justification_en": "There is no explicit evidence in the sources about Coalición Canaria's stance on workplace democracy versus exclusive shareholder ownership. The party focuses on autonomy, Canarian nationalism, and social progressivism, without addressing corporate governance as a central ideological axis. Its affiliation with the European Democratic Party and centrist character suggest an intermediate position, but without a clear declaration allowing a value different from zero.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

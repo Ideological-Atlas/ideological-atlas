@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS promovió políticas de desarrollo turístico como motor económico, especialmente en regiones como Canarias donde gobernó, apoyando inversiones hoteleras y de infraestructuras sin prohibir ni restringir el turismo, sino ordenándolo para equilibrar crecimiento y sostenibilidad, como refleja su defensa de un papel activo del Estado en servicios sociales y económicos durante la década de los ochenta.",
+      "justification_en": "The CDS promoted tourism as an economic driver, particularly in regions like the Canary Islands where it governed, supporting hotel and infrastructure investments without banning or restricting tourism, but organizing it to balance growth and sustainability, reflecting its advocacy for an active state role in social and economic services during the eighties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió una mayor intervención del Estado en la provisión de servicios sociales y económicos, incluyendo en el ámbito turístico, abogando por una distribución más equitativa del ingreso y un papel reforzado de lo público, lo que sugiere una preferencia por garantías legales sobre las meramente contractuales en la protección al consumidor.",
+      "justification_en": "The CDS advocated for greater state intervention in the provision of social and economic services, including in tourism, advocating for a more equitable distribution of income and a reinforced role for the public sector, suggesting a preference for legal guarantees over purely contractual ones in consumer protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 40,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó un modelo económico orientado hacia los servicios, incluyendo el turismo como sector estratégico, sin proponer el desmantelamiento de la industria turística para reindustrializar, sino potenciándola como parte de un desarrollo basado en el terciario, especialmente evidente en su gestión en Canarias y su discurso de modernización económica durante los ochenta.",
+      "justification_en": "The CDS supported an economic model oriented toward the services sector, including tourism as a strategic sector, without proposing the dismantling of the tourism industry to reindustrialize, but strengthening it as part of a tertiarity-based development, especially evident in its management in the Canary Islands and its discourse of economic modernization during the eighties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

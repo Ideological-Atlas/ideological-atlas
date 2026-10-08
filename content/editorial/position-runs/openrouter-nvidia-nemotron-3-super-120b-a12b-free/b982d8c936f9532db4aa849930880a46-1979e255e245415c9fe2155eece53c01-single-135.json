@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "70a4b3341a624cc29fb919e4e195c67f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La entidad es un partido político catalán cuyo enfoque principal fue el nacionalismo, la autonomía y la gobernanza regional, sin expresar posturas documentadas sobre el desarrollo de la inteligencia artificial ni su regulación. Su actividad se centró en asuntos constitucionales, económicos y sociales de Cataluña y España, sin evidencia de participación en debates tecnológicos o de precaución respecto a la IA. Por lo tanto, no se puede inferir una posición clara en el eje de freno a la IA frente al aceleracionismo tecnológico, y se recurre a inferencia por pertenencia a una familia política centrada en lo nacional y lo institucional, no en lo tecnológico.",
+      "justification_en": "The entity was a Catalan political party focused on nationalism, autonomy, and regional governance, with no documented stance on artificial intelligence development or regulation. Its activities centered on constitutional, economic, and social issues in Catalonia and Spain, without evidence of engagement in technological debates or precautionary approaches to AI. Therefore, no clear position can be inferred on the axis between AI brake (precautionary principle) and technological accelerationism (e/acc), and inference is made based on affiliation with a political family oriented toward national and institutional matters, not technological ones.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "cf0ae23d924151a588f7d40256292632",
+  "entity_uuid": "4afce02059a455368aa3dbeaed0cbeb8",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Su trayectoria documentada es la de un dirigente sindical de la UGT, pero el material disponible no recoge declaraciones ni propuestas suyas sobre reservas bancarias o dinero seguro. Esa afiliación institucional no permite atribuirle una preferencia concreta; por ello la posición queda centrada y el margen es amplio.",
+      "justification_en": "His documented career is that of a UGT trade union leader, but the available material contains no statements or proposals from him about bank reserves or sound money. That institutional affiliation does not establish a specific preference, so the position remains centred and the uncertainty margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Pepe_Álvarez",
+        "https://www.wikidata.org/wiki/Q11928776"
+      ]
+    }
+  }
+}

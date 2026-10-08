@@ -1,0 +1,278 @@
+{
+  "profile_uuid": "1554e3e8d8ed518c836f9d6ce787819a",
+  "entity_uuid": "dcf3cdbb23be5e228d64eddc4aa04237",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material describe autonomía municipal y descentralización, pero no indica una preferencia sobre la lengua obligatoria de enseñanza. Esos rasgos no permiten deducir una postura concreta en política educativa, por lo que la posición queda cerca del centro y conserva amplia incertidumbre en ambos sentidos.",
+      "justification_en": "The material describes municipal autonomy and decentralisation but says nothing about the language required in education. Those traits do not support a concrete position on education policy, so the position stays near the centre with wide uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material no aborda subvenciones a especialidades médicas. La autonomía local y la descentralización administrativa no bastan para inferir cómo financiar servicios médicos, así que no se atribuye al movimiento una preferencia concreta y se mantiene amplia incertidumbre.",
+      "justification_en": "The material does not address subsidies for medical specialties. Local autonomy and administrative decentralisation are not enough to infer how medical services should be funded, so no specific preference is attributed to the movement and uncertainty remains wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "Ningún dato aportado trata de vacunación obligatoria ni de elección médica. La defensa de la autonomía municipal no determina por sí sola la postura sobre decisiones sanitarias individuales, por lo que la posición permanece indeterminada, con amplio margen a ambos lados.",
+      "justification_en": "None of the supplied information concerns mandatory vaccination or medical choice. Support for municipal autonomy does not by itself determine a position on individual health decisions, so the position remains undetermined, with wide margins on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen organización local y descentralización, pero no modelos de aseguramiento sanitario. No hay base para inferir si el movimiento favorecería cobertura obligatoria o seguros individuales; se mantiene una posición central con gran incertidumbre.",
+      "justification_en": "The sources describe local organisation and decentralisation but not healthcare insurance models. There is no basis for inferring whether the movement would favour mandatory coverage or individual insurance, so the position remains central with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material no se pronuncia sobre copagos ni sobre el coste directo de la atención. La municipalización y la autonomía local no establecen por sí mismas una política de pagos sanitarios, de modo que no se infiere una preferencia concreta.",
+      "justification_en": "The material takes no position on co-payments or the direct cost of care. Municipalisation and local autonomy do not themselves establish a healthcare payment policy, so no specific preference is inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -18,
+      "margin_left": 30,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La vertiente libertaria descrita critica el capitalismo corporativo y propone gestionar directamente asuntos sociales y económicos en comunidades locales. Esto permite inferir cierta afinidad con una provisión colectiva frente al mercado estricto, pero no demuestra apoyo a la gestión estatal de toda la sanidad.",
+      "justification_en": "The libertarian strand described criticises corporate capitalism and proposes direct local management of social and economic affairs. This suggests some affinity with collective provision over a strict market, but does not establish support for state management of all healthcare.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 88,
+      "margin_left": 10,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La autonomía municipal y la descentralización administrativa son rasgos expresos del municipalismo; su vertiente libertaria propone que las comunidades locales se confederen para tratar asuntos regionales. La dirección hacia una gestión descentralizada está clara, aunque el alcance sanitario concreto no se especifica.",
+      "justification_en": "Municipal autonomy and administrative decentralisation are explicit features of municipalism; its libertarian strand proposes confederations of local communities to address regional affairs. The direction towards decentralised management is clear, although the specific healthcare arrangements are not stated.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -12,
+      "margin_left": 35,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La descripción destaca la administración pública local y la gestión comunitaria, rasgos algo más compatibles con financiación pública general que con seguros sociales ligados al empleo. No formula, sin embargo, una política de financiación sanitaria, por lo que la inferencia es débil.",
+      "justification_en": "The description stresses local public administration and community management, traits somewhat more compatible with general public funding than employment-linked social insurance. It does not, however, state a healthcare funding policy, so this inference is weak.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "El material no menciona homeopatía, terapias alternativas ni criterios de evidencia clínica. La ecología social citada trata de organización social y política, no permite concluir una postura sobre prácticas médicas, así que la posición queda abierta.",
+      "justification_en": "The material does not mention homeopathy, alternative therapies or standards of clinical evidence. The social ecology it describes concerns social and political organisation and does not establish a position on medical practices, so the position remains open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 12,
+      "margin_left": 55,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La crítica al capitalismo corporativo sugiere cautela ante derechos de propiedad que concentran poder empresarial, lo que podría acercar esta corriente a limitar patentes farmacéuticas. El material no trata propiedad intelectual médica, por lo que no permite afirmar que apoye abolirla.",
+      "justification_en": "The critique of corporate capitalism suggests caution towards property rights that concentrate corporate power, which could bring this current closer to limiting pharmaceutical patents. The material does not discuss medical intellectual property, so it cannot establish support for abolishing it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -24,
+      "margin_left": 35,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La vertiente libertaria rechaza estructuras de dominación asociadas al capitalismo corporativo y favorece la gestión comunitaria de asuntos sociales. Eso apunta débilmente hacia una gestión sanitaria pública o comunitaria, pero no acredita exclusividad pública ni una política sanitaria específica.",
+      "justification_en": "The libertarian strand rejects structures of domination associated with corporate capitalism and favours community management of social affairs. This weakly points towards public or community healthcare management, but does not establish exclusive public provision or a specific health policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 35,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material presenta el municipalismo como una corriente adoptada por agrupaciones diversas y no define una posición sobre jurisdicción religiosa. La organización democrática de las comunidades locales permite inferir una inclinación limitada hacia reglas civiles compartidas, sin determinar su relación con instituciones religiosas.",
+      "justification_en": "The material presents municipalism as a current adopted by diverse political groups and gives no position on religious jurisdiction. Democratic organisation of local communities allows a limited inference towards shared civil rules, without determining their relationship to religious institutions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -8,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "La defensa de comunidades locales confederadas reconoce cooperación entre municipios, pero no especifica la autoridad del derecho internacional o nacional. La preferencia entre supremacía jurídica supranacional y soberanía estatal no puede deducirse con seguridad de esa estructura.",
+      "justification_en": "Support for confederated local communities recognises cooperation between municipalities but does not specify the authority of international or national law. A preference between supranational legal supremacy and state sovereignty cannot safely be inferred from that structure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 25,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El énfasis en democracia directa, participación ciudadana y cooperación comunitaria es más compatible con limitar castigos irreversibles que con ampliar la pena de muerte. Las fuentes no tratan la pena capital, de modo que esta inclinación es una inferencia general y no una postura declarada.",
+      "justification_en": "The emphasis on direct democracy, citizen participation and community cooperation is more compatible with restricting irreversible punishments than expanding capital punishment. The sources do not address the death penalty, so this is a general inference rather than a stated position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": -5,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las confederaciones municipales descritas expresan cooperación entre comunidades, pero no aclaran cuándo sería legítima la persecución judicial fuera de las fronteras ni cómo se entiende la no injerencia. Por ello, el material no permite establecer una preferencia definida en este eje.",
+      "justification_en": "The municipal confederations described express cooperation between communities but do not clarify when judicial action beyond borders would be legitimate or how non-interference is understood. The material therefore does not establish a clear preference on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": -18,
+      "margin_left": 40,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La defensa de sistemas democráticos directos y de la gestión ciudadana de los asuntos comunes sugiere valorar la participación popular en la justicia. No se menciona el juicio por jurado ni se propone sustituir jueces profesionales, así que la inferencia hacia el jurado obligatorio es limitada.",
+      "justification_en": "Support for direct democratic systems and citizen management of common affairs suggests valuing popular participation in justice. The material does not mention jury trials or propose replacing professional judges, so the inference towards mandatory juries is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 18,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La prioridad dada a la autonomía municipal y a comunidades que gestionan directamente sus asuntos es algo más afín a decisiones adaptadas localmente que a una doctrina judicial central vinculante. No hay una propuesta sobre independencia judicial, por lo que la dirección es tentativa.",
+      "justification_en": "The priority given to municipal autonomy and communities directly managing their affairs is somewhat more aligned with locally adapted decisions than with binding central judicial doctrine. There is no proposal on judicial independence, so the direction is tentative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 8,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El municipalismo libertario propone asambleas y gobierno democrático local, pero no arbitraje privado competitivo ni una estructura concreta de tribunales. La autonomía comunitaria no equivale por sí sola a un sistema jurídico privado o policéntrico, así que no se deduce una preferencia clara.",
+      "justification_en": "Libertarian municipalism proposes assemblies and democratic local government, but not competitive private arbitration or a specific court structure. Community autonomy alone is not equivalent to a private or polycentric legal system, so no clear preference is inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen una preferencia entre derecho consuetudinario y codificación legislativa. La defensa de decisiones municipales y democracia directa no determina si las normas deberían surgir de costumbres o de leyes escritas, por lo que la posición queda indeterminada.",
+      "justification_en": "The sources describe no preference between customary law and legislative codification. Support for municipal decision-making and direct democracy does not determine whether rules should arise from custom or written laws, so the position remains undetermined.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 22,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La visión de comunidades que gestionan directamente sus asuntos y fortalecen sus vínculos sociales sugiere una orientación moderada hacia la reintegración frente a penas permanentes. El material no aborda encarcelamiento ni límites de condena, por lo que esa orientación no está documentada directamente.",
+      "justification_en": "The vision of communities directly managing their affairs and strengthening social bonds suggests a modest orientation towards reintegration over permanent sentences. The material does not address imprisonment or sentence limits, so this orientation is not directly documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": -10,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La participación ciudadana directa y la gestión popular de los asuntos locales hacen plausible cierta apertura a la iniciativa ciudadana en asuntos públicos. Las fuentes no tratan la acusación penal popular ni el papel de la fiscalía, así que no justifican una postura definida.",
+      "justification_en": "Direct citizen participation and popular management of local affairs make some openness to citizen initiative in public matters plausible. The sources do not address popular criminal prosecution or the role of prosecutors, so they do not justify a definite position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -58,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La democracia directa, la participación activa y la organización de comunidades para gestionar sus propios asuntos requieren un espacio efectivo para la acción pública colectiva. Eso respalda una protección marcada de la manifestación, aunque el material no formula una regla jurídica explícita sobre protestas espontáneas.",
+      "justification_en": "Direct democracy, active participation and communities organising to manage their own affairs require effective space for collective public action. This supports strong protection for demonstrations, although the material states no explicit legal rule on spontaneous protests.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -32,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El municipalismo libertario confía la gestión de asuntos comunes a ciudadanos y comunidades locales, una orientación más próxima al control democrático que al autogobierno de un cuerpo judicial corporativo. Las fuentes no explican cómo seleccionar o supervisar jueces, por lo que el vínculo es inferencial.",
+      "justification_en": "Libertarian municipalism entrusts common affairs to citizens and local communities, an orientation closer to democratic control than to self-government by a judicial corporation. The sources do not explain how judges should be selected or supervised, so the connection is inferential.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": -28,
+      "margin_left": 35,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La apuesta por sistemas de democracia directa y ciudadanía activa hace algo más plausible que los cargos públicos respondan a la comunidad mediante elección. No hay una propuesta expresa sobre elegir jueces ni sobre nombramientos parlamentarios, así que la preferencia inferida es limitada.",
+      "justification_en": "The commitment to direct democratic systems and active citizenship makes public offices being accountable to the community through elections somewhat more plausible. There is no explicit proposal on electing judges or parliamentary appointments, so the inferred preference is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 2,
+      "margin_left": 32,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como una formación nacionalista y liberal, transversal y capaz de reunir sectores desde la izquierda hasta la derecha, pero no documenta una postura sobre regularización o deportación de inmigrantes irregulares. Esa amplitud permite inferir una posición cercana al centro, con una leve inclinación conservadora y mucha incertidumbre en ambos sentidos.",
+      "justification_en": "The material describes CDC as a nationalist, liberal and broad-tent party able to unite sectors from left to right, but it does not document a position on regularising or deporting irregular migrants. This breadth supports an inference near the centre, with a slight conservative lean and substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

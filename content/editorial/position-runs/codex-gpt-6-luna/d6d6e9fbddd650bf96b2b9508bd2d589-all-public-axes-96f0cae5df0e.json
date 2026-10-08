@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "fbe96037fc025c018d0e176b091e8274",
+  "entity_uuid": "d6d6e9fbddd650bf96b2b9508bd2d589",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La documentación describe violencia parapolicial y vínculos con altos cargos, pero no una postura sobre ayudas culturales por edad; ese historial no permite inferir una preferencia concreta. La incertidumbre es amplia en ambas direcciones.",
+      "justification_en": "The sources describe paramilitary violence and links to senior officials, but no position on age-based cultural subsidies; that record does not support a specific preference. Uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes documentan la actividad armada y sus conexiones estatales, sin información sobre prioridades presupuestarias para jóvenes o pensionistas. El contexto de la organización no permite decidir entre ambos polos, por lo que el margen es amplio.",
+      "justification_en": "The sources document armed activity and state connections, with no information on budget priorities for young people or pensioners. The organisation’s context does not decide between these positions, so the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material trata de acciones clandestinas contra ETA y de responsabilidades oficiales, no de prácticas laborales juveniles ni voluntariado corporativo. No permite atribuir una preferencia concreta; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The material concerns covert actions against ETA and official responsibility, not youth work placements or corporate volunteering. It does not support a specific preference; uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La documentación aborda terrorismo de Estado y procesos judiciales, sin datos sobre vivienda pública, propiedad o alquiler social. La trayectoria de la organización no permite deducir una postura en este ámbito, así que el margen es amplio.",
+      "justification_en": "The sources address state terrorism and court proceedings, with no evidence about public housing, ownership or social rent. The organisation’s record does not determine a position here, so the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El vínculo documentado con funcionarios del Estado se refiere a operaciones clandestinas, no a titularidad o gestión de infraestructuras. No permite trasladar una postura a este eje; la incertidumbre permanece amplia a ambos lados.",
+      "justification_en": "The documented links to state officials concern covert operations, not infrastructure ownership or management. They do not establish a position on this issue; uncertainty remains broad on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen objetivos y acciones armadas en territorio francés y español, pero no propuestas sobre regulación del suelo. La actividad de la organización no acredita preferencia por liberalización o protección; el margen es amplio.",
+      "justification_en": "The sources describe armed actions in French and Spanish territory, but no proposals on land regulation. The organisation’s activity does not establish a preference for liberalisation or protection; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no trata de inversiones ferroviarias ni de prioridades entre alta velocidad y servicios regionales. Los vínculos con miembros del Gobierno no bastan para atribuir a la organización una preferencia en transporte; la incertidumbre es amplia.",
+      "justification_en": "The material does not address railway investment or priorities between high-speed and regional services. Links to government figures are not enough to attribute a transport preference to the organisation; uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas documentan violencia política y responsabilidades gubernamentales, sin información sobre grandes proyectos ferroviarios. No se puede inferir apoyo o rechazo a su finalización; el margen es amplio en ambos sentidos.",
+      "justification_en": "The sources document political violence and government responsibility, with no information about major railway projects. Support or opposition to their completion cannot be inferred; uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La conexión con altos funcionarios del Gobierno está documentada en relación con la guerra sucia, no con planificación urbana. Ese rasgo institucional no permite decidir entre planificación estatal y urbanismo libre; el margen es amplio.",
+      "justification_en": "Links to senior government officials are documented in relation to the dirty war, not urban planning. This institutional trait does not decide between state planning and free urbanism; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no recoge propuestas de renta ni de asistencia económica. Que funcionarios estatales financiaran las operaciones describe la estructura de la organización, pero no su postura sobre ayudas sociales; la incertidumbre es amplia.",
+      "justification_en": "The material contains no proposals on income or economic assistance. State officials’ financing of operations describes the organisation’s structure, not its position on social support; uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no presentan una doctrina económica ni una posición sobre la propiedad privada. La naturaleza parapolicial y los vínculos gubernamentales documentados no deciden este debate; por ello, el margen es amplio en ambas direcciones.",
+      "justification_en": "The sources present no economic doctrine or position on private property. The paramilitary nature and documented government links do not decide this debate; the margin is therefore broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La documentación trata de atentados, secuestros y condenas, no de regulación salarial o libertad laboral. No hay base para trasladar ese historial a una postura sobre el mercado de trabajo; el margen es amplio.",
+      "justification_en": "The sources concern attacks, kidnappings and convictions, not wage regulation or labour freedom. There is no basis for translating that record into a position on the labour market; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen opiniones sobre sindicatos ni afiliación laboral obligatoria. Los rasgos documentados de la organización se refieren a violencia política y vínculos estatales, insuficientes para situarla aquí; el margen es amplio.",
+      "justification_en": "The sources describe no views on trade unions or compulsory workplace membership. The organisation’s documented traits concern political violence and state links, which are insufficient to place it here; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no contiene posiciones sobre subsidios públicos. La financiación estatal documentada de operaciones clandestinas no demuestra una preferencia general por subvencionar o retirar ayudas; queda una incertidumbre amplia en ambos sentidos.",
+      "justification_en": "The material contains no positions on public subsidies. The documented state financing of covert operations does not show a general preference for providing or ending subsidies; broad uncertainty remains in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan de política monetaria, banca o criptomonedas. La relación con funcionarios estatales documentada para las operaciones no basta para inferir una postura monetaria; la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The sources do not address monetary policy, banking or cryptocurrency. Documented links to state officials over the operations are not enough to infer a monetary position; uncertainty is broad on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La documentación no ofrece una postura sobre libre mercado o economía dirigida. Que el Gobierno financiara las operaciones clandestinas es un hecho sobre su patrocinio, no una declaración económica de la organización; el margen es amplio.",
+      "justification_en": "The sources offer no position on free markets or a planned economy. Government financing of covert operations is evidence about sponsorship, not an economic declaration by the organisation; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No hay en el material propuestas sobre impuestos o redistribución. La financiación oficial documentada para la guerra sucia no revela cómo la organización habría distribuido la carga fiscal; la incertidumbre es amplia.",
+      "justification_en": "The material contains no proposals on taxation or redistribution. Documented official financing for the dirty war does not reveal how the organisation would distribute the tax burden; uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material menciona cargos públicos implicados y condenados, pero no una postura sobre empleo estatal o función pública. Esos vínculos no permiten fijar una preferencia en el eje; el margen de incertidumbre es amplio.",
+      "justification_en": "The material mentions public officials involved and convicted, but no position on state employment or the civil service. Those links do not establish a preference on this axis; the uncertainty margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen acciones transfronterizas entre España y Francia, pero no una posición sobre apertura económica o autarquía. La dimensión internacional de sus operaciones no acredita una preferencia comercial; el margen es amplio.",
+      "justification_en": "The sources describe cross-border actions between Spain and France, but no position on economic openness or autarky. The international scope of its operations does not establish a trade preference; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no contiene declaraciones sobre organismos modificados genéticamente ni políticas agrícolas. Los rasgos documentados de la organización pertenecen al conflicto vasco y no permiten inferir una postura sobre cultivos; el margen es amplio.",
+      "justification_en": "The material contains no statements on genetically modified organisms or agricultural policy. The organisation’s documented traits belong to the Basque conflict and do not support an inference about crops; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no abordan producción, comercio ni soberanía alimentaria. Las operaciones en ambos lados de la frontera franco-española describen su alcance, no una preferencia sobre dependencia de mercados; la incertidumbre es amplia.",
+      "justification_en": "The sources do not address food production, trade or food sovereignty. Operations on both sides of the French-Spanish border describe the group’s reach, not a preference on market dependence; uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no menciona impuestos a la carne ni subvenciones al consumo cárnico. La violencia política documentada no ofrece una base para inferir política alimentaria; por ello, la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The material does not mention meat taxes or subsidies for meat consumption. The documented political violence offers no basis for inferring food policy; uncertainty is therefore broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen opiniones sobre precios agrícolas, productores o cadenas alimentarias. La financiación y actuación clandestinas documentadas no determinan una postura regulatoria en este campo; el margen es amplio.",
+      "justification_en": "The sources describe no views on farm prices, producers or food supply chains. The documented covert financing and activity do not determine a regulatory position in this field; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no recoge una posición sobre ayudas agrícolas ni condiciones ambientales. La relación documentada con altos cargos del Estado se refiere a la actividad parapolicial, por lo que la incertidumbre sobre este eje es amplia.",
+      "justification_en": "The material records no position on agricultural aid or environmental conditions. The documented relationship with senior state officials concerns paramilitary activity, so uncertainty on this axis is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_Antiterroristas_de_Liberación",
+        "https://en.wikipedia.org/wiki/GAL_(paramilitary_group)"
+      ]
+    }
+  }
+}

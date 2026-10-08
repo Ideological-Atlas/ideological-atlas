@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "56212bbac9db4d8b92787c3754ffdeda": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La formación aparece vinculada al nacionalismo identitario español y sus militantes participaron en una protesta contra la independencia catalana. Esto apunta al rechazo de la secesión, pero no documenta una preferencia entre imponerla de inmediato o negociar una separación. El margen amplio refleja esa falta de evidencia específica.",
+      "justification_en": "The party is associated with Spanish identitarian nationalism, and its members took part in a protest against Catalan independence. This points to opposition to secession, but does not document a preference between imposing it immediately and negotiating a separation. The wide margin reflects this lack of specific evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

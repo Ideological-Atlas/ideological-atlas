@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1287261bfae946c28bebb421226294d1": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como ecologista y progresista, lo que implica una postura crítica hacia el turismo de masas y sus impactos ambientales, incluyendo los megacruceros. Su participación en gobiernos autonómicos con políticas de sostenibilidad y su alineación con movimientos ecologistas respaldan una posición favorable a la prohibición o restricción de atraques de megacruceros, aunque sin evidencia explícita de una prohibición total, lo que justifica un valor negativo pero no extremo.",
+      "justification_en": "The party defines itself as ecologist and progressive, implying a critical stance toward mass tourism and its environmental impacts, including mega-cruises. Its participation in regional governments with sustainability policies and alignment with ecologist movements support a position favorable to banning or restricting mega-cruise dockings, though without explicit evidence of a total ban, justifying a negative but not extreme value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad promueve políticas de protección del litoral y sostenibilidad urbana, coherentes con su ideología ecologista y progresista. Su participación en gobiernos que han impulsado la Ley de Costas y su crítica al urbanismo especulativo en zonas costeras respaldan una posición favorable a la demolición de hoteles en primera línea cuando incumplan normativas ambientales, aunque sin evidencia de apoyo a demoliciones sistemáticas, lo que justifica un valor negativo moderado.",
+      "justification_en": "The party promotes coastal protection and urban sustainability policies, consistent with its ecologist and progressive ideology. Its participation in governments that have enforced the Coastal Law and its criticism of speculative urbanism in coastal areas support a position favorable to demolishing beachfront hotels when they violate environmental regulations, though without evidence of support for systematic demolitions, justifying a moderately negative value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad ha mostrado preocupación por la presión turística en el ámbito urbano y su impacto en el acceso a la vivienda, alineándose con movimientos que critican los pisos turísticos por su efecto desincentivador en el alquiler residencial. Su defensa del derecho a la vivienda y su crítica al turismo descontrolado respaldan una posición favorable a restricciones fuertes en los pisos turísticos, aunque sin evidencia explícita de apoyo a una prohibición total, lo que justifica un valor negativo alto pero no extremo.",
+      "justification_en": "The party has shown concern about urban tourist pressure and its impact on housing access, aligning with movements criticizing tourist apartments for their disincentive effect on residential rentals. Its defense of the right to housing and criticism of uncontrolled tourism support a position favorable to strong restrictions on tourist apartments, though without explicit evidence of support for a total ban, justifying a high negative but not extreme value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "ac5093375bc549409da36dc9113a0359": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende políticas de acceso a la vivienda como derecho social y ha criticado la especulación inmobiliaria, incluyendo la compra por extranjeros que contribuye al aumento de precios. Su progresismo y enfoque en la equidad territorial respaldan una postura favorable a ciertas restricciones en la compra de vivienda por extranjeros, aunque sin evidencia de apoyo a una prohibición generalizada, lo que justifica un valor negativo moderado.",
+      "justification_en": "The party defends housing access as a social right and has criticized real estate speculation, including foreign purchases that contribute to price increases. Its progressivism and focus on territorial equity support a favorable stance toward certain restrictions on foreign housing purchases, though without evidence of support for a general ban, justifying a moderately negative value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "b4e840ea48ea454d940b0641e931e455": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad promueve la sostenibilidad y la gestión responsable de espacios naturales y urbanos, lo que incluye el apoyo a medidas de regulación del aforo en entornos sensibles para prevenir la degradación ambiental. Su ideología ecologista y su participación en gobiernos que han impulsado planes de ordenación territorial respaldan una posición favorable a limitaciones de aforo en ciudades y parques naturales, aunque sin evidencia de apoyo a cupos estrictos en todos los casos, lo que justifica un valor negativo bajo-moderado.",
+      "justification_en": "The party promotes sustainability and responsible management of natural and urban spaces, including support for capacity regulation measures in sensitive environments to prevent environmental degradation. Its ecologist ideology and participation in governments that have implemented territorial planning plans support a favorable stance toward capacity limits in cities and natural parks, though without evidence of support for strict quotas in all cases, justifying a low-moderate negative value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "ba8a3d16021d41418022873bfd4af197": {
+      "value": 10,
+      "margin_left": 30,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad se posiciona a favor de la libre circulación y los derechos de las personas, incluidos los turistas, dentro de un marco de no discriminación y derechos humanos. Su progresismo y alineación con valores de apertura y acogida respaldan una postura favorable a la libre circulación turística, aunque con posibles reservas en contextos de saturación o presión sobre servicios públicos, lo que justifica un valor positivo bajo pero no nulo, reflejando una inclinación leve hacia la derecha del eje.",
+      "justification_en": "The party supports free movement and the rights of persons, including tourists, within a framework of non-discrimination and human rights. Its progressivism and alignment with values of openness and hospitality support a favorable stance toward free tourist movement, though with possible reservations in contexts of saturation or pressure on public services, justifying a low positive but not zero value, reflecting a slight lean toward the right of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "bac26c7b9d9747a7837d869956fff20a": {
+      "value": 20,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad enfatiza la responsabilidad individual y colectiva en el consumo, especialmente en el contexto de políticas de salud pública y prevención, más que en la imposición de zonas libres de alcohol por decreto. Su enfoque progresista tiende a favorecer la educación y la conciencia sobre la prohibición directa, lo que justifica una posición positiva pero moderada hacia la responsabilidad individual en el consumo, sin llegar a extremos.",
+      "justification_en": "The party emphasizes individual and collective responsibility in consumption, especially in public health and prevention policies, rather than imposing alcohol-free zones by decree. Its progressive approach tends to favor education and awareness over direct prohibition, justifying a positive but moderate stance toward individual responsibility in consumption, without reaching extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": -55,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad tiene una fuerte conciencia ecológica y critica el transporte aéreo de corta distancia por su alto impacto ambiental relativo. Su apoyo a alternativas sostenibles como el tren y su alineación con políticas de reducción de emisiones respaldan una posición favorable a restringir o prohibir vuelos cortos cuando existan alternativas viables, aunque sin evidencia de apoyo a una prohibición absoluta, lo que justifica un valor negativo moderado-alto.",
+      "justification_en": "The party has strong ecological awareness and criticizes short-haul air transport for its high relative environmental impact. Its support for sustainable alternatives like rail and alignment with emissions reduction policies support a favorable stance toward restricting or banning short-haul flights when viable alternatives exist, though without evidence of support for an absolute ban, justifying a moderately high negative value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya una mayor autonomía para las Islas Canarias dentro del Estado español, pero rechaza la independencia y defiende la Constitución y la monarquía. Ha gobernado en coalición con partidos estatales como el PP y el PSOE, negociando recursos para las islas a través de acuerdos en las Cortes Generales. Su participación en el Grupo Mixto y su apoyo a leyes estatales como la de eutanasia o el 'sólo sí es sí' indican una disposición a integrarse en marcos nacionales y europeos, sin romper con el Estado. Sin embargo, su enfoque prioritario es la defensa de los intereses canarios, lo que limita su intervencionismo global. No hay evidencia de que promueva una política exterior activa o intervencionista más allá de la defensa de la autonomía insular y la cooperación europea.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy for the Canary Islands within the Spanish State, but rejects independence and defends the Constitution and the monarchy. It has governed in coalition with state-wide parties like the PP and the PSOE, negotiating resources for the islands through agreements in the Cortes Generales. Its participation in the Mixed Group and its support for state laws such as euthanasia or the 'only yes means yes' law indicate a willingness to integrate into national and European frameworks without breaking with the State. However, its primary focus is the defense of Canarian interests, which limits its global interventionism. There is no evidence that it promotes an active or interventionist foreign policy beyond the defense of insular autonomy and European cooperation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

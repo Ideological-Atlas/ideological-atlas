@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras y de control presupuestario del gobierno de José María Aznar, que permitieron la incorporación de España al euro, mostrando preferencia por soluciones de mercado sobre intervenciones estatales obligatorias en materia ambiental o industrial. Aunque tenía un perfil transversal que incluía sectores de izquierda, su acción de gobierno favoreció la neutralidad tecnológica frente a mandatos verdes estrictos, especialmente en su etapa de colaboración con el PP y el PSOE en políticas de financiación autonómica y liberalización económica.",
+      "justification_en": "The party supported liberalizing and budget control measures under José María Aznar’s government, which enabled Spain’s entry into the euro, showing a preference for market-based solutions over mandatory state interventions in environmental or industrial policy. Although it had a transversal profile including left-wing sectors, its governmental action favored technological neutrality over strict green mandates, particularly during its cooperation with the PP and PSOE on autonomous financing and economic liberalization policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -72,
+      "margin_left": 8,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo alianzas estratégicas tanto con partidos socialistas como con el PP a nivel estatal para facilitar la formación de gobiernos, y formó parte de la federación CiU durante décadas, lo que demuestra una clara tendencia a promover alianzas en lugar del aislamiento. Esto se evidencia en su apoyo a gobiernos de Felipe González y José María Aznar, así como en su participación en coaliciones como el Pacte Democràtic per Catalunya y Democràcia i Llibertat.",
+      "justification_en": "The party maintained strategic alliances with both socialist parties and the PP at the state level to facilitate government formation, and was part of the CiU federation for decades, demonstrating a clear tendency to promote alliances rather than isolation. This is evidenced by its support for the governments of Felipe González and José María Aznar, as well as its participation in coalitions such as the Democratic Pact for Catalonia and Democracy and Liberty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

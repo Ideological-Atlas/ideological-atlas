@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 0,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material describe a Democracia Nacional como partido de extrema derecha, pero no documenta una postura del partido sobre la pena de muerte. Esa clasificación no basta para inferir con seguridad si favorecería su aplicación extensa o restrictiva, así que la posición queda centrada y el margen es amplio.",
+      "justification_en": "The material describes National Democracy as a far-right party, but does not document its position on the death penalty. That classification alone is not enough to infer reliably whether it would favour extensive or highly restrictive use, so the position remains centred with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "profile_uuid": "f4057ef706fd55be938a73da8b507541",
+  "entity_uuid": "707c77f795e25759b71b7656cffacb2b",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 25,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante la etapa de los gabinetes presididos por el Partido Socialista Obrero Español, la acción política se orientó hacia la consolidación democrática e institucional tras el periodo de transición, priorizando el registro y la estabilidad del Estado de derecho frente al borrado de hechos históricos pasados. El margen refleja la interpretación de las dinámicas de memoria histórica y la continuidad de las estructuras administrativas de la época.",
+      "justification_en": "During the tenure of the cabinets presided over by the Spanish Socialist Workers' Party, political action focused on democratic and institutional consolidation following the transition period, prioritizing the rule of law and public record over the erasure of past historical facts. The margin reflects the interpretation of historical memory dynamics and the continuity of administrative structures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 0,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "El material factual no contiene referencias directas a tecnologías de inteligencia artificial ni a marcos regulatorios específicos sobre esta materia, dado el marco temporal de la administración socialista. Por ello, la posición se infiere de manera neutra a partir de la tendencia general de modernización e industrialización sin un enfoque tecnológico preventivo o permisivo explícito para este sector.",
+      "justification_en": "The factual material contains no direct references to artificial intelligence technologies or specific regulatory frameworks regarding this matter, given the timeframe of the socialist administration. Therefore, the position is inferred neutrally from the general trend of modernization and industrialization without an explicit preventive or permissive technological approach for this sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 35,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La política exterior e interior del periodo estuvo marcada por la integración en la Comunidad Europea, lo que fomentó la apertura internacional, el intercambio comercial transfronterizo y la homologación con los socios comunitarios, alejándose de enfoques de aislamiento o soberanía digital restrictiva. El margen contempla la existencia de sectores económicos protegidos y la reconversión industrial.",
+      "justification_en": "The foreign and domestic policy of the period was marked by integration into the European Community, which fostered international openness, cross-border trade exchange, and homologation with community partners, moving away from isolationist approaches or restrictive digital sovereignty. The margin accounts for the existence of protected economic sectors and industrial restructuring.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González",
+        "https://en.wikipedia.org/wiki/Felipe_González"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Los registros y la documentación de los gobiernos socialistas reflejan un refuerzo de los mecanismos de seguridad ciudadana y el control estatal frente al terrorismo y las amenazas golpistas, sin abordar específicamente el ámbito de las redes digitales. El margen de incertidumbre responde a la extrapolación de los criterios de orden público de aquella época a un entorno tecnológico inexistente entonces.",
+      "justification_en": "The records and documentation of the socialist governments reflect a reinforcement of citizen security mechanisms and state control against terrorism and coup threats, without specifically addressing the realm of digital networks. The margin of uncertainty responds to the extrapolation of the public order criteria of that era to a technological environment that did not exist back then.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobiernos_de_Felipe_González"
+      ]
+    }
+  }
+}

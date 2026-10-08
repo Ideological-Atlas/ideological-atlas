@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { api, firstAxis, registerAndVerify } from '../helpers/api';
+import { firstAxis, registerAndVerify } from '../helpers/api';
 import { loginViaUi } from '../helpers/session';
 
 test('the initial public HTML is visible without JavaScript and has no session cookie', async ({ browser }) => {
@@ -43,9 +43,8 @@ test('an authenticated reload restores the session before one structure and one 
   expect(reads.filter(url => url.includes('/api/answers/me/'))).toHaveLength(1);
 });
 
-test('anonymous results use batches, reuse them across views and never create a snapshot', async ({ page }) => {
+test('anonymous discovery uses one catalogue-wide request and no saved snapshot', async ({ page }) => {
   const { axisUuid } = await firstAxis();
-  const catalog = await api<{ count: number }>('/api/ideologies/?limit=100');
   await page.addInitScript(uuid => {
     localStorage.setItem('atlas-storage', JSON.stringify({ state: {
       answers: { [uuid]: { value: 40, margin_left: 10, margin_right: 10 } },
@@ -53,24 +52,19 @@ test('anonymous results use batches, reuse them across views and never create a 
     }, version: 0 }));
   }, axisUuid);
   const requests: string[] = [];
-  const responses: number[] = [];
   page.on('request', request => { if (request.url().includes('/api/')) requests.push(request.url()); });
-  page.on('response', response => {
-    if (response.url().includes('/api/ideologies/affinities/')) responses.push(response.status());
-  });
-  await page.goto('/es/encyclopedia');
-  await expect.poll(() => responses.length).toBe(Math.ceil(catalog.count / 25));
-  expect(responses.every(code => code === 200)).toBeTruthy();
+  await page.goto('/es/atlas/discovery');
+  await expect(page.getByTestId('affinity-card').first()).toBeVisible();
+  expect(requests.filter(url => url.includes('/api/affinities/discovery/'))).toHaveLength(1);
   expect(requests.some(url => url.includes('/completed/generate/'))).toBeFalsy();
-  expect(requests.some(url => /\/ideologies\/[^/]+\/affinity\//.test(url))).toBeFalsy();
-  const requestsBeforeSearch = requests.length;
-  await page.getByPlaceholder(/buscar|search/i).fill('liberal');
-  await page.waitForTimeout(300);
-  expect(requests).toHaveLength(requestsBeforeSearch);
-  await page.locator('header a[href="/es"]').first().click();
-  await page.locator('header a[href="/es/encyclopedia"]').first().click();
-  await expect(page.locator('h1').first()).toContainText('Enciclopedia');
-  expect(responses).toHaveLength(Math.ceil(catalog.count / 25));
+  expect(requests.some(url => url.includes('/api/ideologies/'))).toBeFalsy();
+
+  await page.goto('/es/encyclopedia');
+  await expect(page.getByRole('searchbox')).toBeVisible();
+  const filtered = page.waitForResponse(response => response.url().includes('/api/entities/?') && response.url().includes('search=liberal') && response.ok());
+  await page.getByRole('searchbox').fill('liberal');
+  await filtered;
+  expect(requests.some(url => url.includes('/api/ideologies/affinities/'))).toBeFalsy();
 });
 
 test('failed structure can be retried', async ({ page }) => {

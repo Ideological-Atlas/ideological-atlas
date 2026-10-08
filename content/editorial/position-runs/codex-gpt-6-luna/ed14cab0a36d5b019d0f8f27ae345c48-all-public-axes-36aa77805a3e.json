@@ -1,0 +1,296 @@
+{
+  "profile_uuid": "126532536ff35f0f99da15ecfaa5faef",
+  "entity_uuid": "ed14cab0a36d5b019d0f8f27ae345c48",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16548ee343e24526a30ec8d41370ed34": {
+      "value": -58,
+      "margin_left": 16,
+      "margin_right": 27,
+      "provenance": "family",
+      "justification_es": "El material identifica al partido con la democracia cristiana, una tradición que permite inferir afinidad con la libertad religiosa, pero no aporta una postura propia sobre libertad de culto o imposición religiosa; el margen es amplio por esa falta de declaraciones específicas.",
+      "justification_en": "The material identifies the party with Christian democracy, a tradition that supports an inference of affinity with religious freedom, but gives no party position on freedom of worship or imposed religion; the margin is broad because specific statements are absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "3e1bd581ac1744a895f0ffabe8e56134": {
+      "value": 31,
+      "margin_left": 24,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La adscripción democristiana permite inferir cierta inclinación hacia normas sexuales más tradicionales, pero el material no documenta propuestas sobre relaciones extramatrimoniales ni su persecución; el margen amplio refleja que no consta una política concreta.",
+      "justification_en": "The Christian-democratic affiliation permits an inference of some inclination toward more traditional sexual norms, but the material documents no proposals on extramarital relations or their prosecution; the broad margin reflects the absence of a specific policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "4ae12ef9ed4244b98482bc26e0e01f77": {
+      "value": -13,
+      "margin_left": 28,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "El material no recoge una postura del partido sobre orientaciones sexuales ni su tratamiento penal. Su adscripción democristiana, por sí sola, solo permite una inferencia débil y no demuestra apoyo a la persecución; por eso la incertidumbre es amplia.",
+      "justification_en": "The material records no party position on sexual orientations or their criminal treatment. Its Christian-democratic affiliation alone permits only a weak inference and does not demonstrate support for persecution; uncertainty is therefore broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -8,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No se aportan declaraciones sobre legislación contra la violencia de pareja ni sobre protecciones específicas para las mujeres. La identidad democristiana no permite resolver esa cuestión concreta, de modo que la posición central es prudente y el margen amplio.",
+      "justification_en": "No statements are provided on intimate-partner violence legislation or specific protections for women. Christian-democratic identity does not settle this specific issue, so the central position is cautious and the margin broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "e538a411d32c4464b22ab1249b7b72ec": {
+      "value": -17,
+      "margin_left": 29,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no describe políticas de igualdad, diversidad o inclusión. La tradición democristiana puede ser compatible con protecciones legales, pero no prueba apoyo a una ley concreta ni rechazo de su abolición; el margen recoge esa falta de evidencia directa.",
+      "justification_en": "The material does not describe equality, diversity, or inclusion policies. Christian-democratic tradition can be compatible with legal protections, but does not prove support for a particular law or opposition to its repeal; the margin reflects this lack of direct evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "e6af563515124b20b1858039240091ad": {
+      "value": 29,
+      "margin_left": 25,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La adscripción democristiana permite inferir cierta cercanía a concepciones familiares tradicionales, pero el material no menciona el reconocimiento de familias multiparentales ni una definición legal de familia; la incertidumbre sigue siendo amplia.",
+      "justification_en": "The Christian-democratic affiliation permits an inference of some closeness to traditional views of family, but the material does not mention recognition of multiparent families or a legal definition of family; uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "No consta una postura sobre desalojos de viviendas ocupadas, garantías procesales o competencias judiciales. La información sobre su ideología y actividad independentista no permite inferir una preferencia concreta en este procedimiento; por ello el margen es amplio.",
+      "justification_en": "No position is recorded on evictions from occupied homes, procedural safeguards, or judicial powers. Information about its ideology and independence activity does not permit a specific inference on this procedure; the margin is therefore broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "http://www.democrates.cat"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -4,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El partido defendió la movilización social para lograr la independencia, pero el material no indica qué medios policiales deberían autorizarse para dispersar manifestaciones. Esa defensa de la movilización no determina la política sobre proyectiles o agentes químicos; el margen es amplio.",
+      "justification_en": "The party advocated social mobilisation to achieve independence, but the material does not say which police means should be authorised to disperse demonstrations. Advocacy of mobilisation does not determine policy on impact projectiles or chemical agents; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "http://www.democrates.cat"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no recoge propuestas sobre armamento policial, letalidad o policía de proximidad. La defensa de la independencia y la movilización social no basta para atribuir al partido una preferencia concreta sobre el modelo policial; por eso la incertidumbre es amplia.",
+      "justification_en": "The material records no proposals on police weapons, lethality, or community policing. Support for independence and social mobilisation is not enough to attribute a specific preference on policing to the party; uncertainty is therefore broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "No hay información sobre defensa letal de la propiedad, legítima defensa en el hogar ni deber de huida. La identidad democristiana y el independentismo no permiten deducir qué límites apoyaría el partido al uso de fuerza defensiva; el margen es amplio.",
+      "justification_en": "There is no information on lethal defence of property, home self-defence, or a duty to retreat. Christian-democratic identity and support for independence do not show which limits the party would support on defensive force; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no trata la gestión penitenciaria, la privatización de cárceles ni su explotación con fines de lucro. Ningún rasgo ideológico documentado resuelve esta cuestión institucional específica, por lo que la posición es incierta en ambas direcciones.",
+      "justification_en": "The material does not address prison management, private prisons, or their operation for profit. No documented ideological feature settles this specific institutional question, so the position is uncertain in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No se documenta una propuesta sobre agencias privadas de seguridad ni sobre un monopolio policial estatal. La descripción del partido y su programa independentista no permiten inferir cuál sería su preferencia en la provisión de seguridad ciudadana; el margen es amplio.",
+      "justification_en": "No proposal is documented on private security agencies or a state police monopoly. The party description and its independence programme do not permit an inference about its preferred provision of public safety; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "http://www.democrates.cat"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no menciona vigilancia biométrica, reconocimiento de identidad ni anonimato en espacios públicos. Su defensa de la movilización social no define una política de vigilancia, por lo que no hay base para inclinar la valoración hacia ninguno de los polos.",
+      "justification_en": "The material does not mention biometric surveillance, identity recognition, or anonymity in public spaces. Its support for social mobilisation does not define a surveillance policy, so there is no basis for leaning toward either pole.",
+      "sources": [
+        "http://www.democrates.cat"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "No se aportan posiciones sobre identificaciones preventivas, perfilado policial o el derecho a negarse a identificarse. La información disponible sobre el partido no permite inferir una regla concreta para esos controles; la incertidumbre es amplia.",
+      "justification_en": "No positions are provided on preventive identification, police profiling, or the right to refuse identification. Available information about the party does not permit an inference about a specific rule for such checks; uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no trata la responsabilidad civil personal de agentes públicos, su inmunidad ni los remedios por actuaciones ilícitas. La orientación política conocida no concreta esta cuestión jurídica, así que la posición debe mantenerse incierta en ambos sentidos.",
+      "justification_en": "The material does not address personal civil liability of public officers, their immunity, or remedies for unlawful conduct. The known political orientation does not settle this legal question, so the position must remain uncertain in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "No hay propuestas sobre militarización de la policía civil ni sobre separación entre defensa e interior. La apuesta por la vía unilateral y la confrontación con el Estado describe su estrategia independentista, no una posición sobre la organización policial; el margen es amplio.",
+      "justification_en": "There are no proposals on militarising civil police or separating defence from internal affairs. The commitment to unilateral action and confrontation with the state describes its independence strategy, not a position on police organisation; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "El material no ofrece una postura sobre bases universales de ADN, conservación de muestras o destrucción de muestras de personas no condenadas. Ningún dato documentado permite atribuir una política específica, por lo que la incertidumbre es amplia.",
+      "justification_en": "The material offers no position on universal DNA databases, sample retention, or destruction of samples from people who have not been convicted. No documented fact permits attribution of a specific policy, so uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No consta una postura sobre protección de cinturones verdes, expansión urbana o prioridades de vivienda. La identidad catalana e independentista del partido no permite inferir una preferencia urbanística específica; el margen amplio refleja que no hay propuesta documentada.",
+      "justification_en": "No position is recorded on green-belt protection, urban expansion, or housing priorities. The party's Catalan and independence identity does not permit an inference about a specific planning preference; the broad margin reflects the absence of a documented proposal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "http://www.democrates.cat"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no menciona límites de contaminación, delitos ambientales ni objetivos productivos. La descripción ideológica y la defensa de un Estado catalán independiente no ofrecen una base clara para inferir cuál sería su enfoque ambiental; el margen es amplio.",
+      "justification_en": "The material does not mention pollution limits, environmental crimes, or production targets. The ideological description and support for an independent Catalan state provide no clear basis for inferring its environmental approach; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "http://www.democrates.cat"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "No se documenta una posición sobre energía nuclear, su expansión o su prohibición. La información política disponible no incluye propuestas energéticas que permitan inferir una preferencia en este eje; por eso el margen es amplio a ambos lados.",
+      "justification_en": "No position is documented on nuclear energy, its expansion, or its prohibition. The available political information includes no energy proposals from which to infer a preference on this axis; the margin is therefore broad on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no recoge posiciones sobre derechos animales, antiespecismo, propiedad o uso de animales como recurso. Ningún rasgo documentado de la organización permite decidir esta cuestión, así que la valoración queda abierta con un margen amplio.",
+      "justification_en": "The material records no positions on animal rights, anti-speciesism, property, or using animals as resources. No documented feature of the organisation settles this issue, so the assessment remains open with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "No aparecen propuestas sobre vehículos de combustión, restricciones de transporte o libertad de circulación. La agenda independentista descrita no permite deducir una preferencia en política de transporte, por lo que el margen es amplio y la posición central prudente.",
+      "justification_en": "No proposals appear on combustion vehicles, transport restrictions, or freedom of movement. The described independence agenda does not permit an inference about transport policy, so the margin is broad and the central position cautious.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "http://www.democrates.cat"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El material no establece objetivos de decrecimiento, crecimiento económico ni límites a la producción. La identificación democristiana y el independentismo no determinan una política económica concreta en este aspecto; la falta de evidencia específica deja un margen amplio.",
+      "justification_en": "The material sets no goals for economic degrowth, growth, or limits on production. Christian-democratic affiliation and support for independence do not determine a specific economic policy on this issue; the lack of specific evidence leaves a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democrats_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "No se aportan declaraciones sobre caza deportiva, protección de la actividad cinegética o su prohibición. La tradición democristiana y el proyecto independentista no bastan para inferir una posición concreta sobre caza; por eso la incertidumbre es amplia.",
+      "justification_en": "No statements are provided on recreational hunting, protection of hunting, or its prohibition. Christian-democratic tradition and the independence project are insufficient to infer a specific position on hunting; uncertainty is therefore broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Demócratas_de_Cataluña",
+        "https://www.wikidata.org/wiki/Q20667002"
+      ]
+    }
+  }
+}

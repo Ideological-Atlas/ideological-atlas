@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido Sortu, dentro de la izquierda abertzale, históricamente ha mostrado simpatía por estructuras de defensa populares y comunitarias, como se refleja en su énfasis en la democracia participativa y la autogestión. Esto sugiere una preferencia por modelos de servicio militar vinculados al pueblo más que a un ejército profesional estatal, aunque sin una postura explícita sobre servicio obligatorio versus voluntario.",
+      "justification_en": "Sortu, as part of the abertzale left, has historically sympathized with popular and communal defense structures, reflected in its emphasis on participatory democracy and self-management. This suggests a preference for military models tied to the people rather than a professional state army, though without an explicit stance on compulsory versus voluntary service.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu se opone claramente a la privatización de la defensa, alineándose con su crítica al capitalismo y su defensa de lo público y lo colectivo. Su ideología socialista y su rechazo al sistema capitalista implican una defensa estatal y popular, no mercenaria, como se desprende de sus ponencias sobre la construcción de una sociedad alternativa al capitalismo y al patriarcado.",
+      "justification_en": "Sortu clearly opposes the privatization of defense, aligning with its critique of capitalism and defense of public and collective goods. Its socialist ideology and rejection of the capitalist system imply a state and popular defense, not mercenary, as derived from its principles on building an alternative society to capitalism and patriarchy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu defiende la expulsión total de fuerzas extranjeras como parte de su objetivo de construir un Estado vasco independiente y soberano. Su rechazo a bases militares extranjeras es inherente a su proyecto independentista y a su crítica al imperialismo, ya sea español, francés o de la OTAN, como se refleja en su visión de una Euskal Herria libre y autónoma dentro de un marco europeo pero sin dependencia militar externa.",
+      "justification_en": "Sortu advocates for the total expulsion of foreign forces as part of its goal to build an independent and sovereign Basque State. Its opposition to foreign military bases is inherent to its independentist project and its critique of imperialism, whether Spanish, French, or NATO, as reflected in its vision of a free and autonomous Basque Country within a European framework but without external military dependence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza categóricamente cualquier forma de violencia política, incluyendo el uso de armas autónomas letales, como se establece claramente en sus fundaciones y en su compromiso con el proceso democrático en ausencia de violencia. Su ideología se basa en la lucha de masas, institucional e ideológica, excluyendo explícitamente la violencia como herramienta política, lo que implica una oposición absoluta a los robots de combate autónomos.",
+      "justification_en": "Sortu categorically rejects any form of political violence, including the use of lethal autonomous weapons, as clearly established in its founding principles and its commitment to a democratic process without violence. Its ideology is based on mass, institutional, and ideological struggle, explicitly excluding violence as a political tool, implying an absolute opposition to autonomous combat robots.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Sortu apoya un embargo total de armas a terceros, coherente con su ideología pacifista, antimilitarista y su rechazo al capitalismo belicista. Su visión de una Europa más humana y su crítica al sistema basado en intereses capitalistas implican una oposición firme al comercio de armas, alineándose con su objetivo de transformar las relaciones internacionales desde la paz y la justicia, no desde el lucro o la violencia.",
+      "justification_en": "Sortu supports a total arms embargo to third parties, consistent with its pacifist, antimilitarist ideology and its rejection of warlike capitalism. Its vision of a more humane Europe and its critique of a system based on capitalist interests imply a firm opposition to the arms trade, aligning with its goal of transforming international relations from peace and justice, not from profit or violence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu se opone a la renovación del programa nuclear Trident y defiende el desarme nuclear unilateral, alineado con su ideología pacifista y su rechazo a las armas de destrucción masiva. Su compromiso con un mundo sin violencia y su crítica al militarismo implican una oposición clara a cualquier programa nuclear, ya sea propio o ajeno, como parte de su visión de una sociedad basada en la paz y la cooperación, no en la amenaza o el miedo.",
+      "justification_en": "Sortu opposes the renewal of the Trident nuclear program and supports unilateral nuclear disarmament, aligned with its pacifist ideology and rejection of weapons of mass destruction. Its commitment to a violence-free world and its critique of militarism imply a clear opposition to any nuclear program, whether its own or others', as part of its vision of a society based on peace and cooperation, not on threat or fear.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Sortu rechaza la ciberguerra ofensiva, incluyendo tácticas como hack-back o ataques preventivos, por su compromiso con la no violencia y la defensa activa solo como último recurso dentro de un marco democrático y legal. Su enfoque en la lucha ideológica e institucional excluye acciones ofensivas en el ámbito digital, priorizando la ciberdefensa y la protección de infraestructuras civiles sobre el contraataque.",
+      "justification_en": "Sortu rejects offensive cyberwarfare, including tactics like hack-back or preemptive strikes, due to its commitment to non-violence and active defense only as a last resort within a democratic and legal framework. Its focus on ideological and institutional struggle excludes offensive actions in the digital realm, prioritizing cyberdefense and protection of civilian infrastructure over counterattack.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Sortu se opone a la justicia militar propia (fuero militar) y defiende el sometimiento a la justicia civil ordinaria, acorde con su compromiso con el Estado de derecho, la igualdad ante la ley y la superación de privilegios corporativos. Su visión de una sociedad democrática y participativa implica que todas las instituciones, incluidas las militares, deben estar bajo el mismo marco jurídico que la ciudadanía, sin excepciones ni fueros especiales.",
+      "justification_en": "Sortu opposes separate military justice (military jurisdiction) and supports submission to ordinary civil justice, in line with its commitment to the rule of law, equality before the law, and the overcoming of corporate privileges. Its vision of a democratic and participatory society implies that all institutions, including the military, must be under the same legal framework as civilians, without exceptions or special privileges.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

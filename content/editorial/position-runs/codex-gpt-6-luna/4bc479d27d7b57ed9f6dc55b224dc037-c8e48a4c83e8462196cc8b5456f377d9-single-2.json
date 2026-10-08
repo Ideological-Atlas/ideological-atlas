@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 22,
+      "margin_left": 35,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe a Democracia Nacional como un partido de extrema derecha y señala su modelo en Agrupación Nacional, pero no documenta una postura económica concreta. Esas referencias permiten solo inferir una inclinación débil hacia la intervención al servicio de prioridades nacionales; la incertidumbre es amplia porque falta un programa económico citado.",
+      "justification_en": "The material describes National Democracy as far right and says it is modelled on the National Rally, but documents no specific economic position. These references support only a weak inference toward intervention in service of national priorities; uncertainty is broad because no economic programme is cited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

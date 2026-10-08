@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "135e6a9fa5ed4d83988b3c057e1904f3": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una postura europeísta al destacar su vocación claramente europea y su participación en el Partido Demócrata Europeo (PDE), aunque mantiene un equilibrio al defender la autonomía dentro de España y no priorizar exclusivamente Bruselas sobre los lazos históricos con Latinoamérica. Esto la posiciona levemente hacia el europeísmo sin llegar a ser extrema.",
+      "justification_en": "The party emphasizes a clearly European vocation and participates in the European Democratic Party (PDE), reflecting a pro-European stance, while advocating for autonomy within Spain and not exclusively prioritizing Brussels over historical ties with Latin America. This places it slightly toward europeism without being extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

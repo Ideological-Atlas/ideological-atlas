@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la monarquía como forma de Estado dentro de España, apoyando la Constitución española que establece una monarquía parlamentaria. Su ideología incluye el respeto a las instituciones estatales, incluida la Corona, y rechaza cualquier forma de ruptura con el Estado español, lo que implica una aceptación de la monarquía simbólica vigente. No hay evidencia de que apoye una monarquía absolutista ni que critique la forma actual de monarquía como excesivamente limitada. Su posición es claramente a favor del marco constitucional actual, que incluye una monarquía de carácter simbólico y unitario.",
+      "justification_en": "The Canarian Coalition supports the monarchy as the form of State within Spain, endorsing the Spanish Constitution which establishes a parliamentary monarchy. Its ideology includes respect for State institutions, including the Crown, and rejects any rupture with the Spanish State, implying acceptance of the current symbolic monarchy. There is no evidence it supports an absolutist monarchy or criticizes the current form as too limited. Its position clearly favors the current constitutional framework, which includes a symbolic and unitary monarchy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

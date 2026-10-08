@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la Constitución española y la monarquía, rechazando la independencia y el derecho de autodeterminación, lo que refleja una posición favorable a la obediencia institucional y constitucional. Sin embargo, su defensa de la autonomía y el autogobierno dentro de España muestra una cierta flexibilidad ante normas estatales cuando entran en conflicto con intereses canarios, como su apoyo al artículo 155 en Cataluña, lo que indica una obediencia condicional más que absoluta.",
+      "justification_en": "The Canarian Coalition defends the Spanish Constitution and the monarchy, rejecting independence and self-determination, reflecting a favorable stance toward institutional and constitutional obedience. However, its defense of autonomy and self-government within Spain shows some flexibility toward state norms when they conflict with Canarian interests, such as its support for Article 155 in Catalonia, indicating conditional rather than absolute obedience.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

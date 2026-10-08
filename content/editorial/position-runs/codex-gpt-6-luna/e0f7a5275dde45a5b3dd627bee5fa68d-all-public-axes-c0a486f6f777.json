@@ -1,0 +1,257 @@
+{
+  "profile_uuid": "f7756accaee05e3687c2fce241bb73ae",
+  "entity_uuid": "e0f7a5275dde45a5b3dd627bee5fa68d",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 28,
+      "margin_left": 24,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La defensa de incentivos individuales y la reducción del papel estatal permiten inferir cierta preferencia por condicionar las ayudas, aunque el material no establece una postura sobre prestaciones laborales. La relación es indirecta y deja considerable incertidumbre.",
+      "justification_en": "The emphasis on individual incentives and a reduced state role allows a cautious inference in favour of conditioning benefits, although the material states no position on work requirements. The connection is indirect and leaves substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 24,
+      "margin_left": 25,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La austeridad y la reducción del gasto público permiten inferir cautela ante ayudas específicas financiadas por el Estado, pero el material no aborda los incentivos a la natalidad. La posición se deduce de prioridades fiscales generales y conserva incertidumbre.",
+      "justification_en": "Austerity and reduced public spending allow an inference of caution toward state-funded birth incentives, but the material does not address such policies directly. This position is inferred from general fiscal priorities and remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Neoliberalismo",
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 31,
+      "margin_left": 28,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La austeridad y la reducción del gasto permiten inferir menor disposición a mantener aumentos generosos de pensiones, pero las fuentes no tratan la regla británica de actualización. La inferencia es general y deja incertidumbre sobre esta política concreta.",
+      "justification_en": "Austerity and reduced spending suggest less support for generous pension increases, but the sources do not discuss the British uprating rule. The inference is general and leaves uncertainty about this specific policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 61,
+      "margin_left": 12,
+      "margin_right": 24,
+      "provenance": "documented",
+      "justification_es": "El material asocia el neoliberalismo con austeridad, reducción del gasto público y recortes de prestaciones sociales. Eso respalda una posición favorable a limitar las pensiones a la actualización por precios frente a elevarlas por encima de ellos; queda margen porque no prescribe una regla concreta.",
+      "justification_en": "The material associates neoliberalism with austerity, reduced public spending and cuts to social benefits. This supports limiting pensions to price-based uprating rather than increasing them beyond prices, though no specific uprating rule is prescribed.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Neoliberalismo",
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 43,
+      "margin_left": 18,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La desregulación y la preferencia por soluciones de mercado permiten inferir mayor confianza en condiciones pactadas que en garantías legales reforzadas para servicios turísticos. Las fuentes no tratan la protección turística, por lo que la aplicación de ese rasgo general es incierta.",
+      "justification_en": "Deregulation and reliance on market solutions suggest greater confidence in agreed terms than in strengthened legal guarantees for tourism services. The sources do not address tourism protections, so applying this general trait here remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe políticas económicas y reformas de mercado, pero no una postura sobre protección legal frente a la violencia de pareja. Esos rasgos no permiten inferir una preferencia concreta entre un régimen común y una protección específica.",
+      "justification_en": "The material describes economic policies and market reforms, but gives no position on legal protection against intimate partner violence. Those traits do not support a concrete inference between a common legal regime and specific protection.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La reducción de la intervención económica estatal no determina la rapidez ni las garantías procesales de un desalojo. El material no aborda la ocupación de viviendas ni los procedimientos judiciales, así que no permite inferir una preferencia concreta.",
+      "justification_en": "Reducing state intervention in the economy does not determine the speed or procedural safeguards of an eviction. The material does not address occupied housing or court procedures, so it cannot support a concrete inference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen reformas económicas y desregulación, pero no el uso de medios policiales para dispersar manifestaciones. La orientación económica de esta corriente no permite deducir una preferencia específica sobre proyectiles o agentes químicos.",
+      "justification_en": "The sources describe economic reforms and deregulation, but not police equipment for dispersing demonstrations. This ideology's economic orientation does not support a specific inference about impact projectiles or chemical agents.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La reducción del papel estatal en la economía no establece si los agentes públicos deben gozar de inmunidad civil o responder personalmente por actuaciones ilícitas. El material no aborda responsabilidad individual ni rendición de cuentas policial o administrativa.",
+      "justification_en": "Reducing the state's economic role does not establish whether public officers should have civil immunity or personal liability for unlawful acts. The material does not address individual responsibility or police and administrative accountability.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -24,
+      "margin_left": 38,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La referencia a la despolitización y a instituciones orientadas por reglas permite inferir cierta afinidad con decisiones técnicas del ejecutivo. Sin embargo, el material no define cómo debe seleccionarse el poder ejecutivo, así que la inferencia es débil.",
+      "justification_en": "The references to depoliticisation and rule-oriented institutions suggest some affinity with technical executive decision-making. However, the material does not specify how an executive should be selected, so this inference is weak.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no trata la edad mínima para votar ni propone cambios en las reglas electorales. Sus rasgos económicos, como la liberalización y la privatización, no permiten deducir una preferencia concreta sobre ampliar o restringir el sufragio por edad.",
+      "justification_en": "The material does not address the minimum voting age or propose changes to electoral rules. Its economic traits, such as liberalisation and privatisation, do not support a concrete inference about changing the voting age.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -74,
+      "margin_left": 13,
+      "margin_right": 17,
+      "provenance": "documented",
+      "justification_es": "El material vincula explícitamente el neoliberalismo con austeridad, reducción del gasto público y planes de ajuste estructural. Ante una recesión, esos rasgos respaldan una respuesta de recorte antes que una expansión presupuestaria, aunque la descripción no fija una regla para cada crisis.",
+      "justification_en": "The material explicitly links neoliberalism with austerity, reduced public spending and structural adjustment programmes. In a recession, those traits support spending cuts over fiscal expansion, though the description does not prescribe a rule for every crisis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Neoliberalismo",
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 66,
+      "margin_left": 14,
+      "margin_right": 19,
+      "provenance": "documented",
+      "justification_es": "La descripción atribuye a esta corriente la reducción de impuestos, incluida la tributación menor de las personas más ricas. Eso respalda una posición favorable a reducir el gravamen sobre ingresos por alquiler, aunque las fuentes no especifican ese impuesto en particular.",
+      "justification_en": "The description attributes tax reductions to this current, including lower taxation for richer people. This supports reducing taxes on rental income, although the sources do not specify this particular tax.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Neoliberalismo",
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 72,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La reducción de impuestos y la promoción de la iniciativa privada respaldan una posición favorable a reducir el gravamen sobre los beneficios empresariales. El material no exige su exención completa, por lo que la preferencia se sitúa lejos del extremo.",
+      "justification_en": "Tax reduction and the promotion of private enterprise support a preference for lowering taxes on corporate profits. The material does not call for complete exemption, so the position remains short of the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Neoliberalismo",
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes se ocupan de ideas económicas y de reformas de mercado, sin abordar el Sáhara Occidental ni sus posibles fórmulas de estatus político. No hay un rasgo documentado que permita inferir una preferencia entre soberanía marroquí y referéndum.",
+      "justification_en": "The sources concern economic ideas and market reforms, without addressing Western Sahara or possible political status arrangements. No documented trait supports an inference between Moroccan sovereignty and a referendum.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 58,
+      "margin_left": 18,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La privatización de empresas y servicios públicos y la ampliación del papel privado en la sociedad respaldan una preferencia por financiar el deporte mediante proveedores privados. Las fuentes no detallan este sector ni excluyen toda financiación pública.",
+      "justification_en": "Privatisation of public enterprises and services, alongside a larger private role in society, supports a preference for private funding of sport. The sources do not discuss this sector specifically or rule out all public funding.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Neoliberalismo",
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no aborda ciudadanía, nacionalidad por nacimiento ni criterios de ascendencia. La defensa del libre mercado y la liberalización comercial no determina una postura sobre quién adquiere la nacionalidad al nacer en un territorio.",
+      "justification_en": "The material does not address citizenship, birthright nationality or ancestry criteria. Support for free markets and trade liberalisation does not determine a position on who acquires nationality by being born in a territory.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen una corriente económica y política, pero no sus preferencias sobre lenguas de enseñanza o políticas lingüísticas. La orientación al mercado no permite inferir si debe priorizarse una lengua regional o estatal en las aulas.",
+      "justification_en": "The sources describe an economic and political current, but give no preferences on languages of instruction or language policy. Its market orientation does not support an inference about prioritising a regional or state language in schools.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 37,
+      "margin_left": 28,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La aplicación de lógicas de mercado a servicios públicos y la privatización en sanidad permiten inferir cierta apertura a que el paciente asuma pagos directos. El material no menciona copagos expresamente, así que la conexión con esta medida concreta es incierta.",
+      "justification_en": "Applying market logic to public services and privatising healthcare allows an inference of some openness to direct patient payments. The material does not mention co-payments explicitly, so the link to this specific measure is uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no expone posiciones sobre igualdad jurídica de minorías ni restricciones de derechos por pertenencia a un grupo. Las políticas de liberalización económica que describe no permiten deducir una preferencia concreta en este ámbito legal.",
+      "justification_en": "The material states no position on the legal equality of minorities or restrictions on rights based on group membership. The economic liberalisation policies it describes do not support a concrete inference in this area of law.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan el cambio de género en el registro civil ni los requisitos médicos para realizarlo. La defensa de la liberalización económica no establece una postura sobre autonomía personal, diagnóstico o regulación de documentos civiles.",
+      "justification_en": "The sources do not address gender changes in civil registration or medical requirements for them. Support for economic liberalisation does not establish a position on personal autonomy, diagnosis or civil document rules.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 35,
+      "margin_left": 29,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La desregulación y la primacía de decisiones privadas permiten inferir cierta inclinación hacia la autonomía de los proveedores al elegir clientela. El material no aborda la discriminación en servicios, así que no determina cómo equilibrar esa autonomía con deberes legales de trato igualitario.",
+      "justification_en": "Deregulation and the primacy of private decisions suggest some inclination toward provider autonomy in choosing clientele. The material does not address discrimination in services, so it does not establish how to balance that autonomy with legal duties of equal treatment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Neoliberalism"
+      ]
+    }
+  }
+}

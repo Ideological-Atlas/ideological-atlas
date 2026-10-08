@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8a1d4c64f7e848faae399aacdf959b87": {
+      "value": 15,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras del Gobierno de José María Aznar que permitieron la incorporación de España al euro, lo que indica una postura favorable a políticas de mercado y cooperación estatal en asuntos económicos, pero sin evidencia de defensa explícita del cifrado inviolable o oposición a la vigilancia preventiva. Su historial muestra pragmatismo en acuerdos de gobierno con ambos bloques ideológicos, lo que sugiere una posición moderada y contextual en temas de seguridad y privacidad digital, no alineada con extremos ideológicos claros.",
+      "justification_en": "The party supported liberalizing measures under José María Aznar’s government that enabled Spain’s adoption of the euro, indicating a favorable stance toward market-oriented policies and state cooperation in economic affairs, but without explicit defense of inviolable encryption or opposition to preventive surveillance. Its record shows pragmatic governance agreements with both ideological blocs, suggesting a moderate, contextual position on digital security and privacy issues, not aligned with clear ideological extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

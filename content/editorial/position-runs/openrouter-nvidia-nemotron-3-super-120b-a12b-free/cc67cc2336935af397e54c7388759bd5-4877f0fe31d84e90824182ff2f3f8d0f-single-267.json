@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado medidas progresistas en materia de derechos sociales, como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una posición favorable a la protección social ampliada. Aunque históricamente se opuso a ciertas reformas sociales, su evolución reciente y su defensa de la autonomía dentro de España, junto con su carácter federal y progresista declarado, sugieren una inclinación hacia políticas que fortalecen derechos sociales, incluyendo pensiones, sin llegar a extremos de defensa incondicional del triple lock.",
+      "justification_en": "The Canarian Coalition has supported progressive social policies such as euthanasia law and the 'only yes means yes' law, indicating a favorable stance toward expanded social protection. Although it historically opposed certain social reforms, its recent evolution and defense of autonomy within Spain, along with its declared federal and progressive character, suggest an inclination toward policies strengthening social rights, including pensions, without reaching an extreme defense of the triple lock.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

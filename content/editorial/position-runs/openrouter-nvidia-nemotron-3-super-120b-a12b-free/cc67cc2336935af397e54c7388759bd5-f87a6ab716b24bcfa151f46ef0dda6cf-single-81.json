@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a46637cc346f4f3286d4d2a9adc50998": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha manifestado una posición clara sobre el derecho individual a portar armas ni ha promovido políticas específicas al respecto en su programa o declaraciones públicas. Su enfoque se centra en la autonomía canaria, la gestión de recursos y la defensa de la monarquía y la Constitución, sin referencias a la regulación de armas. Dado su carácter progresista y centrista, y la ausencia de evidencia de apoyo a la liberalización del porte de armas, se sitúa levemente cerca del polo izquierdo, pero sin convicción ideológica fuerte en este tema. El margen refleja la falta de pronunciamientos explícitos en fuentes verificadas.",
+      "justification_en": "Canarian Coalition has not expressed a clear position on the individual right to bear arms nor promoted specific policies on this issue in its program or public statements. Its focus lies in Canarian autonomy, resource management, and defense of the monarchy and the Constitution, without references to firearms regulation. Given its progressive and centrist character, and the absence of evidence supporting liberalization of gun ownership, it is placed slightly near the left pole, but without strong ideological conviction on this matter. The margin reflects the lack of explicit pronouncements in verified sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

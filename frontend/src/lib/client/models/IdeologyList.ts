@@ -36,6 +36,19 @@ export type IdeologyList = {
    * Ideology Color Image
    */
   color?: string | null;
+  /** Connected-atlas category. */
+  entity_type?: string;
+  stage_label?: string | null;
+  period_start?: number | null;
+  period_end?: number | null;
+  profile_status?: string;
+  wikidata_id?: string | null;
+  wikipedia_urls?: Record<string, string>;
+  image_alt?: string | null;
+  image_source?: string | null;
+  image_credit?: string | null;
+  image_license?: string | null;
+  image_is_editorial?: boolean;
   /**
    * Kind of entry: doctrina, escuela, corriente, partido, movimiento, figura or régimen
    */

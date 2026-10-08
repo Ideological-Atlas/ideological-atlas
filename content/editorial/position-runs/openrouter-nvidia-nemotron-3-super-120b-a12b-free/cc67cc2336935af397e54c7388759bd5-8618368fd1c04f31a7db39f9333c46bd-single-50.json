@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas económicas moderadas y no ha promovido la eliminación de la reserva fraccionaria ni la adopción de un coeficiente de caja del 100%. Su enfoque es pragmático, centrado en la financiación autonómica y el desarrollo económico dentro del marco financiero español y europeo, sin posicionarse claramente a favor de una banca respaldada íntegramente por reservas. La evidencia muestra que su prioridad es la autonomía financiera canaria mediante acuerdos de financiación y competencias fiscales, no una reforma radical del sistema bancario.",
+      "justification_en": "Canarian Coalition supports moderate economic policies and has not advocated for ending fractional reserve banking or adopting a 100% reserve ratio. Its approach is pragmatic, focused on autonomous financing and economic development within Spain’s and Europe’s financial framework, without clearly backing a fully reserve-backed banking system. Evidence shows its priority is Canarian financial autonomy through funding agreements and fiscal competences, not a radical overhaul of the banking system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

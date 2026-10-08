@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y defiende la descentralización política y el autogobierno, lo que sugiere una preferencia por políticas fiscales más progresivas y adaptadas a las capacidades económicas regionales, en contraste con una cuota fija universal. Aunque no se pronuncia explícitamente sobre la estructura de las cotizaciones sociales, su enfoque en la autonomía financiera y la compensación por la lejanía del continente indica una visión que favorece ajustes según las realidades territoriales y económicas, más que una contribución simbólica uniforme. Esta postura se infiere de su defensa histórica de un sistema fiscal propio y su crítica a la falta de adaptación del sistema estatal a las islas.",
+      "justification_en": "The Canarian Coalition defines itself as progressive and advocates for political decentralization and self-government, suggesting a preference for fiscally progressive policies adapted to regional economic capacities, as opposed to a universal fixed fee. While it does not explicitly state its position on social contribution structures, its emphasis on financial autonomy and compensation for the islands' distance from the mainland indicates a vision favoring adjustments according to territorial and economic realities, rather than a uniform symbolic contribution. This is inferred from its historical defense of a distinct fiscal system and its criticism of the state system's lack of adaptation to the islands.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

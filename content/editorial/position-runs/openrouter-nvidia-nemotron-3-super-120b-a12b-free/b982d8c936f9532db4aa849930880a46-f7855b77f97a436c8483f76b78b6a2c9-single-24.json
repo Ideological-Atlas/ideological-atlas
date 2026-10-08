@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El partido mantuvo una posición equilibrada en asuntos de soberanía y relaciones internacionales, apoyando tanto la cooperación con el Estado español como la defensa de intereses catalanes sin adoptar posturas expansionistas ni de sumisión total, como se observa en su participación en gobiernos de coalición y pactos como el del Majestic.",
+      "justification_en": "The party maintained a balanced stance on sovereignty and international relations, supporting both cooperation with the Spanish state and the defense of Catalan interests without adopting expansionist or fully submissive positions, as seen in its participation in coalition governments and pacts such as the Majestic Pact.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

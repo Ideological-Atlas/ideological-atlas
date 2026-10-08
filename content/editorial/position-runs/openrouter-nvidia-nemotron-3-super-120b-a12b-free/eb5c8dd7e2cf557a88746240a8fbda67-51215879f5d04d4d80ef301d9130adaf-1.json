@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El partido no ha expresado una posición explícita sobre la abolición o libertad del turismo en su ideología declarada ni en sus programas políticos conocidos, por lo que se infiere una postura neutral basada en su enfoque general de progresismo y autonomía cultural, sin indicios de apoyo a extremos en este eje.",
+      "justification_en": "The party has not expressed an explicit position on the abolition or freedom of tourism in its declared ideology or known political programs, so a neutral stance is inferred based on its general progressivism and cultural autonomy focus, without evidence of support for extremes on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y defiende la protección de derechos sociales y colectivos, lo que sugiere una preferencia por garantías legales reforzadas en lugar de acuerdos contractuales, especialmente en contextos de servicios públicos y laborales, aunque su pragmatismo en coaliciones limita la intensidad de esta posición.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and defends the protection of social and collective rights, suggesting a preference for reinforced legal guarantees over contractual agreements, particularly in public and labor services, although its pragmatism in coalitions limits the intensity of this stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoya un modelo económico equilibrado que valora tanto el sector servicios como la industria, promoviendo el desarrollo sostenible y la diversificación económica dentro del marco de la Unión Europea, sin apostar por el desmantelamiento del turismo ni por una dependencia total del sector servicios, lo que indica una leve inclinación hacia este último.",
+      "justification_en": "The party supports a balanced economic model that values both the service sector and industry, promoting sustainable development and economic diversification within the European Union framework, without advocating for the dismantling of tourism or total dependence on the service sector, indicating a slight inclination toward the latter.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

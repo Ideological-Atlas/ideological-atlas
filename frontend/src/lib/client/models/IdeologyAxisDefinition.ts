@@ -12,4 +12,8 @@ export type IdeologyAxisDefinition = {
    * If true, the value is irrelevant/indifferent.
    */
   is_indifferent?: boolean;
+  /**
+   * Explanation of why the ideology takes this position.
+   */
+  justification?: string | null;
 };

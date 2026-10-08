@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y ha formado parte de gobiernos de coalición que impulsaron políticas de vivienda públicas y reguladas, como su participación en el Departamento de Ordenación del Territorio, Vivienda y Medio Ambiente en el Gobierno Vasco, lo que indica una preferencia por la intervención en el mercado inmobiliario para garantizar el acceso a la vivienda.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and has been part of coalition governments that promoted public and regulated housing policies, such as its role in the Department of Territorial Planning, Housing and Environment in the Basque Government, indicating a preference for market intervention to ensure housing access.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoya políticas de innovación tecnológica accesible y ha promovido la transferencia de conocimiento desde las universidades, lo que sugiere una inclinación hacia facilitar el acceso a la reparación y el uso de tecnología, en contraste con protecciones intelectuales estrictas que limitarían dicho acceso.",
+      "justification_en": "The party supports accessible technological innovation policies and has promoted knowledge transfer from universities, suggesting an inclination toward facilitating repair and technology use, in contrast to strict intellectual property protections that would limit such access.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No hay evidencia en el material proporcionado sobre la posición de Eusko Alkartasuna respecto al uso de sistemas de medida. Como partido socialdemócrata europeo que opera en contextos donde el sistema métrico es estándar, se infiere una postura neutral o pragmática sin compromiso ideológico claro en este eje.",
+      "justification_en": "There is no evidence in the provided material regarding Eusko Alkartasuna's position on measurement systems. As a European social-democratic party operating in contexts where the metric system is standard, a neutral or pragmatic stance is inferred without clear ideological commitment on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y ha apoyado iniciativas como el Pacto de Ajuria Enea por la paz y contra el terrorismo, lo que refleja una actitud crítica hacia actividades que puedan estar vinculadas a daños sociales o adictivos, incluyendo el juego, aunque sin una prohibición absoluta explícita en su programa.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and has supported initiatives like the Ajuria Enea Pact for peace and against terrorism, reflecting a critical attitude toward activities potentially linked to social harm or addiction, including gambling, although without an explicit absolute prohibition in its programme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido prioriza la protección social y los derechos laborales sobre garantías absolutas de productos, como se refleja en su enfoque en políticas de bienestar y seguridad social durante su participación en gobiernos, indicando una preferencia por marcos contractuales realistas plutôt que garantías vitalicias que podrían afectar la viabilidad económica.",
+      "justification_en": "The party prioritises social protection and labour rights over absolute product warranties, as reflected in its focus on welfare and social security policies during government participation, indicating a preference for realistic contractual frameworks rather than lifetime warranties that could affect economic viability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha apoyado regulaciones para limitar prácticas comerciales abusivas y ha promovido la transparencia en las instituciones, lo que sugiere una disposición favorable a restringir el telemarketing no solicitado como forma de proteger la privacidad y el bienestar ciudadano, sin llegar a una prohibición total absoluta.",
+      "justification_en": "Eusko Alkartasuna has supported regulations to limit abusive commercial practices and promoted transparency in institutions, suggesting a favourable disposition to restrict unsolicited telemarketing as a way to protect citizen privacy and well-being, without advocating an absolute total ban.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido ha defendido políticas de salud pública y transparencia en la información al consumidor, como parte de su agenda socialdemócrata, lo que indica un apoyo claro al etiquetado nutricional obligatorio para facilitar elecciones saludables y prevenir enfermedades, alineado con su enfoque en bienestar social.",
+      "justification_en": "The party has advocated for public health policies and consumer information transparency as part of its social-democratic agenda, indicating clear support for mandatory nutritional labelling to facilitate healthy choices and prevent disease, aligned with its social welfare focus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha promovido políticas de medio ambiente y sostenibilidad, incluyendo en su gestión del Departamento de Ordenación del Territorio, Vivienda y Medio Ambiente, lo que sugiere una postura crítica hacia la obsolescencia programada como práctica que genera residuos y contradice los principios de desarrollo sostenible que defiende.",
+      "justification_en": "Eusko Alkartasuna has promoted environmental and sustainability policies, including in its management of the Department of Territorial Planning, Housing and Environment, suggesting a critical stance toward planned obsolescence as a practice that generates waste and contradicts the sustainable development principles it upholds.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "profile_uuid": "84491baa976b5fdda0535dc6c817f98c",
+  "entity_uuid": "ef3aa1b39b6e4cf3b473ae8d96db12ae",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 34,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La gestión democrática de una cooperativa organiza la participación de sus socios, pero no establece si las prestaciones sociales deben condicionarse al empleo. La diversidad de modelos cooperativos deja abierta la relación entre ayuda mutua y protección sin condiciones, por lo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "Democratic cooperative management gives members a role in the enterprise, but it does not establish whether social benefits should depend on employment. Cooperative models vary in how they relate mutual aid to unconditional protection, so documentary uncertainty is broad on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El movimiento cooperativo descrito se ocupa de organizar empresas y atender necesidades comunes; el material no vincula esos fines con ayudas por nacimiento. No se puede inferir una política natalista concreta, así que queda una incertidumbre amplia y equilibrada.",
+      "justification_en": "The cooperative movement described concerns business organisation and meeting shared needs; the material does not connect those aims to birth grants. A specific pronatalist policy cannot be inferred, leaving broad and balanced uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -12,
+      "margin_left": 27,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La prioridad cooperativa de atender necesidades comunes puede ser compatible con proteger el poder adquisitivo de las pensiones, aunque el material no menciona su actualización ni una regla británica concreta. La inferencia es débil y la incertidumbre es algo mayor hacia la actualización ligada a precios.",
+      "justification_en": "The cooperative priority of meeting shared needs can fit with protecting pension purchasing power, although the material says nothing about uprating or a specific British rule. This is a weak inference, with slightly greater uncertainty toward price-linked uprating.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -24,
+      "margin_left": 29,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La orientación a repartir beneficios de forma equitativa puede favorecer que las pensiones mantengan su valor material, pero no determina si deben crecer por encima de los precios. La evidencia no aborda esta política y deja mayor incertidumbre hacia el crecimiento real.",
+      "justification_en": "The aim of distributing benefits equitably may support preserving pensioners’ material standard of living, but it does not determine whether pensions should outpace prices. The evidence does not address this policy, leaving greater uncertainty toward real growth.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -17,
+      "margin_left": 31,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La organización cooperativa puede dar voz a quienes usan sus servicios y atender necesidades comunes, lo que ofrece una razón indirecta para valorar garantías al consumidor. El material no especifica si deben ser legales o contractuales, por lo que la incertidumbre es amplia.",
+      "justification_en": "Cooperative organisation can give service users a voice and address shared needs, which offers an indirect reason to value consumer guarantees. The material does not specify whether these should be set by law or contract, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La gestión democrática y la cooperación económica no fijan una postura sobre regímenes jurídicos específicos para la violencia de pareja. El material no trata la protección por sexo ni esta cuestión social, así que cualquier inferencia sería muy incierta y equilibrada.",
+      "justification_en": "Democratic management and economic cooperation do not establish a position on specific legal regimes for intimate partner violence. The material does not discuss sex-specific protection or this social issue, so any inference would be highly uncertain and balanced.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 23,
+      "margin_left": 34,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La gestión por los miembros y la satisfacción de necesidades comunes pueden ser compatibles con garantías procesales para quienes afrontan un desalojo. El material no trata la vivienda ocupada ni los procedimientos judiciales, de modo que la preferencia inferida es débil y tiene amplio margen.",
+      "justification_en": "Member management and the provision for shared needs can be compatible with due process for people facing eviction. The material does not address occupied housing or court procedures, so the inferred preference is weak and has a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 25,
+      "margin_left": 36,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material vincula el cooperativismo con movimientos laborales y sociales, pero no documenta una posición sobre el equipo policial usado en manifestaciones. Esa relación histórica permite solo una inferencia débil hacia limitar medios de dispersión, con incertidumbre amplia.",
+      "justification_en": "The material links cooperativism with labour and social movements, but documents no position on police equipment used at demonstrations. That historical association supports only a weak inference toward restricting dispersal tools, with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 21,
+      "margin_left": 32,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La tradición de gestión democrática concede importancia a que quienes ejercen poder respondan ante las personas afectadas, aunque el ejemplo descrito se refiere a empresas y no a agentes públicos. La analogía es limitada y deja incertidumbre amplia sobre responsabilidad civil personal.",
+      "justification_en": "The tradition of democratic management values decision-makers being answerable to those affected, although the example described concerns businesses rather than public officers. The analogy is limited and leaves broad uncertainty about personal civil liability.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 38,
+      "margin_left": 35,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "El principio cooperativo de gestión democrática respalda dar voz a los miembros en las decisiones colectivas, lo que ofrece una analogía favorable a la selección electoral del ejecutivo. La evidencia se refiere a empresas, no a gobiernos, por lo que la incertidumbre sigue siendo considerable.",
+      "justification_en": "The cooperative principle of democratic management supports giving members a voice in collective decisions, offering an analogy in favour of electing an executive. The evidence concerns enterprises rather than governments, so uncertainty remains substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 31,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La participación democrática de los socios no determina qué edad debe fijarse para votar en elecciones públicas. El material no aborda edad, ciudadanía política ni derechos electorales, así que no permite una inferencia direccional y el margen es amplio en ambos sentidos.",
+      "justification_en": "Democratic participation by cooperative members does not determine the voting age in public elections. The material does not address age, political citizenship, or electoral rights, so it supports no directional inference and uncertainty is broad on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 22,
+      "margin_left": 36,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La cooperación empresarial busca responder a necesidades comunes, pero no prescribe una respuesta presupuestaria estatal ante las recesiones. Puede ser compatible con apoyo público a la actividad económica, aunque el material no lo declara y la incertidumbre hacia ambos polos es amplia.",
+      "justification_en": "Cooperative enterprise aims to respond to shared needs, but it does not prescribe a state budget response to recessions. Public support for economic activity may be compatible with that aim, although the material does not state this and uncertainty toward both poles is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -12,
+      "margin_left": 32,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La búsqueda de una distribución más equitativa de beneficios puede sugerir cautela ante la exención de ingresos por alquiler, pero el material no expone una política fiscal sobre rentas inmobiliarias. La inferencia es tenue y la incertidumbre es mayor hacia la exención.",
+      "justification_en": "The pursuit of a more equitable distribution of benefits may suggest caution about exempting rental income, but the material gives no tax policy on property rents. The inference is slight, with greater uncertainty toward exemption.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -29,
+      "margin_left": 35,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "El cooperativismo descrito distribuye los beneficios entre quienes participan y no prioriza a accionistas externos, lo que puede ser compatible con gravar beneficios empresariales. No se formula una postura sobre tipos impositivos ni exenciones, así que la incertidumbre es amplia.",
+      "justification_en": "The cooperativism described distributes benefits among participants rather than prioritising outside shareholders, which can fit with taxing business profits. It states no position on tax rates or exemptions, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La organización democrática de empresas y la cooperación entre sus miembros no determinan el futuro político del Sáhara Occidental. El material no trata soberanía, autonomía ni autodeterminación territorial, por lo que no permite una inferencia y la incertidumbre es equilibrada.",
+      "justification_en": "Democratic enterprise and cooperation among members do not determine the political future of Western Sahara. The material does not address sovereignty, autonomy, or territorial self-determination, so it supports no inference and uncertainty is balanced.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": -8,
+      "margin_left": 32,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El cooperativismo organiza actividades económicas mediante propiedad y gestión compartidas, pero el material no menciona el deporte ni su financiación. No hay base para atribuir una preferencia clara entre fondos públicos y privados, por lo que el margen es amplio y casi simétrico.",
+      "justification_en": "Cooperativism organises economic activity through shared ownership and management, but the material does not mention sport or its funding. There is no basis for assigning a clear preference between public and private funding, leaving a broad, nearly balanced margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 33,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "La pertenencia a una cooperativa se define por la participación en una organización económica, no por criterios de nacionalidad. El material no aborda ciudadanía, nacimiento en el territorio ni ascendencia, de modo que no permite inferir una postura y el margen es amplio.",
+      "justification_en": "Membership in a cooperative is defined by participation in an economic organisation, not by nationality criteria. The material does not address citizenship, birth in the territory, or ancestry, so it supports no position and the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 33,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "La gestión compartida de una empresa no indica qué lengua debe priorizar la enseñanza. El material no menciona políticas lingüísticas, educación ni relaciones entre lenguas regionales y estatales, por lo que cualquier posición sería especulativa y la incertidumbre es equilibrada.",
+      "justification_en": "Shared management of an enterprise says nothing about which language education should prioritise. The material does not mention language policy, schooling, or relations between regional and state languages, so any position would be speculative and uncertainty is balanced.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -21,
+      "margin_left": 31,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La finalidad de satisfacer necesidades comunes puede ser compatible con que la atención sanitaria no dependa de la capacidad de pago en cada consulta. Sin embargo, el material no habla de sanidad ni de copagos, por lo que la inclinación inferida es débil y la incertidumbre amplia.",
+      "justification_en": "The aim of meeting shared needs can fit with healthcare access not depending on ability to pay at each visit. However, the material says nothing about healthcare or co-payments, so the inferred lean is weak and uncertainty broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -29,
+      "margin_left": 34,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La gestión democrática reconoce voz a los miembros de una cooperativa, y el modelo descrito busca repartir beneficios de forma equitativa. Esos rasgos son compatibles con la igualdad jurídica, pero el material no trata derechos de minorías, así que la inferencia conserva incertidumbre.",
+      "justification_en": "Democratic management gives cooperative members a voice, and the model described seeks an equitable distribution of benefits. These traits are compatible with legal equality, but the material does not discuss minority rights, so the inference remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": -9,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La participación de los miembros en decisiones económicas no establece una postura sobre el cambio de género en el registro civil ni sobre requisitos médicos. Como el material no aborda identidad o documentación personal, no cabe una inferencia firme y el margen es amplio.",
+      "justification_en": "Member participation in economic decisions does not establish a position on gender changes in civil registration or medical requirements. Since the material does not address identity or personal documentation, no firm inference is possible and the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 19,
+      "margin_left": 34,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La cooperación entre socios y la atención a necesidades comunes pueden ser compatibles con un deber de trato no discriminatorio en servicios abiertos al público. El material no formula reglas para proveedores ni aborda discriminación, por lo que la inclinación es débil y conserva amplio margen.",
+      "justification_en": "Cooperation among members and attention to shared needs can fit with a duty not to discriminate in services offered to the public. The material states no rules for providers and does not discuss discrimination, so the lean is weak and retains a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_cooperative_movement"
+      ]
+    }
+  }
+}

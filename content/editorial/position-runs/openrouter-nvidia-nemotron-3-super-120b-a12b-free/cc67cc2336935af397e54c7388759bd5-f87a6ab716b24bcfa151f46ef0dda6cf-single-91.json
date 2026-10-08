@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas restrictivas al consumo de tabaco en espacios públicos, alineándose con normativas estatales y europeas de salud pública, aunque sin promover una prohibición total. Su enfoque equilibra regulación con respeto a libertades individuales y actividad económica relacionada, evitando posiciones extremistas en ambos sentidos.",
+      "justification_en": "The Canarian Coalition has supported restrictive measures on tobacco consumption in public spaces, aligning with state and European public health regulations, without advocating a total ban. Its approach balances regulation with respect for individual freedoms and related economic activity, avoiding extremist positions on either side.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

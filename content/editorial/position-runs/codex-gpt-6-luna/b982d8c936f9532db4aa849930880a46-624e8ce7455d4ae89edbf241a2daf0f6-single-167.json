@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e6af563515124b20b1858039240091ad": {
+      "value": 12,
+      "margin_left": 35,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "CDC se definía como nacionalista catalana y liberal, y se describía como una formación transversal; su alianza incluía a la democristiana Unión Democrática de Cataluña. Ese entorno partidista permite inferir solo una inclinación leve hacia la familia nuclear tradicional, no una postura declarada sobre familias multiparentales. La falta de evidencia específica deja amplio margen de incertidumbre, especialmente hacia el polo tradicional.",
+      "justification_en": "CDC was described as Catalan nationalist and liberal, and as a broad-based party; its alliance included the Christian democratic Democratic Union of Catalonia. That political context supports only a slight inference toward the traditional nuclear family, not a declared position on multi-parent families. The absence of specific evidence leaves wide uncertainty, particularly toward the traditional pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

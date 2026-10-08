@@ -1,0 +1,33 @@
+{
+  "uuid": "1b8bac10f22f5b8b99006e059dcee12d",
+  "language": "en",
+  "title": "Nazi Germany",
+  "expected": "regime",
+  "checked": "2026-09-14",
+  "status": "verified",
+  "wikidata_id": "Q7318",
+  "wikipedia_urls": {
+    "en": "https://en.wikipedia.org/wiki/Nazi_Germany",
+    "es": "https://es.wikipedia.org/wiki/Alemania_nazi"
+  },
+  "canonical_title": "Nazi Germany",
+  "canonical_url": "https://en.wikipedia.org/wiki/Nazi_Germany",
+  "descriptions": {
+    "es": {
+      "language": "es",
+      "value": "Alemania de 1933 a 1945 bajo el control del Partido Nazi"
+    },
+    "en": {
+      "language": "en",
+      "value": "Germany from 1933 to 1945 while under control of the Nazi Party"
+    }
+  },
+  "pageimage": "Flag_of_Germany_(1935–1945).svg",
+  "revision": 1372368308,
+  "classes": [
+    "Q11514315",
+    "Q3024240",
+    "Q3624078",
+    "Q317"
+  ]
+}

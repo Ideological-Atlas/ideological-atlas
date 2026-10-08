@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante su etapa en la federación Convergència i Unió, el partido apoyó gobiernos socialistas que desarrollaron el Estado autonómico y la financiación autonómica, indicando una disposición a aceptar intervenciones económicas públicas para el fortalecimiento de las instituciones catalanas. Sin embargo, también respaldó medidas liberalizadoras y de control presupuestario del Gobierno de José María Aznar, lo que muestra una postura moderada que no rechaza totalmente la ayuda estatal pero sí enfatiza la responsabilidad fiscal y la autonomía financiera. Esta combinación de apoyos a políticas de gasto público estructural y a reformas de austeridad sitúa al partido en una posición intermedia leaning hacia la izquierda en el eje, sin llegar a extremos de ayuda perpetua ni de eliminación total de ayudas.",
+      "justification_en": "During its time in the Convergència i Unió federation, the party supported socialist governments that developed the autonomous state and autonomous financing, indicating a willingness to accept public economic interventions to strengthen Catalan institutions. However, it also backed liberalizing and budget control measures under José María Aznar’s government, showing a moderate stance that does not wholly reject state aid but emphasizes fiscal responsibility and financial autonomy. This combination of support for structural public spending policies and austerity reforms places the party in an intermediate position leaning left on the axis, without reaching extremes of perpetual aid or total elimination of assistance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

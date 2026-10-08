@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democràtica de Cataluña mantuvo una posición moderada respecto a la financiación universitaria, favoreciendo un equilibrio entre acceso público y sostenibilidad financiera. Durante su etapa en el gobierno de Cataluña (1980-2003 y 2010-2015), el partido apoyó incrementos progresivos en la financiación pública de las universidades sin abolir completamente las tasas, buscando un modelo mixto que garantizara equidad sin comprometer la calidad. Esto se reflejó en acuerdos de financiación autonómica y en su participación en gobiernos estatales que promovieron reformas educativas graduales. La evidencia no indica una defensa explícita de la gratuidad total ni de la liberalización completa de las matrículas, sino una postura intermedia y pragmática, acorde con su ideología liberal y nacionalista moderada en la mayor parte de su historia.",
+      "justification_en": "Democratic Convergence of Catalonia maintained a moderate stance on university funding, favoring a balance between public access and financial sustainability. During its time in government in Catalonia (1980–2003 and 2010–2015), the party supported progressive increases in public university funding without abolishing tuition entirely, seeking a mixed model that ensured equity without compromising quality. This was reflected in autonomy financing agreements and its participation in state governments that promoted gradual educational reforms. The evidence does not show explicit support for full tuition abolition nor complete liberalization of fees, but rather an intermediate, pragmatic position consistent with its liberal and moderate nationalist ideology for most of its history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza política de izquierda y nacionalista gallega, la entidad se sitúa previsiblemente en la defensa de los servicios públicos y en la oposición a la privatización de patentes o sectores estratégicos sanitarios, priorizando el acceso universal frente a la lógica del beneficio mercantil, lo que justifica una posición moderadamente inclinada hacia el polo de la abolición o limitación de monopolios privados en sanidad, según se deduce de su trayectoria socialista y anticapitalista en el periodo considerado.",
+      "justification_en": "As a left-wing and Galician nationalist political force, the entity is predictably positioned in defense of public services and in opposition to the privatization of patents or strategic health sectors, prioritizing universal access over mercantile logic, which justifies a moderately inclined position towards limiting private monopolies in healthcare, as inferred from its socialist and anti-capitalist trajectory in the considered period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad fundamenta su acción política en la defensa irrestricta de los servicios públicos y el rechazo frontal a las políticas de privatización de la sanidad, abogando históricamente por un sistema exclusivamente público y de gestión directa para garantizar la cobertura universal en el ámbito autonómico gallego, lo que justifica una puntuación muy negativa y cercana al extremo de la gestión pública.",
+      "justification_en": "The entity bases its political action on the unreserved defense of public services and categorical rejection of healthcare privatization policies, historically advocating for an exclusively public and directly managed system to guarantee universal coverage in the Galician regional sphere, which justifies a very negative score close to the public management extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -22,
+      "margin_left": 35,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo identitario y su ubicación en la extrema derecha permiten inferir cierta inclinación a rechazar ventajas fiscales reservadas a residentes extranjeros, en favor de un trato ligado a la comunidad nacional. No consta una postura del partido sobre el régimen Non-Dom, por lo que la inferencia es débil y el margen es amplio, especialmente hacia la expansión del régimen.",
+      "justification_en": "Its identitarian nationalism and far-right position suggest some inclination to reject tax advantages reserved for foreign residents in favour of treatment tied to the national community. No party position on Non-Dom status is documented, so this inference is weak and the margin is broad, especially toward expanding the regime.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

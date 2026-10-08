@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se posiciona como un partido centrista y de centro-derecha según su descripción en fuentes verificables, lo que indica una preferencia por políticas de mercado y eficiencia económica dentro del marco español y europeo, sin intervenciones estatales forzosas en la industria. Su enfoque en la autonomía financiera y la compensación por la lejanía del continente refleja una orientación hacia la eficiencia global y la atracción de inversión, más que hacia la sustitución de importaciones mediante intervención estatal. No hay evidencia de que apoye políticas de reindustrialización forzosa o proteccionismo industrial.",
+      "justification_en": "The Canarian Coalition is described as a centrist and centre-right party in reliable sources, indicating a preference for market-oriented policies and economic efficiency within the Spanish and European framework, without forced state intervention in industry. Its focus on financial autonomy and compensation for insularity reflects an orientation toward global efficiency and investment attraction, rather than import substitution through state intervention. There is no evidence supporting forced reindustrialization or protectionist industrial policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

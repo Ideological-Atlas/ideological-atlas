@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": 15,
+      "margin_left": 25,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS se definió como un partido centrista y liberal, con raíces en la tradición reformista de la UCD y una base social moderada. Aunque inicialmente mantuvo una postura de equidistancia entre el PSOE y el PP, desde finales de los ochenta empezó a establecer acuerdos de gobierno con el Partido Popular, especialmente en ayuntamientos como el de Madrid, lo que indica una inclinación hacia el conservadurismo sin abandonar completamente su identidad centrista. Este giro fue criticado internamente por sectores más progresistas, lo que refleja una tensión interna pero no una conversión ideológica completa.",
+      "justification_en": "The CDS defined itself as a centrist and liberal party, rooted in the reformist tradition of the UCD and with a moderate social base. Although it initially maintained an equidistant stance between the PSOE and the PP, from the late eighties it began forming government agreements with the People's Party, particularly in municipalities like Madrid, indicating a lean toward conservatism without fully abandoning its centrist identity. This shift was internally criticized by more progressive sectors, reflecting internal tension but not a full ideological conversion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

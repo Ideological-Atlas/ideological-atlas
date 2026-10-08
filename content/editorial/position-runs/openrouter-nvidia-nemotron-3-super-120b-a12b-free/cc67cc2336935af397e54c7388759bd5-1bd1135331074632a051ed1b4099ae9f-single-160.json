@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e8a2e2a0de5c490399e5d78f289c51d4": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas de intervención estatal en asuntos laborales, como su respaldo a la reforma laboral de 2012 que mantuvo elementos de negociación colectiva sectorial, y su participación en gobiernos que pactaron con sindicatos para acuerdos sectoriales en turismo y agricultura, sectores clave en Canarias, lo que indica una preferencia por mecanismos colectivos sobre la negociación individual pura.",
+      "justification_en": "Canarian Coalition has supported state intervention in labor affairs, such as its backing of the 2012 labor reform that retained sectoral collective bargaining elements, and its participation in governments that negotiated sectoral agreements with unions in key sectors like tourism and agriculture, indicating a preference for collective mechanisms over pure individual negotiation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

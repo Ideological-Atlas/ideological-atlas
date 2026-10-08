@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La información disponible sitúa al partido en la extrema derecha y el nacionalismo identitario, pero no documenta una postura sobre el patrón oro, el dinero fiduciario ni la política monetaria. Esos rasgos no permiten inferir una preferencia concreta; por ello, la posición queda cerca del centro y el margen es amplio en ambos sentidos.",
+      "justification_en": "The available information places the party on the far right and within identity nationalism, but does not document a position on the gold standard, fiat money, or monetary policy. Those traits do not establish a specific preference, so the position stays near the centre, with a wide margin in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

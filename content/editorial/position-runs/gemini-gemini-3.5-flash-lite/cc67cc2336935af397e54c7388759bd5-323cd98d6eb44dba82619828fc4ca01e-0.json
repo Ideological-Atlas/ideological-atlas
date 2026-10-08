@@ -1,0 +1,76 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "el material factual y los documentos oficiales disponibles de la entidad no detallan posturas concretas sobre las modalidades de tenencia en la vivienda publica, por lo que se asigna una posicion neutral derivada de su posicionamiento general centrista y autonomista. el margen refleja la alta incertidumbre derivada de la falta de precision documental especifica sobre este debate politico.",
+      "justification_en": "the factual material and available official documents of the entity do not detail specific stances on public housing tenure modalities, leading to a neutral position derived from its general centrist and autonomist stance. the margin reflects high uncertainty due to the lack of specific documentary precision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": 15,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "como federacion de partidos de caracter insularista y de centro, la organizacion ha gestionado y participado en administraciones que han combinado la titularidad publica con la colaboracion privada y la aplicacion de tasas o convenios especificos debido a la insularidad, sin rechazar totalmente los modelos mixtos de gestion. el margen cubre las diversas sensibilidades territoriales dentro de la federacion.",
+      "justification_en": "as an insularist and centrist federation of parties, the organization has managed and participated in administrations that combined public ownership with private collaboration and specific agreements due to insularity, without entirely rejecting mixed management models. the margin covers internal territorial sensitivities.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 25,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "la formacion politica ha defendido historicamente la ordenacion del territorio y la singularidad medioambiental insular frente a la presion demografica y turistica, abogando por un grado de proteccion del suelo, aunque con matices segun las necesidades de desarrollo economico local. el margen refleja la tension interna entre el conservacionismo insular y el impulso a infraestructuras turisticas.",
+      "justification_en": "the political formation has historically defended territorial planning and insular environmental uniqueness against demographic and touristic pressure, advocating for a degree of land protection, albeit with nuances based on local economic development needs. the margin reflects internal tension.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 60,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "dada su condicion de entidad de ambito exclusivamente canario, el desarrollo ferroviario se centra de manera ineludible en trenes insulares de cercanias y media distancia para conectar las principales comarcas de las islas, siendo inaplicable cualquier prioridad a la red de alta velocidad peninsular. el margen contempla diferencias menores en la planificacion tecnica insular.",
+      "justification_en": "given its exclusively canarian scope, rail development focuses inevitably on insular commuter and medium-distance trains to connect main regions of the islands, making any priority for the peninsular high-speed network inapplicable. the margin allows for minor differences in technical planning.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "el proyecto mencionado afecta al territorio britanico y es completamente ajeno al ambito de actuacion y a los debates parlamentarios de una formacion regionalista centrada en las islas, por lo que se adopta una postura neutral basada en la irrelevancia del tema para la organizacion. el margen de incertidumbre es absoluto al tratarse de un asunto exterior.",
+      "justification_en": "the mentioned project affects british territory and is completely outside the scope of action and parliamentary debates of a regionalist formation focused on the islands, thus adopting a neutral stance due to the issue's irrelevance to the organization. the uncertainty margin is absolute.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": -20,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "documented",
+      "justification_es": "como fuerza autonomista y descentralizadora, defiende la gestion de los recursos y la ordenacion territorial desde las propias instituciones insulares y autonómicas frente a la planificacion estatal centralizada, apostando por el autogobierno en esta materia. el margen abarca los diferentes enfoques de las agrupaciones insulares.",
+      "justification_en": "as an autonomist and decentralizing force, it defends the management of resources and territorial planning by island and regional institutions rather than centralized state planning, supporting self-government in this area. the margin covers the diverse approaches of island groupings.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria"
+      ]
+    }
+  }
+}

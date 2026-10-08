@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d33a475476e45198421068c4a89de0d": {
+      "value": 65,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya políticas de vivienda que combinan intervención pública con participación del mercado privado, priorizando el acceso a vivienda digna mediante ayudas al alquiler y rehabilitación de patrimonio existente, sin apostar por un modelo de vivienda pública masiva como el de Viena ni por una total desregulación del mercado, como se desprende de su enfoque equilibrado en materia de bienestar social y desarrollo sostenible en las islas.",
+      "justification_en": "The Canarian Coalition supports housing policies that combine public intervention with private market participation, prioritizing access to decent housing through rental aid and rehabilitation of existing heritage, without advocating for a massive public housing model like Vienna’s or total market deregulation, as reflected in its balanced approach to social welfare and sustainable development in the islands.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

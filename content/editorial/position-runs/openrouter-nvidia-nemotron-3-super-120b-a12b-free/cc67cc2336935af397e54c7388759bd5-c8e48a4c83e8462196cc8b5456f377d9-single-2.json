@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas de intervención estatal para corregir desequilibrios estructurales en Canarias, como la creación de un sistema fiscal propio y leyes compensatorias por la lejanía al continente, lo que refleja un enfoque intervencionista moderado. Aunque defiende la autonomía financiera y la gestión de recursos insulares, no rechaza el mercado, sino que busca corregir sus fallos mediante acción pública. Esta posición se mantiene a lo largo de su historial de gobierno, donde ha negociado con el Estado recursos adicionales a cambio de apoyo parlamentario, indicando una preferencia por la intervención selectiva y pactada, no por el laissez-faire ni por el estatismo radical.",
+      "justification_en": "The Canarian Coalition supports state intervention to address structural imbalances in the Canary Islands, such as the creation of a fiscal autonomy system and compensatory laws for the islands' distance from the mainland, reflecting a moderate interventionist stance. While it defends financial autonomy and insular resource management, it does not reject the market but seeks to correct its failures through public action. This position is consistent throughout its governance history, where it has negotiated with the State for additional resources in exchange for parliamentary support, indicating a preference for selective and agreed-upon intervention, not laissez-faire nor radical statism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

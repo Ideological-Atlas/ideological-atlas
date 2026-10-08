@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Izquierda Unida se define formalmente como socialista, anticapitalista y defensora de la intervención pública en la economía, oponiéndose a las tesis neoliberales de reducción del sector público y abogando por un papel activo del Estado en la garantía de derechos sociales y laborales. Esta postura se sitúa claramente en el polo de la intervención estatal frente al desmantelamiento de lo público. El margen de incertidumbre refleja que, aunque históricamente anticapitalista, la coalición ha participado en gobiernos de coalición recientes aceptando marcos presupuestarios condicionados por la Unión Europea.",
+      "justification_en": "United Left is formally defined as socialist, anti-capitalist, and supportive of public intervention in the economy, opposing neoliberal views on shrinking the public sector and advocating for an active state role in securing social and labor rights. This stance places the organization firmly towards the state intervention pole. The margin reflects that while historically anti-capitalist, the coalition has recently participated in coalition governments accepting European-constrained budgetary frameworks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "En su dimensión fundacional e histórica, la coalición ha mostrado una posición marcadamente crítica con la globalización económica neoliberal, los tratados de libre comercio desregulados y ciertas estructuras supranacionales como la OTAN, lo que la aproxima hacia posturas de soberanía y menor apertura irrestricta a los mercados globales. El margen contempla la evolución pragmática hacia una integración en coaliciones gubernamentales de carácter europeísta moderado durante su etapa institucional reciente.",
+      "justification_en": "Since its foundational period, the coalition has expressed strong criticism toward neoliberal economic globalization, deregulated free trade agreements, and supranational structures such as NATO, moving it closer to sovereignty positions rather than uncritical global market openness. The margin accounts for its pragmatic evolution toward moderate pro-European governmental coalitions in its recent institutional phase.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "No consta en el material factual una postura oficial detallada, específica ni recurrente de la federación sobre el futuro político del territorio saharaui que permita situarla con precisión unívoca en este eje concreto. Por ello, ante la ausencia de declaraciones explícitas sobre las opciones de soberanía o referéndum, se asigna una posición neutral y centrada con un amplio margen de incertidumbre basado en la falta de centralidad de este asunto en su discurso programático nacionalista canario.",
+      "justification_en": "The provided material does not contain a detailed, specific, or recurring official stance from the federation regarding the political future of the Sahrawi territory that would allow positioning it with unambiguous precision on this specific axis. Therefore, given the absence of explicit statements on sovereignty or referendum options, a neutral and centered position is assigned with a broad margin of uncertainty based on the lack of centrality of this issue in its Canarian nationalist programmatic discourse.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "effdf6b2e75146079f6c9bfe1b2a3cd7": {
+      "value": 25,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La organización muestra una orientación general hacia la participación en las instituciones estatales españolas y de la Unión Europea, negociando de forma pragmática acuerdos de gobernabilidad a cambio de recursos y competencias para las islas, lo que se aleja de cualquier deriva aislacionista y se inclina moderadamente hacia la interlocución exterior. El margen refleja la variabilidad táctica de sus apoyos parlamentarios y su enfoque eminentemente regional.",
+      "justification_en": "The organization shows a general orientation towards participation in Spanish state and European Union institutions, pragmatically negotiating governability agreements in exchange for resources and powers for the islands, moving away from any isolationist drift and leaning moderately towards external dialogue. The margin reflects the tactical variability of its parliamentary support and its eminently regional focus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "fc14152c80f849e1a9d19aa981d61b10": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido defiende explícitamente una clara vocación europea y participa activamente en formaciones europeístas como el Partido Demócrata Europeo, rechazando cualquier planteamiento de salida de la Unión Europea y apostando por la integración y el aprovechamiento de su marco comunitario. El margen estrecho responde a la total ausencia de ambigüedad en su defensa de la pertenencia a la Unión.",
+      "justification_en": "The party explicitly defends a clear European vocation and actively participates in pro-European formations such the European Democratic Party, rejecting any proposal to leave the European Union and betting on integration and the use of its community framework. The narrow margin corresponds to the total absence of ambiguity in its defense of EU membership.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

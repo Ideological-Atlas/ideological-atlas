@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como un partido ecologista y defensor del medio ambiente, con una postura favorable a la protección de los espacios naturales frente al desarrollo urbanístico excesivo, como se refleja en su participación en coaliciones que promueven políticas sostenibles y su oposición a proyectos de especulación inmobiliaria en zonas sensibles.",
+      "justification_en": "Eusko Alkartasuna defines itself as an ecologist party defending the environment, favoring protection of natural spaces over excessive urban development, as reflected in its participation in coalitions promoting sustainable policies and opposition to real estate speculation in sensitive areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido considera la contaminación como un problema grave que requiere medidas restrictivas y preventivas, alineándose con posturas que ven incluso niveles mínimos de contaminación como inaceptables, especialmente en el contexto de su defensa del medio ambiente y la salud pública en el País Vasco.",
+      "justification_en": "The party considers pollution a serious problem requiring restrictive and preventive measures, aligning with views that even minimal pollution levels are unacceptable, especially in the context of its defense of the environment and public health in the Basque Country.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha mostrado una postura crítica hacia la energía nuclear, favoreciendo alternativas renovables y sostenibles, aunque sin llegar a prohibirla totalmente, lo que sitúa su posición en el lado izquierdo del eje pero sin el extremo máximo.",
+      "justification_en": "Eusko Alkartasuna has shown a critical stance toward nuclear energy, favoring renewable and sustainable alternatives, although without advocating a total ban, placing its position on the left side of the axis but not at the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Aunque el partido defiende valores progresistas y de derechos, no hay evidencia explícita en el material proporcionado sobre una postura concreta respecto a los derechos animales equiparables a los humanos; se infiere una tendencia progresista basada en su ideología general de izquierda y respeto por la vida, pero sin declaración específica.",
+      "justification_en": "Although the party defends progressive values and rights, there is no explicit evidence in the provided material about a concrete stance on animal rights comparable to human rights; a progressive tendency is inferred from its general left-wing ideology and respect for life, but without a specific declaration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoya medidas para reducir la dependencia de los vehículos de combustión, promoviendo el transporte público, la bicicleta y la movilidad sostenible, aunque no aboga por una prohibición absoluta, lo que indica una posición restrictiva pero moderada en favor de alternativas menos contaminantes.",
+      "justification_en": "The party supports measures to reduce dependence on combustion vehicles, promoting public transport, cycling, and sustainable mobility, although it does not advocate an absolute ban, indicating a restrictive but moderate position in favor of less polluting alternatives.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Eusko Alkartasuna no ha expresado explícitamente una postura a favor del decrecimiento económico planificado; su enfoque se centra más en la justicia social y el desarrollo sostenible dentro de un marco de crecimiento regulado, por lo que se infiere una posición ligeramente inclinada hacia la sostenibilidad sin endorsar el decrecimiento como objetivo principal.",
+      "justification_en": "Eusko Alkartasuna has not explicitly expressed a stance in favor of planned economic degrowth; its focus is more on social justice and sustainable development within a regulated growth framework, so a slight inclination toward sustainability is inferred without endorsing degrowth as a primary goal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 10,
+      "provenance": "family",
+      "justification_es": "No hay evidencia en el material proporcionado sobre una postura concreta de Eusko Alkartasuna respecto a la caza deportiva; dado su enfoque progresista y cultural, se infiere una posición neutra o ligeramente favorable a la protección de tradiciones culturales como la caza, siempre que se realice de forma responsable y sostenible.",
+      "justification_en": "There is no evidence in the provided material about Eusko Alkartasuna's concrete stance on recreational hunting; given its progressive and cultural focus, a neutral or slightly favorable position toward the protection of cultural traditions such as hunting is inferred, provided it is carried out responsibly and sustainably.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido ha apoyado políticas de solidaridad hídrica y gestión cooperativa de los recursos, favoreciendo el trasvase de agua entre cuencas como mecanismo de equilibrio y justicia territorial, especialmente en el contexto de los ríos que atraviesan el País Vasco y sus relaciones con otras comunidades.",
+      "justification_en": "The party has supported water solidarity policies and cooperative management of resources, favoring water transfers between basins as a mechanism of balance and territorial justice, especially in the context of rivers crossing the Basque Country and their relations with other communities.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

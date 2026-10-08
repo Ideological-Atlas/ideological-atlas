@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de desarrollo urbanístico durante su participación en gobiernos estatales, como el impulso a la financiación autonómica y la adopción del euro, lo que implicó facilitar infraestructuras y crecimiento económico. Sin embargo, también mantuvo un discurso catalanista que incluía la protección del territorio y el medio ambiente como parte de su identidad nacional, sin llegar a priorizar la conservación estricta del Green Belt sobre el desarrollo necesario. La evidencia no muestra una posición extrema en ninguno de los dos polos, sino una tendencia moderada hacia el desarrollo compatible con la planificación territorial.",
+      "justification_en": "The party supported urban development policies during its participation in state governments, such as boosting autonomous financing and adopting the euro, which involved facilitating infrastructure and economic growth. However, it also maintained a Catalan nationalist discourse that included territorial and environmental protection as part of its national identity, without strictly prioritizing Green Belt conservation over necessary development. The evidence does not show an extreme position on either pole, but rather a moderate tendency toward development compatible with territorial planning.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

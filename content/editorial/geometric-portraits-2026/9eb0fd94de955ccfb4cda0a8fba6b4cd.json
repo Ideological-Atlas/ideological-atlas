@@ -1,0 +1,26 @@
+{
+  "entity_uuid": "9eb0fd94de955ccfb4cda0a8fba6b4cd",
+  "name": "Irene Montero",
+  "reference": "Connected/9eb0fd94de955ccfb4cda0a8fba6b4cd-reference.jpg",
+  "previous_path": "Connected/9eb0fd94de955ccfb4cda0a8fba6b4cd-silhouette-transparent-v3.png",
+  "status": "generated",
+  "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Irene Montero.\nINPUT 1 is the IDENTITY reference for Irene Montero: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Irene Montero only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+  "generated_source": "generated_images/01a0dd26-e0b7-7c12-9635-783497388bcf/exec-890cbccf-80e0-4797-81b3-1c82fc1f495f.png",
+  "validation": {
+    "mode": "RGBA",
+    "size": [
+      1105,
+      1423
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "sha256": "3b94f314e4e16d8cd38b4c5b1a64ef3b2377be01c9f7916f1196918e76b3991c"
+  },
+  "path": "Connected/9eb0fd94de955ccfb4cda0a8fba6b4cd-silhouette-geometric-v1.png",
+  "tool": "built-in image_gen",
+  "style": "geometric",
+  "visual_review": "passed",
+  "reviewed_at": "2026-09-26"
+}

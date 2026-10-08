@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": 68,
+      "margin_left": 5,
+      "margin_right": 23,
+      "provenance": "documented",
+      "justification_es": "CDC apoyó la supresión del servicio militar obligatorio en el Pacto del Majestic, lo que respalda una posición hacia el ejército profesional voluntario. El material no precisa qué modelo de reclutamiento debía sustituirlo, por lo que persiste cierta incertidumbre hacia ese polo.",
+      "justification_en": "CDC supported abolishing compulsory military service in the Majestic Pact, which points toward a voluntary professional army. The material does not specify what recruitment model should replace it, leaving some uncertainty toward that pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

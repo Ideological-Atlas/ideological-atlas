@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -88,
+      "margin_left": 4,
+      "margin_right": 7,
+      "provenance": "documented",
+      "justification_es": "La coalición política se define programáticamente por la defensa y protección de los derechos de los trabajadores, promoviendo la intervención estatal en el mercado de trabajo y la reducción de la jornada laboral frente a los modelos de desregulación y flexibilidad laboral extrema. El margen responde a que, aunque su programa laboral incide en la rigidez estatutaria protectora y la negociación colectiva, conviven diversas corrientes dentro de la alianza con distintos matices sobre la flexibilidad pactada.",
+      "justification_en": "The political alliance is programmatically defined by the defense and protection of workers' rights, promoting state intervention in the labor market and the reduction of working hours against models of deregulation and extreme labor flexibility. The margin reflects that, although its labor program focuses on protective statutory rigidity and collective bargaining, various currents within the alliance coexist with different nuances regarding agreed flexibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -74,
+      "margin_left": 6,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "Como espacio político vinculado orgánicamente a formaciones de la izquierda sindical y del laborismo institucional, la entidad apoya firmemente el fortalecimiento y la protección de los sindicatos y la acción colectiva de los trabajadores en las empresas, oponiéndose a cualquier restricción de la libertad sindical. El margen de incertidumbre deriva de que la coalición agrupa a diversas familias políticas con diferencias tácticas sobre la obligatoriedad o los modelos de representación sindical.",
+      "justification_en": "As a political space organically linked to trade union left formations and institutional laborism, the entity strongly supports the strengthening and protection of trade unions and workers' collective action within companies, opposing any restriction on trade union freedom. The margin of uncertainty derives from the fact that the coalition brings together various political families with tactical differences regarding the mandatory nature or models of trade union representation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://en.wikipedia.org/wiki/Sumar_(electoral_platform)"
+      ]
+    }
+  }
+}

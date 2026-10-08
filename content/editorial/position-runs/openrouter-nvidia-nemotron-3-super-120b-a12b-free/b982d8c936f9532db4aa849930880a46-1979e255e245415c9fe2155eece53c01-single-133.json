@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1979e255e245415c9fe2155eece53c01",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ab3555a7e66f401ca2600729d12b8caa": {
+      "value": -70,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democrática de Cataluña apoyó medidas liberalizadoras y de control presupuestario del Gobierno de José María Aznar que permitieron la incorporación de España en la primera fase de adopción del euro, lo que indica una posición favorable a la protección de la propiedad intelectual y patentes en contextos de armonización económica europea, aunque su ideología nacionalista y transversal también incluía elementos de apertura al conocimiento y cooperación regional.",
+      "justification_en": "Democratic Convergence of Catalonia supported liberalizing and budgetary control measures under José María Aznar’s government that enabled Spain’s entry into the first phase of euro adoption, indicating a favorable stance toward intellectual property protection in European economic harmonization contexts, though its nationalist and transversal ideology also included openness to knowledge and regional cooperation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

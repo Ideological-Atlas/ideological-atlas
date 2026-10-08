@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": -14,
+      "margin_left": 24,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La información describe a Democracia Nacional como un partido de extrema derecha e identitario y registra su participación en una iniciativa junto con el Movimiento Católico Español, pero no documenta una postura sobre libertad de culto ni una religión obligatoria. Esos vínculos permiten inferir, con cautela, cierta afinidad con referencias religiosas tradicionales, no apoyo a imponer un culto. La falta de una posición explícita deja amplio margen, sobre todo hacia el polo obligatorio.",
+      "justification_en": "The material describes National Democracy as a far-right, identitarian party and records its participation in an initiative with the Spanish Catholic Movement, but it documents no position on freedom of worship or mandatory religion. These links cautiously suggest some affinity with traditional religious references, not support for imposing a faith. The absence of an explicit position leaves substantial uncertainty, especially toward the mandatory-worship pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, con presencia en coaliciones progresistas como Compromís y Sumar, lo que indica una clara inclinación hacia la defensa de los derechos laborales y la regulación del mercado de trabajo, oponiéndose a modelos de flexibilidad total como la gig economy. Su participación en gobiernos autonómicos y su apoyo a políticas de protección social refuerzan esta posición.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecological, and feminist political organization, participating in progressive coalitions such as Compromís and Sumar, indicating a clear inclination toward defending labor rights and regulating the labor market, opposing total flexibility models like the gig economy. Its participation in regional governments and support for social protection policies reinforce this stance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se identifica como feminista y de izquierdas, formando parte de coaliciones que históricamente han defendido los derechos sindicales y la negociación colectiva. Su ideología progresista y su participación en gobiernos que han promovido medidas de protección al trabajador indican un fuerte apoyo a la sindicación, rechazando tanto la prohibición total como cualquier intento de limitarla.",
+      "justification_en": "Més-Compromís identifies itself as feminist and left-wing, being part of coalitions that have historically defended trade union rights and collective bargaining. Its progressive ideology and participation in governments that have promoted worker protection measures indicate strong support for unionization, rejecting both total prohibition and any attempt to limit it.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

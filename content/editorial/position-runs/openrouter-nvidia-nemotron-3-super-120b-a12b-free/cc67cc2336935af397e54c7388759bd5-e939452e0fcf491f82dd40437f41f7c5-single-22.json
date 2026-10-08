@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas de desarrollo económico equilibrado con protección ambiental, como se refleja en su defensa de las energías renovables y el turismo sostenible, sin oponerse al crecimiento productivo necesario para las islas. No se posiciona en el ecologismo radical ni en el productivismo ilimitado, sino en una vía intermedia que prioriza la sostenibilidad sin frenar el desarrollo. La evidencia muestra su participación en acuerdos que promueven tanto la competitividad económica como la conservación de espacios naturales protegidos.",
+      "justification_en": "The Canarian Coalition supports economically balanced development with environmental protection, as seen in its advocacy for renewable energies and sustainable tourism, without opposing the productive growth necessary for the islands. It does not position itself in radical environmentalism nor in unlimited productivism, but in an intermediate path that prioritizes sustainability without hindering development. The evidence shows its participation in agreements promoting both economic competitiveness and the conservation of protected natural areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

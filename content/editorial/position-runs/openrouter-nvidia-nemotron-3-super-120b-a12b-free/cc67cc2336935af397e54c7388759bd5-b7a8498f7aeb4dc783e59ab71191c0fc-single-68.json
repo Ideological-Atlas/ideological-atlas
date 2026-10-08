@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "86c4699c5b4849bf9529511262db3ccd": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la autonomía de Canarias dentro de España y apoya la solidaridad con otras regiones y nacionalidades del Estado, lo que indica una disposición a cooperar en marcos de solidaridad interterritorial. Aunque prioriza los intereses canarios, su defensa de la Constitución y la monarquía española, junto con su participación en gobiernos autonómicos que han mantenido relaciones de financiación cruzada con el Estado, sugiere una postura que no rechaza totalmente la responsabilidad solidaria hacia el exterior, ni adopta una visión de exclusividad nacional absoluta. Esto la posiciona ligeramente hacia la ayuda al desarrollo exterior, pero con cautela y condicionada a intereses insulares.",
+      "justification_en": "The Canarian Coalition advocates for Canarian autonomy within Spain and expresses solidarity with other regions and nationalities of the State, indicating a willingness to engage in interterritorial solidarity frameworks. While it prioritizes Canarian interests, its defense of the Spanish Constitution and monarchy, along with participation in autonomous governments that have maintained cross-financing relations with the State, suggests a stance that does not entirely reject external solidarity or embrace absolute national exclusivity. This places it slightly toward foreign aid, albeit cautiously and conditioned on insular interests.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó políticas de orden público durante su participación en gobiernos estatales, incluyendo el respaldo a medidas de control presupuestario y seguridad bajo los gobiernos de Felipe González y José María Aznar, lo que indica una inclinación hacia enfoques de seguridad más estructurados y menos hacia modelos de proximidad desarmada. Esta posición no llegó a extremos de defensa de policialización letal rutinaria, sino que se mantuvo dentro de un marco constitucional y de pactos como el del Majestic, que priorizaban la estabilidad sin militarización policial.",
+      "justification_en": "Democratic Convergence of Catalonia supported public order policies during its participation in state governments, including backing budget control and security measures under Felipe González and José María Aznar, indicating a leaning toward structured security approaches rather than unarmed community policing. This stance did not reach extremes of advocating routinely lethal armed policing, but remained within a constitutional framework and pacts like the Majestic Pact, which prioritized stability without police militarization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

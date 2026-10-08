@@ -1,0 +1,87 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y apoyó el Pacto de Ajuria Enea por la paz y contra el terrorismo, lo que indica una preferencia por soluciones no militares en asuntos de seguridad y fronteras. Su enfoque tiende hacia el control civil y administrativo más que hacia la militarización, aunque no rechaza completamente medidas de seguridad estatales. Esta postura se basa en su compromiso con la vía democrática y pacífica para alcanzar sus objetivos nacionalistas.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and supported the Ajuria Enea Pact for peace and against terrorism, indicating a preference for non-military solutions in security and border affairs. Its approach leans toward civil and administrative control rather than militarization, though it does not completely reject state security measures. This stance is based on its commitment to democratic and peaceful means to achieve its nationalist goals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna tiene una ideología socialdemócrata y progresista, con un enfoque en la inclusión y los derechos humanos. Su participación en coaliciones de izquierda y su defensa de una Euskal Herria libre y socialmente justa sugieren una postura favorable a la regularización de inmigrantes en lugar de la deportación inmediata. Esto se alinea con sus valores de solidaridad y igualdad, aunque sin un posicionamiento explícito sobre masividad.",
+      "justification_en": "Eusko Alkartasuna has a social-democratic and progressive ideology, with a focus on inclusion and human rights. Its participation in left-wing coalitions and its defense of a free and socially just Euskal Herria suggest a favorable stance toward immigrant regularization over immediate deportation. This aligns with its values of solidarity and equality, though without an explicit position on mass regularization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido defiende una visión cívica y territorial de la nacionalidad, vinculada a la residencia y el vínculo con el País Vasco como territorio histórico y cultural. Su proyecto de independencia se basa en la autodeterminación del pueblo vasco entendido como habitantes del territorio, no solo en la descendencia étnica. Esto refleja una preferencia por la nacionalidad por nacimiento en el territorio sobre la estricta transmisión por ascendencia, aunque reconoce elementos culturales y lingüísticos en su definición de pueblo.",
+      "justification_en": "The party defends a civic and territorial conception of nationality, linked to residence and connection with the Basque Country as a historical and cultural territory. Its independence project is based on the self-determination of the Basque people understood as inhabitants of the territory, not solely on ethnic descent. This reflects a preference for birthright citizenship over strict descent-based transmission, although it acknowledges cultural and linguistic elements in its definition of the people.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -50,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y ha apoyado iniciativas de paz y desarme, como el Pacto de Ajuria Enea. Su enfoque político privilegia el diálogo y la convivencia sobre la confrontación y las barreras físicas. Esto indica una tendencia favorable a la eliminación de elementos como concertinas y muros en fronteras, particularmente en contextos como Ceuta y Melilla, como parte de una visión de fronteras humanas y abiertas, aunque sin un posicionamiento explícito sobre estos enclaves.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and has supported peace and disarmament initiatives, such as the Ajuria Enea Pact. Its political approach privileges dialogue and coexistence over confrontation and physical barriers. This indicates a tendency favorable to the removal of elements such as concertina wire and walls in borders, particularly in contexts like Ceuta and Melilla, as part of a vision of humane and open borders, although without an explicit stance on these enclaves.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Aunque Eusko Alkartasuna defiende el derecho a la libre circulación y la solidaridad entre pueblos, su nacionalismo vasco está vinculado a un proyecto de independencia que aspira a construir un Estado propio con fronteras definidas. Esto implica que no apoya fronteras totalmente abiertas sin regulación, pero tampoco defiende su cierre total. Su posición es matizada: favorece la apertura dentro de un marco de cooperación europea y derechos humanos, pero con control ordenado.",
+      "justification_en": "Although Eusko Alkartasuna defends the right to free movement and solidarity between peoples, its Basque nationalism is linked to an independence project that aspires to build its own state with defined borders. This implies that it does not support totally open borders without regulation, but neither does it defend their total closure. Its position is nuanced: it favors openness within a framework of European cooperation and human rights, but with orderly control.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido confía en las instituciones jurídicas y democráticas del Estado para la gestión de asuntos como el asilo, dentro del marco del Estado de derecho y la cooperación internacional. No hay evidencia de que apoye el externalización del asilo a terceros países como el modelo Ruanda. Su enfoque se centra en cumplir con las obligaciones internacionales desde el territorio nacional, respetando los marcos legales existentes, lo que indica una preferencia por el procesamiento en suelo nacional.",
+      "justification_en": "The party trusts the legal and democratic institutions of the State for the management of issues such as asylum, within the framework of the rule of law and international cooperation. There is no evidence that it supports the externalization of asylum to third countries such as the Rwanda model. Its approach focuses on fulfilling international obligations from national territory, respecting existing legal frameworks, indicating a preference for processing on national soil.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

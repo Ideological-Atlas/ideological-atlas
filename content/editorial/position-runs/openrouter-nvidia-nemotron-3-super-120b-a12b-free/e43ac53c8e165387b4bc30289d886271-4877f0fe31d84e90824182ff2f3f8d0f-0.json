@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1805a2a546f043e6817968efd9b8d797": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó políticas de bienestar estatal durante el gobierno de Jordi Pujol, incluyendo la creación del Instituto Catalán de Asistencia y Servicios Sociales y la Ley de Dependencia de Cataluña, lo que refleja una preferencia por un sistema nacional de cuidados sobre la responsabilidad familiar exclusiva, aunque con matices derivados de su ideología democristiana y liberal que valoraban la subsidiaridad y la participación de entidades privadas y familiares en la provisión de servicios sociales.",
+      "justification_en": "Convergence and Union supported state welfare policies during Jordi Pujol's government, including the creation of the Catalan Institute of Social Assistance and Services and Catalonia's Dependency Law, reflecting a preference for a national care system over exclusive family responsibility, albeit with nuances from its Christian democratic and liberal ideology that valued subsidiarity and the participation of private and familial entities in social service provision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 10,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad no promovió ayudas específicas por nacimiento como medida central de su agenda política; su enfoque se centró más en políticas de autonomía, financiación autonómica y desarrollo económico que en incentivos directos a la natalidad, lo que indica una posición cercana a la ausencia de ayudas específicas por nacimiento, aunque sin rechazo explícito a dichas medidas en su programa.",
+      "justification_en": "The entity did not promote specific birth incentives as a central measure of its political agenda; its focus was more on autonomy policies, autonomous financing, and economic development than on direct natality incentives, indicating a position close to the absence of specific birth incentives, although without explicit rejection of such measures in its program.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "2d33a475476e45198421068c4a89de0d": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante sus gobiernos, CiU impulsó políticas de vivienda que combinaron promoción pública con estímulos al mercado privado, como el Plan de Vivienda de Cataluña 2001-2006, que incluyó ayudas al alquiler y compra pero sin apostar por un parque público masivo al estilo de Viena, lo que posiciona a la coalición en favor de un mercado regulado pero no desregulado, con una inclinación moderada hacia soluciones mixtas plutôt que hacia la desregulación total.",
+      "justification_en": "During its governments, CiU implemented housing policies that combined public promotion with stimuli to the private market, such as Catalonia's Housing Plan 2001-2006, which included rental and purchase aid but without advocating for a massive public housing stock like Vienna's model, positioning the coalition in favor of a regulated but not deregulated market, with a moderate inclination toward mixed solutions rather than total deregulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque la entidad no tuvo competencia directa en pensiones estatales, su apoyo a políticas de bienestar y su alineación con principios democristianos y sociales sugieren una preferencia por mantener poder adquisitivo frente a la inflación, lo que se interpreta como una inclinación hacia mantener la regla triple lock frente a una actualización únicamente por precios, dentro del marco de sus posibilidades autonómicas y su influencia en debates nacionales.",
+      "justification_en": "Although the entity had no direct competence in state pensions, its support for welfare policies and alignment with Christian democratic and social principles suggest a preference for maintaining purchasing power against inflation, interpreted as an inclination toward maintaining the triple lock rule over updating solely by prices, within the limits of its autonomous competences and its influence on national debates.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "5df245eee2d04fed92c266c00c16dfef": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió un modelo de bienestar estatal desarrollado durante sus gobiernos, con expansión de servicios públicos en sanidad, educación y servicios sociales, lo que refleja una clara preferencia por el Estado del Bienestar 'Cuna a Tumba' sobre la beneficencia privada voluntaria, aunque siempre dentro de un marco de autonomía y sin llegar a modelos de estatismo completo, como evidencian sus reformas en la Generalidad de Cataluña.",
+      "justification_en": "Convergence and Union defended a developed welfare state model during its governments, with expansion of public services in health, education, and social services, reflecting a clear preference for the 'Cradle to Grave' Welfare State over voluntary private charity, albeit always within an autonomy framework and without reaching full statism, as evidenced by its reforms in the Generalitat of Catalonia.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "618e7935baa84c618e1598382ee85409": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad apoyó políticas activas de mercado laboral pero mantuvo prestaciones por desempleo dentro del sistema estatal español, sin advocating por su eliminación; su enfoque fue más bien reformar y activar dichas prestaciones mediante formación y intermediación, lo que indica una ligera preferencia por mantener prestaciones por desempleo indefinidas frente a su supresión, aunque sin llegar a posturas maximalistas en defensa de su indefinición absoluta.",
+      "justification_en": "The entity supported active labor market policies but maintained unemployment benefits within the Spanish state system, without advocating for their abolition; its focus was on reforming and activating such benefits through training and intermediation, indicating a slight preference for maintaining indefinite unemployment benefits over their suppression, although without maximalist positions in defense of their absolute indefinition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "82690ba3760d4826ae10eec35de54835": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU promovió políticas activas de inserción laboral, como programas de formación y incentivos a la contratación, especialmente durante los gobiernos de Pujol y Mas, reflejando una preferencia por ayudas condicionadas al trabajo (workfare) sobre ayudas incondicionales, aunque sin eliminar totalmente este último tipo, lo que sitúa a la coalición en una posición moderada a favor del condicionamiento, influenciada por su ideología liberal y democristiana que enfatiza la responsabilidad individual y la participación activa en el mercado laboral.",
+      "justification_en": "Convergence and Union promoted active labor insertion policies, such as training programs and hiring incentives, especially during the governments of Pujol and Mas, reflecting a preference for work-conditioned aid (workfare) over unconditional aid, although without totally eliminating the latter, positioning the coalition in a moderate position in favor of conditioning, influenced by its liberal and Christian democratic ideology emphasizing individual responsibility and active participation in the labor market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Aunque la entidad no tenía competencia directa en pensiones estatales, su gestión económica durante los gobiernos de Pujol y Mas mostró preocupación por la sostenibilidad financiera y la contención del gasto público, lo que se interpreta como una ligera inclinación hacia la contención o congelación nominal de las pensiones frente al crecimiento real por encima de los precios, dentro de un marco de prudencia presupuestaria y sin llegar a posturas de recorte explícito.",
+      "justification_en": "Although the entity had no direct competence in state pensions, its economic management during the governments of Pujol and Mas showed concern for financial sustainability and public spending containment, interpreted as a slight inclination toward containment or nominal freezing of pensions over real growth above prices, within a framework of budgetary prudence and without reaching explicit cut positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

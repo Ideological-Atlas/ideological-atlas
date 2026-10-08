@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoya un marco de autonomía dentro de España y ha respaldado medidas como la aplicación del artículo 155 en Cataluña, lo que indica una postura favorable al fortalecimiento de las capacidades del Estado para actuar en territorios autónomos cuando se considera necesario, sin oponerse a la intervención estatal en materia de orden interno. Esto sugiere una inclinación hacia una mayor coordinación entre defensa e interior, aunque sin llegar a una militarización explícita de la policía civil. La entidad no ha propuesto desmilitarizar las fuerzas de seguridad ni ha abogado por una separación estricta entre funciones de defensa e interior, manteniendo una posición pragmática y estatista en materia de seguridad.",
+      "justification_en": "Canarian Coalition supports an autonomy framework within Spain and has endorsed measures such as the application of article 155 in Catalonia, indicating a favorable stance toward strengthening the State’s capacity to act in autonomous territories when deemed necessary, without opposing state intervention in internal affairs. This suggests a leaning toward greater coordination between defense and interior, though not an explicit militarization of civil police. The party has not advocated for demilitarizing security forces or a strict separation between defense and interior functions, maintaining a pragmatic and statalist position on security matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

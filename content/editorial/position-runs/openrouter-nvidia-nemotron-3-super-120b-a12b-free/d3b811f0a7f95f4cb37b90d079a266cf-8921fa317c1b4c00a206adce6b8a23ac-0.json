@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió la consolidación de la democracia española tras la transición, participando activamente en elecciones y apoyando el Estado de derecho, lo que refleja un claro respaldo a la democracia representativa y rechazo a la ausencia de procesos electorales. Su compromiso con el sistema democrático institucionalizado se manifestó en su participación en elecciones generales, autonómicas, municipales y europeas, así como en su defensa de la Constitución de 1978.",
+      "justification_en": "The CDS defended the consolidation of Spanish democracy after the transition, actively participating in elections and supporting the rule of law, reflecting clear support for representative democracy and rejection of the absence of electoral processes. Its commitment to the institutionalized democratic system was shown through participation in general, regional, municipal and European elections, as well as in its defence of the 1978 Constitution.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS promovió una economía social de mercado con intervención estatal moderada para corregir desigualdades, como se vio en su defensa de políticas sociales y su apoyo a un papel más activo del Estado en servicios públicos, pero sin llegar a la planificación absoluta, manteniendo un enfoque centrista y liberal que rechazaba tanto el estatismo extremo como la ausencia de regulación.",
+      "justification_en": "The CDS promoted a social market economy with moderate state intervention to correct inequalities, as seen in its defence of social policies and support for a more active state role in public services, but without reaching absolute planning, maintaining a centrist and liberal approach that rejected both extreme statism and absence of regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó una combinación de planificación estatal en áreas estratégicas como infraestructuras básicas y servicios públicos, especialmente en sus gobiernos autonómicos como en Canarias, pero también valoró la iniciativa privada y el desarrollo espontáneo en sectores económicos, reflejando su ideología centrista que buscaba equilibrio entre orden y libertad económica.",
+      "justification_en": "The CDS supported a combination of state planning in strategic areas such as basic infrastructure and public services, especially in its autonomous governments like in the Canary Islands, but also valued private initiative and spontaneous development in economic sectors, reflecting its centrist ideology seeking balance between order and economic freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+      "value": 70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS fue un firme defensor del Estado constitucionalista, apoyando la Constitución de 1978 como marco fundamental de convivencia y rechazando cualquier tendencia hacia el Estado sin leyes, como se evidenció en su respeto al ordenamiento jurídico, su participación en instituciones democráticas y su defensa del Estado de derecho frente a fuerzas que cuestionaban la legalidad democrática.",
+      "justification_en": "The CDS was a firm defender of the constitutionalist state, supporting the 1978 Constitution as the fundamental framework of coexistence and rejecting any tendency toward a lawless state, as evidenced by its respect for the legal order, participation in democratic institutions, and defence of the rule of law against forces questioning democratic legality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "bbabfcaadd4a483990ce4a49ca522b53": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una postura de defensa de la unidad de España y rechazo al secesionismo, especialmente evidente en su oposición a los movimientos nacionalistas que buscaban la independencia, aunque sin llegar a los extremos de la integridad territorial absoluta, priorizando el diálogo y la autonomía dentro de la Constitución, como se vio en su enfoque hacia Cataluña y el País Vasco.",
+      "justification_en": "The CDS maintained a position of defending the unity of Spain and rejecting secessionism, especially evident in its opposition to nationalist movements seeking independence, although without reaching the extremes of absolute territorial integrity, prioritising dialogue and autonomy within the Constitution, as seen in its approach to Catalonia and the Basque Country.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS rechazó tanto el Estado policial como la abolición de las fuerzas de seguridad interna, defendiendo un modelo equilibrado de seguridad pública basado en el Estado de derecho, la legalidad y el respeto a las libertades individuales, como se reflejó en su apoyo a fuerzas policiales profesionales y subordinadas al poder civil, sin autoritarismo ni desmantelamiento del aparato de seguridad.",
+      "justification_en": "The CDS rejected both the police state and the abolition of internal security forces, defending a balanced model of public safety based on the rule of law, legality and respect for individual freedoms, as reflected in its support for professional police forces subordinate to civil power, without authoritarianism or dismantling of the security apparatus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

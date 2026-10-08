@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fb2fe90fec7d4711a8e1f3592b8ad16e": {
+      "value": 14,
+      "margin_left": 26,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La fuente describe a CDC como un partido liberal, rasgo que permite inferir débilmente una preferencia por la financiación voluntaria frente a un canon obligatorio. No documenta una postura sobre la financiación de la BBC; su carácter transversal y su ámbito catalán dejan amplia incertidumbre.",
+      "justification_en": "The source describes CDC as a liberal party, which weakly suggests a preference for voluntary funding over a mandatory licence fee. It documents no position on BBC funding; the party’s broad, cross-spectrum character and Catalan focus leave substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

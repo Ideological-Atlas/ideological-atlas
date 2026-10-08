@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -42,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Desde su nacimiento, la estructura de la formación ha estado muy ligada al liderazgo mediático de figuras concretas como su primer secretario general, lo que ha generado debates sobre la centralización del poder interno frente a los mecanismos de democracia de bases. Aunque se han introducido procedimientos participativos, el peso de la dirección y de los rostros más conocidos ha marcado notablemente su funcionamiento organizativo interno a lo largo de su historia.",
+      "justification_en": "Since its inception, the party's structure has been closely tied to the media leadership of specific figures such as its first general secretary, sparking debates about the centralization of internal power versus grassroots democratic mechanisms. Although participatory procedures have been introduced, the weight of the leadership and its most well-known faces has significantly marked its internal organizational functioning throughout its history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "El partido se define firmemente desde su fundación como una fuerza de carácter laico, situada en la izquierda política, defendiendo la separación estricta entre la Iglesia y el Estado y la laicidad de las instituciones públicas. En sus documentos políticos y programas no contempla ninguna forma de subordinación a la jerarquía eclesiástica católica, alineándose con posturas de desconexión institucional del poder religioso.",
+      "justification_en": "The party has defined itself firmly since its foundation as a secular force positioned on the political left, defending the strict separation between Church and State and the secularism of public institutions. Its political documents and programs do not contemplate any form of subordination to the Catholic ecclesiastical hierarchy, aligning with stances of institutional disconnection from religious power.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización ha defendido históricamente el derecho a decidir y la celebración de referéndums pactados para resolver conflictos territoriales, pronunciándose a favor de permitir consultas de autodeterminación en territorios como Cataluña. Esta postura contrasta frontalmente con la consideración penal estricta del secesionismo, abogando por vías políticas y negociadas frente a la judicialización.",
+      "justification_en": "The organization has historically defended the right to decide and the holding of agreed referendums to resolve territorial conflicts, speaking in favor of allowing self-determination consultations in territories such as Catalonia. This stance contrasts sharply with the strict penal consideration of secessionism, advocating for political and negotiated paths over judicialization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La formación ha mantenido una postura claramente republicana desde sus orígenes, cuestionando de forma abierta la institución monárquica y abogando por la instauración de una república democrática. Aunque en el plano institucional constitucional ha operado bajo el marco vigente, sus declaraciones públicas y propuestas programáticas se sitúan en la crítica profunda a la figura del rey y a la monarquía hereditaria.",
+      "justification_en": "The party has maintained a clearly republican stance since its origins, openly questioning the monarchic institution and advocating for the establishment of a democratic republic. Although at the institutional constitutional level it has operated under the current framework, its public statements and programmatic proposals lie in deep criticism of the figure of the king and hereditary monarchy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

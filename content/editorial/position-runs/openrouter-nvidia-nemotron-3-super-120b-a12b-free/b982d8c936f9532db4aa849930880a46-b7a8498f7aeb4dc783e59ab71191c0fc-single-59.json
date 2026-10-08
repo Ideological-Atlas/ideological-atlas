@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "21ff2f4953e84da3b4572b01aab74e74": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "documented",
+      "justification_es": "El material proporcionado no contiene información sobre la posición de Convergència Democràtica de Catalunya respecto a relaciones internacionales como la Special Relationship con EE.UU. o la postura de Global Britain. Los textos se centran en su ideología nacionalista catalana, su evolución hacia el independentismo y su papel en la política autonómica y estatal española, sin mencionar alianzas estratégicas con Reino Unido o Estados Unidos. Por lo tanto, no se puede determinar una posición clara en este eje, y se asume una neutralidad basada en la ausencia de evidencia documental que respalde una inclinación hacia alguno de los polos.",
+      "justification_en": "The provided material does not contain information about Convergència Democràtica de Catalunya's position regarding international relations such as the Special Relationship with the US or the Global Britain stance. The texts focus on its Catalan nationalist ideology, evolution toward independence, and role in Catalan and Spanish state politics, without mentioning strategic alliances with the United Kingdom or the United States. Therefore, no clear position can be determined on this axis, and neutrality is assumed due to the lack of documentary evidence supporting an inclination toward either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

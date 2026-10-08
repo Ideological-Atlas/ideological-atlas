@@ -1,0 +1,294 @@
+# Entidades pendientes de ejes documentados
+
+Generado el 17 de septiembre de 2026 desde `content/fixtures/13_connected_catalogue.json`.
+
+Total pendiente: 268 entidades.
+
+Tres bloques: las del plan por lotes, las que lleva la sesión paralela de entidades españolas y las que quedan fuera del plan (pensamientos).
+
+## A. En el plan por lotes — 55 entidades
+
+### figura (8)
+- Soraya Sáenz de Santamaría
+- Susana Díaz
+- Vladimir Putin
+- Vladímir Lenin
+- Winston Churchill
+- Xabier Arzalluz
+- Yolanda Díaz
+- Íñigo Errejón
+
+### regimen (7)
+- Unión Soviética bajo Lenin (1917-1924)
+- Unión Soviética bajo Stalin
+- Venezuela bajo Maduro (desde 2013)
+- Venezuela durante la presidencia de Chávez
+- Vietnam del Norte (1945-1976)
+- Yugoslavia socialista (1945-1992)
+- Zaire bajo Mobutu (1965-1997)
+
+### organizacion (8)
+- Sociedad Mont Pelerin
+- Solidaridad (Solidarność)
+- Unidas Podemos
+- Unión Británica de Fascistas
+- Unión Demócrata Cristiana (Alemania)
+- Unión Europea
+- Unión General de Trabajadores
+- Vox
+
+### movimiento (32)
+- Movimiento por el sufragio universal
+- Movimiento por la desobediencia civil
+- Movimiento por la jornada de ocho horas
+- Movimiento por la soberanía alimentaria
+- Movimiento por la vivienda
+- Movimiento por los derechos civiles (Estados Unidos)
+- Movimiento por los derechos de las armas
+- Movimiento provida
+- Movimiento punk
+- Movimiento queer
+- Movimiento vecinal
+- Nacionalismo negro
+- Nacionalismo vasco
+- Nueva Izquierda
+- Occupy Wall Street
+- Okupación
+- Pacifismo
+- Panafricanismo
+- Peronismo
+- Prohibicionismo
+- Reforma penitenciaria
+- Resistencia francesa
+- Rexismo
+- Sandinismo
+- Sans-culottes
+- Segunda ola del feminismo
+- Sindicalismo
+- Sindicalismo revolucionario
+- Sufragismo
+- Transhumanismo
+- Yihadismo
+- Zapatismo
+
+## B. Sesión paralela (entidades españolas) — 6 entidades
+
+### organizacion (6)
+- Izquierda Unida
+- Partido Comunista de España
+- Podemos
+- Teruel Existe
+- Unión de Centro Democrático
+- Unión del Pueblo Navarro
+
+## C. Fuera del plan (pensamientos) — 207 entidades
+
+### pensamiento (207)
+- Aceleracionismo
+- Afrocentrismo
+- Agorismo
+- Agrarismo
+- Anarcocapitalismo
+- Anarcocomunismo
+- Anarcofeminismo
+- Anarcoprimitivismo
+- Anarcosindicalismo
+- Anarquismo
+- Antifeminismo
+- Antisionismo
+- Atlantismo Pro-OTAN
+- Autonomismo
+- Autoritarismo
+- Bakuninismo
+- Bioconservadurismo
+- Bioregionalismo
+- Bonapartismo
+- Budismo político
+- Cantonalismo
+- Cartelización de partidos
+- Castrismo
+- Caudillismo
+- Centrismo
+- Ciberlibertarismo
+- Colonialismo
+- Comunismo
+- Comunismo británico
+- Comunismo de consejos
+- Comunismo de lujo
+- Comunitarismo
+- Confederalismo
+- Confucionismo político
+- Conservadurismo
+- Conservadurismo epistémico
+- Conservadurismo liberal
+- Constitucionalismo no escrito
+- Cooperativismo
+- Corporativismo
+- Cosmopolitismo
+- Democracia cristiana
+- Democracia deliberativa
+- Democracia económica
+- Democracia iliberal
+- Democracia líquida
+- Democracia popular
+- Democracia radical
+- Distributismo
+- Ecofascismo
+- Ecofeminismo
+- Ecologismo de mercado
+- Ecología política
+- Ecología profunda
+- Ecología social
+- Ecomodernismo
+- Economía de la oferta
+- Economía del bien común
+- Economía mixta
+- Economía participativa
+- Economía planificada
+- Economía social de mercado
+- Ecosocialismo
+- Elección pública
+- Erdoğanismo
+- Escuela austriaca
+- Escuela de Frankfurt
+- Especifismo
+- Estalinismo
+- Eurasianismo
+- Eurocomunismo
+- Euroescepticismo
+- Europeísmo
+- Extropianismo
+- Falangismo
+- Fascismo
+- Fascismo británico Mosley
+- Federalismo
+- Feminismo crítico de género
+- Feminismo de la diferencia
+- Feminismo interseccional
+- Feminismo liberal
+- Feminismo marxista
+- Feminismo postcolonial
+- Feminismo radical
+- Fisiocracia
+- Foralismo
+- Fourierismo
+- Franquismo
+- Fujimorismo
+- Fusionismo
+- Geolibertarismo
+- Georgismo
+- Globalismo
+- Guevarismo
+- Hindutva
+- Hoxhaísmo
+- Humanismo cristiano
+- Iberoamericanismo
+- Imperialismo
+- Insurreccionalismo
+- Internacionalismo
+- Irredentismo
+- Islamismo Político
+- Islamismo moderado
+- Jomeinismo
+- Kemalismo
+- Keynesianismo
+- Kropotkinismo
+- Laborismo
+- Leninismo
+- Lerrouxismo
+- Liberalismo
+- Liberalismo clásico
+- Liberalismo igualitario
+- Liberalismo social
+- Libertarismo
+- Libertarismo de izquierda
+- Librecambismo
+- Localismo
+- Longtermismo
+- Luxemburguismo
+- Maoísmo
+- Marxismo
+- Marxismo analítico
+- Mercantilismo
+- Meritocracia
+- Minarquismo
+- Monarquismo
+- Monetarismo
+- Municipalismo Libertario
+- Mutualismo
+- Nacionalbolchevismo
+- Nacionalcomunismo
+- Nacionalismo
+- Nacionalismo blanco
+- Nacionalismo ortodoxo ruso
+- Nacionalpopulismo
+- Nacionalsindicalismo
+- Nacionalsocialismo
+- Neoconservadurismo
+- Neoinstitucionalismo
+- Neoliberalismo
+- Neomarxismo
+- Neopragmatismo
+- Neorreaccionarismo
+- Objetivismo
+- Ordoliberalismo
+- Owenismo
+- Paleoconservadurismo
+- Paleolibertarismo
+- Panarabismo
+- Panasianismo
+- Paneslavismo
+- Pangermanismo
+- Panhispanismo
+- Panturquismo
+- Parlamentarismo
+- Partido-movimiento
+- Patrón oro
+- Pinochetismo
+- Plataformismo
+- Populismo
+- Postanarquismo
+- Postcolonialismo
+- Postestructuralismo político
+- Postmodernismo político
+- Progresismo
+- Proteccionismo
+- Proudhonismo
+- Pujolismo
+- Putinismo
+- Reaccionarismo
+- Realismo político
+- Regionalismo
+- Republicanismo
+- Republicanismo cívico
+- Republicanismo europeo
+- Saint-Simonismo
+- Salafismo
+- Salazarismo
+- Secesionismo
+- Sede-vacantismo
+- Sionismo
+- Sionismo laborista
+- Sionismo religioso
+- Situacionismo
+- Soberanismo
+- Socialdemocracia
+- Socialismo
+- Socialismo británico
+- Socialismo de Mercado
+- Socialismo democrático
+- Socialismo utópico
+- Solidarismo
+- Strasserismo
+- Tecnoautoritarismo
+- Tecnocracia
+- Teología de la liberación
+- Tercera Vía
+- Toryismo
+- Totalitarismo
+- Tradicionalismo católico
+- Transfeminismo
+- Trotskismo
+- Ustachismo
+- Wahabismo
+

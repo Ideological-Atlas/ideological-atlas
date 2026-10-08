@@ -1,0 +1,11 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {},
+  "problems": [
+    "0:value,margin_left,margin_right,provenance,digits_es,digits_en,sources; 1:value,margin_left,margin_right,provenance,sources; 2:value,margin_left,margin_right,provenance,sources; 3:value,margin_left,margin_right,provenance,sources; 4:value,margin_left,margin_right,provenance,sources; missing_5; missing_6; missing_7"
+  ]
+}

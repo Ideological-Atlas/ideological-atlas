@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como izquierda abertzale, socialista y partidaria de la independencia, con un enfoque en la transformación social y la igualdad, lo que la alinea con el progresismo social. Su rechazo a las instituciones españolas y su apoyo a movimientos de liberación nacional reflejan una visión progresista en asuntos sociales y culturales, aunque su prioridad nacionalista a veces limitó su enfoque en otras agendas progresistas. El margen refleja incertidumbre sobre cuánto su nacionalismo condicionó su agenda social progresista.",
+      "justification_en": "Herri Batasuna defined itself as left-wing abertzale, socialist, and pro-independence, emphasizing social transformation and equality, aligning it with social progressivism. Its rejection of Spanish institutions and support for national liberation reflect a progressive stance on social and cultural issues, though its nationalist focus sometimes limited engagement with broader progressive agendas. The margin reflects uncertainty about how much its nationalism conditioned its progressive social agenda.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se declaró explícitamente socialista y crítica del capitalismo, defendiendo la propiedad social de los medios de producción y la planificación económica para lograr la independencia y el socialismo en Euskal Herria. Su ideología rechazaba el libre mercado y abogaba por una economía intervencionista y orientada a metas sociales y nacionales. El margen es estrecho debido a la claridad de su posicionamiento anticapitalista en las fuentes.",
+      "justification_en": "Herri Batasuna explicitly declared itself socialist and critical of capitalism, advocating for social ownership of the means of production and economic planning to achieve independence and socialism in Euskal Herria. Its ideology rejected the free market and advocated for an interventionist economy oriented toward social and national goals. The margin is narrow due to the clarity of its anticapitalist positioning in the sources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un modelo de sociedad organizado alrededor de metas colectivas de liberación nacional y transformación socialista, rechazando tanto el individualismo extremo como la ausencia de estructuras colectivas. Su visión no era acrática, sino que proponía una organización política y económica con dirección colectiva al servicio de la independencia y el socialismo, lo que la sitúa cercana al dirigismo aunque sin identificar un Estado centralizado como fin en sí mismo. El margen refleja debate sobre si su enfoque era más organizativo que dirigista en sentido estricto.",
+      "justification_en": "Herri Batasuna advocated for a society organized around collective goals of national liberation and socialist transformation, rejecting both extreme individualism and the absence of collective structures. Its vision was not acratic but proposed political and economic organization with collective direction in service of independence and socialism, placing it close to dirigisme without identifying a centralized state as an end in itself. The margin reflects debate over whether its approach was more organizational than strictly dirigiste.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

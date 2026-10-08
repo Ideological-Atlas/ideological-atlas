@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "c0952b2fbcd45f0b9309c70a44eb26cf",
+  "entity_uuid": "a89a9df654025ce3adbbb476450b9579",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Candidatura de Unidad Popular se adscribe ideológicamente al anticapitalismo y al republicanismo socialista, defendiendo abiertamente la intervención pública en la economía, la nacionalización de entidades financieras y un modelo de fuerte presencia del sector público frente a las políticas de privatización o desregulación del mercado. El margen de incertidumbre responde a que su programa enfatiza la ruptura con las instituciones estatales españolas a las que no reconoce, priorizando la soberanía municipal y la transformación social desde los movimientos locales frente al aparato estatal tradicional.",
+      "justification_en": "The Popular Unity Candidacy is ideologically aligned with anti-capitalism and socialist republicanism, openly advocating for public intervention in the economy, the nationalization of financial institutions, and a model with a strong public sector presence against market privatization or deregulation. The margin of uncertainty reflects that its program emphasizes a break with Spanish state institutions, which it does not recognize, prioritizing municipal sovereignty and social transformation from local movements over the traditional state apparatus.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -75,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La organización defiende la salida de la Unión Europea y de la OTAN en un hipotético territorio independiente, oponiéndose a los tratados de libre comercio y a las estructuras supranacionales capitalistas, lo que denota una clara postura de rechazo a la apertura económica internacional neoliberal. El margen se debe a que, si bien rechazan las instituciones globales europeas y atlánticas, su propuesta internacionalista busca la solidaridad y la cooperación entre pueblos soberanos, sin propugnar un aislamiento absoluto autárquico total a nivel cultural o comunitario.",
+      "justification_en": "The organization advocates leaving the European Union and NATO in a hypothetical independent territory, opposing free trade agreements and capitalist supranational structures, which denotes a clear stance against neoliberal international economic openness. The margin is due to the fact that, while they reject European and Atlantic global institutions, their internationalist proposal seeks solidarity and cooperation among sovereign peoples, without advocating for total absolute autarkic isolation at a cultural or community level.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://www.wikidata.org/wiki/Q130761"
+      ]
+    }
+  }
+}

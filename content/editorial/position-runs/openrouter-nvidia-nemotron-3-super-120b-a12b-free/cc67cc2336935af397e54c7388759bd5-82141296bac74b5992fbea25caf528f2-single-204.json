@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": 60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria no ha promovido inhabilitaciones perpetuas por corrupción ni ha defendido medidas punitivas extremas en ese ámbito. Su trayectoria muestra un enfoque de negociación y pacto, incluso tras episodios de crisis internas como la escisión de Nueva Canarias, priorizando la continuidad institucional sobre la exclusión definitiva. Esto indica una posición favorable a la reinserción política permitida, aunque sin llegar a extremos debido a la falta de pronunciamientos explícitos sobre casos concretos de corrupción y sanciones.",
+      "justification_en": "The Canarian Coalition has not promoted perpetual political disqualification for corruption nor defended extreme punitive measures in this area. Its trajectory shows a focus on negotiation and pact, even after internal crises such as the split that led to New Canarias, prioritizing institutional continuity over definitive exclusion. This indicates a favorable stance toward permitted political reintegration, although not reaching extremes due to the lack of explicit statements on concrete corruption cases and sanctions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

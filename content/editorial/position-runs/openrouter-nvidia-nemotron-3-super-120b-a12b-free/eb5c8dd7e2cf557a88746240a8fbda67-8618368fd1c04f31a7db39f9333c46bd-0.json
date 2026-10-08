@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y apoya políticas económicas con intervención estatal para corregir desigualdades y promover el desarrollo territorial, lo que se aleja del laissez-faire absoluto y se sitúa hacia la planificación centralizada, aunque sin llegar a extremos, como refleja su participación en gobiernos de coalición que gestionaron áreas como industria, educación y justicia con políticas activas.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and supports economic policies with state intervention to correct inequalities and promote territorial development, which distances it from absolute laissez-faire and places it toward centralized planning, though not to extremes, as shown by its participation in coalition governments managing areas such as industry, education, and justice with active policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "0b41f11d15234bc999b24985739d5b57": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido apoya un sistema público de pensiones basado en la solidaridad intergeneracional, coherente con su ideología socialdemócrata y su pertenencia a la Alianza Libre Europea, que defiende sistemas de protección social fuertes, como se deduce de su enfoque en políticas sociales y su rechazo a modelos individualistas de capitalización, aunque sin pronunciamientos explícitos sobre el sistema específico.",
+      "justification_en": "The party supports a public pension system based on intergenerational solidarity, consistent with its social-democratic ideology and its membership in the European Free Alliance, which advocates strong social protection systems, as inferred from its focus on social policies and rejection of individualistic capitalization models, although without explicit statements on the specific system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna ha defendido históricamente un mayor grado de autonomía financiera para el País Vasco, incluyendo la transferencia de competencias tributarias y una mayor solidaridad territorial, como se refleja en su apoyo al Plan Ibarretxe y su crítica al concierto económico actual, inclinándose hacia una caja única de solidaridad territorial, aunque sin llegar a la eliminación total de las diferencias forales.",
+      "justification_en": "Eusko Alkartasuna has historically defended greater financial autonomy for the Basque Country, including the transfer of tax competences and stronger territorial solidarity, as reflected in its support for the Ibarretxe Plan and criticism of the current economic agreement, leaning toward a single territorial solidarity fund, though not to the total elimination of foral differences.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": -55,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido defiende una fiscalidad progresiva con impuestos directos que graven más a quienes tienen mayores ingresos, acorde con su ideología socialdemócrata y su objetivo de alcanzar libertad social, como se deduce de su participación en gobiernos que impulsaron políticas redistributivas y su alineación con partidos de centro-izquierda en coaliciones autonómicas.",
+      "justification_en": "The party defends a progressive tax system with direct taxes that levy more on those with higher incomes, in line with its social-democratic ideology and its goal of achieving social freedom, as inferred from its participation in governments that promoted redistributive policies and its alignment with center-left parties in autonomous coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "No hay evidencia documental en el material proporcionado sobre la postura de Eusko Alkartasuna respecto al patrón oro versus el dinero fiduciario. Sin embargo, su ideología socialdemócrata y su enfoque en políticas de gasto público y expansión de derechos sociales sugieren una inclinación hacia posturas más expansivas en política monetaria, aunque sin permitir una conclusión precisa.",
+      "justification_en": "There is no documentary evidence in the provided material regarding Eusko Alkartasuna's stance on the gold standard versus fiat money. However, its social-democratic ideology and focus on public spending policies and expansion of social rights suggest an inclination toward more expansive monetary policy positions, though not allowing a precise conclusion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la cooperación económica y la integración dentro de marcos como la Unión Europea, rechazando el proteccionismo total y favoreciendo el comercio abierto dentro de un marco de solidaridad entre pueblos, lo que lo sitía claramente en contra del autarquismo, aunque sin abrazar el librecambismo global sin condiciones, debido a su énfasis en la justicia social y la protección de sectores vulnerables.",
+      "justification_en": "Eusko Alkartasuna supports economic cooperation and integration within frameworks such as the European Union, rejecting total protectionism and favoring open trade within a framework of solidarity among peoples, placing it clearly against autarky, though not embracing unconditional global free trade, due to its emphasis on social justice and protection of vulnerable sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "No se encuentra en el material proporcionado ninguna mención explícita a la reserva fraccionaria bancaria o al coeficiente de caja del 100%. Dado su carácter socialdemócrata y su apoyo a políticas de intervención económica para estabilidad y crecimiento, es más probable que respalde sistemas bancarios convencionales con reserva fraccionaria, aunque sin evidencia directa que permita un juicio preciso.",
+      "justification_en": "The provided material contains no explicit mention of fractional reserve banking or a 100% reserve ratio. Given its social-democratic character and support for economic intervention policies for stability and growth, it is more likely to support conventional fractional reserve banking systems, although without direct evidence allowing a precise judgment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y ha apoyado iniciativas como el Pacto de Ajuria Enea por la paz y contra el terrorismo, rechazando la violencia y defendiendo derechos laborales y sociales, lo que incluye una postura favorable a límites al despido arbitrario y una protección reforzada del empleo, especialmente en contextos de conflicto social, aunque sin llegar a prohibirlo absolutamente.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and has supported initiatives such as the Ajuria Enea Pact for peace and against terrorism, rejecting violence and defending labor and social rights, which includes a favorable stance toward limits on arbitrary dismissal and strengthened job protection, especially in contexts of social conflict, although without reaching an absolute prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

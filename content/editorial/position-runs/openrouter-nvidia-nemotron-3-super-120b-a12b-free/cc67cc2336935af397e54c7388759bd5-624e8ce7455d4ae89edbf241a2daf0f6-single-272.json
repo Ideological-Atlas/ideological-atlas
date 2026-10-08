@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como progresista y ha apoyado leyes como la de eutanasia y el 'sólo sí es sí', lo que indica una posición favorable a marcos de protección específicos para víctimas de violencia de género. Sin embargo, su enfoque no excluye soluciones jurídicas neutras, lo que sitúa su posición entre el centro y la izquierda en este eje.",
+      "justification_en": "The party defines itself as progressive and has supported laws such as euthanasia and 'only yes means yes', indicating favor toward specific protection frameworks for gender-based violence victims. However, its approach does not exclude neutral legal solutions, placing its position between center and left on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

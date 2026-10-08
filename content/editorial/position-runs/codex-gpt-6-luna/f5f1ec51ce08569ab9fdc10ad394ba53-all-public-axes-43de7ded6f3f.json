@@ -1,0 +1,276 @@
+{
+  "profile_uuid": "35e35050137e5378bbf02c92ab70e27c",
+  "entity_uuid": "f5f1ec51ce08569ab9fdc10ad394ba53",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 2,
+      "margin_left": 42,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe una organización comunista española y menciona el centralismo democrático, pero no expone una postura sobre la secesión territorial. Ese rasgo organizativo permite inferir solo una leve inclinación a favor de la unidad estatal; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The material describes a Spanish communist organisation and mentions democratic centralism, but gives no position on territorial secession. That organisational feature supports only a slight inference in favour of state unity; uncertainty remains broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -18,
+      "margin_left": 35,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El partido surgió contra la dictadura franquista y rechazó la reforma política de la Transición, pero el material no registra una posición propia sobre la monarquía. Su tradición comunista sugiere distancia respecto de la monarquía absolutista, sin aclarar si aceptaba una monarquía simbólica.",
+      "justification_en": "The party opposed Franco's dictatorship and rejected the political reform of the transition, but the material records no position of its own on monarchy. Its communist tradition suggests distance from absolute monarchy, without establishing whether it accepted a symbolic one.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 0,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El material no aborda la gestión de fronteras ni el uso de fuerzas militares para controlarlas. La orientación comunista y la oposición al franquismo no bastan para deducir una preferencia concreta entre militarización y administración civil, por lo que la incertidumbre es amplia a ambos lados.",
+      "justification_en": "The material does not discuss border management or the use of military forces to control borders. Communist ideology and opposition to Francoism are not enough to infer a concrete preference between militarisation and civilian administration, so uncertainty is broad on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -12,
+      "margin_left": 28,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No consta una política del partido sobre regularización o deportación de inmigrantes. Su tradición comunista, centrada en la organización política de la clase trabajadora, permite inferir una leve preferencia por integrar a quienes ya viven en el país, aunque la evidencia directa falta.",
+      "justification_en": "No party policy on regularisation or deportation of immigrants is provided. Its communist tradition, centred on political organisation of the working class, permits a slight inference in favour of including people already living in the country, although direct evidence is absent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas no indican criterios de ciudadanía ni una posición sobre nacionalidad por nacimiento o ascendencia. La identidad comunista del partido no resuelve esta cuestión jurídica, así que no hay base para inclinarse con confianza hacia ninguno de los dos principios.",
+      "justification_en": "The supplied sources do not give citizenship criteria or a position on citizenship by birth or descent. The party's communist identity does not settle this legal question, so there is no sound basis for favouring either principle with confidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -3,
+      "margin_left": 39,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No hay información sobre concertinas, muros ni las fronteras de Ceuta y Melilla. La oposición del partido a la dictadura no establece por sí sola qué barreras físicas habría apoyado, así que cualquier inclinación hacia retirarlas es mínima y muy incierta.",
+      "justification_en": "There is no information about razor wire, walls, or the borders of Ceuta and Melilla. The party's opposition to dictatorship does not by itself establish which physical barriers it would have supported, so any preference for removing them is slight and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -14,
+      "margin_left": 30,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material no recoge una propuesta sobre apertura o cierre de fronteras a la inmigración. El internacionalismo asociado a la tradición comunista sugiere una inclinación moderada hacia la apertura, pero no permite atribuir al partido un programa migratorio concreto.",
+      "justification_en": "The material provides no proposal on opening or closing borders to immigration. The internationalism associated with communist tradition suggests a moderate inclination towards openness, but it does not establish a specific immigration programme for the party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No se documenta una posición sobre tramitar solicitudes de asilo en terceros países o exclusivamente en suelo nacional. La orientación política general del partido no determina este diseño administrativo, por lo que ambas opciones quedan abiertas.",
+      "justification_en": "No position is documented on processing asylum claims in third countries or exclusively on national soil. The party's general political orientation does not determine this administrative design, leaving both options open.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -17,
+      "margin_left": 35,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes identifican al partido como comunista estalinista, pero no detallan sus posiciones sobre cuestiones sociales concretas. Esa tradición permite inferir una inclinación progresista frente al conservadurismo, aunque la falta de políticas sociales explícitas deja un margen amplio.",
+      "justification_en": "The sources identify the party as Stalinist communist, but do not detail its positions on specific social questions. That tradition permits an inference towards progressivism over conservatism, though the lack of explicit social policies leaves a broad margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 79,
+      "margin_left": 13,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "La fuente define al partido por su ideología comunista estalinista y marxista-leninista, corrientes que favorecen la dirección colectiva de la economía frente al libre mercado. La orientación intervencionista está clara, aunque el material no especifica un modelo económico detallado.",
+      "justification_en": "The source identifies the party with Stalinist communist and Marxist-Leninist ideology, currents that favour collective direction of the economy over free markets. The interventionist orientation is clear, though the material does not specify a detailed economic model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 84,
+      "margin_left": 9,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "El material indica que el partido se organizó según el principio del centralismo democrático y lo identifica como comunista estalinista. Ambos rasgos apuntan a una estructura dirigida y disciplinada, lejos de la acracia; queda alguna incertidumbre sobre cuánto dirigismo defendía en cada ámbito social.",
+      "justification_en": "The material states that the party was organised according to democratic centralism and identifies it as Stalinist communist. Both features point to a disciplined, directed structure far from acracy; some uncertainty remains about how much direction it favoured in each area of society.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": -2,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan el derecho al olvido, la privacidad digital ni los registros públicos inmutables. La disciplina y el centralismo de su tradición política no bastan para trasladar una preferencia concreta a la gestión de datos personales.",
+      "justification_en": "The sources do not address the right to be forgotten, digital privacy, or immutable public records. Discipline and centralism in the party's political tradition are not enough to infer a concrete preference about personal data management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 4,
+      "margin_left": 44,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No consta una posición del partido sobre regulación de la inteligencia artificial. Su defensa de una economía dirigida ofrece una base débil para inferir cierta disposición a regular tecnologías, pero no aclara el alcance ni el momento de esa regulación.",
+      "justification_en": "No party position on artificial intelligence regulation is provided. Its support for a directed economy offers a weak basis for inferring some willingness to regulate technology, but does not clarify the scope or timing of such regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 9,
+      "margin_left": 39,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "El material no menciona soberanía de datos ni circulación digital transfronteriza. La tradición estalinista y centralista permite una leve inferencia a favor del control público y territorial de recursos estratégicos, pero no documenta una política tecnológica concreta.",
+      "justification_en": "The material does not mention data sovereignty or cross-border digital flows. The party's Stalinist and centralist tradition permits a slight inference in favour of public and territorial control of strategic resources, but documents no specific technology policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 15,
+      "margin_left": 30,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No hay una postura documentada sobre identidad obligatoria o anonimato en redes sociales. El centralismo democrático apunta débilmente hacia sistemas más regulados y supervisados, pero no permite atribuir al partido una preferencia específica sobre identidad digital.",
+      "justification_en": "There is no documented position on mandatory identity or anonymity on social networks. Democratic centralism weakly points towards more regulated and supervised systems, but does not establish a specific party preference on digital identity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 37,
+      "margin_left": 18,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "El material no describe una política escolar, pero la ideología comunista y su énfasis en la igualdad social hacen más probable una educación comprensiva que la selección académica temprana. La inclinación es moderada porque no se aporta un programa educativo propio.",
+      "justification_en": "The material does not describe a school policy, but communist ideology and its emphasis on social equality make comprehensive education more likely than early academic selection. The inclination is moderate because no education programme of its own is provided.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": -29,
+      "margin_left": 27,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "No se ofrece una postura explícita sobre currículos escolares. El centralismo democrático y la estructura disciplinada del partido permiten inferir preferencia por una dirección educativa común frente a la autonomía total de cada centro, con incertidumbre sobre su grado.",
+      "justification_en": "No explicit position on school curricula is provided. Democratic centralism and the party's disciplined structure permit an inference in favour of common educational direction over complete school autonomy, with uncertainty about its extent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": -26,
+      "margin_left": 29,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "Las fuentes no aclaran si el partido defendía la escolarización obligatoria o la educación en el hogar. Su tradición comunista, favorable a la organización colectiva y a la provisión pública, sugiere una inclinación hacia la educación estatal, sin establecer una obligación legal concreta.",
+      "justification_en": "The sources do not clarify whether the party supported compulsory schooling or home education. Its communist tradition, favouring collective organisation and public provision, suggests an inclination towards state education, without establishing a specific legal obligation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 23,
+      "margin_left": 29,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "No se documenta una política lingüística del partido ni una posición sobre lenguas regionales en la enseñanza. Su organización como partido español centralista permite una inclinación moderada hacia la lengua estatal, aunque no demuestra rechazo de las lenguas regionales.",
+      "justification_en": "No party language policy or position on regional languages in education is documented. Its organisation as a centralist Spanish party permits a moderate inclination towards the state language, though it does not demonstrate opposition to regional languages.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 67,
+      "margin_left": 15,
+      "margin_right": 13,
+      "provenance": "family",
+      "justification_es": "El material no incluye propuestas universitarias, pero la ideología comunista y su rechazo del predominio del mercado respaldan una inferencia favorable a servicios educativos públicos y accesibles. La gratuidad universitaria encaja con esa orientación, aunque no aparece como compromiso explícito.",
+      "justification_en": "The material includes no university proposals, but communist ideology and its rejection of market dominance support an inference in favour of accessible public education. Free university fits that orientation, although it is not stated as an explicit commitment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)",
+        "https://www.wikidata.org/wiki/Q3134856"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": -56,
+      "margin_left": 16,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "No se aporta una propuesta educativa religiosa o laica. La tradición comunista estalinista permite inferir una preferencia por la enseñanza secular frente a la confesional obligatoria, pero no demuestra que el partido defendiera excluir toda expresión religiosa de las escuelas.",
+      "justification_en": "No religious or secular education proposal is supplied. The Stalinist communist tradition permits an inference in favour of secular teaching over compulsory confessional education, but does not show that the party supported excluding all religious expression from schools.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 52,
+      "margin_left": 18,
+      "margin_right": 17,
+      "provenance": "family",
+      "justification_es": "El material no trata los valores que debían enseñarse en la escuela. La tradición comunista internacionalista y sus vínculos con movimientos de otros países hacen más plausible una orientación hacia valores globales que hacia el patriotismo nacional exclusivo.",
+      "justification_en": "The material does not address which values schools should teach. The internationalist communist tradition and its links with movements in other countries make an orientation towards global values more plausible than exclusive national patriotism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": -48,
+      "margin_left": 21,
+      "margin_right": 17,
+      "provenance": "family",
+      "justification_es": "No hay una postura explícita sobre el estatus benéfico de las escuelas privadas ni su subvención. La ideología comunista y su crítica de las jerarquías de clase permiten inferir apoyo a retirar privilegios institucionales de centros de élite.",
+      "justification_en": "There is no explicit position on the charitable status or public subsidy of private schools. Communist ideology and its critique of class hierarchies permit an inference in favour of removing institutional privileges from elite schools.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -43,
+      "margin_left": 23,
+      "margin_right": 18,
+      "provenance": "family",
+      "justification_es": "El material no expone una política sobre centros concertados o cheques escolares. La tradición comunista, crítica de las desigualdades de clase y favorable a la provisión pública, hace más probable reducir la enseñanza privada subvencionada que extender vales universales.",
+      "justification_en": "The material gives no policy on state-subsidised private schools or school vouchers. The communist tradition, critical of class inequalities and favourable to public provision, makes reducing subsidised private education more likely than extending universal vouchers.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España_(marxista-leninista)"
+      ]
+    }
+  }
+}

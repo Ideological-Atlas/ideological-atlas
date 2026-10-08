@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo de Jordi Pujol, CiU mantuvo un modelo de financiación de la educación concertada que permitió la coexistencia de escuelas públicas y privadas con fondos públicos, sin impulsar su eliminación progresiva ni defender un cheque escolar universal. En la década de los noventa, el partido apoyó acuerdos que preservaban el sistema mixto, evitando reformas radicales en cualquiera de las dos direcciones. Esta posición refleja un enfoque pragmático orientado a la estabilidad del sistema educativo catalán, priorizando el acuerdo sobre la transformación ideológica.",
+      "justification_en": "Under Jordi Pujol's leadership, CiU maintained a model of concertada education financing that allowed coexistence between public and privately managed schools with public funds, without pushing for the elimination of subsidized private schools or advocating a universal school voucher. In the nineteen nineties, the party supported agreements preserving the mixed system, avoiding radical reforms in either direction. This reflects a pragmatic approach focused on stability of the Catalan education system, prioritizing agreement over ideological transformation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU defendió la inmersión lingüística en catalán como eje central de su política educativa, impulsando su uso en la enseñanza desde los años ochenta. Aunque no llegó a exigir clases exclusivamente en catalán en todos los niveles, sí promovió su uso obligatorio en áreas clave del currículo, especialmente en educación primaria y secundaria. Esta postura refleja un compromiso con la normalización del catalán en el sistema educativo, sin llegar a la exclusión total del castellano, pero favoreciendo claramente el uso del catalán como lengua vehicular.",
+      "justification_en": "CiU defended linguistic immersion in Catalan as a central axis of its educational policy, promoting its use in teaching from the nineteen eighties onward. While it did not demand classes exclusively in Catalan at all levels, it promoted mandatory use of Catalan in key areas of the curriculum, especially in primary and secondary education. This stance reflects a commitment to the normalization of Catalan in the education system, without reaching total exclusion of Spanish, but clearly favoring Catalan as the vehicular language.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

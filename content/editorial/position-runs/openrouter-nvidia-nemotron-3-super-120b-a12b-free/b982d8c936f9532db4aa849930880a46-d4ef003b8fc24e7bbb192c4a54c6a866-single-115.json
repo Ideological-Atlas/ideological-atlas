@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 63,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una postura de apoyo a políticas de salud pública durante su etapa de gobierno en la Generalidad, colaborando con gobiernos estatales tanto socialistas como del PP en materias de coordinación sanitaria y prevención, lo que indica una inclinación hacia medidas colectivas en salud sin llegar a defender la obligatoriedad legal absoluta. No hay registros de que el partido haya promovido explícitamente la libertad absoluta de elección médica como principio ideológico, sino que priorizó el consenso y la gestión técnica en salud pública, situándose en una posición intermedia pero próxima al centro-derecho en este eje.",
+      "justification_en": "The party supported public health policies during its time in government in Catalonia, cooperating with both socialist and PP-led central governments on health coordination and prevention, indicating a leaning toward collective health measures without advocating for absolute legal obligation. There is no record of the party explicitly promoting absolute medical choice freedom as an ideological principle; instead, it prioritized consensus and technical management in public health, placing it in an intermediate position but leaning toward center-right on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "59cc433959e443a09d05011242661886": {
+      "value": 35,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña defendió un modelo de financiación autonómica basado en acuerdos negociados con el Estado, como el concierto económico, evitando la igualdad fiscal jacobina. Su apoyo a gobiernos socialistas y populares incluyó pactos para desarrollar la financiación autonómica iniciada en la etapa socialista, como se refleja en el Pacto del Majestic con el PP, que mantuvo el sistema de conciertos y rechazó la supresión de los fueros económicos.",
+      "justification_en": "Democratic Convergence of Catalonia advocated for a negotiated fiscal autonomy model, such as the economic agreement, opposing jacobin fiscal equality. Its support for both socialist and popular governments included pacts to develop the autononomic financing initiated during the socialist era, as seen in the Majestic Pact with the PP, which upheld the agreement system and rejected abolishing economic fueros.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

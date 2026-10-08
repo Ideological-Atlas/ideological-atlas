@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende una mayor autonomía para las islas dentro de España, pero rechaza la independencia y apoya la Constitución y la monarquía, lo que indica una apertura a la cooperación con el Estado y la Unión Europea, aunque con un enfoque en la defensa de los intereses canarios. Su apoyo a leyes como la de eutanasia o el 'sólo sí es sí' muestra una postura progresista y abierta a reformas sociales, mientras que su histórica defensa de la autonomía sugiere cierto grado de preferencia por la autogestión, sin llegar al extremo autárquico.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy within Spain, rejecting independence and supporting the Constitution and monarchy, indicating openness to cooperation with the state and the European Union, while prioritizing Canarian interests. Its support for progressive laws such as euthanasia and the 'only yes means yes' law reflects a socially open stance, whereas its historical defense of autonomy suggests a preference for self-governance, without reaching an autarkic extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

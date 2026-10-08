@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "e423a19bf9215d37af0ac023a99db91f",
+  "entity_uuid": "d974166dc3a851efa20cfc81c0c94adb",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "732dcd75cbc44895bdf4527f1addd333": {
+      "value": -12,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe a la CIG como sindicato de clase y nacionalista gallego, pero no documenta una postura sobre la carne cultivada; su orientación colectiva solo permite una inferencia muy débil hacia la regulación pública, con gran incertidumbre en ambos sentidos.",
+      "justification_en": "The material describes the CIG as a class-based Galician nationalist union, but documents no position on cultivated meat; its collective orientation permits only a very weak inference toward public regulation, with substantial uncertainty in either direction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "95d193fac3c74f90b017e7fa7191835f": {
+      "value": -17,
+      "margin_left": 48,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "No consta una posición de la CIG sobre regadíos ilegales. Su defensa documentada de los intereses laborales desde una orientación de clase y territorial permite inferir, con cautela, cierta preferencia por reglas públicas frente a una amnistía, sin determinar una política hídrica concreta.",
+      "justification_en": "No CIG position on illegal irrigation is documented. Its stated defence of labour interests through a class-based and territorial approach permits a cautious inference of some preference for public rules over amnesty, without establishing a specific water policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "abf430f76f114d9aa69cac1efe7531b1": {
+      "value": -23,
+      "margin_left": 43,
+      "margin_right": 51,
+      "provenance": "family",
+      "justification_es": "El material no trata sobre macrogranjas ni ganadería intensiva. La orientación sindical de clase y la defensa de intereses colectivos permiten inferir una inclinación limitada hacia controles públicos de actividades económicas, aunque no prueban que la CIG apoye prohibiciones ganaderas.",
+      "justification_en": "The material says nothing about mega-farms or intensive livestock. The union's class-based orientation and defence of collective interests permit a limited inference toward public controls on economic activity, though they do not show that the CIG supports livestock bans.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 2,
+      "margin_left": 51,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas no indican qué artes de pesca defiende la CIG. Su carácter de sindicato de clase con actividad territorial gallega no permite inferir una preferencia concreta entre prohibir el arrastre y mantener libertad de artes, por lo que la posición queda casi indeterminada.",
+      "justification_en": "The supplied sources do not say which fishing methods the CIG supports. Its status as a class-based union operating in Galicia does not establish a preference between banning trawling and preserving freedom of gear, so its position remains nearly undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "1805a2a546f043e6817968efd9b8d797": {
+      "value": -62,
+      "margin_left": 25,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La CIG se define por la defensa de intereses laborales y el material describe una organización sindical de clase, rasgos compatibles con servicios colectivos de cuidados y conciliación pública. No se aporta una propuesta directa sobre dependencia o reparto de cuidados, así que persiste incertidumbre apreciable.",
+      "justification_en": "The CIG is described as a class-based union defending labour interests, traits compatible with collective care services and public work-life support. No direct proposal on dependency care or care responsibilities is supplied, so appreciable uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -18,
+      "margin_left": 43,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material no menciona ayudas por nacimiento ni políticas demográficas. La defensa sindical de intereses colectivos permite inferir cierta receptividad a apoyos públicos, pero no acredita que la CIG prefiera incentivos específicos a la natalidad; la incertidumbre es amplia.",
+      "justification_en": "The material does not mention birth grants or demographic policy. The union's defence of collective interests permits some inference of openness to public support, but does not establish that the CIG favours specific birth incentives; uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "2d33a475476e45198421068c4a89de0d": {
+      "value": -57,
+      "margin_left": 28,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La orientación de clase de la CIG y su defensa de intereses laborales hacen plausible inferir apoyo a una intervención pública que amplíe el acceso a bienes esenciales, como la vivienda. Las fuentes no exponen una política de vivienda, por lo que el respaldo a un parque masivo no está documentado.",
+      "justification_en": "The CIG's class-based orientation and defence of labour interests make it plausible to infer support for public intervention that broadens access to essential goods such as housing. The sources set out no housing policy, so support for a massive public stock is undocumented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": -24,
+      "margin_left": 47,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no hablan de la regla británica de actualización de pensiones ni de una política equivalente de la CIG. Su orientación de clase permite inferir de forma débil preferencia por proteger ingresos laborales y sociales, pero no establece una postura sobre esta regla concreta.",
+      "justification_en": "The sources do not discuss the British pension uprating rule or an equivalent CIG policy. Its class-based orientation permits a weak inference in favour of protecting labour and social incomes, but establishes no view on this particular rule.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "5df245eee2d04fed92c266c00c16dfef": {
+      "value": -73,
+      "margin_left": 18,
+      "margin_right": 26,
+      "provenance": "family",
+      "justification_es": "La CIG es un sindicato de clase que defiende intereses laborales, una identidad más compatible con prestaciones y protección social organizadas colectivamente que con depender solo de la caridad privada. El material no formula una posición expresa sobre un sistema universal de cuna a tumba.",
+      "justification_en": "The CIG is a class-based union defending labour interests, an identity more compatible with collectively organised benefits and social protection than reliance on private charity alone. The material states no explicit position on a cradle-to-grave welfare system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "618e7935baa84c618e1598382ee85409": {
+      "value": -61,
+      "margin_left": 27,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa de los intereses laborales por un sindicato de clase permite inferir apoyo a proteger a quienes pierden su empleo mediante prestaciones públicas. No hay evidencia aportada de que la CIG defienda una prestación indefinida, por lo que la posición queda lejos de ser explícita.",
+      "justification_en": "A class-based union's defence of labour interests permits an inference of support for public benefits protecting people who lose their jobs. No supplied evidence shows that the CIG backs indefinite benefits, so this position is far from explicit.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "82690ba3760d4826ae10eec35de54835": {
+      "value": 31,
+      "margin_left": 42,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no especifica si las ayudas deben condicionarse al empleo. La defensa sindical de trabajadores permite inferir interés por vincular derechos sociales con condiciones laborales dignas, pero no prueba preferencia por workfare ni por ayudas incondicionales; ambas direcciones mantienen dudas.",
+      "justification_en": "The material does not specify whether benefits should be conditional on work. The union's defence of workers permits an inference of interest in linking social rights with decent labour conditions, but proves no preference for workfare or unconditional aid; uncertainty remains in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": -48,
+      "margin_left": 34,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La orientación sindical de clase respalda como inferencia la protección del poder adquisitivo de las personas trabajadoras y pensionistas, lo que apunta a ajustes que superen la congelación nominal. Las fuentes no detallan propuestas de pensiones de la CIG ni el nivel de actualización que defendería.",
+      "justification_en": "A class-based union orientation supports an inference in favour of protecting workers' and pensioners' purchasing power, pointing toward increases beyond a nominal freeze. The sources give no details of CIG pension proposals or the uprating level it would support.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -54,
+      "margin_left": 31,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La defensa de intereses laborales desde una orientación de clase permite inferir apoyo a una red de seguridad económica pública para personas sin recursos. El material no menciona el ingreso mínimo vital ni defiende que sea perpetuo, de modo que la inclinación no acredita esa propuesta concreta.",
+      "justification_en": "Defending labour interests through a class-based approach permits an inference of support for a public economic safety net for people without resources. The material does not mention minimum income or argue that it should be perpetual, so this tendency does not establish that specific proposal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "1287261bfae946c28bebb421226294d1": {
+      "value": -14,
+      "margin_left": 46,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No hay en las fuentes una postura de la CIG sobre cruceros. Su orientación nacionalista y territorial podría hacer plausible cierta atención a los efectos locales de la actividad económica, pero no permite concluir que apoye prohibir atraques o promover ese turismo.",
+      "justification_en": "The sources provide no CIG position on cruise ships. Its nationalist and territorial orientation could make some attention to local economic effects plausible, but does not establish support for banning docking or promoting this form of tourism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": -12,
+      "margin_left": 48,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material no aborda hoteles en primera línea ni aplicación de la ley costera. La vinculación de la CIG con la defensa de intereses territoriales permite inferir débilmente interés por regulación local, pero no una preferencia documentada entre demolición y amnistía urbanística.",
+      "justification_en": "The material does not address beachfront hotels or coastal law enforcement. The CIG's territorial focus permits a weak inference of interest in local regulation, but documents no preference between demolition and urban amnesty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": -29,
+      "margin_left": 41,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen una política sindical sobre pisos turísticos. La orientación territorial y de defensa colectiva de la CIG permite una inferencia moderada hacia reglas que protejan intereses locales, aunque no demuestra apoyo a una prohibición total ni define límites concretos.",
+      "justification_en": "The sources describe no union policy on tourist apartments. The CIG's territorial focus and defence of collective interests permit a moderate inference toward rules protecting local interests, though they show no support for a total ban or any specific limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "ac5093375bc549409da36dc9113a0359": {
+      "value": -18,
+      "margin_left": 48,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La CIG se presenta como organización sindical nacionalista gallega, pero las fuentes no tratan la compra de vivienda por extranjeros. Su énfasis territorial permite inferir una leve sensibilidad hacia el control local del mercado, sin acreditar restricciones por nacionalidad.",
+      "justification_en": "The CIG is described as a Galician nationalist union, but the sources do not address foreign purchases of housing. Its territorial emphasis permits a slight inference of sensitivity to local market control, without establishing nationality-based restrictions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "b4e840ea48ea454d940b0641e931e455": {
+      "value": -19,
+      "margin_left": 46,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "No consta una postura de la CIG sobre límites de aforo en ciudades o espacios naturales. Su orientación territorial puede sugerir atención a la gestión local de recursos y actividades, pero no determina si favorecería cupos o acceso libre.",
+      "justification_en": "No CIG position on capacity limits in cities or natural areas is documented. Its territorial orientation may suggest attention to local management of resources and activities, but does not determine whether it would favour quotas or free access.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "ba8a3d16021d41418022873bfd4af197": {
+      "value": -3,
+      "margin_left": 51,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican una posición de la CIG sobre visados para turistas de la Unión Europea. El nacionalismo gallego documentado no basta para deducir una postura sobre movilidad turística, así que no hay base para inclinarse con confianza hacia ninguno de los polos.",
+      "justification_en": "The sources do not indicate a CIG position on visas for tourists from the European Union. Its documented Galician nationalism is not enough to infer a view on tourist mobility, leaving no basis for a confident preference for either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "bac26c7b9d9747a7837d869956fff20a": {
+      "value": 1,
+      "margin_left": 49,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no presenta opiniones de la CIG sobre alcohol en zonas turísticas. Su carácter de sindicato de clase y orientación nacionalista no aporta una relación clara con este asunto, por lo que cualquier inclinación entre restricciones públicas y responsabilidad individual sería muy incierta.",
+      "justification_en": "The material gives no CIG view on alcohol in tourist areas. Its class-based and nationalist union identity has no clear connection to this issue, so any preference between public restrictions and individual responsibility would be highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c368f08c09044bf985c7f33d5ad7d105": {
+      "value": -16,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "No se aporta una postura de la CIG sobre vuelos cortos. La orientación territorial y colectiva de la organización permite inferir débilmente apertura a regular actividades por sus efectos locales, pero no documenta apoyo a prohibiciones de vuelos ni a restricciones concretas.",
+      "justification_en": "No CIG position on short-haul flights is supplied. The organisation's territorial and collective orientation permits a weak inference of openness to regulating activities for their local effects, but documents no support for flight bans or specific restrictions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 9,
+      "margin_left": 50,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si la CIG desea abolir o fomentar libremente el turismo. Como sindicato activo en Galicia, su orientación territorial permite inferir interés por sus efectos en el empleo local, pero no una valoración general del turismo como actividad.",
+      "justification_en": "The sources do not say whether the CIG wants tourism abolished or fully unrestricted. As a union active in Galicia, its territorial orientation permits an inference of interest in effects on local employment, but not a general judgement on tourism as an activity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -38,
+      "margin_left": 39,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La defensa documentada de los intereses laborales por la CIG permite inferir preferencia por derechos y garantías colectivas exigibles frente a depender solo de acuerdos privados. Las fuentes no tratan la protección de consumidores turísticos ni acreditan una propuesta específica para esos servicios.",
+      "justification_en": "The CIG's documented defence of labour interests permits an inference in favour of enforceable collective rights and safeguards rather than relying only on private agreements. The sources do not address tourist consumer protection or establish a specific proposal for those services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": -27,
+      "margin_left": 43,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La CIG defiende intereses laborales desde una perspectiva territorial, lo que permite inferir interés en la estructura del empleo gallego y sus sectores. El material no propone desmantelar el turismo ni priorizar servicios o reindustrialización, así que esa orientación es incierta.",
+      "justification_en": "The CIG defends labour interests through a territorial approach, permitting an inference of concern for Galicia's employment structure and sectors. The material proposes neither dismantling tourism nor prioritising services or reindustrialisation, so this tendency remains uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    }
+  }
+}

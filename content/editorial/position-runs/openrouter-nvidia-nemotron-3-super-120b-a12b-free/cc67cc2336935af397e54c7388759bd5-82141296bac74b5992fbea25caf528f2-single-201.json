@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria mantiene una estructura federal y defiende la autonomía de Canarias dentro de España, lo que sugiere un equilibrio entre la disciplina de partido necesaria para la cohesión de una federación y cierta apertura a la participación individual en las listas electorales. Aunque no hay declaraciones explícitas sobre su preferencia por listas abiertas o cerradas, su funcionamiento como federación de partidos implica mecanismos internos de negociación y acuerdos que permiten cierta flexibilidad, sin llegar a la apertura total de las listas. Por ello, se sitúa ligeramente hacia la derecha del eje, favoreciendo la disciplina de partido pero sin excluir matices de autonomía interna. El margen refleja la ausencia de fuentes directas que especifiquen su posición en este tema, aunque se infiere de su estructura organizativa y su historial de pactos y coaliciones.",
+      "justification_en": "The Canarian Coalition maintains a federal structure and defends Canarian autonomy within Spain, suggesting a balance between the party discipline needed for federation cohesion and some openness to individual participation in electoral lists. While there are no explicit statements on its preference for open or closed lists, its functioning as a federation of parties implies internal negotiation mechanisms allowing flexibility, without reaching full list openness. Thus, it is placed slightly to the right of the axis, favoring party discipline without excluding internal autonomy nuances. The margin reflects the lack of direct sources specifying its position on this issue, though inferred from its organizational structure and history of pacts and coalitions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

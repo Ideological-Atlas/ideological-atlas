@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la unidad de España y la Constitución, rechazando la independencia y apoyando la monarquía, lo que indica una posición no alineada con posturas intervencionistas globales. Su enfoque se centra en la autonomía canaria dentro del Estado español, sin pronunciamientos claros sobre intervenciones militares extranjeras o políticas de defensa activa más allá del marco nacional. Esto sugiere una tendencia hacia la neutralidad estricta en asuntos externos, aunque su participación en acuerdos de gobierno con partidos nacionales como el PP o el PSOE implica cierto grado de alineación con la política estatal, lo que introduce incertidumbre. El margen refleja esta ambigüedad: mayor incertidumbre hacia la izquierda (neutralidad) por su énfasis en lo autonómico y menos hacia la derecha por su colaboración en gobiernos estatales.",
+      "justification_en": "Canarian Coalition upholds Spanish unity and the Constitution, rejecting independence and supporting the monarchy, indicating a non-aligned stance toward global interventionism. Its focus is on Canarian autonomy within the Spanish state, without clear pronouncements on foreign military interventions or active defense policies beyond the national framework. This suggests a tendency toward strict neutrality in external affairs, although its participation in government agreements with national parties like the PP or PSOE implies some alignment with state policy, introducing uncertainty. The margin reflects this ambiguity: greater uncertainty toward the left (neutrality) due to its emphasis on autonomy, and less toward the right due to its collaboration in state governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

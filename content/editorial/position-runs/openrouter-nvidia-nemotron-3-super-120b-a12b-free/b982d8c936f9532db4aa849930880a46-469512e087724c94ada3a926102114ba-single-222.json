@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "95d193fac3c74f90b017e7fa7191835f": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Cataluña apoyó políticas de modernización agrícola y gestión de recursos hídricos alineadas con su enfoque liberal y pragmático, favoreciendo soluciones negociadas y marcos legales sobre medidas restrictivas. Durante su gobierno en la Generalidad, impulsó acuerdos con el Estado para la financiación autonómica y la gestión de competencias, incluyendo recursos hídricos, priorizando la cooperación y la legalidad frente al cierre forzoso. Esto refleja una inclinación hacia la legalización y amnistía como medio para integrar usos existentes en un marco regulado, sin descartar el control, pero evitando la confrontación directa.",
+      "justification_en": "Democratic Convergence of Catalonia supported agricultural modernization and water resource management aligned with its liberal and pragmatic approach, favoring negotiated solutions and legal frameworks over restrictive measures. During its governance in the Generalitat, it promoted agreements with the State on autonomous financing and competences, including water resources, prioritizing cooperation and legality over forced closure. This reflects an inclination toward legalization and amnesty as a means to integrate existing uses into a regulated framework, without rejecting control, but avoiding direct confrontation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

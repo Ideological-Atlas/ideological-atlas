@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "61de8a7324c150338d520e2c392e843a",
+  "entity_uuid": "facaa9cde9bc560193a3fc9e5c9db69f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen movilizaciones contra la guerra de Irak organizadas principalmente por entidades pacifistas, pero no documentan una postura sobre ayudas culturales para jóvenes. La asociación con el pacifismo no permite deducir una preferencia en esta cuestión; por eso la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The sources describe protests against the Iraq War, organised mainly by anti-war groups, but do not document a position on cultural benefits for young people. An association with pacifism does not establish a preference on this issue, so the position is centred and uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material documenta oposición a la guerra y movilización pacifista, sin información sobre prioridades presupuestarias entre jóvenes y pensionistas. La actividad del movimiento no permite inferir una preferencia para este reparto; la posición queda centrada, con amplia incertidumbre a izquierda y derecha.",
+      "justification_en": "The material documents opposition to war and peace activism, without information about budget priorities between young people and pensioners. The movement's activity does not establish a preference on this allocation, so the position is centred with broad uncertainty to either side.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes presentan un movimiento contra la guerra, organizado principalmente por grupos pacifistas, pero no tratan los contratos de prácticas ni el voluntariado corporativo. No hay un vínculo documentado que permita inferir una postura laboral concreta; se adopta el centro con márgenes amplios.",
+      "justification_en": "The sources present an anti-war movement organised mainly by peace groups, but do not address internship contracts or corporate volunteering. No documented link supports inferring a specific labour position, so the value is centred with broad margins.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material factual se refiere a protestas contra la guerra de Irak y a su organización pacifista; no aporta información sobre vivienda pública, propiedad o alquiler social. Esa identidad política no basta para inferir una política de vivienda, así que la posición queda centrada y muy incierta.",
+      "justification_en": "The factual material concerns protests against the Iraq War and their peace movement organisers; it provides no information about public housing, ownership or social rent. That political identity is insufficient to infer a housing policy, so the position remains centred and highly uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes documentan movilizaciones pacifistas, pero no una postura sobre propiedad pública de infraestructuras, peajes o gestión privada. La oposición a una guerra no determina estas decisiones económicas; se asigna una posición central sin preferencia documentada y con incertidumbre amplia.",
+      "justification_en": "The sources document peace demonstrations, but no position on public infrastructure ownership, tolls or private management. Opposition to a war does not determine these economic choices; a centred value reflects the absence of a documented preference, with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La información disponible describe oposición a la guerra y protestas coordinadas, sin tratar la liberalización del suelo ni su protección estatal. No puede trasladarse la identidad pacifista a una postura urbanística concreta; la posición queda centrada, con márgenes amplios por falta de evidencia.",
+      "justification_en": "The available information describes opposition to war and coordinated demonstrations, without addressing land liberalisation or state protection. A specific planning position cannot be inferred from the peace movement identity, so the value is centred with broad margins for lack of evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material caracteriza las protestas por su oposición a la guerra de Irak y su alcance internacional; no menciona prioridades ferroviarias ni inversión en alta velocidad o trenes locales. No hay base para atribuir una preferencia de transporte, por lo que se mantiene el centro y un margen amplio.",
+      "justification_en": "The material characterises the protests by their opposition to the Iraq War and their international scale; it does not mention railway priorities or investment in high speed and local trains. There is no basis for assigning a transport preference, so the value stays centred with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes disponibles tratan de movilizaciones contra la guerra y no informan sobre HS dos ni sobre grandes proyectos ferroviarios. La posición pacifista descrita no permite deducir apoyo o rechazo a esas obras; se asigna el centro y se conserva gran incertidumbre en ambos sentidos.",
+      "justification_en": "The available sources concern anti-war demonstrations and provide no information about HS two or major railway projects. The documented peace stance does not establish support or opposition to such works, so the value is centred and uncertainty remains substantial in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El movimiento está documentado como una serie de protestas contra la guerra, no como una organización con propuestas de planificación urbana. No existe evidencia que conecte su rasgo pacifista con urbanismo estatal o libre; la posición se deja en el centro y el margen es amplio.",
+      "justification_en": "The movement is documented as a series of protests against war, not as an organisation with urban planning proposals. No evidence connects its peace activism to state planning or free urbanism; the value is left at the centre with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material acredita movilización pacifista y oposición a la guerra, pero no ofrece propuestas sobre renta universal ni ayudas estatales. La pertenencia a este movimiento no permite deducir una posición sobre transferencias económicas; el centro refleja esa falta de evidencia y el margen es amplio.",
+      "justification_en": "The material establishes peace activism and opposition to war, but offers no proposals on universal income or state aid. Membership in this movement does not establish a position on economic transfers; the centred value reflects that lack of evidence and the margin is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas contra la guerra y no una doctrina económica sobre propiedad privada. El pacifismo documentado no permite situar al movimiento entre propiedad absoluta y abolición; se mantiene una posición central con incertidumbre amplia a ambos lados.",
+      "justification_en": "The sources describe anti-war protests and no economic doctrine concerning private property. The documented peace activism does not locate the movement between absolute private property and abolition, so the value remains centred with broad uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La información aportada se centra en la oposición a la guerra y la escala de las manifestaciones; no aborda salarios ni regulación del mercado laboral. No hay rasgo documentado que permita inferir una preferencia en este eje, así que se usa el centro y un margen amplio.",
+      "justification_en": "The supplied information focuses on opposition to war and the scale of the demonstrations; it does not address wages or labour market regulation. No documented feature supports inferring a preference on this axis, so the value is centred with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes atribuyen la organización de muchas protestas a entidades pacifistas, pero no indican una posición sobre afiliación sindical obligatoria o abolición de sindicatos. La actividad descrita no permite resolver esa cuestión; la posición queda centrada, con alta incertidumbre en ambos sentidos.",
+      "justification_en": "The sources attribute the organisation of many protests to peace groups, but do not state a position on compulsory union membership or abolishing unions. The activity described does not resolve that question; the value is centred, with high uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material documenta una movilización contra la guerra, sin propuestas sobre subsidios públicos en general. Ni la oposición bélica ni la organización pacifista revelan cuánto apoyo estatal desea el movimiento; por ello se deja la posición en el centro y se amplía el margen.",
+      "justification_en": "The material documents an anti-war mobilisation, without proposals about public subsidies in general. Neither opposition to war nor peace group organisation reveals how much state support the movement favours; the value is therefore centred with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen manifestaciones contra la guerra de Irak, pero no una posición sobre moneda, banca o criptoactivos. El rasgo pacifista documentado no ofrece una inferencia fundada para este asunto; el valor permanece centrado y los márgenes expresan la falta de evidencia.",
+      "justification_en": "The sources describe demonstrations against the Iraq War, but no position on currency, banking or crypto assets. The documented peace movement trait offers no grounded inference on this issue; the value remains centred and the margins reflect the lack of evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La descripción disponible se refiere a acciones de protesta contra una guerra y a su coordinación internacional, no al modelo económico deseado. No hay evidencia para ubicar al movimiento entre libre mercado y economía dirigida; se elige el centro con incertidumbre amplia.",
+      "justification_en": "The available description concerns protests against a war and their international coordination, not a preferred economic model. There is no evidence to place the movement between free markets and a planned economy; the value is centred with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material factual documenta la oposición a la guerra, pero no trata impuestos ni redistribución. La identidad de movimiento pacifista no basta para inferir una postura fiscal concreta; la posición se sitúa en el centro y conserva márgenes amplios por la falta de evidencia directa.",
+      "justification_en": "The factual material documents opposition to war, but does not address taxation or redistribution. A peace movement identity is insufficient to infer a specific fiscal position; the value is centred with broad margins because direct evidence is absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen propuestas de empleo público ni sobre el funcionariado; registran protestas contra la guerra y la actuación de organizaciones pacifistas. Ese rasgo no permite inferir una posición sobre el tamaño del Estado empleador, por lo que se mantiene el centro con amplio margen.",
+      "justification_en": "The sources describe no proposals on public employment or civil servants; they record anti-war protests and the activity of peace organisations. That trait does not establish a position on the size of the state as an employer, so the value stays centred with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El movimiento se define por protestas contra la guerra y movilización transnacional, pero las fuentes no documentan opiniones sobre autarquía o apertura económica. La acción internacional no demuestra una preferencia comercial; se asigna el centro y se deja incertidumbre amplia en ambas direcciones.",
+      "justification_en": "The movement is defined by anti-war protests and transnational mobilisation, but the sources do not document views on autarky or economic openness. International action does not prove a trade preference; the value is centred with broad uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La evidencia describe movilizaciones pacifistas, no posiciones sobre organismos modificados genéticamente ni agricultura. No hay conexión documentada entre oponerse a la guerra y apoyar una prohibición o libertad de cultivo; la posición queda centrada y el margen es amplio.",
+      "justification_en": "The evidence describes peace demonstrations, not positions on genetically modified organisms or agriculture. No documented link connects opposition to war with support for a ban or freedom to cultivate; the value remains centred with a broad margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes recogen oposición a la guerra y movilizaciones en numerosas ciudades, pero no propuestas de soberanía alimentaria ni de dependencia del mercado global. El carácter internacional de las protestas no resuelve esa política; se adopta el centro con incertidumbre amplia.",
+      "justification_en": "The sources record opposition to war and demonstrations in many cities, but no proposals on food sovereignty or dependence on global markets. The international character of the protests does not settle that policy question; the value is centred with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material trata de protestas contra el conflicto bélico y no menciona consumo de carne, impuestos climáticos ni subvenciones ganaderas. El pacifismo documentado no basta para deducir una política alimentaria; la posición queda centrada con amplio margen en ambos sentidos.",
+      "justification_en": "The material concerns protests against armed conflict and does not mention meat consumption, climate taxes or livestock subsidies. The documented peace activism is insufficient to infer a food policy; the value is centred with a broad margin in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen movilizaciones pacifistas y no una postura sobre precios mínimos en origen o libertad de precios en la cadena alimentaria. No hay rasgo documentado que permita decidir este eje; se usa el centro con márgenes amplios para reflejar la incertidumbre.",
+      "justification_en": "The sources describe peace demonstrations and no position on minimum prices at origin or price freedom in the food chain. No documented feature allows this axis to be decided; the value is centred with broad margins to reflect uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "El material documenta oposición a la guerra y organización por grupos pacifistas, sin información sobre subvenciones agrícolas o condiciones ambientales. No se puede inferir una preferencia agraria desde esa actividad; la posición permanece centrada y los márgenes son amplios.",
+      "justification_en": "The material documents opposition to war and organisation by peace groups, without information about agricultural subsidies or environmental conditions. An agricultural preference cannot be inferred from that activity; the position remains centred and the margins are broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    }
+  }
+}

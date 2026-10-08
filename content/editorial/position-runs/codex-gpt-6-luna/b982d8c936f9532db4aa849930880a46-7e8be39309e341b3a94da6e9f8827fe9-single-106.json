@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "89b207303f994df386b626010967374a": {
+      "value": -12,
+      "margin_left": 15,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como nacionalista catalana y liberal, pero no documenta una postura sobre exportaciones de armas. Esa orientación permite inferir una inclinación leve contra un embargo total; la falta de posiciones explícitas deja amplio margen de incertidumbre, especialmente hacia el polo del embargo.",
+      "justification_en": "The material describes CDC as Catalan nationalist and liberal, but documents no position on arms exports. That orientation supports a slight inference against a total embargo; the lack of an explicit position leaves considerable uncertainty, especially toward the embargo pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

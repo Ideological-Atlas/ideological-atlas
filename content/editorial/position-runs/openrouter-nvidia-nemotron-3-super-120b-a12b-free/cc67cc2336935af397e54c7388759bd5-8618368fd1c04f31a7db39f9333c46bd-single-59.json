@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "680a0821816d400bba7b0f6b1c6e84a8": {
+      "value": 30,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende una mayor autonomía para las Islas Canarias dentro del marco constitucional español y apoya la cooperación con instituciones europeas, como su adhesión al Partido Demócrata Europeo. No promueve la desregulación competitiva al estilo de Singapur del Támesis, sino que busca un equilibrio entre el respeto a la normativa europea y la defensa de los intereses específicos de las islas, lo que indica una posición moderadamente alineada con la UE sin llegar al alineamiento pleno.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy for the Canary Islands within the Spanish constitutional framework and supports cooperation with European institutions, such as its membership in the European Democratic Party. It does not promote competitive deregulation in the Singapore-on-Thames style, but rather seeks a balance between respecting European regulations and defending the specific interests of the islands, indicating a moderately aligned position with the EU without reaching full alignment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

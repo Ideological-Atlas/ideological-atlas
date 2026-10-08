@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como un partido nacionalista, progresista y de estructura federal, que defiende la autonomía de Canarias dentro de España, la Constitución y la monarquía, rechazando la independencia. En su historial, ha apoyado medidas progresistas como la ley de eutanasia y la ley del 'sólo sí es sí', lo que indica una posición alejada de posturas conservadoras en temas sociales. Aunque inicialmente se opuso al matrimonio homosexual y al aborto, ha evolucionado hacia posiciones más progresistas, lo que sugiere una tendencia a favor de derechos individuales y libertades civiles, incompatible con una pena de muerte extensiva. Su defensa de la Constitución y la monarquía, junto con su rechazo al independentismo, no implica una postura punitiva extrema, sino un marco de autonomía dentro del Estado de derecho. Por tanto, su posición tiende claramente hacia una pena de muerte altamente restrictiva, aunque no se pronuncia explícitamente sobre su abolición total.",
+      "justification_en": "Canarian Coalition defines itself as a nationalist, progressive, and federal party defending Canarian autonomy within Spain, the Constitution, and the monarchy, while rejecting independence. It has supported progressive measures such as the euthanasia law and the 'only yes means yes' law, indicating a distance from conservative social stances. Although it initially opposed same-sex marriage and abortion, it has evolved toward more progressive positions, suggesting a favorability toward individual rights and civil liberties, incompatible with an extensive death penalty. Its defense of the Constitution and monarchy, along with rejection of independence, does not imply an extreme punitive stance but rather an autonomy framework within the rule of law. Therefore, its position clearly leans toward a highly restrictive death penalty, even if it does not explicitly pronounce on total abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

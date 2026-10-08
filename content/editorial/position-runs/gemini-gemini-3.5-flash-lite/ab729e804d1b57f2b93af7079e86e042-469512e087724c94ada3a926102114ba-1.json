@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Teruel Existe es una organizacion de caracter regionalista centrada fundamentalmente en reclamar inversiones y combatir la despoblacion en la provincia turolense y el mundo rural, sin que consten en su programa declaraciones publicas o iniciativas parlamentarias relativas a la regulacion especifica de la pesca de arrastre o artes de pesca maritima. El margen refleja la ausencia absoluta de posicionamiento al tratarse de un territorio interior.",
+      "justification_en": "Teruel Existe is a regionalist organization focused primarily on demanding investments and combating depopulation in the Teruel province and the rural world, with no public statements or parliamentary initiatives regarding the specific regulation of bottom trawling or fishing gear in its platform. The margin reflects the total absence of a stance given its inland location.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

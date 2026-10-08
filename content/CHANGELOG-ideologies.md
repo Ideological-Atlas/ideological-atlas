@@ -2,6 +2,33 @@
 
 Actualizado el 2026-09-14. Resume las tres fases de trabajo sobre el contenido.
 
+## Connected-atlas migration
+
+- Replaced the generic editorial plates for the active organisations and regimes with reviewed
+  monochrome adaptations of each identity's primary real mark or period emblem. These assets
+  use `adapted-symbol`, keep their categorical background and are registered in
+  `content/editorial/symbol-decisions.json`; official files are referenced but not redistributed.
+- Added 323 unique full-bleed pictograms for thoughts and movements, completed all reviewed
+  portrait silhouettes and assigned each figure an editorial party or ideological colour. Silhouette
+  backgrounds are transparent while black contours and white interior details remain intact.
+  Historical regimes that shared a symbol now carry a visible period cartouche.
+- Added `entity_type`, stage/period metadata, editorial profile status, image provenance and
+  verified `wikipedia_urls` to all 276 entries while retaining their UUIDs.
+- Added `content/fixtures/media-manifest.json` with explicit media roles; figures are marked for
+  recognisable silhouette review instead of receiving an anonymous generated symbol silently.
+- Replaced the user-supplied Adolf Hitler silhouette (head-only profile, neckline insignia) with a
+  reviewed bust rebuilt from the supplied 1938 profile print: the figure is separated from the black
+  paper by threshold, the contour is smoothed, the head is centred at the width of the other
+  silhouettes, the shoulders are widened to the card framing and the shirt collar keeps the white cut
+  of the rest of the atlas. Exported as a transparent silhouette for the coloured card treatment; the
+  stored reference has the tie emblem retouched out, so the repository keeps no insignia.
+  Reproducible with `backend/scripts/build_derived_silhouette.py`.
+- Added `12_entity_relations.json`, preserving the 216 legacy lineages as explicit `member_of`
+  relations without copying their profiles.
+- Added the archive hash manifest at `content/archive/2026-09-14-fixtures-manifest.json`.
+- Existing generated positions remain provisional until their entity, stage and evidence are
+  reviewed; the migration does not claim that generated values are historical facts.
+
 ## Resumen
 
 - Ideologías en el catálogo: **276** (antes 126, +150 nuevas).
@@ -19,6 +46,7 @@ Actualizado el 2026-09-14. Resume las tres fases de trabajo sobre el contenido.
 3. **Catálogo ampliado**: 150 ideologías nuevas con textos en ES/EN y perfil completo de 280 ejes, heredando del perfil afín y con valores firma propios.
 4. **Banderas**: las 200 ideologías que no tenían imagen reciben una bandera generada con `backend/scripts/generate_flags.py`; las 276 quedan con bandera enlazada por uuid.
 5. **Descripciones**: revisión editorial de los seis campos textuales de las 276 ideologías (neutral, a favor y en contra, en español e inglés). Las 66 fichas que ya tenían dos párrafos desarrollados se conservaron; los 1.260 campos restantes se ampliaron con contexto doctrinal y argumentos específicos de cada perspectiva.
+6. **Auditoría semántica de valores**: comprobación estructural de las 77.280 definiciones y revisión semántica de los perfiles troncales y de los casos con señales explícitas de orientación. Se corrigieron 245 valores que cruzaban polos incompatibles o conservaban extremos heredados, incluyendo Riverismo-Ciudadanos, Oteguismo, Centrismo, Sionismo laborista, Kemalismo, Tradicionalismo católico, Antifascismo, Populismo y las fichas sionistas relacionadas. Se añadieron regresiones para evitar que estos casos reaparezcan.
 
 ## Criterio de las descripciones
 

@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "135e6a9fa5ed4d83988b3c057e1904f3": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna promueve la integración del País Vasco en la Unión Europea como marco para alcanzar su independencia, lo que indica una orientación hacia el europeísmo. Aunque defiende la identidad vasca, su estrategia política prioriza las vías europeas sobre alianzas con América Latina, situándose por tanto más cerca del polo de Europeísmo que de Hispanidad.",
+      "justification_en": "Eusko Alkartasuna promotes the integration of the Basque Country into the European Union as a framework to achieve independence, indicating a orientation toward Europeanism. While it defends Basque identity, its political strategy prioritizes European avenues over Latin American alliances, placing it closer to the Europeanism pole than to Hispanidad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "18ab393629a74375b4aa351cd8ce9a9d": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido se define como pacifista, apoyó el Pacto de Ajuria Enea por la paz y contra el terrorismo, y busca la libertad nacional y social mediante vías democráticas y pacíficas, lo que refleja un fuerte compromiso con la diplomacia de valores basada en derechos humanos y democracia, en contraste con enfoques puramente comerciales o utilitarios.",
+      "justification_en": "The party defines itself as pacifist, supported the Ajuria Enea Pact for peace and against terrorism, and seeks national and social freedom through democratic and peaceful means, reflecting a strong commitment to values-based diplomacy grounded in human rights and democracy, as opposed to purely commercial or utilitarian approaches.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "21ff2f4953e84da3b4572b01aab74e74": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado que relacione a Eusko Alkartasuna con una posición específica respecto a la relación especial con Estados Unidos o una autonomía estratégica total como la de Global Britain. Por tanto, se infiere una posición neutral basada en su enfoque europeo y pacifista, sin alineación clara con ninguno de los dos polos.",
+      "justification_en": "There is no information in the provided material linking Eusko Alkartasuna to a specific stance on the Special Relationship with the United States or total strategic autonomy like Global Britain. Therefore, a neutral position is inferred based on its European and pacifist orientation, without clear alignment with either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "422b11d955464ff79db8186c2fffa001": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya la Unión Europea como camino hacia la independencia vasca, lo que refleja una lealtad al bloque atlántico occidental liderado por EE.UU. y Europa, en contraste con una orientación multipolar que buscaría equilibrar potencias como China, Rusia o bloques regionales alternativos.",
+      "justification_en": "Eusko Alkartasuna supports the European Union as the path to Basque independence, reflecting an alignment with the Western Atlantic bloc led by the U.S. and Europe, in contrast to a multipolar orientation that would seek to balance powers such as China, Russia, or alternative regional blocs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "4a3db9d7a04240f89c4cd460594ea9a4": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Aunque el partido es pacifista y apoyó el Pacto de Ajuria Enea por la paz, no ha abogado por una salida inmediata de la OTAN. Su enfoque reformista y proeuropeo sugiere que preferiría cambios negociados dentro de las estructuras occidentales plutôt que una ruptura abrupta, lo que lo acerca más a una salida blanda tras acuerdos que a una inmediata.",
+      "justification_en": "Although the party is pacifist and supported the Ajuria Enea Pact for peace, it has not advocated for an immediate NATO withdrawal. Its reformist and pro-European stance suggests it would prefer negotiated changes within Western structures rather than an abrupt rupture, placing it closer to a soft exit after agreements than to an immediate one.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "7955726e03094657b980a2ab8e27b756": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "No se menciona en el material proporcionado ninguna posición de Eusko Alkartasuna sobre las Islas Malvinas o un posible abandono de reclamaciones a Argentina. Dado que el partido se centra en la cuestión vasca y su relación con España y Francia, no se puede inferir una postura clara sobre este tema, por lo que se asigna un valor neutral con amplio margen.",
+      "justification_en": "The provided material does not mention any position of Eusko Alkartasuna regarding the Falkland Islands or a possible renunciation of claims against Argentina. Since the party focuses on the Basque issue and its relations with Spain and France, no clear stance can be inferred on this matter, so a neutral value with wide margin is assigned.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "86c4699c5b4849bf9529511262db3ccd": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y progresista, con un enfoque en la libertad social y nacional, lo que incluye políticas de solidaridad y cooperación. Su alineación con ideales de izquierda y su participación en gobiernos de coalición con partidos progresistas sugieren un apoyo a la ayuda al desarrollo exterior como expresión de solidaridad internacional, en contraste con una prioridad nacional exclusiva.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and progressive, with a focus on national and social freedom, which includes policies of solidarity and cooperation. Its alignment with left-wing ideals and participation in coalition governments with progressive parties suggests support for foreign aid as an expression of international solidarity, in contrast to an exclusive national priority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "9b6e3caa817243a488134ecdf2c127c0": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado que relacione a Eusko Alkartasuna con una posición sobre la disolución de la Mancomunidad de Naciones. Dado que el partido opera principalmente en el contexto español y francés y se centra en la cuestión vasca, no se puede inferir una postura clara sobre este tema, por lo que se asigna un valor neutral con margen amplio.",
+      "justification_en": "There is no information in the provided material linking Eusko Alkartasuna to a position on the dissolution of the Commonwealth of Nations. Given that the party operates mainly in the Spanish and French context and focuses on the Basque issue, no clear stance can be inferred on this matter, so a neutral value with wide margin is assigned.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

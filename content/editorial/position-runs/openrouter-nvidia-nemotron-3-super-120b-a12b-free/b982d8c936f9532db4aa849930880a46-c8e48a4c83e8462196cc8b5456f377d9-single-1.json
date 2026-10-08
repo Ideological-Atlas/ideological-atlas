@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergencia Democrática de Cataluña se posicionó como un partido de centro-derecha liberal que favoreció la colaboración con gobiernos estatales tanto socialistas como conservadores para lograr objetivos autonómicos, apoyando medidas de liberalización económica y control presupuestario sin abandonar su rol estructurador en la política catalana. Esto refleja una preferencia por una guía institucional moderada más que por la ausencia de autoridad, aunque con límites claros al intervencionismo estatal en asuntos económicos. El partido no buscó desmantelar estructuras de gobierno, sino adaptarlas al marco catalán dentro de la monarquía constitucional española.",
+      "justification_en": "Democratic Convergence of Catalonia positioned itself as a centre-right liberal party that favoured cooperation with both socialist and conservative state governments to achieve autonomous goals, supporting economic liberalisation and budget discipline without abandoning its structuring role in Catalan politics. This reflects a preference for moderate institutional guidance over the absence of authority, though with clear limits to state intervention in economic affairs. The party did not seek to dismantle government structures but to adapt them within the Catalan framework of the Spanish constitutional monarchy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

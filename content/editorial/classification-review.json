@@ -1,0 +1,187 @@
+[
+  {
+    "uuid": "398bef77d1e14a7fa456333d6c664cd0",
+    "from": "movimiento",
+    "to": "pensamiento",
+    "reason": "Political doctrine; a Falange party is a separate organisation."
+  },
+  {
+    "uuid": "b1316681cb485ae68637823c9a8f69f9",
+    "from": "movimiento",
+    "to": "pensamiento",
+    "reason": "Hindu nationalist doctrine; distinguish it from organisations advocating it."
+  },
+  {
+    "uuid": "d843135482745632b78c1fed6a2b1365",
+    "from": "movimiento",
+    "to": "pensamiento",
+    "reason": "The legacy ficha describes ideas; the Ustaše organisation needs its own identity."
+  },
+  {
+    "uuid": "dea3c486a0525c32bb50ed2988177f6b",
+    "from": "pensamiento",
+    "to": "movimiento",
+    "reason": "Historical plurality of political and social movements, not one fixed doctrine."
+  },
+  {
+    "uuid": "2f9c6d44430c461ca8065942865b4822",
+    "candidate": "Suarismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "person_current_identity_mismatch"
+  },
+  {
+    "uuid": "9e6eb0c08b1c4152b7d7693854d3d010",
+    "candidate": "Felipismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "cab41ba3582146b68a5e01cf711e4c01",
+    "candidate": "Guerrismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "2088afa5a8f946abab71da2b36a4dc84",
+    "candidate": "Anguitismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "63d890c15d3b40f0921510d3d94ae31c",
+    "candidate": "Aznarismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "45405109f6da47ca9d68383f522c0208",
+    "candidate": "Zapaterismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "14115a9ecca74b699c1083f5e925f919",
+    "candidate": "Sanchismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "73f97c37079a4d82b3551ae907bd568b",
+    "candidate": "Errejonismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "3c6fed6bec0e49bfa78c1ed3bc99c0de",
+    "candidate": "Ayusismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "f828759d3ea2468a88ece032fe291495",
+    "candidate": "Fuerismo",
+    "accepted": false,
+    "canonical": "Foralismo",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "86c170b736f248a482d858f7a32d857b",
+    "candidate": "Mutualismo (teoría económica)",
+    "accepted": true,
+    "canonical": "Mutualismo (teoría económica)",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "5a00fd3baeed4d519edf1d5e3b648497",
+    "candidate": "Internacionalismo",
+    "accepted": true,
+    "canonical": "Internacionalismo",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "0d853ec4a6644b4b8c05f0f7211baf4f",
+    "candidate": "Agorismo",
+    "accepted": true,
+    "canonical": "Agorismo",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "595e55a4fb6e4da084e45b8a7b538425",
+    "candidate": "Luxemburguismo",
+    "accepted": true,
+    "canonical": "Luxemburguismo",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "a7af748b35de58998ff9e4e14764f7e7",
+    "candidate": "Sansimonismo",
+    "accepted": true,
+    "canonical": "Sansimonismo",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "8a0499b432b95a73ac9e1023a8b62702",
+    "candidate": "Proudhonismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "60f12fcc9b1958e0a7d802c6e7814e7f",
+    "candidate": "Bakuninismo",
+    "accepted": false,
+    "canonical": "Anarquismo colectivista",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "574671787f9f5beb8da05e61c2d44602",
+    "candidate": "Kropotkinismo",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  },
+  {
+    "uuid": "a34743edb59a5dc3981e3f9d086b30c6",
+    "candidate": "Regionalismo",
+    "accepted": true,
+    "canonical": "Regionalismo",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "93df4e18d6995dd2a3aa738959e65aa8",
+    "candidate": "Localismo",
+    "accepted": true,
+    "canonical": "Localismo",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "000cb68e54265897be64730d8f7f484b",
+    "candidate": "Ecología social",
+    "accepted": true,
+    "canonical": "Ecología social",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "f85be42d7e7157e780437060c9e62877",
+    "candidate": "Gobierno de Alberto Fujimori",
+    "accepted": true,
+    "canonical": "Gobierno de Alberto Fujimori",
+    "reason": "Exact title identity only"
+  },
+  {
+    "uuid": "177f360363f0553daeb6bc870d97324a",
+    "candidate": "Presidencia de Hugo Chávez",
+    "accepted": false,
+    "canonical": null,
+    "reason": "missing_or_ambiguous_page"
+  }
+]

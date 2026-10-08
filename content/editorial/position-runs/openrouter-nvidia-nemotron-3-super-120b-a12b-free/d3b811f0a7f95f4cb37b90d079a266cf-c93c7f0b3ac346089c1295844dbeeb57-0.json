@@ -1,0 +1,58 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la consolidación democrática y las instituciones públicas tras el franquismo, favoreciendo un equilibrio entre memoria histórica y estabilidad jurídica, sin impulsar ni el borrado ni el archivo absoluto, como refleja su rol en la transición y su defensa de un Estado de derecho moderado.",
+      "justification_en": "The CDS supported democratic consolidation and public institutions after Francoism, favoring a balance between historical memory and legal stability, without pushing for either erasure or absolute archiving, as seen in its role in the transition and its defense of a moderate rule of law.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS abogó por una intervención estatal moderada para corregir desigualdades y mejorar servicios sociales, lo que indica una preferencia por marcos regulatorios activos frente al laissez-faire, especialmente en su fase ochentista de expansión centrismo-progresista.",
+      "justification_en": "The CDS advocated moderate state intervention to correct inequalities and improve social services, indicating a preference for active regulatory frameworks over laissez-faire, particularly during its eighties phase of centrist-progressive expansion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como partido liberal europeo integrado en instituciones transnacionales, el CDS favoreció la cooperación y la apertura en temas como el comercio y la información, sin apoyar medidas de soberanía digital nacionalista ni exigir flujos totalmente sin regulación.",
+      "justification_en": "As a liberal European party integrated into transnational institutions, the CDS favored cooperation and openness in areas like trade and information, without supporting nationalist digital sovereignty measures or demanding completely unregulated flows.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+        "https://www.wikidata.org/wiki/Q788345"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El CDS defendió libertades individuales y derechos civiles dentro del Estado democrático, mostrando resistencia a controles estatales excesivos sobre la identidad personal, lo que se alinea con una preferencia por el anonimato relativo frente a la identidad obligatoria en redes sociales.",
+      "justification_en": "The CDS defended individual liberties and civil rights within the democratic state, showing resistance to excessive state control over personal identity, aligning with a preference for relative anonymity over mandatory identity in social networks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

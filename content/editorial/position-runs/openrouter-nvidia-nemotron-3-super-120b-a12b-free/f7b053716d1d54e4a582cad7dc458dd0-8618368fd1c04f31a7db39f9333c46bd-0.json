@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como socialista y de izquierda abertzale, defendiendo una economía planificada y controlada por el Estado para alcanzar la independencia y el socialismo en Euskal Herria, rechazando el laissez-faire como incompatible con sus objetivos de transformación económica y social.",
+      "justification_en": "Herri Batasuna defined itself as socialist and left-wing abertzale, advocating for a planned economy controlled by the state to achieve independence and socialism in the Basque Country, rejecting laissez-faire as incompatible with its goals of economic and social transformation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "0b41f11d15234bc999b24985739d5b57": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como partido de izquierda abertzale, Herri Batasuna defendía el sistema público de pensiones por reparto como pilar del Estado de bienestar, considerando que la capitalización individual privativa debilitaba la solidaridad y la cohesión social necesarias para su proyecto independentista y socialista.",
+      "justification_en": "As a left-wing abertzale party, Herri Batasuna defended the public pay-as-you-go pension system as a pillar of the welfare state, considering that individual private capitalization weakened solidarity and social cohesion necessary for its independentist and socialist project.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna abogaba por una caja única de solidaridad territorial que redistribuyera recursos entre todos los territorios de Euskal Herria para corregir desigualdades, rechazando el concierto económico como un instrumento que perpetuaba privilegios fiscales y debilitaba la unidad nacional vasca.",
+      "justification_en": "Herri Batasuna advocated for a single territorial solidarity fund that would redistribute resources across all territories of the Basque Country to correct inequalities, rejecting the economic agreement as an instrument that perpetuated fiscal privileges and weakened Basque national unity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido defendía impuestos directos progresivos como herramienta esencial para la redistribución de la riqueza y el financiamiento de servicios públicos, considerando que el tipo único (flat tax) beneficiaba a los más ricos y contradictoriamente con sus principios socialistas y de justicia social.",
+      "justification_en": "The party defended progressive direct taxes as an essential tool for wealth redistribution and funding public services, considering that a flat tax benefited the wealthy and contradicted its socialist and social justice principles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque críticos del sistema financiero especulativo, no hay evidencia de que Herri Batasuna defendiera explícitamente el patrón oro o una moneda deflacionaria; su enfoque estaba en la soberanía económica y el control de recursos para el desarrollo socialista, lo que implica una postura flexible hacia la política monetaria, ligeramente inclinada hacia la expansividad para apoyar la inversión pública.",
+      "justification_en": "Although critical of speculative financial systems, there is no evidence that Herri Batasuna explicitly defended the gold standard or deflationary money; its focus was on economic sovereignty and resource control for socialist development, implying a flexible stance on monetary policy, slightly leaning toward expansiveness to support public investment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna rechazó el librecambismo global como instrumento de dominación económica externa y defendía políticas proteccionistas y de autoconsumo para construir una economía vasca independiente, considerando que el libre comercio sin regulación beneficiaba a las multinacionales y debilitaba la soberanía nacional.",
+      "justification_en": "Herri Batasuna rejected global free trade as an instrument of external economic domination and defended protectionist policies and self-sufficiency to build an independent Basque economy, considering that unregulated free trade benefited multinational corporations and weakened national sovereignty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": -10,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "No hay registros explícitos de su posición sobre la reserva fraccionaria bancaria, pero su crítica al capitalismo financiero y su inclinación por el control público de la economía sugieren escepticismo hacia la banca privada sin regulación, aunque sin llegar a exigir el coeficiente del 100%, lo que indica una postura moderadamente crítica hacia la reserva fraccionaria.",
+      "justification_en": "There are no explicit records of its position on fractional reserve banking, but its critique of financial capitalism and inclination toward public control of the economy suggest skepticism toward unregulated private banking, although without demanding a 100% reserve ratio, indicating a moderately critical stance toward fractional reserve banking.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía fuertes protecciones laborales y consideraba el despido libre como una herramienta de explotación patronal, abogando por límites legales al despido para garantizar la estabilidad laboral como parte de su proyecto socialista y de defensa de los derechos de los trabajadores.",
+      "justification_en": "Herri Batasuna defended strong labor protections and considered free dismissal as a tool of employer exploitation, advocating for legal limits on dismissal to ensure job stability as part of its socialist project and defense of workers' rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

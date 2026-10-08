@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Durante la etapa de los gabinetes liderados por el Partido Popular, la política educativa y económica se orientó hacia la desregulación, el libre mercado y el fomento de la iniciativa privada en diversos sectores, lo que históricamente se alinea con la defensa y mantenimiento de la red de centros concertados y fórmulas de financiación a la enseñanza privada, alejándose de los postulados de la izquierda partidarios de su supresión. El margen responde a la falta de menciones literales y detalladas sobre el modelo de cheques escolares específicos en el material factual disponible.",
+      "justification_en": "During the period of the cabinets led by the People's Party, educational and economic policy leaned towards deregulation, the free market, and the promotion of private initiative in various sectors, which historically aligns with the defense and maintenance of subsidized private school networks and funding formulas for private education, moving away from left-wing stances favoring their elimination. The margin accounts for the lack of literal and detailed mentions regarding specific school voucher models in the available factual material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 25,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El régimen del Partido Popular mantuvo una postura de refuerzo de la centralidad estatal y la cohesión nacional, aunque en su primera etapa necesitó el apoyo parlamentario de partidos nacionalistas vascos y catalanes para gobernar. Su tendencia general priorizó el uso y la oficialidad de la lengua nacional sin imponer criterios de obligatoriedad en lenguas extranjeras en el sistema educativo general. El margen se debe a que el material factual no detalla pormenorizadamente los decretos curriculares concretos sobre lenguas cooficiales o extranjeras en las aulas.",
+      "justification_en": "The People's Party regime maintained a stance favoring state centrality and national cohesion, although during its first term it required parliamentary support from Basque and Catalan nationalist parties to govern. Its general tendency prioritized the use and official status of the national language without imposing mandatory criteria for foreign languages in the general educational system. The margin is due to the factual material not detailing specific curricular decrees on co-official or foreign languages in the classrooms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

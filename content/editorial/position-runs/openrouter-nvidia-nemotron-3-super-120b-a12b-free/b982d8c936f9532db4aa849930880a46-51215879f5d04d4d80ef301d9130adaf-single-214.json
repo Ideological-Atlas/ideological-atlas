@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9e77ab3bd5094bc2b77554adca29de34": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de colaboración con gobiernos estatales tanto socialistas como del PP para formar gobierno, lo que indica una postura favorable a la cooperación y cierta flexibilidad en materia de regulación, sin llegar a defender una desregulación total ni una prohibición absoluta. Su enfoque fue pragmático, priorizando la gobernabilidad y el desarrollo autonómico sobre posturas ideológicas extremas en materia de alquiler vacacional.",
+      "justification_en": "The party supported cooperation with both socialist and PP governments at the state level to form executive coalitions, indicating a pragmatic stance favoring collaboration and moderate flexibility in regulation, without advocating for total deregulation or total prohibition. Its approach prioritized governability and autonomous development over ideological extremes on vacation rental regulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

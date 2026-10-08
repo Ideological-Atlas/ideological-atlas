@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": 8,
+      "margin_left": 20,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La información disponible la identifica como partido de extrema derecha y nacionalista identitario, pero no documenta una postura sobre cooperativas obligatorias ni sobre la propiedad empresarial. Esos rasgos permiten solo una inferencia familiar muy débil hacia la propiedad privada; por ello, la posición queda cerca del centro y el margen es amplio.",
+      "justification_en": "The available information identifies the party as far right and identitarian nationalist, but documents no position on mandatory cooperatives or business ownership. Those traits support only a very weak family-based inference toward private ownership; the position therefore stays near the centre, with a broad uncertainty margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://es.wikipedia.org/wiki/Democracia_Nacional"
+      ]
+    }
+  }
+}

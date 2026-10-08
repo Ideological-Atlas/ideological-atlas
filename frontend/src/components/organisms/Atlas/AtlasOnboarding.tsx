@@ -11,7 +11,12 @@ import { Button } from '@/components/atoms/Button';
 import { AnimatePresence, motion } from 'framer-motion';
 import { getTutorialSteps } from '@/hooks/features/atlas/useAtlasTutorialSteps';
 
-export function AtlasOnboarding() {
+interface AtlasOnboardingProps {
+  mode?: 'atlas' | 'ideology';
+  autoWelcome?: boolean;
+}
+
+export function AtlasOnboarding({ mode = 'atlas', autoWelcome = true }: AtlasOnboardingProps) {
   const t = useTranslations('Onboarding');
   const tAtlas = useTranslations('Atlas');
 
@@ -91,6 +96,10 @@ export function AtlasOnboarding() {
     const steps = getTutorialSteps(t, {
       onToggleHeader: toggleHeaderDescription,
       onSimulateAction: simulateAction,
+      simulateActions: mode === 'atlas',
+    }).filter(step => {
+      if (!step.element || typeof step.element !== 'string') return true;
+      return Boolean(document.querySelector(step.element));
     });
 
     driverObj.current = driver({
@@ -102,9 +111,33 @@ export function AtlasOnboarding() {
       nextBtnText: t('buttons.next'),
       prevBtnText: t('buttons.prev'),
       progressText: '{{current}} / {{total}}',
+      onPopoverRender: (popover, { config, state, driver: activeDriver }) => {
+        const total = config.steps?.length ?? 0;
+        const current = state.activeIndex ?? 0;
+        if (total === 0) return;
+
+        const selector = document.createElement('select');
+        selector.className = 'driver-popover-page-select';
+        selector.setAttribute('aria-label', tAtlas('jump_to_step'));
+        selector.addEventListener('change', () => {
+          const index = Number(selector.value);
+          if (Number.isInteger(index) && index >= 0 && index < total) activeDriver.moveTo(index);
+        });
+
+        for (let index = 0; index < total; index += 1) {
+          const option = document.createElement('option');
+          option.value = String(index);
+          option.textContent = tAtlas('step_option', { index: index + 1 });
+          selector.append(option);
+        }
+
+        selector.value = String(current);
+        selector.options[current].textContent = `${current + 1} / ${total}`;
+        popover.progress.replaceChildren(selector);
+      },
       steps,
       onDestroyStarted: () => {
-        simulateAction('reset');
+        if (mode === 'atlas') simulateAction('reset');
         if (isAuthenticated && user && !user.atlas_onboarding_completed) {
           UsersService.mePartialUpdate({ atlas_onboarding_completed: true })
             .then(updated => setUser(updated))
@@ -115,13 +148,14 @@ export function AtlasOnboarding() {
     });
 
     driverObj.current.drive();
-  }, [t, isAuthenticated, user, setUser, simulateAction, toggleHeaderDescription]);
+  }, [t, tAtlas, isAuthenticated, user, setUser, simulateAction, toggleHeaderDescription, mode]);
 
   useEffect(() => {
     const handleManualStart = () => startTour();
     window.addEventListener('start-atlas-tour', handleManualStart);
 
     const checkOnboardingStatus = async () => {
+      if (!autoWelcome) return;
       if (isAuthenticated && user) {
         if (user.atlas_onboarding_completed === false) {
           setShowWelcomeModal(true);
@@ -141,7 +175,7 @@ export function AtlasOnboarding() {
       window.removeEventListener('start-atlas-tour', handleManualStart);
       if (driverObj.current) driverObj.current.destroy();
     };
-  }, [isAuthenticated, user, startTour]);
+  }, [isAuthenticated, user, startTour, autoWelcome]);
 
   const markAsSeen = () => {
     if (isAuthenticated) {

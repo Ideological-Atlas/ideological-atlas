@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7478deb8da1f46979d177728450bb321": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha defendido históricamente una mayor autonomía para las Islas Canarias dentro de España, lo que implica una visión más descentralizada y menos orientada hacia grandes infraestructuras estatales como el AVE radial. Su enfoque ha priorizado las necesidades locales y de cercanía, como el transporte insular y las conexiones entre islas, frente a proyectos de gran escala centrados en la península. Esto sugiere una ligera inclinación hacia el tren de cercanías/media distancia como mejor respuesta a las realidades territoriales canarias.",
+      "justification_en": "The Canarian Coalition has historically advocated for greater autonomy for the Canary Islands within Spain, reflecting a decentralized vision less focused on large state infrastructures like the radial AVE. Its priorities have centered on local and proximity needs, such as insular transport and inter-island connections, rather than large-scale peninsula-oriented projects. This suggests a slight inclination toward commuter/medium distance rail as better suited to the territorial realities of the archipelago.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

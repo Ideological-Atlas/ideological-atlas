@@ -306,6 +306,24 @@
   font-weight: 500;
 }
 
+.driver-popover.driverjs-theme .driver-popover-page-select {
+  min-height: 36px;
+  padding: 0 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--card);
+  color: var(--card-foreground);
+  font: inherit;
+  font-size: 12px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.driver-popover.driverjs-theme .driver-popover-page-select:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
 #driver-highlighted-element-stage {
   border: 4px solid var(--strong-accent) !important;
   border-radius: 6px;

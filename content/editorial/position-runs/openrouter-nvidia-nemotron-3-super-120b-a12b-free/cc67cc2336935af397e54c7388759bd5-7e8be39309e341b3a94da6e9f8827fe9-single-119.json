@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la Constitución española y la monarquía, rechazando la independencia y el derecho de autodeterminación, lo que refleja una posición favorable al mantenimiento del Estado español y sus estructuras, incluida la defensa nacional, sin indicios de apoyo al desarme nuclear unilateral. Su alineación con partidos centristas y su participación en gobiernos que respaldan la política de defensa de España sugieren una postura pro-disuasión nuclear dentro del marco de la OTAN.",
+      "justification_en": "The Canarian Coalition defends the Spanish Constitution and the monarchy, rejecting independence and self-determination, indicating support for the Spanish state and its national defense structures, without evidence of favoring unilateral nuclear disarmament. Its alignment with centrist parties and participation in governments upholding Spain's defense policy suggest a pro-nuclear deterrence stance within the NATO framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

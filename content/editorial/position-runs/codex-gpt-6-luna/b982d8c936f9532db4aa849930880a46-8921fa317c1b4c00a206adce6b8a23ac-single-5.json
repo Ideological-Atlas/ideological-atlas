@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "20824815dd2740c89ae1e3e5c1187b45": {
+      "value": 22,
+      "margin_left": 8,
+      "margin_right": 22,
+      "provenance": "documented",
+      "justification_es": "CDC participó en elecciones democráticas y formó parte de gobiernos de Cataluña, lo que la sitúa lejos del polo de un Estado sin elecciones. El material no acredita una defensa concreta de la democracia directa, por lo que persiste más incertidumbre hacia ese extremo.",
+      "justification_en": "CDC took part in democratic elections and formed part of Catalan governments, placing it far from the pole of a state without elections. The material does not establish a specific commitment to direct democracy, so there is greater uncertainty toward that end of the scale.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

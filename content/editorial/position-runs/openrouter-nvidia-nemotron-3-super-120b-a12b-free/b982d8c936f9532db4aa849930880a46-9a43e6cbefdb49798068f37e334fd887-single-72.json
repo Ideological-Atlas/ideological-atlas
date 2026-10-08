@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b661dacb304439e885940ed3a39f699": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una posición moderada en materia fiscal, apoyando políticas de financiación autonómica y colaborando con gobiernos tanto socialistas como del PP en medidas de control presupuestario y liberalización económica, sin abrazar posturas extremas de confiscación ni de eliminación total de impuestos sobre herencias. Su enfoque fue pragmático, buscando equilibrar la autonomía financiera con la responsabilidad presupuestaria.",
+      "justification_en": "The party held a moderate stance on fiscal policy, supporting autonomy financing and cooperating with both socialist and PP governments on budgetary control and economic liberalization measures, without embracing extreme positions on inheritance taxation or total tax exemption. Its approach was pragmatic, seeking to balance financial autonomy with fiscal responsibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

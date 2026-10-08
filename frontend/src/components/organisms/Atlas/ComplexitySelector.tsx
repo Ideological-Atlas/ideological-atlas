@@ -185,7 +185,15 @@ export function ComplexitySelector({
             <div className="relative z-10 flex w-full flex-col gap-2">
               <div className="flex flex-col gap-1">
                 <div className="flex justify-between text-[10px] font-bold tracking-wider uppercase opacity-70">
-                  <span style={customHexColor ? { color: customHexColor } : undefined}>{targetLabel}</span>
+                  <span
+                    style={
+                      customHexColor
+                        ? { color: `color-mix(in srgb, ${customHexColor} 45%, var(--foreground))` }
+                        : undefined
+                    }
+                  >
+                    {targetLabel}
+                  </span>
                   <span>{isProgressLoading ? '...' : `${theirProgress}%`}</span>
                 </div>
                 <div className="h-1.5 w-full overflow-hidden rounded-full bg-black/5 dark:bg-white/10">

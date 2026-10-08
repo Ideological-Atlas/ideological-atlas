@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -20,
+      "margin_left": 30,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de colaboración con gobiernos socialistas y populares que priorizaron la estabilidad presupuestaria y la adopción del euro, reflejando una preferencia por la libertad de mercado inmobiliario frente a regulaciones estrictas de alquiler. Durante los gobiernos de Felipe González y José María Aznar, CDC respaldó medidas liberalizadoras y de control presupuestario, lo que indica una inclinación hacia la desregulación en sectores económicos, incluyendo el inmobiliario. Esta postura se mantuvo incluso en su etapa independentista, donde el enfoque fue más hacia la autonomía fiscal que hacia intervenciones directas en mercados de alquiler. El margen refleja incertidumbre debido a la falta de declaraciones explícitas sobre control de alquileres en el material proporcionado, aunque su alineación con políticas económicas liberales y de coalición con partidos de centro-derecha sugiere una tendencia moderada hacia la libertad de mercado.",
+      "justification_en": "The party supported cooperation with socialist and popular governments that prioritized budgetary stability and euro adoption, reflecting a preference for real estate market freedom over strict rent price control. During the governments of Felipe González and José María Aznar, CDC backed liberalizing and budgetary control measures, indicating an inclination toward deregulation in economic sectors, including housing. This stance persisted even in its pro-independence phase, where the focus was more on fiscal autonomy than direct intervention in rental markets. The margin reflects uncertainty due to the lack of explicit statements on rent control in the provided material, although its alignment with liberal economic policies and coalition with center-right parties suggests a moderate tendency toward market freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "profile_uuid": "a04e08f29f7b5d1bb8c38179a6b1fbdf",
+  "entity_uuid": "cec403e2e9675813b91cfe477ed5dcf7",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 18,
+      "margin_left": 25,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe incentivos económicos y sociales para animar a las familias a tener hijos, pero no indica que esas ayudas dependan del empleo. La inclinación hacia prestaciones sin condición laboral se infiere de ese rasgo y queda abierta porque no se especifica cómo se diseñarían.",
+      "justification_en": "The material describes economic and social incentives to encourage families to have children, but does not say that such support depends on employment. The slight tilt towards benefits without a work condition is inferred from that feature; the margin reflects that the design of the benefits is unspecified.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -76,
+      "margin_left": 12,
+      "margin_right": 9,
+      "provenance": "documented",
+      "justification_es": "El natalismo promueve explícitamente incentivos económicos y sociales para animar a la población a reproducirse, y el material menciona ayudas por nacimiento entre las medidas usadas. Esto respalda una posición claramente favorable a las ayudas específicas; el margen recoge que las políticas concretas varían entre corrientes y países.",
+      "justification_en": "Natalism explicitly promotes economic and social incentives to encourage people to have children, and the material identifies birth payments among policies used for that purpose. This supports a strong preference for birth specific assistance; the margin reflects variation in the policies adopted across currents and countries.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "El material trata de fomentar la natalidad y no describe una postura sobre la actualización de las pensiones británicas. La posición neutral solo refleja que la orientación natalista no permite inferir una preferencia entre mantener esa regla y actualizar según precios; la incertidumbre es amplia.",
+      "justification_en": "The material concerns encouraging births and does not describe a position on uprating British pensions. A neutral placement reflects that natalist aims do not establish a preference between retaining that rule and uprating pensions with prices; uncertainty is broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen objetivos demográficos y ayudas a las familias, pero no indican cómo debería actualizarse el importe de las pensiones. La posición neutral evita deducir una política de pensiones a partir del interés por la natalidad, y el margen amplio representa la falta de evidencia específica.",
+      "justification_en": "The sources describe demographic aims and assistance to families, but do not state how pension amounts should be uprated. A neutral placement avoids deriving a pension policy from an interest in birth rates, and the wide margin reflects the lack of specific evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "El material no relaciona el natalismo con las garantías legales en servicios turísticos ni con la libertad contractual en ese sector. No hay un rasgo documentado que permita inclinarse por uno de los polos, por lo que la posición queda neutral y con incertidumbre amplia.",
+      "justification_en": "The material does not connect natalism with legal guarantees for tourism services or contractual freedom in that sector. No documented feature supports either pole, so the placement remains neutral with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 57,
+      "margin_right": 57,
+      "provenance": "family",
+      "justification_es": "El material menciona papeles familiares tradicionales y restricciones reproductivas en algunas corrientes, pero no aborda las normas jurídicas sobre violencia de pareja. Esos rasgos no bastan para inferir una preferencia entre un régimen común y una protección legal específica, así que la posición es neutral.",
+      "justification_en": "The material mentions traditional family roles and reproductive restrictions in some currents, but does not address laws on intimate partner violence. Those features do not establish a preference between a common legal regime and specific protection, so the placement is neutral.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 0,
+      "margin_left": 59,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen una postura del movimiento sobre desalojos, rapidez administrativa ni garantías judiciales para viviendas ocupadas. La orientación demográfica no permite decidir esta cuestión procesal, por lo que se mantiene una posición neutral y un margen amplio.",
+      "justification_en": "The sources describe no movement position on evictions, administrative speed, or judicial safeguards for occupied housing. Demographic aims do not resolve this procedural question, so the placement is neutral with a wide margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "El material no trata del uso policial de proyectiles de impacto o agentes químicos. Aunque describe algunas corrientes natalistas como autoritarias o restrictivas en materia reproductiva, eso no determina una postura sobre el equipo para dispersar manifestaciones; queda una incertidumbre amplia.",
+      "justification_en": "The material does not discuss police use of impact projectiles or chemical agents. Although it describes some natalist currents as authoritarian or restrictive on reproduction, that does not determine a position on equipment for dispersing demonstrations; uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": 0,
+      "margin_left": 59,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si el movimiento apoya la inmunidad civil de los agentes públicos o su responsabilidad personal por actuaciones ilícitas. Sus propuestas demográficas y familiares no permiten inferir esa regla de responsabilidad, así que la posición es neutral.",
+      "justification_en": "The sources do not indicate whether the movement supports civil immunity for public officers or personal liability for unlawful acts. Its demographic and family policies do not establish a view on that liability rule, so the placement is neutral.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "El material presenta el natalismo como una doctrina o política demográfica, sin especificar cómo debe elegirse el poder ejecutivo. Ni el objetivo de aumentar la población ni la asociación histórica con algunos regímenes determina una preferencia entre selección técnica y mandato electoral.",
+      "justification_en": "The material presents natalism as a demographic doctrine or policy, without specifying how the executive should be selected. Neither the aim of increasing population nor historical association with some regimes establishes a preference between technical appointment and an electoral mandate.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "El material no menciona la edad mínima para votar ni una teoría natalista sobre la participación electoral de jóvenes o mayores. La cuestión queda fuera de las posiciones documentadas del movimiento, por lo que se asigna una ubicación neutral con incertidumbre amplia.",
+      "justification_en": "The material does not mention the minimum voting age or a natalist view on electoral participation by younger or older people. This issue lies outside the movement's documented positions, so the placement is neutral with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -24,
+      "margin_left": 35,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El natalismo descrito propone incentivos económicos y sociales, lo que apunta a usar recursos públicos para responder a preocupaciones demográficas. Esa inclinación hacia la expansión del gasto se infiere de las ayudas mencionadas; el margen es amplio porque no se define una política presupuestaria general.",
+      "justification_en": "The described natalist approach proposes economic and social incentives, suggesting the use of public resources to address demographic concerns. The tilt towards spending expansion is inferred from the assistance mentioned; the margin is broad because no general budget policy is specified.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "Las fuentes no vinculan el natalismo con la tributación de los ingresos por alquiler ni con la vivienda de alquiler. Las ayudas familiares descritas no permiten deducir si el movimiento favorecería gravar esos ingresos o eximirlos, así que la posición es neutral.",
+      "justification_en": "The sources do not link natalism with taxation of rental income or rented housing. The family assistance described does not establish whether the movement would favour taxing or exempting that income, so the placement is neutral.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "El material no declara una postura sobre los impuestos a los beneficios empresariales. Que algunas políticas natalistas busquen sostener la fuerza laboral no basta para inferir una preferencia sobre el nivel de gravamen; la ubicación neutral refleja esa falta de evidencia concreta.",
+      "justification_en": "The material states no position on taxation of corporate profits. The fact that some natalist policies aim to sustain the labour force is not enough to infer a preferred tax level; the neutral placement reflects this lack of specific evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan el Sáhara Occidental ni una postura natalista sobre soberanía, autonomía o independencia. El interés por la población nacional, presente en algunas formulaciones, no permite inferir una posición sobre este conflicto concreto.",
+      "justification_en": "The sources do not mention Western Sahara or a natalist position on sovereignty, autonomy, or independence. Concern with national population in some formulations does not establish a view on this specific conflict.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 59,
+      "margin_right": 59,
+      "provenance": "family",
+      "justification_es": "El material describe incentivos vinculados con la natalidad, pero no aborda el deporte ni su financiación. No hay base para trasladar la preferencia por ayudas familiares a una postura sobre financiación deportiva pública o privada, por lo que se mantiene neutralidad.",
+      "justification_en": "The material describes incentives related to birth rates, but does not address sport or its funding. There is no basis for extending a preference for family assistance to public or private sports funding, so the placement remains neutral.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 19,
+      "margin_left": 35,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Algunas formulaciones del material presentan el natalismo como nacionalismo demográfico y buscan aumentar los miembros de un grupo nacional, lo que sugiere cierta afinidad con la nacionalidad por ascendencia. La inferencia es limitada: el natalismo también puede perseguir fines sociales o económicos sin fijar reglas de ciudadanía.",
+      "justification_en": "Some formulations in the material describe natalism as demographic nationalism and seek to increase the members of a national group, suggesting some affinity with citizenship by descent. The inference is limited: natalism can also pursue social or economic aims without specifying citizenship rules.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "El material no aborda la enseñanza ni la elección entre lengua regional y estatal. El énfasis de algunas corrientes en la población nacional no basta para establecer una política lingüística, así que la posición queda neutral con un margen amplio.",
+      "justification_en": "The material does not address education or the choice between regional and state languages. Some currents' emphasis on national population is not enough to establish a language policy, so the placement is neutral with a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 0,
+      "margin_left": 57,
+      "margin_right": 57,
+      "provenance": "family",
+      "justification_es": "Las fuentes mencionan ayudas económicas y sociales a las familias, pero no describen cómo debe financiarse la atención sanitaria ni si debe haber copagos. Esa orientación general no permite decidir entre atención sin pago directo y copago amplio, por lo que se mantiene neutralidad.",
+      "justification_en": "The sources mention economic and social assistance to families, but do not describe how healthcare should be funded or whether co-payments should apply. That general orientation does not decide between care without direct payment and broad co-payments, so the placement is neutral.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Algunas formulaciones relacionan el natalismo con el aumento de un grupo religioso, étnico o nacional, pero no indican que se deban restringir los derechos de otras minorías. La posible afinidad con políticas demográficas identitarias no basta para afirmar una postura jurídica concreta.",
+      "justification_en": "Some formulations link natalism with increasing a religious, ethnic, or national group, but do not state that other minorities' rights should be restricted. Possible affinity with identity based demographic policies is not enough to establish a specific legal position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 26,
+      "margin_left": 34,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El material atribuye a algunas corrientes una visión tradicional de la maternidad y la dedicación doméstica de la mujer, además de restricciones reproductivas. Esto sugiere una orientación social conservadora, pero no hay una postura directa sobre el cambio registral de género; por eso el margen es amplio.",
+      "justification_en": "The material attributes to some currents a traditional view of motherhood and women's domestic role, along with reproductive restrictions. This suggests a socially conservative orientation, but there is no direct position on gender changes in civil registration, so the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Natalismo",
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material no trata de la autonomía de proveedores de servicios para escoger clientela ni de obligaciones legales contra la discriminación. La promoción de la reproducción y de familias numerosas no basta para inferir una preferencia sobre el trato comercial al público.",
+      "justification_en": "The material does not discuss service providers' freedom to select customers or legal duties against discrimination. Promoting reproduction and large families is not enough to infer a preference on treatment in public facing services.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Natalism"
+      ]
+    }
+  }
+}

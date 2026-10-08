@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": -18,
+      "margin_left": 35,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material disponible no recoge una postura del partido sobre el servicio militar. Su nacionalismo identitario permite inferir solo una inclinación débil hacia el servicio obligatorio como deber cívico nacional; esa asociación no demuestra una posición expresa y deja considerable incertidumbre, especialmente hacia el ejército profesional voluntario.",
+      "justification_en": "The available material does not state the party’s position on military service. Its identity-based nationalism supports only a weak inference toward compulsory service as a civic national duty; that association does not establish an explicit position and leaves substantial uncertainty, particularly toward a voluntary professional army.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

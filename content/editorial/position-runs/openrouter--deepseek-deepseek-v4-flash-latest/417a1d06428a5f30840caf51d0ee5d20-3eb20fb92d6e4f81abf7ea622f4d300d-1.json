@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -63,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Podemos defiende el mantenimiento y refuerzo de los servicios públicos y la creación de empleo público como respuesta a la crisis, oponiéndose a los recortes y a las políticas de austeridad. Su programa histórico incluye la defensa de la sanidad, la educación y los servicios sociales públicos, así como la recuperación de derechos laborales. No propugna la abolición del funcionariado, sino lo contrario, aunque su posición no llega a un pleno empleo estatal absoluto.",
+      "justification_en": "Podemos advocates maintaining and strengthening public services and creating public employment as a response to the crisis, opposing cuts and austerity policies. Its historical programme includes defending public healthcare, education and social services, as well as recovering labour rights. It does not advocate abolishing the civil service, but the opposite, although its position does not reach absolute state full employment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)",
+        "https://podemos.info/"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Podemos se opone a la OTAN y a la política exterior imperialista de Estados Unidos, y en sus orígenes reclamó la salida de España de la OTAN y el rechazo a las agresiones militares, como se refleja en sus declaraciones contra la intervención en Irán o en Venezuela. Esto indica una preferencia por una mayor autonomía nacional y menos apertura militar-comercial, aunque no llega a una autarquía económica plena, pues participa en la UE y en el comercio internacional.",
+      "justification_en": "Podemos opposes NATO and US imperialist foreign policy, and in its origins called for Spain to leave NATO and reject military aggressions, as reflected in its statements against intervention in Iran or Venezuela. This indicates a preference for greater national autonomy and less military-commercial openness, though it does not reach full economic autarky, as it participates in the EU and international trade.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

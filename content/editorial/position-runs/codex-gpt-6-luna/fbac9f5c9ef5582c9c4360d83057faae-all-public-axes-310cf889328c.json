@@ -1,0 +1,277 @@
+{
+  "profile_uuid": "dd73a35cab905fafa43b3a51556f109e",
+  "entity_uuid": "fbac9f5c9ef5582c9c4360d83057faae",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La información disponible describe su carrera económica y política, pero no recoge una postura sobre la lengua obligatoria de enseñanza. Su pertenencia al PSOE no basta para atribuirle una preferencia concreta, por lo que la posición queda centrada y el margen es amplio.",
+      "justification_en": "The available information describes his economic and political career but gives no position on the language required in schools. His membership of the PSOE is not enough to assign him a specific preference, so the position remains centred with a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no indica si defendió subvenciones para las especialidades médicas ni una alternativa. Su perfil de economista y sus políticas de liberalización no determinan por sí solos una postura sobre esta financiación sanitaria concreta; por ello, el margen es amplio.",
+      "justification_en": "The material does not say whether he supported subsidies for medical specialties or an alternative. His economics background and liberalising policies do not by themselves establish a position on this specific form of health funding, so the margin is wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No consta una opinión suya sobre la vacunación obligatoria o la libertad de elección médica. Su trayectoria como ministro de economía no permite deducir una preferencia fiable en una cuestión sanitaria individual, así que la posición queda abierta en ambas direcciones.",
+      "justification_en": "No personal view is provided on mandatory vaccination or freedom of medical choice. His career as an economics minister does not support a reliable inference on this individual health question, leaving substantial uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen una posición sobre cobertura sanitaria obligatoria ni sobre seguros individuales voluntarios. Aunque se le atribuyen políticas económicas liberales, trasladar ese rasgo a una decisión concreta sobre aseguramiento sería especulativo; el margen es amplio.",
+      "justification_en": "The sources give no position on mandatory health coverage or voluntary individual insurance. Although he is associated with liberal economic policies, applying that profile to this specific insurance question would be speculative, so the margin is wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 17,
+      "margin_left": 24,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su defensa de políticas económicas liberales y de la desregulación permite inferir una inclinación limitada hacia mecanismos de mercado, pero el material no menciona copagos sanitarios. La incertidumbre es mayor hacia una posición favorable al copago amplio que hacia la atención sin pago directo.",
+      "justification_en": "His support for liberal economic policies and deregulation suggests a limited inclination toward market mechanisms, but the material says nothing about health co-payments. Uncertainty is greater toward broad patient charges than toward care without direct payment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga",
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": 14,
+      "margin_left": 29,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material lo vincula con políticas económicas ortodoxas y liberales, lo que apunta débilmente hacia una mayor presencia del mercado frente a la gestión estatal exclusiva. No ofrece datos sobre el modelo sanitario que defendía, por lo que el margen es amplio.",
+      "justification_en": "The material associates him with orthodox liberal economic policies, which weakly points toward a larger market role rather than exclusive state management. It provides no evidence about the health system model he favoured, so the margin is wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "No se documenta una preferencia suya sobre centralizar la sanidad o descentralizar su gestión. Su experiencia en un gobierno nacional no demuestra por sí misma apoyo a uno de esos modelos, así que la posición se mantiene abierta con incertidumbre amplia.",
+      "justification_en": "No preference is documented on centralising healthcare or decentralising its management. Serving in a national government does not by itself show support for either model, so the position remains open with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -6,
+      "margin_left": 34,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su pertenencia al PSOE sugiere débilmente afinidad con la financiación pública asociada a un estado social, mientras que sus políticas económicas liberales impiden una inferencia más firme. No consta una propuesta suya sobre impuestos sanitarios o seguros sociales.",
+      "justification_en": "His PSOE affiliation weakly suggests affinity with public funding associated with a social welfare state, while his liberal economic policies prevent a firmer inference. No proposal of his on health taxes or social insurance is provided.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga",
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No hay información sobre sus opiniones acerca de la homeopatía, otras terapias alternativas o los criterios científicos en medicina. Su formación como economista no basta para atribuirle una postura sanitaria, por lo que ambas direcciones siguen siendo posibles.",
+      "justification_en": "There is no information about his views on homeopathy, other alternative therapies, or scientific standards in medicine. His economics education is not enough to assign a health policy stance, leaving both directions possible.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -9,
+      "margin_left": 31,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Su orientación económica liberal permite inferir una inclinación leve a proteger incentivos de mercado, que podría ser compatible con mantener patentes farmacéuticas. Sin embargo, las fuentes no tratan la propiedad intelectual médica, así que la inferencia es débil y el margen amplio.",
+      "justification_en": "His liberal economic orientation suggests a slight inclination to protect market incentives, which could be compatible with retaining pharmaceutical patents. The sources do not address medical intellectual property, however, so this inference is weak and the margin wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": 16,
+      "margin_left": 28,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Su apoyo documentado a la desregulación y a políticas económicas liberales sugiere cierta apertura a la gestión privada, pero no hay evidencia de que propusiera privatizar la sanidad. Por esa distancia entre su perfil económico y el asunto sanitario, la incertidumbre es amplia.",
+      "justification_en": "His documented support for deregulation and liberal economic policies suggests some openness to private management, but there is no evidence that he proposed privatising healthcare. Because his economic profile does not settle this health policy question, uncertainty is wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga",
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 39,
+      "margin_left": 30,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Su trayectoria en el PSOE y en instituciones políticas seculares apunta a que la ley civil prevalezca sobre una jurisdicción religiosa. Las fuentes no recogen declaraciones suyas sobre esta cuestión, así que la inclinación se infiere de su familia política y conserva un margen amplio.",
+      "justification_en": "His career in the PSOE and secular political institutions points toward civil law prevailing over religious jurisdiction. The sources record no personal statement on this issue, so the inclination is inferred from his political family and retains a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -34,
+      "margin_left": 26,
+      "margin_right": 29,
+      "provenance": "documented",
+      "justification_es": "Como ministro, impulsó cambios orientados a preparar España para su incorporación a la Comunidad Económica Europea, que se materializó después. Esa actuación respalda una inclinación hacia la integración jurídica europea frente a la supremacía nacional absoluta, aunque no define su postura sobre cada conflicto legal.",
+      "justification_en": "As minister, he advanced changes intended to prepare Spain for joining the European Economic Community, which later took place. That record supports an inclination toward European legal integration over absolute national supremacy, though it does not define his view on every legal conflict.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga",
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 42,
+      "margin_left": 35,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "No se aporta una declaración suya sobre la pena de muerte. Su pertenencia al PSOE y su ejercicio de cargos en la España democrática hacen más plausible una posición restrictiva que una política extensiva, pero esa conclusión procede del contexto político y no de una postura personal documentada.",
+      "justification_en": "No statement by him on capital punishment is provided. His PSOE affiliation and public service in democratic Spain make a restrictive position more plausible than extensive use, but that conclusion comes from political context rather than a documented personal view.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes no muestran una postura suya sobre justicia universal o soberanía y no intervención. Su participación en la integración europea informa el eje jurídico comunitario, pero no permite decidir esta cuestión distinta; por eso la posición permanece centrada y abierta.",
+      "justification_en": "The sources provide no position on universal justice or sovereignty and non-interference. His role in European integration informs the separate question of community law but does not decide this issue, so the position remains centred and open.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "No hay datos sobre si prefería jurados populares obligatorios o juicios decididos exclusivamente por jueces profesionales. Su experiencia parlamentaria y ministerial no permite inferir de forma concreta cómo concebía la composición de los tribunales.",
+      "justification_en": "There is no evidence on whether he preferred mandatory popular juries or trials decided exclusively by professional judges. His parliamentary and ministerial experience does not support a specific inference about how he viewed court composition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material no recoge opiniones de Solchaga sobre la fuerza vinculante de la doctrina del Tribunal Supremo ni sobre la libertad interpretativa de cada juez. Su carrera política no permite escoger entre esas opciones, así que ambas siguen abiertas.",
+      "justification_en": "The material records no views by Solchaga on binding Supreme Court doctrine or the interpretive freedom of individual judges. His political career does not distinguish between these options, so both remain open.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "No consta que defendiera el arbitraje privado competitivo ni un monopolio judicial estatal. Su orientación económica liberal no basta para trasladar una preferencia de mercado a la organización de la justicia, por lo que la incertidumbre es considerable en ambos sentidos.",
+      "justification_en": "There is no evidence that he supported competitive private arbitration or a state judicial monopoly. His liberal economic outlook is not enough to transfer a market preference to the organisation of justice, leaving substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 23,
+      "margin_left": 34,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su actividad política se desarrolló en España, cuyo marco jurídico corresponde a la tradición de derecho civil codificado; eso sitúa débilmente la inferencia hacia la codificación. No consta que expresara una preferencia personal sobre sistemas jurídicos, por lo que el margen es amplio.",
+      "justification_en": "His political career took place in Spain, whose legal framework belongs to the codified civil law tradition; this weakly informs the inference toward codification. No personal preference on legal systems is recorded, so the margin is wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 28,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su afiliación al PSOE hace algo más plausible que priorizara la reinserción frente a la cadena perpetua, pero las fuentes no documentan opiniones suyas sobre penas o política penitenciaria. La inferencia depende de su familia política y deja un margen amplio.",
+      "justification_en": "His PSOE affiliation makes prioritising reintegration over life imprisonment somewhat more plausible, but the sources document no views on sentencing or prison policy. The inference rests on his political family and leaves a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "No hay información sobre su postura ante la acusación popular ni sobre reservar la acción penal a la fiscalía. Su participación en el Congreso y en el gobierno no revela una preferencia concreta sobre quién debe iniciar procesos penales.",
+      "justification_en": "There is no information about his position on popular prosecution or reserving criminal action to public prosecutors. His service in parliament and government does not reveal a specific preference about who should initiate criminal proceedings.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -27,
+      "margin_left": 34,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La reconversión industrial que impulsó provocó huelgas y manifestaciones, pero el material no dice que defendiera prohibirlas ni restringir el derecho de protesta. Su trayectoria en un partido democrático hace más plausible que aceptara ese derecho, sin establecer su alcance preferido.",
+      "justification_en": "The industrial restructuring he advanced prompted strikes and demonstrations, but the material does not say he favoured banning them or restricting the right to protest. His career in a democratic party makes acceptance of that right more plausible without establishing its preferred scope.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen una posición suya sobre el nombramiento del órgano de gobierno judicial ni sobre la elección corporativa de jueces. Su carrera en cargos políticos no determina cómo equilibraría control democrático e independencia institucional.",
+      "justification_en": "The sources describe no position on appointments to the judicial governing body or judges choosing their own representatives. His career in political office does not determine how he would balance democratic oversight and institutional independence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "No se documenta si prefería elegir jueces por sufragio universal o mantener su designación parlamentaria. Haber sido diputado y ministro no basta para atribuirle una opinión sobre el método de nombramiento judicial, así que la posición queda abierta.",
+      "justification_en": "There is no evidence on whether he preferred electing judges by universal suffrage or retaining parliamentary appointment. Having served as a deputy and minister is not enough to assign him a view on judicial selection, so the position remains open.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carlos_Solchaga"
+      ]
+    }
+  }
+}

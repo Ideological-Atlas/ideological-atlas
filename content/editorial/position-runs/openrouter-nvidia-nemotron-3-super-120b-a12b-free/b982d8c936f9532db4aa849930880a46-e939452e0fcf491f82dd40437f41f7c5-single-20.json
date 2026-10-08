@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya promovió activamente la protección y normalización del catalán en la educación, los medios y la administración pública durante su gobierno de la Generalidad, especialmente entre los años ochenta y noventa, impulsando leyes de normalización lingüística y rechazando la imposición del castellano como único idioma oficial. Su posición reflejó un compromiso claro con la revitalización del catalán frente al castellano, aunque aceptó el bilingüismo como marco legal y no abogó por la exclusión del castellano.",
+      "justification_en": "Democratic Convergence of Catalonia actively promoted the protection and normalization of Catalan in education, media, and public administration during its governance of the Generalitat, particularly in the eighties and nineties, by pushing linguistic normalization laws and opposing the imposition of Spanish as the sole official language. Its stance reflected a clear commitment to revitalizing Catalan against Spanish, while accepting bilingualism as the legal framework and not advocating for the exclusion of Spanish.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Herri Batasuna fue una organización vasca centrada en la independencia y el socialismo para Euskal Herria, sin relación con el contexto post-Brexit ni con estándares regulatorios de la UE o Reino Unido. Su actividad política se desarrolló en el marco español y vasco-navarro, por lo que no existe evidencia documental que permita situarla en el eje de divergencia o alineación post-Brexit.",
+      "justification_en": "Herri Batasuna was a Basque organization focused on independence and socialism for Euskal Herria, with no connection to the post-Brexit context or EU/UK regulatory standards. Its political activity occurred within the Spanish and Basque-Navarrese framework, so there is no documentary evidence to position it on the post-Brexit divergence or alignment axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna",
+        "https://www.wikidata.org/wiki/Q2748435"
+      ]
+    }
+  }
+}

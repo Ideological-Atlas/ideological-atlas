@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como una formación nacionalista catalana y liberal, de carácter transversal, pero no documenta una postura sobre bases militares extranjeras ni sobre la expulsión de fuerzas extranjeras. Por ello, la posición se infiere solo de su perfil político amplio y queda abierta en ambas direcciones.",
+      "justification_en": "The material describes CDC as a Catalan nationalist and liberal party with a broad, cross-spectrum character, but documents no position on foreign military bases or the expulsion of foreign forces. The placement therefore rests only on its general political profile and remains uncertain in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

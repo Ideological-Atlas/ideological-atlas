@@ -1,0 +1,46 @@
+{
+  "profile_uuid": "04a3c6314bbe5c6daefdbec0c86e6ced",
+  "entity_uuid": "fa9f3d25069155b88610072a1509cd8c",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la postura de Sortu respecto al turismo abolido o libre, por lo que se infiere una posición neutral basada en su enfoque general en temas sociales, económicos y políticos como el socialismo, el feminismo y la democracia participativa, sin mención específica al sector turístico.",
+      "justification_en": "There is no information in the provided material about Sortu's stance on abolished versus free tourism, so a neutral position is inferred based on its general focus on social, economic, and political issues such as socialism, feminism, and participatory democracy, without specific reference to the tourism sector.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "https://en.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Sortu apoya garantías legales reforzadas en consonancia con su compromiso con la democracia participativa, la superación del sistema capitalista y patriarcal, y la construcción de una sociedad basada en derechos colectivos y justicia social, como se menciona en sus ponencias sobre un Estado vasco socialista, feminista y euskaldún.",
+      "justification_en": "Sortu supports strengthened legal guarantees in line with its commitment to participatory democracy, overcoming the capitalist and patriarchal system, and building a society based on collective rights and social justice, as stated in its principles for a socialist, feminist, and Basque-speaking Basque State.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": -60,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "Sortu critica el sistema capitalista y busca su superación mediante una sociedad basada en la democracia participativa, lo que indica una oposición a una apuesta total por el sector servicios bajo lógica de mercado y una preferencia por reorientar la economía hacia fines sociales y ecológicos, aunque no se menciona explícitamente el desmantelamiento del turismo para reindustrializar.",
+      "justification_en": "Sortu criticizes the capitalist system and seeks to overcome it through a society based on participatory democracy, indicating opposition to a total bet on the service sector under market logic and a preference for reorienting the economy toward social and ecological ends, even if explicit mention of dismantling tourism for reindustrialization is absent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sortu",
+        "http://www.sortu.eus/"
+      ]
+    }
+  }
+}

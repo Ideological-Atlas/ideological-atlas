@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f6d5adb4b2b742caa2e7aa3430e88789": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como organización de izquierda abertzale y socialista, con un programa político que incluía la redistribución de la riqueza y la intervención estatal en la economía para alcanzar el socialismo en Euskal Herria, lo que indica una fuerte inclinación hacia políticas de ayuda económica estructural y colectiva, aunque no se pronunció explícitamente sobre un ingreso mínimo vital perpetuo como tal. Su ideología socialista y su participación en instituciones locales donde sí gobernaron reflejan una preferencia por mecanismos de apoyo económico colectivo frente a la ausencia de ayudas individuales.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale and socialist organization, with a political program that included wealth redistribution and state intervention in the economy to achieve socialism in Euskal Herria, indicating a strong inclination toward structural economic aid policies, although it did not explicitly pronounce itself on a perpetual minimum vital income. Its socialist ideology and participation in local institutions where it governed reflect a preference for collective economic support mechanisms over the absence of individual aid.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

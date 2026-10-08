@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes aportadas y la documentación oficial de la organización no recogen pronunciamientos específicos sobre patentes farmacéuticas perpetuas ni sobre la abolición de la propiedad intelectual médica. Su ámbito de actuación se centra fundamentalmente en el regionalismo, la lucha contra la despoblación y la mejora de infraestructuras y servicios básicos en la provincia de Teruel y en la España vaciada, sin entrar en debates ideológicos globales sobre propiedad intelectual farmacéutica. Se asigna una posición neutral con un margen amplio debido a la ausencia total de referencias documentales sobre este debate en sus programas y actividad.",
+      "justification_en": "The provided sources and the official documentation of the organization do not contain specific statements regarding perpetual pharmaceutical patents or the abolition of medical intellectual property. Its scope of action focuses primarily on regionalism, the fight against depopulation, and the improvement of infrastructure and basic services in the province of Teruel and empty Spain, without entering into global ideological debates on pharmaceutical intellectual property. A neutral position is assigned with a wide margin due to the total absence of documentary references on this debate in their programs and activity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -30,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "Como movimiento y partido enfocado en la defensa y mejora de los servicios públicos básicos en el medio rural para combatir la despoblación, Teruel Existe prioriza históricamente la cobertura pública y el mantenimiento de infraestructuras sanitarias frente a modelos de privatización. Sus demandas recurrentes de inversión pública en sanidad y transporte sanitario demuestran una inclinación general hacia la gestión y titularidad pública de los recursos asistenciales, aunque en su programa no se detalla una postura absoluta sobre leyes de exclusividad de gestión o modelos de seguros privados puros. El margen refleja la imprecisión de su postura detallada en materia de gestión sanitaria en comparación con su prioridad principal sobre despoblación.",
+      "justification_en": "As a movement and party focused on defending and improving basic public services in rural areas to combat depopulation, Teruel Existe historically prioritizes public coverage and the maintenance of healthcare infrastructure over privatization models. Their recurring demands for public investment in healthcare and medical transport demonstrate a general inclination towards public management and ownership of assistance resources, although their program does not detail an absolute position on exclusivity laws or pure private insurance models. The margin reflects the imprecision of their detailed stance on healthcare management compared to their primary focus on depopulation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

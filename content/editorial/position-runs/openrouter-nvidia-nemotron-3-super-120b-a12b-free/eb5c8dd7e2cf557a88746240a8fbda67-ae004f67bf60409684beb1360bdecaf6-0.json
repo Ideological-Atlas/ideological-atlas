@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y progresista, con énfasis en la justicia social, la educación pública y la protección ambiental, como se refleja en sus consejerías en gobiernos autonómicos. Su ideología se sitúa en el centro-izquierda del espectro político, alejándose de posiciones conservadoras. Sin embargo, su compromiso con el independentismo vasco introduce ciertos matices que impiden una ubicación más progresista.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and progressive, emphasizing social justice, public education, and environmental protection, as reflected in its roles in autonomous governments. Its ideology is positioned on the centre-left of the political spectrum, distancing itself from conservative positions. However, its commitment to Basque independence introduces certain nuances that prevent a more progressive placement.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

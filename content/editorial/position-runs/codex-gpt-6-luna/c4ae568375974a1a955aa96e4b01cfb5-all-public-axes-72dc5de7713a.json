@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "0c27baffd5455891a89f0d9078441a87",
+  "entity_uuid": "c4ae568375974a1a955aa96e4b01cfb5",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 57,
+      "margin_left": 32,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El objetivismo defiende el capitalismo de laissez-faire y limita el Estado a proteger derechos individuales, lo que permite inferir preferencia por una actualización menos redistributiva, más próxima al ajuste según precios. Las fuentes no especifican una postura sobre pensiones públicas ni sobre esta regla, así que el margen es amplio.",
+      "justification_en": "Objectivism defends laissez-faire capitalism and limits the state to protecting individual rights, suggesting a preference for less redistributive uprating, closer to adjustment by prices. The sources do not specify a position on public pensions or this rule, so the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Objetivismo",
+        "https://en.wikipedia.org/wiki/Objectivism"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "uuid": "ceab605665615d1c9131432fcc4298b6",
+  "language": "en",
+  "title": "Adolf Hitler",
+  "expected": "person",
+  "checked": "2026-09-14",
+  "status": "verified",
+  "wikidata_id": "Q352",
+  "wikipedia_urls": {
+    "en": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+    "es": "https://es.wikipedia.org/wiki/Adolf_Hitler"
+  },
+  "canonical_title": "Adolf Hitler",
+  "canonical_url": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Dictator of Germany from 1933 to 1945"
+    },
+    "es": {
+      "language": "es",
+      "value": "dictador de Alemania de 1933 a 1945"
+    }
+  },
+  "pageimage": "Hitler_portrait_crop_(cropped)(2).jpg",
+  "revision": 1374222488,
+  "classes": [
+    "Q5"
+  ]
+}

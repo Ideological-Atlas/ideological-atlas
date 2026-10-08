@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como una organización política unitaria del valencianismo progresista, de izquierdas, ecologista y feminista, lo que indica una preferencia por la separación entre instituciones religiosas y civiles, favoreciendo un Estado laico donde la ley civil prevalezca sobre cualquier jurisdicción religiosa.",
+      "justification_en": "Més-Compromís defines itself as a unitary organization of progressive Valencianism, left-wing, ecologist and feminist, indicating a preference for the separation of religious and civil institutions, favoring a secular state where civil law prevails over any religious jurisdiction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya la integración europea y participa en el Parlamento Europeo a través de coaliciones como Sumar, lo que refleja una posición favorable a la supremacía del derecho comunitario sobre el nacional en ciertos ámbitos, sin llegar a posturas maximalistas.",
+      "justification_en": "The entity supports European integration and participates in the European Parliament through coalitions such as Sumar, reflecting a favorable stance toward the supremacy of community law over national law in certain areas, without adopting maximalist positions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Como organización de izquierdas, ecologista y feminista, Més-Compromís se opone firmemente a la pena de muerte en todas sus formas, considerando que su aplicación extensiva es incompatible con los derechos humanos y la dignidad inherente a toda persona.",
+      "justification_en": "As a left-wing, ecologist and feminist organization, Més-Compromís firmly opposes the death penalty in all its forms, considering that its extensive application is incompatible with human rights and the inherent dignity of every person.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La participación activa en instituciones europeas y el apoyo a mecanismos de cooperación internacional reflejan una preferencia por la justicia universal sobre la estricta no injerencia westfaliana, especialmente en materia de derechos humanos y medio ambiente.",
+      "justification_en": "Active participation in European institutions and support for international cooperation mechanisms reflect a preference for universal justice over strict Westphalian non-interference, particularly in the areas of human rights and the environment.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "No existe evidencia explícita en el material proporcionado sobre una postura definida respecto al juicio por jurado popular versus el juicio técnico exclusivo; por tanto, se asigna un valor ligeramente positivo basado en la tendencia general de partidos de izquierda progresista a favorecer la profesionalización judicial en asuntos complejos, aunque con apertura a mecanismos participativos.",
+      "justification_en": "There is no explicit evidence in the provided material regarding a defined stance on popular jury trial versus exclusive technical trial; therefore, a slightly positive value is assigned based on the general tendency of progressive left-wing parties to favor judicial professionalization in complex matters, while remaining open to participatory mechanisms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís valora la independencia judicial como garantía frente a los poderes políticos, pero también reconoce la necesidad de coherencia doctrinal en ciertos derechos fundamentales, lo que lleva a una posición intermedia que privilegia la independencia sin renunciar totalmente a la unidad doctrinal en asuntos constitucionales esenciales.",
+      "justification_en": "Més-Compromís values judicial independence as a safeguard against political powers, but also recognizes the need for doctrinal coherence in certain fundamental rights, leading to an intermediate position that privileges independence without fully renouncing doctrinal unity in essential constitutional matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad no ha expresado apoyo a sistemas de derecho policéntrico o arbitraje privado competitivo como sustituto del sistema judicial público; por el contrario, su enfoque progresista y estatalista tiende a fortalecer el monopolio judicial público como garante de igualdad y acceso universal a la justicia.",
+      "justification_en": "The entity has not expressed support for polycentric law or competitive private arbitration as a substitute for the public judicial system; on the contrary, its progressive and statist approach tends to strengthen the public judicial monopoly as a guarantor of equality and universal access to justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís no ha tomado una posición explícita entre el derecho consuetudinario puro y la codificación legislativa estricta; sin embargo, su enfoque progresista y su participación en la elaboración de leyes autonómicas y estatales sugieren una ligera preferencia por la codificación legislativa como instrumento de igualdad y derechos sociales, sin descartar totalmente valores consuetudinarios en contextos culturales específicos.",
+      "justification_en": "Més-Compromís has not taken an explicit stance between pure customary law and strict legislative codification; however, its progressive approach and participation in the drafting of autonomous and state laws suggest a slight preference for legislative codification as an instrument of equality and social rights, without entirely dismissing customary values in specific cultural contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

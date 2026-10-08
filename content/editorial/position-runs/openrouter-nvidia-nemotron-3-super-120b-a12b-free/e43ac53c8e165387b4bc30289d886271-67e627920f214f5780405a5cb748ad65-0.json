@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió favoreció un enfoque equilibrado en materia de desalojos, apoyando medidas que garantizaran el debido proceso judicial mientras reconocía la necesidad de actuar frente a ocupaciones ilegales, especialmente durante los gobiernos de Jordi Pujol y Artur Mas, cuando se buscó mantener el orden público sin recurrir a métodos excesivamente autoritarios, lo que se reflejó en su colaboración con fuerzas de seguridad estatales bajo marcos legales establecidos.",
+      "justification_en": "Convergence and Union favored a balanced approach to evictions, supporting measures that ensured judicial due process while recognizing the need to act against illegal occupations, particularly during the governments of Jordi Pujol and Artur Mas, when public order was maintained without resorting to excessively authoritarian methods, as reflected in its cooperation with state security forces under established legal frameworks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición mostró una postura restrictiva hacia el uso de fuerza letal o química en manifestaciones, priorizando el diálogo y la desescalada, especialmente durante las protestas independentistas de los años 2010, cuando evitó autorizar medidas represivas duras pese a las tensiones con el Estado, alineándose con su visión de un nacionalismo cívico y pacífico, incluso cuando enfrentó presión interna de sectores más radicales.",
+      "justification_en": "The coalition adopted a restrictive stance toward the use of lethal or chemical force in demonstrations, prioritizing dialogue and de-escalation, especially during the pro-independence protests of the 2010s, when it avoided authorizing harsh repressive measures despite tensions with the State, aligning with its vision of a civic and peaceful nationalism, even under internal pressure from more radical sectors.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "567ca844eab741fcb87f264e9def92d1": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió mantuvo una posición intermedia respecto al armamento policial, apoyando una fuerza policial capaz de garantizar la seguridad pero rechazando la militarización excesiva, como se vio en su colaboración con los Mossos d'Esquadra, que bajo su impulso se profesionalizaron como fuerza policial comunitario-territorial, equilibrando eficacia y proximidad ciudadana sin llegar a la desarme ni a la letalidad rutinaria.",
+      "justification_en": "Convergence and Union held an intermediate position on police armament, supporting a police force capable of ensuring security but rejecting excessive militarization, as seen in its collaboration with the Mossos d'Esquadra, which, under its impulse, became a professionalized community-territorial police force, balancing effectiveness and closeness to citizens without reaching routine lethality or disarmament.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La coalición rechazó la aplicación de la Doctrina del Castillo en Cataluña, defendiendo el principio de proporcionalidad y el deber de retirada antes del uso de fuerza letal, en línea con el marco legal español y europeo, y reforzado por su apoyo a reformas que limitaban la impunidad policial y promovían la responsabilidad en el uso de la fuerza, especialmente tras episodios de tensión social en los años 2000 y 2010.",
+      "justification_en": "The coalition rejected the application of the Castle Doctrine in Catalonia, defending the principle of proportionality and the duty to retreat before using lethal force, in line with Spanish and European legal frameworks, and reinforced by its support for reforms limiting police impunity and promoting accountability in the use of force, especially after social tensions in the 2000s and 2010s.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "6a7971e085a74057b857cdd2d846ca48": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió se opuso claramente a las cárceles privadas con fines de lucro, defendiendo un sistema penitenciario público y gestionado por el Estado, coherente con su tradición democristiana y progresista en materia de derechos humanos, y alineado con las políticas penitenciarias catalanas que priorizan la reinserción sobre el lucro, una posición mantenida tanto en los gobiernos de Pujol como en los de Mas.",
+      "justification_en": "Convergence and Union clearly opposed for-profit private prisons, advocating for a public, state-managed prison system, consistent with its Christian democratic and progressive tradition on human rights, and aligned with Catalan penal policies that prioritize rehabilitation over profit, a position maintained throughout both the Pujol and Mas administrations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "9f45a67b59de4c09b07e6d89ac6b03f6": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición defendió el monopolio estatal de la policía como garante de igualdad y cohesión social, rechazando la expansión de agencias de seguridad privada en funciones esenciales de orden público, aunque permitió su colaboración en servicios complementarios como vigilancia de instalaciones privadas, siempre bajo estrictos marcos de regulación y subordinación a las fuerzas públicas, según sus programas electorales y declaraciones institucionales durante su periodo de gobierno.",
+      "justification_en": "The coalition defended the state monopoly on police as a guarantor of equality and social cohesion, rejecting the expansion of private security agencies in essential public order functions, although it allowed their collaboration in complementary services such as private facility surveillance, always under strict regulatory frameworks and subordination to public forces, according to its electoral programs and institutional statements during its time in government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "c2d9fe48b55f4f688f8890c5b13ba985": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió se opuso a la vigilancia biométrica masiva, defendiendo el derecho al anonimato en espacios públicos como componente esencial de la libertad individual y la privacidad, especialmente durante los debates sobre el Estatut de 2006 y las leyes de seguridad ciudadana, cuando enfatizó la necesidad de límites claros al poder de vigilancia del Estado, alineándose con su tradición libertaria dentro del nacionalismo catalán.",
+      "justification_en": "Convergence and Union opposed mass biometric surveillance, defending the right to anonymity in public space as an essential component of individual liberty and privacy, especially during debates over the 2006 Statute and public security laws, when it emphasized the need for clear limits on state surveillance power, aligning with its libertarian tradition within Catalan nationalism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "c865e7f5b42247f39a3854b1933d3500": {
+      "value": -45,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición rechazó las prácticas de identificación preventiva como el perfilado étnico o el 'stop and search' sin causa razonable, defendiendo el derecho a negarse a identificarse salvo en casos judicialmente autorizados, en consonancia con su defensa de las libertades civiles y su crítica a políticas que vulneraran la dignidad de colectivos vulnerables, especialmente inmigrantes y jóvenes, durante los gobiernos de Pujol y Mas.",
+      "justification_en": "The coalition rejected preventive identification practices such as ethnic profiling or 'stop and search' without reasonable cause, defending the right to refuse identification except in judicially authorized cases, in line with its defense of civil liberties and its criticism of policies that undermined the dignity of vulnerable groups, especially immigrants and youth, during the governments of Pujol and Mas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

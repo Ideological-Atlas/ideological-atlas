@@ -1,0 +1,284 @@
+{
+  "profile_uuid": "1554e3e8d8ed518c836f9d6ce787819a",
+  "entity_uuid": "dcf3cdbb23be5e228d64eddc4aa04237",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "0825f4c5d64c4169a8ad0963de195c04": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La corriente prioriza la autonomía municipal y la descentralización, pero el material no relaciona esos principios con la exploración espacial. La posición queda cerca del centro por falta de un vínculo documentado, con incertidumbre amplia hacia ambos polos.",
+      "justification_en": "The movement prioritises municipal autonomy and decentralisation, but the material does not connect those principles to space exploration. The position stays near the centre because no such link is documented, with wide uncertainty toward both poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "1478761e077c4fc68be980c2101772fc": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "La autonomía local y la descentralización no indican si la corriente apoyaría salir de la ESA o aumentar sus fondos. Sin una postura sobre instituciones espaciales, el centro es una inferencia prudente y ambos lados conservan amplio margen.",
+      "justification_en": "Local autonomy and decentralisation do not show whether the movement would favour leaving the ESA or increasing its funding. With no stated position on space institutions, the centre is a cautious inference and both sides retain wide margins.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "497bc368c3724091b1fccccc3f35c56d": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "El material describe autonomía municipal, democracia local y ecología social, sin abordar la mejora genética ni la regulación biomédica. Esos rasgos no permiten asignar una preferencia concreta, por lo que la posición queda centrada y muy incierta.",
+      "justification_en": "The material describes municipal autonomy, local democracy and social ecology, without addressing genetic enhancement or biomedical regulation. Those traits do not establish a concrete preference, so the position stays centred with substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "5dcc5a403a5b4c76a8ea620624d52360": {
+      "value": -13,
+      "margin_left": 35,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La corriente confía en la gestión ciudadana local de los asuntos sociales y económicos, lo que sugiere cierta preferencia por orientar colectivamente la investigación. No formula una política de financiación científica, así que persiste amplia incertidumbre, sobre todo hacia la financiación tradicional.",
+      "justification_en": "The movement favours citizens managing social and economic affairs locally, suggesting some preference for collectively directed research. It states no science funding policy, so substantial uncertainty remains, especially toward traditional funding.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "6003d063f3f34d7abf49be13bedd70c5": {
+      "value": 27,
+      "margin_left": 44,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La corriente valora comunidades locales autónomas y una red de cooperación entre municipios, lo que sugiere más afinidad con la movilidad libre que con el retorno forzoso de talento. El material no trata la movilidad científica, por lo que el margen es amplio.",
+      "justification_en": "The movement values autonomous local communities and cooperation among municipalities, suggesting greater affinity with free mobility than with forced talent return. The material does not discuss scientific mobility, so the margin remains wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "70a4b3341a624cc29fb919e4e195c67f": {
+      "value": -18,
+      "margin_left": 37,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La ecología social del municipalismo libertario pone en primer plano los riesgos ecológicos y las estructuras de dominación, lo que sugiere cautela ante una aceleración tecnológica sin límites. No menciona la inteligencia artificial, así que la incertidumbre es considerable.",
+      "justification_en": "Libertarian municipalism’s social ecology foregrounds ecological risks and structures of domination, suggesting caution toward unbounded technological acceleration. It does not mention artificial intelligence, so uncertainty remains substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://www.wikidata.org/wiki/Q74953103"
+      ]
+    },
+    "8a3da6af9fb5435098820f5a5aac49b3": {
+      "value": -17,
+      "margin_left": 38,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El municipalismo libertario propone que las comunidades gestionen directamente asuntos sociales y económicos y rechaza tanto la privatización como la nacionalización como vías suficientes. Esto apunta a alejarse de la investigación exclusivamente privada, aunque no define un modelo de I+D.",
+      "justification_en": "Libertarian municipalism proposes that communities directly manage social and economic affairs and rejects both privatisation and nationalisation as sufficient paths. This points away from exclusively private research, though it does not define an R&D model.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "ab3555a7e66f401ca2600729d12b8caa": {
+      "value": -26,
+      "margin_left": 34,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La corriente promueve cooperación, ayuda mutua y gestión comunitaria, rasgos compatibles con compartir conocimiento y menos afines a un control exclusivo mediante patentes. El material no establece una política de propiedad intelectual, por lo que la inferencia tiene margen amplio.",
+      "justification_en": "The movement promotes cooperation, mutual aid and community management, traits compatible with sharing knowledge and less aligned with exclusive patent control. The material does not set an intellectual property policy, so the inference has a wide margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "1bc6112cc7dc4569a8173035aaffd57e": {
+      "value": -12,
+      "margin_left": 40,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La crítica municipalista libertaria al capitalismo corporativo hace plausible cierta oposición a grandes disparidades de remuneración ejecutiva. No hay una propuesta documentada de topes salariales, de modo que esta inclinación es tentativa y conserva incertidumbre amplia.",
+      "justification_en": "Libertarian municipalism’s criticism of corporate capitalism makes some opposition to large executive pay disparities plausible. No documented proposal sets salary caps, so this inclination is tentative and retains wide uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "5a0bb53fd8c1444ba70d76c90ae5de2e": {
+      "value": 0,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material favorece la participación ciudadana directa, pero no aborda cuotas de género ni criterios de selección en consejos empresariales. La defensa de participación local no basta para decidir esta cuestión, así que la posición queda centrada con incertidumbre amplia.",
+      "justification_en": "The material favours direct citizen participation, but does not address gender quotas or selection criteria for corporate boards. Support for local participation is insufficient to decide this issue, so the position stays centred with wide uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 18,
+      "margin_left": 42,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "El municipalismo libertario atribuye a la comunidad la gestión directa de asuntos sociales y económicos, una visión que sugiere que la ayuda no debería depender necesariamente de una obligación laboral. No formula reglas sobre prestaciones, así que la inclinación es limitada.",
+      "justification_en": "Libertarian municipalism assigns communities direct management of social and economic affairs, suggesting that assistance need not depend on a work requirement. It sets no benefit rules, so the inclination is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "7d0d7ab599474607a5af1249f482a2b1": {
+      "value": -11,
+      "margin_left": 38,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La corriente plantea la cooperación y la gestión compartida de los asuntos comunitarios, algo poco compatible con una flexibilidad contractual sin límites. No trata los contratos de horas variables ni regula el empleo, por lo que la posición sigue siendo incierta.",
+      "justification_en": "The movement proposes cooperation and shared management of community affairs, which is not an obvious fit with unlimited contractual flexibility. It does not address variable-hours contracts or regulate employment, so the position remains uncertain.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "916d62330d3046939f84497d096be5ba": {
+      "value": -31,
+      "margin_left": 35,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La tradición libertaria municipalista enfatiza la democracia directa y la autogestión comunitaria, rasgos compatibles con una amplia libertad de organización colectiva. El material no menciona el derecho de huelga, por lo que no permite sostener una posición extrema.",
+      "justification_en": "The libertarian municipalist tradition emphasises direct democracy and community self-management, traits compatible with broad freedom of collective organisation. The material does not mention the right to strike, so it cannot support an extreme position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "944c195c7b474edc8050f61506cb6d8f": {
+      "value": 9,
+      "margin_left": 42,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La corriente destaca que la comunidad es el espacio donde las personas viven y se desarrollan, pero no establece límites de jornada ni reglas de horario. Ese énfasis local permite solo una leve inferencia favorable a la autonomía, con incertidumbre amplia.",
+      "justification_en": "The movement highlights the community as the place where people live and develop, but sets no working-hour limits or scheduling rules. This local emphasis permits only a slight inference in favour of autonomy, with wide uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "a9548d8e029b4e54ad35d3c10b366214": {
+      "value": -38,
+      "margin_left": 34,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El municipalismo libertario propone que la ciudadanía gestione directamente los asuntos sociales y económicos y cuestiona el poder del capital corporativo. Estos rasgos sugieren afinidad con la participación en la gestión, aunque no especifica un régimen de propiedad empresarial.",
+      "justification_en": "Libertarian municipalism proposes that citizens directly manage social and economic affairs and challenges corporate capital’s power. These traits suggest affinity with participation in management, though it specifies no system of workplace ownership.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "e8a2e2a0de5c490399e5d78f289c51d4": {
+      "value": -19,
+      "margin_left": 39,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La corriente favorece decisiones colectivas y cooperación entre comunidades, lo que apunta débilmente hacia formas de negociación colectiva frente a acuerdos puramente individuales. El material no trata sindicatos ni negociación laboral, por lo que queda un margen amplio.",
+      "justification_en": "The movement favours collective decisions and cooperation among communities, weakly pointing toward collective bargaining over purely individual agreements. The material does not discuss unions or labour negotiations, so a wide margin remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -14,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La autogestión comunitaria y la crítica al poder corporativo sugieren reservas ante una flexibilidad laboral sin límites. Sin propuestas sobre regulación del empleo o plataformas laborales, no puede precisarse cuánto respaldaría un modelo más rígido.",
+      "justification_en": "Community self-management and criticism of corporate power suggest reservations about unlimited labour flexibility. Without proposals on employment regulation or platform work, the degree of support for a more rigid model cannot be determined.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": 31,
+      "margin_left": 37,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La democracia directa y la autogestión que defiende el municipalismo libertario son compatibles con la libertad de asociación y organización colectiva, no con prohibir la sindicación. El material no plantea afiliación obligatoria, por lo que la posición favorece la libertad sindical voluntaria.",
+      "justification_en": "The direct democracy and self-management advocated by libertarian municipalism are compatible with freedom of association and collective organisation, not with banning unions. The material does not propose compulsory membership, so the position favours voluntary union freedom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "0de03c224ff346f4b5a15582d2b9180f": {
+      "value": 34,
+      "margin_left": 33,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La corriente valora la autonomía de las comunidades y la participación ciudadana directa, principios que sugieren cautela ante imponer un servicio social a la juventud. No formula una postura específica sobre obligaciones juveniles, así que persiste incertidumbre considerable.",
+      "justification_en": "The movement values community autonomy and direct citizen participation, principles that suggest caution toward imposing social service on young people. It states no specific position on youth obligations, so considerable uncertainty remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism",
+        "https://es.wikipedia.org/wiki/Municipalismo"
+      ]
+    },
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La gestión comunitaria y la crítica al capitalismo corporativo no determinan una propuesta sobre herencias familiares o transferencias universales. Como el material no aborda la transmisión de riqueza entre generaciones, no hay base para inclinarse hacia ninguno de los polos.",
+      "justification_en": "Community management and criticism of corporate capitalism do not establish a proposal on family inheritance or universal transfers. Since the material does not address intergenerational wealth transfers, there is no basis to lean toward either pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El municipalismo promueve autonomía local y participación, pero no especifica salarios mínimos ni reglas salariales distintas para jóvenes. Esos principios no resuelven la disyuntiva planteada, por lo que la posición queda centrada y con amplia incertidumbre.",
+      "justification_en": "Municipalism promotes local autonomy and participation, but specifies no minimum wage or distinct wage rules for young people. Those principles do not settle this choice, so the position remains centred with wide uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "3d3f8cb0b16944888d7d839a46f2ccfe": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "La descripción de la corriente no aborda deuda estudiantil, préstamos universitarios ni financiación de la educación. La defensa de la gestión municipal no determina cómo repartir esos costes, así que no hay base documentada para favorecer uno de los polos.",
+      "justification_en": "The movement’s description does not address student debt, university loans or education funding. Support for municipal management does not determine how these costs should be allocated, so there is no documented basis to favour either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Municipalismo",
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "6dd2a5bcaef84653a406748ee411208c": {
+      "value": -8,
+      "margin_left": 43,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La corriente aprecia las comunidades locales y la cooperación entre ellas, pero no trata programas de movilidad internacional ni quién debe financiarlos. Ese énfasis comunitario solo permite una leve inclinación hacia facilitar el acceso, con gran incertidumbre.",
+      "justification_en": "The movement values local communities and cooperation among them, but does not discuss international mobility programmes or who should fund them. This community emphasis permits only a slight inclination toward enabling access, with substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    },
+    "818e7026f4e043fb8099abde10e77227": {
+      "value": -27,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La descripción del municipalismo libertario menciona recursos compartidos y comunidades autogobernadas, rasgos compatibles con facilitar el acceso colectivo a la vivienda frente a exigir ahorro individual previo. No establece garantías públicas para jóvenes, por lo que la inferencia es limitada.",
+      "justification_en": "The libertarian municipalist description mentions shared resources and self-governing communities, traits compatible with collective access to housing rather than requiring prior individual savings. It does not establish public guarantees for young people, so the inference is limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Municipalism"
+      ]
+    }
+  }
+}

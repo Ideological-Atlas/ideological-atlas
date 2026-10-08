@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "61de8a7324c150338d520e2c392e843a",
+  "entity_uuid": "facaa9cde9bc560193a3fc9e5c9db69f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material describe movilizaciones contra una guerra y no menciona demandas sobre secesión ni su legalidad. Esa actividad pacifista no permite inferir una postura sobre la organización territorial, por lo que la posición queda indeterminada.",
+      "justification_en": "The material describes protests against a war and says nothing about secession or its legality. This peace activism does not establish a position on territorial organisation, so the stance remains undetermined.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material documenta oposición a la guerra de Irak, pero no aborda la monarquía ni la distribución del poder dentro de una monarquía. No hay base para atribuir al movimiento una preferencia en este eje.",
+      "justification_en": "The material documents opposition to the Iraq War but does not address monarchy or the distribution of power within one. There is no basis for assigning the movement a preference on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas contra una intervención militar en Irak, sin información sobre fronteras, migración o funciones policiales. La oposición a esa guerra no basta para inferir una postura sobre militarizar las fronteras.",
+      "justification_en": "The sources describe protests against military intervention in Iraq, without information about borders, migration or policing. Opposition to that war is insufficient to infer a stance on militarising borders.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material se centra en la oposición a la guerra de Irak y no indica propuestas sobre regularización de inmigrantes ni deportaciones. Las organizaciones pacifistas mencionadas no permiten deducir una política migratoria concreta.",
+      "justification_en": "The material focuses on opposition to the Iraq War and gives no proposals on immigrant regularisation or deportations. The peace organisations mentioned do not establish a specific immigration policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan ciudadanía, nacionalidad por nacimiento ni nacionalidad por ascendencia. La movilización internacional contra la guerra no permite atribuir al movimiento una preferencia sobre las reglas de nacionalidad.",
+      "justification_en": "The sources do not discuss citizenship, birthright nationality or nationality by descent. International mobilisation against the war does not establish the movement’s preference on nationality rules.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material documenta protestas contra la guerra, pero no aborda las barreras de Ceuta y Melilla ni otras barreras físicas fronterizas. El pacifismo descrito no determina una postura sobre esas infraestructuras.",
+      "justification_en": "The material documents protests against the war but does not address the barriers at Ceuta and Melilla or other physical border barriers. The peace activism described does not determine a position on such infrastructure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen movilizaciones internacionales contra la guerra, no posiciones sobre la apertura de fronteras a la inmigración. La coordinación transnacional de protestas no equivale a una propuesta de fronteras abiertas.",
+      "justification_en": "The sources describe international mobilisation against war, not positions on opening borders to immigration. Transnational coordination of protests does not amount to a proposal for open borders.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material no menciona procedimientos de asilo ni traslado de solicitantes a terceros países. La oposición a la invasión de Irak no permite inferir una preferencia sobre dónde tramitar solicitudes de protección.",
+      "justification_en": "The material does not mention asylum procedures or transferring applicants to third countries. Opposition to the invasion of Iraq does not establish a preference about where protection claims should be processed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las movilizaciones reunieron a opositores a la guerra y organizaciones pacifistas, pero el material no aporta posiciones sobre cuestiones sociales. El rechazo a una guerra no basta para clasificar al movimiento en este eje.",
+      "justification_en": "The demonstrations brought together opponents of the war and peace organisations, but the material gives no positions on social issues. Rejecting a war is insufficient to classify the movement on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes se refieren a la oposición a la guerra de Irak y no describen propuestas económicas sobre mercados o intervención estatal. La identidad pacifista del movimiento no determina su orientación económica.",
+      "justification_en": "The sources concern opposition to the Iraq War and describe no economic proposals about markets or state intervention. The movement’s peace activism does not determine its economic orientation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 8,
+      "margin_left": 22,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Las protestas fueron organizadas principalmente por entidades pacifistas y coordinadas en distintas ciudades, rasgos de movilización civil autónoma. Eso sugiere débilmente afinidad con la acción no dirigida desde el Estado, sin probar una posición acrática.",
+      "justification_en": "The protests were mainly organised by peace groups and coordinated across cities, features of autonomous civic mobilisation. This weakly suggests affinity with action outside state direction, without establishing an anarchic position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material no menciona privacidad, borrado de información ni registros públicos inmutables. La movilización contra la guerra no ofrece una base para atribuir al movimiento una postura sobre el tratamiento de datos.",
+      "justification_en": "The material does not mention privacy, erasure of information or immutable public records. Mobilisation against the war provides no basis for assigning the movement a position on data handling.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan inteligencia artificial ni regulación tecnológica. La oposición a una guerra y la organización de protestas no permiten inferir una preferencia sobre regulación preventiva o libertad empresarial en ese campo.",
+      "justification_en": "The sources do not discuss artificial intelligence or technology regulation. Opposition to a war and the organisation of protests do not establish a preference on preventive regulation or commercial freedom in this area.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material no ofrece información sobre soberanía digital, almacenamiento nacional de datos ni flujos internacionales de información. La coordinación mundial de manifestaciones no implica una postura sobre gobernanza de datos.",
+      "justification_en": "The material gives no information about digital sovereignty, national data storage or international information flows. Worldwide coordination of demonstrations does not imply a position on data governance.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si el movimiento apoya la identificación obligatoria o el anonimato en redes sociales. La participación pública en manifestaciones no permite deducir una política sobre identidad digital.",
+      "justification_en": "The sources do not say whether the movement supports mandatory identification or anonymity on social networks. Public participation in demonstrations does not establish a digital identity policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "12f9ab58b11d4cf3bad138da4ea300ff": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material no contiene propuestas educativas ni posiciones sobre selección académica o enseñanza comprensiva. El carácter amplio de las protestas contra la guerra no permite inferir una preferencia escolar concreta.",
+      "justification_en": "The material contains no education proposals or positions on academic selection or comprehensive schooling. The broad character of the anti-war protests does not establish a specific preference on schooling.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "13227616f348466883f795721335bae4": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen currículo escolar, centralización educativa ni autonomía de los centros. La coordinación de las protestas se refiere a movilización política, no a cómo organizar la educación.",
+      "justification_en": "The sources do not describe school curricula, educational centralisation or school autonomy. Coordination of the protests concerns political mobilisation, not how education should be organised.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material no aborda escolarización obligatoria, educación estatal ni educación en casa. La participación en movilizaciones contra la guerra no ofrece evidencia para situar al movimiento en este eje educativo.",
+      "justification_en": "The material does not address compulsory schooling, state education or home education. Participation in anti-war demonstrations provides no evidence for placing the movement on this education axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen protestas en ciudades de distintos países, pero no posiciones sobre lenguas regionales o estatales en la enseñanza. La diversidad geográfica de las movilizaciones no determina esa preferencia.",
+      "justification_en": "The sources describe protests in cities across different countries, but no positions on regional or state languages in education. The geographical diversity of the demonstrations does not determine that preference.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "68adb59fb0c9404bb9d5451dac60d8e3": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material no menciona universidades, tasas de matrícula ni financiación de la educación superior. La oposición a la guerra de Irak no permite inferir una postura sobre gratuidad universitaria o precios de mercado.",
+      "justification_en": "The material does not mention universities, tuition fees or higher education funding. Opposition to the Iraq War does not establish a position on free university or market tuition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes no informan de posturas sobre laicismo, educación religiosa o enseñanza confesional. El pacifismo descrito no basta para deducir una posición sobre religión y educación.",
+      "justification_en": "The sources provide no positions on secularism, religious education or confessional teaching. The peace activism described is insufficient to infer a stance on religion and education.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "75430239fe87464d87b7c27276dbc79a": {
+      "value": 18,
+      "margin_left": 20,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La coordinación simultánea de protestas en ciudades de todo el mundo y la movilización transnacional reflejan solidaridad cívica global. Esto sugiere una inclinación limitada hacia valores globales, aunque no consta una postura educativa explícita.",
+      "justification_en": "Simultaneous coordination of protests across cities worldwide and transnational mobilisation reflect global civic solidarity. This suggests a limited inclination toward global values, though no explicit educational position is documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El material no se refiere a escuelas privadas de élite, su estatus benéfico ni subvenciones educativas. La composición de las protestas no permite deducir una postura sobre la financiación de esos centros.",
+      "justification_en": "The material does not refer to elite private schools, their charitable status or education subsidies. The composition of the protests does not establish a position on funding such schools.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    },
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 0,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan escuelas concertadas, eliminación de su financiación o cheques escolares. La oposición colectiva a la guerra no permite inferir una preferencia sobre la relación entre educación pública y privada.",
+      "justification_en": "The sources do not mention state-subsidised private schools, ending their funding or school vouchers. Collective opposition to the war does not establish a preference on the relationship between public and private education.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Protests_against_the_Iraq_War",
+        "https://www.wikidata.org/wiki/Q3140595"
+      ]
+    }
+  }
+}

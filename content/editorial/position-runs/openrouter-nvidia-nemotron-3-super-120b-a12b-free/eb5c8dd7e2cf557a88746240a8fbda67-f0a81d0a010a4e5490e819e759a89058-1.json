@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -75,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como pacifista y apoyó el Pacto de Ajuria Enea por la paz y contra el terrorismo, lo que indica una disposición a limitar expresiones que fomenten la violencia o el odio, extendible a la regulación de contenidos dañinos como la publicidad de alimentos nocivos en aras de la protección de la salud pública y el bienestar social.",
+      "justification_en": "Eusko Alkartasuna defines itself as pacifist and supported the Ajuria Enea Pact for peace and against terrorism, indicating a willingness to limit expressions that foster violence or hatred, extendable to regulating harmful content such as advertising of unhealthy foods in the interest of public health and social well-being.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido ha mostrado preocupación por los efectos sociales de prácticas de azar y ha apoyado medidas regulatorias en otros ámbitos (como la lucha contra el terrorismo y la protección social), lo que sugiere una inclinación a restringir mecanismos de azar comerciales cuando se consideran dañinos, especialmente si afectan a colectivos vulnerables.",
+      "justification_en": "The party has shown concern about the social effects of gambling-like practices and has supported regulatory measures in other areas (such as counter-terrorism and social protection), suggesting an inclination to restrict commercial chance mechanisms when considered harmful, especially if they affect vulnerable groups.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

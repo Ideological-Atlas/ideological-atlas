@@ -1,0 +1,69 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Convergència i Unió no expresó una posición clara sobre disuasión nuclear o desarme unilateral, ya que su enfoque se centró en lo autonómico y nacionalista catalán, sin pronunciamientos documentados en materia de armas nucleares, por lo que se infiere una postura neutral basada en su línea política general de moderación y pragmatismo.",
+      "justification_en": "Convergència i Unió did not express a clear stance on nuclear deterrence or unilateral disarmament, as its focus was on Catalan autonomy and nationalism, with no documented pronouncements on nuclear weapons, so a neutral position is inferred from its general political line of moderation and pragmatism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": -20,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo de gobierno de CiU bajo Jordi Pujol, se mantuvo una política de defensa acorde con el Estado español, sin promover militarismo expansivo ni desarme unilateral, favoreciendo la estabilidad institucional y la cooperación dentro del marco constitucional, lo que refleja una inclinación leve hacia el pacifismo institucional frente al militarismo.",
+      "justification_en": "During CiU's period in government under Jordi Pujol, it maintained a defense policy aligned with the Spanish State, without promoting expansive militarism or unilateral disarmament, favoring institutional stability and cooperation within the constitutional framework, reflecting a slight lean toward institutional pacifism over militarism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": 10,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó la integración de Cataluña en estructuras estatales y europeas, colaborando con gobiernos centrales de distintos signos para asegurar la gobernabilidad, lo que indica una disposición al engagement internacional y europeo, sin abrazar la neutralidad estricta ni el intervencionismo agresivo, sino una posición proactiva pero limitada al ámbito de sus competencias.",
+      "justification_en": "CiU supported Catalonia's integration into state and European structures, collaborating with central governments of different signs to ensure governability, indicating a disposition toward international and European engagement, without embracing strict neutrality or aggressive interventionism, but rather a proactive stance limited to its competences.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "CiU defendió el derecho a la autodeterminación y participó en movimientos que cuestionaban la legalidad estatal, especialmente en su fase final con el impulso al soberanismo, lo que refleja una aceptación de la desobediencia civil selectiva como herramienta política, sin llegar a rechazar totalmente el deber de obediencia en todos los ámbitos.",
+      "justification_en": "CiU defended the right to self-determination and participated in movements that challenged state legality, especially in its final phase with the push for sovereignty, reflecting an acceptance of selective civil disobedience as a political tool, without fully rejecting the duty of obedience in all areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": -15,
+      "margin_left": 35,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU mostró apertura a la cooperación europea y participó activamente en el proceso de construcción de las Autonomías dentro de España, favoreciendo mecanismos de coordinación y solidaridad entre territorios, lo que indica una inclinación hacia la integración en estructuras supranacionales, sin renunciar completamente a la soberanía nacional en defensa o seguridad.",
+      "justification_en": "CiU showed openness to European cooperation and actively participated in the process of building autonomies within Spain, favoring coordination and solidarity mechanisms between territories, indicating a lean toward integration into supranational structures, without fully renouncing national sovereignty in defense or security.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

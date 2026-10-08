@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3112a68015954145abe185b9b17219ed": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó medidas liberalizadoras y de control presupuestario del Gobierno de José María Aznar, facilitando la adopción del euro, y colaboró con gobiernos socialistas en el desarrollo del Estado autonómico, mostrando una postura favorable al libre mercado dentro de un marco de intervención estatal moderada para financiar competencias transferidas. Esto indica una inclinación hacia el libre mercado pero con aceptación de intervención para objetivos específicos como la financiación autonómica.",
+      "justification_en": "Democratic Convergence of Catalonia supported liberalizing and budget control measures under José María Aznar’s government, facilitating euro adoption, and collaborated with socialist governments in developing the autonomic state, showing a pro-free market stance within moderate state intervention for financing transferred competencies. This indicates a leaning toward free market but acceptance of intervention for specific goals like autonomic financing.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ac5093375bc549409da36dc9113a0359": {
+      "value": 63,
+      "margin_left": 4,
+      "margin_right": 11,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado políticas que favorecen la atracción de inversión extranjera y el turismo masivo, sin promover restricciones a la compra de vivienda por no residentes, tal como se refleja en su defensa de la apertura económica y su alianza con fuerzas centristeas y derechistas que priorizan el desarrollo inmobiliario abierto. Su postura se alinea con un modelo de mercado globalizado, aunque reconoce la necesidad de regulaciones locales para proteger el territorio insular, lo que explica la incertidumbre hacia la izquierda.",
+      "justification_en": "The Canarian Coalition has supported policies favoring foreign investment and mass tourism without promoting restrictions on property purchases by non-residents, as reflected in its defense of economic openness and alliances with centrist and right-wing forces prioritizing open real estate development. Its stance aligns with a globalized market model, although it acknowledges the need for local regulations to protect the insular territory, explaining the uncertainty toward the left.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

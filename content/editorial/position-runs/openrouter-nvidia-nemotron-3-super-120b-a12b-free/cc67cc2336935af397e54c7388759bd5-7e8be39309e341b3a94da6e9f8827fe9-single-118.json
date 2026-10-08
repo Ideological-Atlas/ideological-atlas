@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria no ha manifestado una posición explícita sobre el servicio militar obligatorio frente al ejército profesional voluntario. Su ideología se centra en el autonomismo, el progresismo y la defensa de la Constitución y la monarquía dentro de España, sin referencias documentadas en el material proporcionado sobre asuntos de defensa o servicio militar. Por tanto, se infiere una postura moderada y pragmática, alineada con la tendencia general de los partidos políticos españoles desde la transición, que favorecen un ejército profesional, pero sin un compromiso ideológico fuerte en este eje. El valor positivo refleja una ligera inclinación hacia el modelo profesional voluntario, sin llegar a ser definido.",
+      "justification_en": "Canarian Coalition has not expressed an explicit stance on compulsory military service versus a professional volunteer army. Its ideology focuses on autonomism, progressivism, and defense of the Constitution and monarchy within Spain, with no documented references in the provided material regarding defense or military service issues. Therefore, a moderate and pragmatic stance is inferred, aligned with the general trend of Spanish political parties since the transition, which favor a professional army but without strong ideological commitment on this axis. The positive value reflects a slight inclination toward the professional volunteer model, without being definitive.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

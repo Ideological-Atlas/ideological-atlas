@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -78,
+      "margin_left": 8,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes encabezados por José María Aznar, la política económica se orientó decididamente hacia la liberalización del mercado, la desregulación y la contención del gasto público, en contraste con la expansión presupuestaria. Estas medidas se aplicaron con el fin de cumplir los criterios de convergencia económica para la adopción de la moneda única europea. El margen de incertidumbre responde a que existieron partidas presupuestarias sometidas a negociaciones parlamentarias con formaciones de carácter regionalista durante la primera legislatura sin mayoría absoluta.",
+      "justification_en": "During the cabinets led by José María Aznar, economic policy was decisively oriented toward market liberalization, deregulation, and the containment of public spending, contrasting with budgetary expansion. These measures were implemented to meet the economic convergence criteria for adopting the single European currency. The margin of uncertainty reflects that certain budgetary items were subject to parliamentary negotiations with regionalist political formations during the first term without an absolute majority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

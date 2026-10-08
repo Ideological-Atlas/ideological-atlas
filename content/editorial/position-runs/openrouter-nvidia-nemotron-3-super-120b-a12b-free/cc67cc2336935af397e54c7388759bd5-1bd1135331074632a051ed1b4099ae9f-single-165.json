@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "1bc6112cc7dc4569a8173035aaffd57e": {
+      "value": 15,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria apoya políticas económicas moderadas, con énfasis en el desarrollo autonómico y la justicia social, pero sin intervenir fuertemente en los salarios ejecutivos. Su ideología progresista y federalista sugiere una apertura a ciertas regulaciones laborales, aunque su historial de gobierno incluye pactos con el PP y una postura generalmente favorable al diálogo social más que a la imposición de topes salariales. No hay evidencia de que haya defendido explícitamente límites al salario máximo ni de que haya promovido la total libertad de retribución ejecutiva como principio.",
+      "justification_en": "The Canarian Coalition supports moderate economic policies, emphasizing regional development and social justice, without strong intervention in executive pay. Its progressive and federalist ideology suggests openness to some labor regulations, though its history of governing includes pacts with the PP and a generally favorable stance toward social dialogue over imposing salary caps. There is no evidence it has explicitly defended maximum salary limits or promoted total freedom in executive compensation as a principle.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

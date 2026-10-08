@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "57b69480b90949e5b73cea87a0c12808": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas de control presupuestario y liberalización económica durante los gobiernos de Felipe González y José María Aznar, como la incorporación de España al euro y la financiación autonómica, lo que indica una postura favorable a la reducción de la carga fiscal en ciertos sectores, aunque mantuvo un enfoque de gasto público para el desarrollo de infraestructuras y servicios en Cataluña, situándose en una posición moderadamente favorable a la abolición de impuestos al ahorro acumulado sin llegar a extremos.",
+      "justification_en": "The party supported budgetary control and economic liberalization under Felipe González and José María Aznar, including Spain’s adoption of the euro and autonomous financing, indicating a favorable stance toward reducing fiscal burden in certain areas, while maintaining public spending for infrastructure and services in Catalonia, placing it in a moderately favorable position toward abolishing taxes on accumulated savings without reaching extremes.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

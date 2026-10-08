@@ -1,0 +1,262 @@
+{
+  "profile_uuid": "933ade0931065d199c9d8b482dc077a4",
+  "entity_uuid": "f7e1c1dba1ec5f08b37a2649d7d9e906",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 0,
+      "margin_left": 42,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material no indica si las prestaciones estaban condicionadas al trabajo ni describe una política laboral de ayudas. La orientación económica general no permite determinar esa condición concreta, por lo que la posición queda cerca del centro y mantiene incertidumbre amplia en ambos sentidos.",
+      "justification_en": "The material does not say whether benefits were conditional on work or describe a labour policy for welfare payments. The regime’s general economic orientation cannot establish that specific condition, so the position stays near the centre with broad uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 0,
+      "margin_left": 38,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No se documentan ayudas por nacimiento ni una política demográfica concreta. El apoyo de sectores socialmente conservadores, incluida la Iglesia católica, permite una inferencia contextual muy limitada, pero no demuestra que el régimen promoviera o rechazara esas ayudas.",
+      "justification_en": "No birth grants or specific demographic policy are documented. Support from socially conservative sectors, including the Catholic Church, offers only limited contextual grounds for inference and does not show that the regime promoted or rejected such grants.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El eje se refiere a una regla británica de actualización de pensiones y el material no describe una política equivalente del régimen argentino. Sin evidencia pertinente sobre pensiones, no cabe atribuirle una preferencia concreta entre mantener esa regla o actualizar solo por precios.",
+      "justification_en": "This axis concerns a British pension uprating rule, and the material describes no equivalent policy under the Argentine regime. Without relevant evidence about pensions, a specific preference between keeping that rule and uprating only with prices cannot be attributed to it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 12,
+      "margin_left": 38,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "El material no informa cómo se actualizaron las pensiones. La introducción de políticas de mercado y desregulación ofrece un indicio débil hacia limitar compromisos de gasto, pero no permite saber si las pensiones crecían por encima de los precios o se congelaban nominalmente.",
+      "justification_en": "The material does not report how pensions were uprated. The introduction of market policies and deregulation offers weak grounds to infer restraint in spending commitments, but cannot establish whether pensions rose above prices or were frozen in nominal terms.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 31,
+      "margin_left": 39,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La fuente en inglés señala que se introdujeron políticas de libre mercado y desregulación, una orientación compatible con confiar más en acuerdos privados que en garantías legales reforzadas. No se documenta una medida sobre servicios turísticos, así que la inferencia es limitada.",
+      "justification_en": "The English source says free-market and deregulation policies were introduced, an orientation consistent with relying more on private agreements than reinforced legal guarantees. No measure concerning tourism services is documented, so this inference remains limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material documenta terrorismo de Estado y apoyo de sectores socialmente conservadores, pero no una legislación sobre violencia de pareja ni sobre protección específica para las mujeres. Esos rasgos no bastan para atribuir una posición en este eje.",
+      "justification_en": "The material documents state terrorism and support from socially conservative sectors, but no legislation on intimate partner violence or specific protection for women. Those traits are not enough to assign a position on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -43,
+      "margin_left": 24,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El golpe derrocó a las autoridades constitucionales, suspendió el Congreso y concentró poderes ejecutivos y legislativos en autoridades militares. Ese debilitamiento de garantías institucionales sugiere menor prioridad a la autorización judicial previa, aunque el material no describe un procedimiento de desalojo.",
+      "justification_en": "The coup removed constitutional authorities, suspended Congress and concentrated executive and legislative powers in military authorities. This weakening of institutional safeguards suggests less priority for prior judicial authorisation, although the material does not describe an eviction procedure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -49,
+      "margin_left": 26,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El régimen estableció terrorismo de Estado con secuestros, torturas y asesinatos, y limitó los derechos civiles. Ese patrón documenta una disposición a la coerción estatal y sugiere tolerancia hacia medios policiales de dispersión, pero no acredita una norma sobre proyectiles o agentes químicos.",
+      "justification_en": "The regime established state terrorism involving kidnappings, torture and murder, and limited civil rights. This pattern documents a readiness to use state coercion and suggests tolerance for police dispersal measures, but does not establish a rule on impact projectiles or chemical agents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -68,
+      "margin_left": 21,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La campaña de terrorismo estatal incluyó torturas, asesinatos y desapariciones forzadas. Aunque el material no especifica el régimen de responsabilidad civil de cada agente, la violencia sistemática ejercida desde el aparato estatal apunta a escasa rendición de cuentas individual.",
+      "justification_en": "The state terror campaign included torture, murder and forced disappearances. Although the material does not specify each officer’s civil liability regime, systematic violence carried out through the state apparatus points to weak individual accountability.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -91,
+      "margin_left": 8,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "La Junta integrada por los comandantes militares tomó el poder y nombró a un presidente militar con poderes ejecutivos y legislativos; el gobierno solo lo entregó después a autoridades elegidas. La selección del ejecutivo fue claramente por designación, con poca duda sobre este rasgo.",
+      "justification_en": "The junta of military commanders seized power and appointed a military president with executive and legislative powers; it transferred government only later to elected authorities. Executive selection was clearly by appointment, with little uncertainty about this feature.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 44,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican cambios en la edad mínima para votar ni una propuesta al respecto. La suspensión de derechos civiles y la prohibición de partidos describen el cierre político, pero no permiten inferir si el régimen prefería reducir o aumentar la edad electoral.",
+      "justification_en": "The sources report no changes to the minimum voting age or proposals on the subject. The suspension of civil rights and ban on political parties describe political closure, but do not show whether the regime preferred a lower or higher voting age.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -24,
+      "margin_left": 37,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Se introdujeron políticas de libre mercado y desregulación, pero las fuentes no especifican la respuesta presupuestaria del régimen ante una recesión. Esa orientación permite inferir cierta inclinación a contener el gasto, con incertidumbre considerable sobre la política fiscal concreta.",
+      "justification_en": "Free-market and deregulation policies were introduced, but the sources do not specify the regime’s budgetary response to a recession. That orientation permits a modest inference towards containing spending, with considerable uncertainty about the actual fiscal policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 17,
+      "margin_left": 39,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La desregulación y la orientación de libre mercado ofrecen un indicio débil compatible con reducir cargas tributarias sobre la actividad privada. No hay datos sobre impuestos a los alquileres, por lo que no puede afirmarse que el régimen eximiera esos ingresos ni que aplicara un gravamen elevado.",
+      "justification_en": "Deregulation and a free-market orientation offer weak grounds consistent with lowering tax burdens on private activity. There is no information about rental income taxes, so it cannot be claimed that the regime exempted that income or imposed a high rate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 28,
+      "margin_left": 37,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "La fuente describe políticas de libre mercado y desregulación, lo que sugiere cierta afinidad con una menor carga sobre las empresas. Sin embargo, no especifica la tributación de beneficios empresariales y el material advierte que existe desacuerdo sobre la orientación económica del programa.",
+      "justification_en": "The source describes free-market and deregulation policies, suggesting some affinity with a lower burden on businesses. However, it does not specify corporate profit taxation, and the material notes disagreement about the economic orientation of the programme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no trata el Sáhara Occidental, Marruecos ni el futuro político de ese territorio. La referencia a ubicar Argentina en el mundo occidental y cristiano no determina una postura sobre soberanía marroquí, autonomía o un referéndum de independencia.",
+      "justification_en": "The material does not discuss Western Sahara, Morocco or the territory’s political future. The stated aim of placing Argentina in the Western and Christian world does not determine a position on Moroccan sovereignty, autonomy or a referendum on independence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 19,
+      "margin_left": 40,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La fuente en inglés documenta una orientación de libre mercado y desregulación, compatible con un papel mayor de la financiación privada. No se describe la financiación deportiva, así que la posición es una inferencia contextual y no una política documentada del régimen.",
+      "justification_en": "The English source documents a free-market and deregulation orientation, consistent with a larger role for private funding. Sports funding is not described, so this is a contextual inference rather than a documented regime policy.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "No se documenta una política de nacionalidad ni una regla sobre nacimiento en el territorio o ascendencia. La apelación a la integridad nacional no basta para deducir qué criterio de adquisición de ciudadanía defendía el régimen.",
+      "justification_en": "No nationality policy or rule on birth in the territory or ancestry is documented. The appeal to national integrity is not enough to infer which citizenship acquisition principle the regime supported.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 24,
+      "margin_left": 37,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "El régimen declaró que buscaba ubicar al país en el mundo occidental y cristiano, y concentró el poder frente a las autoridades provinciales. Ese nacionalismo centralizador da un indicio limitado a favor de priorizar la lengua estatal, pero no consta una política educativa lingüística.",
+      "justification_en": "The regime stated that it sought to place the country in the Western and Christian world and concentrated power over provincial authorities. This centralising nationalism offers limited grounds to infer priority for the state language, but no language policy in education is documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 16,
+      "margin_left": 39,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La orientación económica de libre mercado y desregulación permite una inferencia débil compatible con trasladar más costes al usuario. No hay información sobre el sistema sanitario, copagos ni acceso a la atención, por lo que la incertidumbre sigue siendo amplia.",
+      "justification_en": "The free-market and deregulation orientation permits a weak inference consistent with shifting more costs to users. There is no information about healthcare, co-payments or access to care, so uncertainty remains broad.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -57,
+      "margin_left": 27,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El régimen limitó los derechos civiles y persiguió a personas identificadas como peronistas, izquierdistas o subversivas mediante terrorismo estatal. Esto documenta restricciones de derechos dirigidas contra grupos políticos, aunque no establece una política general sobre todas las minorías.",
+      "justification_en": "The regime limited civil rights and persecuted people identified as Peronists, leftists or subversives through state terrorism. This documents restrictions directed at political groups, although it does not establish a general policy towards all minorities.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 18,
+      "margin_left": 41,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El apoyo de sectores socialmente conservadores ofrece un indicio contextual débil hacia requisitos médicos más restrictivos en asuntos de género. El material no menciona identidad de género, diagnósticos ni cambios registrales, por lo que no demuestra una postura del régimen sobre esta cuestión.",
+      "justification_en": "Support from socially conservative sectors offers weak contextual grounds to infer more restrictive medical requirements in gender matters. The material mentions no gender identity, diagnoses or civil registration changes, so it does not demonstrate the regime’s position on this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -9,
+      "margin_left": 44,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "El material documenta la persecución política estatal, pero no regula la selección de clientela por proveedores privados ni el trato en servicios abiertos al público. La represión no permite inferir directamente una preferencia sobre autonomía comercial o deberes antidiscriminatorios.",
+      "justification_en": "The material documents state political persecution, but says nothing about private providers selecting customers or treatment in services open to the public. Repression does not directly establish a preference on commercial autonomy or anti-discrimination duties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Proceso_de_Reorganización_Nacional",
+        "https://en.wikipedia.org/wiki/National_Reorganization_Process"
+      ]
+    }
+  }
+}

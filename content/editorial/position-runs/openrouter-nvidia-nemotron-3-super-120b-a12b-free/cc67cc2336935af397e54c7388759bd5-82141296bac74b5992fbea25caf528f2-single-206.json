@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la monarquía española y la unidad de España, rechazando la independencia y el derecho de autodeterminación, lo que indica una preferencia por mantener instituciones tradicionales y constitucionales, incluyendo una Cámara de los Lores designada si existiera en el contexto español, aunque su enfoque principal es la autonomía dentro del Estado español.",
+      "justification_en": "The Canarian Coalition defends the Spanish monarchy and the unity of Spain, rejecting independence and self-determination, indicating a preference for maintaining traditional and constitutional institutions, including an appointed House of Lords if it existed in the Spanish context, although its main focus is autonomy within the Spanish State.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido no mostró apoyo explícito al voto obligatorio sancionable ni promovió la abstención activa como principio. Su posición reflejó un enfoque pragmático dentro del sistema democrático español, respetando las normas electorales sin impulsar reformas en este sentido. Durante su etapa en CiU, participó en elecciones bajo las reglas establecidas, sin iniciar campañas para cambiar el régimen de voto. La evidencia no indica una postura declarada a favor ni en contra del voto obligatorio, por lo que se ubica ligeramente hacia la derecha del eje, indicando una tendencia a permitir la abstención sin promoverla activamente.",
+      "justification_en": "The party did not explicitly support sanctionable mandatory voting nor promote active abstention as a principle. Its position reflected a pragmatic approach within the Spanish democratic system, respecting electoral norms without pushing for reforms in this area. During its time in CiU, it participated in elections under established rules without launching campaigns to change the voting regime. No evidence indicates a declared stance for or against mandatory voting, so it is placed slightly to the right of the axis, indicating a tendency to allow abstention without actively promoting it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

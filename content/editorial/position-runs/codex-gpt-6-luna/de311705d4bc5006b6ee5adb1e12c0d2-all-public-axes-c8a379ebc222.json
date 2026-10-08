@@ -1,0 +1,274 @@
+{
+  "profile_uuid": "6de13280e12a53bca5256b3912b34a87",
+  "entity_uuid": "de311705d4bc5006b6ee5adb1e12c0d2",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La información describe una organización comunista armada, pero no recoge propuestas sobre trasvases, cuencas ni desalación; su ideología no permite deducir una preferencia hídrica concreta. El margen es amplio porque no hay una posición documentada ni una relación clara entre sus objetivos políticos y este asunto.",
+      "justification_en": "The material describes an armed communist organisation but gives no proposals on water transfers, river basins or desalination; its ideology does not establish a specific water policy preference. The margin is wide because no position is documented and there is no clear link between its political aims and this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": -18,
+      "margin_left": 35,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material no menciona el servicio militar ni el diseño de unas fuerzas armadas futuras. Su defensa de la lucha armada y la referencia a un futuro ejército revolucionario permiten inferir cierta afinidad con la movilización militar, pero no prueban que apoyara la conscripción universal; el margen es amplio y mayor hacia el ejército profesional.",
+      "justification_en": "The material does not mention military service or the design of future armed forces. Its advocacy of armed struggle and reference to a future revolutionary army suggest some affinity with military mobilisation, but do not establish support for universal conscription; uncertainty is substantial and greater toward a professional army.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": 72,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El objetivo declarado de instaurar un Estado socialista y su organización como movimiento armado apuntan a que la defensa quedaría bajo control estatal, en vez de privatizarse mediante mercenarios o empresas militares. No consta una propuesta específica sobre contratistas, así que el margen sigue siendo apreciable.",
+      "justification_en": "The stated aim of establishing a socialist state and the group’s organisation as an armed movement suggest that defence would be under state control rather than privatised through mercenaries or military companies. No specific position on contractors is recorded, so the margin remains substantial.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": 86,
+      "margin_left": 9,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La organización se oponía firmemente a la pertenencia de España a la OTAN y se describía como antiimperialista. Esa postura respalda rechazar la presencia de fuerzas y bases extranjeras, aunque las fuentes no formulan una política específica sobre cada instalación militar; por eso queda un margen reducido.",
+      "justification_en": "The organisation strongly opposed Spain’s membership in NATO and described itself as anti-imperialist. This supports rejecting foreign forces and bases, although the sources do not state a specific policy on each military installation; the remaining margin is therefore limited.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no trata sobre inteligencia artificial, armas autónomas ni límites tecnológicos del combate. La actividad armada de la organización no permite inferir si habría apoyado o prohibido sistemas autónomos; el margen es muy amplio en ambas direcciones por falta de evidencia pertinente.",
+      "justification_en": "The material says nothing about artificial intelligence, autonomous weapons or technological limits on combat. The organisation’s armed activity does not reveal whether it would have supported or prohibited autonomous systems; uncertainty is very wide in both directions because relevant evidence is absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": 35,
+      "margin_left": 43,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "No consta una postura sobre exportaciones de armas ni sobre embargos. Su carácter antiimperialista y su lucha contra el orden capitalista permiten inferir desconfianza ante el comercio armamentístico, pero no bastan para atribuirle un embargo total; el margen es amplio en ambos sentidos.",
+      "justification_en": "No position on arms exports or embargoes is recorded. Its anti-imperialist character and struggle against the capitalist order suggest distrust of the arms trade, but are insufficient to attribute support for a total embargo; uncertainty is wide in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 57,
+      "margin_left": 32,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La oposición explícita a la OTAN y la orientación antiimperialista son compatibles con el rechazo de la disuasión nuclear de una alianza militar occidental. Sin embargo, el material no menciona Trident ni declara una política de desarme nuclear unilateral, por lo que la inferencia conserva un margen amplio.",
+      "justification_en": "Explicit opposition to NATO and an anti-imperialist orientation are consistent with rejecting the nuclear deterrence of a Western military alliance. However, the material does not mention Trident or declare a policy of unilateral nuclear disarmament, so the inference retains a wide margin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Las fuentes no atribuyen a GRAPO actividad cibernética ni una doctrina sobre ataques preventivos digitales o defensa pasiva. Su historial de lucha armada no determina qué política habría adoptado en el ámbito informático; el margen es máximo en ambas direcciones por ausencia de información específica.",
+      "justification_en": "The sources attribute no cyber activity or doctrine on digital pre-emptive attacks or passive defence to GRAPO. Its record of armed struggle does not determine what cyber policy it would have adopted; uncertainty is maximal in both directions because specific information is absent.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": 17,
+      "margin_left": 42,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material no explica qué jurisdicción debía juzgar a militares ni establece una postura sobre el fuero castrense. Su carácter clandestino y su rechazo del orden político vigente no permiten concluir que defendiera justicia militar separada o justicia civil ordinaria; el margen es amplio.",
+      "justification_en": "The material does not explain which jurisdiction should try military personnel or state a position on military courts. Its clandestine character and rejection of the existing political order do not establish whether it favoured separate military justice or ordinary civil courts; uncertainty is wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "b339f6b057a042f1918e3b64d28faf31": {
+      "value": 59,
+      "margin_left": 31,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La oposición a la OTAN y el antiimperialismo apuntan a rechazar la disuasión nuclear asociada a las grandes potencias occidentales. No hay una declaración específica sobre armas nucleares ni sobre desarme unilateral, así que la preferencia por el desarme es una inferencia y mantiene un margen considerable.",
+      "justification_en": "Opposition to NATO and anti-imperialism point toward rejecting the nuclear deterrence associated with Western great powers. There is no specific statement on nuclear weapons or unilateral disarmament, so a preference for disarmament remains an inference with considerable uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "c763936d91a14e77833b624cf1902952": {
+      "value": 55,
+      "margin_left": 28,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "GRAPO fue una organización clandestina armada que recurrió a atentados y buscó instaurar un Estado socialista; ese historial se aleja del pacifismo institucional. No demuestra, sin embargo, apoyo a militarizar toda la sociedad ni a una política expansiva del Estado, de modo que el margen hacia ese extremo es mayor.",
+      "justification_en": "GRAPO was a clandestine armed organisation that carried out attacks and sought to establish a socialist state; this record is far from institutional pacifism. It does not, however, establish support for militarising all of society or for an expansive state policy, so uncertainty toward that extreme is greater.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre",
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "d20834f9d7b54e64983e533ab2652522": {
+      "value": -69,
+      "margin_left": 15,
+      "margin_right": 24,
+      "provenance": "documented",
+      "justification_es": "La organización se oponía firmemente a la pertenencia española a la OTAN y se definía por su oposición al imperialismo. Estos hechos sostienen una orientación contraria al intervencionismo militar de una alianza y próxima a la no alineación, aunque no equivalen a una declaración formal de neutralidad estricta.",
+      "justification_en": "The organisation strongly opposed Spanish membership in NATO and was characterised by opposition to imperialism. These facts support a position against the military interventionism of an alliance and closer to non-alignment, although they do not amount to a formal declaration of strict neutrality.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "e9a9788646f0436dbbb0eb62f94274ab": {
+      "value": 82,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "GRAPO combatió por medios armados las reformas políticas del periodo y aspiraba a sustituir el orden estatal por un Estado socialista. Esto permite inferir una fuerte disposición a desobedecer la autoridad establecida, aunque no una doctrina concreta sobre objeción de conciencia selectiva; el margen es relativamente estrecho.",
+      "justification_en": "GRAPO fought the political reforms of its period through armed means and sought to replace the state order with a socialist state. This supports an inference of strong willingness to disobey established authority, though not a specific doctrine on selective conscientious objection; the margin is relatively narrow.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "ff0218eda19e4a308b53138bd0d05a50": {
+      "value": 68,
+      "margin_left": 21,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "El grupo pretendía formar un Estado republicano español y se oponía a la OTAN, lo que sugiere mantener las decisiones militares fuera de estructuras supranacionales occidentales. Las fuentes no detallan cómo distribuiría competencias militares en su proyecto político, por lo que no puede afirmarse soberanía absoluta.",
+      "justification_en": "The group sought the formation of a Spanish republican state and opposed NATO, suggesting that military decisions should remain outside Western supranational structures. The sources do not detail how military powers would be allocated in its political project, so absolute sovereignty cannot be asserted.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -29,
+      "margin_left": 38,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El objetivo de instaurar un Estado socialista y el papel del partido reconstituido como dirección política apuntan a una concepción de vanguardia partidaria antes que a una selección ejecutiva por mandato electoral. No hay una propuesta explícita sobre elecciones o cualificación técnica, así que el margen es amplio.",
+      "justification_en": "The aim of establishing a socialist state and the reconstituted party’s role as political director suggest a party-vanguard conception rather than executive selection by electoral mandate. There is no explicit proposal on elections or technical qualifications, so uncertainty remains wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información sobre edad electoral, participación juvenil ni requisitos para votar. La orientación marxista-leninista-maoísta y la lucha armada no bastan para inferir si la organización habría querido reducir o elevar la edad mínima; el margen es muy amplio en los dos sentidos.",
+      "justification_en": "There is no information on voting age, youth participation or voter eligibility requirements. Marxist-Leninist-Maoist orientation and armed struggle are insufficient to infer whether the organisation would have lowered or raised the minimum age; uncertainty is very wide in both directions.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1147068"
+      ]
+    },
+    "0feb22b654dd4b2baa6f74dc49d6eedd": {
+      "value": 43,
+      "margin_left": 39,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material identifica a GRAPO como brazo armado de un partido comunista reconstituido, una relación compatible con disciplina organizativa y control partidario de candidaturas. No expresa una posición sobre listas abiertas o cerradas, y su actividad clandestina no resuelve cómo habría diseñado elecciones; el margen es amplio.",
+      "justification_en": "The material identifies GRAPO as the armed wing of a reconstituted communist party, a relationship consistent with organisational discipline and party control over candidates. It states no position on open or closed lists, and clandestine activity does not settle how elections would have been designed; uncertainty is wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "4a2aed6e59754929873ce075bb41373d": {
+      "value": 0,
+      "margin_left": 47,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "La clandestinidad describe cómo operaba la organización, pero no constituye una postura sobre la transparencia de agendas en un gobierno. Las fuentes no indican si habría defendido publicidad de reuniones oficiales o secreto institucional; sin una relación suficiente entre ambas cosas, el margen es amplio y simétrico.",
+      "justification_en": "Clandestinity describes how the organisation operated, but does not establish a position on agenda transparency in government. The sources do not say whether it would have supported public official meetings or institutional secrecy; without a sufficient link between these matters, uncertainty is wide and symmetric.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "5373bf576c21451495004aac59be2e08": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No consta una postura sobre el voto obligatorio, las sanciones por abstenerse ni la abstención activa. Su oposición a las reformas políticas del periodo no permite saber qué reglas electorales habría defendido para el Estado que quería instaurar; el margen es muy amplio en ambas direcciones.",
+      "justification_en": "No position is recorded on compulsory voting, penalties for abstention or active abstention. Opposition to the political reforms of its period does not show what electoral rules it would have supported for the state it sought to establish; uncertainty is very wide in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "681b5db66b494b4f9ef68683e5c9c80b": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no aborda corrupción política, inhabilitaciones ni reinserción de cargos públicos. La oposición de GRAPO al orden estatal existente no permite atribuirle una política concreta sobre la exclusión permanente o el retorno a la vida política; el margen es muy amplio en ambos sentidos.",
+      "justification_en": "The material does not address political corruption, disqualification or the reintegration of public officials. GRAPO’s opposition to the existing state order does not establish a specific policy on permanent exclusion or return to political life; uncertainty is very wide in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "7041e698bdb64c04aecd0387364fdbcd": {
+      "value": 84,
+      "margin_left": 10,
+      "margin_right": 12,
+      "provenance": "family",
+      "justification_es": "El objetivo declarado de formar un Estado republicano español respalda rechazar una cámara hereditaria y no electa como la Cámara de los Lores. La referencia a esa institución británica es ajena a su programa explícito, por lo que la posición favorable a abolirla se infiere de su republicanismo.",
+      "justification_en": "The stated aim of forming a Spanish republican state supports rejecting a hereditary, unelected chamber such as the House of Lords. That British institution is outside the group’s explicit programme, so the position favouring abolition is inferred from its republicanism.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "74425c5b4f364d57833593b4b69f0a39": {
+      "value": -48,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La orientación marxista-leninista y la oposición al orden político existente sugieren rechazo a privilegios institucionales de los representantes públicos, incluida su protección judicial. No se documenta una propuesta específica sobre aforamientos ni sobre su eliminación total, de modo que la inferencia y su margen son amplios.",
+      "justification_en": "Marxist-Leninist orientation and opposition to the existing political order suggest rejection of institutional privileges for public representatives, including judicial protection. No specific proposal on parliamentary immunity or its total removal is documented, so both the inference and its margin are broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    },
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": 76,
+      "margin_left": 18,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La organización se describía como anticapitalista y buscaba sustituir el orden político vigente por un Estado socialista. Estos rasgos son compatibles con prohibir la influencia organizada de intereses económicos privados, aunque las fuentes no mencionan directamente grupos de presión ni una prohibición legal; queda cierto margen.",
+      "justification_en": "The organisation was described as anti-capitalist and sought to replace the existing political order with a socialist state. These traits are consistent with prohibiting organised influence by private economic interests, although the sources do not directly mention lobbying groups or a legal ban; some uncertainty remains.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/First_of_October_Anti-Fascist_Resistance_Groups"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": 72,
+      "margin_left": 21,
+      "margin_right": 24,
+      "provenance": "family",
+      "justification_es": "La aspiración de instaurar un Estado socialista y la vinculación con un partido comunista sugieren preferencia por financiación colectiva o pública frente a depender exclusivamente de fondos privados. El material no formula una regla sobre financiación partidaria ni excluye aportaciones privadas, así que la inferencia conserva un margen apreciable.",
+      "justification_en": "The aspiration to establish a socialist state and the connection to a communist party suggest a preference for collective or public funding over exclusive reliance on private funds. The material states no rule on party finance and does not rule out private contributions, so the inference retains a meaningful margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Grupos_de_Resistencia_Antifascista_Primero_de_Octubre"
+      ]
+    }
+  }
+}

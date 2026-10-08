@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "3533e51c50864dfcaad0de6f72621aea": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existen fuentes documentales directas en el material aportado que traten de manera específica el debate sobre el derecho al olvido o el registro público inmutable para la organización. Al pertenecer a la familia comunista y de izquierda radical, su postura en esta materia se infiere de su defensa general de los derechos civiles y de la privacidad frente al control empresarial y estatal capitalista, lo que sitúa su posición en un punto intermedio de neutralidad sin una definición doctrinal unívoca respecto a los registros inmutables.",
+      "justification_en": "There are no direct documentary sources in the provided material addressing the debate on the right to be forgotten versus immutable public records for the organization. As part of the communist and radical left family, its stance is inferred from its general defense of civil rights and privacy against capitalist state and corporate control, placing its position at an intermediate neutrality without a univocal doctrinal definition regarding immutable registries.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    },
+    "a3783f1ef33c4f00ac2e88f4a2f420ff": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "El material factual no recoge declaraciones técnicas sobre la inteligencia artificial, pero la ideología anticapitalista y de intervención pública de la formación propugna el control público de los sectores estratégicos y la protección social frente a la desregulación de los mercados. Por ello, se inclina moderadamente hacia la regulación preventiva para evitar abusos corporativos y laborales, manteniendo cierto margen de incertidumbre por la falta de un pronunciamiento histórico específico sobre algoritmos.",
+      "justification_en": "The factual material does not contain technical statements on artificial intelligence, but the anti-capitalist ideology and public intervention stance of the party advocate for public control of strategic sectors and social protection against market deregulation. Therefore, it leans moderately towards preventive regulation to prevent corporate and labor abuses, while maintaining a margin of uncertainty due to the lack of specific historical pronouncements on algorithms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "d9aeb7e33e2e4d939d6bbca4dc509b19": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "A partir de su trayectoria internacionalista, soberanista y de oposición a los marcos económicos transnacionales capitalistas, la organización defiende tradicionalmente la soberanía nacional y el control público de los recursos frente a la desregulación global. Aunque el material no aborda directamente la soberanía de datos en la nube, su doctrina de soberanía económica sugiere una preferencia clara por el control nacional de los flujos informativos estratégicos, justificada con un margen moderado.",
+      "justification_en": "Based on its internationalist, sovereignist tradition and opposition to capitalist transnational economic frameworks, the organization traditionally defends national sovereignty and public control of resources against global deregulation. Although the material does not directly address data sovereignty in the cloud, its economic sovereignty doctrine suggests a clear preference for national control over strategic informational flows, justified with a moderate margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    },
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 25,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "El partido cuenta con una larga trayectoria de clandestinidad y represión estatal durante el régimen franquista, lo que históricamente ha generado una cultura de protección de la identidad de sus militantes frente al control policial y gubernamental. Sin embargo, su evolución institucional y su participación en los marcos democráticos parlamentarios matizan esta postura de anonimato estricto. La falta de textos específicos sobre identidad digital en redes sociales amplía los márgenes de estimación.",
+      "justification_en": "The party has a long history of clandestinity and state repression during the Francoist regime, which historically generated a culture of protecting the identity of its militants against police and governmental control. However, its institutional evolution and participation in parliamentary democratic frameworks temper this strict anonymity stance. The lack of specific texts on digital identity in social networks broadens the estimation margins.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    }
+  }
+}

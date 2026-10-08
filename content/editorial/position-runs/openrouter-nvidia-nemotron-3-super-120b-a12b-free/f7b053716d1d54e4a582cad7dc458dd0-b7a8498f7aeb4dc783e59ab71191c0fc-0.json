@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "135e6a9fa5ed4d83988b3c057e1904f3": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía la independencia de Euskal Herria y rechazaba la integración en estructuras estatales españolas y europeas que considerara contrarias a su proyecto soberanista, priorizando la identidad vasca sobre la hispanidad y el europeísmo institucional.",
+      "justification_en": "Herri Batasuna advocated for Basque independence and rejected integration into Spanish and European state structures contrary to its sovereign project, prioritizing Basque identity over Hispanidad and institutional Europeanism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "18ab393629a74375b4aa351cd8ce9a9d": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización promovía una política exterior basada en los derechos humanos, la democracia popular y el derecho a la autodeterminación, alineándose con movimientos de liberación y rechazando alianzas basadas exclusivamente en intereses económicos o comerciales.",
+      "justification_en": "The organization promoted a foreign policy based on human rights, popular democracy, and the right to self-determination, aligning with liberation movements and rejecting alliances based solely on economic or commercial interests.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "21ff2f4953e84da3b4572b01aab74e74": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Como partido vasco-navarro sin relación histórica con el Reino Unido, Herri Batasuna no tuvo una posición definida sobre la relación especial entre EE.UU. y el Reino Unido ni sobre la autonomía estratégica británica, siendo este tema ajeno a su agenda política.",
+      "justification_en": "As a Basque-Navarrese party with no historical ties to the United Kingdom, Herri Batasuna had no defined position on the US-UK Special Relationship or British strategic autonomy, as this topic was irrelevant to its political agenda.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "422b11d955464ff79db8186c2fffa001": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna criticó la alineación de España con la OTAN y los Estados Unidos, abogando por una política exterior independiente y no alineada, favoreciendo así una orientación multipolar frente al atlantismo dominante en la política española.",
+      "justification_en": "Herri Batasuna criticized Spain's alignment with NATO and the United States, advocating for an independent and non-aligned foreign policy, thus favoring a multipolar orientation over the dominant Atlanticism in Spanish politics.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "4a3db9d7a04240f89c4cd460594ea9a4": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La organización rechazó toda forma de pertenencia a estructuras militares como la OTAN, considerando que Euskal Herria debía ser neutral y no alineada, por lo que defendía una salida inmediata y unilateral de cualquier compromiso militar con dicha alianza.",
+      "justification_en": "The organization rejected any form of membership in military structures like NATO, considering that Euskal Herria should be neutral and non-aligned, thus advocating for an immediate and unilateral withdrawal from any military commitment to the alliance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "7955726e03094657b980a2ab8e27b756": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La cuestión de las Malvinas/Falklands no formó parte del discurso ni de la agenda de Herri Batasuna, cuyo enfoque se centró exclusivamente en la situación de Euskal Herria y no en disputas territoriales extraeuropeas ajenas a su contexto.",
+      "justification_en": "The Falklands/Malvinas issue was not part of Herri Batasuna's discourse or agenda, which focused exclusively on the situation of Euskal Herria and not on extra-European territorial disputes alien to its context.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "86c4699c5b4849bf9529511262db3ccd": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna apoyó la cooperación internacional y la solidaridad con pueblos oprimidos, defendiendo un compromiso con el desarrollo exterior y la ayuda a movimientos de liberación, en contraste con una visión exclusiva y nacionalista de los recursos.",
+      "justification_en": "Herri Batasuna supported international cooperation and solidarity with oppressed peoples, advocating for commitment to foreign development and aid to liberation movements, in contrast to an exclusive and nationalist view of resources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "9b6e3caa817243a488134ecdf2c127c0": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "La Mancomunidad de Naciones no fue un tema relevante para Herri Batasuna, cuya actividad política se centró en el contexto vasco-navarro y español, sin pronunciamientos documentados sobre la disolución de esta organización internacional.",
+      "justification_en": "The Commonwealth of Nations was not a relevant topic for Herri Batasuna, whose political activity focused on the Basque-Navarrese and Spanish context, with no documented pronouncements on the dissolution of this international organization.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

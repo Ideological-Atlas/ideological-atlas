@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -67,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria rechaza la independencia y defiende la unidad de España, la Constitución y la monarquía, apoyando medidas como la aplicación del artículo 155 en Cataluña, lo que muestra una postura contraria al secesionismo permisivo y favorable a su consideración como delito.",
+      "justification_en": "The Canarian Coalition rejects independence, defends Spain's unity, Constitution and monarchy, and supported measures such as the application of article 155 in Catalonia, showing a stance opposed to permissive secessionism and favorable to treating it as a crime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

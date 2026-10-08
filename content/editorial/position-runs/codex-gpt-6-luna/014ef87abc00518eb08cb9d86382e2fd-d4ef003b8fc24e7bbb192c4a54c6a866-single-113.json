@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5d65b6d3f26f542fab8697ee07c29c82",
+  "entity_uuid": "014ef87abc00518eb08cb9d86382e2fd",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La biografía no documenta una postura de Herrero de Miñón sobre la vacunación obligatoria o la libertad de elección médica. Su paso de una formación centrista a Alianza Popular y después al Partido Popular solo permite una inferencia política muy indirecta, que no determina esta cuestión sanitaria; por eso la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The biography does not document Herrero de Miñón’s position on mandatory vaccination or freedom of medical choice. His move from a centrist party to Alianza Popular and later the Partido Popular permits only a very indirect political inference, which does not determine this health issue; therefore the position is centred, with a wide margin in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Miguel_Herrero_y_Rodríguez_de_Miñón",
+        "https://www.wikidata.org/wiki/Q951258"
+      ]
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "e423a19bf9215d37af0ac023a99db91f",
+  "entity_uuid": "d974166dc3a851efa20cfc81c0c94adb",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": 42,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su orientación nacionalista gallega y la atención documentada a la lengua apuntan a favorecer el gallego en la enseñanza. No consta aquí una postura que exija impartir las clases únicamente en esa lengua, por lo que el margen es amplio.",
+      "justification_en": "Its Galician nationalist orientation and documented attention to language point toward favouring Galician in education. The available material does not establish support for classes exclusively in that language, so uncertainty remains broad.",
+      "sources": [
+        "https://www.cig.gal/",
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": -32,
+      "margin_left": 38,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Como sindicato de clase, su defensa de los intereses laborales permite inferir cierta afinidad con servicios médicos accesibles y apoyados públicamente. No se documenta una propuesta concreta de subvención a especialidades, así que la incertidumbre es amplia.",
+      "justification_en": "As a class based union, its defence of workers’ interests suggests some affinity with publicly supported, accessible medical care. No specific position on subsidies for medical specialties is documented, leaving substantial uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -12,
+      "margin_left": 47,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "La orientación sindical de clase puede ser compatible con medidas colectivas de salud pública, pero las fuentes aportadas no indican una postura sobre vacunación obligatoria ni sobre libertad de elección médica. La posición inferida es, por ello, cercana al centro y muy incierta.",
+      "justification_en": "A class based union orientation may be compatible with collective public health measures, but the supplied sources state no position on compulsory vaccination or absolute medical choice. The inferred position is therefore near the centre and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -48,
+      "margin_left": 34,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa sindical de los intereses laborales hace más plausible una cobertura sanitaria colectiva que un aseguramiento voluntario individual. Las fuentes no detallan el diseño de la cobertura que apoya la CIG, de modo que persiste una incertidumbre apreciable.",
+      "justification_en": "The union’s defence of workers’ interests makes collective healthcare coverage more plausible than voluntary individual insurance. The sources do not specify the coverage model supported by the CIG, so meaningful uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -39,
+      "margin_left": 37,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Su orientación de clase apunta a priorizar el acceso a la atención sanitaria frente a barreras de pago directo. No hay una declaración sobre copagos en el material disponible, así que el margen refleja dudas sobre el alcance de esa inferencia.",
+      "justification_en": "Its class based orientation points toward prioritising access to healthcare over direct payment barriers. The available material contains no statement on co-payments, so the margin reflects uncertainty about how far that inference applies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -43,
+      "margin_left": 33,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La defensa de los intereses laborales y la orientación sindical de clase hacen más probable una preferencia por servicios sanitarios con provisión pública que por un mercado estricto. No consta una política sanitaria concreta, por lo que el margen sigue siendo amplio.",
+      "justification_en": "The defence of workers’ interests and the union’s class based orientation make a preference for publicly provided healthcare more likely than a strict free market. No specific healthcare policy is documented, so uncertainty remains substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 63,
+      "margin_left": 24,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "Su implantación territorial gallega y su orientación nacionalista hacen más plausible que favorezca la gestión sanitaria descentralizada. El material no formula una propuesta específica sobre competencias sanitarias, por lo que el margen conserva cierta amplitud.",
+      "justification_en": "Its territorial base in Galicia and nationalist orientation make support for decentralised healthcare management more plausible. The material gives no specific proposal on healthcare powers, so the margin retains some breadth.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -23,
+      "margin_left": 42,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "La orientación de clase hace algo más plausible una financiación solidaria mediante impuestos generales que un sistema ligado a cotizaciones laborales. Las fuentes no expresan preferencia sobre financiación sanitaria, por lo que esta inferencia tiene poca certeza.",
+      "justification_en": "Its class based orientation makes solidarity funded through general taxation somewhat more plausible than a system tied to employment contributions. The sources express no preference on healthcare funding, so this inference has limited certainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 34,
+      "margin_left": 42,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "El material no recoge una postura de la CIG sobre homeopatía o terapias alternativas. Su carácter de sindicato de clase permite inferir una inclinación modesta hacia servicios públicos profesionales, pero no una posición declarada sobre evidencia médica.",
+      "justification_en": "The material gives no CIG position on homeopathy or alternative therapies. Its character as a class based union permits a modest inference toward professional public services, but does not establish a declared position on medical evidence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 43,
+      "margin_left": 40,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La orientación de clase hace algo más plausible que priorice el acceso colectivo a los medicamentos frente a la protección perpetua de intereses exclusivos. No consta una postura sobre patentes farmacéuticas ni propiedad intelectual médica, así que la incertidumbre es elevada.",
+      "justification_en": "Its class based orientation makes it somewhat more plausible that it would prioritise collective access to medicines over perpetual exclusive interests. No position on pharmaceutical patents or medical intellectual property is documented, leaving high uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -46,
+      "margin_left": 33,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La defensa sindical de los intereses laborales y su orientación de clase hacen más probable una gestión sanitaria pública que una privatización total. Las fuentes aportadas no detallan su postura sobre concesiones o modelos de gestión, por lo que el margen es amplio.",
+      "justification_en": "The union’s defence of workers’ interests and class based orientation make public healthcare management more likely than total privatisation. The supplied sources do not detail its position on concessions or management models, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 54,
+      "margin_left": 34,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "El material describe una organización sindical vinculada a un espacio político nacionalista, sin indicios de jurisdicción religiosa. Ese perfil hace más plausible una preferencia por la ley civil, aunque no hay una declaración directa sobre la relación entre religión y justicia.",
+      "justification_en": "The material describes a trade union linked to a nationalist political space and gives no indication of religious jurisdiction. That profile makes preference for civil law more plausible, though no direct statement on religion and justice is provided.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": 19,
+      "margin_left": 43,
+      "margin_right": 41,
+      "provenance": "family",
+      "justification_es": "Su nacionalismo gallego apunta a valorar la capacidad política propia, pero no establece que defienda la supremacía absoluta del derecho nacional frente al comunitario o internacional. La inferencia se inclina levemente hacia ese polo y mantiene amplio margen.",
+      "justification_en": "Its Galician nationalism suggests valuing political self determination, but does not establish support for absolute national law supremacy over community or international law. The inference leans slightly toward that pole and retains a wide margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 54,
+      "margin_left": 34,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "La orientación sindical de clase hace más plausible una posición favorable a limitar las penas y priorizar la reinserción que una defensa de la pena de muerte extensiva. El material no recoge una postura penal de la CIG, por lo que el margen es considerable.",
+      "justification_en": "A class based union orientation makes support for limiting sentences and prioritising reintegration more plausible than support for extensive use of the death penalty. The material gives no CIG position on criminal punishment, leaving considerable uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 18,
+      "margin_left": 45,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Su orientación nacionalista hace algo más plausible que otorgue peso a la soberanía y la no injerencia, pero las fuentes no indican su posición sobre justicia universal ni persecución internacional. Por ello, la inclinación es leve y el margen amplio.",
+      "justification_en": "Its nationalist orientation makes some emphasis on sovereignty and non interference more plausible, but the sources state no position on universal justice or international prosecution. The resulting lean is slight and the margin broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": -4,
+      "margin_left": 48,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen una postura de la CIG sobre jurados populares ni sobre tribunales profesionales. Su carácter de organización sindical no permite inferir una preferencia clara entre ambos modelos, por lo que la posición queda casi centrada y muy incierta.",
+      "justification_en": "The sources describe no CIG position on popular juries or professional courts. Its character as a trade union does not support a clear inference between these models, so the position remains near the centre and highly uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 11,
+      "margin_left": 47,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material no ofrece una postura sobre la autoridad vinculante de los tribunales superiores ni sobre la independencia interpretativa de cada juez. La organización sindical y su orientación de clase no bastan para decidir esta cuestión, así que la inclinación es mínima.",
+      "justification_en": "The material gives no position on binding authority for higher courts or on each judge’s interpretive independence. The union’s class based orientation is insufficient to decide this question, so any inferred lean is minimal.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 48,
+      "margin_left": 38,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "Su función como sindicato que articula intereses laborales hace más plausible que recurra a instituciones públicas comunes que a un sistema de arbitraje privado competitivo. No consta una posición sobre el monopolio judicial, por lo que queda incertidumbre relevante.",
+      "justification_en": "Its role as a union that organises workers’ interests makes reliance on shared public institutions more plausible than competitive private arbitration. No position on judicial monopoly is documented, so meaningful uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 32,
+      "margin_left": 40,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Una organización que opera dentro de las instituciones laborales existentes hace algo más plausible la aceptación de normas legisladas que la sustitución por derecho consuetudinario puro. Las fuentes no tratan esta cuestión jurídica, así que la inferencia tiene límites claros.",
+      "justification_en": "An organisation operating within existing labour institutions makes acceptance of enacted rules somewhat more plausible than replacement by pure customary law. The sources do not address this legal question, so the inference has clear limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 52,
+      "margin_left": 36,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La orientación de clase hace más plausible dar prioridad a la reinserción y limitar las penas que apoyar la prisión permanente o la cadena perpetua. No se aporta una postura penal expresa de la CIG, por lo que el margen sigue siendo amplio.",
+      "justification_en": "Its class based orientation makes prioritising reintegration and limiting sentences more plausible than supporting permanent or life imprisonment. No explicit CIG position on criminal penalties is supplied, so uncertainty remains broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": -8,
+      "margin_left": 46,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La trayectoria descrita de movilización obrera permite inferir cierta afinidad con la participación ciudadana en asuntos públicos, pero no aclara quién debería ejercer la acción penal. La posición queda cerca del centro y su incertidumbre es alta.",
+      "justification_en": "The described history of workers’ mobilisation permits some inference of affinity with civic participation in public affairs, but does not clarify who should exercise criminal prosecution. The position remains near the centre with high uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -62,
+      "margin_left": 27,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La historia de movilizaciones y huelgas asociadas a la tradición sindical de la que surge la CIG indica una fuerte afinidad con la acción colectiva en el espacio público. No fija una postura sobre manifestaciones espontáneas, por lo que queda un margen moderado.",
+      "justification_en": "The history of demonstrations and strikes associated with the union tradition from which the CIG emerged indicates strong affinity with collective public action. It does not establish a position on spontaneous demonstrations, leaving a moderate margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -9,
+      "margin_left": 46,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "Las fuentes no indican si la CIG apoya el control democrático del órgano judicial o el autogobierno corporativo de los jueces. Su orientación sindical no permite resolver esta cuestión institucional, por lo que la estimación se mantiene casi centrada.",
+      "justification_en": "The sources do not indicate whether the CIG supports democratic control of the judicial council or corporate self government by judges. Its union orientation cannot settle this institutional question, so the estimate remains near the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": -6,
+      "margin_left": 47,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "El material no ofrece una postura sobre elegir jueces por sufragio universal ni sobre su designación parlamentaria. La orientación nacionalista y sindical de la CIG no permite distinguir con rigor entre esas opciones, así que la estimación queda cerca del centro.",
+      "justification_en": "The material gives no position on electing judges by universal suffrage or appointing them through parliament. The CIG’s nationalist and union orientation does not allow a sound distinction between these options, so the estimate remains near the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Confederación_Intersindical_Galega",
+        "https://www.cig.gal/"
+      ]
+    }
+  }
+}

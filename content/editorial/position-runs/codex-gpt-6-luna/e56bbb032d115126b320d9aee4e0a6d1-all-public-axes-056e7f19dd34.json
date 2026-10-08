@@ -1,0 +1,285 @@
+{
+  "profile_uuid": "34ebde24fca154a3b159fd74daf2e9b6",
+  "entity_uuid": "e56bbb032d115126b320d9aee4e0a6d1",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": 29,
+      "margin_left": 24,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Durante su etapa en el régimen franquista se produjeron ejecuciones políticas y represión de opositores, y el material no registra una defensa suya de la justicia restaurativa. Ese contexto inclina la inferencia hacia el castigo, aunque no prueba una postura concreta sobre reparación del daño; por eso el margen es amplio.",
+      "justification_en": "Political executions and repression of opponents occurred during his service in the Franco regime, and the material records no defence of restorative justice by him. That context tilts the inference toward punishment, though it does not establish a specific view on repairing harm; the margin is therefore broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 31,
+      "margin_left": 28,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "Su trayectoria en un régimen autoritario y su responsabilidad en tareas de gobierno marcadas por la represión son indicios de una concepción menos independiente del poder judicial. No consta una propuesta suya sobre duración o revocabilidad de los mandatos judiciales, así que la inclinación hacia la revocabilidad es tentativa.",
+      "justification_en": "His career in an authoritarian regime and his government responsibility during a period marked by repression suggest less emphasis on judicial independence from executive power. No proposal of his on judicial tenure or revocability is documented, so the leaning toward revocable tenure remains tentative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "1acb371bc65643bca00336183130df8c": {
+      "value": 3,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material describe sus cargos políticos, su labor académica y la promoción del turismo, pero no recoge una postura suya sobre la titularidad pública o privada de la sanidad. Su perfil de reformista del régimen no permite deducir una preferencia concreta, por lo que la posición queda cerca del centro y el margen es amplio.",
+      "justification_en": "The material describes his political offices, academic work and promotion of tourism, but gives no position of his on public or private healthcare provision. His profile as a reformer within the regime does not establish a specific preference, so the position remains near the centre with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 37,
+      "margin_left": 32,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "Su promoción intensa de la industria turística y de campañas para atraer visitantes refleja prioridad al desarrollo económico, sin que el material documente una defensa del ecologismo ni una política ambiental concreta. Esa orientación permite inferir un sesgo productivista moderado, pero deja incertidumbre sobre sus límites ambientales.",
+      "justification_en": "His strong promotion of the tourism industry and campaigns to attract visitors show a priority for economic development, while the material documents no environmental policy or defence of environmentalism. This supports a moderate inference toward productivism, but leaves uncertainty about environmental limits.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 34,
+      "margin_left": 29,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "Sirvió en un régimen que reprimía a la oposición y mantuvo la censura durante su gestión ministerial, hechos que apuntan a menor protección de derechos frente al poder estatal. El material no especifica posturas suyas sobre igualdad jurídica de minorías, de modo que la inferencia restrictiva es indirecta.",
+      "justification_en": "He served a regime that repressed opposition and maintained censorship during his ministerial tenure, facts that point to weaker protection of rights against state power. The material does not specify his views on the legal equality of minorities, so the inference toward restriction is indirect.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 52,
+      "margin_left": 38,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "No se aporta una declaración suya sobre el aborto. Su larga trayectoria en el franquismo, un régimen de orientación social conservadora, permite inferir cierta inclinación hacia la restricción, pero su participación posterior en la democracia no determina qué regulación habría apoyado; el margen permanece considerable.",
+      "justification_en": "No statement by him on abortion is provided. His long career under Franco, a regime with socially conservative orientation, supports an inference toward some restriction, but his later participation in democracy does not establish what regulation he would have supported; uncertainty remains substantial.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": -33,
+      "margin_left": 28,
+      "margin_right": 32,
+      "provenance": "documented",
+      "justification_es": "Como presidente gallego, su mandato se caracterizó por un galleguismo culturalista, indicio de apoyo a la preservación de la identidad lingüística regional y contrario a imponer un idioma único. El material no detalla medidas lingüísticas específicas, por lo que el margen recoge esa falta de precisión.",
+      "justification_en": "As president of Galicia, his administration was characterised by culturalist Galicianism, which indicates support for preserving regional linguistic identity and weighs against imposing a single language. The material does not detail specific language measures, so the margin reflects that lack of precision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": 43,
+      "margin_left": 32,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no ofrece declaraciones suyas sobre libertad religiosa. Su carrera política durante el franquismo, en un marco institucional asociado a una religión oficial, permite inferir una inclinación hacia un papel privilegiado del culto establecido, pero no demuestra que defendiera imponerlo; el margen es amplio.",
+      "justification_en": "The material offers no statements by him on religious freedom. His political career under Franco, within an institutional framework associated with an official religion, allows an inference toward a privileged role for established worship, but does not show that he favoured making it compulsory; the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Aunque ocupó cargos de gobierno durante años, el material no menciona propuestas suyas sobre pensiones ni permite deducir si prefería una garantía universal o su eliminación. Su trayectoria institucional no basta para fijar una postura concreta, así que la posición permanece central y con mucha incertidumbre.",
+      "justification_en": "Although he held government offices for many years, the material mentions no proposals of his on pensions and does not indicate whether he favoured a universal guarantee or their abolition. His institutional career is insufficient to establish a specific position, leaving the value near the centre with considerable uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -29,
+      "margin_left": 34,
+      "margin_right": 31,
+      "provenance": "documented",
+      "justification_es": "La descripción de su mandato gallego como culturalista y galleguista respalda el reconocimiento de una identidad regional diferenciada, más próximo al pluralismo cultural que a la asimilación. El material no detalla su política hacia otras comunidades o grupos culturales, así que la conclusión se limita a ese indicio.",
+      "justification_en": "The description of his Galician administration as culturalist and Galicianist supports recognition of a distinct regional identity, closer to cultural pluralism than assimilation. The material does not detail his policy toward other communities or cultural groups, so this conclusion rests on that limited indication.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": 3,
+      "margin_left": 38,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "El material no registra propuestas suyas sobre regulación de alquileres. Su promoción de la industria turística evidencia interés por la actividad económica, pero no aclara cómo habría equilibrado precios, derechos de inquilinos y libertad del mercado inmobiliario; la posición queda casi centrada.",
+      "justification_en": "The material records no proposals of his on rent regulation. His promotion of the tourism industry shows an interest in economic activity, but does not establish how he would balance prices, tenants' rights and real estate market freedom; the position therefore remains close to the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Sus cargos políticos y su impulso al turismo no aportan evidencia sobre el derecho a reparar, el acceso a piezas o la protección de diseños y patentes. Al no haber un rasgo documentado que discrimine entre ambos polos, la posición se mantiene central y el margen es amplio.",
+      "justification_en": "His political offices and promotion of tourism provide no evidence about a right to repair, access to parts, or protection of designs and patents. No documented trait distinguishes between the two poles, so the position remains central and the margin is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material no alude a las unidades de medida ni a una preferencia suya sobre su uso obligatorio. Su formación jurídica y su carrera política no permiten inferir una postura sobre el sistema imperial o el métrico, por lo que la posición se deja cerca del centro con elevada incertidumbre.",
+      "justification_en": "The material says nothing about measurement units or any preference of his on their compulsory use. His legal education and political career do not support an inference about imperial or metric measures, so the position stays near the centre with high uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No aparecen en el material posiciones suyas sobre apuestas, casas de apuestas o prohibiciones comerciales. Su promoción del turismo demuestra interés en una industria, pero no constituye evidencia suficiente sobre la libertad de negocios de azar; por ello la ubicación es central e incierta.",
+      "justification_en": "The material contains no positions of his on betting, betting shops or commercial bans. His promotion of tourism shows an interest in an industry, but does not provide enough evidence about freedom for gambling businesses; the placement is therefore central and uncertain.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No se documentan propuestas de Fraga sobre garantías de productos, duración contractual ni obligaciones de fabricantes. Su trayectoria en el gobierno y su perfil académico no permiten decidir entre protección extensa del consumidor y libertad contractual, por lo que la posición queda en el centro.",
+      "justification_en": "No proposals by Fraga on product warranties, contractual duration or manufacturers' obligations are documented. His government career and academic profile do not decide between extensive consumer protection and contractual freedom, so the position remains at the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material no menciona el telemarketing ni regula las llamadas comerciales en relación con su trayectoria. La promoción de la industria turística no basta para inferir su criterio sobre llamadas no solicitadas, así que no se justifica inclinar la posición hacia la prohibición o la libertad comercial.",
+      "justification_en": "The material does not mention telemarketing or commercial calls in connection with his career. Promotion of the tourism industry is not enough to infer his view on unsolicited calls, so there is no basis for leaning toward either a ban or commercial freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": -1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No consta en el material una postura suya sobre etiquetado nutricional ni sobre obligaciones de información alimentaria. Sus responsabilidades ministeriales en información no prueban una preferencia en esta materia específica, por lo que la posición permanece centrada y con incertidumbre amplia.",
+      "justification_en": "The material records no position of his on nutritional labelling or food information requirements. His ministerial responsibilities for information do not establish a preference on this specific issue, so the position remains centred with a broad margin of uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No se aportan declaraciones o medidas suyas sobre obsolescencia programada, regulación penal del diseño o libertad de fabricación. Su actividad política en otros ámbitos no aporta un indicio pertinente, así que no se puede sostener una inclinación clara hacia ninguno de los polos.",
+      "justification_en": "No statements or measures by him on planned obsolescence, criminal regulation of design or manufacturing freedom are provided. His political activity in other areas supplies no relevant indication, so a clear leaning toward either pole cannot be supported.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material no describe sus opiniones sobre publicidad alimentaria, salud pública o libertad de expresión comercial. La promoción turística y las campañas informativas que impulsó no permiten determinar qué restricciones habría defendido para anuncios de alimentos nocivos.",
+      "justification_en": "The material does not describe his views on food advertising, public health or commercial speech. Tourism promotion and the information campaigns he supported do not establish what restrictions he would have favoured for advertising harmful foods.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "No hay evidencia aportada sobre su posición respecto de mecanismos de azar en videojuegos o de su regulación comercial. Su promoción del turismo no guarda una relación suficiente con esta cuestión, de modo que la ubicación central refleja la falta de indicios pertinentes.",
+      "justification_en": "No evidence is provided about his position on gambling mechanisms in video games or their commercial regulation. His promotion of tourism is not sufficiently related to this issue, so the central placement reflects the lack of relevant indications.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -39,
+      "margin_left": 31,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "Fue diplomático y embajador en el Reino Unido, y desarrolló una carrera política activa en la escena internacional; esa trayectoria apunta a la cooperación exterior y no al aislamiento. El material no detalla sus preferencias sobre alianzas concretas, así que el margen cubre esa incertidumbre.",
+      "justification_en": "He was a diplomat and ambassador to the United Kingdom and pursued an active political career in international affairs; this points toward foreign cooperation rather than isolation. The material does not specify his preferences on particular alliances, so the margin reflects that uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 48,
+      "margin_left": 34,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Ejerció cargos de gobierno bajo el franquismo, recibió una condecoración militar y fue ministro durante un periodo de represión estatal. Estos hechos sugieren mayor aceptación de un Estado con capacidad coercitiva y militar, aunque no documentan una propuesta específica de militarización.",
+      "justification_en": "He held government office under Franco, received a military decoration and served as minister during a period of state repression. These facts suggest greater acceptance of a state with coercive and military capacity, although they do not document a specific proposal to militarise the state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "El material indica que fue alférez de la Milicia Universitaria, pero no que defendiera hacer obligatoria la formación militar civil ni que propusiera abolirla. Su experiencia personal no basta para atribuirle una política general, así que la posición permanece central con amplio margen.",
+      "justification_en": "The material states that he was an ensign in the University Militia, but not that he supported compulsory civilian military training or proposed abolishing it. His personal experience is insufficient to attribute a general policy to him, so the position remains central with a broad margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 1,
+      "margin_left": 39,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "Aunque desempeñó funciones diplomáticas y de gobierno, el material no registra posturas suyas sobre intervención militar en conflictos externos ni sobre neutralidad. La carrera diplomática por sí sola no decide esa cuestión, así que la posición se mantiene cerca del centro con incertidumbre considerable.",
+      "justification_en": "Although he held diplomatic and government roles, the material records no positions of his on military intervention in external conflicts or neutrality. A diplomatic career alone does not decide this issue, so the position stays near the centre with considerable uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Manuel_Fraga",
+        "https://en.wikipedia.org/wiki/Manuel_Fraga"
+      ]
+    }
+  }
+}

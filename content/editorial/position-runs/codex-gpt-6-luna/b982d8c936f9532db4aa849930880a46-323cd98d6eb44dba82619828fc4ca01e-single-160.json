@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": -16,
+      "margin_left": 24,
+      "margin_right": 39,
+      "provenance": "family",
+      "justification_es": "La descripción disponible presenta a CDC como un partido liberal y transversal, rasgos que permiten inferir una inclinación limitada hacia una mayor liberalización del suelo. No documenta una propuesta concreta sobre regulación urbanística o protección del suelo, así que la posición es tentativa y el margen se amplía especialmente hacia el polo de protección estatal.",
+      "justification_en": "The available description characterizes CDC as a liberal, broad-tent party, traits that support a limited inference in favour of greater land liberalization. It documents no specific policy on planning rules or land protection, so the position remains tentative, with greater uncertainty toward the state-protection pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

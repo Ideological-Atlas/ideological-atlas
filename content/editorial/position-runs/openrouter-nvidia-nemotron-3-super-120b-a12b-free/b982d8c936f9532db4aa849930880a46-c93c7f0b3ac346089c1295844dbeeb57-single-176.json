@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición transversal y de amplio espectro desde su fundación, buscando agrupar sectores desde la izquierda hasta la derecha, lo que indica una preferencia por la inclusión y el diálogo político más que por la confrontación ideológica rígida. Esta actitud sugiere una inclinación moderada hacia estructuras que permitan la participación amplia y regulada, sin abrazar extremos de control ni de anonimato. La justificación del margen refleja la ambigüedad inherente a su carácter transversal y la falta de pronunciamientos explícitos sobre identidad digital o anonimato en la red.",
+      "justification_en": "The party maintained a transversal and big-tent position from its foundation, aiming to gather sectors from left to right, indicating a preference for inclusion and political dialogue over rigid ideological confrontation. This suggests a moderate inclination toward structures enabling broad and regulated participation, without embracing extremes of control or anonymity. The margin reflects the inherent ambiguity of its transversal character and the absence of explicit statements on digital identity or online anonymity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

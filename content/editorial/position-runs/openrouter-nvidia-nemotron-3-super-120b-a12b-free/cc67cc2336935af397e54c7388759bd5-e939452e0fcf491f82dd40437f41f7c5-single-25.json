@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende el castellano como lengua oficial y común en las Islas Canarias, sin promover políticas de protección activa del habla canaria o variantes locales. Su enfoque prioriza la unidad lingüística dentro del marco español, aunque reconoce la diversidad cultural sin exigir su preservación institucional. Esto refleja una posición cercana al centro pero con ligera inclinación hacia el único idioma obligatorio, sin llegar a ser restrictiva ni opuesta a la diversidad.",
+      "justification_en": "The Canarian Coalition supports Spanish as the official and common language in the Canary Islands, without promoting active protection of local speech variants. It prioritizes linguistic unity within the Spanish framework, acknowledging cultural diversity without demanding institutional preservation. This reflects a centrist position with a slight tilt toward mandatory single language, without being restrictive or opposed to diversity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

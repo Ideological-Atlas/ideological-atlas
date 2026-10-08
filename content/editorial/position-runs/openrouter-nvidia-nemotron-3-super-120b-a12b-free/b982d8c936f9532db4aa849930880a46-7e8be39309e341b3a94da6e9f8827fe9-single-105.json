@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo de gobierno de CiU (1980-2003 y 2010-2015), CDC apoyó políticas de defensa alineadas con el Estado español, incluyendo la cooperación con gobiernos del PP y PSOE en asuntos de seguridad nacional, sin mostrar oposición al mantenimiento de capacidades nucleares como parte de la disuasión dentro de la OTAN. Su enfoque liberal y pragmático priorizó la estabilidad institucional y la integración en estructuras occidentales, lo que se tradujo en un respaldo implícito al mantenimiento de programas nucleares como el Trident mediante la alineación con la política de defensa española y norteamericana. Esta posición no fue explícitamente declarada como apoyo al Trident, pero se infiere de su rol como partido de gobierno que no cuestionó los pilares de la defensa nacional durante décadas de responsabilidad institucional.",
+      "justification_en": "During CiU's periods in government (1980-2003 and 2010-2015), CDC supported defense policies aligned with the Spanish State, including cooperation with PP and PSOE governments on national security matters, without opposing the maintenance of nuclear capabilities as part of NATO deterrence. Its liberal and pragmatic approach prioritized institutional stability and integration into Western structures, resulting in implicit support for maintaining nuclear programs like Trident through alignment with Spanish and U.S. defense policy. This stance was not explicitly declared as support for Trident but is inferred from its role as a governing party that did not challenge the pillars of national defense during decades of institutional responsibility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

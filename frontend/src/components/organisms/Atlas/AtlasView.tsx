@@ -3,7 +3,6 @@ import { LoadError } from '@/components/molecules/LoadError';
 import { useAtlasStore } from '@/store/useAtlasStore';
 import { useAuthStore } from '@/store/useAuthStore';
 
-
 import { useTranslations, useLocale } from 'next-intl';
 import { SectionTabs } from './SectionTabs';
 import { AxisList } from './AxisList';
@@ -25,10 +24,15 @@ export function AtlasView() {
   const { state, loading, actions } = useAtlasController(t('context_section'));
 
   const error = useAtlasStore(s => s.structureError);
-  if (error) return <LoadError onRetry={() => {
-    const auth = useAuthStore.getState();
-    useAtlasStore.getState().fetchAllData(auth.isAuthenticated, Boolean(auth.user?.is_verified));
-  }} />;
+  if (error)
+    return (
+      <LoadError
+        onRetry={() => {
+          const auth = useAuthStore.getState();
+          useAtlasStore.getState().fetchAllData(auth.isAuthenticated, Boolean(auth.user?.is_verified));
+        }}
+      />
+    );
 
   if (loading.isGlobalLoading) {
     return <AtlasSkeleton />;

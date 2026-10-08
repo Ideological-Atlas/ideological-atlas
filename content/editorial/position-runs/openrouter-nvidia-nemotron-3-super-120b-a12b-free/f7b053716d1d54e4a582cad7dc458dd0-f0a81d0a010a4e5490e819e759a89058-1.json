@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definía como partido de izquierda abertzale y socialista, con un fuerte énfasis en la intervención estatal para alcanzar objetivos sociales y soberanistas. Su ideología y praxis política reflejaban una desconfianza hacia los mecanismos de mercado no regulados y una preferencia por la acción colectiva y el control público, lo que inclina su posición hacia el apoyo a restricciones como la prohibición de publicidad de alimentos nocivos, aunque sin pronunciamientos explícitos sobre este tema específico.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale and socialist party, emphasizing state intervention to achieve social and sovereignist goals. Its ideology and political practice reflected distrust in unregulated market mechanisms and a preference for collective action and public control, inclining its position toward supporting restrictions such as banning advertising of harmful foods, despite the absence of explicit statements on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La formación mantenía una postura crítica hacia el capitalismo y los mecanismos de mercado que fomentaban la especulación y el individualismo, alineada con su ideología socialista y abertzale. Aunque no existen registros directos sobre su posición respecto a las cajas de botín, su rechazo a formas de enriquecimiento aleatorio o no productivo, junto con su enfoque en la justicia social y el control colectivo, indica una tendencia a regular o prohibir mecanismos de azar en contextos comerciales, especialmente si se perciben como explotadores.",
+      "justification_en": "The organization maintained a critical stance toward capitalism and market mechanisms that encouraged speculation and individualism, aligned with its socialist and abertzale ideology. While there are no direct records on its position regarding loot boxes, its rejection of unproductive or random enrichment, combined with its focus on social justice and collective control, indicates a tendency to regulate or ban mechanisms of chance in commercial contexts, especially if perceived as exploitative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria no ha manifestado públicamente una posición clara ni explícita sobre la regularización masiva de inmigrantes ni la deportación inmediata de irregulares. Su discurso se ha centrado en la defensa de la autonomía canaria y en políticas progresistas recientes, como el apoyo a la ley de eutanasia o al 'sólo sí es sí', lo que sugiere una orientación más bien favorable a la inclusión social. No obstante, no existen fuentes en el material proporcionado que indiquen una postura definida en este eje específico, por lo que se interpreta una leve inclinación hacia la regularización, basada en su carácter progresista declarado y su defensa de derechos sociales, sin llegar a ser una posición afirmativa o comprometida.",
+      "justification_en": "The Canarian Coalition has not publicly expressed a clear or explicit position on massive immigrant regularization versus immediate deportation of irregulars. Its discourse has focused on defending Canarian autonomy and supporting recent progressive policies, such as the euthanasia law or the 'only yes means yes' law, suggesting a socially inclusive orientation. However, no sources in the provided material indicate a defined stance on this specific axis, so a slight inclination toward regularization is inferred from its declared progressive character and defense of social rights, without reaching an affirmative or committed position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

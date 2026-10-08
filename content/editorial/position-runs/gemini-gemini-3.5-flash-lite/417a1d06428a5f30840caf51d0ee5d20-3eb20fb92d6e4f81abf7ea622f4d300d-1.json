@@ -1,0 +1,34 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -82,
+      "margin_left": 8,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos se sitúa firmemente en el polo de la intervención pública y la defensa de los servicios sociales y el sector público frente a las privatizaciones y la austeridad. Su programa y discurso priorizan la protección estatal, la ampliación de derechos laborales y la intervención económica en sectores estratégicos. El margen refleja que, aunque abogan por el fortalecimiento del sector público y la sanidad y educación estatales, no plantean la supresión completa del sector privado en la economía general.",
+      "justification_en": "Podemos firmly places itself on the side of public intervention and the defense of social services and the public sector against privatizations and austerity. Its program and discourse prioritize state protection, the expansion of labor rights, and economic intervention in strategic sectors. The margin reflects that, although they advocate for strengthening the public sector and state healthcare and education, they do not propose the complete elimination of the private sector in the general economy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)",
+        "https://podemos.info/"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -15,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "En relación con el modelo de apertura y globalización económica, la formación ha mostrado tradicionalmente recelo y oposición hacia los tratados de libre comercio desregulados y las directrices de austeridad de las instituciones europeas, defendiendo la soberanía nacional y la protección de la economía frente a los mercados globales. No obstante, no defienden una economía autárquica cerrada al comercio internacional, sino una regulación estricta y soberana. El margen abarca esta postura crítica con el libre mercado global pero favorable a los intercambios comerciales regulados.",
+      "justification_en": "Regarding the model of economic openness and globalization, the party has traditionally shown skepticism and opposition toward deregulated free trade agreements and the austerity guidelines of European institutions, defending national sovereignty and the protection of the economy against global markets. However, they do not advocate for an autarkic economy closed to international trade, but rather strict and sovereign regulation. The margin covers this critical stance against the global free market while remaining favorable to regulated commercial exchanges.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una posición favorable a la liberalización económica y al control presupuestario, apoyando medidas del gobierno de José María Aznar que facilitaron la adopción del euro y acordando en el Pacto del Majestic con el PP el desarrollo de la financiación autonómica y la supresión del servicio militar obligatorio, lo que refleja una inclinación hacia la libertad de diseño y fabricación frente a regulaciones restrictivas. Sin embargo, su carácter transversal y su origen en un movimiento que buscaba agrupar desde la izquierda a la derecha impiden una posición más extrema.",
+      "justification_en": "The party maintained a favorable stance toward economic liberalization and budgetary control, supporting measures by José María Aznar's government that facilitated euro adoption and agreeing in the Majestic Pact with the PP on developing autonomic financing and abolishing compulsory military service, reflecting an inclination toward design and manufacturing freedom over restrictive regulation. However, its transversal character and origin in a movement aiming to gather from left to right prevent a more extreme position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

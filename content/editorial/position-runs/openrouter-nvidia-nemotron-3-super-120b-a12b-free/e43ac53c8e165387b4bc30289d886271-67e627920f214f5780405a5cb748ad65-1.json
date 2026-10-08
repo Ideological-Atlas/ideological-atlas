@@ -1,0 +1,44 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante el periodo analizado, Convergència i Unió apoyó la gobernabilidad estatal mediante pactos con gobiernos de distinto signo, como el de Felipe González en 1993 y el de José María Aznar tras 1996, lo que indica una disposición a colaborar con el Estado español en lugar de exigir inmunidad absoluta para sus agentes. Sin embargo, también defendió amplias competencias autonómicas y resistió injerencias estatales en asuntos catalanes, lo que sugiere una posición intermedia pero próxima a la responsabilidad civil limitada frente a demandas por actuaciones ilícitas en el ejercicio de sus funciones públicas. El margen refleja incertidumbre sobre si esta responsabilidad se aplicaba también a niveles autonómicos o solo estatales.",
+      "justification_en": "Throughout the period, Convergence and Union supported state governability through pacts with governments of different signs, such as Felipe González's in 1993 and José María Aznar's after 1996, indicating a willingness to collaborate with the Spanish State rather than demand absolute immunity for its agents. However, it also defended broad autonomous competences and resisted state interference in Catalan affairs, suggesting an intermediate position but leaning toward limited civil liability for unlawful acts in the exercise of public functions. The margin reflects uncertainty about whether this liability applied also at the autonomous level or only at the state level.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "ccb84472ce0d48e38aa41df5890a9df4": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió no mostró una tendencia clara hacia la militarización de la policía civil durante su periodo de gobierno en Cataluña. En cambio, defendió el modelo de fuerzas de seguridad autonómicas (Mossos d'Esquadra) como cuerpo civil bajo control político autonómico, alineado con principios de defensa civil y separación de funciones militares y policiales. Sin embargo, tampoco impulsó una desmilitarización estricta ni cuestionó profundamente el papel de las fuerzas armadas del Estado, lo que sitúa su posición en un punto intermedio próximo a la desmilitarización pero sin llegar a extremos. El margen izquierdo es menor porque hay más evidencia de su apoyo a fuerzas civiles autonómicas; el derecho es mayor por falta de pronunciamientos claros contra la estructura militar estatal.",
+      "justification_en": "Convergence and Union did not show a clear tendency toward the militarization of civil police during its period of government in Catalonia. Instead, it defended the model of autonomous police forces (Mossos d'Esquadra) as a civilian body under autonomous political control, aligned with principles of civil defense and separation of military and police functions. However, it did not push for strict demilitarization nor deeply question the role of the State's armed forces, placing its position in an intermediate point leaning toward demilitarization but not reaching extremes. The left margin is smaller because there is more evidence of its support for autonomous civilian forces; the right margin is larger due to lack of clear pronouncements against the State's military structure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "No hay evidencia en el material proporcionado de que Convergència i Unió haya tomado una posición explícita sobre la creación de una base de datos de ADN universal ni sobre la destrucción de muestras de no condenados. Su agenda política se centró en el nacionalismo catalán, la autonomía y la gobernabilidad, sin abordar temas de política criminal o genética a nivel estatal o autonómico. Por tanto, se infiere una posición moderada a favor de la protección de datos personales, próxima a la destrucción de muestras de no condenados, pero sin llegar a un extremo, basado en su alineación general con principios democráticos y de derechos propios de su ideología liberal y democristiana. El margen izquierdo es mayor porque la ausencia de pronuciamiento deja más duda hacia una posible aceptación de medidas intervencionistas; el derecho es menor por la mayor plausibilidad de una postura protectora de la privacidad.",
+      "justification_en": "There is no evidence in the provided material that Convergence and Union took an explicit stance on the creation of a universal DNA database or on the destruction of samples from non-convicted individuals. Its political agenda focused on Catalan nationalism, autonomy, and governability, without addressing criminal policy or genetic issues at the state or autonomous level. Therefore, a moderate position in favor of personal data protection is inferred, leaning toward the destruction of samples from non-convicted individuals but not reaching an extreme, based on its general alignment with democratic and rights-respecting principles inherent in its liberal and Christian democratic ideology. The left margin is larger because the absence of pronouncement leaves more doubt toward a possible acceptance of interventionist measures; the right margin is smaller due to the greater plausibility of a privacy-protective stance.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q150398"
+      ]
+    }
+  }
+}

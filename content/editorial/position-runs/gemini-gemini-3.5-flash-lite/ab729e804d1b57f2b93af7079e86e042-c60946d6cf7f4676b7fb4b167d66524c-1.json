@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 45,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad se organiza mediante estructuras de participación ciudadana y asambleas originadas en plataformas locales, promoviendo la descentralización territorial y la representación de los ciudadanos de la España vaciada. No obstante, mantiene liderazgos reconocibles en sus portavoces institucionales, lo que justifica una inclinación moderada hacia el reparto de poder sin alcanzar los extremos absolutos. El margen refleja la coexistencia entre su origen asambleario y su posterior consolidación como partido político con órganos directivos definidos.",
+      "justification_en": "The entity is organized through citizen participation structures and assemblies originating from local platforms, promoting territorial decentralization and representation of citizens from empty Spain. However, it maintains recognizable leadership in its institutional spokespersons, justifying a moderate inclination towards distributed power without reaching absolute extremes. The margin reflects the coexistence between its assembly origin and its subsequent consolidation as a political party with defined governing bodies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 0,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Como organización política de carácter secular enfocada estrictamente en la lucha contra la despoblación, el desarrollo de infraestructuras y las reivindicaciones socioeconómicas provinciales, no posiciona ni emite doctrina sobre la subordinación o desconexión respecto al papado de Roma en su acción pública. El margen amplio refleja la total ausencia de referencias doctrinales religiosas en sus estatutos, programas electorales y manifiestos oficiales.",
+      "justification_en": "As a secular political organization focused strictly on the fight against depopulation, infrastructure development, and provincial socioeconomic demands, it neither positions nor issues doctrine regarding subordination or disconnection from the papacy of Rome in its public action. The wide margin reflects the total absence of religious doctrinal references in its statutes, electoral programs, and official manifestos.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": 50,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Teruel Existe defiende los principios constitucionales y la unidad territorial de España, centrando su discurso en la igualdad de derechos, servicios e inversiones para todas las provincias frente al desequilibrio territorial. Su marco de actuación se sitúa dentro del ordenamiento legal vigente y las normas del Estado, reclamando descentralización administrativa y reequilibrio regional sin plantear rupturas secesionistas. El margen acota la posición de respeto estricto al marco legal constitucional.",
+      "justification_en": "Teruel Existe defends constitutional principles and the territorial unity of Spain, focusing its discourse on equality of rights, services, and investments for all provinces in the face of territorial imbalance. Its framework of action is situated within the current legal order and state regulations, demanding administrative decentralization and regional rebalancing without proposing secessionist disruptions. The margin limits the position of strict respect for the constitutional legal framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://en.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 75,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La organización actúa dentro del marco de la monarquía parlamentaria española establecida por la constitución vigente, participando en las instituciones democráticas del Estado y apoyando procesos de investidura bajo las reglas democráticas representativas. No cuestiona la forma de jefatura del Estado y se integra plenamente en el sistema constitucional. El margen de incertidumbre responde a que el eje central de su actividad pública y política prioriza las demandas socioeconómicas provinciales sobre los debates institucionales en torno a la forma de gobierno.",
+      "justification_en": "The organization acts within the framework of the Spanish parliamentary monarchy established by the current constitution, participating in the democratic institutions of the State and supporting investiture processes under representative democratic rules. It does not question the form of head of state and is fully integrated into the constitutional system. The margin of uncertainty corresponds to the fact that the central axis of its public and political activity prioritizes provincial socioeconomic demands over institutional debates surrounding the form of government.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

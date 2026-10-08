@@ -2,9 +2,9 @@
 /* istanbul ignore file */
 /* tslint:disable */
 
-import type { AxisAnswerInputRequest } from './AxisAnswerInputRequest';
-import type { ConditionerAnswerInputRequest } from './ConditionerAnswerInputRequest';
+import type { AxisAnswerInput } from './AxisAnswerInput';
+import type { ConditionerAnswerInput } from './ConditionerAnswerInput';
 export type CompletedAnswerRequest = {
-  axis?: Array<AxisAnswerInputRequest>;
-  conditioners?: Array<ConditionerAnswerInputRequest>;
+  axis?: Array<AxisAnswerInput>;
+  conditioners?: Array<ConditionerAnswerInput>;
 };

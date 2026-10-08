@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "aafefdc35a504a6095ae2acc3a3badf7": {
+      "value": 85,
+      "margin_left": 10,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende explícitamente la monarquía como parte de su ideología, afirmando que apoya la Constitución, la unidad de España y la monarquía, rechazando la independencia y el derecho de autodeterminación. Esto indica una preferencia clara por mantener la institución monárquica hasta su retiro natural, en contraste con posturas que exigen su expulsión inmediata.",
+      "justification_en": "The Canarian Coalition explicitly defends the monarchy as part of its ideology, stating it supports the Constitution, the unity of Spain, and the monarchy, rejecting independence and the right to self-determination. This indicates a clear preference for maintaining the monarchical institution until its natural retirement, in contrast to positions demanding its immediate expulsion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

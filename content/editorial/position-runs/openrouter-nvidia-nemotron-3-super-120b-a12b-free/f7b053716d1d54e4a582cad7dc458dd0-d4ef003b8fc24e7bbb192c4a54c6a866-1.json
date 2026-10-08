@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió explícitamente como socialista y de izquierda abertzale, apoyando la independencia y el socialismo para Euskal Herria, lo que indica una fuerte oposición a las patentes perpetuas y una preferencia por la abolición de la propiedad intelectual médica como parte de su proyecto de transformación social y económica basado en la igualdad y el control colectivo de los recursos.",
+      "justification_en": "Herri Batasuna explicitly defined itself as socialist and left-wing abertzale, supporting independence and socialism for Euskal Herria, indicating strong opposition to perpetual pharmaceutical patents and a preference for abolishing medical intellectual property as part of its social and economic transformation project based on equality and collective control of resources.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un modelo de gestión pública exclusiva en sanidad como parte de su programa socialista y abertzale, rechazando la privatización y las concesiones privadas, alineándose con la Ley Darias y el fin de las concesiones como mecanismo para garantizar la sanidad como derecho público y no como mercancía, coherente con su visión de un Estado vasco al servicio del pueblo.",
+      "justification_en": "Herri Batasuna defended an exclusive public management model in healthcare as part of its socialist and abertzale program, rejecting privatization and private concessions, aligning with the Darias Law and the end of concessions as a mechanism to guarantee healthcare as a public right, not a commodity, consistent with its vision of a Basque State serving the people.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

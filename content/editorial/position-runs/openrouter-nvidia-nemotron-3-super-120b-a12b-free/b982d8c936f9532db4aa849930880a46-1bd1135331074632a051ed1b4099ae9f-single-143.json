@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "944c195c7b474edc8050f61506cb6d8f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El partido se definía como una formación transversal capaz de agrupar sectores desde la izquierda a la derecha, lo que sugiere una posición equilibrada en temas socioeconómicos como la jornada laboral, sin una inclinación clara hacia la reducción máxima ni hacia la libertad horaria contractual absoluta. Esta naturaleza de 'big tent' implica que sus políticas eran el resultado de negociaciones internas entre corrientes diversas, lo que dificulta asignar un valor extremo o incluso moderadamente sesgado en este eje. Por tanto, se coloca en el centro con un amplio margen de incertidumbre debido a la falta de pronunciaamientos explícitos y documentados sobre este tema específico en el material proporcionado.",
+      "justification_en": "The party defined itself as a transversal formation capable of gathering sectors from left to right, suggesting a balanced position on socioeconomic issues like working hours, without a clear inclination toward maximum reduction nor absolute contractual time freedom. This 'big tent' nature implies its policies resulted from internal negotiations among diverse currents, making it difficult to assign an extreme or even moderately skewed value on this axis. Therefore, it is placed at the center with a wide uncertainty margin due to the absence of explicit and documented pronouncements on this specific topic in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

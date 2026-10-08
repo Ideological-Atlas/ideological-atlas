@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "b15f5f79c1e957378d7413a6c4f1330d",
+  "entity_uuid": "37654dd84a685b1ea9389d1827bfc1ae",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Izquierda Unida se define en sus estatutos como una federación de izquierdas con un marcado carácter socialista, republicano y de transformación social, posicionándose históricamente en favor de los servicios públicos y en contra de la privatización de la enseñanza, lo que se alinea de forma clara con la eliminación progresiva de la escuela concertada en favor de una red exclusivamente pública. El margen estrecho refleja la solidez ideológica de esta postura en sus documentos y estatutos fundacionales desde su creación.",
+      "justification_en": "United Left defines itself in its statutes as a left-wing federation with a marked socialist and republican character focused on social transformation, historically standing in favour of public services and against the privatization of education, which clearly aligns with the progressive elimination of state-subsidized private schools in favour of an exclusively public network. The narrow margin reflects the ideological strength of this position in its founding documents and statutes since its inception.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://en.wikipedia.org/wiki/United_Left_(Spain)"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Como federación de carácter federal y con implantación en diversas comunidades autónomas con pluralidad lingüística, Izquierda Unida apoya por lo general el reconocimiento y uso de las lenguas cooficiales en el ámbito educativo, alejándose de posturas de imposición de un único idioma nacional pero sin abogar estrictamente por la obligación universal de lenguas extranjeras en todo el territorio estatal. El margen amplio se debe a que la posición varía según los diferentes territorios y confluencias autonómicas en las que participa.",
+      "justification_en": "As a federal federation with presence in various autonomous communities with linguistic plurality, United Left generally supports the recognition and use of co-official languages in education, moving away from positions imposing a single national language while not strictly advocating for the universal obligation of foreign languages across the entire state territory. The wide margin is due to the position varying across different territories and regional coalitions in which it participates.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Izquierda_Unida_(España)",
+        "https://www.wikidata.org/wiki/Q623740"
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "c7c29ec7de9e496bb515944e0cf8b1c0",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0968a16e413d40af904ac57970364a12": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió apoyó durante la Transición española la construcción del Estado de las Autonomías mediante vías institucionales y negociadas, evitando la confrontación armada o la militarización de los conflictos territoriales. Su enfoque fue siempre dialogante y basado en acuerdos dentro del marco constitucional, lo que refleja una preferencia por el control fronterizo civil y administrativo sobre soluciones de fuerza. Esta posición se mantuvo durante los gobiernos de Pujol y Mas, incluso en momentos de tensión con el Estado central, donde optó por vías jurídicas y políticas antes que por la escalada.",
+      "justification_en": "During the Spanish Transition, Convergència i Unió supported the creation of the State of Autonomies through institutional and negotiated means, avoiding armed confrontation or border militarization. Its approach was consistently dialogical and based on agreements within the constitutional framework, reflecting a preference for civil and administrative border control over force-based solutions. This stance was maintained under both Pujol and Mas, even during periods of tension with the central state, where it pursued legal and political avenues rather than escalation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "2d80ba47bcd94fbb88f8119b70f5ffc3": {
+      "value": -20,
+      "margin_left": 12,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La entidad mostró una actitud pragmática hacia la inmigración, favoreciendo la integración y la regularización de personas en situación irregular cuando contribuían al tejido social y económico de Cataluña, especialmente durante los gobiernos de Pujol en los años de expansión económica. No hubo políticas de deportación masiva ni discurso punitivo; en cambio, se priorizó el acceso a servicios básicos y la escolarización. Esta inclinación hacia la regularización, sin llegar a ser absoluta, se refleja en su apoyo a medidas de cohesión social dentro del marco de la autonomía.",
+      "justification_en": "The entity displayed a pragmatic attitude toward immigration, favoring integration and regularization of individuals in irregular situations when they contributed to Catalonia's social and economic fabric, especially during Pujol's governments in periods of economic expansion. There were no mass deportation policies or punitive rhetoric; instead, access to basic services and schooling was prioritized. This inclination toward regularization, without being absolute, is reflected in its support for social cohesion measures within the autonomy framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 15,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió defendió una visión de la nacionalidad que equilibraba el territorio y los vínculos históricos, pero con énfasis en la residencia efectiva y la integración civic como criterios para acceder a los derechos plenos. Aunque valoraba los lazos culturales y lingüísticos con Cataluña, su modelo de ciudadanía en el contexto autonómico se basaba más en la residencia y la participación que en la ascendencia pura, especialmente en su enfoque hacia nuevos llegados y su apoyo a políticas de integración educativa y laboral.",
+      "justification_en": "Convergència i Unió defended a vision of nationality that balanced territory and historical ties, but with emphasis on effective residence and civic integration as criteria for accessing full rights. While it valued cultural and linguistic links to Catalonia, its model of citizenship in the autonomic context was based more on residence and participation than on pure descent, especially in its approach to newcomers and its support for educational and labor integration policies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "6767e26b608b4842959dd0afa12d76a3": {
+      "value": -25,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La coalición nunca apoyó el refuerzo de barreras físicas en las fronteras internas de España, incluyendo Ceuta y Melilla, y en su lugar abogó por la cooperación policial y judicial en materia de fronteras, dentro del marco de las competencias transferidas. Su enfoque fue siempre de desescalada y diálogo, incluso en contextos de presión migratoria, favoreciendo mecanismos de vigilancia tecnológica y humana sobre estructuras físicas agresivas. Esta posición se alinea con su identidad como fuerza moderada y proeuropea dentro del Estado español.",
+      "justification_en": "The coalition never supported reinforcing physical barriers at Spain's internal borders, including Ceuta and Melilla, and instead advocated for police and judicial cooperation in border matters within the framework of transferred competencies. Its approach was consistently one of de-escalation and dialogue, even in migratory pressure contexts, favoring technological and human surveillance over aggressive physical structures. This aligns with its identity as a moderate, pro-European force within the Spanish state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "6a766f2608004b23b142ed927758cecf": {
+      "value": -10,
+      "margin_left": 12,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència i Unió nunca abogó por fronteras totalmente abiertas ni por su cierre total. Su posición fue la de una gestión ordenada y humana de la migración, favoreciendo canales legales de entrada y estancia, así como la integración de quienes ya residían en Cataluña. Esto se manifestó en su apoyo a políticas de acogida y regularización durante periodos de llegada significativa, sin eliminar todos los controles, pero tampoco apelando al cierre como solución. Este equilibrio refleja su perfil de nacionalismo cívico y pragmatismo institucional.",
+      "justification_en": "Convergència i Unió never advocated for totally open borders nor for their total closure. Its position was one of ordered and humane migration management, favoring legal channels of entry and stay, as well as the integration of those already residing in Catalonia. This was reflected in its support for reception and regularization policies during periods of significant arrival, without eliminating all controls, but also not appealing to closure as a solution. This balance reflects its profile of civic nationalism and institutional pragmatism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "e953196434f145b1bca7558ad480890f": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 18,
+      "provenance": "documented",
+      "justification_es": "La entidad defendió que el procesamiento de solicitudes de asilo debía realizarse en territorio español, considerando que la competencia en materia de asilo y refugio pertenecía al Estado y que cualquier externalización debía respetar los derechos fundamentales y el principio de non-refoulement. Aunque apoyó la cooperación europea en materia de asilo, se opuso a modelos que externalizaran la responsabilidad a terceros países sin garantías suficientes, prefiriendo mantener el proceso bajo jurisdicción nacional o comunitaria con plenas garantías.",
+      "justification_en": "The entity defended that asylum processing should take place on Spanish territory, considering that competence in asylum and refuge belonged to the State and that any externalization must respect fundamental rights and the non-refoulement principle. While it supported European cooperation on asylum, it opposed models that externalized responsibility to third countries without sufficient guarantees, preferring to keep the process under national or EU jurisdiction with full guarantees.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

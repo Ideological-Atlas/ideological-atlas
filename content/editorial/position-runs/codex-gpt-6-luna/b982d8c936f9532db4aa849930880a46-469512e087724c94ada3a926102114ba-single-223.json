@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": 12,
+      "margin_left": 36,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como una formación liberal y transversal, pero no documenta una postura sobre subvenciones agrícolas o condiciones ambientales. Esa orientación permite inferir solo una inclinación débil hacia menos subvenciones; la falta de datos específicos deja amplio margen de incertidumbre.",
+      "justification_en": "The material describes CDC as a liberal, cross-spectrum party, but does not document a position on agricultural subsidies or environmental conditions. That orientation supports only a weak inference toward fewer subsidies; the lack of policy-specific evidence leaves substantial uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

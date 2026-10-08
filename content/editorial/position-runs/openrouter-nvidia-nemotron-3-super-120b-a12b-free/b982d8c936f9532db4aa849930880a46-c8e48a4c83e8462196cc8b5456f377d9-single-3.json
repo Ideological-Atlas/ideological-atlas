@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido se describió como transversal y capaz de agrupar sectores desde la izquierda a la derecha, apoyando tanto gobiernos socialistas como del PP en medidas liberalizadoras y de control presupuestario, lo que indica una posición moderada en asuntos sociales sin alineación clara con progresismo ni conservadurismo extremos, pero con una ligera inclinación hacia políticas sociales progresistas en su etapa final al apoyar el independentismo y reformas progresistas en Cataluña.",
+      "justification_en": "The party described itself as transversal, able to gather sectors from left to right, supporting both socialist and PP governments on liberalizing and budget control measures, indicating a moderate position on social issues without clear alignment with extreme social progressivism or conservatism, but with a slight lean toward progressive social policies in its final stage by supporting independence and progressive reforms in Catalonia.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c93c7f0b3ac346089c1295844dbeeb57",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fb1c0989409d4073be8f6a36687017b8": {
+      "value": 12,
+      "margin_left": 24,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "La caracterización del partido como liberal permite inferir una inclinación leve hacia proteger la libertad de actuar anónimamente en la red, frente a imponer identidad digital obligatoria. El material no documenta una postura del partido sobre estas políticas, y el liberalismo por sí solo no determina cómo resolver ese equilibrio; por ello, la incertidumbre es amplia, especialmente hacia el anonimato absoluto.",
+      "justification_en": "The party’s description as liberal supports a slight inference in favour of protecting the freedom to act anonymously online rather than requiring digital identity. The material does not document a party position on these policies, and liberalism alone does not determine how to resolve that trade-off; uncertainty is therefore substantial, especially toward absolute anonymity.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

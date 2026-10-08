@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza política de izquierda y nacionalista gallega, la organización prioriza la intervención pública en la economía y la protección social frente al libre mercado, lo que se infiere de su pertenencia a la izquierda ideológica sin que el material aporte un pronunciamiento técnico detallado sobre el mercado del alquiler. El margen refleja esta inferencia general de partido.",
+      "justification_en": "As a left-wing and Galician nationalist political force, the organization prioritizes public intervention in the economy and social protection over the free market, which is inferred from its ideological left-wing affiliation without the material providing a detailed technical pronouncement on the rental market. The margin reflects this general party inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Su trayectoria y adscripción a la izquierda política sugieren una mayor inclinación hacia los derechos de los consumidores y el acceso abierto a las reparaciones, aunque las fuentes suministradas no abordan de forma explícita esta materia legislativa concreta. El margen amplio se debe a la ausencia de datos documentales específicos.",
+      "justification_en": "Its trajectory and affiliation with the political left suggest a greater inclination towards consumer rights and open access to repairs, although the provided sources do not explicitly address this specific legislative matter. The wide margin is due to the absence of specific documentary data.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.wikidata.org/wiki/Q885433"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "family",
+      "justification_es": "Al integrarse en el contexto institucional español y europeo, la entidad asume por defecto los estándares métricos oficiales de la administración pública y la Unión Europea, sin que conste en los textos ninguna propuesta de retorno a sistemas de medida imperiales. El margen acota la certidumbre de su integración administrativa.",
+      "justification_en": "By integrating into the Spanish and European institutional context, the entity defaults to the official metric standards of public administration and the European Union, with no proposals in the texts to return to imperial measurement systems. The margin bounds the certainty of its administrative integration.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Desde una perspectiva ideológica de izquierda y de defensa de los servicios públicos y la intervención social, la formación suele mostrar recelo ante negocios con externalidades negativas como las casas de apuestas, a pesar de que el material factual aportado no mencione expresamente este sector. El margen contempla la extrapolación ideológica.",
+      "justification_en": "From a left-wing ideological perspective and defense of public services and social intervention, the formation tends to be wary of businesses with negative externalities such as betting shops, despite the fact that the provided factual material does not explicitly mention this sector. The margin accounts for ideological extrapolation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": -55,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La defensa genérica de los derechos sociales e intereses populares atribuible a una fuerza de izquierda sugiere simpatía hacia garantías robustas para los consumidores, si bien el corpus documental no contiene referencias directas sobre la duración o tipología de las garantías comerciales. El margen refleja la incertidumbre documental.",
+      "justification_en": "The generic defense of social rights and popular interests attributable to a left-wing force suggests sympathy towards robust guarantees for consumers, although the documentary corpus contains no direct references regarding the duration or typology of commercial guarantees. The margin reflects documentary uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.wikidata.org/wiki/Q885433"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "En consonancia con su perfil progresista y de protección de los derechos de la ciudadanía frente a prácticas abusivas corporativas, se infiere una postura contraria a las llamadas comerciales invasivas, aunque el expediente histórico y político no recoja menciones textuales a esta regulación. El margen abarca la estimación indirecta.",
+      "justification_en": "In line with its progressive profile and protection of citizens' rights against abusive corporate practices, a stance against invasive commercial calls is inferred, although the historical and political record does not include textual mentions of this regulation. The margin covers the indirect estimation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": -65,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Las formaciones de izquierda y ecologistas suelen apoyar la intervención estatal para garantizar la salud pública y la información transparente al consumidor, por lo que se asume una tendencia hacia el etiquetado obligatorio, a pesar de la ausencia de textos específicos en la fuente. El margen asume esta falta de detalle directo.",
+      "justification_en": "Left-wing and environmentalist formations usually support state intervention to guarantee public health and transparent information to the consumer, thus assuming a trend towards mandatory labeling, despite the absence of specific texts in the source. The margin assumes this lack of direct detail.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Dado su compromiso con la sostenibilidad ambiental y los derechos de los consumidores frente a los grandes intereses económicos, es coherente con su familia política respaldar medidas estrictas contra el diseño efímero, aun cuando el documento no trate este aspecto técnico. El margen expresa el carácter indirecto de la deducción.",
+      "justification_en": "Given its commitment to environmental sustainability and consumer rights against large economic interests, it is consistent with its political family to support strict measures against ephemeral design, even though the document does not address this technical aspect. The margin expresses the indirect nature of the deduction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.wikidata.org/wiki/Q885433"
+      ]
+    }
+  }
+}

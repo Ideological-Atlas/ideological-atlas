@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria se opuso inicialmente a leyes como la del matrimonio homosexual y la interrupción voluntaria del embarazo, lo que indica una posición conservadora en temas de derechos individuales, pero en la actualidad ha adoptado posturas progresistas apoyando la ley de eutanasia y la ley del 'sólo sí es sí', lo que muestra una evolución hacia una mayor protección de la privacidad y los derechos personales. Esta transición sugiere una postura moderada a favor de un equilibrio entre seguridad y derechos, inclinándose hacia la protección de muestras de no condenados frente a una base de datos universal.",
+      "justification_en": "The Canarian Coalition initially opposed laws such as same-sex marriage and voluntary interruption of pregnancy, indicating a conservative stance on individual rights, but has since adopted progressive positions supporting euthanasia law and the 'only yes means yes' law, reflecting an evolution toward greater protection of privacy and personal rights. This shift suggests a moderate stance favoring a balance between security and rights, leaning toward protection of non-convicted samples over a universal DNA database.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

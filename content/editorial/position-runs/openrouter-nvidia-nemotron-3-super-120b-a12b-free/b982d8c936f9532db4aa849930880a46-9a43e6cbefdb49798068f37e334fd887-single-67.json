@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de gasto público y financiación autonómica durante su gobierno en la Generalidad, colaborando tanto con gobiernos socialistas como con el PP en medidas que incluían ajustes presupuestarios y liberalizaciones económicas, lo que indica una posición intermedia entre la intervención fiscal para fines sociales y la neutralidad estricta, favoreciendo cierta flexibilidad en la política fiscal según el contexto de gobernabilidad.",
+      "justification_en": "The party supported public spending and autonomous financing during its governance in Catalonia, cooperating with both socialist and PP governments on measures including budget adjustments and economic liberalizations, indicating an intermediate position between fiscal intervention for social ends and strict neutrality, favoring fiscal flexibility according to governability contexts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

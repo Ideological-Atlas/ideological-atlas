@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0b661dacb304439e885940ed3a39f699": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y defiende políticas progresistas orientadas a la redistribución de la riqueza y la justicia social, lo que incluye una postura favorable a la tributación de herencias para reducir desigualdades, aunque no llega a abogar por su confiscación total. Su ideología socialdemócrata respalda medidas tributarias progresivas, pero dentro de un marco de reforma y no de abolición de la propiedad privada.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and supports progressive policies aimed at wealth redistribution and social justice, which includes a favorable stance on inheritance taxation to reduce inequalities, although it does not advocate for total confiscation. Its social-democratic ideology supports progressive tax measures, but within a framework of reform, not abolition of private property.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "2e4c266dc0f1438e8d0c6972ff5a2704": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoya la transparencia fiscal y la lucha contra el fraude, coherente con su posición socialdemócrata y proeuropea, aunque no se pronuncia explícitamente por la eliminación del dinero físico. Su afiliación a la Alianza Libre Europea y su participación en gobiernos de coalición reflejan un equilibrio entre control fiscal y respeto a derechos fundamentales, sin abrazar posturas extremos de trazabilidad total ni de privacidad absoluta.",
+      "justification_en": "The party supports fiscal transparency and the fight against fraud, consistent with its social-democratic and pro-European stance, although it does not explicitly advocate for the abolition of physical cash. Its membership in the European Free Alliance and participation in coalition governments reflect a balance between fiscal oversight and respect for fundamental rights, without embracing extreme positions of total traceability or absolute privacy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna respalda una tributación justa de los ingresos por alquiler como parte de su compromiso con la equidad fiscal y el financiamento de servicios públicos, especialmente en el ámbito de la vivienda. Su participación en gobiernos que han impulsado políticas de alquiler social y regulación del mercado inmobiliario indica una preferencia por un gravamen moderado, pero no nulo, evitando tanto la exención total como la imposición elevada.",
+      "justification_en": "Eusko Alkartasuna supports fair taxation of rental income as part of its commitment to fiscal equity and funding public services, especially in housing. Its participation in governments that have promoted social rental policies and housing market regulation indicates a preference for moderate taxation, neither zero nor high, avoiding both total exemption and elevated imposition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "59cc433959e443a09d05011242661886": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido defiende el mantenimiento y mejora del sistema de Concierto Económico en el País Vasco y el régimen foral en Navarra, oponiéndose a la igualdad fiscal jacobina que supondría la eliminación de los fueros. Su histórica defensa de las instituciones vascas y su participación en gobiernos que han negociado cupos y competencias fiscales reflejan un claro apoyo a la generalización del sistema de concierto como modelo de confederalismo fiscal.",
+      "justification_en": "The party defends the maintenance and improvement of the Economic Agreement in the Basque Country and the foral regime in Navarre, opposing Jacobin fiscal equality that would entail the abolition of fueros. Its historical defense of Basque institutions and participation in governments that have negotiated quotas and fiscal competencies reflect clear support for the generalization of the agreement system as a model of fiscal confederalism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "59ceb87dec2e447abdf25626e267a7a4": {
+      "value": -35,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna coopera con instituciones estatales y europeas en materia de lucha contra el fraude fiscal y apoya estándares de transparencia internacionales, pero dentro del respeto a la soberanía fiscal vasca y sin endorsar modelos extraterritoriales de persecución como el FATCA universal. Su posición busca un equilibrio entre cooperación y autonomía, rechazando tanto la persecución fiscal extraterritorial como la competencia fiscal desenfrenada.",
+      "justification_en": "Eusko Alkartasuna cooperates with state and European institutions on tax fraud prevention and supports international transparency standards, but within respect for Basque fiscal sovereignty and without endorsing extraterritorial persecution models like universal FATCA. Its position seeks a balance between cooperation and autonomy, rejecting both extraterritorial fiscal persecution and unbridled fiscal competition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "70d332a825b04f24873ce1853dbc242f": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido se opone a los regímenes de privilegio fiscal que benefician a residentes extranjeros sin contribuir proporcionalmente al territorio, alineado con su visión de justicia social y cohesión nacional. Aunque no ha emitido declaraciones explícitas sobre el estatus 'Non-Dom', su ideología socialdemócrata y su defensa de una tributación equitativa implican una postura crítica frente a paraísos fiscales internos, apoyando la limitación o abolición de tais privilegios.",
+      "justification_en": "The party opposes tax privilege regimes that benefit foreign residents without contributing proportionally to the territory, aligned with its vision of social justice and national cohesion. Although it has not issued explicit statements on the 'Non-Dom' status, its social-democratic ideology and defense of equitable taxation imply a critical stance toward internal tax havens, supporting the limitation or abolition of such privileges.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "768cad60f30e49538b8bd932698bf48a": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna no ha propuesto explícitamente un impuesto único sobre la tierra al estilo del georgismo, pero su apoyo a políticas de vivienda pública, lucha contra la especulación inmobiliaria y financiación de servicios sociales mediante tributación progresiva sugiere una apertura moderada a instrumentos que graven la propiedad inmobiliaria, sin llegar a apoyar la exención total de cargas tributarias sobre la propiedad.",
+      "justification_en": "Eusko Alkartasuna has not explicitly proposed a single land tax in the Georgist style, but its support for public housing policies, opposition to real estate speculation, and funding of social services through progressive taxation suggests moderate openness to instruments that tax real estate property, without supporting total exemption of tax burdens on property.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    },
+    "8855b1bd3be347ee9dc8d567dead6d38": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido rechaza el impuesto de capitación por su carácter regresivo y lesivo para la equidad, coherente con su ideología socialdemócrata. Prefiere tributos progresivos vinculados al valor catastral actual, como el IBI reformado, que gravan según la capacidad contributiva. Su participación en gobiernos que han mantenido y actualizado el sistema de contribuyentes locales refleja una clara preferencia por la progresividad en la tributación de la vivienda.",
+      "justification_en": "The party rejects the poll tax due to its regressive nature and harm to equity, consistent with its social-democratic ideology. It prefers progressive taxes linked to current cadastral value, such as a reformed IBI, that tax according to contributory capacity. Its participation in governments that have maintained and updated the local taxation system reflects a clear preference for progressivity in housing taxation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna"
+      ]
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "fdce6d6fa0ca5cd7ac09df6a456b063f",
+  "entity_uuid": "f2a5b236023c58a3933426cffc94217f",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": -4,
+      "margin_left": 27,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La formación sitúa la igualdad y la lucha contra la pobreza entre sus objetivos, pero el material no concreta ayudas culturales ni prioridades por edad. Ese compromiso social permite apenas inferir una inclinación leve hacia ampliar el acceso; la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The party lists equality and the fight against poverty among its aims, but the material does not specify cultural benefits or age-based priorities. That social commitment supports only a slight inference in favour of broader access; uncertainty remains substantial in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "El material no compara el gasto destinado a jóvenes con el destinado a pensionistas. La formación sí documenta objetivos de igualdad y solidaridad, pero esos rasgos no permiten deducir a qué grupo daría prioridad presupuestaria; por eso la posición queda centrada y con incertidumbre amplia.",
+      "justification_en": "The material does not compare spending for young people with spending for pensioners. The party does document aims of equality and solidarity, but those traits do not establish which group it would prioritise in the budget; the position therefore stays centred with broad uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "f89bf20d5bc04c69b97b489ff274767d": {
+      "value": -13,
+      "margin_left": 18,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "La lucha contra la desigualdad es un objetivo declarado, pero no consta una propuesta sobre prácticas laborales ni voluntariado corporativo. Ese compromiso permite inferir cierta afinidad con evitar relaciones laborales potencialmente abusivas, aunque la postura concreta y su alcance siguen sin estar documentados.",
+      "justification_en": "Fighting inequality is a stated aim, but no proposal on internships or corporate volunteering is provided. That commitment permits a limited inference in favour of preventing potentially exploitative work arrangements, though the party's specific position and its scope are not documented.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 1,
+      "margin_left": 31,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No se aporta una posición sobre vivienda pública, derecho a compra o alquiler social. Sus objetivos de igualdad y erradicación de la pobreza podrían ser compatibles con distintas fórmulas de vivienda, así que no permiten inclinar con fundamento la balanza hacia uno de los modelos.",
+      "justification_en": "No position on public housing, right to buy, or social rent is provided. The party's aims of equality and poverty eradication could fit several housing models, so they do not support a reasoned preference for either approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -2,
+      "margin_left": 30,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "El material no describe propuestas sobre propiedad, financiación o gestión de infraestructuras. La defensa de reglas fiscales y comerciales justas muestra interés por la regulación, pero no basta para inferir que prefiera la titularidad pública frente a peajes o gestión privada.",
+      "justification_en": "The material contains no proposals on infrastructure ownership, funding, or management. Support for fair fiscal and commercial rules shows an interest in regulation, but does not establish a preference for public ownership over tolls or private management.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 18,
+      "margin_left": 30,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La formación declara como objetivo combatir la degradación ambiental, pero no formula una política sobre liberalización del suelo. Ese compromiso sugiere cierta inclinación hacia proteger el territorio, sin sostener una regulación estricta; la falta de propuestas urbanísticas deja un margen considerable.",
+      "justification_en": "The party states that it aims to combat environmental degradation, but it offers no land liberalisation policy. That commitment suggests some inclination towards protecting land, without establishing support for strict controls; the absence of planning proposals leaves considerable uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 17,
+      "margin_left": 25,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "No consta una propuesta ferroviaria que compare alta velocidad con cercanías o media distancia. Su preocupación declarada por la degradación ambiental y la desigualdad permite inferir una preferencia moderada por servicios cotidianos de alcance social, aunque no acredita una prioridad de inversión concreta.",
+      "justification_en": "No railway proposal compares high speed with commuter or medium-distance services. The party's stated concern about environmental degradation and inequality permits a moderate inference in favour of everyday services with broad social reach, but does not document a specific investment priority.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 9,
+      "margin_left": 34,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "El material no se pronuncia sobre grandes proyectos ferroviarios ni sobre su cancelación. La preocupación por la degradación ambiental podría inclinar levemente hacia revisar proyectos de gran impacto, pero no hay datos sobre el proyecto citado ni sobre los criterios que aplicaría la formación.",
+      "justification_en": "The material takes no position on major railway projects or their cancellation. Concern about environmental degradation could imply a slight preference for reviewing projects with major impacts, but there is no evidence about the named project or the party's decision criteria.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": 13,
+      "margin_left": 28,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "La lucha contra la degradación ambiental es un objetivo declarado, pero no se detallan políticas de urbanismo. Ese rasgo permite inferir cierto apoyo a la planificación pública para limitar daños, sin sustentar una planificación absoluta ni descartar la libertad urbanística en otros ámbitos.",
+      "justification_en": "Combating environmental degradation is a stated aim, but no urban-planning policies are described. This trait permits some inference in favour of public planning to limit harm, without supporting absolute state planning or ruling out urban development freedoms in other areas.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "00fda851a8564fcfa8beca0be81c709f": {
+      "value": -29,
+      "margin_left": 24,
+      "margin_right": 37,
+      "provenance": "family",
+      "justification_es": "La erradicación de la pobreza y el aumento de la ayuda oficial al desarrollo son objetivos expresos, lo que apunta a un papel activo de los recursos públicos contra la pobreza. No consta apoyo a una renta universal en particular, así que la inferencia es favorable a la ayuda estatal, pero no extrema.",
+      "justification_en": "Eradicating poverty and increasing official development assistance are explicit aims, pointing to an active role for public resources in tackling poverty. No support for a universal income specifically is documented, so the inference favours state assistance without being an extreme one.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "2266c787ea9a476eba2a74c6548ab89d": {
+      "value": -3,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El material no aborda la propiedad privada ni propone abolirla o protegerla de forma absoluta. La defensa de reglas fiscales y comerciales justas no resuelve esa cuestión, por lo que los objetivos sociales de la formación no permiten inferir una posición concreta en este eje.",
+      "justification_en": "The material does not address private property or propose abolishing it or protecting it absolutely. Support for fair fiscal and commercial rules does not settle that question, so the party's social aims do not establish a concrete position on this axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": -4,
+      "margin_left": 29,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "No se incluyen propuestas sobre fijación salarial ni libertad del mercado laboral. La lucha contra la desigualdad podría ser compatible con diversas políticas de salarios, pero no basta para atribuir al partido una postura concreta sobre regulación o negociación laboral.",
+      "justification_en": "No proposals on wage setting or labour-market freedom are included. Fighting inequality could be compatible with several wage policies, but it is not enough to attribute a specific position on labour regulation or bargaining to the party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "7c9cb1a3f21c4254894425c9b866e35d": {
+      "value": 0,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "El material no menciona sindicatos, afiliación obligatoria ni su abolición. Aunque la igualdad figura entre los objetivos de la formación, ese principio no determina por sí solo su posición sobre la organización sindical; por ello no hay base para apartarse del centro.",
+      "justification_en": "The material does not mention unions, compulsory membership, or their abolition. Although equality is among the party's aims, that principle alone does not determine its position on union organisation; there is therefore no basis for moving away from the centre.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "a29fafe06ffd454ea513c48256bf2f1d": {
+      "value": -21,
+      "margin_left": 27,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La formación defiende aumentar la ayuda oficial al desarrollo y erradicar la pobreza, lo que respalda financiar actuaciones públicas con fines sociales. No propone subsidiarlo todo ni define un régimen general de subvenciones, así que la inclinación hacia el apoyo público es limitada.",
+      "justification_en": "The party supports increasing official development assistance and eradicating poverty, which favours funding public action for social purposes. It does not propose subsidising everything or define a general subsidy system, so the inclination towards public support is limited.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "a8c257ea768d430b800aff8b93588c26": {
+      "value": 0,
+      "margin_left": 33,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "No hay propuestas sobre moneda, banca o criptomonedas. La promoción de acuerdos globales y reglas fiscales justas no permite concluir si la formación prefiere un monopolio monetario estatal o una banca libre, por lo que la postura queda indeterminada.",
+      "justification_en": "There are no proposals on currency, banking, or cryptocurrencies. Promoting global agreements and fair fiscal rules does not show whether the party favours a state monetary monopoly or free banking, so its position remains undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "ac39e8bb3958481b9087339a9b044449": {
+      "value": -18,
+      "margin_left": 26,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La formación propone reglas fiscales y comerciales justas tanto dentro como fuera del país, lo que apunta a que los mercados deben estar sujetos a normas públicas. No defiende una economía dirigida, así que esa evidencia solo sostiene una preferencia moderada por la regulación frente al mercado sin restricciones.",
+      "justification_en": "The party proposes fair fiscal and commercial rules at both national and international levels, indicating that markets should operate under public rules. It does not advocate a planned economy, so this evidence supports only a moderate preference for regulation over an unrestricted market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "bdaf195a9d20476b8294ef499796833f": {
+      "value": -31,
+      "margin_left": 23,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "La formación pide reglas fiscales justas y más ayuda al desarrollo para combatir la pobreza y la desigualdad, lo que apunta a utilizar recursos públicos con fines redistributivos. El material no propone una redistribución total ni define tipos impositivos, por lo que la inclinación no es extrema.",
+      "justification_en": "The party calls for fair fiscal rules and increased development assistance to tackle poverty and inequality, pointing to the use of public resources for redistribution. The material does not propose total redistribution or specify tax rates, so the inclination is not extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -1,
+      "margin_left": 32,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "No consta una política de pleno empleo estatal ni una propuesta de abolir la función pública. Sus objetivos de lucha contra la pobreza y promoción de acuerdos globales no determinan el tamaño de la administración ni el papel del empleo público, así que la posición permanece centrada.",
+      "justification_en": "No policy for state-guaranteed full employment or proposal to abolish the civil service is provided. The party's aims of fighting poverty and promoting global agreements do not determine the size of government or the role of public employment, so the position remains centred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 26,
+      "margin_left": 29,
+      "margin_right": 22,
+      "provenance": "family",
+      "justification_es": "La formación promueve acuerdos globales y reglas comerciales justas en el ámbito nacional e internacional, lo que favorece el intercambio internacional regulado frente a la autarquía. No defiende una apertura sin condiciones, así que la posición se mantiene lejos del extremo de apertura total.",
+      "justification_en": "The party promotes global agreements and fair commercial rules at national and international levels, favouring regulated international exchange over autarky. It does not advocate unconditional openness, so the position remains well short of the total-openness extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "0eb5bd1d5de34698a11872f293e96600": {
+      "value": -7,
+      "margin_left": 31,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "La formación incluye la lucha contra la degradación ambiental entre sus objetivos, pero no se pronuncia sobre organismos modificados genéticamente ni sobre su cultivo. Ese compromiso permite una inferencia ambiental cautelosa, insuficiente para atribuirle apoyo a una prohibición general.",
+      "justification_en": "The party includes combating environmental degradation among its aims, but it takes no stated position on genetically modified organisms or their cultivation. That commitment permits a cautious environmental inference, insufficient to attribute support for a general ban.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "4952fdecbc93475db65883ecae95df31": {
+      "value": 13,
+      "margin_left": 31,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "La formación promueve acuerdos globales y reglas comerciales justas, sin defender la autosuficiencia agrícola ni abordar el abastecimiento de alimentos. Esa orientación internacional permite una inclinación leve hacia el intercambio, pero no demuestra apoyo a depender del mercado alimentario mundial.",
+      "justification_en": "The party promotes global agreements and fair commercial rules, without advocating agricultural self-sufficiency or addressing food supply. This international outlook permits a slight inclination towards exchange, but does not show support for dependence on the global food market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "4e514c3e7aa540c3b8f8174e3f219977": {
+      "value": -17,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La lucha contra la degradación ambiental es un objetivo declarado, pero no se aporta una posición sobre impuestos a la carne ni sobre subvenciones a su consumo. Ese compromiso puede inclinar hacia medidas ambientales, aunque no permite afirmar que la formación apoye este impuesto concreto.",
+      "justification_en": "Combating environmental degradation is a stated aim, but no position on meat taxes or subsidies for meat consumption is provided. That commitment may imply some support for environmental measures, though it does not establish that the party backs this specific tax.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "572ee84cc15a40928fcec53b0e4a5b1c": {
+      "value": -12,
+      "margin_left": 27,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "La propuesta de establecer reglas comerciales justas apunta a que la formación acepta cierta regulación del mercado, pero el material no trata los precios agrícolas en origen. Por ello cabe inferir una leve inclinación hacia proteger a quienes producen, con incertidumbre sobre la medida concreta.",
+      "justification_en": "The proposal for fair commercial rules indicates that the party accepts some market regulation, but the material does not address farm-gate prices. A slight inclination towards protecting producers can therefore be inferred, with uncertainty about the specific measure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    },
+    "60c47f2409774ee38d7ef0cd1eb9506b": {
+      "value": -27,
+      "margin_left": 24,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "La formación declara que busca combatir la degradación ambiental, lo que respalda condicionar la actividad económica a objetivos ambientales. No presenta una política agraria ni propone subvenciones agrícolas, así que la afinidad con ayudas condicionadas es una inferencia moderada y no una postura explícita.",
+      "justification_en": "The party states that it seeks to combat environmental degradation, supporting the idea that economic activity should meet environmental goals. It presents no agricultural policy or farm-subsidy proposal, so affinity with conditional support is a moderate inference rather than an explicit position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Por_un_Mundo_Más_Justo",
+        "https://en.wikipedia.org/wiki/For_a_Fairer_World"
+      ]
+    }
+  }
+}

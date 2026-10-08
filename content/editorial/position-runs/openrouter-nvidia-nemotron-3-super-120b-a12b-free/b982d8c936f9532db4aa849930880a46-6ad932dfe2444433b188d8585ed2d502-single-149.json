@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó medidas liberalizadoras y de control presupuestario durante los gobiernos de Felipe González y José María Aznar, lo que indica una inclinación hacia el productivismo moderado sin llegar a abrazar el productivismo sin restricciones. Esto se refleja en su colaboración para la adopción del euro y en acuerdos como el Pacto del Majestic, que incluyeron desarrollo de financiación autonómica y traspaso de competencias, equilibrando preocupaciones medioambientales con crecimiento económico. El margen izquierdo refleja su base nacionalista y alguna sensibilidad ecológica implícita en su discurso de articulación social transversal, mientras que el margen derecho reconoce la incertidumbre sobre su posición exacta en temas ambientales específicos debido a la falta de declaraciones explícitas sobre contaminación como delito mayor.",
+      "justification_en": "The party supported liberalizing and budget control measures during the Felipe González and José María Aznar governments, indicating a moderate inclination toward productivism without embracing unrestricted productivism. This is reflected in its cooperation for euro adoption and agreements like the Majestic Pact, which included development of autonomic financing and transfer of competencies, balancing environmental concerns with economic growth. The left margin reflects its nationalist base and some implicit ecological sensitivity in its transversal social articulation discourse, while the right margin acknowledges uncertainty about its exact position on specific environmental issues due to lack of explicit declarations on minimal pollution as a major crime.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

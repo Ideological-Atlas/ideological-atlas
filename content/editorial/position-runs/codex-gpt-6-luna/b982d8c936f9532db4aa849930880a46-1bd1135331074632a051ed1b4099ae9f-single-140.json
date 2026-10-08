@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": 0,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La fuente caracteriza a CDC como un partido nacionalista catalán y liberal, pero no documenta una postura sobre afiliación sindical obligatoria ni sobre la prohibición de los sindicatos. Su tradición liberal permite inferir una preferencia por la afiliación voluntaria, aunque deja incertidumbre amplia a ambos lados.",
+      "justification_en": "The source describes CDC as a Catalan nationalist and liberal party, but does not document a position on compulsory union membership or banning unions. Its liberal tradition supports an inference in favour of voluntary membership, while leaving substantial uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "profile_uuid": "ba8e127ed2255ff89678bd9c2e3eff56",
+  "entity_uuid": "e8b7f1c97f765bf49442780f709fa410",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -25,
+      "margin_left": 35,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Su galleguismo y su trayectoria al frente de la Xunta hacen plausible que favoreciera la presencia educativa del gallego junto al castellano, pero el material no documenta una postura suya sobre la obligatoriedad de clases en otra lengua. La incertidumbre es amplia y mayor hacia una política exclusivamente en idioma nacional.",
+      "justification_en": "His Galicianist outlook and time leading the Xunta make support for teaching in Galician alongside Spanish plausible, but the material does not document his position on requiring classes in another language. Uncertainty is broad, with greater room for a national-language-only position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": -42,
+      "margin_left": 40,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Su adscripción socialdemócrata permite inferir cierta aceptación de la financiación pública de las especialidades médicas, aunque las fuentes no describen propuestas suyas sobre subvenciones sanitarias concretas. El margen es amplio porque esa etiqueta no determina qué especialidades ni qué nivel de apoyo respaldaría.",
+      "justification_en": "His social democratic affiliation supports an inference that he would accept public funding for medical specialties, though the sources describe no specific healthcare subsidy proposals of his. The margin is broad because that affiliation does not determine which specialties or level of support he would endorse.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material lo identifica como socialdemócrata, pero no aporta declaraciones sobre vacunación obligatoria ni sobre libertad de elección médica. Esa familia política no basta para situarlo en uno de los polos, por lo que ambas direcciones conservan una incertidumbre extensa.",
+      "justification_en": "The material identifies him as a social democrat but offers no statements about mandatory vaccination or freedom of medical choice. That political family alone is not enough to place him toward either pole, so uncertainty remains extensive in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -68,
+      "margin_left": 25,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Su identidad socialdemócrata y su liderazgo de un gobierno autonómico de coalición hacen razonable inferir apoyo a un sistema de cobertura sanitaria universal. Las fuentes no precisan, sin embargo, su postura sobre la afiliación obligatoria ni el diseño del aseguramiento, de modo que queda margen hacia el seguro individual.",
+      "justification_en": "His social democratic identity and leadership of a regional coalition government make support for universal healthcare coverage a reasonable inference. The sources do not specify his position on compulsory enrolment or insurance design, leaving meaningful uncertainty toward individual voluntary insurance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -55,
+      "margin_left": 35,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "La socialdemocracia de su partido hace más probable que prefiriera limitar los pagos directos y preservar el acceso público a la atención sanitaria. No consta una propuesta suya sobre copagos, así que el margen permite tanto una posición más cercana a la atención gratuita como otra más favorable al copago amplio.",
+      "justification_en": "The social democratic tradition of his party makes it more likely that he would favour limiting direct charges and preserving public access to healthcare. No proposal of his on co-payments is documented, so the margin allows for views ranging from free care to broader patient charges.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -70,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Su trayectoria en el socialismo democrático respalda una inferencia favorable a una provisión sanitaria con un papel estatal importante. Las fuentes no acreditan que defendiera una gestión exclusivamente pública, por lo que el margen se extiende hacia modelos mixtos y, en menor medida, hacia el mercado.",
+      "justification_en": "His career in democratic socialism supports an inference in favour of healthcare provision with a substantial state role. The sources do not establish that he advocated exclusively public management, so the margin extends toward mixed arrangements and, to a lesser extent, market provision.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": 58,
+      "margin_left": 28,
+      "margin_right": 32,
+      "provenance": "documented",
+      "justification_es": "Se le describe expresamente como federalista y ejerció la presidencia de una comunidad autónoma, rasgos que respaldan una preferencia por repartir competencias sanitarias entre niveles territoriales. Ninguna fuente concreta su modelo de gestión sanitaria, así que no se justifica atribuirle descentralización total.",
+      "justification_en": "He is expressly described as a federalist and served as president of an autonomous community, supporting a preference for distributing healthcare authority across territorial levels. No source specifies his healthcare governance model, so total decentralisation cannot be attributed to him.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -60,
+      "margin_left": 30,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Su perfil socialdemócrata hace más probable que favoreciera la financiación sanitaria pública mediante impuestos generales frente a un sistema centrado en seguros sociales. El material no recoge una posición explícita sobre financiación, por lo que persiste una incertidumbre apreciable hacia el otro modelo.",
+      "justification_en": "His social democratic profile makes it more likely that he would favour public healthcare funding through general taxation over a system centred on social insurance. The material records no explicit funding position, leaving appreciable uncertainty toward the alternative model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "Su formación como economista y profesor no revela una postura sobre homeopatía ni sobre la exclusividad de la medicina basada en evidencia. Las fuentes tampoco registran declaraciones suyas sobre terapias alternativas, así que no hay base para inclinar la posición hacia ningún polo.",
+      "justification_en": "His training as an economist and professor does not reveal a position on homeopathy or exclusive reliance on evidence based medicine. The sources also record no statements by him on alternative therapies, so there is no basis for leaning toward either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material no aporta declaraciones ni propuestas suyas sobre patentes farmacéuticas o propiedad intelectual médica. Su adscripción socialdemócrata, por sí sola, no permite inferir con suficiente precisión una preferencia entre conservar patentes y abolirlas, por lo que la incertidumbre es amplia en ambos sentidos.",
+      "justification_en": "The material provides no statements or proposals by him on pharmaceutical patents or medical intellectual property. His social democratic affiliation alone does not support a sufficiently precise inference between retaining patents and abolishing them, so uncertainty is broad in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "fd512150af244da6b7fffdaf995db83e": {
+      "value": -62,
+      "margin_left": 30,
+      "margin_right": 38,
+      "provenance": "family",
+      "justification_es": "Su trayectoria socialdemócrata apunta a aceptar una responsabilidad pública sustancial en la organización sanitaria, frente a una privatización completa. No hay evidencia directa sobre su preferencia entre gestión exclusivamente pública y sistemas mixtos, así que el margen contempla alternativas de gestión compartida.",
+      "justification_en": "His social democratic career points toward accepting substantial public responsibility in healthcare organisation rather than complete privatisation. There is no direct evidence of his preference between exclusively public management and mixed systems, so the margin allows for shared management arrangements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "0b1be208be564ab595779acfbac89bb5": {
+      "value": 72,
+      "margin_left": 22,
+      "margin_right": 28,
+      "provenance": "family",
+      "justification_es": "Su trayectoria en un partido socialista democrático y en instituciones civiles respalda inferir una preferencia por la ley civil frente a la jurisdicción religiosa. Las fuentes no presentan declaraciones suyas sobre la relación entre religión y justicia, por lo que queda cierto margen hacia una posición menos marcada.",
+      "justification_en": "His career in a democratic socialist party and civil institutions supports an inference in favour of civil law over religious jurisdiction. The sources offer no statements by him on the relationship between religion and justice, leaving some room for a less pronounced position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "158f632ecae44451baf1a0e8e0e680e7": {
+      "value": -35,
+      "margin_left": 38,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "Sus trabajos académicos trataron el desarrollo gallego en el marco de la integración europea, lo que permite inferir apertura a marcos comunitarios compartidos. Eso no prueba que defendiera la supremacía jurídica europea o internacional, y deja espacio considerable para priorizar el derecho nacional.",
+      "justification_en": "His academic work addressed Galician development in the context of European integration, allowing an inference of openness to shared community frameworks. This does not prove that he supported European or international legal supremacy, leaving considerable room for prioritising national law.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "2624ca080c5e4a4b8bde9d8b7988ec64": {
+      "value": 70,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su vinculación con el socialismo democrático hace más probable una postura restrictiva ante el castigo penal extremo que una defensa de la pena de muerte extensiva. Ninguna fuente recoge una declaración suya sobre la pena capital, así que la inferencia admite incertidumbre significativa.",
+      "justification_en": "His association with democratic socialism makes a restrictive approach to extreme punishment more likely than support for an extensive death penalty. No source records a statement by him on capital punishment, so the inference carries significant uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "346faa8bf92b498ea123f36e15e5688d": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "Su federalismo y su interés académico por la integración europea no establecen qué postura habría adoptado sobre justicia universal o no injerencia soberana. El material no contiene declaraciones sobre persecución global de delitos, por lo que ambas direcciones permanecen abiertas.",
+      "justification_en": "His federalism and academic interest in European integration do not establish which position he would have taken on universal justice or sovereign non-interference. The material contains no statements on global prosecution of crimes, leaving both directions open.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "898be0f73e674c388659911278ca6ad6": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen su carrera académica, partidista y ejecutiva, pero no sus preferencias sobre jurados populares o jueces profesionales. Su ideología general no permite decidir esta cuestión institucional concreta, de modo que el margen es amplio a ambos lados.",
+      "justification_en": "The sources describe his academic, party and executive career but not his preferences on popular juries or professional judges. His general ideology does not settle this specific institutional question, so the margin is broad on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 0,
+      "margin_left": 58,
+      "margin_right": 58,
+      "provenance": "family",
+      "justification_es": "El material no documenta una opinión suya sobre precedentes vinculantes del Tribunal Supremo ni sobre la independencia interpretativa de cada juez. La trayectoria socialdemócrata no permite determinar esa preferencia técnica, por lo que no hay base para favorecer uno de los polos.",
+      "justification_en": "The material documents no view of his on binding Supreme Court precedent or the interpretive independence of individual judges. A social democratic career does not determine this technical preference, so there is no basis for favouring either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "aee8c68cf7f848969039a6bca59e2bb0": {
+      "value": 48,
+      "margin_left": 38,
+      "margin_right": 42,
+      "provenance": "family",
+      "justification_es": "Su adscripción socialdemócrata hace más plausible que aceptara un sistema judicial público común que la sustitución de tribunales por arbitrajes privados competitivos. Las fuentes no describen sus ideas sobre organización judicial, así que el margen admite variaciones importantes en esa inferencia.",
+      "justification_en": "His social democratic affiliation makes acceptance of a common public judicial system more plausible than replacing courts with competitive private arbitration. The sources do not describe his views on judicial organisation, so the margin allows substantial variation in this inference.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "b01bc545b08b48c5ae5676f8f8423f82": {
+      "value": 0,
+      "margin_left": 60,
+      "margin_right": 60,
+      "provenance": "family",
+      "justification_es": "No hay en el material declaraciones suyas sobre el derecho consuetudinario o la codificación legislativa. Su actividad como economista y político no permite inferir una preferencia concreta entre esos sistemas jurídicos, así que la incertidumbre se mantiene amplia y equilibrada.",
+      "justification_en": "The material contains no statements by him on customary law or legislative codification. His work as an economist and politician does not support a concrete preference between these legal systems, so uncertainty remains broad and balanced.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "b71c69a417024e57a857a00a4bdcabd7": {
+      "value": 55,
+      "margin_left": 35,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "Su identificación socialdemócrata permite inferir mayor afinidad con la reinserción que con la prisión permanente o la cadena perpetua. No consta una posición suya sobre penas máximas ni política penitenciaria, por lo que el margen permite una postura más punitiva o más abolicionista.",
+      "justification_en": "His social democratic identity allows an inference of greater affinity with rehabilitation than with permanent imprisonment or life sentences. No position of his on maximum sentences or prison policy is documented, so the margin allows for a more punitive or more abolitionist view.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "c2cb1ee9fd9f4b24834656ce5057a3bd": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "El material no indica si apoyaba la acusación popular o reservaba la acción penal a la fiscalía. Su afiliación política general no basta para resolver esta cuestión procesal, de modo que no hay una inclinación documentada y ambas direcciones mantienen incertidumbre.",
+      "justification_en": "The material does not indicate whether he supported popular prosecution or reserving criminal action to public prosecutors. His general political affiliation is not enough to resolve this procedural question, so there is no documented leaning and uncertainty remains in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "c5173a970598432e970201482da92929": {
+      "value": -72,
+      "margin_left": 23,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Su trayectoria como militante de izquierda y dirigente socialista democrático hace muy probable que defendiera el derecho de reunión y manifestación frente a una prohibición total. Las fuentes no recogen una declaración suya sobre límites concretos a las protestas, lo que deja un margen moderado.",
+      "justification_en": "His record as a left wing activist and democratic socialist leader makes it very likely that he would defend assembly and demonstration rights against a total ban. The sources record no statement by him on specific limits to protests, leaving a moderate margin.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "c5dfc6d162fb420088656bf92e26775a": {
+      "value": -20,
+      "margin_left": 45,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Su trayectoria como dirigente electo de un partido socialista permite considerar cierta inclinación al control democrático de instituciones públicas. Sin embargo, las fuentes no indican qué modelo apoyaba para el gobierno judicial, así que la inferencia es débil y el margen amplio hacia el autogobierno corporativo.",
+      "justification_en": "His career as an elected leader of a socialist party allows a modest inference of support for democratic oversight of public institutions. However, the sources do not indicate which model he favoured for judicial governance, so the inference is weak and uncertainty toward corporate self-government is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    },
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 0,
+      "margin_left": 55,
+      "margin_right": 55,
+      "provenance": "family",
+      "justification_es": "Las fuentes no expresan una preferencia suya sobre elegir jueces por sufragio universal o designarlos mediante el parlamento. Su actividad política no determina cuál de esos mecanismos habría preferido, por lo que la evidencia disponible no permite inclinarse hacia ninguno.",
+      "justification_en": "The sources express no preference of his on electing judges by universal suffrage or appointing them through parliament. His political activity does not determine which of these mechanisms he would have preferred, so the available evidence does not support leaning toward either one.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Emilio_Pérez_Touriño",
+        "https://en.wikipedia.org/wiki/Emilio_Pérez_Touriño"
+      ]
+    }
+  }
+}

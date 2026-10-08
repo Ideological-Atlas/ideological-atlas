@@ -1,0 +1,26 @@
+{
+  "entity_uuid": "832ae05bd3fb588da20fbd6f05448307",
+  "name": "Pedro Sánchez",
+  "reference": "Connected/832ae05bd3fb588da20fbd6f05448307-original.jpg",
+  "previous_path": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-transparent-v3.png",
+  "status": "generated",
+  "prompt": "Use case: stylized-concept. Asset: political encyclopedia figure silhouette for Atlas Ideológico. Create ONE Geométrico style illustration of Pedro Sánchez. Image 1 is ONLY an identity reference to identify his key traits; radically simplify it, do not reproduce photographic detail. Image 2 is ONLY website aesthetic context: clean editorial interface, restrained iconography, simple bold shapes and crisp outlines. Do not reproduce the interface. Geometric cut-paper silhouette built from a small number of large angular black and white planes. Chiselled polygonal jaw, nose and cheek, hair one angular black wedge. Restrict to about 12 broad graphic shapes, no tiny facets. Almost cubist simplification but readily recognizable. Mostly black silhouette, striking clean diagonals, no grey shading. Same framing for comparison: centered head-and-upper-shoulders bust, almost frontal view, head occupies about 60 percent of canvas height; simplified suit and tie, generous 10 percent transparent margin around whole bust. STRICT palette: flat solid black and flat opaque white, with transparent exterior. Real alpha transparency, not a white rectangle and not a drawn checkerboard. No gray gradients, NO photorealism, NO pencil shading, NO skin texture, NO pores, NO fine hair, NO fabric texture, NO intricate anatomy or tiny details. Must read as a graphic SILHOUETTE with recognizable key characteristics at small card size. No text, number, label, border, logo or background shape.",
+  "generated_source": "docs/brand/portrait-style-study/03-pedro-sanchez.png",
+  "validation": {
+    "mode": "RGBA",
+    "size": [
+      1105,
+      1423
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "sha256": "529ba31fa2423498d30096a6401e5c97fca0e1530b09e2cb5b8e4c5de7727fe1"
+  },
+  "path": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+  "tool": "built-in image_gen",
+  "style": "geometric",
+  "visual_review": "passed",
+  "reviewed_at": "2026-09-26"
+}

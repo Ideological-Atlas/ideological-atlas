@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "2e2a593422dd43c5ae1ab8ffea8a137a",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "0de03c224ff346f4b5a15582d2b9180f": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís promueve políticas de cohesión social y participación ciudadana, defendiendo servicios públicos universales y el fortalecimiento de los derechos civiles, lo que indica una preferencia por equilibrar responsabilidades colectivas con libertades individuales, sin llegar a extremos en ninguno de los polos.",
+      "justification_en": "Més-Compromís promotes social cohesion and citizen participation policies, defending universal public services and strengthening civil rights, indicating a preference for balancing collective responsibilities with individual liberties, without reaching extremes on either pole.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "2e12cca362b54ba49cceeaf9233b92f2": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende políticas de redistribución económica y justicia social, incluyendo medidas que limitan la concentración de riqueza familiar y favorecen mecanismos de herencia más equitativos, lo que sitúa su posición claramente hacia la herencia básica universal frente a la exclusiva privada.",
+      "justification_en": "The entity advocates for economic redistribution and social justice policies, including measures that limit the concentration of family wealth and favor more equitable inheritance mechanisms, placing its position clearly toward universal basic inheritance over exclusive private inheritance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "345ae3e0497c4edf9cd2540d12e141fc": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya medidas laborales progresistas que rechazan la precarización juvenil y defienden condiciones de trabajo dignas para todas las edades, oponiéndose a salarios mínimos reducidos para jóvenes y apostando por un salario mínimo interprofesional único y universal.",
+      "justification_en": "Més-Compromís supports progressive labor measures that reject youth precarization and defend dignified working conditions for all ages, opposing reduced minimum wages for youth and advocating for a single, universal interprofessional minimum wage.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "3d3f8cb0b16944888d7d839a46f2ccfe": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La formación respalda políticas educativas de equidad y acceso universal, considerando la deuda estudiantil como una carga injusta que debe ser aliviada mediante mecanismos públicos de condonación, especialmente para colectivos vulnerables, lo que refleja un fuerte apoyo a la condonación total de la deuda estudiantil.",
+      "justification_en": "The formation supports educational policies of equity and universal access, viewing student debt as an unjust burden that should be alleviated through public forgiveness mechanisms, especially for vulnerable groups, reflecting strong support for total student debt forgiveness.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    },
+    "6dd2a5bcaef84653a406748ee411208c": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís impulsa programas de movilidad educativa y cultural con financiación pública, como el apoyo al Erasmus y otras becas, considerando que la movilidad internacional debe ser accesible independientemente del poder adquisitivo, lo que indica una clara preferencia por la movilidad totalmente financiada frente a la autofinanciada.",
+      "justification_en": "Més-Compromís promotes educational and cultural mobility programs with public funding, such as support for Erasmus and other scholarships, considering that international mobility should be accessible regardless of purchasing power, indicating a clear preference for fully funded mobility over self-funded mobility.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "818e7026f4e043fb8099abde10e77227": {
+      "value": -55,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad apoya el acceso a la vivienda como derecho fundamental y promueve medidas de intervención pública para garantizar el alquiler y la compra a jóvenes, incluyendo avales y ayudas directas, rechazando modelos que exijan ahorro previo como requisito excluyente, lo que sitúa su posición cerca del polo de avales públicos al 100%.",
+      "justification_en": "The entity supports access to housing as a fundamental right and promotes public intervention measures to guarantee rental and purchase for youth, including guarantees and direct aid, rejecting models that require prior savings as an exclusionary requisite, placing its position near the pole of 100% public guarantees for youth housing.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "92f1a3a5f3c94e86ba6d6daa7ea90833": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís defiende políticas culturales públicas y accesibles, incluyendo iniciativas como el Bono Cultural Joven, para garantizar que la participación en la cultura no dependa de la edad ni del nivel de ingresos, lo que refleja una clara preferencia por el bono universal frente a la cultura sin subvenciones etarias.",
+      "justification_en": "Més-Compromís defends public and accessible cultural policies, including initiatives such as the Youth Cultural Bonus, to ensure that cultural participation does not depend on age or income level, reflecting a clear preference for the universal bonus over culture without age-based subsidies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "bb0d4263f49d4b48b65636aeef4ca333": {
+      "value": 20,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Aunque Més-Compromís valora políticas intergeneracionales y de bienestar social, su enfoque prioriza la equidad y el apoyo a colectivos en situación de vulnerabilidad, sin otorgar prioridad absoluta ni a la juventud ni a los pensionistas, lo que resulta en una posición ligeramente favorable a la juventud pero con amplio margen de incertidumbre hacia ambos polos.",
+      "justification_en": "Although Més-Compromís values intergenerational and social welfare policies, its approach prioritizes equity and support for vulnerable groups without giving absolute priority to either youth or pensioners, resulting in a slightly favorable position toward youth but with broad uncertainty toward both poles.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís"
+      ]
+    }
+  }
+}

@@ -19,7 +19,8 @@ function initialValues(resource: AdminResource, row?: Record<string, unknown>) {
   for (const field of resource.fields) {
     const current = row?.[field.name];
     if (current !== undefined && current !== null) {
-      values[field.name] = current;
+      values[field.name] =
+        field.name === 'wikipedia_urls' && typeof current === 'object' ? JSON.stringify(current, null, 2) : current;
     } else if (field.type === 'boolean') {
       values[field.name] = field.defaultValue ?? false;
     } else if (field.type === 'multiselect') {
@@ -55,7 +56,16 @@ function buildPayload(resource: AdminResource, values: Record<string, unknown>) 
           .filter(Boolean);
         break;
       default:
-        payload[field.name] = raw === '' ? null : raw;
+        if (field.name === 'wikipedia_urls') {
+          try {
+            const parsed = JSON.parse(String(raw ?? '{}'));
+            payload[field.name] = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+          } catch {
+            payload[field.name] = {};
+          }
+        } else {
+          payload[field.name] = raw === '' ? null : raw;
+        }
     }
   }
 

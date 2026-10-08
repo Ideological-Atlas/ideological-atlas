@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": -13,
+      "margin_left": 38,
+      "margin_right": 62,
+      "provenance": "family",
+      "justification_es": "Su perfil liberal y su apoyo documentado a medidas liberalizadoras permiten inferir una inclinación débil hacia la reserva fraccionaria, pero las fuentes no documentan una postura sobre reservas bancarias ni dinero seguro. Esa falta de evidencia deja amplio margen a ambos lados, especialmente hacia el coeficiente de caja total.",
+      "justification_en": "Its liberal profile and documented support for liberalising measures allow a weak inference in favour of fractional reserve banking, but the sources do not document a position on bank reserves or sound money. This lack of evidence leaves a wide margin on both sides, especially toward a full reserve ratio.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

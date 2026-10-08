@@ -25,6 +25,20 @@ from app.services.content_cache import Content
 RULE_PARTITION = "CONTENT#RULE"
 RULE_GSI = "CONTENT#RULE"
 
+_ENTITY_TYPE_BY_LEGACY_TYPE = {
+    "doctrina": "pensamiento",
+    "escuela": "pensamiento",
+    "corriente": "pensamiento",
+    "partido": "organizacion",
+    "movimiento": "movimiento",
+    "figura": "figura",
+    "régimen": "regimen",
+}
+
+
+def _entity_type(value: Any) -> str:
+    return _ENTITY_TYPE_BY_LEGACY_TYPE.get(str(value or "doctrina"), "pensamiento")
+
 
 def _now() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%S+00:00", time.gmtime())
@@ -211,6 +225,22 @@ def put_ideology(payload: dict[str, Any], ideology_uuid: str | None = None) -> d
         "background": payload.get("background"),
         "visible": bool(payload.get("visible", True)),
         "tipo": payload.get("tipo") or "doctrina",
+        "entity_type": payload.get("entity_type") or _entity_type(payload.get("tipo")),
+        "stage_label_es": payload.get("stage_label_es") or payload.get("epoca"),
+        "stage_label_en": payload.get("stage_label_en") or payload.get("epoca"),
+        "period_start": payload.get("period_start"),
+        "period_end": payload.get("period_end"),
+        "profile_status": payload.get("profile_status") or "borrador",
+        "wikidata_id": payload.get("wikidata_id"),
+        "wikipedia_urls": dict(payload.get("wikipedia_urls") or {}),
+        "image_alt_es": payload.get("image_alt_es") or payload.get("name_es"),
+        "image_alt_en": (
+            payload.get("image_alt_en") or payload.get("name_en") or payload.get("name_es")
+        ),
+        "image_source": payload.get("image_source"),
+        "image_credit": payload.get("image_credit"),
+        "image_license": payload.get("image_license"),
+        "image_is_editorial": bool(payload.get("image_is_editorial", True)),
         "alcance": payload.get("alcance") or "universal",
         "epoca": payload.get("epoca") or "moderna",
         "estado": payload.get("estado") or "vigente",
@@ -337,6 +367,8 @@ def put_axis_definition(
         "margin_left": margin_left,
         "margin_right": margin_right,
         "is_indifferent": bool(payload.get("is_indifferent", False)),
+        "justification_es": (existing or {}).get("justification_es"),
+        "justification_en": (existing or {}).get("justification_en"),
         "created": (existing or {}).get("created", now),
         "modified": now,
     }
@@ -364,6 +396,8 @@ def put_conditioner_definition(
         "ideology_uuid": ideology_uuid,
         "conditioner_uuid": conditioner_uuid,
         "answer": answer,
+        "justification_es": (existing or {}).get("justification_es"),
+        "justification_en": (existing or {}).get("justification_en"),
         "created": (existing or {}).get("created", now),
         "modified": now,
     }

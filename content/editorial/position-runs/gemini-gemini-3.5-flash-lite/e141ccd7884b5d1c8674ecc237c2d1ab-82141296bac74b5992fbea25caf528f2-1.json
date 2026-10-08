@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "74fe6dc293d744bc9321829896145a77": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza política de carácter nacionalista gallego y de izquierda, la organización se alinea históricamente con posturas críticas hacia las grandes estructuras de poder económico y la influencia de intereses privados en la política, lo que se traduce en una inclinación hacia la limitación o regulación estricta de la actividad de los grupos de presión. El margen de incertidumbre responde a que en los documentos programáticos y textos históricos proporcionados no se aborda de manera explícita y pormenorizada la prohibición total de los lobbies.",
+      "justification_en": "As a left-wing Galician nationalist political force, the organization historically aligns with critical stances toward major economic power structures and the influence of private interests in politics, translating into a leaning toward strict regulation or limitation of pressure groups. The margin of uncertainty accounts for the fact that the provided programmatic documents and historical texts do not explicitly and thoroughly address a total ban on lobbies.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "family",
+      "justification_es": "Enmarcado dentro de la izquierda nacionalista y vinculado a corrientes anticapitalistas y socialistas desde su fundación en la década de los ochenta, el partido defiende un modelo donde el sector público y el control democrático prevalezcan frente a la dependencia de aportaciones privadas. Por ello, rechaza implícitamente la primacía de los fondos privados para las organizaciones políticas, apostando firmemente por modelos de sostenimiento público y transparente. El margen refleja que la fuente oficial o material factual detalla su estructura de frente patriótico y coaliciones, pero no una tesis monográfica sobre la exclusividad de la vía pública en la financiación.",
+      "justification_en": "Framed within the nationalist left and linked to anti-capitalist and socialist currents since its founding in the eighties, the party defends a model where the public sector and democratic control prevail over dependence on private contributions. Therefore, it implicitly rejects the primacy of private funds for political organizations, firmly favoring public and transparent sustainability models. The margin reflects that the official source or factual material details its patriotic front structure and coalitions, but lacks a monograph on the exclusivity of public funding.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    }
+  }
+}

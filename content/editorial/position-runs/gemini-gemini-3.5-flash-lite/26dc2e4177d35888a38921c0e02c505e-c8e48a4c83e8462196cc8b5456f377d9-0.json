@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "d7076754119351a3a9f0484f7942ec62",
+  "entity_uuid": "26dc2e4177d35888a38921c0e02c505e",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -95,
+      "margin_left": 5,
+      "margin_right": 2,
+      "provenance": "documented",
+      "justification_es": "El partido define formalmente su identidad como feminista, republicana y laica, promoviendo de manera activa los derechos civiles y sociales avanzados frente a las posturas tradicionales y conservadoras, lo que justifica una posición sumamente alejada de la derecha en este eje cultural. El margen reducido refleja la claridad de sus estatutos sobre estas materias.",
+      "justification_en": "The party formally defines its identity as feminist, republican, and secular, actively promoting advanced civil and social rights against traditional and conservative stances, which justifies a position far removed from the right on this cultural axis. The narrow margin reflects the clarity of its statutes on these matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -98,
+      "margin_left": 2,
+      "margin_right": 2,
+      "provenance": "documented",
+      "justification_es": "Los estatutos y los documentos programáticos del partido abogan abiertamente por la superación del sistema capitalista y la construcción del socialismo, defendiendo un modelo de fuerte intervención y control público de la economía. El margen exiguo responde a la rotundidad de sus planteamientos económicos anticapitalistas.",
+      "justification_en": "The party's statutes and programmatic documents openly advocate for overcoming the capitalist system and building socialism, defending a model of strong public intervention and economic control. The small margin responds to the firmness of its anti-capitalist economic approaches.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "https://en.wikipedia.org/wiki/Communist_Party_of_Spain"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": -88,
+      "margin_left": 6,
+      "margin_right": 6,
+      "provenance": "documented",
+      "justification_es": "Como organización de inspiración comunista y leninista a lo largo de su historia, la formación prioriza la estructura centralizada y la disciplina de partido por encima de las corrientes autogestionarias o acráticas, apostando por el dirigismo político institucional y orgánico. El margen contempla la existencia de diversas sensibilidades en su seno a lo largo de los años.",
+      "justification_en": "As an organization of communist and Leninist inspiration throughout its history, the party prioritizes centralized structure and party discipline over self-management or acratic currents, opting for institutional and organic political dirigisme. The margin considers the existence of diverse sensitivities within it over the years.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Partido_Comunista_de_España",
+        "http://www.pce.es"
+      ]
+    }
+  }
+}

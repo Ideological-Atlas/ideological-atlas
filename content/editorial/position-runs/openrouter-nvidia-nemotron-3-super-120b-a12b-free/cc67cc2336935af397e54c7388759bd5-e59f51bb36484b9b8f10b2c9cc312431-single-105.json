@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c5173a970598432e970201482da92929": {
+      "value": 80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria apoyó la aplicación del artículo 155 en Cataluña, lo que indica una postura restrictiva frente a manifestaciones públicas vinculadas a procesos autonómicos o independentistas, aunque mantiene su defensa de vías institucionales y legales para la expresión política dentro del marco constitucional.",
+      "justification_en": "The Canarian Coalition supported the application of Article 155 in Catalonia, indicating a restrictive stance toward public demonstrations linked to autonomous or pro-independence processes, while maintaining its defense of institutional and legal avenues for political expression within the constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://www.wikidata.org/wiki/Q1104327"
+      ]
+    }
+  }
+}

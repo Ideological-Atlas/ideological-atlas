@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política unitaria del valencianismo progresista, de izquierdas, ecologista y feminista, lo que indica una posición favorable al pleno empleo estatal como parte de su enfoque progresista y de izquierdas, aunque sin llegar a extremos debido a su enfoque pragmático dentro de coaliciones como Compromís y Sumar, que priorizan acuerdos de gobierno sobre transformaciones estructurales radicales.",
+      "justification_en": "Més-Compromís defines itself as a unitary organization of progressive Valencianism, left-wing, ecologist and feminist, indicating a favorable stance toward state full employment as part of its progressive and left-wing approach, though not reaching extremes due to its pragmatic stance within coalitions like Compromís and Sumar, which prioritize governing agreements over radical structural transformations.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad promueve políticas ecologistas y feministas dentro de un marco de izquierdas, lo que sugiere una preferencia por la autarquía relativa en términos de soberanía alimentaria, energética y de cuidados, aunque su participación en coaliciones estatales y europeas como Sumar indica apertura a la cooperación interterritorial y europea, evitando posiciones extremas de cierre total.",
+      "justification_en": "The entity promotes ecologist and feminist policies within a left-wing framework, suggesting a preference for relative autarky in terms of food, energy and care sovereignty, although its participation in state and European coalitions like Sumar indicates openness to interterritorial and European cooperation, avoiding extreme positions of total closure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

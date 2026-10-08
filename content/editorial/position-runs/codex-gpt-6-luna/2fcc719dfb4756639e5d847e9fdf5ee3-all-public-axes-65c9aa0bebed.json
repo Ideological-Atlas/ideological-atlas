@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "8a0c09924bdd5920827bc94a0a9e951f",
+  "entity_uuid": "2fcc719dfb4756639e5d847e9fdf5ee3",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": -13,
+      "margin_left": 24,
+      "margin_right": 47,
+      "provenance": "family",
+      "justification_es": "La tradición de la Hermandad combina beneficencia, organización comunitaria y una visión de la familia orientada por la moral islámica; esos rasgos permiten inferir una inclinación leve hacia el apoyo familiar, pero no prueban que defendiera ayudas públicas específicas por nacimiento. La incertidumbre es amplia, sobre todo hacia la ausencia de tales ayudas.",
+      "justification_en": "The Brotherhood’s tradition combines charitable work, community organisation and a view of family guided by Islamic morality; these traits support a slight inference in favour of family assistance, but do not show that it advocated specific public birth benefits. Uncertainty is broad, especially toward the absence of such benefits.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muslim_Brotherhood",
+        "https://es.wikipedia.org/wiki/Hermanos_Musulmanes"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 3,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material describe activismo social, empresas y una aspiración de justicia social, pero no ofrece una postura sobre gravar los ingresos por alquiler. Esos rasgos permiten inferir como mucho una posición casi neutral, sin atribuirle una política tributaria declarada; la incertidumbre es amplia en ambas direcciones.",
+      "justification_en": "The material describes social activism, business enterprises and an aspiration toward social justice, but gives no position on taxing rental income. These traits support at most a nearly neutral inference, without attributing a stated tax policy to the organisation; uncertainty remains broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muslim_Brotherhood",
+        "https://es.wikipedia.org/wiki/Hermanos_Musulmanes"
+      ]
+    }
+  }
+}

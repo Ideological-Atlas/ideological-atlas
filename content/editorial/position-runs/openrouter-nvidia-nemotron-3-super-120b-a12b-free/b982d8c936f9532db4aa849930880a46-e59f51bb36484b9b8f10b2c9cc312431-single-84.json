@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "daa0b218bded4b0d9dc514f3092c5dcf": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya apoyó gobiernos tanto socialistas como del PP a nivel estatal, indicando una preferencia por acuerdos parlamentarios y negociados en lugar de mecanismos de elección directa como el sufragio universal para designar jueces. Esta postura refleja su enfoque de consenso y estabilidad institucional mediante pactos entre partidos, tal como se observa en su colaboración con el PSOE y el PP para formar gobiernos de coalición o de apoyo externo durante las décadas de los ochenta y noventa.",
+      "justification_en": "Democratic Convergence of Catalonia supported both socialist and PP governments at the state level, indicating a preference for parliamentary agreements and negotiated settlements over direct mechanisms like universal suffrage for appointing judges. This reflects its approach of consensus and institutional stability through party pacts, as seen in its cooperation with the PSOE and PP to form coalition or confidence-and-supply governments during the eighties and nineties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

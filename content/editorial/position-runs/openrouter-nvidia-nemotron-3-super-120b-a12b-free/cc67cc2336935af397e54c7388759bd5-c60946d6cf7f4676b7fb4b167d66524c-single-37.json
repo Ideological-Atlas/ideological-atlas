@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "621a6e51d245420884770100767239ea": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización de estructura federal y defiende la autonomía de Canarias dentro de España, rechazando el centralismo y abogando por más competencias y autogobierno para las islas, manteniendo lealtad a la Constitución y la monarquía española.",
+      "justification_en": "The Canarian Coalition defines itself as a federalist organization that advocates for greater autonomy of the Canary Islands within Spain, opposing centralism and supporting increased self-government while upholding the Spanish Constitution and monarchy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

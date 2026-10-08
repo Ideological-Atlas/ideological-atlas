@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material describe a Democracia Nacional como un partido de extrema derecha y nacionalista identitario, pero no aporta una postura sobre cobertura sanitaria obligatoria ni seguro individual. Esos rasgos políticos no permiten inferir de forma fiable su posición en este eje, por lo que la ubicación es neutral y el margen amplio.",
+      "justification_en": "The material describes National Democracy as a far-right, identitarian nationalist party, but gives no position on compulsory health coverage or individual insurance. Those political traits do not reliably establish its stance on this axis, so the placement is neutral and the uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

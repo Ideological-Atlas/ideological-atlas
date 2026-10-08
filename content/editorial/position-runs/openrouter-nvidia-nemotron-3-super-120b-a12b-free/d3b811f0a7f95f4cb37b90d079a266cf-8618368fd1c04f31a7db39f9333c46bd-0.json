@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "046839cdef894ad38f1ccf1f373db309": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un modelo económico de economía social de mercado, con intervención estatal para corregir fallos del mercado y promover cohesión social, rechazando tanto el laissez-faire absoluto como la planificación centralizada, como se refleja en su defensa de políticas mixtas durante los gobiernos de Suárez y en su membresía en la Internacional Liberal.",
+      "justification_en": "The CDS advocated a social market economy model, with state intervention to correct market failures and promote social cohesion, rejecting both absolute laissez-faire and centralized planning, as reflected in its support for mixed policies during Suárez’s governments and its membership in Liberal International.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "0b41f11d15234bc999b24985739d5b57": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS mantuvo una posición favorable a las pensiones públicas por reparto, considerando esencial la solidaridad intergeneracional y la protección social básica, tal como se desprende de su programa centrista y su alineación con partidos liberales europeos que defendían sistemas públicos de protección social.",
+      "justification_en": "The CDS maintained a favorable position toward public pay-as-you-go pensions, considering intergenerational solidarity and basic social protection essential, as inferred from its centrist programme and alignment with European liberal parties defending public social protection systems.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "0b64d6e65018459db3018b54e58c3dc3": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS respaldó el principio de solidaridad territorial mediante transferencias entre comunidades autónomas, pero también reconoció la necesidad de ciertos acuerdos económicos específicos, como se vio en su postura durante los gobiernos autonómicos de Canarias, donde buscó equilibrio entre cohesión y autonomía fiscal.",
+      "justification_en": "The CDS supported territorial solidarity through inter-autonomous transfers but also recognised the need for specific economic agreements, as seen in its stance during the Canarian autonomous governments, where it sought balance between cohesion and fiscal autonomy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "0c3b34b6b34945399be3b3726a3bbf8e": {
+      "value": -25,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía un sistema fiscal progresivo, con impuestos directos que gravaban más a los ingresos altos para financiar políticas de redistribución y gasto social, en línea con su ideología centrista y liberal-progresista, rechazando el flat tax como incompatible con la justicia social.",
+      "justification_en": "The CDS defended a progressive tax system, with direct taxes imposing higher burdens on high incomes to fund redistribution and social spending, in line with its centrist and liberal-progressive ideology, rejecting flat tax as incompatible with social justice.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "0c8163a32c6545c487d661950e6fa9bf": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El CDS apoyó la moneda fiduciaria y la política monetaria expansiva como instrumentos compatibles con la estabilidad económica y el crecimiento, alineándose con las políticas de los gobiernos democráticos de la época y rechazando el patrón oro como restrictivo y anticuado para una economía moderna.",
+      "justification_en": "The CDS supported fiat money and expansive monetary policy as compatible with economic stability and growth, aligning with the monetary policies of democratic governments of the era and rejecting the gold standard as restrictive and outdated for a modern economy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "0cab4fabae4d4659ac979f40483702b7": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS defendía el libre comercio dentro de marcos regulados y cooperación internacional, rechazando el autarquismo proteccionista, pero también expresó reservas frente a la desregulación total, favoreciendo un librecambismo justo y con cláusulas sociales, como se refleja en su participación en foros liberales europeos.",
+      "justification_en": "The CDS defended free trade within regulated frameworks and international cooperation, rejecting protectionist autarky, but also expressed reservations about total deregulation, favouring fair free trade with social clauses, as reflected in its participation in European liberal forums.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "103d20e6e7524043885ccb88cc4dae82": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS aceptó el sistema de reserva fraccionaria como estándar bancario moderno, confiando en la regulación financiera y el papel del Banco de España para garantizar la solvencia, sin abogar por el coeficiente del 100%, que consideraba innecesariamente restrictivo para el crédito y la inversión.",
+      "justification_en": "The CDS accepted fractional reserve banking as the modern banking standard, trusting financial regulation and the Bank of Spain to ensure solvency, without advocating for a 100% reserve ratio, which it viewed as unnecessarily restrictive for credit and investment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    },
+    "16cce38df81e4d0cb0f89b038b689da6": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El CDS se opuso al despido libre y apoyó medidas de protección al empleo, considerando necesario un equilibrio entre flexibilidad y seguridad laboral, tal como se refleja en su respaldo a reformas laborales moderadas durante los años ochenta y su rechazo a la deregulación total del mercado de trabajo.",
+      "justification_en": "The CDS opposed free dismissal and supported job protection measures, considering a balance between flexibility and job security necessary, as reflected in its support for moderate labour reforms during the 1980s and its rejection of total deregulation of the labour market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

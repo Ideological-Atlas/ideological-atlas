@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": 0,
+      "margin_left": 45,
+      "margin_right": 45,
+      "provenance": "family",
+      "justification_es": "El material la describe como un partido de extrema derecha y nacionalismo identitario, pero no documenta una postura sobre la monarquía. Esos rasgos no permiten inferir una preferencia clara entre el absolutismo y una monarquía simbólica; por eso la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The material describes it as a far-right, identitarian nationalist party, but documents no position on monarchy. Those traits do not support a clear inference between absolutism and a symbolic monarchy, so the position remains centred, with wide uncertainty in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Democracia_Nacional",
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

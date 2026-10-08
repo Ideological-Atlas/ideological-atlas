@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria se define como una organización nacionalista, autonomista, progresista y de estructura federal que defiende la autonomía de las islas dentro de España, la Constitución y la monarquía, rechazando la independencia. No existe en el material proporcionado información específica sobre su posición respecto a la divergencia regulatoria post-Brexit o la alineación dinámica con estándares industriales de la UE. Su enfoque histórico se centra en la autonomía canaria dentro del Estado español y en asuntos internos de gobernanza, sin referencias explícitas a políticas de estándares técnicos o regulatorios relacionados con el Brexit o la armonización normativa europea posterior a dicho evento.",
+      "justification_en": "The Canarian Coalition defines itself as a nationalist, autonomist, progressive, and federal organization defending Canarian autonomy within Spain, the Constitution, and the monarchy, while rejecting independence. The provided material contains no specific information regarding its stance on post-Brexit regulatory divergence or dynamic alignment with EU industrial standards. Its historical focus lies in Canarian autonomy within the Spanish state and internal governance matters, without explicit references to technical standards policies or regulatory harmonization related to Brexit or post-Brexit European normative alignment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "48bb08b6c0ee49229346c332d1eb30a7": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya mantuvo una posición moderada en materia laboral, apoyando políticas de consenso entre sindicatos y patronal durante su hegemonía en la Generalidad, como los acuerdos del Pacto del Majestic con el PP que incluían medidas de flexibilidad laboral pero sin llegar a la desregulación total, reflejando su carácter transversal y de centro-derecha pragmático.",
+      "justification_en": "Democratic Convergence of Catalonia held a moderate stance on labor policy, supporting consensus-based approaches between unions and employers during its hegemony in the Generalitat, such as the Majestic Pact with the PP, which included labor flexibility measures without full deregulation, reflecting its transversal and pragmatic centre-right character.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

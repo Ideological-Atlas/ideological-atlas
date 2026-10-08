@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "65026aae1102531aae1c0af7ea1e5f8d",
+  "entity_uuid": "ca3bb9edbabe5f80b776b2a81cf2ff33",
+  "section_uuid": "3eb20fb92d6e4f81abf7ea622f4d300d",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c8d9f8995090478cb37cac86e865fb3d": {
+      "value": -3,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "Durante los gabinetes encabezados por el Partido Popular, la gestión del sector público se centró en la reducción del gasto estatal y la privatización de diversas empresas públicas, si bien esto no implicó la supresión de las estructuras administrativas o funcionariales del Estado de bienestar. El margen de incertidumbre responde a que las políticas combinaron la contención del sector público con el mantenimiento del empleo en la función pública, evitando posiciones extremas en la materia. Las fuentes verificadas documentan la privatización de compañías estatales y el recorte de gastos durante sus mandatos.",
+      "justification_en": "During the cabinets led by the People's Party, public sector management focused on reducing state spending and privatizing various public companies, although this did not entail the abolition of the state's administrative or civil service structures. The margin of uncertainty reflects that policies combined public sector containment with the maintenance of civil service employment, avoiding extreme positions. Verified sources document the privatization of state companies and spending cuts during their terms.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    },
+    "ed0e38b06b7e44f5b5fed79f12b7591f": {
+      "value": 74,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El período se caracterizó por una marcada apertura económica y comercial, logrando cumplir los criterios para la incorporación a la eurozona mediante la liberalización de los mercados y la desregulación de la economía nacional. Asimismo, en el plano internacional se impulsó una política exterior de fuerte alineamiento occidental. El margen de confianza se debe a que, a pesar de la profunda apertura exterior y de mercado, persistieron ciertas regulaciones sectoriales heredadas. Las fuentes avalan la orientación aperturista y el cumplimiento de los criterios económicos europeos.",
+      "justification_en": "The period was characterized by marked economic and commercial openness, successfully meeting the criteria for incorporation into the eurozone through market liberalization and the deregulation of the national economy. Likewise, at the international level, a foreign policy of strong Western alignment was promoted. The confidence margin is due to the fact that, despite deep external and market openness, certain inherited sectoral regulations persisted. Sources support the aperturist orientation and compliance with European economic criteria.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gobierno_de_José_María_Aznar",
+        "https://en.wikipedia.org/wiki/José_María_Aznar"
+      ]
+    }
+  }
+}

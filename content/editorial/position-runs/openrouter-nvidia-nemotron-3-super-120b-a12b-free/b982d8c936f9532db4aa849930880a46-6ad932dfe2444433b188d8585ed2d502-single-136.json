@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "505267a8d925405a88489b690b7069b4": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El material indica que CDC apoyó las medidas liberalizadoras y de control presupuestario del Gobierno de José María Aznar, que permitieron la incorporación de España en la primera fase de adopción del euro. Además, colaboró tanto con los gobiernos socialistas (1982-1996) como con el PP (1996-2004) para formar gobierno, mostrando una disposición a acuerdos pragmáticos con fuerzas políticas diversas. Este apoyo a políticas de estabilidad económica y cooperación institucional sugiere una posición favorable hacia el desarrollo energético dentro de un marco de integración europea y liberalismo económico, sin llegar a posturas extremadamente favorables a la energía nuclear masiva, pero claramente alejada de una prohibición total.",
+      "justification_en": "The material states that CDC supported the liberalizing and budget control measures of José María Aznar's government, which enabled Spain's entry into the first phase of euro adoption. It also collaborated with both socialist governments (1982-1996) and the PP (1996-2004) to form government, showing a willingness to make pragmatic agreements with diverse political forces. This support for economic stability and institutional cooperation suggests a favorable stance toward energy development within a framework of European integration and economic liberalism, not reaching extreme pro-nuclear massiveness but clearly distant from a total nuclear ban.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

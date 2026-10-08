@@ -1,0 +1,113 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como una organización política de izquierdas, ecologista y feminista, lo que históricamente se ha asociado con posturas críticas hacia el militarismo y favorables a la defensa social y colectiva. Aunque no hay declaraciones explícitas sobre el servicio militar obligatorio, su ideología progresista y su participación en gobiernos de coalición con partidos como Podemos y Esquerra Unida, que han cuestionado la profesionalización del ejército y abogado por un modelo más social y menos belicista, permite inferir una preferencia por modelos que priorizan la cohesión social sobre la profesionalización voluntaria. El margen refleja incertidumbre por la ausencia de declaraciones directas sobre este tema específico.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecologist, and feminist organization, historically associated with critical stances toward militarism and support for social and collective defense. While there are no explicit statements on compulsory military service, its progressive ideology and participation in coalition governments with parties like Podemos and Esquerra Unida — which have questioned military professionalization and advocated for a more social, less bellicist model — allow inference of a preference for models prioritizing social cohesion over voluntary professionalization. The margin reflects uncertainty due to the absence of direct statements on this specific issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "555b4e9a864046ed991b5641dcd5ebea": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad se identifica con el ecologismo y el progresismo, corrientes que históricamente han rechazado la privatización de funciones militares y la externalización a empresas de seguridad privada (PMCs), considerando que ello debilita el control democrático y aumenta los riesgos de impunidad. Su participación en gobiernos autonómicos que han impulsado políticas de transparencia y control democrático sobre las instituciones, junto con su crítica a la militarización de la seguridad, permite inferir una fuerte oposición a la privatización de la defensa. El margen es estrecho por la coherencia ideológica documentada, aunque sin declaraciones explícitas sobre PMCs.",
+      "justification_en": "The entity identifies with ecologism and progressivism, currents that have historically rejected the privatization of military functions and outsourcing to private military companies (PMCs), viewing it as undermining democratic control and increasing impunity risks. Its participation in regional governments that have promoted transparency and democratic oversight of institutions, along with its criticism of the militarization of security, allows inference of strong opposition to defense privatization. The margin is narrow due to documented ideological coherence, though without explicit statements on PMCs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "5f0b0b2325c34b35acd6bfcf98f345f1": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís ha formado parte de gobiernos autonómicos que han defendido la soberanía territorial y la autonomía de la Comunidad Valenciana frente a injerencias externas, incluyendo militares. Su discurso valencianista progresista enfatiza la autodeterminación y la resistencia a estructuras de poder externas, lo que se interpreta como una preferencia por limitar la presencia de fuerzas extranjeras en su territorio. Sin embargo, como parte de coaliciones estatales y europeas (como Sumar), no ha abogado por una expulsión total, sino por una regulación estricta y soberana. El margen refleja esta tensión entre soberanía y cooperación internacional dentro de marcos multilaterales aceptados.",
+      "justification_en": "Més-Compromís has been part of regional governments that have defended territorial sovereignty and Valencian autonomy against external interference, including military. Its progressive Valencianist discourse emphasizes self-determination and resistance to external power structures, interpreted as a preference for limiting foreign military presence. However, as part of state and European coalitions (like Sumar), it has not advocated total expulsion but rather strict, sovereign regulation. The margin reflects this tension between sovereignty and international cooperation within accepted multilateral frameworks.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "71a1c1baa38a40d691938a4e6056b6bf": {
+      "value": -80,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como organización ecologista, feminista y de izquierdas, Més-Compromís ha mostrado consistentemente preocupación por las implicaciones éticas, humanas y ambientales de las tecnologías letales autónomas. Su participación en coaliciones que han apoyado iniciativas de desarme y control de armas, junto con su crítica generalizada a la militarización y la tecnificación de la violencia, permite inferir una fuerte oposición a los robots letales autónomos. Aunque no hay declaraciones explícitas sobre 'killer robots', su ideología prohíbe tecnologías que desconecten la violencia de la responsabilidad humana y democraticamente controlada. El margen izquierdo es pequeño por la fuerte alineación valorativa documentada.",
+      "justification_en": "As an ecologist, feminist, and left-wing organization, Més-Compromís has consistently shown concern over the ethical, human, and environmental implications of lethal autonomous weapons. Its participation in coalitions supporting disarmament and arms control initiatives, along with its broad criticism of militarization and the technologization of violence, allows inference of strong opposition to autonomous lethal robots. While there are no explicit statements on 'killer robots', its ideology prohibits technologies that disconnect violence from human and democratic responsibility. The left margin is small due to strong documented value alignment.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "89b207303f994df386b626010967374a": {
+      "value": -75,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se alinea con corrientes progresistas y ecologistas que han históricamente promovido el control estricto del comercio de armas, incluyendo embargos a regímenes autoritarios y zonas de conflicto. Su participación en gobiernos que han impulsado políticas de transparencia en defensa y su crítica a la industria armamentista como motor de violencia y desigualdad permiten inferir una fuerte oposición a las exportaciones sin restricciones. Aunque no hay declaraciones explícitas sobre un embargo total, su ideología rechaza la lucratividad de la guerra y apoya marcos internacionales de control. El margen izquierdo es mínimo por la coherencia ética y política documentada de su posicionamiento.",
+      "justification_en": "Més-Compromís aligns with progressive and ecologist currents that have historically promoted strict control over the arms trade, including embargoes on authoritarian regimes and conflict zones. Its participation in governments that have promoted defense transparency policies and its criticism of the arms industry as a driver of violence and inequality allow inference of strong opposition to unrestricted arms exports. While there are no explicit statements on a total embargo, its ideology rejects the profitability of war and supports international control frameworks. The left margin is minimal due to documented ethical and political coherence in its positioning.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad se define como ecologista y de izquierdas, corrientes que han históricamente vinculado el desarme nuclear con la supervivencia del planeta y la justicia global. Su participación en coaliciones como Sumar, que ha apoyado iniciativas de desarme unilateral y multilateral, junto con su rechazo a la lógica de disuasión como base de seguridad, permite inferir una fuerte posición a favor del desarme nuclear unilateral. Aunque no hay declaraciones explícitas sobre Trident, su marco ideológico considera las armas nucleares como incompatibles con la ecología, los derechos humanos y la paz sostenible. El margen izquierdo es mínimo por la fuerza de esta convicción ideológica documentada.",
+      "justification_en": "The entity defines itself as ecologist and left-wing, currents that have historically linked nuclear disarmament with planetary survival and global justice. Its participation in coalitions like Sumar, which has supported unilateral and multilateral disarmament initiatives, along with its rejection of deterrence as a security basis, allows inference of a strong position in favor of unilateral nuclear disarmament. While there are no explicit statements on Trident, its ideological framework considers nuclear weapons incompatible with ecology, human rights, and sustainable peace. The left margin is minimal due to the strength of this documented ideological conviction.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "9ae8d5aedd004cb9a4fc55896fafff33": {
+      "value": -40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís ha priorizado la defensa de derechos digitales, la privacidad y la soberanía tecnológica frente a prácticas de vigilancia y ciberofensiva que vulneren garantías democráticas. Aunque no hay declaraciones explícitas sobre 'hack-back' o ciberguerra ofensiva, su alineación con posiciones progresistas que critican la militarización del ciberespacio y abogan por enfoques defensivos, transparentes y sujetos a control parlamentario permite inferir una preferencia por la ciberdefensa pasiva sobre acciones preventivas o retaliativas. El margen amplio refleja la falta de pronunciamientos directos, pese a la coherencia con su enfoque en derechos y límites al poder ejecutivo.",
+      "justification_en": "Més-Compromís has prioritized digital rights, privacy, and technological sovereignty over surveillance and offensive cyber practices that undermine democratic guarantees. While there are no explicit statements on 'hack-back' or offensive cyberwarfare, its alignment with progressive positions that criticize the militarization of cyberspace and advocate for defensive, transparent, and parliamentarily controlled approaches allows inference of a preference for passive cyberdefense over preventive or retaliative actions. The wide margin reflects the lack of direct statements, despite coherence with its focus on rights and limits on executive power.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "9f6cdc883d7d47f2bb07cbfd6ea3e0dc": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La entidad ha formado parte de gobiernos que han impulsado reformas para armonizar la justicia militar con los estándares de derechos civiles, especialmente en lo concerniente a la responsabilidad por violaciones de derechos humanos. Su ideología progresista y su defensa del Estado de derecho como principio fundamental llevan a rechazar jurisdicciones especiales que puedan escapar al control civil ordinario. Aunque no hay declaraciones explícitas sobre el fuero militar, su participación en coaliciones que han apoyado la igualdad ante la ley y la supresión de privilegios jurisdiccionales permite inferir una preferencia por la sometimiento a la justicia civil ordinaria. El margen refleja la ausencia de pronunciamientos específicos, pese a la coherencia ideológica.",
+      "justification_en": "The entity has been part of governments that have promoted reforms to harmonize military justice with civil rights standards, especially regarding accountability for human rights violations. Its progressive ideology and defense of the rule of law as a fundamental principle lead to rejecting special jurisdictions that may escape ordinary civil control. While there are no explicit statements on military jurisdiction, its participation in coalitions that have supported equality before the law and the abolition of jurisdictional privileges allows inference of a preference for submission to ordinary civil justice. The margin reflects the absence of specific statements, despite ideological coherence.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "917c5247089f4f6cb51070e807f776cb": {
+      "value": 0,
+      "margin_left": 75,
+      "margin_right": 75,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen a CDC como un partido catalán nacionalista, liberal y transversal, pero no documentan una postura sobre el programa nuclear Trident ni sobre el desarme nuclear unilateral. Esos rasgos no permiten inferir una preferencia concreta en este eje; por ello, la posición queda en el centro, con amplio margen de incertidumbre hacia ambos polos.",
+      "justification_en": "The sources describe CDC as a Catalan nationalist, liberal and cross-spectrum party, but do not document a position on the Trident nuclear programme or unilateral nuclear disarmament. Those traits do not support a specific inference on this axis, so the position is centred, with wide uncertainty toward both poles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "735f1ff703385951b1b8509bc34db2e2",
+  "entity_uuid": "9d7f6d82c0655c4ab2756c78cbcf202b",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Compromís defiende firmemente la educación pública y sostiene posturas críticas con el modelo de financiación y apoyo a la escuela concertada en el ámbito de la Comunidad Valenciana, priorizando la red pública. El margen se debe a los matices tácticos en sus pactos de gobierno autonómico con otras fuerzas progresistas donde a veces se modulan los plazos de aplicación de estas políticas.",
+      "justification_en": "Compromís strongly defends public education and maintains critical positions regarding the funding and support of state-subsidized private schools in the Valencian Community, prioritizing the public network. The margin accounts for tactical nuances in regional government pacts with other progressive forces where implementation timelines may be modulated.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://en.wikipedia.org/wiki/Coalició_Compromís"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "La coalición fundamenta gran parte de su identidad política en la defensa y promoción del valenciano, abogando por su presencia vehicular y obligatoria en la enseñanza y en la administración pública autonómica frente al monolingüismo en castellano. El margen estrecho refleja la firmeza doctrinal explícita de sus partidos fundacionales en este ámbito lingüístico.",
+      "justification_en": "The coalition bases a major part of its political identity on the defense and promotion of the Valencian language, advocating for its vehicular and mandatory presence in education and regional public administration against Spanish monolingualism. The narrow margin reflects the explicit doctrinal firmness of its founding parties in this linguistic field.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Compromís_(coalición)",
+        "https://compromis.net"
+      ]
+    }
+  }
+}

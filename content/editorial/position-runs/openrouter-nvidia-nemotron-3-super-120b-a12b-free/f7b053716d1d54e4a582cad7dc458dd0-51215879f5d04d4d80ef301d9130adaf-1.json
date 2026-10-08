@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay evidencia documental explícita sobre la posición de Herri Batasuna respecto al turismo abolido o libre. Su ideología se centró en el independentismo vasco y el socialismo, sin referencias directas a políticas turísticas en las fuentes proporcionadas. Por tanto, se infiere una posición neutral basada en su línea política general de izquierda abertzale, que priorizó la autodeterminación y la justicia social sobre sectores específicos como el turismo.",
+      "justification_en": "There is no explicit documentary evidence regarding Herri Batasuna's stance on abolished vs free tourism. Their ideology focused on Basque independence and socialism, with no direct references to tourism policy in the provided sources. Therefore, a neutral position is inferred based on their general left-wing abertzale line, which prioritized self-determination and social justice over sector-specific issues like tourism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": -70,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un modelo de intervención estatal fuerte y control popular sobre los recursos, coherente con su orientación socialista y abertzale. Aunque no se menciona explícitamente el turismo, su rechazo a estructuras económicas dominadas por intereses externos y su apuesta por la autogestión sugieren una preferencia por garantías legales reforzadas frente a acuerdos contractuales privados, especialmente en contextos de soberanía nacional. El margen refleja que la evidencia es indirecta pero coherente con su ideología.",
+      "justification_en": "Herri Batasuna advocated for strong state intervention and popular control over resources, consistent with its socialist and abertzale orientation. While tourism is not explicitly mentioned, their rejection of economically dominant external structures and preference for self-management suggest a preference for reinforced legal guarantees over private contractual agreements, particularly in contexts of national sovereignty. The margin reflects that the evidence is indirect but ideologically coherent.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": -60,
+      "margin_left": 25,
+      "margin_right": 35,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna tenía una visión crítica del capitalismo y de la integración en estructuras económicas externas, como demostró su oposición al Tratado de Maastricht y su defensa de una economía vasca autónoma y socialista. Aunque no se habla explícitamente de desmantelar el turismo, su enfoque hacia la reindustrialización bajo control popular y su desconfianza en el sector servicios dominado por intereses externos apoyan una posición que favorece transformar sectores económicos, incluido el turismo, hacia objetivos productivos y soberanos. El margen refleja inferencia basada en su modelo económico general.",
+      "justification_en": "Herri Batasuna held a critical view of capitalism and external economic integration, as shown by its opposition to the Maastricht Treaty and advocacy for an autonomous, socialist Basque economy. While tourism is not explicitly discussed, their focus on popular-controlled reindustrialization and skepticism toward service sectors dominated by external interests support a position favoring the transformation of economic sectors, including tourism, toward productive and sovereign objectives. The margin reflects inference based on their general economic model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

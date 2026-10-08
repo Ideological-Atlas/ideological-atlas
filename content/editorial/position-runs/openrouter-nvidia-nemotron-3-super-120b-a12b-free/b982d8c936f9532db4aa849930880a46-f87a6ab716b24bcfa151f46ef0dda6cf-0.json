@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f87a6ab716b24bcfa151f46ef0dda6cf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b718705fd9d141bba2305147a410e471": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya defendió principios liberales que incluían la libertad de expresión como pilar fundamental de la democracia, especialmente durante la transición española, aunque sin llegar a posturas absolutistas que permitieran expresiones de odio sin límites. Su ideología inicial como partido transversal y su apoyo a acuerdos de gobierno con fuerzas tanto de izquierda como de derecha reflejan una defensa equilibrada pero inclinada hacia la libertad de expresión, dentro del marco constitucional.",
+      "justification_en": "Democratic Convergence of Catalonia upheld liberal principles that included freedom of expression as a cornerstone of democracy, particularly during the Spanish transition, though without adopting absolutist stances permitting hate speech without limits. Its initial ideology as a catch-all party and its support for government agreements with both left- and right-wing forces reflect a balanced but liberty-leaning stance on free expression, within the constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b7f5505cc6f048ab940812ce81f4a7e8": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mantuvo una postura liberal en materia económica y social, oponiéndose a prohibiciones estatales que limitaran libertades individuales sin justificación clara de salud pública. Aunque no se pronunció explícitamente a favor del libre consumo de tabaco, su ideología liberal y su historial de apoyo a medidas de desregulación y autonomía individual sugieren una inclinación hacia la tolerancia frente a restricciones estatales en este ámbito, sin llegar a abogar por un mercado totalmente desregulado.",
+      "justification_en": "The party maintained a liberal stance on economic and social issues, opposing state bans that restricted individual freedoms without clear public health justification. While it did not explicitly advocate for free tobacco consumption, its liberal ideology and record of supporting deregulation and individual autonomy suggest a tendency toward tolerance of state restrictions in this area, without endorsing a completely unregulated market.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "bf579ec7872241d28b59475f98b1b95e": {
+      "value": -40,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Convergència Democràtica de Catalunya mantuvo una posición liberal en cuestiones de política social, oponiéndose al prohibicionismo punitivo y abogando por enfoques basados en la reducción de daños y la autonomía personal. Su ideología liberal y su historial de apoyo a políticas de apertura y despenalización en diversos ámbitos reflejan una preferencia por la regulación sobre la prohibición estrictamente punitiva, aunque sin llegar a defender la legalización comercial de todas las sustancias.",
+      "justification_en": "Democratic Convergence of Catalonia held a liberal position on social policy, opposing punitive prohibitionism and advocating for harm reduction and personal autonomy approaches. Its liberal ideology and record of supporting liberalization and decriminalization policies in various areas reflect a preference for regulation over strictly punitive prohibition, without endorsing the commercial legalization of all substances.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

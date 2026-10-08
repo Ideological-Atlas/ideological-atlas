@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2d180502b2254e6ab73b32dc6cc73562": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definió como organización de izquierda abertzale y socialista, apoyando políticas de redistribución y gasto público en servicios sociales, lo que incluye una postura favorable a la subvención de especialidades médicas como parte de su compromiso con la igualdad y el acceso universal a la salud.",
+      "justification_en": "Herri Batasuna defined itself as a left-wing abertzale and socialist organization, supporting redistribution and public spending on social services, which includes a favorable stance on subsidizing medical specialties as part of its commitment to equality and universal healthcare access.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "3a1ef8333b7540de95a8a062f36801ad": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Como partido de izquierda con enfoque en la salud colectiva y la prevención comunitaria, Herri Batasuna tended a apoyar medidas de salud pública impulsadas por el Estado, incluyendo la vacunación obligatoria en contextos de riesgo epidemiológico, como parte de su visión de medicina socializada y protección popular.",
+      "justification_en": "As a left-wing party focused on collective health and community prevention, Herri Batasuna tended to support state-led public health measures, including mandatory vaccination in epidemiological risk contexts, aligned with its vision of socialized medicine and popular protection.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "4d10cdab2ad14f7f8825b76c2fbb6274": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un modelo de sanidad pública, universal y gratuita, gestionada por el Estado, en contraste con los seguros privados o voluntarios, como parte de su plataforma socialista y abertzale de igualdad en el acceso a servicios básicos.",
+      "justification_en": "Herri Batasuna defended a public, universal, and free healthcare model managed by the State, in contrast to private or voluntary insurance, as part of its socialist and abertzale platform of equality in access to basic services.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": -75,
+      "margin_left": 5,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido rechazó el copago en la sanidad pública como medida contraria a sus principios de igualdad y acceso universal, considerando que las barreras económicas afectan desproporcionadamente a las clases trabajadoras, en línea con su ideología socialista.",
+      "justification_en": "The party rejected copayment in public healthcare as contrary to its principles of equality and universal access, considering that economic barriers disproportionately affect the working classes, in line with its socialist ideology.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "90252953099b4ec78cb1dc815c53c1ac": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna abogaba explícitamente por la medicina socializada, con gestión y provisión estatal completa, como elemento central de su programa político, opuesto firmemente a cualquier modelo de mercado libre en sanidad, considerando que la salud es un derecho, no una mercancía.",
+      "justification_en": "Herri Batasuna explicitly advocated for socialized medicine with full state management and provision as a central element of its political program, firmly opposed to any free-market model in healthcare, considering health a right, not a commodity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "9b1058035eac446286dae54cefbe13c1": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Aunque favorecía un papel fuerte del Estado en sanidad, Herri Batasuna también respaldaba ciertos grados de gestión comunitaria y participación local, especialmente en el contexto vasco, lo que impide ubicarlo en una posición de centralización absoluta, pese a su preferencia por la coordinación estatal.",
+      "justification_en": "Although it favored a strong state role in health, Herri Batasuna also supported certain degrees of community management and local participation, especially in the Basque context, preventing placement at absolute centralization, despite its preference for state coordination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "El partido respaldaba la financiación de la sanidad mediante impuestos generales progresivos, rechazando los sistemas de seguros sociales tipo Bismarck por considerarlos fragmentadores y menos equitativos, al vincular el acceso a la salud con el empleo o las contribuciones individuales.",
+      "justification_en": "The party supported funding healthcare through progressive general taxes, rejecting Bismarck-style social insurance systems as fragmentary and less equitable, since they tie health access to employment or individual contributions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No hay evidencia documental explícita sobre la postura de Herri Batasuna respecto a terapias alternativas o homeopatía. Sin embargo, su afiliación a la izquierda abertzale y su escepticismo hacia instituciones científicas estatales españolas permiten inferir una apertura relativa a conocimientos populares o tradicionales, sin llegar a rechazar la evidencia científica como único válido.",
+      "justification_en": "There is no explicit documentary evidence on Herri Batasuna's stance regarding alternative therapies or homeopathy. However, its affiliation with the left-wing abertzale movement and its skepticism toward Spanish state scientific institutions allow inferring a relative openness to popular or traditional knowledge, without rejecting scientific evidence as the sole valid basis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

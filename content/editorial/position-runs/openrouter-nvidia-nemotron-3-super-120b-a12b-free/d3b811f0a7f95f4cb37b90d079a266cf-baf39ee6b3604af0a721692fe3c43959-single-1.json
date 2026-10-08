@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ef6d179aabcc5f19bdddd6dd201da934",
+  "entity_uuid": "d3b811f0a7f95f4cb37b90d079a266cf",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "39f74610e713487ab416996dd7e21ec3": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El CDS fue un partido centrista y liberal sin posicionamiento explícito documentado sobre la tauromaquia en el material proporcionado. Su ideología moderada y su enfoque en la equidistancia entre PSOE y PP sugieren una postura neutral o pragmática, pero no hay menciones a políticas, declaraciones o votos relacionados con la tauromaquia que permitan determinar una inclinación específica hacia el fomento o la abolición.",
+      "justification_en": "The CDS was a centrist and liberal party with no explicit documented stance on bullfighting in the provided material. Its moderate ideology and focus on equidistance between PSOE and PP suggest a neutral or pragmatic position, but there are no mentions of policies, declarations, or votes related to bullfighting that would allow determining a specific inclination toward promotion or abolition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social",
+        "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+      ]
+    }
+  }
+}

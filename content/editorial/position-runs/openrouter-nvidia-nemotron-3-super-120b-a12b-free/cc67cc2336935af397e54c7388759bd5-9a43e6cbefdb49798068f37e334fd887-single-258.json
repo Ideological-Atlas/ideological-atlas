@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido una posición moderada respecto a la tributación, apoyando políticas fiscales equilibradas que neither gravamen elevado ni exención total, como parte de su enfoque progresista y pragmático en la gestión de recursos autonómicos, sin promover aumentos significativos ni exenciones amplias en el alquiler.",
+      "justification_en": "The Canarian Coalition has maintained a moderate stance on taxation, supporting balanced fiscal policies that neither impose high taxes nor grant full exemptions, consistent with its progressive and pragmatic approach to managing regional resources, without advocating significant increases or broad exemptions in rental income.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

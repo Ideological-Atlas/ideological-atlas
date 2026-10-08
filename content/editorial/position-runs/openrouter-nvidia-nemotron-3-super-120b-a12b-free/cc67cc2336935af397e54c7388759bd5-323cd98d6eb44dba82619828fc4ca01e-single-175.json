@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende un modelo de gestión territorial basado en la descentralización y el autogobierno insular, lo que implica una preferencia por soluciones adaptadas a las realidades locales frente a una planificación estatal rígida. Aunque respeta el marco constitucional y colabora con instituciones estatales, su enfoque favorece la autonomía en la gestión de recursos y políticas territoriales, lo que se alinea con una visión más flexible del urbanismo. La evidencia muestra su defensa de competencias propias y su crítica a la uniformidad estatal en la gestión insular.",
+      "justification_en": "The Canarian Coalition advocates for a territorial management model based on decentralization and insular self-government, reflecting a preference for locally adapted solutions over rigid state planning. While respecting the constitutional framework and collaborating with state institutions, its approach favors autonomy in resource and territorial management, aligning with a more flexible vision of urbanism. The evidence shows its defense of own competences and criticism of state uniformity in insular governance.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "624e8ce7455d4ae89edbf241a2daf0f6",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 52,
+      "provenance": "family",
+      "justification_es": "El material describe a CDC como una formación liberal y nacionalista, transversal y capaz de agrupar sectores de izquierda y derecha, pero no documenta su postura sobre la protección jurídica frente a la violencia de pareja. Esos rasgos no permiten inferir una preferencia concreta; por ello la posición queda centrada y el margen es amplio.",
+      "justification_en": "The material describes CDC as a liberal, nationalist and broad-tent party able to bring together left- and right-wing sectors, but it does not document its position on legal protection against intimate partner violence. Those traits do not support a specific inference, so the position is centred and the uncertainty margin is wide.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

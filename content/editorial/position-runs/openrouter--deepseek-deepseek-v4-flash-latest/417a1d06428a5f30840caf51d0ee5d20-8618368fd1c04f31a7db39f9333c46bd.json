@@ -1,0 +1,11 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {},
+  "problems": [
+    "0:provenance,digits_es,digits_en,sources; 1:provenance,sources; missing_2; missing_3; missing_4; missing_5; missing_6; missing_7"
+  ]
+}

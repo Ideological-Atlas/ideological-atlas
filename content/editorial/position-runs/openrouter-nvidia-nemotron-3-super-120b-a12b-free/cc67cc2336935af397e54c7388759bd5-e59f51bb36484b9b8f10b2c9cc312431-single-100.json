@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "9b8c8abb79484a15a57ca6ffe77e8383": {
+      "value": 20,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha defendido la Constitución española y la unidad de España, rechazando la independencia, lo que indica una preferencia por un marco constitucional unificado que limite interpretaciones judiciales divergentes. Sin embargo, su defensa de la autonomía y el autogobierno dentro de España muestra cierto respeto por la diversidad normativa y la interpretación contextual de las competencias, sin llegar a exigir una judicialidad totalmente independiente. Esta posición equilibrada se refleja en su apoyo a la aplicación del artículo 155 en Cataluña, considerando que defiende el orden constitucional pero desde una perspectiva de diálogo y adaptación territorial.",
+      "justification_en": "Canarian Coalition has defended the Spanish Constitution and the unity of Spain, rejecting independence, indicating a preference for a unified constitutional framework that limits divergent judicial interpretations. However, its defense of autonomy and self-government within Spain shows some respect for normative diversity and contextual interpretation of competences, without demanding a fully independent judiciary. This balanced position is reflected in its support for the application of Article 155 in Catalonia, considering that it defends the constitutional order but from a perspective of dialogue and territorial adaptation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

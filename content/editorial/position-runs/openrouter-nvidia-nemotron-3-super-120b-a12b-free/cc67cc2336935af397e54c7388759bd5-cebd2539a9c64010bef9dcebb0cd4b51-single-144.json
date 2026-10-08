@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13227616f348466883f795721335bae4": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la descentralización política y el derecho de autogobierno para gestionar los recursos de Canarias, lo que implica una posición favorable a la autonomía curricular de los centros educativos frente a un currículo único centralizado. Esto se deriva de su ideología autonomista y federal, que prioriza la gestión insular de competencias, incluyendo la educación, dentro del marco constitucional español. La evidencia muestra que el partido promueve la adaptación de políticas a las realidades específicas de cada isla, lo que respalda una preferencia por mayor libertad curricular en los centros, aunque sin llegar al extremo total debido a su compromiso con la cohesión nacional y europea.",
+      "justification_en": "Canarian Coalition advocates for political decentralization and the right to self-government to manage Canarian resources, implying support for curricular autonomy of schools over a single centralized curriculum. This stems from its autonomist and federal ideology, which prioritizes insular management of competencies, including education, within the Spanish constitutional framework. Evidence shows the party promotes policy adaptation to each island’s specific realities, supporting greater curricular freedom in schools, though not to the extreme due to its commitment to national and European cohesion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

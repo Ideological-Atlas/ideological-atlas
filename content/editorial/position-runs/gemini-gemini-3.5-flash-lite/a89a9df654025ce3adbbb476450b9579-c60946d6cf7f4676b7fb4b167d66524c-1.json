@@ -1,0 +1,58 @@
+{
+  "profile_uuid": "c0952b2fbcd45f0b9309c70a44eb26cf",
+  "entity_uuid": "a89a9df654025ce3adbbb476450b9579",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "La entidad se caracteriza por un profundo funcionamiento asambleario y descentralizado, basado en asambleas locales y territoriales que eligen de forma colegiada a sus órganos de decisión, como el consejo político y el secretariado nacional. Este modelo rechaza la concentración de poder en figuras individuales, priorizando la acción colectiva y la base participativa frente al liderazgo personalista. El margen se fija en cero debido a la absoluta claridad documental sobre su estructura asamblearia.",
+      "justification_en": "The entity is characterized by a deeply assembly-based and decentralized functioning, based on local and territorial assemblies that collegially elect their decision-making bodies, such as the political council and the national secretariat. This model rejects the concentration of power in individual figures, prioritizing collective action and a participatory base over personalistic leadership. The margin is set to zero due to the absolute documentary clarity regarding its assembly structure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    },
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "La formación se define desde sus orígenes por una adscripción a la izquierda independentista, con un marcado carácter laico, republicano y anticapitalista, sin mantener vínculo alguno con estructuras religiosas institucionales. Su programa político y su actuación pública se centran exclusivamente en reivindicaciones sociales y territoriales seculares, situándose en una posición de total desconexión institucional con respecto al papado de Roma. El margen se establece en cero por la contundencia de su laicismo.",
+      "justification_en": "The political formation has defined itself since its origins through an adherence to the independentist left, with a marked secular, republican, and anti-capitalist character, maintaining no ties whatsoever with institutional religious structures. Its political program and public action focus exclusively on secular social and territorial demands, placing it in a position of total institutional disconnection regarding the papacy of Rome. The margin is set to zero due to the strength of its secularism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "http://www.cup.cat"
+      ]
+    },
+    "def30d0d8eed4d30928e7aaf565eb628": {
+      "value": -100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "El eje fundamental de la organización es la defensa activa de la independencia de Cataluña y de los denominados Países Catalanes, abogando explícitamente por el derecho de autodeterminación y la ruptura con el Estado español. Su actividad política gira en torno al secesionismo y no reconoce la legitimidad institucional ni del Estado ni de la monarquía española. El margen se anula dada la inequívoca y constante postura independentista recogida en todos los documentos de la organización.",
+      "justification_en": "The fundamental axis of the organization is the active defense of the independence of Catalonia and the so-called Catalan Countries, explicitly advocating for the right to self-determination and a break with the Spanish State. Its political activity revolves around secessionism and it does not recognize the institutional legitimacy of either the Spanish State or the monarchy. The margin is nullified given the unequivocal and constant independentist stance reflected in all the organization's documents.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy",
+        "http://www.cup.cat"
+      ]
+    },
+    "e564476fdc4f41e3a7ad37e3c72fa0d2": {
+      "value": -100,
+      "margin_left": 0,
+      "margin_right": 0,
+      "provenance": "documented",
+      "justification_es": "La entidad se declara abiertamente republicana y no reconoce a la monarquía española, a la que combate políticamente en su programa junto con el Estado español. Su modelo institucional propugna una república independiente y socialista, rechazando por completo cualquier forma de monarquía, ya sea absoluta o simbólica. El margen es cero al constatar la oposición radical y explícita de la formación hacia la institución monárquica en todo su material histórico.",
+      "justification_en": "The entity openly declares itself republican and does not recognize the Spanish monarchy, which it fights politically in its program alongside the Spanish State. Its institutional model advocates for an independent and socialist republic, completely rejecting any form of monarchy, whether absolute or symbolic. The margin is zero upon observing the radical and explicit opposition of the formation toward the monarchical institution throughout all its historical material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Candidatura_de_Unidad_Popular",
+        "https://en.wikipedia.org/wiki/Popular_Unity_Candidacy"
+      ]
+    }
+  }
+}

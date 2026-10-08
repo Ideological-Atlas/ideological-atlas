@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 0,
+      "margin_left": 65,
+      "margin_right": 65,
+      "provenance": "family",
+      "justification_es": "El material identifica a Democracia Nacional como partido de extrema derecha y nacionalista identitario, pero no documenta una postura sobre liberalizar el suelo ni sobre protegerlo estrictamente mediante el Estado. Esa identidad política no basta para inferir una preferencia concreta en este asunto; por ello, la posición queda centrada y el margen es amplio en ambos sentidos.",
+      "justification_en": "The material identifies National Democracy as a far-right, identitarian nationalist party, but documents no position on unrestricted land liberalisation or strict state protection of land. That political identity alone does not establish a concrete preference on this issue, so the position is centred and uncertainty is broad in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

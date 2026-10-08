@@ -1,0 +1,35 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b9f56c3dd62d4768998ad903f079cd6f": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria, aunque inicialmente se opuso a ciertas reformas sociales progresistas como el matrimonio homosexual o la interrupción voluntaria del embarazo, ha evolucionado hacia posiciones más progresistas en materia educativa, apoyando políticas de igualdad y autonomía que favorecen un modelo mixto entre lo público y lo privado sin eliminar la concertada, pero tampoco impulsando un cheque universal como modelo único. Su defensa de la autonomía canaria incluye una visión de gestión educativa descentralizada que no se alinea con la eliminación progresiva de lo concertado ni con la universalización total del cheque escolar, sino con un equilibrio pragmático adaptado a las necesidades insulares.",
+      "justification_en": "Although the Canarian Coalition initially opposed certain progressive social reforms such as same-sex marriage or voluntary interruption of pregnancy, it has evolved toward more progressive stances in education, supporting policies of equality and autonomy that favor a mixed model between public and private without eliminating state-subsidized schools, but also not pushing for a universal voucher as the sole model. Its defense of Canarian autonomy includes a decentralized vision of educational management that does not align with the progressive elimination of concerted schools nor with total universalization of the school voucher, but with a pragmatic balance adapted to insular needs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    },
+    "fcba0d643c284803a43bb86fd6418f30": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende el uso y protección del español como lengua oficial y vehicular en el sistema educativo canario, aunque reconoce y respeta el patrimonio lingüístico cultural del archipiélago, incluyendo variantes del castellano y el silbo gomero. No impulsa la obligatoriedad de clases en otro idioma extranjero como política general, sino que prioriza el dominio del castellano y las lenguas propias de España, alineándose con su postura autonomista pero no independentista y su defensa de la unidad lingüística dentro del marco constitucional español.",
+      "justification_en": "The Canarian Coalition defends the use and protection of Spanish as the official and vehicular language in the Canarian educational system, although it recognizes and respects the archipelago's linguistic and cultural heritage, including variants of Castilian and Silbo Gomero. It does not promote mandatory classes in another foreign language as a general policy, but prioritizes mastery of Spanish and the native languages of Spain, aligning with its autonomist but non-independentist stance and its defense of linguistic unity within the Spanish constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

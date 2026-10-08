@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "13d61c508c6a47309955fe492b97ed4b": {
+      "value": -20,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Durante la presidencia de Jordi Pujol, CiU impulsó políticas de desarrollo urbanístico en Cataluña, incluyendo la aprobación de planes de ordenación territorial que facilitaron la construcción de viviendas y zonas industriales, equilibrando con medidas de protección de espacios naturales como el Parque Natural del Montseny. Esta postura refleja una preferencia por el desarrollo necesario sin llegar a la eliminación total de restricciones ambientales.",
+      "justification_en": "Under Jordi Pujol's presidency, CiU promoted urban development policies in Catalonia, including territorial planning laws that facilitated housing and industrial construction, while maintaining protections for natural areas such as Montseny Natural Park. This reflects a preference for necessary development without fully removing environmental restrictions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "15b4c65ce9e242b192ea11d8f54eb010": {
+      "value": 15,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU apoyó el crecimiento industrial y económico durante las décadas de los ochenta y noventa, impulsando polos de desarrollo como el Zona Franca de Barcelona y favoreciendo la atracción de inversiones, sin promover una prohibición total de la contaminación, pero tampoco defendiendo un productivismo sin límites, como se observa en su apoyo a normativas comunitarias de medio ambiente adaptadas al contexto autonómico.",
+      "justification_en": "CiU supported industrial and economic growth during the eighties and nineties, promoting development poles such as Barcelona's Zona Franca and favoring investment attraction, without advocating total prohibition of pollution, nor defending unrestricted productivism, as seen in its support for EU environmental norms adapted to the autonomic context.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "505267a8d925405a88489b690b7069b4": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU mantuvo una posición favorable a la energía nuclear como parte del mix energético español durante la mayor parte de su historia, especialmente bajo los gobiernos de Felipe González y José María Aznar, cuando apoyó la continuidad de las centrales nucleares en funcionamiento, aunque sin promover una expansión masiva, sino una postura pragmática de mantenimiento técnico y seguridad.",
+      "justification_en": "CiU maintained a favorable stance toward nuclear energy as part of Spain's energy mix for much of its history, especially under the governments of Felipe González and José María Aznar, when it supported the continued operation of nuclear power plants, without advocating massive expansion, but rather a pragmatic stance of technical maintenance and safety.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "590542c635d6473f8e833133cb814a01": {
+      "value": 30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La UDC, como partido democristiano dentro de la federación, mantuvo una visión tradicional de los animales como recursos bajo responsabilidad humana, influenciada por la doctrina social de la Iglesia, mientras que la CDC, aunque más abierta a iniciativas de protección animal, no promovió la equiparación de derechos. Esta tensión interna resultó en una posición general ligeramente antropocéntrica, sin llegar al extremo.",
+      "justification_en": "The UDC, as a Christian democratic party within the federation, maintained a traditional view of animals as resources under human responsibility, influenced by the Church's social doctrine, while the CDC, though more open to animal protection initiatives, did not promote rights equivalence. This internal tension resulted in a generally slightly anthropocentric stance, without reaching the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "6da6d16dd60a414b9fa5802b72fb89cf": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "CiU nunca apoyó prohibiciones totales de vehículos de combustión, favoreciendo en su lugar la mejora de la eficiencia energética y la transición gradual hacia combustibles más limpios, alineada con las políticas estatales y europeas de su tiempo, sin llegar a defender una libertad absoluta de transporte, pero tampoco impulsando medidas restrictivas drásticas.",
+      "justification_en": "CiU never supported total bans on combustion vehicles, favoring instead improved energy efficiency and a gradual transition to cleaner fuels, aligned with state and European policies of the time, without defending absolute transport freedom, nor promoting drastic restrictive measures.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "8f21106db8834539b73c15079af0508a": {
+      "value": 40,
+      "margin_left": 10,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "CiU defendió claramente el crecimiento económico como motor del progreso catalán y español, especialmente durante los gobiernos de Pujol y Mas, apoyando políticas de atracción de inversión, liberalización de mercados y desarrollo de infraestructuras, sin promover decrecimiento ni limitaciones al PIB, incluso en periods de crisis económica como la de los dos mil ocho.",
+      "justification_en": "CiU clearly defended economic growth as the engine of Catalan and Spanish progress, especially during the governments of Pujol and Mas, supporting policies of investment attraction, market liberalization, and infrastructure development, without promoting degrowth or GDP limitations, even during economic crises such as that of two thousand eight.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": -10,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU no promovió la prohibición de la caza deportiva, respetándola como actividad tradicional en zonas rurales de Cataluña, especialmente en el interior, y contando con apoyo de sectores rurales vinculados a la UDC, aunque sin impulsar su fomento activo como política central, manteniendo una posición de tolerancia regulada plutôt que de promoción o prohibición.",
+      "justification_en": "CiU did not promote a ban on recreational hunting, respecting it as a traditional activity in rural Catalonia, especially in the interior, and counting on support from rural sectors linked to the UDC, without actively promoting it as central policy, maintaining a position of regulated tolerance rather than promotion or prohibition.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    },
+    "d722c32da36047b2a0fdf0e0e1b098d4": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "CiU históricamente apoyó la solidaridad hídrica y los trasvases entre cuencas como mecanismo para garantizar el abastecimiento de Cataluña, especialmente durante los gobiernos de Pujol, cuando participó en acuerdos estatales que incluían trasvases desde el Ebro, pese a las tensiones territoriales, priorizando la cohesión y el abastecimiento sobre la autosuficiencia absoluta por desalación o cierre de cuencas.",
+      "justification_en": "CiU historically supported water solidarity and inter-basin transfers as a mechanism to guarantee Catalonia's supply, especially under Pujol's governments, when it participated in state agreements including transfers from the Ebro, despite territorial tensions, prioritizing cohesion and supply over absolute self-sufficiency via desalination or basin closure.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

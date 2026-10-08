@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El partido se definió como transversal y capaz de agrupar sectores desde izquierda a derecha, lo que impide asignarle una posición clara en un eje no relacionado con su ideología principal como nacionalismo o liberalismo. No hay evidencia documental que relacione su postura con temas de pesca de arrastre o artes de pesca.",
+      "justification_en": "The party defined itself as transversal and able to gather sectors from left to right, which prevents assigning it a clear position on an axis unrelated to its main ideology such as nationalism or liberalism. There is no documentary evidence linking its stance to bottom trawling or fishing gear freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

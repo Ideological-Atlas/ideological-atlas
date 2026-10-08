@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material factual aportado describe a la Unión del Pueblo Navarro como un partido de carácter regionalista y conservador enfocado en la defensa del régimen foral, la identidad de Navarra y su oposición al nacionalismo vasco, sin emitir posturas o debates explícitos sobre la divergencia regulatoria post-brexit o la alineación dinámica con los estándares industriales de la unión europea. El margen amplio refleja la ausencia absoluta de declaraciones sobre este eje europeo técnico.",
+      "justification_en": "The provided factual material describes the Navarrese People's Union as a regionalist and conservative party focused on defending the fueros, the identity of Navarre, and opposing Basque nationalism, without issuing explicit positions or debates regarding post-brexit regulatory divergence or dynamic alignment with EU industrial standards. The wide margin reflects the complete absence of statements regarding this technical European axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

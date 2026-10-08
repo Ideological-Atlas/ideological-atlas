@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "68fc5a7b6a7d4a57b1843b4bb119e1ae": {
+      "value": 80,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la unidad de España, la Constitución y la monarquía, rechazando la independencia y el derecho de autodeterminación, lo que indica una preferencia por el principio de proporcionalidad estricta sobre la defensa letal de la propiedad, al priorizar el marco legal y constitucional sobre acciones unilaterales o extremas en defensa de intereses territoriales o políticos.",
+      "justification_en": "The Canarian Coalition upholds Spanish unity, the Constitution, and the monarchy, rejecting independence and self-determination, indicating a preference for strict proportionality over lethal defense of property, prioritizing the legal and constitutional framework over unilateral or extreme actions in defense of territorial or political interests.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

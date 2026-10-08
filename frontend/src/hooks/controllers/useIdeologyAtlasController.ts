@@ -46,6 +46,8 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
 
   const [axisAnswers, setAxisAnswers] = useState<Record<string, AnswerData>>({});
   const [conditionerAnswers, setConditionerAnswers] = useState<Record<string, string>>({});
+  const [axisJustifications, setAxisJustifications] = useState<Record<string, string>>({});
+  const [conditionerJustifications, setConditionerJustifications] = useState<Record<string, string>>({});
 
   const [axisAffinityMap, setAxisAffinityMap] = useState<
     Record<string, { affinity: number | null; my_answer: AnswerData | null }>
@@ -150,6 +152,7 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
       setIdeologyData(data);
 
       const newAxisAnswers: Record<string, AnswerData> = {};
+      const newAxisJustifications: Record<string, string> = {};
       data.axis_definitions.forEach(def => {
         newAxisAnswers[def.axis_uuid] = {
           value: def.value ?? null,
@@ -157,15 +160,20 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
           margin_right: def.margin_right,
           is_indifferent: def.is_indifferent ?? false,
         };
+        if (def.justification) newAxisJustifications[def.axis_uuid] = def.justification;
       });
 
       const newCondAnswers: Record<string, string> = {};
+      const newCondJustifications: Record<string, string> = {};
       data.conditioner_definitions.forEach(def => {
         newCondAnswers[def.conditioner_uuid] = def.answer;
+        if (def.justification) newCondJustifications[def.conditioner_uuid] = def.justification;
       });
 
       setAxisAnswers(newAxisAnswers);
       setConditionerAnswers(newCondAnswers);
+      setAxisJustifications(newAxisJustifications);
+      setConditionerJustifications(newCondJustifications);
 
       refreshAffinity();
     } catch (error) {
@@ -492,6 +500,8 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
       currentAxes,
       axisAnswers,
       conditionerAnswers,
+      axisJustifications,
+      conditionerJustifications,
       myUserAnswers,
       myUserCondAnswers,
       progressMap,

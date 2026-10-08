@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e6cc710f33b94660b15c145d87d3f487": {
+      "value": -30,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una postura moderada en materia de orden público durante su etapa de gobierno en la Generalidad, apoyando políticas de colaboración con las fuerzas de seguridad del Estado y rechazando propuestas de abolición o debilitamiento de las mismas, aunque sin llegar a impulsar un modelo de Estado policial. Su enfoque priorizó la estabilidad institucional y el diálogo dentro del marco constitucional español, especialmente durante los gobiernos de CiU con apoyo al PSOE y al PP en materia de seguridad interior.",
+      "justification_en": "The party maintained a moderate stance on public order during its time in government in Catalonia, supporting cooperation with state security forces and rejecting proposals for abolition or weakening of such forces, without advancing a police state model. Its priority was institutional stability and dialogue within the Spanish constitutional framework, especially during CiU governments that supported PSOE and PP on internal security matters.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

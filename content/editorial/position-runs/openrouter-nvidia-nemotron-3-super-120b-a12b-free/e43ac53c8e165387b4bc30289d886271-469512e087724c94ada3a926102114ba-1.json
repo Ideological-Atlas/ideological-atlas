@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c2fdf53a4330464fae094dd7872cd777": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en el material proporcionado sobre la posición de Convergència i Unió respecto a la prohibición de la pesca de arrastre o la libertad de artes de pesca. La entidad se centró en el nacionalismo catalán, la autonomía y la gobernabilidad, sin referencias documentadas a políticas pesqueras. Por tanto, su posición en este eje se infiere por su enfoque político general y no por posturas específicas en este tema.",
+      "justification_en": "The provided material contains no information about Convergència i Unió's stance on banning bottom trawling versus freedom of fishing gear. The entity focused on Catalan nationalism, autonomy, and governance, with no documented references to fisheries policy. Therefore, its position on this axis is inferred from its general political orientation rather than specific declarations on this issue.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union",
+        "https://www.wikidata.org/wiki/Q150398"
+      ]
+    }
+  }
+}

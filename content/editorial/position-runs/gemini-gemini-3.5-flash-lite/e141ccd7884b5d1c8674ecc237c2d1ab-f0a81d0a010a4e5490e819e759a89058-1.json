@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f56a22d3221252c1a876fa7611ed55bc",
+  "entity_uuid": "e141ccd7884b5d1c8674ecc237c2d1ab",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza política de izquierdas y nacionalista gallega, el Bloque Nacionalista Galego prioriza la intervención pública, la protección social y la regulación en ámbitos de consumo y salud, alineándose con las posturas que limitan la publicidad de productos perjudiciales para la ciudadanía. El margen responde a la ausencia de documentos específicos centrados exclusivamente en esta materia dentro de sus textos programáticos fundacionales históricos.",
+      "justification_en": "As a left-wing and Galician nationalist political force, the Galician Nationalist Bloc prioritizes public intervention, social protection, and regulation in consumer and health matters, aligning with positions that restrict the advertising of products harmful to citizens. The margin reflects the absence of specific documents focused exclusively on this topic within their historical foundational programmatic texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "La organización defiende un modelo socioeconómico regulado y crítico con la desregulación mercantil absoluta, lo que la sitúa contraria a la libertad comercial irrestricta en sectores que puedan generar adicción o vulnerabilidad social, como el juego. El margen se debe a que la documentación aportada no aborda explícitamente la regulación de mecanismos de azar digitales o videojuegos.",
+      "justification_en": "The organization defends a regulated socioeconomic model that is critical of absolute market deregulation, placing it against unrestricted commercial freedom in sectors that may generate addiction or social vulnerability, such as gambling. The margin is due to the provided documentation not explicitly addressing the regulation of digital gambling mechanisms or video games.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+        "https://www.bng.gal/"
+      ]
+    }
+  }
+}

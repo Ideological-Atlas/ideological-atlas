@@ -1,0 +1,2308 @@
+[
+  {
+    "pk": 34,
+    "uuid": "b09f2d9f-c437-4e02-9125-b5fe4e94c069",
+    "name_es": "Políticas buenas vs Políticas malas",
+    "decision": "hide",
+    "review": "polarity_and_structure",
+    "reason": "Moral self-evaluation is not a public affinity axis."
+  },
+  {
+    "pk": 35,
+    "uuid": "a16bfb3f-e51b-4487-854c-dca8d99564b8",
+    "name_es": "Progresista vs Conservador",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 36,
+    "uuid": "7fffc2dd-67b6-4a07-8ebc-b42413126e7b",
+    "name_es": "Dirigismo vs Acracia",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 37,
+    "uuid": "3112a680-1595-4145-abe1-85b9b17219ed",
+    "name_es": "Libre mercado vs Intervencionismo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 38,
+    "uuid": "2181ce94-c424-49b1-8190-db935ff43131",
+    "name_es": "Progresismo social vs Conservadurismo social",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 39,
+    "uuid": "5a692e87-8ce4-4c73-a6c2-9132a47953fd",
+    "name_es": "Planificación estatal absoluta vs Anarquía",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 40,
+    "uuid": "20824815-dd27-40c8-9ae1-e3e5c1187b45",
+    "name_es": "Estado sin elecciones vs Democracia directa",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 41,
+    "uuid": "ad0bb1c1-a260-41a8-bcdb-994df0aba2c0",
+    "name_es": "Estado constitucionalista vs Estado sin leyes",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 42,
+    "uuid": "e6cc710f-33b9-4660-b15c-145d87d3f487",
+    "name_es": "Estado policial vs Abolición fuerzas de seguridad interna",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 43,
+    "uuid": "a22495d3-e7e1-475e-a789-1f48de88e45d",
+    "name_es": "Infraestructura planificada vs Desarrollo espontáneo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 44,
+    "uuid": "bbabfcaa-dd4a-4839-90ce-4a49ca522b53",
+    "name_es": "Secesionismo promovido vs Integridad territorial absoluta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 45,
+    "uuid": "ac39e8bb-3958-481b-9087-339a9b044449",
+    "name_es": "Libre mercado vs Economía dirigida",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 46,
+    "uuid": "48bb08b6-c0ee-4922-9346-c332d1eb30a7",
+    "name_es": "Salarios estipulados vs Mercado laboral libre",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 47,
+    "uuid": "c8d9f899-5090-478c-b37c-ac86e865fb3d",
+    "name_es": "Pleno empleo estatal vs Abolición funcionariado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 48,
+    "uuid": "a29fafe0-6ffd-454e-a513-c48256bf2f1d",
+    "name_es": "Todo subsidiado vs Nada subsidiado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 49,
+    "uuid": "ed0e38b0-6b7e-44f5-b5fe-d79f12b7591f",
+    "name_es": "Autarquía vs Apertura total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 50,
+    "uuid": "a8c257ea-768d-430b-800a-ff8b93588c26",
+    "name_es": "Monopolio monetario estatal vs Banca libre/cripto",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 51,
+    "uuid": "2266c787-ea9a-476e-ba2a-74c6548ab89d",
+    "name_es": "Propiedad privada absoluta vs Propiedad privada abolida",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 52,
+    "uuid": "bdaf195a-9d20-476b-8294-ef499796833f",
+    "name_es": "Redistribución total vs Abolición de impuestos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 53,
+    "uuid": "00fda851-a856-4fcf-a8be-ca0be81c709f",
+    "name_es": "Renta universal vs Sin ayudas económicas estatales",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 54,
+    "uuid": "7c9cb1a3-f21c-4254-8944-25c9b866e35d",
+    "name_es": "Sindicación obligada vs Abolición sindicatos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 55,
+    "uuid": "1acb371b-c656-43bc-a003-36183130df8c",
+    "name_es": "Sanidad 100% pública vs Sanidad 100% privada",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 56,
+    "uuid": "bd0ad907-70d5-45cd-be39-c07281e3f0ce",
+    "name_es": "Pensión garantizada vs Sin pensiones",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 57,
+    "uuid": "f1250462-1438-44f7-85fc-f6c1fa0c53ff",
+    "name_es": "Derechos especiales garantizados a minorías vs Minorías perseguidas",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Equality and special privileges were conflated.",
+    "replacement_uuid": "664cd2c2-ed5c-5595-97f1-674781de1eab",
+    "replacement_pk": 1057,
+    "answers_migrated": false
+  },
+  {
+    "pk": 58,
+    "uuid": "45b98ae7-291a-4832-aa9d-e8f1defc014f",
+    "name_es": "Ecologismo radical vs Productivismo ilimitado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 59,
+    "uuid": "adb39d5b-aed4-4ae0-867b-95a8099fe7fc",
+    "name_es": "Libertad de culto vs Culto concreto obligatorio",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 61,
+    "uuid": "e14fd48a-63bc-43d4-914e-a313c6de45e0",
+    "name_es": "Multiculturalismo vs Asimilacionismo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 62,
+    "uuid": "80d3bb93-8037-40b8-a6ff-5b22568c0008",
+    "name_es": "Protección lingüística activa vs Idioma único obligatorio",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 63,
+    "uuid": "75558fdf-60c2-4b8d-a7ee-f0647e2ea020",
+    "name_es": "Aborto libre sin restricción vs Prohibición total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 64,
+    "uuid": "76d0d18e-6044-4f2c-9fc4-0f772aa71c85",
+    "name_es": "Estado desarmado vs Estado militarizado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 65,
+    "uuid": "7c738298-c96d-4797-9159-6691304f13d3",
+    "name_es": "Formación militar civil obligatoria vs Formación militar civil abolida",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 66,
+    "uuid": "cfc4a75a-79cf-4506-8da6-170ba3eca0ed",
+    "name_es": "Subyugación a potencias exteriores vs Expansionismo manifiesto",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 67,
+    "uuid": "4d0dbe57-1f03-4b26-bb18-d38e06563afd",
+    "name_es": "Alianzas promovidas vs Aislacionismo absoluto",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 68,
+    "uuid": "8c4a77a6-a3af-48bf-af7b-ec385bc58e6e",
+    "name_es": "Intervención militar directa en conflictos externos vs Neutralidad estricta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 70,
+    "uuid": "9789892d-b3a0-4570-a9aa-349ebbc1f043",
+    "name_es": "Estado omnipresente en la sociedad vs Abolición del estado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 71,
+    "uuid": "ba69d43e-d5bb-4e3f-a630-51a86e34eb3f",
+    "name_es": "Poder personalizado en individuo vs Poder repartido",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 72,
+    "uuid": "89e7702e-6695-49b4-a059-99afa5d8f6a5",
+    "name_es": "Monarquía vs República",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 73,
+    "uuid": "e564476f-dc4f-41e3-a7ad-37e3c72fa0d2",
+    "name_es": "Monarquía absolutista vs Monarquía simbólica",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 74,
+    "uuid": "aafefdc3-5a50-4a60-95ae-2acc3a3badf7",
+    "name_es": "Expulsión inmediata del monarca vs Esperar al retiro del monarca",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 75,
+    "uuid": "621a6e51-d245-4208-8477-0100767239ea",
+    "name_es": "Centralismo vs Federalismo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 76,
+    "uuid": "7e4c620a-6133-4a34-8a24-38248264fa22",
+    "name_es": "Uninacionalismo vs Plurinacionalismo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 77,
+    "uuid": "def30d0d-8eed-4d30-928e-7aaf565eb628",
+    "name_es": "Secesionismo permitido vs Delito de secesión",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 78,
+    "uuid": "56212bba-c9db-4d8b-9278-7c3754ffdeda",
+    "name_es": "Secesión inmediata dura vs Secesión blanda tras acuerdos y negociaciones",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 80,
+    "uuid": "a3cde7ad-50e6-4154-a2b0-42d47d0368d1",
+    "name_es": "Mandatos ilimitados vs Único mandato",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 81,
+    "uuid": "7646245f-74f2-4598-8e8d-a7136c8fd836",
+    "name_es": "Gobierno teocrático vs Gobierno estrictamente secular",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 83,
+    "uuid": "d97ea7ef-716a-42d7-9f16-633844dc0189",
+    "name_es": "Subordinación al papado de Roma vs Desconexión política total con el papado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 86,
+    "uuid": "046839cd-ef89-4ad3-8f1c-cf1f373db309",
+    "name_es": "Laissez-faire (Libre mercado absoluto) vs Planificación centralizada",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 87,
+    "uuid": "a0690f44-2692-4101-ad13-eeb9d9d5a259",
+    "name_es": "Propiedad privada inviolable vs Propiedad colectiva/estatal",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 88,
+    "uuid": "0cab4fab-ae4d-4659-ac97-9f40483702b7",
+    "name_es": "Autarquía (Proteccionismo total) vs Librecambismo global",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 89,
+    "uuid": "844a27f8-0174-4ad1-af2c-6b59747d9738",
+    "name_es": "Soberanía monetaria nacional vs Adopción de moneda común/extranjera",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 90,
+    "uuid": "0c8163a3-2c65-45c4-87d6-61950e6fa9bf",
+    "name_es": "Patrón Oro/Deflacionario vs Dinero Fiduciario/Expansivo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 91,
+    "uuid": "c776916a-1723-4198-ab45-8881f269499b",
+    "name_es": "Emisión de dinero privada (Banca libre/Cripto) vs Monopolio del Banco Central",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 92,
+    "uuid": "103d20e6-e752-4043-885c-cb88cc4dae82",
+    "name_es": "Reserva fraccionaria bancaria vs Coeficiente de caja del 100% (Dinero seguro)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 93,
+    "uuid": "a2276a7e-8cdd-4879-b085-f84e296c63ed",
+    "name_es": "Rescate bancario público (Bail-out) vs Quiebra bancaria interna (Bail-in)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 94,
+    "uuid": "fb2a1732-97da-4d05-b37a-46ce6ca594c7",
+    "name_es": "Austeridad estricta vs Estímulo monetario",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Fiscal austerity and monetary policy are independent instruments.",
+    "replacement_uuid": "ff258508-eace-57d4-9401-d5fa25e9a448",
+    "replacement_pk": 1094,
+    "answers_migrated": false
+  },
+  {
+    "pk": 96,
+    "uuid": "0c3b34b6-b349-4539-9be3-b3726a3bbf8e",
+    "name_es": "Impuestos directos progresivos vs Tipo único (Flat Tax)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 97,
+    "uuid": "c1f2c174-9cae-41c1-974b-128a6fbab671",
+    "name_es": "Armonización fiscal centralizada vs Competencia fiscal regional",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 98,
+    "uuid": "0b64d6e6-5018-459d-b301-8b54e58c3dc3",
+    "name_es": "Caja única de solidaridad territorial vs Concierto económico",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 99,
+    "uuid": "57b69480-b909-49e5-b73c-ea87a0c12808",
+    "name_es": "Impuestos al patrimonio y sucesiones vs Abolición de impuestos al ahorro acumulado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 100,
+    "uuid": "0b41f11d-1523-4bc9-99b2-4985739d5b57",
+    "name_es": "Financiación de pensiones por reparto (Públicas) vs Capitalización individual (Privadas)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 101,
+    "uuid": "16cce38d-f81e-4d0c-b0f8-9b038b689da6",
+    "name_es": "Despido prohibido vs Despido libre",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 102,
+    "uuid": "d2920ef1-42a2-491d-b709-c3df8125c120",
+    "name_es": "Salario Mínimo (SMI) fijado por el Estado vs Libertad de negociación salarial",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 103,
+    "uuid": "680a0821-816d-400b-ba7b-0f6b1c6e84a8",
+    "name_es": "Alineamiento regulatorio con la UE (Shadowing) vs Desregulación competitiva (Singapur del Támesis)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 104,
+    "uuid": "9b6e3caa-8172-43a4-8813-4ecdf2c127c0",
+    "name_es": "Disolución de la Mancomunidad de Naciones inmediata vs Disolución blanda tras acuerdos y negociaciones",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 105,
+    "uuid": "4a3db9d7-a042-40f8-9c4c-d460594ea9a4",
+    "name_es": "Salida de la OTAN inmediata vs Salida de la OTAN blanda tras acuerdos y negociaciones",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 106,
+    "uuid": "fc14152c-80f8-49e1-a9d1-9aa981d61b10",
+    "name_es": "Salida de la Unión Europea inmediata vs Salida de la Unión Europea blanda tras acuerdos y negociaciones",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 108,
+    "uuid": "effdf6b2-e751-4607-9f6c-9bfe1b2a3cd7",
+    "name_es": "Aislacionismo estricto vs Intervencionismo global",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 109,
+    "uuid": "422b11d9-5546-4ff7-9db8-186c2fffa001",
+    "name_es": "Atlantismo vs Multipolaridad",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 111,
+    "uuid": "88066808-cce4-4c47-b2e7-04b03d6dbd95",
+    "name_es": "Defensa del Sahara para Marruecos vs Reintegración saharawi con España",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Spanish annexation is not Sahrawi self-determination.",
+    "replacement_uuid": "cae9224c-60c8-58d9-a31b-f893294955eb",
+    "replacement_pk": 1111,
+    "answers_migrated": false
+  },
+  {
+    "pk": 112,
+    "uuid": "135e6a9f-a5ed-4d83-988b-3c057e1904f3",
+    "name_es": "Hispanidad (Prioridad Latinoamérica) vs Europeísmo (Prioridad Bruselas)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 113,
+    "uuid": "21ff2f49-53e8-4da3-b457-2b01aab74e74",
+    "name_es": "Special Relationship (Junior Partner de EE.UU.) vs Global Britain (Autonomía estratégica total)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 114,
+    "uuid": "7955726e-0309-4657-b980-a2ab8e27b756",
+    "name_es": "Defensa intransigente de las Malvinas (Falklands) vs Abandono de reclamaciones a Argentina",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 115,
+    "uuid": "86c4699c-5b48-49bf-9529-511262db3ccd",
+    "name_es": "Ayuda al desarrollo exterior (0.7% o más) vs Prioridad nacional exclusiva (Charity begins at home)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 116,
+    "uuid": "18ab3936-29a7-4375-b4aa-351cd8ce9a9d",
+    "name_es": "Diplomacia de valores (DDHH y Democracia) vs Diplomacia comercial (El dinero no tiene ideología)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 117,
+    "uuid": "fc0ced4b-eaf5-4315-909c-571b3b1e82c2",
+    "name_es": "Fiscalidad Confiscatoria (100% marginal) vs Fiscalidad Voluntaria (Donaciones al estado)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 118,
+    "uuid": "2e4c266d-c0f1-438e-8d0c-6972ff5a2704",
+    "name_es": "Trazabilidad fiscal total (Fin del dinero físico) vs Privacidad financiera absoluta (Secreto bancario/Criptoanarquismo)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 119,
+    "uuid": "768cad60-f30e-4953-8b8b-d932698bf48a",
+    "name_es": "Impuesto único sobre la tierra (Georgismo) vs Propiedad libre de cargas tributarias",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 120,
+    "uuid": "59ceb87d-ec2e-447a-bdf2-5626e267a7a4",
+    "name_es": "Persecución fiscal extraterritorial (Modelo FATCA universal) vs Competencia fiscal desenfrenada (Derecho al paraíso fiscal)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 121,
+    "uuid": "e58041a6-3e21-4f7d-a4a7-e37c2e891c2d",
+    "name_es": "Impuestos pigouvianos punitivos (Ingeniería social fiscal) vs Neutralidad fiscal estricta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 122,
+    "uuid": "59cc4339-59e4-43a0-9d05-011242661886",
+    "name_es": "Igualdad fiscal jacobina (Fin de los Fueros/Cupo) vs Generalización del sistema de Concierto (Confederalismo fiscal)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 123,
+    "uuid": "e26afa59-7d41-4c97-b1d0-2713449c43df",
+    "name_es": "Cotización por ingresos reales sin tope vs Cuota fija simbólica universal",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 124,
+    "uuid": "70d332a8-25b0-4f24-873c-e1853dbc242f",
+    "name_es": "Abolición total del estatus 'Non-Dom' vs Paraíso fiscal para residentes extranjeros (Expansión del Non-Dom)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 125,
+    "uuid": "8855b1bd-3be3-47ee-9dc8-d567dead6d38",
+    "name_es": "Impuesto progresivo al valor catastral actual (Council Tax revaluada) vs Impuesto de Capitación (Poll Tax)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 126,
+    "uuid": "2978aad6-0116-4e9e-8d73-ca7e88c5a078",
+    "name_es": "Prohibición de rentas pasivas por alquiler vs Alquiler libre de impuestos",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Prohibiting rental income is different from taxing it.",
+    "replacement_uuid": "3986624f-e45a-5c2c-a0f4-9c326eabdb07",
+    "replacement_pk": 1126,
+    "answers_migrated": false
+  },
+  {
+    "pk": 127,
+    "uuid": "6d5c1b75-27bf-4b50-8dca-a9e7cba5c3c4",
+    "name_es": "Prohibición total de empresa privada vs Abolición del Impuesto de Sociedades",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Private ownership and corporation tax are different questions.",
+    "replacement_uuid": "c6fb11b4-6ae0-5c62-a9f3-aaec5e5c1dad",
+    "replacement_pk": 1127,
+    "answers_migrated": false
+  },
+  {
+    "pk": 128,
+    "uuid": "0b661dac-b304-439e-8859-40ed3a39f699",
+    "name_es": "Confiscación total de herencias vs Herencias libre de impuestos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 129,
+    "uuid": "b718705f-d9d1-41bb-a230-5147a410e471",
+    "name_es": "Libertad de expresión irrestricta (incluye odio) vs Protección contra el discurso ofensivo (Censura)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 130,
+    "uuid": "a46637cc-346f-4f32-86d4-d2a9adc50998",
+    "name_es": "Derecho individual a portar armas vs Monopolio estatal absoluto de la violencia",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 131,
+    "uuid": "8a1d4c64-f7e8-48fa-ae39-9aacdf959b87",
+    "name_es": "Cifrado y anonimato digital inviolable vs Vigilancia masiva preventiva (Backdoors)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 132,
+    "uuid": "bf579ec7-8722-41d2-8b59-475f98b1b95e",
+    "name_es": "Legalización comercial de todas las sustancias vs Prohibicionismo punitivo estricto",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 133,
+    "uuid": "0c68f2ff-8a0c-4178-b159-d7577b9fca40",
+    "name_es": "Libertad de asociación (Derecho a discriminar) vs No discriminación obligatoria (Cuotas)",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Freedom of association and board quotas were conflated.",
+    "replacement_uuid": "a6e00130-2098-5d3e-ab51-d814e252e007",
+    "replacement_pk": 1133,
+    "answers_migrated": false
+  },
+  {
+    "pk": 134,
+    "uuid": "55f56177-b143-47ee-8ccf-7169711b2c27",
+    "name_es": "Propiedad absoluta del cuerpo (Venta de órganos/Subrogación) vs Cuerpo fuera del comercio (Dignidad inalienable)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 135,
+    "uuid": "19f5eb37-671b-4f32-99c9-98ee0c1d8e87",
+    "name_es": "Suicidio asistido a petición vs Preservación de la vida obligatoria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 136,
+    "uuid": "5fec81d0-b16a-4065-abad-af2eecbfbf06",
+    "name_es": "Autodeterminación de género registral vs Determinismo biológico (Sexo inmutable)",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Biological determinism is not a registration procedure.",
+    "replacement_uuid": "8d5fe41a-bd63-57ac-9916-b50602a13c0c",
+    "replacement_pk": 1136,
+    "answers_migrated": false
+  },
+  {
+    "pk": 137,
+    "uuid": "29e096cb-8369-46f2-a8da-e8a96f21a8d6",
+    "name_es": "Trabajo sexual libre vs Abolicionismo de la prostitución",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 138,
+    "uuid": "0d689625-877e-46cd-926b-144c36c5a2c4",
+    "name_es": "Derogación de leyes de Memoria (Concordia/Olvido) vs Justicia transicional estricta (Memoria Democrática)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 139,
+    "uuid": "54f69821-d7b1-4fda-bb5b-0827311932ec",
+    "name_es": "Salida del CEDH vs Adhesión estricta al CEDH",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 140,
+    "uuid": "63e4ecb4-acfd-43c0-a287-8219ed492ffd",
+    "name_es": "Neutralidad de la red absoluta vs Priorización de tráfico y filtrado de contenidos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 141,
+    "uuid": "275ff593-15eb-4b38-996a-4f9080dbe84a",
+    "name_es": "Prohibición del consumo de bebidas alcohólicas vs Mercado libre del alcohol",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 142,
+    "uuid": "b7f5505c-c6f0-48ab-9408-12ce81f4a7e8",
+    "name_es": "Prohibición del consumo de tabaco vs Mercado libre del tabaco",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 143,
+    "uuid": "aee8c68c-f7f8-4896-9039-a6bca59e2bb0",
+    "name_es": "Ley policéntrica (Arbitraje privado competitivo) vs Monopolio judicial absoluto",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 144,
+    "uuid": "346faa8b-f92b-498e-a123-f36e15e5688d",
+    "name_es": "Justicia Universal (Persecución global) vs Soberanía Westfaliana (No injerencia)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 145,
+    "uuid": "ddc31145-c575-44ec-ab24-ac4a77d6f0ab",
+    "name_es": "Justicia Retributiva (Castigo proporcional) vs Justicia Restaurativa (Reparación del daño)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 146,
+    "uuid": "daa0b218-bded-4b0d-9dc5-14f3092c5dcf",
+    "name_es": "Elección de jueces por sufragio universal vs Designación política parlamentaria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 147,
+    "uuid": "f1647161-cd2e-49f8-8542-e9b0b1d0b4ee",
+    "name_es": "Mandato judicial vitalicio (Inamovilidad total) vs Mandato judicial revocable/temporal",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 148,
+    "uuid": "898be0f7-3e67-4c38-8659-911278ca6ad6",
+    "name_es": "Juicio por jurado popular obligatorio vs Juicio técnico exclusivo (Jueces profesionales)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 149,
+    "uuid": "b71c69a4-1702-4e57-a857-a00a4bdcabd7",
+    "name_es": "Prisión permanente revisable/Cadena perpetua vs Reinserción prioritaria (Límites máximos de pena)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 150,
+    "uuid": "2624ca08-0c5e-4a4b-8bde-9d8b7988ec64",
+    "name_es": "Pena de muerte extensiva vs Pena de muerte altamente restrictiva",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 152,
+    "uuid": "9b8c8abb-7948-4a15-a57c-a6ffe77e8383",
+    "name_es": "Unificación de doctrina (Tribunal Supremo vinculante) vs Independencia judicial total (Libre interpretación del juez)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 153,
+    "uuid": "c2cb1ee9-fd9f-4b24-8346-56ce5057a3bd",
+    "name_es": "Acusación popular libre (Cualquier ciudadano puede acusar) vs Monopolio de la acción penal (Fiscalía)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 154,
+    "uuid": "b01bc545-b08b-48c5-ae56-76f8f8423f82",
+    "name_es": "Derecho consuetudinario (Common Law puro) vs Codificación legislativa estricta (Civil Law)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 155,
+    "uuid": "c5dfc6d1-62fb-4200-8865-6bf92e26775a",
+    "name_es": "Politización del Consejo del Poder Judicial (Control democrático) vs Autogobierno judicial corporativo (Jueces eligen jueces)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 156,
+    "uuid": "158f632e-cae4-4451-baf1-a0e8e0e680e7",
+    "name_es": "Supremacía del derecho comunitario/internacional vs Supremacía absoluta del derecho nacional",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 157,
+    "uuid": "c5173a97-0598-432e-9702-01482da92929",
+    "name_es": "Derecho inviolable a manifestaciones públicas espontáneas vs Prohibición total a manifestarse en público",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 158,
+    "uuid": "0b1be208-be56-4ab5-9577-9acfbac89bb5",
+    "name_es": "Jurisdicción religiosa vs Ley civil",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 159,
+    "uuid": "9f45a67b-59de-4c09-b07e-6d89ac6b03f6",
+    "name_es": "Seguridad ciudadana privada (Agencias de seguridad) vs Monopolio policial estatal",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 160,
+    "uuid": "c2d9fe48-b55f-4f68-8f88-90c5b13ba985",
+    "name_es": "Vigilancia biométrica masiva vs Anonimato total en espacio público",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 161,
+    "uuid": "68fc5a7b-6a7d-4a57-b184-3b4bb119e1ae",
+    "name_es": "Doctrina del Castillo (Defensa letal de la propiedad/morada) vs Principio de proporcionalidad estricta (Deber de huida)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 162,
+    "uuid": "8f1d8fbf-5cfb-4d0b-923d-7f70d3cb9c9a",
+    "name_es": "Inmunidad cualificada policial (Presunción de veracidad) vs Responsabilidad civil personal del agente",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Qualified immunity does not mean evidentiary presumption of truth.",
+    "replacement_uuid": "cbf9b4b9-0486-5e50-9d71-941599eff1a7",
+    "replacement_pk": 1162,
+    "answers_migrated": false
+  },
+  {
+    "pk": 163,
+    "uuid": "c865e7f5-b422-47f3-9a38-54b1933d3500",
+    "name_es": "Identificación preventiva (Stop and Search/Perfilado) vs Derecho a negación de identificación absoluta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 164,
+    "uuid": "6f89b8d4-73bf-4d00-86a7-4aacfecc2b26",
+    "name_es": "Desalojo exprés y violento policial (sin orden judicial) vs Derecho a la ocupación total",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Violent eviction versus an absolute right to occupy is a false exhaustive choice.",
+    "replacement_uuid": "018ca8e7-513a-589e-9731-c9e33b9bc900",
+    "replacement_pk": 1164,
+    "answers_migrated": false
+  },
+  {
+    "pk": 165,
+    "uuid": "567ca844-eab7-41fc-b87f-264e9def92d1",
+    "name_es": "Policía rutinaria armada fuerte y letalmente vs Policía de proximidad desarmada",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 166,
+    "uuid": "6a7971e0-85a7-4057-b857-cdd2d846ca48",
+    "name_es": "Cárceles privadas con fines de lucro vs Prohibición total de gestión privada penitenciaria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 167,
+    "uuid": "fd590e1c-ceb5-4650-8e38-7e05d6ad13bc",
+    "name_es": "Base de datos de ADN universal (Toda la población) vs Destrucción de muestras de no condenados",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 168,
+    "uuid": "ccb84472-ce0d-48e3-8aa4-1df5890a9df4",
+    "name_es": "Militarización de la policía civil vs Desmilitarización estricta (Separación clara defensa/interior)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 169,
+    "uuid": "956c4d75-867b-4da7-8cfc-eed42faf05f7",
+    "name_es": "Uso de material antidisturbios lesivo ante cualquier manifestación (Balas de goma/Gas) vs Prohibición estricto de armamento de dispersión",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "The former pole assumed indiscriminate violence at every demonstration.",
+    "replacement_uuid": "01da0398-fb9a-50e2-91d8-e7e1d75db164",
+    "replacement_pk": 1169,
+    "answers_migrated": false
+  },
+  {
+    "pk": 170,
+    "uuid": "c763936d-91a1-4e77-833b-624cf1902952",
+    "name_es": "Pacifismo institucional (Estado desarmado) vs Militarismo expansivo (Sociedad militarizada)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 171,
+    "uuid": "d20834f9-d7b5-4e64-983e-533ab2652522",
+    "name_es": "Neutralidad estricta (No alineación) vs Intervencionismo activo (Policía global)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 172,
+    "uuid": "555b4e9a-8640-46ed-991b-5641dcd5ebea",
+    "name_es": "Privatización de la defensa (PMCs/Mercenarios) vs Monopolio militar estatal estricto",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 173,
+    "uuid": "17a7c73a-2ed2-4791-9737-a7b0ce0e3004",
+    "name_es": "Servicio militar obligatorio universal vs Ejército profesional voluntario",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 174,
+    "uuid": "b339f6b0-57a0-42f1-918e-3b64d28faf31",
+    "name_es": "Disuasión nuclear activa vs Desarme nuclear unilateral total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 175,
+    "uuid": "ff0218ed-a19e-4a30-8b53-138bd0d05a50",
+    "name_es": "Integración en Ejército Federal Europeo vs Soberanía militar nacional absoluta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 176,
+    "uuid": "917c5247-089f-4f6c-b510-70e807f776cb",
+    "name_es": "Renovación del programa nuclear Trident vs Desarme nuclear unilateral",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 177,
+    "uuid": "89b20730-3f99-4df3-86b6-26010967374a",
+    "name_es": "Exportación de armas sin restricciones vs Embargo total de armas a terceros",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 178,
+    "uuid": "5f0b0b23-25c3-4b35-acd6-bfcf98f345f1",
+    "name_es": "Bases militares extranjeras permitidas vs Expulsión total de fuerzas extranjeras",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 179,
+    "uuid": "9ae8d5ae-dd00-4cb9-a4fc-55896fafff33",
+    "name_es": "Ciberguerra ofensiva (Hack-back/Ataque preventivo) vs Ciberdefensa pasiva exclusiva",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 180,
+    "uuid": "71a1c1ba-a38a-40d6-9193-8a4e6056b6bf",
+    "name_es": "Uso de armas autónomas (IA letal/Killer Robots) vs Prohibición de robots de combate autónomos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 181,
+    "uuid": "9f6cdc88-3d7d-47f2-bb07-cbfd6ea3e0dc",
+    "name_es": "Justicia militar propia (Fuero militar) vs Sometimiento a justicia civil ordinaria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 182,
+    "uuid": "e9a97886-46f0-436d-bbb0-eb62f94274ab",
+    "name_es": "Obediencia debida absoluta vs Derecho a la desobediencia (Objeción de conciencia selectiva)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 183,
+    "uuid": "90252953-099b-4ec7-8cb1-dc815c53c1ac",
+    "name_es": "Medicina socializada (Gestión y provisión estatal) vs Mercado libre sanitario estricto",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 184,
+    "uuid": "4d10cdab-2ad1-4f7f-8825-b76c2fbb6274",
+    "name_es": "Cobertura universal obligatoria (Aseguramiento forzoso) vs Aseguramiento voluntario individual",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 185,
+    "uuid": "9b105803-5eac-4462-86da-e54cefbe13c1",
+    "name_es": "Centralización sanitaria absoluta vs Descentralización total de la gestión",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 186,
+    "uuid": "c1d8f0b2-cc58-4e69-9bf9-9a87b1f80bdd",
+    "name_es": "Patentes farmacéuticas perpetuas vs Abolición de propiedad intelectual médica",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 187,
+    "uuid": "3a1ef833-3b75-40de-95a8-a062f36801ad",
+    "name_es": "Vacunación obligatoria por ley vs Libertad de elección médica absoluta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 188,
+    "uuid": "caaba82e-2466-4117-9857-2fcf51705e33",
+    "name_es": "Cartera de servicios ilimitada (Todo incluido) vs Copago sanitario disuasorio",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Benefit coverage and patient charges are independent.",
+    "replacement_uuid": "6cdde41b-e30e-5469-bd35-f96729a8541d",
+    "replacement_pk": 1188,
+    "answers_migrated": false
+  },
+  {
+    "pk": 189,
+    "uuid": "b5d4f2d5-11de-466a-81c5-6d3876ed0ec7",
+    "name_es": "Inclusión de terapias alternativas/homeopatía vs Medicina basada exclusivamente en evidencia científica",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 190,
+    "uuid": "fd512150-af24-4da6-b7ff-fdaf995db83e",
+    "name_es": "Exclusividad de gestión pública vs Privatización total de la gestión sanitaria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 191,
+    "uuid": "b2f9a1b5-2c7f-47d8-981c-0ee8aaa465e4",
+    "name_es": "Financiación vía impuestos generales vs Sistema de seguros sociales (Bismarck)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 192,
+    "uuid": "2d180502-b225-4e6a-b73b-32dc6cc73562",
+    "name_es": "Subvención a todas las especialidades médicas vs Sin subvenciones a especialidades médicas",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 193,
+    "uuid": "5df245ee-e2d0-4fed-92c2-66c00c16dfef",
+    "name_es": "Estado del Bienestar 'Cuna a Tumba' vs Beneficencia privada voluntaria (Caridad)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 194,
+    "uuid": "82690ba3-760d-4826-ae10-eec35de54835",
+    "name_es": "Ayudas condicionadas al trabajo (Workfare) vs Ayudas incondicionales (Welfare)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 195,
+    "uuid": "1805a2a5-46f0-43e6-8179-68efd9b8d797",
+    "name_es": "Sistema nacional de cuidados (Dependencia y conciliación pública) vs Responsabilidad familiar/privada exclusiva",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 196,
+    "uuid": "2d33a475-476e-4519-8421-068c4a89de0d",
+    "name_es": "Parque público de vivienda masivo (Modelo Viena) vs Mercado de vivienda totalmente desregulado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 197,
+    "uuid": "773b954a-d1a7-473f-a3e2-8e4eac9f2c37",
+    "name_es": "Natalismo de estado (Incentivos agresivos) vs Antinatalismo",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Opposing subsidies does not entail antinatalism.",
+    "replacement_uuid": "1d26dfc9-3804-57f5-a989-67c9d80081e2",
+    "replacement_pk": 1197,
+    "answers_migrated": false
+  },
+  {
+    "pk": 198,
+    "uuid": "618e7935-baa8-4c61-8e15-98382ee85409",
+    "name_es": "Prestación por desempleo indefinida vs Sin desempleo estatal",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 199,
+    "uuid": "f6d5adb4-b2b7-42ca-a2e7-aa3430e88789",
+    "name_es": "Ingreso Mínimo Vital perpetuo vs Sin ayudas económicas individuales",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 200,
+    "uuid": "f1373f5e-2737-4492-9d90-886253ad89f6",
+    "name_es": "Blindaje del 'Triple Lock' de pensiones vs Eliminación de pensiones",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Pension uprating and abolition of pensions are different policies.",
+    "replacement_uuid": "46d854ab-532a-5ef6-a0ae-7e318b4f4754",
+    "replacement_pk": 1200,
+    "answers_migrated": false
+  },
+  {
+    "pk": 201,
+    "uuid": "b41746f6-b822-486c-8054-3eaffe329581",
+    "name_es": "Revalorización de pensiones extremo vs Eliminación de pensiones",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "The former pole duplicated pension abolition.",
+    "replacement_uuid": "c6a9f105-f807-52cb-ad39-dd6cfefb1581",
+    "replacement_pk": 1201,
+    "answers_migrated": false
+  },
+  {
+    "pk": 202,
+    "uuid": "3bc2d389-57b6-4f74-bce1-7b077890e35c",
+    "name_es": "Educación estatal obligatoria (Escolarización forzosa) vs Homeschooling/Unschooling libre",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 203,
+    "uuid": "13227616-f348-4668-83f7-95721335bae4",
+    "name_es": "Currículo único centralizado vs Libertad curricular total de los centros",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 204,
+    "uuid": "68adb59f-b0c9-404b-b9d5-451dac60d8e3",
+    "name_es": "Universidad gratuita universal vs Tasas universitarias de mercado (Matrícula completa)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 205,
+    "uuid": "725c5cb8-5bb2-4259-aec2-c2dd8627ce83",
+    "name_es": "Educación laica estricta (Laicismo excluyente) vs Educación religiosa/confesional obligatoria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 206,
+    "uuid": "75430239-fe87-464d-87b7-c27276dbc79a",
+    "name_es": "Educación en valores nacionales vs Educación en valores globales",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 207,
+    "uuid": "b9f56c3d-d62d-4768-998a-d903f079cd6f",
+    "name_es": "Eliminación progresiva de la escuela concertada vs Cheque escolar universal (Igualdad total público-privada)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 208,
+    "uuid": "28823837-1312-4ae0-b9b2-10c79195acff",
+    "name_es": "Inmersión lingüística obligatoria vs Eliminación de lengua vehicular",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Eliminating a language of instruction is not a usable policy endpoint.",
+    "replacement_uuid": "6659da2f-458d-55b1-bc3d-385271ea81c8",
+    "replacement_pk": 1208,
+    "answers_migrated": false
+  },
+  {
+    "pk": 209,
+    "uuid": "afb867fe-50eb-4b30-b61d-a60ba00d9de8",
+    "name_es": "Abolición del estatus benéfico de las 'Public Schools' vs Subvención estatal a la educación de élite",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 210,
+    "uuid": "12f9ab58-b11d-4cf3-bad1-38da4ea300ff",
+    "name_es": "Selección académica temprana (Grammar Schools) vs Educación comprensiva igualitaria (Comprehensive)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 211,
+    "uuid": "fcba0d64-3c28-4803-a43b-b86fd6418f30",
+    "name_es": "Clases en otro idioma obligadas vs Clases únicamente en idioma nacional",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 212,
+    "uuid": "8a3da6af-9fb5-4350-9882-0f5a5aac49b3",
+    "name_es": "Investigación estatal dirigida (Big Science) vs I+D exclusivamente privado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 213,
+    "uuid": "497bc368-c372-4091-b1fc-cccc3f35c56d",
+    "name_es": "Transhumanismo libre (Mejora genética humana) vs Bioconservadurismo estricto (Prohibición CRISPR/Clonación)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 214,
+    "uuid": "ab3555a7-e66f-401c-a260-0729d12b8caa",
+    "name_es": "Acceso abierto obligatorio (Science Commons) vs Protección estricta de patentes intelectuales",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 215,
+    "uuid": "0825f4c5-d64c-4169-a8ad-0963de195c04",
+    "name_es": "Exploración espacial estatal exclusiva vs Privatización del espacio total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 216,
+    "uuid": "70a4b334-1a62-4cc2-9fb9-19e4e195c67f",
+    "name_es": "Freno a la IA (Principio de precaución) vs Aceleracionismo tecnológico (e/acc)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 217,
+    "uuid": "505267a8-d925-405a-8848-9b690b7069b4",
+    "name_es": "Energía nuclear masiva vs Prohibición energía nuclear total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 218,
+    "uuid": "6003d063-f3f3-4d7a-bf49-be13bedd70c5",
+    "name_es": "Retorno de talento forzoso (Plan estatal de retorno) vs Laissez-faire en movilidad científica",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 219,
+    "uuid": "5dcc5a40-3a5b-4c76-a8ea-620624d52360",
+    "name_es": "Enfoque ARIA (Alto riesgo/Alto beneficio estatal) vs Financiación I+D conservadora tradicional",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 220,
+    "uuid": "1478761e-077c-4fc6-8be9-80c2101772fc",
+    "name_es": "Salida de la ESA inmediata vs Ampliación masivo de fondos destinados a la ESA",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 221,
+    "uuid": "51ff73f1-07eb-4d6e-9254-93131b16cc47",
+    "name_es": "Trabajo obligado vs Abolición del trabajo",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Forced labour and abolition of work were not a meaningful single scale.",
+    "replacement_uuid": "7acb5de8-5d13-5fcc-97d6-50cd436c1d54",
+    "replacement_pk": 1221,
+    "answers_migrated": false
+  },
+  {
+    "pk": 222,
+    "uuid": "f2decf93-a05b-4f8c-bcf0-c7ed67711171",
+    "name_es": "Sindicación forzada a cualquier trabajador vs Prohibición total a la sindicación",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 223,
+    "uuid": "e8a2e2a0-de5c-4903-99e5-d78f289c51d4",
+    "name_es": "Negociación Colectiva sectorial obligatoria vs Negociación individual/de empresa",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 224,
+    "uuid": "916d6233-0d30-4693-9f84-497d096be5ba",
+    "name_es": "Derecho a huelga irrestricto vs Huelga Prohibida",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 225,
+    "uuid": "944c195c-7b47-4edc-8050-f61506cb6d8f",
+    "name_es": "Reducción de jornada laboral máxima vs Libertad horaria contractual",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 226,
+    "uuid": "5a0bb53f-d8c1-444b-a70d-76c90ae5de2e",
+    "name_es": "Cuotas de género obligatorias en consejos vs Meritocracia ciega (Sin cuotas)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 227,
+    "uuid": "ea9ec5dd-9b50-4bf4-b2c0-8c18344b213a",
+    "name_es": "Modelo laboral rígido (Estatuto de los Trabajadores) vs Flexibilidad total (Gig Economy/Uberización)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 228,
+    "uuid": "1bc6112c-c7dc-4569-a817-3035aaffd57e",
+    "name_es": "Salario máximo (Topes salariales) vs Libertad de retribución ejecutiva",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 229,
+    "uuid": "a9548d8e-029b-4e54-ad35-d3c10b366214",
+    "name_es": "Democracia en la empresa (Cogestión obrera) vs Propiedad exclusiva de los accionistas",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 230,
+    "uuid": "7d0d7ab5-9947-4607-a5af-1249f482a2b1",
+    "name_es": "Prohibición de 'Zero-Hour Contracts' vs Flexibilidad contractual total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 231,
+    "uuid": "15b4c65c-e9e2-42b1-92ea-11d8f54eb010",
+    "name_es": "Contaminación mínima considerada delito mayor vs Productivismo sin restricciones",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 232,
+    "uuid": "8f21106d-b883-4539-b73c-15079af0508a",
+    "name_es": "Decrecimiento económico planificado vs Crecimiento sin restricciones",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 233,
+    "uuid": "590542c6-35d6-473f-8e83-3133cb814a01",
+    "name_es": "Derechos animales equiparables a humanos (Antiespecismo) vs Animales como propiedad/recurso (Antropocentrismo)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 234,
+    "uuid": "6da6d16d-d60a-414b-9fa5-802b72fb89cf",
+    "name_es": "Prohibición de vehículos de combustión vs Libertad de transporte absoluta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 235,
+    "uuid": "d722c32d-a360-47b2-a0fd-f0e0e1b098d4",
+    "name_es": "Política hidráulica de trasvases (Solidaridad hídrica) vs Autosuficiencia de cuenca/Desalación",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 236,
+    "uuid": "13d61c50-8c6a-4730-9955-fe492b97ed4b",
+    "name_es": "Protección estricta del 'Green Belt' vs Desarrollo urbanístico necesario (Build, build, build)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 237,
+    "uuid": "d6fb6d0e-8977-4d92-9e69-d3acec824600",
+    "name_es": "Prohibición de la caza deportiva vs Protección y fomento de la caza como actividad tradicional",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 238,
+    "uuid": "c38af527-891f-4acb-a909-3c2a80ff8244",
+    "name_es": "Planificación estatal urbana absoluta vs Urbanismo libre",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 239,
+    "uuid": "4856d879-196f-483e-9489-291fe94a92ce",
+    "name_es": "Infraestructura 100% pública vs Peajes y gestión privada de infraestructuras",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 240,
+    "uuid": "7478deb8-da1f-4697-9d17-7728450bb321",
+    "name_es": "Prioridad a la Alta Velocidad (AVE) radial vs Prioridad al tren de cercanías/media distancia",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 241,
+    "uuid": "b1a7ad08-1823-4899-85cc-4a3b1a6cecd8",
+    "name_es": "Finalización completa del proyecto HS2 vs Cancelación de grandes proyectos ferroviarios",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 242,
+    "uuid": "1e5a8e17-bc77-4a0b-bb3c-0c07aa9d69dc",
+    "name_es": "Vivienda pública en propiedad (Derecho a comprar) vs Vivienda pública solo en alquiler social",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 243,
+    "uuid": "6ac115be-8f83-484c-8383-d47e48086864",
+    "name_es": "Liberalización total sin restricciones del suelo vs Suelo estrictamente protegido por el estado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 244,
+    "uuid": "0968a16e-413d-40af-904a-c57970364a12",
+    "name_es": "Militarización de fronteras vs Control fronterizo civil/administrativo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 245,
+    "uuid": "6a766f26-0800-4b23-b142-ed927758cecf",
+    "name_es": "Fronteras abiertas a la inmigración vs Cierre total de fronteras a la inmigración",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 246,
+    "uuid": "2d80ba47-bcd9-4fbb-88f8-119b70f5ffc3",
+    "name_es": "Regularización masiva de inmigrantes vs Deportación inmediata de irregulares",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 247,
+    "uuid": "676b6851-4301-4409-8ac5-0511e82de50e",
+    "name_es": "Derecho por nacimiento en el territorio vs Prohibición de nuevas nacionalidades",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Citizenship rules were conflated with banning naturalisation.",
+    "replacement_uuid": "5b8e0a22-e5bd-5ff6-b709-732e86ef003e",
+    "replacement_pk": 1247,
+    "answers_migrated": false
+  },
+  {
+    "pk": 248,
+    "uuid": "e9531964-34f1-45b1-bca7-558ad480890f",
+    "name_es": "Procesamiento de asilo en terceros países (Modelo Ruanda) vs Procesamiento exclusivo en suelo nacional",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 249,
+    "uuid": "6767e26b-608b-4842-959d-d0afa12d76a3",
+    "name_es": "Retirada de concertinas y muros en Ceuta/Melilla vs Refuerzo de barreras físicas",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 250,
+    "uuid": "421d2cf1-8eec-4dd4-80b5-b154177d0f30",
+    "name_es": "Ley de Violencia de Género a favor del hombre vs Ley de Violencia de Género a favor de la mujer",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "The former pro-men versus pro-women framing misrepresented both positions.",
+    "replacement_uuid": "95cd33a2-a9ef-5f38-8ba4-16213afe78b0",
+    "replacement_pk": 1250,
+    "answers_migrated": false
+  },
+  {
+    "pk": 251,
+    "uuid": "e538a411-d32c-4464-b22a-b1249b7b72ec",
+    "name_es": "Cumplimiento estricto de la 'Equality Act' vs Abolición de leyes de diversidad e inclusión (Anti-Woke)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 252,
+    "uuid": "e6af5635-1512-4b20-b185-8039240091ad",
+    "name_es": "Reconocimiento de familia multiparental (Poliamor legal) vs Familia nuclear tradicional exclusiva",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 253,
+    "uuid": "3e1bd581-ac17-44a8-95f0-ffabe8e56134",
+    "name_es": "Libertad sexual total vs Prohibición y persecución de relaciones extramatrimoniales",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 254,
+    "uuid": "4ae12ef9-ed42-44b9-8482-bc26e0e01f77",
+    "name_es": "Orientación sexual libre vs Persecución penal de ciertas orientaciones sexuales",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 255,
+    "uuid": "16548ee3-43e2-4526-a30e-c8d41370ed34",
+    "name_es": "Libertad de culto vs Religión forzada",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 256,
+    "uuid": "23e34464-3ab7-49c4-8601-91cdd4127404",
+    "name_es": "Cultura subvencionada vs Cultura de mercado (Sin subvenciones)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 257,
+    "uuid": "39f74610-e713-487a-b416-996dd7e21ec3",
+    "name_es": "Fomento y subvención masiva de la Tauromaquia vs Abolición total de la Tauromaquia",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 258,
+    "uuid": "fb2fe90f-ec7d-4711-a8e1-f3592b8ad16e",
+    "name_es": "Canon de la BBC obligatorio (License Fee) vs Financiación privada/voluntaria de la BBC",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 259,
+    "uuid": "8e043d8b-655c-4e7b-b919-00e6e04158e3",
+    "name_es": "Patrimonio histórico intocable vs Prioridad a la modernización (Demolición)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 260,
+    "uuid": "4f8f66f9-6d4c-4f56-81d8-5734d69514c6",
+    "name_es": "Práctica de deporte obligatoria vs Práctica de deporte perseguida",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Compulsory versus persecuted sport was an artificial opposition.",
+    "replacement_uuid": "c1653652-0d8e-56a2-94cf-9f5801b173a3",
+    "replacement_pk": 1260,
+    "answers_migrated": false
+  },
+  {
+    "pk": 261,
+    "uuid": "bc6d2247-901e-47b3-a9ee-15265fa600cd",
+    "name_es": "Deporte base estatal gratuito vs Clubes deportivos privados exclusivamente",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 262,
+    "uuid": "d9aeb7e3-3e2e-4d93-9d6b-bca4dc509b19",
+    "name_es": "Soberanía de datos (Nube nacional obligatoria) vs Flujo libre de datos global",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 263,
+    "uuid": "fb1c0989-409d-4073-be8f-6a36687017b8",
+    "name_es": "Identidad digital obligatoria para redes sociales vs Anonimato absoluto en la red",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 264,
+    "uuid": "a3783f1e-f33c-4f00-ac2e-88f4a2f420ff",
+    "name_es": "Regulación preventiva de la IA (Freno innovador) vs 'Laissez-faire' en Inteligencia Artificial",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 265,
+    "uuid": "3533e51c-5086-4dfc-aad0-de6f72621aea",
+    "name_es": "Derecho al olvido (Borrado de historial) vs Registro público inmutable",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 266,
+    "uuid": "5373bf57-6c21-4514-9500-4aac59be2e08",
+    "name_es": "Voto obligatorio sancionable vs Abstención activa permitida",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 267,
+    "uuid": "fac70ae1-4838-443c-8342-3d58bf332dc2",
+    "name_es": "Edad de voto a cualquier edad vs Sufragio restringido condiciones rígidas",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Voting age is independent of other suffrage restrictions.",
+    "replacement_uuid": "0fafc2a7-3909-57c0-aa5f-eaf1e49ac26c",
+    "replacement_pk": 1267,
+    "answers_migrated": false
+  },
+  {
+    "pk": 268,
+    "uuid": "0feb22b6-54dd-4b2b-aa6f-74dc49d6eedd",
+    "name_es": "Listas electorales abiertas (Voto a la persona) vs Listas cerradas y bloqueadas (Disciplina de partido)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 269,
+    "uuid": "9ca0ce9f-20c8-40b0-aeda-31f3f17bddcc",
+    "name_es": "Financiación de partidos exclusivamente pública vs Financiación de partidos exclusivamente privada",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 270,
+    "uuid": "74fe6dc2-93d7-44bc-9321-829896145a77",
+    "name_es": "Prohibición total de lobbies (Grupos de presión) vs Libertad de cabildeo absoluta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 271,
+    "uuid": "681b5db6-6b49-4b4f-9ef6-8683e5c9c80b",
+    "name_es": "Inhabilitación política perpetua por corrupción vs Reinserción política permitida",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 272,
+    "uuid": "74425c5b-4f36-4d57-8335-93b4b69f0a39",
+    "name_es": "Eliminación total de aforamientos vs Blindaje judicial total a políticos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 273,
+    "uuid": "7041e698-bdb6-4c04-aecd-0387364fdbcd",
+    "name_es": "Abolición de la Cámara de los Lores vs Cámara de los Lores designada (No electa)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 274,
+    "uuid": "4a2aed6e-5975-4929-873c-e075bb41373d",
+    "name_es": "Publicidad total de agendas políticas vs Privacidad y secreto de reuniones oficiales",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 275,
+    "uuid": "d997671f-a8b1-4654-a812-1b5e49d74e42",
+    "name_es": "Tecnocracia (Gobierno de expertos no electos) vs Populismo (Voluntad directa sin filtros)",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Expertise and populism were conflated with appointment methods.",
+    "replacement_uuid": "02dd4f3b-ab28-5b27-8fc1-1ac13b310d40",
+    "replacement_pk": 1275,
+    "answers_migrated": false
+  },
+  {
+    "pk": 276,
+    "uuid": "502d76fe-fa6e-4bef-b99f-b44e1e9c3d8e",
+    "name_es": "Reindustrialización estatal forzosa (Sustitución de importaciones) vs Deslocalización industrial libre (Eficiencia global)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 277,
+    "uuid": "20c10ba4-496d-409b-933e-035e1b55b564",
+    "name_es": "Nacionalización de sectores estratégicos (Energía/Telco) vs Privatización total de infraestructuras críticas",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 278,
+    "uuid": "8d1b52bc-a668-42c7-9451-fba99ddf786d",
+    "name_es": "Impuesto específico a la robotización vs Subvención masiva a la automatización",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 279,
+    "uuid": "6fcc9b4d-8a34-4035-989d-3442e33b366f",
+    "name_es": "Soberanía de chips (Fundiciones nacionales) vs Dependencia del mercado global de semiconductores",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 280,
+    "uuid": "4865ee48-3bf7-47cd-ac08-68a5ca35051d",
+    "name_es": "Rescate a industrias zombis (Mantenimiento del empleo) vs Destrucción creativa (Dejar caer empresas ineficientes)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 281,
+    "uuid": "16a6bf88-7f96-47a5-be4f-b85a0f015284",
+    "name_es": "Minería extractiva máxima sin límites vs Prohibición total de nueva minería",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 282,
+    "uuid": "f4d5d821-4904-45cb-a501-710df83f3b0b",
+    "name_es": "Desmantelamiento de la industria turística para reindustrializar vs Apuesta total por el sector servicios",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 283,
+    "uuid": "ad93d0db-011a-4d91-96b8-3f1981f98c07",
+    "name_es": "Divergencia regulatoria post-Brexit (Standards propios) vs Alineación dinámica con estándares industriales UE",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 284,
+    "uuid": "5eeccbef-72d5-402a-b845-d2094aeeab6f",
+    "name_es": "Industria verde obligatoria vs Neutralidad tecnológica de mercado",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 285,
+    "uuid": "60cba1ef-646a-43bb-9e8f-acf6fc176afe",
+    "name_es": "Cooperativas industriales obligatorias vs Propiedad capitalista corporativa",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 286,
+    "uuid": "2e12cca3-62b5-4ba4-9cce-eaf9233b92f2",
+    "name_es": "Herencia Básica Universal vs Herencia privada familiar exclusiva",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 287,
+    "uuid": "818e7026-f4e0-43fb-8099-abde10e77227",
+    "name_es": "Avales públicos al 100% para vivienda joven vs Ahorro previo obligatorio (Sin intervención)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 288,
+    "uuid": "3d3f8cb0-b169-4488-8d7d-839a46f2ccfe",
+    "name_es": "Condonación total de deuda estudiantil vs Pago íntegro de préstamos universitarios",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 289,
+    "uuid": "92f1a3a5-f3c9-4e86-ba6d-6daa7ea90833",
+    "name_es": "Bono Cultural Joven universal vs Cultura sin subvenciones etarias",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 290,
+    "uuid": "bb0d4263-f49d-4b48-b656-36aeef4ca333",
+    "name_es": "Prioridad presupuestaria a juventud vs Prioridad presupuestaria a pensionistas",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 291,
+    "uuid": "6dd2a5bc-aef8-4653-a406-748ee411208c",
+    "name_es": "Erasmus/Movilidad financiada totalmente vs Movilidad internacional autofinanciada",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 292,
+    "uuid": "345ae3e0-497c-4edf-9cd2-540d12e141fc",
+    "name_es": "Salario mínimo interprofesional reducido para jóvenes vs Mismo salario mínimo universal",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 293,
+    "uuid": "0de03c22-4ff3-46f4-b5a1-5582d2b9180f",
+    "name_es": "Servicio social obligatorio para jóvenes vs Libertad civil total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 294,
+    "uuid": "f89bf20d-5bc0-4c69-b97b-489ff274767d",
+    "name_es": "Prohibición de contratos de prácticas no remunerados vs Libertad de voluntariado corporativo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 295,
+    "uuid": "51c384da-0402-4f59-81a0-9b055e2e93c8",
+    "name_es": "Prohibición total de Casas de Apuestas vs Libertad absoluta de negocio de apuestas",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 296,
+    "uuid": "ee127865-f542-4bf4-be19-6933ca356409",
+    "name_es": "Prohibición de Cajas de Botín vs Libertad comercial absoluta de azar",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 297,
+    "uuid": "d67495ca-5e74-4ab4-9ce0-c169d358de7f",
+    "name_es": "Obsolescencia programada como delito penal vs Libertad de diseño y fabricación",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 298,
+    "uuid": "42a08b2b-f2f5-4e3c-8caf-7356747ab26a",
+    "name_es": "Derecho a reparar obligatorio (Índices y piezas) vs Protección total de propiedad intelectual (Hardware cerrado)",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 299,
+    "uuid": "e47da01a-ccf9-43d1-b747-3d770e5e7a73",
+    "name_es": "Prohibición de publicidad de alimentos nocivos vs Libertad de expresión comercial absoluta",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 300,
+    "uuid": "43a027bc-b969-420a-838a-16427ffed55c",
+    "name_es": "Retorno obligatorio al Sistema Imperial de medidas vs Uso exclusivo del Sistema Métrico",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 301,
+    "uuid": "0a0529d1-b73a-4b90-8652-a7fa9baa33f9",
+    "name_es": "Regulación estricta de precios de alquiler vs Libertad de mercado inmobiliario",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 302,
+    "uuid": "b332dc0e-9ebc-441c-a3c4-4b5e7e34c984",
+    "name_es": "Prohibición del telemarketing (Llamadas spam) vs Libertad comercial telefónica",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 303,
+    "uuid": "cb7fd06e-8457-43ea-9ecf-9f977805285b",
+    "name_es": "Etiquetado nutricional obligatorio vs Información nutricional voluntaria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 304,
+    "uuid": "8e4a43f9-2506-4950-b578-a8ea80a10d3e",
+    "name_es": "Garantía de productos vitalicia vs Garantía contractual mínima o nula",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 305,
+    "uuid": "c480edfb-a8e6-4e2d-b72d-10c542b4a8cd",
+    "name_es": "Turismo abolido vs Turismo libre",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 306,
+    "uuid": "9e77ab3b-d509-4bc2-b775-54adca29de34",
+    "name_es": "Prohibición total de pisos turísticos vs Desregulación total del alquiler vacacional",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 307,
+    "uuid": "1287261b-fae9-46c2-8beb-b421226294d1",
+    "name_es": "Prohibición de atraque de megacruceros vs Fomento activo del turismo de cruceros",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 308,
+    "uuid": "40910c02-52e8-493a-9abf-91bbcfaacfd5",
+    "name_es": "Demolición de hoteles en primera línea (Ley de Costas estricta) vs Amnistía urbanística costera",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 309,
+    "uuid": "32d10827-0676-413b-a222-9a6d569572b9",
+    "name_es": "Protección privilegiada al turista vs Desamparo civil al turista",
+    "decision": "replace",
+    "review": "polarity_and_structure",
+    "reason": "Civil abandonment is not an alternative legal framework.",
+    "replacement_uuid": "dfb6ca23-d819-5645-941e-037212f3ae23",
+    "replacement_pk": 1309,
+    "answers_migrated": false
+  },
+  {
+    "pk": 310,
+    "uuid": "ba8a3d16-021d-4141-8022-873bfd4af197",
+    "name_es": "Visados obligatorios para turistas UE vs Libre circulación turística total",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 311,
+    "uuid": "c368f08c-0904-4bf9-85c7-f33d5ad7d105",
+    "name_es": "Prohibición de vuelos cortos vs Libertad de mercado aéreo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 312,
+    "uuid": "b4e840ea-48ea-454d-940b-0641e931e455",
+    "name_es": "Limitación de aforo en ciudades/parques naturales vs Acceso libre sin cupos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 313,
+    "uuid": "ac509337-5bc5-4940-9da3-6dc9113a0359",
+    "name_es": "Restricción de compra de vivienda a extranjeros vs Mercado inmobiliario abierto globalmente",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 314,
+    "uuid": "bac26c7b-9d97-47a7-837d-869956fff20a",
+    "name_es": "Zonas 'libres de alcohol' en turismo vs Responsabilidad individual en consumo",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 315,
+    "uuid": "0eb5bd1d-5de3-4698-a118-72f293e96600",
+    "name_es": "Prohibición total de organismos modificados genéticamente (OGM) vs Libertad de cultivo de transgénicos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 316,
+    "uuid": "abf430f7-6f11-4d9a-a69c-ac1efe7531b1",
+    "name_es": "Prohibición de las macrogranjas vs Libertad de ganadería industrial intensiva",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 317,
+    "uuid": "4952fdec-bc93-475d-b658-83ecae95df31",
+    "name_es": "Soberanía alimentaria (Autarquía agrícola) vs Dependencia del mercado global de alimentos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 318,
+    "uuid": "732dcd75-cbc4-4895-bdf4-527f1addd333",
+    "name_es": "Fomento y legalización de carne de laboratorio vs Prohibición de carne sintética",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 319,
+    "uuid": "95d193fa-c3c7-4f90-b017-e7fa7191835f",
+    "name_es": "Cierre forzoso de regadíos ilegales vs Legalización y amnistía de regadíos",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 320,
+    "uuid": "60c47f24-0977-4ee3-8d7e-f0cd1eb9506b",
+    "name_es": "Subvenciones agrícolas condicionadas al medio ambiente (ELMS) vs Sin subvenciones agrícolas",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 321,
+    "uuid": "c2fdf53a-4330-464f-ae09-4dd7872cd777",
+    "name_es": "Prohibición total de pesca de arrastre vs Libertad de artes de pesca",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 322,
+    "uuid": "4e514c3e-7aa5-40c3-b8f8-174e3f219977",
+    "name_es": "Impuesto a la carne vs Subvención estatal al consumo de carne",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  },
+  {
+    "pk": 323,
+    "uuid": "572ee84c-c15a-4092-8fce-c53b0e4a5b1c",
+    "name_es": "Fijación de precios mínimos en origen vs Libertad de precios de la cadena alimentaria",
+    "decision": "retain",
+    "review": "polarity_and_structure",
+    "reason": "Deliberate policy continuum; repeated topics across levels remain independent."
+  }
+]

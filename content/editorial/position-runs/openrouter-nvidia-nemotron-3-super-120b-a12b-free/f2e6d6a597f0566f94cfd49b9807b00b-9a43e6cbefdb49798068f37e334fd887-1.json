@@ -1,0 +1,57 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, ecologista y feminista, lo que implica una postura favorable a una tributación elevada sobre los beneficios empresariales para financiar políticas públicas de redistribución, sostenibilidad y bienestar social. Esta posición se alinea con su participación en gobiernos de coalición que han impulsado aumentos en el gasto público y la progresividad fiscal. La incertidumbre proviene de la falta de declaraciones explícitas sobre tipos impositivos concretos en su programa reciente, aunque su ideología y acciones de gobierno respaldan una carga fiscal elevada para las empresas.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, ecologist and feminist political organization, which implies support for high taxation on corporate profits to fund public policies on redistribution, sustainability and social welfare. This aligns with its participation in coalition governments that have increased public spending and fiscal progressivity. Uncertainty arises from the lack of explicit statements on specific tax rates in recent programmes, though its ideology and governmental actions support a high tax burden on businesses.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "e26afa597d414c97b1d02713449c43df": {
+      "value": -60,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende un modelo de protección social basado en la solidaridad y la progresividad, lo que se traduce en una preferencia por cotizaciones sociales vinculadas al ingreso real sin tope, como mecanismo para garantizar la equidad y la sostenibilidad de los sistemas de bienestar. Esta posición es coherente con su identidad de izquierdas y su apoyo a políticas que reducen la desigualdad. El margen refleja la ausencia de pronunciamientos específicos sobre la estructura exacta de las cotizaciones, aunque su marco ideológico y su historial en gobiernos progresistas respaldan una contribución proporcional al ingreso.",
+      "justification_en": "The entity advocates a social protection model based on solidarity and progressivity, which translates into a preference for social contributions linked to real income without a cap, as a mechanism to ensure equity and sustainability of welfare systems. This aligns with its left-wing identity and support for policies reducing inequality. The margin reflects the lack of specific pronouncements on the exact structure of contributions, though its ideological framework and record in progressive governments support income-proportional contributions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": -50,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís apoya medidas fiscales orientadas a corregir externalidades negativas, como impuestos al carbono o a plásticos de un solo uso, dentro de su agenda ecologista y de transición energética. Esto indica una inclinación hacia impuestos pigouvianos punitivos como herramienta de ingeniería social fiscal para promover comportamientos sostenibles. Sin embargo, no se opone frontalmente a la neutralidad fiscal en todos los ámbitos, lo que genera incertidumbre equilibrada en ambos lados del eje.",
+      "justification_en": "Més-Compromís supports fiscal measures aimed at correcting negative externalities, such as carbon taxes or levies on single-use plastics, within its ecologist and energy transition agenda. This indicates a leaning towards punitive Pigouvian taxes as a tool of fiscal social engineering to promote sustainable behaviour. However, it does not outright oppose fiscal neutrality in all areas, resulting in balanced uncertainty on both sides of the axis.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    },
+    "fc0ced4beaf54315909c571b3b1e82c2": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad rechaza claramente cualquier forma de fiscalidad confiscatoria, ya que su ideología progresista se basa en la democracia, los derechos humanos y el Estado de derecho, no en la expropiación o el control total de los ingresos. Su modelo favorece impuestos progresivos pero dentro de un marco de sostenibilidad económica y justicia fiscal, no la apropiación del 100% marginal. Al mismo tiempo, no defiende una fiscalidad voluntaria basada únicamente en donaciones, pues considera esencial el papel del Estado en la redistribución y la provisión de bienes públicos. El margen refleja mayor incertidumbre hacia la derecha, ya que aunque niega lo confiscatorio, su apoyo a una intervención estatal significativa deja abierta la interpretación sobre cuán lejos llega su visión del papel fiscal del Estado.",
+      "justification_en": "The entity clearly rejects any form of confiscatory taxation, as its progressive ideology is based on democracy, human rights and the rule of law, not expropriation or total income control. Its model favours progressive taxes within a framework of economic sustainability and fiscal justice, not the appropriation of 100% marginal income. At the same time, it does not advocate a purely voluntary taxation system based solely on donations, as it considers the State's role in redistribution and public goods provision essential. The margin reflects greater uncertainty towards the right, as although it rejects confiscation, its support for significant state intervention leaves room for interpretation on how far its vision of the State's fiscal role extends.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

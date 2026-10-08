@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "fd590e1cceb546508e387e05d6ad13bc": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una posición moderada en materia de seguridad y derechos civiles, apoyando políticas de cooperación con el Estado español en temas como la lucha contra el terrorismo y el control de fronteras, sin impulsar una base de datos de ADN universal. Su enfoque priorizó el respeto a las garantías individuales y el equilibrio entre seguridad y libertades, especialmente durante los gobiernos de coalición con PSOE y PP, donde se alineó con medidas de control presupuestarias y de estado de derecho que no incluían fichaje genético masivo. Esto refleja una inclinación hacia la destrucción de muestras de no condenados como principio de protección de la intimidad, aunque sin una postura abolicionista explícita.",
+      "justification_en": "The party held a moderate stance on security and civil rights, supporting cooperation with the Spanish state on issues like counter-terrorism and border control, without advocating for a universal DNA database. It prioritized respect for individual guarantees and a balance between security and liberties, especially during coalition governments with PSOE and PP, aligning with budgetary and rule-of-law measures that did not include mass genetic profiling. This reflects an inclination toward the destruction of samples from non-convicted as a privacy protection principle, though without an explicit abolitionist position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

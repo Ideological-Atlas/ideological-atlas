@@ -4,11 +4,11 @@ import { RoadmapSection } from '@/components/organisms/features/RoadmapSection';
 
 export function FeaturesView() {
   return (
-    <div className="relative flex w-full flex-col overflow-hidden">
+    <div className="relative flex w-full min-w-0 flex-col overflow-hidden">
       <FeaturesHero />
 
-      <div className="bg-muted/40 border-border w-full border-t py-24">
-        <div className="layout-content-container mx-auto w-full max-w-7xl px-6">
+      <div className="bg-muted/40 border-border w-full border-t py-20 md:py-28">
+        <div className="layout-content-container mx-auto w-full max-w-7xl min-w-0 px-6 md:px-10 lg:px-12">
           <CurrentFeaturesGrid />
           <RoadmapSection />
         </div>

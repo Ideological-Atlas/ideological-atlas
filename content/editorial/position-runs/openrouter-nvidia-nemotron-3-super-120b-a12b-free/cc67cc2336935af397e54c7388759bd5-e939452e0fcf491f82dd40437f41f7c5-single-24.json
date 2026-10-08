@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "e939452e0fcf491f82dd40437f41f7c5",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define como una organización nacionalista, autonomista, progresista y de estructura federal, que defiende la autonomía de las islas dentro de España, la Constitución y la monarquía, rechazando la independencia. Su ideología incluye posturas progresistas como el apoyo a la ley de eutanasia y la ley del 'sólo sí es sí', lo que refleja una apertura al reconocimiento de la diversidad cultural y social dentro del marco autonómico español. Sin embargo, su enfoque principal es la defensa de la identidad canaria dentro de la unidad de España, lo que indica una posición equilibrada entre el reconocimiento de particularidades y la integración en el Estado español, sin llegar al multiculturalismo explícito ni al asimilacionismo rígido.",
+      "justification_en": "Canarian Coalition defines itself as a nationalist, autonomist, progressive and federal organization that defends the autonomy of the islands within Spain, the Constitution and the monarchy, rejecting independence. Its ideology includes progressive stances such as supporting the euthanasia law and the 'only yes means yes' law, reflecting an openness to recognizing cultural and social diversity within the Spanish autonomous framework. However, its main focus is defending Canarian identity within the unity of Spain, indicating a balanced position between recognizing particularities and integration into the Spanish state, without reaching explicit multiculturalism or rigid assimilationism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

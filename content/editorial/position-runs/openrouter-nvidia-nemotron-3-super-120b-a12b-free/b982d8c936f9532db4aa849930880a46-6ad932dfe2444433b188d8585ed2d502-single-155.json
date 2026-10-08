@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "6ad932dfe2444433b188d8585ed2d502",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d6fb6d0e89774d929e69d3acec824600": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No se encuentra en el material factual ninguna referencia explícita a la posición de Convergència Democràtica de Catalunya respecto a la caza deportiva ni a su protección como actividad tradicional. El partido se centró en el nacionalismo catalán, el liberalismo y posteriormente el independentismo, sin que se mencione su postura sobre temas relacionados con la caza, por lo que no se puede determinar una posición declarada en este eje.",
+      "justification_en": "The factual material contains no explicit reference to Democratic Convergence of Catalonia's stance on recreational hunting versus its protection as a traditional activity. The party focused on Catalan nationalism, liberalism, and later independence, with no mention of its position on hunting-related issues, so no declared stance can be determined on this axis.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://www.wikidata.org/wiki/Q1129443"
+      ]
+    }
+  }
+}

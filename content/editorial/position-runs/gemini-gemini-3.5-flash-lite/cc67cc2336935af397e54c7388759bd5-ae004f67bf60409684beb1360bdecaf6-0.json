@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": 12,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria se define formalmente como una organización de carácter progresista y autonomista dentro del marco constitucional español, combinando en distintas etapas posiciones de centro o centroderecha con evolución hacia medidas sociales recientes, como su apoyo a leyes de derechos civiles y autonómicos. Esta trayectoria plural y de naturaleza transversal justifica una puntuación cercana al centro con un leve sesgo conservador en determinados aspectos de su gestión y pactos territoriales. El margen refleja la diversidad de sensibilidades internas a lo largo de su historia.",
+      "justification_en": "Coalición Canaria formally defines itself as a progressive and autonomist organization within the Spanish constitutional framework, combining at different stages center or center-right positions with an evolution toward recent social measures, such as its support for civil and regional rights laws. This plural and transversal trajectory justifies a score close to the center with a slight conservative bias in certain aspects of its management and territorial pacts. The margin reflects the diversity of internal sensitivities throughout its history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

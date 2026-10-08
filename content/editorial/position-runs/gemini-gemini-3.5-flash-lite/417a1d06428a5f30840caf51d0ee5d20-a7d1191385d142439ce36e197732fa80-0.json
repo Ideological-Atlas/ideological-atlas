@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": 25,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "A partir de la pertenencia de la entidad a la familia de la izquierda y ecologismo político, se infiere una postura prudente u opuesta a la explotación minera intensiva sin control ambiental, alineándose con la protección del entorno natural. No se disponen de datos numéricos exactos en la documentación sobre cuotas extractivas, por lo que se establece este intervalo moderado hacia el sector derecho.",
+      "justification_en": "Based on the entity's membership in the left-wing and political environmentalist family, a cautious or opposed stance to intensive extractive mining without environmental control is inferred, aligning with the protection of the natural environment. No exact numerical data are available in the documentation regarding extraction quotas, thus this moderate interval toward the right sector is established.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad defiende explícitamente el mantenimiento y refuerzo del sector público y la oposición a las políticas de austeridad neoliberales, promoviendo la intervención estatal en áreas clave. El margen refleja la fuerte convicción doctrinal documentada en sus manifiestos y programas de acción política.",
+      "justification_en": "The entity explicitly defends the maintenance and strengthening of the public sector and opposition to neoliberal austerity policies, promoting state intervention in key areas. The margin reflects the strong doctrinal conviction documented in its manifestos and political action programs.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": -75,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Los planteamientos de la organización priorizan la protección social y el mantenimiento del empleo frente a las dinámicas de mercado basadas en la destrucción de empresas ineficientes. El margen considera la coherencia ideológica general observada en su trayectoria institucional.",
+      "justification_en": "The organization's approaches prioritize social protection and job maintenance over market dynamics based on the destruction of inefficient companies. The margin considers the general ideological coherence observed throughout its institutional trajectory.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": -60,
+      "margin_left": 20,
+      "margin_right": 15,
+      "provenance": "family",
+      "justification_es": "Como fuerza de la izquierda transformadora, apoya la soberanía económica nacional y la protección frente a la dependencia exterior desregulada, aunque no detalla un programa estricto de sustitución de importaciones de carácter autárquico. El margen abarca esta aproximación doctrinal general.",
+      "justification_en": "As a force of the transforming left, it supports national economic protection against unregulated external dependence, although it does not detail a strict autarkic import substitution program. The margin covers this general doctrinal approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido incorpora en su discurso y bases programáticas la urgencia de la transición ecológica, promoviendo marcos regulatorios estrictos en materia medioambiental frente a la autorregulación de los mercados. El margen se debe a la centralidad de este eje en sus propuestas recientes.",
+      "justification_en": "The party incorporates into its discourse and programmatic bases the urgency of the ecological transition, promoting strict regulatory frameworks in environmental matters over market self-regulation. The margin is due to the centrality of this axis in its recent proposals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": -40,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Derivado de su adscripción ideológica anticapitalista y de fomento de la economía social, favorece formas de autogestión y propiedad colectiva, sin que conste una exigencia absoluta y universal de cooperativas industriales obligatorias en la documentación. El margen refleja esta dualidad estratégica.",
+      "justification_en": "Derived from its anti-capitalist ideological affiliation and promotion of the social economy, it favors forms of self-management and collective ownership, although an absolute and universal requirement for mandatory industrial cooperatives does not appear in the documentation. The margin reflects this strategic duality.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    },
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": -50,
+      "margin_left": 25,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "La tendencia general del partido es partidaria de fortalecer la soberanía económica estatal y reducir dependencias estratégicas exteriores, aunque no se detalla un plan específico sobre fundiciones nacionales de semiconductores en las fuentes adjuntas. El margen expresa esa incertidumbre técnica.",
+      "justification_en": "The party's general tendency is to strengthen state economic sovereignty and reduce external strategic dependencies, although a specific plan on national semiconductor foundries is not detailed in the attached sources. The margin expresses that technical uncertainty.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": -45,
+      "margin_left": 30,
+      "margin_right": 20,
+      "provenance": "family",
+      "justification_es": "Dentro de su familia política se discute la protección de los trabajadores ante la automatización masiva mediante fiscalidad o redistribución, evitando incentivar sin control la sustitución laboral. El margen amplio refleja la ausencia de una medida impositiva concreta sobre robots en los textos analizados.",
+      "justification_en": "Within its political family, the protection of workers against mass automation through taxation or redistribution is debated, avoiding unmanaged incentives for job replacement. The wide margin reflects the absence of a specific tax measure on robots in the analyzed texts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

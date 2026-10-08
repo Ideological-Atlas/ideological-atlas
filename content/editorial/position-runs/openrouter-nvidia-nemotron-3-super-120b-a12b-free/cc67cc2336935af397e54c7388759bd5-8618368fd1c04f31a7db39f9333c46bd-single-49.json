@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c776916a17234198ab458881f269499b": {
+      "value": 40,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha mantenido una postura favorable a la descentralización y al autogobierno dentro del marco constitucional español, lo que refleja una preferencia por mecanismos de autonomía financiera y fiscal que reduzcan la dependencia del control centralizado, aunque sin abrazar plenamente la emisión privada de dinero. Su defensa de la capacidad de las islas para gravar y gestionar recursos propios sugiere una inclinación hacia modelos que limitan el monopolio del Banco Central en favor de mayor autonomía regional, pero dentro del sistema financiero estatal existente.",
+      "justification_en": "The Canarian Coalition has supported decentralization and self-government within Spain's constitutional framework, reflecting a preference for financial and fiscal autonomy mechanisms that reduce dependence on centralized control, without fully embracing private money issuance. Its advocacy for the islands' capacity to levy and manage their own resources suggests an inclination toward models that limit the Central Bank's monopoly in favor of greater regional autonomy, but still within the existing state financial system.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

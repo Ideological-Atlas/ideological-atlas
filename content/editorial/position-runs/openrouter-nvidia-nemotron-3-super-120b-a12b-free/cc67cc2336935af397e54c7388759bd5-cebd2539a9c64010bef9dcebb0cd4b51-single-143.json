@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": -20,
+      "margin_left": 15,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria defiende la educación pública y estatal como pilar de la cohesión social y territorial, alineada con su visión progresista y de igualdad de oportunidades. Aunque respeta la diversidad educativa, no promueve activamente el homeschooling como alternativa generalizada, priorizando la escolarización obligatoria como garantía de acceso universal. Esto se refleja en su apoyo a políticas educativas públicas y su participación en gobiernos que han mantenido y fortalecido el sistema educativo estatal en Canarias.",
+      "justification_en": "Canarian Coalition supports public and state education as a pillar of social and territorial cohesion, aligned with its progressive vision and equal opportunities. While it respects educational diversity, it does not actively promote homeschooling as a generalized alternative, prioritizing compulsory schooling as a guarantee of universal access. This is reflected in its support for public education policies and its participation in governments that have maintained and strengthened the state education system in the Canary Islands.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

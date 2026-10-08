@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "52c7d955239f5fae86d44e2cae93cf48",
+  "entity_uuid": "e564e10b1bc354a7be62aa9056add5b4",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7acb5de85d135fcc97d650cd436c1d54": {
+      "value": 18,
+      "margin_left": 27,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "El material describe un régimen liberal-conservador, oligárquico y con desigualdad social, pero no documenta prestaciones condicionadas al trabajo. La orientación hacia el polo de menor apoyo sin condición se infiere débilmente de esos rasgos; la falta de datos sobre protección social deja amplio margen a ambos lados.",
+      "justification_en": "The material describes a liberal-conservative, oligarchic regime marked by social inequality, but documents no work-conditioned benefits. A weak lean toward less support without work conditions is inferred from those traits; the lack of evidence on social protection leaves broad uncertainty on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "1d26dfc9380457f5a98967c9d80081e2": {
+      "value": 12,
+      "margin_left": 28,
+      "margin_right": 31,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen ayudas por nacimiento. El carácter conservador y confesional del régimen permite inferir cierta afinidad con políticas familiares tradicionales, pero no demuestra que hubiera incentivos públicos específicos; por eso la posición es débil y queda abierta en ambas direcciones.",
+      "justification_en": "The sources do not describe birth grants. The regime’s conservative and confessional character may suggest some affinity with traditional family policies, but it does not establish specific public incentives for childbirth; the inferred position is therefore weak and uncertain in both directions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "46d854ab532a5ef6a0ae7e318b4f4754": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 36,
+      "provenance": "family",
+      "justification_es": "El material no aborda la actualización de pensiones ni una regla comparable a la británica. La época y la orientación conservadora del régimen no bastan para inferir una preferencia concreta entre proteger el poder adquisitivo y limitar la actualización; la posición queda prácticamente indeterminada.",
+      "justification_en": "The material does not address pension uprating or a policy comparable to the British rule. The period and the regime’s conservative orientation are insufficient to infer a preference between protecting purchasing power and limiting increases, so the position remains largely undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "c6a9f105f80752cbad39dd6cfefb1581": {
+      "value": 19,
+      "margin_left": 31,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Las fuentes no detallan políticas de pensiones. La descripción de un sistema oligárquico y conservador permite inferir una inclinación leve hacia la contención del gasto social frente a aumentos reales, aunque no acredita una postura sobre pensiones; esa ausencia amplía la incertidumbre a ambos lados.",
+      "justification_en": "The sources provide no detail on pension policy. Their description of an oligarchic, conservative system supports a slight inference toward limiting social spending rather than granting real increases, but does not establish a position on pensions; that gap leaves substantial uncertainty on both sides.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material no trata la protección de consumidores ni los servicios turísticos. La existencia de un Estado liberal y de instituciones constitucionales no permite determinar si el régimen habría preferido garantías legales reforzadas o dejar más margen al contrato; la posición queda indeterminada.",
+      "justification_en": "The material does not discuss consumer protection or tourism services. The existence of a liberal state and constitutional institutions does not establish whether the regime would have favoured stronger legal guarantees or greater reliance on contracts, so the position remains undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "95cd33a2a9ef5f388ba416213afe78b0": {
+      "value": -24,
+      "margin_left": 31,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "Las fuentes no mencionan protección legal frente a la violencia de pareja. El carácter confesional y socialmente conservador del régimen permite inferir una concepción tradicional de las relaciones familiares, pero no una política concreta sobre protección específica para las mujeres; la incertidumbre sigue siendo amplia.",
+      "justification_en": "The sources do not mention legal protection against intimate partner violence. The regime’s confessional and socially conservative character suggests a traditional view of family relations, but does not establish a policy on specific protection for women; substantial uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "018ca8e7513a589e9731c9e33b9bc900": {
+      "value": -17,
+      "margin_left": 31,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "El material acredita instituciones constitucionales, pero también fraude electoral y represión política. Esos rasgos permiten inferir una inclinación limitada hacia la actuación rápida de la autoridad, sin aportar datos sobre desalojos ni garantías procesales en ese ámbito; el margen es amplio.",
+      "justification_en": "The material documents constitutional institutions as well as electoral fraud and political repression. These traits support a limited inference toward swift action by authorities, but provide no evidence about evictions or procedural safeguards in this area; uncertainty is broad.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": 23,
+      "margin_left": 30,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "Las fuentes describen represión política y episodios de conflictividad social, pero no identifican medios policiales concretos para dispersar manifestaciones. De ese énfasis en el orden público se infiere una inclinación moderada a autorizar herramientas coercitivas; la evidencia específica es insuficiente.",
+      "justification_en": "The sources describe political repression and episodes of social unrest, but identify no particular police equipment for dispersing demonstrations. That emphasis on public order suggests a moderate inclination to authorise coercive tools; specific evidence is lacking.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "cbf9b4b904865e509d71941599eff1a7": {
+      "value": -18,
+      "margin_left": 32,
+      "margin_right": 29,
+      "provenance": "family",
+      "justification_es": "El material no documenta reglas de responsabilidad civil personal para agentes públicos. La estructura oligárquica y el uso sistemático del fraude electoral permiten inferir una rendición de cuentas limitada de los integrantes del aparato estatal, sin probar una inmunidad jurídica amplia; el margen es considerable.",
+      "justification_en": "The material does not document personal civil liability rules for public officers. The oligarchic structure and systematic electoral fraud suggest limited accountability for members of the state apparatus, but do not prove broad legal immunity; uncertainty remains considerable.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": -39,
+      "margin_left": 24,
+      "margin_right": 29,
+      "provenance": "documented",
+      "justification_es": "La Corona conservaba amplias funciones ejecutivas y el turno hacía que los cambios de gobierno precedieran a elecciones manipuladas para legitimarlos. Esto sitúa la selección del ejecutivo lejos de un mandato electoral directo y algo más cerca de la designación desde las instituciones monárquicas, aunque con partidos y Cortes constitucionales.",
+      "justification_en": "The Crown retained extensive executive functions, and the turn system arranged government changes before manipulated elections intended to legitimise them. Executive selection was therefore far from a direct electoral mandate and closer to appointment through monarchical institutions, while still involving constitutional parties and parliament.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "0fafc2a7390957c0aa5feaf1e49ac26c": {
+      "value": 27,
+      "margin_left": 25,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "El sufragio comenzó siendo censitario y se amplió después a los varones adultos, mientras las mujeres quedaron excluidas durante el régimen. Esa trayectoria acredita una extensión limitada del electorado y respalda una posición hacia requisitos de acceso más restrictivos, aunque no informa sobre la edad mínima concreta.",
+      "justification_en": "The franchise began as property-based and was later extended to adult men, while women remained excluded during the regime. This history documents a restricted electorate and supports a position toward more restrictive voting access, although it does not specify a minimum voting age.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -16,
+      "margin_left": 29,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen la respuesta presupuestaria a una recesión. La orientación liberal-conservadora y oligárquica permite inferir una leve preferencia por contener el gasto público, pero no acredita cómo habría actuado el régimen ante una crisis económica; la incertidumbre es elevada.",
+      "justification_en": "The sources do not describe budgetary responses to recession. The regime’s liberal-conservative and oligarchic orientation supports a slight inference toward restraining public spending, but does not establish how it would have acted in an economic crisis; uncertainty is high.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "3986624fe45a5c2ca0f49c326eabdb07": {
+      "value": 14,
+      "margin_left": 31,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material no menciona impuestos sobre alquileres. La protección del orden social existente y el carácter conservador del régimen permiten inferir una inclinación débil hacia una carga menor sobre la propiedad, pero no revelan una política tributaria concreta para esos ingresos.",
+      "justification_en": "The material does not mention taxes on rental income. The regime’s conservative character and defence of the existing social order support a weak inference toward a lighter burden on property, but reveal no specific tax policy for this income.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 16,
+      "margin_left": 30,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "Las fuentes no especifican la tributación de beneficios empresariales. El régimen liberal-conservador favorecía el orden económico existente, lo que permite inferir una preferencia leve por gravámenes contenidos; no hay evidencia suficiente para atribuirle una postura fiscal definida.",
+      "justification_en": "The sources do not specify taxation of corporate profits. The liberal-conservative regime favoured the existing economic order, supporting a slight inference toward restrained taxation; there is insufficient evidence to assign it a definite fiscal position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "cae9224c60c858d9a31bf893294955eb": {
+      "value": 0,
+      "margin_left": 35,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El periodo termina antes de que el futuro político del Sáhara Occidental aparezca como una cuestión de descolonización comparable a la planteada por este eje. El material no ofrece una postura del régimen sobre autonomía bajo soberanía marroquí o independencia, por lo que no cabe inferir dirección.",
+      "justification_en": "The period ends before the political future of Western Sahara emerges as a decolonisation question comparable to this axis. The material gives no regime position on autonomy under Moroccan sovereignty or independence, so no direction can be inferred.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "c16536520d8e56a294cf9f5801b173a3": {
+      "value": 0,
+      "margin_left": 33,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "Las fuentes no tratan la financiación del deporte. Ni el carácter monárquico ni la orientación liberal-conservadora permiten establecer si el régimen habría financiado ampliamente el deporte o dejado esa actividad a manos privadas; no hay base suficiente para una inclinación concreta.",
+      "justification_en": "The sources do not address sports funding. Neither the monarchical character nor the liberal-conservative orientation establishes whether the regime would have funded sport broadly or left it to private actors; there is no sufficient basis for a specific inclination.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "5b8e0a22e5bd5ff6b709732e86ef003e": {
+      "value": 22,
+      "margin_left": 30,
+      "margin_right": 33,
+      "provenance": "family",
+      "justification_es": "El material no documenta normas de nacionalidad por nacimiento o ascendencia. El centralismo y la defensa de una identidad estatal común permiten inferir una leve inclinación hacia criterios ligados a la pertenencia nacional, pero no muestran qué regla concreta habría adoptado el régimen.",
+      "justification_en": "The material does not document citizenship rules based on birthplace or descent. Centralism and the defence of a common state identity support a slight inference toward criteria tied to national belonging, but do not show which specific rule the regime would have adopted.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "6659da2f458d55b1bc3d385271ea81c8": {
+      "value": 38,
+      "margin_left": 25,
+      "margin_right": 29,
+      "provenance": "documented",
+      "justification_es": "El material caracteriza el sistema como centralista y señala el predominio de las instituciones estatales. Eso respalda priorizar la lengua estatal frente a las regionales, aunque las fuentes aportadas no detallan una política lingüística educativa concreta ni su aplicación durante todo el periodo.",
+      "justification_en": "The material characterises the system as centralist and notes the dominance of state institutions. This supports prioritising the state language over regional languages, although the supplied sources do not detail a specific education language policy or its application throughout the period.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "6cdde41be30e5469bd35f96729a8541d": {
+      "value": 17,
+      "margin_left": 29,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "Las fuentes no documentan copagos ni un sistema sanitario comparable al actual. La orientación liberal-conservadora permite inferir una inclinación leve hacia trasladar parte del coste al individuo, pero esa conclusión no se apoya en una política sanitaria concreta del régimen.",
+      "justification_en": "The sources do not document co-payments or a health system comparable to a modern one. The liberal-conservative orientation supports a slight inference toward placing some costs on individuals, but this conclusion is not grounded in a specific regime health policy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": 26,
+      "margin_left": 30,
+      "margin_right": 34,
+      "provenance": "documented",
+      "justification_es": "La Constitución definió España como Estado confesional y solo toleró cultos no católicos en el ámbito privado, mientras la Iglesia mantenía gran influencia social y educativa. Esto documenta una igualdad religiosa limitada y respalda cierta restricción por pertenencia minoritaria, sin describir todas las minorías ni sus derechos.",
+      "justification_en": "The Constitution defined Spain as a confessional state and tolerated non-Catholic worship only in private, while the Church held substantial social and educational influence. This documents limited religious equality and supports some restriction based on minority affiliation, without describing every minority or its rights.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "8d5fe41abd6357ac9916b50602a13c0c": {
+      "value": 0,
+      "margin_left": 34,
+      "margin_right": 34,
+      "provenance": "family",
+      "justification_es": "El material no aborda el reconocimiento legal de cambios de género ni criterios médicos para el registro civil. Las características monárquicas y confesionales del periodo no bastan para inferir una regla concreta sobre identidad de género; la posición queda indeterminada.",
+      "justification_en": "The material does not address legal recognition of gender changes or medical criteria for civil registration. The period’s monarchical and confessional characteristics are insufficient to infer a specific rule on gender identity, so the position remains undetermined.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    },
+    "a6e0013020985d3eab51d814e252e007": {
+      "value": -21,
+      "margin_left": 31,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Las fuentes no describen leyes contra la discriminación en servicios abiertos al público. La estructura oligárquica y el peso de instituciones tradicionales permiten inferir una inclinación débil hacia conservar autonomía para los proveedores, pero no prueban que el régimen adoptara reglas específicas de admisión o exclusión.",
+      "justification_en": "The sources do not describe laws against discrimination in publicly offered services. The oligarchic structure and influence of traditional institutions support a weak inference toward provider discretion, but do not prove that the regime adopted specific admission or exclusion rules.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Restauración_borbónica_en_España",
+        "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+      ]
+    }
+  }
+}

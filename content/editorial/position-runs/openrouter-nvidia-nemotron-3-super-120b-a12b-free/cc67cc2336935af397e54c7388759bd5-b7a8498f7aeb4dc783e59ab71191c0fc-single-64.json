@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "b7a8498f7aeb4dc783e59ab71191c0fc",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "422b11d955464ff79db8186c2fffa001": {
+      "value": 20,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende la Constitución española, la monarquía y la unidad de España, rechazando la independencia, lo que indica una alineación con el atlantismo. Sin embargo, su defensa de la autonomía canaria y su crítica a políticas centralistas sugieren una postura no totalmente alineada, lo que justifica un valor positivo pero moderado.",
+      "justification_en": "The Canarian Coalition defends the Spanish Constitution, the monarchy, and the unity of Spain, rejecting independence, indicating alignment with Atlanticism. However, its advocacy for Canarian autonomy and criticism of centralist policies suggest a position not fully aligned, justifying a positive but moderate value.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

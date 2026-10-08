@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "82141296bac74b5992fbea25caf528f2",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "02dd4f3bab285b278fc11ac13b310d40": {
+      "value": 52,
+      "margin_left": 18,
+      "margin_right": 13,
+      "provenance": "family",
+      "justification_es": "CDC participó en elecciones y, junto a CiU, encabezó gobiernos de Cataluña; esos rasgos de partido representativo permiten inferir preferencia por seleccionar el poder ejecutivo mediante mandato electoral, aunque el material no declara una postura específica sobre ese mecanismo. El margen izquierdo refleja esa falta de declaración directa y el derecho, la incertidumbre de inferir una preferencia a partir de su trayectoria.",
+      "justification_en": "CDC contested elections and, with CiU, led Catalan governments; these features of a representative party support an inference that it favored selecting the executive through an electoral mandate, although the material states no specific position on that mechanism. The left margin reflects the absence of a direct statement, while the right reflects uncertainty in inferring a preference from its record.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

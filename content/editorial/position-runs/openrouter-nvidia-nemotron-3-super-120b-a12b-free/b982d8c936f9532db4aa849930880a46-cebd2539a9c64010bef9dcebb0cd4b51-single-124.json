@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "3bc2d38957b64f74bce17b077890e35c": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido defendió un modelo educativo catalán dentro del sistema estatal español, promoviendo la inmersión lingüística en catalán en las escuelas públicas como herramienta de cohesión nacional y social, sin apoyar la eliminación de la escolarización obligatoria ni el homeschooling como alternativa generalizada. Su enfoque buscaba fortalecer la educación pública estatal con contenidos catalanes, no sustituirla por modelos no regulados.",
+      "justification_en": "The party supported a Catalan educational model within the Spanish state system, promoting linguistic immersion in Catalan in public schools as a tool for national and social cohesion, without advocating for the abolition of compulsory schooling or homeschooling as a generalized alternative. Its approach aimed to strengthen public state education with Catalan content, not replace it with unregulated models.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

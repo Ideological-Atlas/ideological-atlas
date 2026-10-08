@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria combina elementos de liderazgo personalizado con estructuras de poder distribuido. Históricamente ha tenido figuras destacadas como Manuel Hermoso, Paulino Rivero y Fernando Clavijo Batlle que han ejercido una influencia significativa en la dirección del partido y en los gobiernos autonómicos, lo que indica un componente de poder personalizado. Sin embargo, su estructura como federación de partidos, su funcionamiento basado en acuerdos internos entre distintas formaciones insulares y su práctica de negociación con otras fuerzas políticas en el Congreso y el Senado reflejan una tendencia hacia el reparto de poder. La evidencia muestra que, aunque los líderes tienen peso decisivo, las decisiones importantes se toman mediante consenso interno y pactos externos, lo que sitúa la posición en un punto intermedio con ligera inclinación hacia el poder personalizado.",
+      "justification_en": "The Canarian Coalition combines elements of personalized leadership with distributed power structures. Historically, it has had prominent figures such as Manuel Hermoso, Paulino Rivero, and Fernando Clavijo Batlle who have exerted significant influence over the party's direction and in regional governments, indicating a component of personalized power. However, its structure as a federation of parties, its operation based on internal agreements among different insular formations, and its practice of negotiating with other political forces in the Congress and the Senate reflect a tendency toward power sharing. The evidence shows that while leaders have decisive weight, important decisions are made through internal consensus and external pacts, placing the position at an intermediate point with a slight inclination toward personalized power.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

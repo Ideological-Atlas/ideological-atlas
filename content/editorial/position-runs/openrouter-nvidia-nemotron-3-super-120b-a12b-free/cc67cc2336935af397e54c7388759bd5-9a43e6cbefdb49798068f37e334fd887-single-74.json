@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "e58041a63e214f7da4a7e37c2e891c2d": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha apoyado medidas fiscales progresistas y compensatorias por la insularidad, como leyes que permiten a la comunidad autónoma gravar ciertos productos para financiar servicios públicos y corregir desequilibrios económicos derivados de su distancia al continente, lo que refleja una disposición a usar la fiscalidad con objetivos sociales y de cohesión territorial, aunque sin llegar a posturas intervencionistas extremas.",
+      "justification_en": "The Canarian Coalition has supported progressive and compensatory fiscal measures due to insularity, such as laws allowing the autonomous community to tax certain products to fund public services and correct economic imbalances stemming from its distance from the mainland, reflecting a willingness to use fiscal policy for social and territorial cohesion goals, though without reaching extreme interventionist positions.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

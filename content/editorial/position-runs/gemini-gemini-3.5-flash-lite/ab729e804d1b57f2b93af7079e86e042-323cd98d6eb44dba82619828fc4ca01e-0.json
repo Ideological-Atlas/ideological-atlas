@@ -1,0 +1,77 @@
+{
+  "profile_uuid": "3dc9ffd9fa625209a103f56be0d11180",
+  "entity_uuid": "ab729e804d1b57f2b93af7079e86e042",
+  "section_uuid": "323cd98d6eb44dba82619828fc4ca01e",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "1e5a8e17bc774a0bbb3c0c07aa9d69dc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La organización política se centra fundamentalmente en la lucha contra la despoblación y la demanda de infraestructuras para la provincia de Teruel y el conjunto de la España vaciada, sin haber destacado posturas dogmáticas o específicas documentadas en los textos sobre la disyuntiva entre vivienda pública en propiedad con derecho a comprar o exclusivamente bajo un régimen de alquiler social, lo que obliga a situarla en una posición neutra por carecer de registros directos.",
+      "justification_en": "The political organization focuses primarily on the fight against depopulation and the demand for infrastructure for the province of Teruel and the broader empty Spain, without having highlighted dogmatic or specific stances documented in the texts regarding public housing ownership versus social rent, leading to a neutral position due to lack of direct records.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "4856d879196f483e9489291fe94a92ce": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El movimiento y posterior partido político reclama de forma constante la inversión pública directa del Estado en infraestructuras y servicios básicos para acabar con el aislamiento histórico y territorial de la provincia, rechazando implícitamente modelos basados en peajes o en la privatización de vías de comunicación esenciales como autovías y conexiones ferroviarias. El margen refleja la consistencia de sus reivindicaciones públicas.",
+      "justification_en": "The movement and subsequent political party constantly demand direct public state investment in infrastructure and basic services to end the historical and territorial isolation of the province, implicitly rejecting models based on tolls or the privatization of essential communication routes such as highways and rail connections. The margin reflects the consistency of their public demands.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "6ac115be8f83484c8383d47e48086864": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "Los textos e informes de la organización no detallan una preferencia sistemática sobre los grados de liberalización del suelo frente a la protección estatal estricta del mismo, ya que sus ejes rectores programáticos giran en torno a la dotación de servicios públicos sanitarios, educativos y de transporte para frenar la pérdida demográfica más que en debates urbanísticos abstractos.",
+      "justification_en": "The organization's texts and reports do not detail a systematic preference regarding degrees of land liberalization versus strict state protection of land, as their core programmatic axes revolve around the provision of public health, educational, and transport services to stop demographic loss rather than abstract urban planning debates.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "7478deb8da1f46979d177728450bb321": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Desde sus orígenes como coordinadora ciudadana en defensa del ferrocarril convencional y la mejora de conexiones locales, la organización ha priorizado siempre el impulso a las líneas de media distancia, cercanías y la vertebración del territorio frente al modelo radial de alta velocidad que ignoraba a las comarcas despobladas. El margen cubre los matices de sus negociaciones institucionales en Cortes.",
+      "justification_en": "Since its origins as a citizen coordinator in defense of conventional railways and the improvement of local connections, the organization has always prioritized the promotion of medium-distance lines, commuter trains, and territorial integration over the radial high-speed model that ignored depopulated regions. The margin covers the nuances of their institutional negotiations in parliament.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe",
+        "https://teruelexiste.info/"
+      ]
+    },
+    "b1a7ad081823489985cc4a3b1a6cecd8": {
+      "value": 50,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "El proyecto ferroviario británico mencionado resulta ajeno al ámbito geográfico y a las reivindicaciones específicas de la formación regionalista española, la cual centra sus exigencias en el Corredor Cantábrico-Mediterráneo y en las comunicaciones ferroviarias propias. Por ello, la estimación se sitúa de forma neutral en este eje específico por falta de pronunciamiento directo.",
+      "justification_en": "The mentioned British railway project is foreign to the geographical scope and specific demands of the Spanish regionalist formation, which focuses its demands on the Cantabrian-Mediterranean Corridor and its own rail communications. Therefore, the estimate is placed neutrally on this specific axis due to a lack of direct statements.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Teruel_Existe"
+      ]
+    },
+    "c38af527891f4acba9093c2a80ff8244": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La documentación aportada no incluye declaraciones ni propuestas programáticas relativas a la disyuntiva teórica entre una planificación estatal urbana de carácter absoluto y el urbanismo libre, puesto que el discurso político de la entidad se concentra exclusivamente en la vertebración territorial, la fiscalidad diferenciada para zonas rurales y la lucha contra la despoblación.",
+      "justification_en": "The provided documentation does not include statements or programmatic proposals regarding the theoretical dichotomy between absolute state urban planning and free urbanism, since the entity's political discourse focuses exclusively on territorial integration, differentiated taxation for rural areas, and the fight against depopulation.",
+      "sources": [
+        "https://teruelexiste.info/"
+      ]
+    }
+  }
+}

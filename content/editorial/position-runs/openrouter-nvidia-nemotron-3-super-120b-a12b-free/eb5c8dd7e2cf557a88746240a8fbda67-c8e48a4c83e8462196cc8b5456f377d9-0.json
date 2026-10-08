@@ -1,0 +1,48 @@
+{
+  "profile_uuid": "f7de835f9a1651dd9dfdf7bfd8614908",
+  "entity_uuid": "eb5c8dd7e2cf557a88746240a8fbda67",
+  "section_uuid": "c8e48a4c83e8462196cc8b5456f377d9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "2181ce94c42449b18190db935ff43131": {
+      "value": -45,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna se define como socialdemócrata y progresista, apoyando políticas sociales avanzadas como la educación pública, la igualdad de género y los derechos laborales, lo que lo sitúa claramente en favor del progresismo social. Su participación en gobiernos de coalición con fuerzas de izquierda y su defensa de políticas sociales dentro del marco del autogobierno vasco respaldan esta posición, aunque su enfoque moderado dentro del nacionalismo evita una ubicación más extrema.",
+      "justification_en": "Eusko Alkartasuna defines itself as social-democratic and progressive, supporting advanced social policies such as public education, gender equality, and labor rights, placing it clearly in favor of social progressivism. Its participation in left-wing coalition governments and advocacy for social policies within the Basque self-government framework support this stance, though its moderate nationalism prevents a more extreme position.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "3112a68015954145abe185b9b17219ed": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido defiende una economía mixta con intervención estatal en áreas clave como educación, sanidad y desarrollo territorial, rechazando el laissez-faire absoluto. Su adhesión a la socialdemocracia europea y su papel en gobiernos que gestionaron servicios públicos y políticas de bienestar indican una preferencia por el intervencionismo, aunque dentro de un marco de respeto a las instituciones democráticas y europeas, lo que limita su desplazamiento hacia la izquierda extrema.",
+      "justification_en": "The party advocates a mixed economy with state intervention in key areas such as education, health, and territorial development, rejecting absolute laissez-faire. Its adherence to European social democracy and its role in governments managing public services and welfare policies indicate a preference for interventionism, although within a framework of respect for democratic and European institutions, which limits its shift toward the extreme left.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    },
+    "7fffc2dd67b64a078ebcb42413126e7b": {
+      "value": 10,
+      "margin_left": 25,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Eusko Alkartasuna apoya un Estado organizado y democrático que garantice derechos sociales y nacional, favoreciendo estructuras institucionales capaces de gestionar asuntos públicos como educación, justicia y ordenación del territorio. No defiende la eliminación del orden ni la autonomía absoluta sin coordinación, sino un marco de autogobierno dentro de la legalidad democrática y europea, lo que indica una ligera inclinación hacia el dirigismo frente a la acracia.",
+      "justification_en": "Eusko Alkartasuna supports an organized and democratic State that guarantees social and national rights, favoring institutional structures capable of managing public affairs such as education, justice, and territorial planning. It does not advocate for the abolition of order or absolute autonomy without coordination, but rather a framework of self-government within democratic and European legality, indicating a slight inclination toward dirigisme over acracy.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "https://en.wikipedia.org/wiki/Eusko_Alkartasuna",
+        "http://www.euskoalkartasuna.eus/"
+      ]
+    }
+  }
+}

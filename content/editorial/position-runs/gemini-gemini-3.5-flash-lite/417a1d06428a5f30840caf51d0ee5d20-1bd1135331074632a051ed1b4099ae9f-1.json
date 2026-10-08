@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "1bd1135331074632a051ed1b4099ae9f",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "ea9ec5dd9b504bf4b2c08c18344b213a": {
+      "value": -85,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Podemos se sitúa claramente en la defensa de los derechos sociales y laborales, abogando por la protección de los servicios públicos y la intervención estatal en la economía frente a las políticas de austeridad. Su programa y discurso histórico rechazan la desregulación laboral extrema y promueven la estabilidad en el empleo y la fortaleza de los convenios colectivos. El margen de incertidumbre responde a los matices tácticos en sus pactos de gobierno con fuerzas socialdemócratas.",
+      "justification_en": "Podemos is positioned clearly in defense of social and labor rights, advocating for the protection of public services and state intervention in the economy against austerity policies. Its program and historical discourse reject extreme labor deregulation and promote employment stability and strong collective bargaining. The margin of uncertainty corresponds to tactical nuances in government pacts with social democratic forces.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)"
+      ]
+    },
+    "f2decf93a05b4f8cbcf0c7ed67711171": {
+      "value": -80,
+      "margin_left": 12,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "El partido surge vinculado a movimientos sociales y de resistencia ciudadana, otorgando un papel central a la movilización, el asociacionismo y la participación de los sectores trabajadores y populares. Su ideario rechaza cualquier limitación al derecho de asociación y promueve activamente el sindicalismo y la organización colectiva. El margen refleja la evolución de su estructura organizativa interna desde los círculos de base hasta su consolidación como partido institucional.",
+      "justification_en": "The party emerged linked to social and citizen resistance movements, giving a central role to mobilization, association, and the participation of working and popular sectors. Its ideology rejects any limitation on the right of association and actively promotes trade unionism and collective organization. The margin reflects the evolution of its internal organizational structure from grassroots circles to its consolidation as an institutional party.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

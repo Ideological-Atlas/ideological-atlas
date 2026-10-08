@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "f13bb4700c32594f97b4460a796d8662",
+  "entity_uuid": "417a1d06428a5f30840caf51d0ee5d20",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "~deepseek/deepseek-v4-flash-latest",
+  "generated_at": "2026-09-15",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": -72,
+      "margin_left": 8,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "Podemos se define como partido de izquierda a extrema izquierda y su programa se opone a las políticas de austeridad, defendiendo los servicios públicos y la expansión del gasto social. Su participación en el Gobierno de coalición con el PSOE (entre dos mil veinte y dos mil veintitrés) se orientó a aumentar el gasto público en protección social, aunque su posición no alcanza el extremo de una defensa ilimitada de la expansión fiscal.",
+      "justification_en": "Podemos defines itself as a left-wing to far-left party, opposing austerity policies and defending public services and social spending. Its participation in the coalition government with the PSOE (between 2020 and 2023) was oriented to increasing public spending on social protection, though its position does not reach the extreme of an unlimited fiscal expansion.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Podemos",
+        "https://en.wikipedia.org/wiki/Podemos_(Spanish_political_party)",
+        "https://podemos.info/"
+      ]
+    }
+  }
+}

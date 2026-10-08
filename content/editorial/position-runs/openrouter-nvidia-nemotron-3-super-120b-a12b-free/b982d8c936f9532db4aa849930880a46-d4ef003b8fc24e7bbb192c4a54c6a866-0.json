@@ -1,0 +1,42 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "d4ef003b8fc24e7bbb192c4a54c6a866",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "b2f9a1b52c7f47d8981c0ee8aaa465e4": {
+      "value": -15,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó gobiernos tanto socialistas como del PP, colaborando en la financiación autonómica iniciada en la etapa socialista y respaldando medidas liberalizadoras del Gobierno de Aznar, lo que indica una posición intermedia entre financiación vía impuestos generales y elementos contributivos, sin defensa explícita de un sistema bismarckiano puro.",
+      "justification_en": "The party supported both socialist and PP governments, collaborating in the autonomic financing initiated during the socialist era and backing liberalizing measures under Aznar, indicating an intermediate position between general taxation and contributory elements, without explicit defense of a pure Bismarckian system.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "b5d4f2d511de466a81c56d3876ed0ec7": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Como partido liberal y gobernante que respaldó políticas de control presupuestario y liberalizadoras del Gobierno de Aznar, incluyendo la adopción del euro, CDC mostró una clara preferencia por la medicina basada en evidencia científica, sin mención de apoyo a terapias alternativas o homeopatía en su programa o acciones gubernamentales.",
+      "justification_en": "As a liberal party in government that backed budget control and liberalizing policies under Aznar, including euro adoption, CDC showed a clear preference for medicine based on scientific evidence, with no mention of support for alternative therapies or homeopathy in its platform or governmental actions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    },
+    "c1d8f0b2cc584e699bf99a87b1f80bdd": {
+      "value": 20,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "El partido respaldó políticas de liberalización económica y apoyó acuerdos como el Pacto del Majestic con el PP, que incluía medidas de traspaso de competencias y financiación autonómica, indicando una inclinación hacia la protección de la propiedad intelectual en contexto europeo, sin defensa de su abolición ni defensa explícita de patentes perpetuas.",
+      "justification_en": "The party supported economic liberalization policies and backed agreements like the Majestic Pact with the PP, which included competence transfers and autonomic financing, indicating a leaning toward intellectual property protection in the European context, without advocating for its abolition or explicitly defending perpetual patents.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

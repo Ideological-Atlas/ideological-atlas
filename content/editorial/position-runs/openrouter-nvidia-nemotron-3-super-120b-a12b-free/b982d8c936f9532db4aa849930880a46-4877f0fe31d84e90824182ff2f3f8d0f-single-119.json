@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "4877f0fe31d84e90824182ff2f3f8d0f",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "82690ba3760d4826ae10eec35de54835": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó políticas de gasto público y protección social durante su participación en gobiernos de coalición, tanto con el PSOE como con el PP, priorizando la cohesión territorial y el desarrollo económico sobre modelos estrictamente condicionados al trabajo, lo que refleja una inclinación hacia ayudas más universales y menos vinculadas a requisitos laborales.",
+      "justification_en": "The party supported public spending and social protection policies during its participation in coalition governments with both the PSOE and the PP, prioritizing territorial cohesion and economic development over strictly work-conditioned models, reflecting an inclination toward more universal and less labor-tied forms of aid.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

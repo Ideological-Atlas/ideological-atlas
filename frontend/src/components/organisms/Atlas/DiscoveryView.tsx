@@ -1,70 +1,102 @@
 'use client';
 
+import { useLocale, useTranslations } from 'next-intl';
 import { LoadError } from '@/components/molecules/LoadError';
-
-import { useTranslations } from 'next-intl';
 import { useDiscoveryController } from '@/hooks/controllers/useDiscoveryController';
-import { DiscoveryResultModal } from '@/components/molecules/DiscoveryResultModal';
-import { PageHeader } from '@/components/molecules/PageHeader';
+import { DiscoveryCelebration } from '@/components/molecules/DiscoveryCelebration';
 import { DiscoveryListSkeleton } from '@/components/molecules/DiscoveryListSkeleton';
+import { DiscoveryProgress } from '@/components/molecules/DiscoveryProgress';
 import { DiscoveryList } from './DiscoveryList';
-import { motion, AnimatePresence } from 'framer-motion';
+import { Link } from '@/components/atoms/SmartLink';
 
 export function DiscoveryView() {
-  const t = useTranslations('Atlas');
-  const { state, actions } = useDiscoveryController();
-
-  if (state.error) return <LoadError onRetry={actions.retry} />;
-
+  const t = useTranslations('Connected');
+  const locale = useLocale();
+  const { data, loading, error, retry, setLevel, answered, celebration } = useDiscoveryController();
+  if (error) return <LoadError onRetry={retry} />;
   return (
-    <div className="layout-content-container mx-auto w-full max-w-[1000px] px-5 py-8 md:px-10">
-      <DiscoveryResultModal
-        isOpen={state.isModalOpen}
-        onClose={actions.closeModal}
-        winner={state.winner}
-        affinity={state.winner ? (state.getRelevantScore(state.affinities[state.winner.uuid]) ?? 0) : 0}
-      />
-
-      <div className="mb-10">
-        <PageHeader title={t('discovery_title')} description={t('discovery_subtitle')} />
-
-        <AnimatePresence>
-          {state.isCalculating && (
-            <motion.div
-              initial={{ opacity: 0, height: 0, marginTop: 0 }}
-              animate={{ opacity: 1, height: 'auto', marginTop: 32 }}
-              exit={{ opacity: 0, height: 0, marginTop: 0 }}
-              className="w-full overflow-hidden"
-            >
-              <div className="text-muted-foreground/80 mb-2 flex justify-between px-1 text-[10px] font-bold tracking-wider uppercase">
-                <span>{t('affinity_pending')}...</span>
-                <span>{state.progress}%</span>
-              </div>
-              <div className="bg-secondary/50 h-2 w-full overflow-hidden rounded-full backdrop-blur-sm">
-                <motion.div
-                  className="bg-primary h-full rounded-full"
-                  initial={{ width: 0 }}
-                  animate={{ width: `${state.progress}%` }}
-                  transition={{ ease: 'linear', duration: 0.2 }}
-                />
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </div>
-
-      <div className="min-h-[500px]">
-        {state.isGlobalLoading ? (
+    <main className="mx-auto w-full max-w-7xl space-y-10 px-4 py-10 sm:px-8 lg:py-14">
+      <header className="border-border bg-card relative isolate overflow-hidden rounded-[2rem] border px-6 py-8 shadow-sm sm:px-10 sm:py-10">
+        <div
+          aria-hidden="true"
+          className="bg-primary/10 absolute -top-24 -right-20 -z-10 size-72 rounded-full blur-3xl"
+        />
+        <div
+          aria-hidden="true"
+          className="bg-accent absolute -bottom-28 left-1/3 -z-10 size-80 rounded-full blur-3xl"
+        />
+        <div className="max-w-3xl space-y-4">
+          <Link
+            href={`/${locale}/atlas`}
+            className="text-primary inline-flex items-center gap-1 text-sm font-semibold hover:underline"
+          >
+            <span aria-hidden="true">←</span> {t('edit_answers')}
+          </Link>
+          <p className="text-primary text-xs font-bold tracking-[0.2em] uppercase">{t('discovery_label')}</p>
+          <h1 className="text-4xl font-black tracking-tight sm:text-5xl">{t('title')}</h1>
+          <p className="text-muted-foreground max-w-2xl text-base leading-relaxed sm:text-lg">{t('intro')}</p>
+        </div>
+      </header>
+      {loading ? (
+        <div role="status" aria-label={t('calculating')} className="space-y-6">
+          <DiscoveryProgress answered={answered} />
           <DiscoveryListSkeleton />
-        ) : (
-          <DiscoveryList
-            ideologies={state.ideologies}
-            affinities={state.affinities}
-            loadingMap={state.loadingMap}
-            getRelevantScore={state.getRelevantScore}
-          />
-        )}
-      </div>
-    </div>
+        </div>
+      ) : (
+        data && (
+          <>
+            {celebration && (
+              <DiscoveryCelebration data={data} colors={celebration.colors} animated={celebration.animated} />
+            )}
+            <section className="border-border bg-card flex flex-col gap-5 rounded-2xl border p-5 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-6">
+              <div>
+                <label
+                  htmlFor="discovery-level"
+                  className="text-muted-foreground block text-xs font-bold tracking-widest uppercase"
+                >
+                  {t('level')}
+                </label>
+                <select
+                  id="discovery-level"
+                  value={data.complexity?.uuid ?? ''}
+                  onChange={event => setLevel(event.target.value || undefined)}
+                  className="bg-background border-border mt-2 w-full max-w-full rounded-xl border px-4 py-3 text-sm font-semibold shadow-sm sm:w-auto"
+                >
+                  {!data.complexity && <option value="">{t('choose_level')}</option>}
+                  {data.levels.map(level => (
+                    <option key={level.uuid} value={level.uuid}>
+                      {level.name} · {level.answered_axes}/{level.active_axes}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <p className="text-muted-foreground max-w-lg text-sm leading-relaxed">{t('level_rule')}</p>
+            </section>
+            {!data.complexity && (
+              <div className="border-border rounded-xl border p-6">
+                <h2 className="text-xl font-bold">{t('start_title')}</h2>
+                <p className="text-muted-foreground my-3">{t('start_description')}</p>
+                <Link
+                  href={`/${locale}/atlas`}
+                  className="bg-primary text-primary-foreground inline-flex rounded-lg px-5 py-3 font-semibold"
+                >
+                  {t('answer')}
+                </Link>
+              </div>
+            )}
+            {Object.keys(data.errors).length > 0 && (
+              <p role="status" className="border-border rounded-lg border p-4 text-sm">
+                {t('partial_error')}{' '}
+                <button onClick={retry} className="text-primary underline">
+                  {t('retry')}
+                </button>
+              </p>
+            )}
+            <DiscoveryList data={data} />
+            <p className="text-muted-foreground border-t pt-6 text-sm leading-relaxed">{t('interpretation')}</p>
+          </>
+        )
+      )}
+    </main>
   );
 }

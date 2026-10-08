@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "9a43e6cbefdb49798068f37e334fd887",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c6fb11b46ae05c62a9f3aaec5e5c1dad": {
+      "value": 10,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria ha defendido históricamente una postura moderada en materia fiscal, priorizando la autonomía financiera de Canarias mediante acuerdos como el REF y el sistema de compensación por insularidad, sin proponerse ni gravámenes elevados ni exenciones totales, sino un equilibrio que asegure recursos suficientes para el desarrollo insular dentro del marco constitucional español.",
+      "justification_en": "The Canarian Coalition has historically maintained a moderate fiscal stance, prioritizing financial autonomy for the Canary Islands through agreements such as the REF and the insularity compensation system, without advocating for either high taxation or total tax exemption, but seeking a balance that ensures sufficient resources for insular development within the Spanish constitutional framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

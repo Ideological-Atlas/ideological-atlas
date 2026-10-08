@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "469512e087724c94ada3a926102114ba",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "732dcd75cbc44895bdf4527f1addd333": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay información en las fuentes proporcionadas sobre la posición de Coalición Canaria respecto a la carne de laboratorio o sintética. La entidad se centra en temas de autonomía canaria, progresismo social y federalismo, sin mencionar biotecnología alimentaria o regulación de productos cárnicos alternativos. Por tanto, se infiere una posición neutral basada en su línea política general de progresismo moderado y pragmatismo institucional.",
+      "justification_en": "No information is provided in the sources about Coalición Canaria's stance on lab-grown or synthetic meat. The party focuses on Canarian autonomy, social progressivism, and federalism, without referencing food biotechnology or regulation of alternative meat products. Therefore, a neutral position is inferred based on its general political line of moderate progressivism and institutional pragmatism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

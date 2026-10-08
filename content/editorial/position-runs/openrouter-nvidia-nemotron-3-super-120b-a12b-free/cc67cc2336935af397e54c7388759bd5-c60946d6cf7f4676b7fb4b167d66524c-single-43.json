@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "d97ea7ef716a42d79f16633844dc0189": {
+      "value": 0,
+      "margin_left": 100,
+      "margin_right": 100,
+      "provenance": "family",
+      "justification_es": "La Coalición Canaria no tiene una posición declarada sobre la relación con el papado de Roma, ya que su ideología se centra en el nacionalismo canario, el autonomismo y la defensa de la Constitución española dentro de un marco europeo. Su programa y declaraciones públicas no abordan temas religiosos ni la subordinación al Vaticano, por lo que se infiere una neutralidad basada en su enfoque político laico y su adhesión al Estado no confesional de España.",
+      "justification_en": "The Canarian Coalition has not declared a position regarding relations with the Papacy of Rome, as its ideology focuses on Canarian nationalism, autonomism, and defense of the Spanish Constitution within a European framework. Its program and public statements do not address religious issues or subordination to the Vatican, so neutrality is inferred based on its secular political approach and adherence to Spain’s non-confessional state model.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

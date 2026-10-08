@@ -1,0 +1,33 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 25,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La entidad analizada muestra un perfil ideológico de carácter centrista y regionalista con énfasis en el desarrollo económico y la autonomía insular, sin destacar en su documentación oficial por una regulación intervencionista estricta en la publicidad comercial. Por ello, se infiere una posición moderada cercana al pragmatismo económico típico de su familia política centrista, permitiendo un margen amplio de incertidumbre debido a la escasez de pronunciamientos explícitos sobre la prohibición de anuncios de alimentos nocivos frente a la libertad de comercio.",
+      "justification_en": "The analyzed entity shows a centrist and regionalist ideological profile focused on economic development and island autonomy, without standing out in its official documentation for strict interventionist regulation in commercial advertising. Therefore, a moderate position close to the economic pragmatism typical of its political family is inferred, allowing a wide margin of uncertainty due to the scarcity of explicit statements on banning harmful food advertisements versus commercial freedom.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 20,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "Dado que las fuentes no aportan declaraciones específicas sobre la regulación de mecanismos de azar o cajas de botín en el sector digital o comercial, se deduce la posición a partir de su adscripción a corrientes centristas y liberales moderadas que suelen priorizar la actividad económica y empresarial. El margen de incertidumbre refleja la ausencia de debates sectoriales directos sobre esta temática específica en la historia organizativa de la federación regional.",
+      "justification_en": "Given that the sources do not provide specific statements on the regulation of gambling mechanisms or loot boxes in the digital or commercial sector, the position is deduced from its adherence to centrist and moderate liberal currents that usually prioritize economic and business activity. The margin of uncertainty reflects the absence of direct sectoral debates on this specific topic in the regional federation's organizational history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

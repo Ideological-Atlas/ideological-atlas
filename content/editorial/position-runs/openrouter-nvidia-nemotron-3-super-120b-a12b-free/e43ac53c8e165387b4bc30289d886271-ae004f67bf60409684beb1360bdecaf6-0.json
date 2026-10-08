@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "ab9a6711996d546f9580f3448df2b922",
+  "entity_uuid": "e43ac53c8e165387b4bc30289d886271",
+  "section_uuid": "ae004f67bf60409684beb1360bdecaf6",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a16bfb3fe51b4487854cdca8d99564b8": {
+      "value": -20,
+      "margin_left": 30,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "La entidad combinó corrientes liberales y democristianas, con CDC de centroderecha y UDC democristiana. Durante el periodo de Jordi Pujol apoyó a gobiernos de distinto color, como el PSOE y el PP, para asegurar la gobernabilidad, lo que refleja una posición no claramente conservadora ni progresista, pero con tendencias moderadas y pragmáticas. En sus últimos años, impulsó el soberanismo, lo que introdujo elementos de ruptura con el estatus quo, aunque sin alinearse plenamente con posiciones progresistas clásicas. La evidencia muestra una ideología nacionalista catalana con componentes tanto de centro como de derecha, lo que la sitúa ligeramente a la izquierda del centro en el eje progresista-conservador, pero con significativa ambigüedad.",
+      "justification_en": "The entity combined liberal and Christian democratic currents, with CDC being centre-right and UDC Christian democratic. During Jordi Pujol's period it supported governments of different colours, such as the PSOE and the PP, to ensure governability, reflecting a position that was not clearly conservative nor progressive, but moderate and pragmatic. In its later years, it pushed for sovereignty, introducing elements of rupture with the status quo, though without fully aligning with classic progressive positions. The evidence shows a Catalan nationalist ideology with components of both centre and right, placing it slightly left of centre on the progressive-conservative axis, but with significant ambiguity.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergència_i_Unió",
+        "https://en.wikipedia.org/wiki/Convergence_and_Union"
+      ]
+    }
+  }
+}

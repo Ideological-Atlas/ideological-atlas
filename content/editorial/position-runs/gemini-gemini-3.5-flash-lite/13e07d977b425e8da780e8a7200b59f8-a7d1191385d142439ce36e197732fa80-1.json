@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "b9494727d7b35e4982ec8d4a42db6f98",
+  "entity_uuid": "13e07d977b425e8da780e8a7200b59f8",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "ad93d0db011a4d9196b83f1981f98c07": {
+      "value": 55,
+      "margin_left": 15,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "La coalición Sumar se integra en el espacio político progresista y europeísta español, participando de forma activa en el Gobierno de coalición y presentando candidaturas a las elecciones al Parlamento Europeo, lo que implica una apuesta por la integración y las políticas comunes comunitarias frente al aislamiento. El margen refleja que, aunque existe un claro compromiso europeo, el sector de la izquierda transformadora mantiene ciertos matices críticos en aspectos concretos de la gobernanza económica o militar de la unión, sin cuestionar el marco de convergencia regulatorio general.",
+      "justification_en": "The Sumar coalition is integrated into the Spanish progressive and pro-European political space, actively participating in the coalition government and running candidates in European Parliament elections, which implies a commitment to integration and common EU policies rather than isolation. The margin reflects that, while there is a clear European commitment, the transformative left wing maintains certain critical nuances regarding specific aspects of EU economic or military governance without questioning the general regulatory convergence framework.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sumar_(coalición)",
+        "https://coalicionsumar.es/"
+      ]
+    }
+  }
+}

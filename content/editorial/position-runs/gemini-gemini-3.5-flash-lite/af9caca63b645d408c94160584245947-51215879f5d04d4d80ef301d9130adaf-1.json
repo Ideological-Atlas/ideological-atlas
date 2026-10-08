@@ -1,0 +1,45 @@
+{
+  "profile_uuid": "5d7fe2500cc15c79bbadcbbb126ffb69",
+  "entity_uuid": "af9caca63b645d408c94160584245947",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "c480edfba8e64e2db72d10c542b4a8cd": {
+      "value": 50,
+      "margin_left": 30,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "La entidad analizada no ha centrado su actividad política histórica en la abolición de la actividad turística, sino en la defensa del régimen foral y la identidad de la comunidad. Al ser una formación regionalista y conservadora, su posicionamiento en materia económica se sitúa de forma previsible en la defensa de la libertad de empresa y el libre mercado, lo que se infiere de su pertenencia a la familia de centroderecha sin que exista un debate explícito sobre la abolición del sector. El margen amplio refleja la falta de fuentes específicas sobre este debate concreto en el material provisto.",
+      "justification_en": "The analyzed entity has not focused its historical political activity on the abolition of tourism, but rather on defending the fueros and regional identity. As a regionalist and conservative formation, its economic stance is predictably aligned with the defense of free enterprise and the free market, inferred from its center-right political family without an explicit debate on abolishing the sector. The wide margin reflects the lack of specific sources on this precise debate in the provided material.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://en.wikipedia.org/wiki/Navarrese_People's_Union"
+      ]
+    },
+    "dfb6ca23d8195645941e037212f3ae23": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No existen documentos en el material factual que detallen la postura de la organización sobre el equilibrio entre garantías legales reforzadas y contratos particulares en los servicios turísticos. Dado su perfil conservador y su defensa de la actividad económica regional, es posible deducir una postura moderada o mixta dentro de su marco general de gestión institucional, lo que justifica la neutralidad central de la estimación. El margen cubre toda la incertidumbre ante la ausencia absoluta de declaraciones explícitas sobre la materia.",
+      "justification_en": "There are no documents in the factual material detailing the organization's stance on the balance between reinforced legal guarantees and private contracts in tourism services. Given its conservative profile and defense of regional economic activity, a moderate or mixed stance can be deduced within its general framework of institutional management, justifying the central neutrality of the estimate. The margin covers all uncertainty given the absolute absence of explicit statements on the matter.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    },
+    "f4d5d821490445cba501710df83f3b0b": {
+      "value": 25,
+      "margin_left": 40,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "El material disponible recopila notas sectoriales sobre la industria y la gestión gubernamental autonómica, pero no aborda un debate radical de desmantelamiento industrial para priorizar el turismo, ni tampoco una apuesta exclusiva por el sector terciario en detrimento del tejido secundario. Al tratarse de un partido conservador y regionalista que ha gestionado administraciones locales y autonómicas, se infiere una defensa pragmática del sector servicios y la industria según las necesidades económicas generales, situándose ligeramente hacia el apoyo a los servicios sin posturas extremas. El margen abarca la estimación indirecta basada en su trayectoria gubernamental.",
+      "justification_en": "The available material compiles sectoral notes on industry and regional government management, but does not address a radical debate on dismantling industry to prioritize tourism, nor an exclusive bet on the tertiary sector at the expense of the secondary fabric. As a conservative and regionalist party that has managed local and regional administrations, a pragmatic defense of the service sector and industry is inferred according to general economic needs, leaning slightly towards supporting services without extreme stances. The margin covers the indirect estimation based on its governmental trajectory.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+        "https://www.upn.org/"
+      ]
+    }
+  }
+}

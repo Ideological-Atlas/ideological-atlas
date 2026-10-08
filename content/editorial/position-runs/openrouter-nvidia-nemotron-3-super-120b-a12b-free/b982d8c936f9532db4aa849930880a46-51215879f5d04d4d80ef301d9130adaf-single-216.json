@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "51215879f5d04d4d80ef301d9130adaf",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "40910c0252e8493a9abf91bbcfaacfd5": {
+      "value": 50,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "documented",
+      "justification_es": "Durante los años de gobierno de la Generalidad bajo la coalición CiU, Convergència Democràtica de Catalunya apoyó políticas de desarrollo urbanístico y colaboración con el Estado, incluyendo acuerdos con el Partido Popular que facilitaron la financiación autonómica y la adopción del euro, lo que refleja una postura favorable a la flexibilización normativa en materia de uso del territorio costero. Aunque no se pronunció explícitamente por la amnistía urbanística, su historial de acuerdos con gobiernos centrales y su enfoque en el crecimiento económico sugieren una inclinación hacia políticas menos restrictivas que la demolición obligatoria. El margen refleja la ausencia de declaraciones directas sobre la Ley de Costas, pero se basa en su comportamiento institucional durante las décadas de los ochenta y noventa.",
+      "justification_en": "During the years of CDC-led governance in Catalonia through the CiU coalition, the party supported urban development policies and collaboration with the Spanish State, including agreements with the People's Party that advanced autonomous financing and euro adoption, indicating a preference for regulatory flexibility in coastal land use. While it did not explicitly endorse urban amnesty, its record of central government cooperation and economic growth orientation suggests a leaning toward less restrictive policies than mandatory demolition. The margin reflects the lack of direct statements on the Coastal Law, but is grounded in its institutional behavior during the eighties and nineties.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "http://www.convergencia.cat/"
+      ]
+    }
+  }
+}

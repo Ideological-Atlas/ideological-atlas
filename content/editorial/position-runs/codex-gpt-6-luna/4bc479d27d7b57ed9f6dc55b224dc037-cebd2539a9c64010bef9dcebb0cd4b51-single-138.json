@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "afb867fe50eb4b30b61da60ba00d9de8": {
+      "value": 14,
+      "margin_left": 42,
+      "margin_right": 56,
+      "provenance": "family",
+      "justification_es": "La caracterización de Democracia Nacional como partido de extrema derecha y nacionalista identitario permite inferir una inclinación débil hacia preservar jerarquías educativas, pero no documenta una postura sobre el estatus benéfico de las escuelas privadas británicas ni sobre subvencionarlas. La distancia entre ese contexto español y la cuestión concreta deja una incertidumbre amplia, mayor hacia el polo favorable a la subvención.",
+      "justification_en": "National Democracy’s description as a far-right, identitarian nationalist party permits a weak inference in favour of preserving educational hierarchies, but documents no position on the charitable status of British private schools or on subsidising them. The gap between that Spanish political context and this specific issue leaves substantial uncertainty, greater toward the subsidy pole.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)",
+        "https://www.wikidata.org/wiki/Q603477"
+      ]
+    }
+  }
+}

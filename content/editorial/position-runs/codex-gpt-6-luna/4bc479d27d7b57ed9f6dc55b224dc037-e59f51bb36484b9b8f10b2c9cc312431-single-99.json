@@ -1,0 +1,20 @@
+{
+  "profile_uuid": "3cf55ba4ed985aaca114db0e5ff551be",
+  "entity_uuid": "4bc479d27d7b57ed9f6dc55b224dc037",
+  "section_uuid": "e59f51bb36484b9b8f10b2c9cc312431",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "c5173a970598432e970201482da92929": {
+      "value": -38,
+      "margin_left": 28,
+      "margin_right": 44,
+      "provenance": "family",
+      "justification_es": "El partido ha participado en actos públicos de protesta, lo que sugiere aceptación de las manifestaciones como forma de acción política. No consta una postura expresa sobre un derecho inviolable a manifestarse ni sobre sus límites; por ello, la inferencia es moderada y deja amplio margen de incertidumbre, especialmente hacia la prohibición.",
+      "justification_en": "The party has taken part in public protest actions, suggesting acceptance of demonstrations as a form of political activity. No explicit position is documented on an inviolable right to demonstrate or on its limits, so the inference is moderate and leaves substantial uncertainty, particularly toward prohibition.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Democracy_(Spain)"
+      ]
+    }
+  }
+}

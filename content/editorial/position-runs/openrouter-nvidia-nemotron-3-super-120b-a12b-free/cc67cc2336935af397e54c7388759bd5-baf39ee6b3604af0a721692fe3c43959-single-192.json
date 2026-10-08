@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "baf39ee6b3604af0a721692fe3c43959",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "39f74610e713487ab416996dd7e21ec3": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No hay evidencia documental explícita sobre la posición de Coalición Canaria respecto a la tauromaquia en el material proporcionado. La entidad se define como nacionalista, progresista y autonomista, pero no se menciona su postura sobre cuestiones culturales como la tauromaquia. Dado su carácter progresista y su apoyo a políticas sociales avanzadas en otros ámbitos, se infiere una posible inclinación hacia posturas más restrictivas, pero sin documentación que lo confirme, se considera incierto.",
+      "justification_en": "There is no explicit documentary evidence in the provided material regarding Coalición Canaria's position on bullfighting. The party is defined as nationalist, progressive, and autonomist, but no mention is made of its stance on cultural issues such as bullfighting. Given its progressive character and support for advanced social policies in other areas, a possible inclination toward more restrictive positions is inferred, but without confirming documentation, uncertainty remains.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

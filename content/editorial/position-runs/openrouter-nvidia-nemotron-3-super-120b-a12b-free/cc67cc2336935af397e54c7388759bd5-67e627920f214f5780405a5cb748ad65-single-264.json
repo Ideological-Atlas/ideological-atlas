@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "67e627920f214f5780405a5cb748ad65",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "01da0398fb9a50e291d8e7e1d75db164": {
+      "value": -30,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha apoyado la aplicación del artículo 155 en Cataluña, lo que indica una disposición a respaldar medidas policiales fuertes para restablecer el orden constitucional, aunque sin ser un partido independentista. Esta postura no implica una defensa explícita de proyectiles de impacto o agentes químicos, pero sí una tolerancia hacia el uso de la fuerza estatal en situaciones de conflicto, lo que la aleja de una posición prohibicionista absoluta. La evidencia no muestra una defensa activa de dichos medios, por lo que el valor no es extremadamente negativo.",
+      "justification_en": "Canarian Coalition supported the application of article 155 in Catalonia, indicating a willingness to back strong police measures to restore constitutional order, despite not being an independence party. This stance does not explicitly defend impact projectiles or chemical agents, but shows tolerance for state force in conflict situations, distancing it from an absolute prohibitionist position. No evidence supports active defense of such means, so the value is not extremely negative.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition"
+      ]
+    }
+  }
+}

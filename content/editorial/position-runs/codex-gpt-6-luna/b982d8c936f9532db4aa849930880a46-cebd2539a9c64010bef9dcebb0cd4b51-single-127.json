@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "cebd2539a9c64010bef9dcebb0cd4b51",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "725c5cb85bb24259aec2c2dd8627ce83": {
+      "value": 0,
+      "margin_left": 40,
+      "margin_right": 40,
+      "provenance": "family",
+      "justification_es": "El material no documenta una postura de CDC sobre la educación laica o confesional. La describe como una formación liberal y transversal, y señala que compartió una federación con un partido democristiano; esos rasgos no permiten inferir una preferencia educativa concreta, por lo que la posición queda centrada y con amplio margen de incertidumbre.",
+      "justification_en": "The material does not document CDC’s position on secular or confessional education. It describes the party as liberal and cross-spectrum, and notes that it shared a federation with a Christian democratic party; these traits do not support a specific inference about education, so the position remains centred with broad uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "5a692e878ce44c73a6c29132a47953fd": {
+      "value": 75,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La Coalición Canaria defiende una mayor autonomía para las Islas Canarias dentro del Estado español, apoyando la descentralización política y el autogobierno, pero rechazando la independencia y la ruptura del marco constitucional. Su ideología se centra en obtener más competencias y recursos para las islas mediante negociación y cooperación con el Estado, no en su eliminación ni en la anarquía. Esto refleja una preferencia por un Estado descentralizado pero estructurado, opuesto a la planificación estatal absoluta y también alejado de la anarquía, situándose claramente hacia la derecha del eje sin llegar al extremo.",
+      "justification_en": "The Canarian Coalition advocates for greater autonomy for the Canary Islands within the Spanish State, supporting political decentralization and self-government, but rejecting independence and the rupture of the constitutional framework. Its ideology focuses on obtaining more competencies and resources for the islands through negotiation and cooperation with the State, not its elimination or anarchy. This reflects a preference for a decentralized but structured State, opposed to absolute state planning and also distant from anarchy, placing it clearly on the right side of the axis without reaching the extreme.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

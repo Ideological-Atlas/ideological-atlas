@@ -1,0 +1,105 @@
+{
+  "profile_uuid": "4e52427c368657af8d58ef8184b3ea1a",
+  "entity_uuid": "f7b053716d1d54e4a582cad7dc458dd0",
+  "section_uuid": "a7d1191385d142439ce36e197732fa80",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "16a6bf887f9647a5be4fb85a0f015284": {
+      "value": -80,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna defendía un modelo económico orientado al socialismo y la autogestión, con fuerte énfasis en el control popular de los recursos y la industria, lo que se opone a la extracción ilimitada y favorece límites estrictos o prohibición de actividades extractivas dañinas, según su programa de independencia y transformación socialista de Euskal Herria.",
+      "justification_en": "Herri Batasuna advocated for a socialist and self-management economic model, emphasizing popular control of resources and industry, opposing unlimited extraction and supporting strict limits or bans on harmful extractive activities, in line with its programme for independence and socialist transformation of Euskal Herria.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "20c10ba4496d409b933e035e1b55b564": {
+      "value": -90,
+      "margin_left": 5,
+      "margin_right": 5,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna se definía como socialista y abertzale, con objetivo explícito de lograr el socialismo en Euskal Herria, lo que incluía la nacionalización de sectores estratégicos como energía y telecomunicaciones bajo control popular o estatal, como parte de su proyecto de transformación económica y soberanía.",
+      "justification_en": "Herri Batasuna defined itself as socialist and abertzale, with the explicit goal of achieving socialism in Euskal Herria, which included the nationalization of strategic sectors such as energy and telecommunications under popular or state control, as part of its economic transformation and sovereignty project.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "4865ee483bf747cdac0868a5ca35051d": {
+      "value": -70,
+      "margin_left": 10,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna apoyaba la intervención estatal para proteger el empleo y la industria frente a crisis, especialmente en sectores estratégicos, priorizando el mantenimiento del tejido productivo y social sobre la eliminación de empresas ineficientes, coherente con su enfoque socialista y de desarrollo autónomo.",
+      "justification_en": "Herri Batasuna supported state intervention to protect employment and industry during crises, especially in strategic sectors, prioritizing the maintenance of the productive and social fabric over the failure of inefficient companies, consistent with its socialist and autonomous development approach.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "502d76fefa6e4befb99fb44e1e9c3d8e": {
+      "value": -85,
+      "margin_left": 5,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna promovía un modelo de desarrollo basado en la sustitución de importaciones y la reindustrialización forzosa bajo control popular o estatal, buscando reducir la dependencia externa y construir una economía autosuficiente alineada con sus objetivos de independencia y socialismo.",
+      "justification_en": "Herri Batasuna promoted a development model based on import substitution and forced state-led reindustrialization under popular or state control, aiming to reduce external dependence and build a self-sufficient economy aligned with its goals of independence and socialism.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "5eeccbef72d5402ab845d2094aeeab6f": {
+      "value": -60,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna vinculaba su proyecto de transformación social con principios ecológicos y de respeto al entorno, favoreciendo una industria orientada a necesidades sociales y ecológicas más que a la neutralidad tecnológica de mercado, aunque sin un programa explícito de industria verde obligatoria en todas sus etapas.",
+      "justification_en": "Herri Batasuna linked its social transformation project with ecological principles and environmental respect, favouring an industry oriented to social and ecological needs rather than market technological neutrality, though without an explicit programme of mandatory green industry throughout its history.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "60cba1ef646a43bb9e8facf6fc176afe": {
+      "value": -75,
+      "margin_left": 10,
+      "margin_right": 15,
+      "provenance": "documented",
+      "justification_es": "Herri Batasuna favorecía formas de propiedad social y cooperativa de los medios de producción, especialmente en su fase inicial y dentro de su visión socialista, considerando la propiedad capitalista corporativa como ajena a sus objetivos de autogestión y liberación nacional.",
+      "justification_en": "Herri Batasuna favoured social and cooperative forms of ownership of the means of production, especially in its early phase and within its socialist vision, considering corporate capitalist ownership as alien to its goals of self-management and national liberation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "6fcc9b4d8a344035989d3442e33b366f": {
+      "value": -50,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "family",
+      "justification_es": "Aunque no hay mención explícita a la soberanía de chips en su programa, su énfasis en la autonomía económica, la independencia nacional y el control popular de sectores estratégicos sugiere una inclinación hacia reducir la dependencia externa en tecnologías críticas, incluida la posibilidad de producir componentes vitales localmente.",
+      "justification_en": "Although there is no explicit mention of chip sovereignty in its programme, its emphasis on economic autonomy, national independence, and popular control of strategic sectors suggests an inclination to reduce external dependence in critical technologies, including the possibility of producing vital components locally.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    },
+    "8d1b52bca66842c79451fba99ddf786d": {
+      "value": -40,
+      "margin_left": 20,
+      "margin_right": 30,
+      "provenance": "family",
+      "justification_es": "No hay referencia directa a impuestos o subvenciones sobre robotización o automatización en sus documentos públicos, pero su crítica al desempleo tecnológico y su enfoque en proteger el trabajo frente a cambios estructurales sugiere una tendencia a gravar o limitar la automatización que desplaza trabajo, más que a fomentarla masivamente.",
+      "justification_en": "There is no direct reference to taxes or subsidies on robotization or automation in its public documents, but its critique of technological unemployment and its focus on protecting labour from structural changes suggests a tendency to tax or limit automation that displaces work, rather than to massively promote it.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Herri_Batasuna",
+        "https://en.wikipedia.org/wiki/Herri_Batasuna"
+      ]
+    }
+  }
+}

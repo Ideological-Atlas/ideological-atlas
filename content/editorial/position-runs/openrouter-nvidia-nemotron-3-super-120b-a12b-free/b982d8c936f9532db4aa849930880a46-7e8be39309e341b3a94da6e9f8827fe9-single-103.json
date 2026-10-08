@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "7e8be39309e341b3a94da6e9f8827fe9",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "17a7c73a2ed247919737a7b0ce0e3004": {
+      "value": 40,
+      "margin_left": 15,
+      "margin_right": 20,
+      "provenance": "documented",
+      "justification_es": "El partido apoyó la supresión del servicio militar obligatorio en el Pacto del Majestic con el PP, acordando el traspaso de competencias y la profesionalización del ejército, como parte de su colaboración con gobiernos tanto socialistas como conservadores para avanzar en la autonomía catalana y la modernización del Estado.",
+      "justification_en": "The party supported the abolition of compulsory military service in the Majestic Pact with the PP, agreeing on the transfer of competences and army professionalisation, as part of its cooperation with both socialist and conservative governments to advance Catalan autonomy and state modernisation.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

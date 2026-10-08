@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "7b35b51de9bb58e9afac454ce92e72c9",
+  "entity_uuid": "cc67cc2336935af397e54c7388759bd5",
+  "section_uuid": "8921fa317c1b4c00a206adce6b8a23ac",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "a22495d3e7e1475ea7891f48de88e45d": {
+      "value": 63,
+      "margin_left": 15,
+      "margin_right": 22,
+      "provenance": "documented",
+      "justification_es": "Coalición Canaria ha defendido históricamente una mayor autonomía para las Islas Canarias dentro del Estado español, impulsando competencias propias como la financiación autonómica y la capacidad de gravar ciertos tributos, lo que refleja una visión estructurada y planificada del desarrollo institucional y económico. Su defensa de la descentralización política y el autogobierno, junto con su participación en gobiernos que han promovido planes de infraestructura y desarrollo sostenible, indica una preferencia por la planificación sobre el desarrollo espontáneo. Sin embargo, su carácter federalista y su defensa de las particularidades insulares permiten cierta flexibilidad y adaptación local, lo que justifica un margen asimétrico hacia la derecha.",
+      "justification_en": "The Canarian Coalition has historically advocated for greater autonomy for the Canary Islands within the Spanish State, promoting self-financing and fiscal competences, which reflects a structured and planned vision of institutional and economic development. Its support for political decentralization and self-government, along with its participation in governments that have promoted infrastructure and sustainable development plans, indicates a preference for planning over spontaneous development. However, its federalist character and defense of insular particularities allow for flexibility and local adaptation, justifying an asymmetric margin toward the right.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Coalición_Canaria",
+        "https://en.wikipedia.org/wiki/Canarian_Coalition",
+        "http://www.coalicioncanaria.org"
+      ]
+    }
+  }
+}

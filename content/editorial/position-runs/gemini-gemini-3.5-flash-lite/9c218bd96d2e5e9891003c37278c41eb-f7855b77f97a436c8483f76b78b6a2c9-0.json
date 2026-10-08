@@ -1,0 +1,71 @@
+{
+  "profile_uuid": "d2d663fbb4c554009b0566ecda7525b6",
+  "entity_uuid": "9c218bd96d2e5e9891003c37278c41eb",
+  "section_uuid": "f7855b77f97a436c8483f76b78b6a2c9",
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-09-16",
+  "axes": {
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": -82,
+      "margin_left": 5,
+      "margin_right": 8,
+      "provenance": "documented",
+      "justification_es": "La entidad buscaba activamente la cooperación y articulación con redes de partidos políticos, sindicatos y asociaciones vinculadas al movimiento nacionalista vasco, tales como Herri Batasuna, rechazando el aislamiento político absoluto. El margen de incertidumbre responde a que sus estrategias de colaboración fluctuaban según la coyuntura de las treguas y los procesos de negociación con los sucesivos Gobiernos de España.",
+      "justification_en": "The entity actively sought cooperation and networking with political parties, trade unions, and associations linked to the Basque nationalist movement, such as Herri Batasuna, rejecting absolute political isolation. The margin of uncertainty accounts for the fact that their collaboration strategies fluctuated according to the conjunctures of ceasefires and negotiation processes with successive Spanish governments.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 91,
+      "margin_left": 4,
+      "margin_right": 3,
+      "provenance": "documented",
+      "justification_es": "La organización adoptó métodos explícitamente violentos y paramilitares, empleando atentados, asesinatos, secuestros y extorsión contra las fuerzas de seguridad del Estado y civiles, lo que evidencia una postura fuertemente militarizada. El margen reducido refleja la contundencia de los datos históricos sobre su larga campaña armada y el uso de arsenales.",
+      "justification_en": "The organization explicitly adopted violent and paramilitary methods, employing attacks, assassinations, kidnappings, and extortion against state security forces and civilians, which evidences a heavily militarized stance. The narrow margin reflects the robustness of historical data regarding its long armed campaign and use of arsenals.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": -65,
+      "margin_left": 10,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "A pesar de no ser un ejército estatal regular, la organización exigía a sus propios combatientes y miembros una estructura paramilitar rígida y clandestina basada en la asunción de tácticas de combate y la autodenominación como combatientes o guerreros, lo que se alinea con la disciplina de carácter militar. El margen contempla la falta de un sistema de reclutamiento civil formalizado al modo de un estado tradicional.",
+      "justification_en": "Despite not being a regular state army, the organization demanded a rigid and clandestine paramilitary structure from its own combatants and members, based on combat tactics and self-identification as warriors, aligning with military discipline. The margin considers the absence of a formal civil conscription system in the manner of a traditional state.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": -30,
+      "margin_left": 15,
+      "margin_right": 12,
+      "provenance": "documented",
+      "justification_es": "La organización operaba principalmente en el ámbito territorial que consideraba propio entre España y Francia, manteniendo ocasionales lazos ideológicos de solidaridad con movimientos insurgentes internacionales de otras regiones del mundo, sin implicarse en guerras de terceros países. El margen refleja la dualidad entre su enfoque local y sus influencias globales externas.",
+      "justification_en": "The organization operated primarily within the territorial scope it considered its own between Spain and France, occasionally maintaining ideological solidarity ties with international insurgent movements from other regions of the world without engaging in foreign wars. The margin reflects the duality between its local focus and external global influences.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)"
+      ]
+    },
+    "cfc4a75a79cf45068da6170ba3eca0ed": {
+      "value": 75,
+      "margin_left": 8,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "La entidad perseguía la instauración de un Estado independiente y socialista que abarcara territorios históricamente pertenecientes tanto a España como a Francia, mostrando una aspiración de anexión territorial soberana sobre regiones de ambos Estados. El margen se debe a la naturaleza clandestina y variable de sus pretensiones territoriales frente a la administración de dichos países.",
+      "justification_en": "The entity pursued the establishment of an independent, socialist state encompassing territories historically belonging to both Spain and France, showing an aspiration for sovereign territorial annexation over regions of both states. The margin is due to the clandestine and variable nature of its territorial pretensions against the administration of those countries.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+        "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+        "https://www.wikidata.org/wiki/Q42814"
+      ]
+    }
+  }
+}

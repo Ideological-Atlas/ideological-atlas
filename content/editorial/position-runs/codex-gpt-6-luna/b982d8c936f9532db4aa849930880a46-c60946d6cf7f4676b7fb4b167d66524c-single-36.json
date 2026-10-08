@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "c60946d6cf7f4676b7fb4b167d66524c",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "7646245f74f245988e8da7136c8fd836": {
+      "value": 47,
+      "margin_left": 24,
+      "margin_right": 32,
+      "provenance": "family",
+      "justification_es": "CDC se describe como un partido liberal y participó en una coalición electoral que gobernó mediante instituciones autonómicas. Ese perfil apunta a un gobierno civil antes que teocrático, aunque el material no documenta una postura expresa a favor del secularismo estricto. La inferencia deja incertidumbre en ambos sentidos, especialmente sobre el alcance de la separación entre religión y gobierno.",
+      "justification_en": "CDC is described as a liberal party and took part in an electoral alliance that governed through autonomous institutions. This profile points toward civil rather than theocratic government, though the material does not document an explicit position in favour of strict secularism. The inference leaves uncertainty in both directions, especially about the extent of separation between religion and government.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia",
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña"
+      ]
+    }
+  }
+}

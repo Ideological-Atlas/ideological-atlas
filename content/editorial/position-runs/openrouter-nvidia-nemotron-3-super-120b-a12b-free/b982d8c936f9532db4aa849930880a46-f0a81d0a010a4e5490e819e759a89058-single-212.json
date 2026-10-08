@@ -1,0 +1,21 @@
+{
+  "profile_uuid": "5cf4a57aea1458998c3791ae99204d71",
+  "entity_uuid": "b982d8c936f9532db4aa849930880a46",
+  "section_uuid": "f0a81d0a010a4e5490e819e759a89058",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 30,
+      "margin_left": 20,
+      "margin_right": 25,
+      "provenance": "documented",
+      "justification_es": "El partido mostró una tendencia a apoyar políticas de liberalización económica y control presupuestario, como su respaldo a las medidas del gobierno de José María Aznar que facilitaron la adopción del euro y su colaboración con gobiernos socialistas y del PP para estabilizar las cuentas públicas, lo que indica una preferencia por marcos contractuales mínimos y flexibles en lugar de garantías vitalicias estatales. Sin embargo, su carácter transversal y su origen en un movimiento que buscaba agrupar desde la izquierda hasta la derecha impiden situarlo en extremos.",
+      "justification_en": "The party supported economic liberalization and budgetary control measures, such as backing Aznar’s policies that enabled euro adoption and cooperating with both socialist and PP governments to stabilize public finances, indicating a preference for minimal contractual frameworks over lifelong state guarantees. However, its transversal character and origins in a movement seeking to unite left and right prevent an extreme placement.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Convergencia_Democrática_de_Cataluña",
+        "https://en.wikipedia.org/wiki/Democratic_Convergence_of_Catalonia"
+      ]
+    }
+  }
+}

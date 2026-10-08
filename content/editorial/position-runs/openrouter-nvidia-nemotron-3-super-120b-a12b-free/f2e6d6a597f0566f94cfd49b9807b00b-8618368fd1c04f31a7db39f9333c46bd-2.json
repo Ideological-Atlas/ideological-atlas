@@ -1,0 +1,22 @@
+{
+  "profile_uuid": "a9483c4f98d357c6af92c526cb208f2e",
+  "entity_uuid": "f2e6d6a597f0566f94cfd49b9807b00b",
+  "section_uuid": "8618368fd1c04f31a7db39f9333c46bd",
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "generated_at": "2026-09-26",
+  "axes": {
+    "ff258508eace57d49401d5fa25e9a448": {
+      "value": 70,
+      "margin_left": 15,
+      "margin_right": 10,
+      "provenance": "documented",
+      "justification_es": "Més-Compromís se define como organización política de izquierdas, progresista, ecologista y feminista, y forma parte de la coalición Compromís, que ha participado en gobiernos autonómicos con políticas de gasto público expansivo, como la aumento de inversión en servicios sociales y transición ecológica. Su programa apoya la intervención estatal para corregir desigualdades y enfrentar crisis mediante estímulos públicos, no mediante austeridad. La coalición ha defendido públicamente la necesidad de gasto público para garantizar derechos sociales y responder a recesiones mediante inversión, no recorte.",
+      "justification_en": "Més-Compromís defines itself as a left-wing, progressive, ecological and feminist organization, and is the leading force in the Compromís coalition, which has participated in regional governments implementing expansive fiscal policies, such as increased investment in social services and ecological transition. Its platform supports state intervention to reduce inequality and respond to crises through public stimulus, not austerity. The coalition has publicly defended public spending as necessary to guarantee social rights and respond to recessions through investment, not cuts.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Més-Compromís",
+        "https://en.wikipedia.org/wiki/Més–Compromís",
+        "https://mes.compromis.net/"
+      ]
+    }
+  }
+}

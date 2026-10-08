@@ -1,0 +1,273 @@
+{
+  "profile_uuid": "58b4a031e5e95d9c86607b55ecc0e6c0",
+  "entity_uuid": "defe295256b3568ea35fae4700847ce6",
+  "section_uuid": "all-public-axes",
+  "model": "gpt-6-luna",
+  "generated_at": "2026-09-30",
+  "axes": {
+    "ddc31145c57544ecab24ac4a77d6f0ab": {
+      "value": 0,
+      "margin_left": 48,
+      "margin_right": 48,
+      "provenance": "family",
+      "justification_es": "El material define un derecho social a la vivienda, pero no describe posiciones sobre castigo, reparación del daño ni prácticas de justicia. No permite inferir una preferencia en este eje; la posición central refleja esa falta de información y el margen amplio, la incertidumbre en ambas direcciones.",
+      "justification_en": "The material defines a social right to housing but gives no position on punishment, reparation, or justice practices. It does not support an inference on this axis; the central value reflects that lack of information, and the wide margins reflect uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "f1647161cd2e49f88542e9b0b1d0b4ee": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "La información se refiere al derecho a una vivienda adecuada y no aborda la duración, revocabilidad o independencia de los mandatos judiciales. No hay un rasgo documentado que permita inferir una preferencia; la posición central y los márgenes amplios expresan incertidumbre a ambos lados.",
+      "justification_en": "The information concerns the right to adequate housing and does not address the length, revocability, or independence of judicial tenure. No documented trait supports an inference; the central value and wide margins express uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "1acb371bc65643bca00336183130df8c": {
+      "value": -18,
+      "margin_left": 32,
+      "margin_right": 46,
+      "provenance": "family",
+      "justification_es": "La defensa de un derecho económico y social sugiere cierta disposición a que los poderes públicos garanticen servicios esenciales, pero el material no menciona la sanidad ni la titularidad de sus proveedores. La inclinación hacia provisión pública es una inferencia limitada, con amplia incertidumbre, sobre todo hacia la provisión privada.",
+      "justification_en": "Advocacy for an economic and social right suggests some willingness for public authorities to secure essential services, but the material does not mention healthcare or who should provide it. A preference for public provision is a limited inference, with substantial uncertainty, especially toward private provision.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "45b98ae7291a4832aa9de8f1defc014f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material trata de vivienda adecuada, acceso y servicios, pero no expresa posiciones sobre protección ambiental, crecimiento económico o límites a la producción. No existe base para inclinarse hacia ninguno de los polos; la posición central y el margen amplio reflejan esa ausencia de evidencia.",
+      "justification_en": "The material concerns adequate housing, access, and services, but says nothing about environmental protection, economic growth, or limits on production. There is no basis for leaning toward either pole; the central value and wide margins reflect this lack of evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "664cd2c2ed5c559597f1674781de1eab": {
+      "value": -72,
+      "margin_left": 13,
+      "margin_right": 27,
+      "provenance": "documented",
+      "justification_es": "El material recoge el principio de que toda persona debe acceder a una vivienda adecuada sin discriminación, incluso por orientación sexual, identidad de género o situación familiar. Esto respalda la igualdad jurídica de las minorías en el acceso a la vivienda; queda incertidumbre sobre la postura general del movimiento en otros ámbitos.",
+      "justification_en": "The material states that everyone should have access to adequate housing without discrimination, including on grounds of sexual orientation, gender identity, or family status. This supports legal equality for minorities in housing access; uncertainty remains about the movement’s general position in other areas.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "75558fdf60c24b8da7eef0647e2ea020": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La descripción aborda el derecho a la vivienda y no menciona el aborto, la autonomía reproductiva ni políticas familiares relacionadas. No hay evidencia que permita inferir una postura en este eje; la posición central y los márgenes amplios indican incertidumbre en ambas direcciones.",
+      "justification_en": "The description addresses the right to housing and does not mention abortion, reproductive autonomy, or related family policy. There is no evidence from which to infer a position on this axis; the central value and wide margins indicate uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "80d3bb93803740b8a6ff5b22568c0008": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La referencia a la adecuación cultural de la vivienda no establece una política sobre protección de lenguas ni sobre un idioma oficial obligatorio. Esa característica documentada no basta para inferir una preferencia lingüística; la posición central conserva la incertidumbre a ambos lados.",
+      "justification_en": "The reference to culturally adequate housing does not establish a policy on language protection or a mandatory official language. That documented feature is insufficient to infer a language preference; the central value preserves uncertainty on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "adb39d5baed44ae0867b95a8099fe7fc": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material presenta la vivienda como un derecho humano, pero no trata la libertad religiosa, las instituciones religiosas ni la imposición de un culto. No ofrece un rasgo pertinente para inferir una postura; el valor central y los márgenes amplios señalan falta de evidencia.",
+      "justification_en": "The material presents housing as a human right but does not address religious freedom, religious institutions, or imposed worship. It offers no relevant trait from which to infer a position; the central value and wide margins signal a lack of evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "bd0ad90770d545cdbe39c07281e3f0ce": {
+      "value": 0,
+      "margin_left": 49,
+      "margin_right": 49,
+      "provenance": "family",
+      "justification_es": "La defensa de derechos económicos y sociales no especifica una política de pensiones ni la cobertura de ingresos durante la vejez. Sin una posición documentada o un vínculo concreto con la vivienda descrita, no se puede inferir un polo; el margen amplio refleja la incertidumbre.",
+      "justification_en": "Advocacy for economic and social rights does not specify a pension policy or income coverage in old age. Without a documented position or a concrete link to the housing issue described, neither pole can be inferred; the wide margins reflect uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "e14fd48a63bc43d4914ea313c6de45e0": {
+      "value": -26,
+      "margin_left": 30,
+      "margin_right": 43,
+      "provenance": "family",
+      "justification_es": "La adecuación cultural de la vivienda y la protección frente a la discriminación son compatibles con respetar diferencias culturales, pero el material no declara una política general de multiculturalismo. La inclinación es una inferencia limitada desde esos principios, con incertidumbre considerable sobre la posición más asimilacionista.",
+      "justification_en": "Culturally adequate housing and protection from discrimination are compatible with respecting cultural differences, but the material does not declare a general policy of multiculturalism. The lean is a limited inference from those principles, with considerable uncertainty about a more assimilationist position.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "0a0529d1b73a4b908652a7fa9baa33f9": {
+      "value": -57,
+      "margin_left": 17,
+      "margin_right": 35,
+      "provenance": "family",
+      "justification_es": "La defensa de vivienda asequible como derecho y la obligación estatal de garantizarla apuntan a intervenir para que el mercado no impida el acceso. El material no propone controles de alquiler concretos, por lo que la preferencia por regulación es inferida y mantiene incertidumbre hacia la libertad de mercado.",
+      "justification_en": "Advocacy for affordable housing as a right and for state duties to secure it point toward intervention when the market prevents access. The material proposes no specific rent controls, so the preference for regulation is inferred and retains uncertainty toward real estate market freedom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "42a08b2bf2f54e3c8caf7356747ab26a": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La descripción no trata la reparación de productos, el acceso a piezas o índices, ni la protección de la propiedad intelectual. La defensa de un derecho habitacional no permite deducir una política sobre hardware o patentes; la posición central refleja la ausencia de evidencia pertinente.",
+      "justification_en": "The description does not address product repair, access to parts or manuals, or intellectual property protection. Advocacy for a housing right does not establish a policy on hardware or patents; the central value reflects the absence of relevant evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "43a027bcb969420a838a16427ffed55c": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no menciona sistemas de medida ni políticas para imponer o elegir unidades métricas o imperiales. No hay una conexión documentada entre el derecho a la vivienda y este asunto; el valor central y los márgenes amplios expresan incertidumbre en ambos sentidos.",
+      "justification_en": "The material does not mention measurement systems or policies requiring or choosing metric or imperial units. There is no documented connection between the right to housing and this issue; the central value and wide margins express uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "51c384da04024f5981a09b055e2e93c8": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La información disponible no se ocupa de las casas de apuestas, el juego comercial ni su regulación. La defensa de vivienda adecuada no proporciona una base para inferir una preferencia sobre estas actividades; la posición central representa falta de información específica.",
+      "justification_en": "The available information does not address betting shops, commercial gambling, or their regulation. Advocacy for adequate housing provides no basis for inferring a preference on these activities; the central value represents a lack of issue-specific information.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "8e4a43f925064950b578a8ea80a10d3e": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El derecho a una vivienda adecuada no aporta una posición sobre garantías de productos, duración contractual o responsabilidades de fabricantes. No existe evidencia pertinente para elegir un polo; la posición central y el margen amplio dejan abierta la incertidumbre hacia ambos lados.",
+      "justification_en": "The right to adequate housing provides no position on product warranties, contract length, or manufacturers’ responsibilities. There is no relevant evidence for choosing a pole; the central value and wide margins leave uncertainty open on both sides.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "b332dc0e9ebc441ca3c44b5e7e34c984": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no menciona llamadas comerciales, privacidad telefónica ni límites a la publicidad directa. Ningún rasgo documentado del movimiento permite inferir aquí una postura regulatoria o favorable a la libertad comercial; el valor central refleja la falta de evidencia.",
+      "justification_en": "The material does not mention commercial calls, telephone privacy, or limits on direct marketing. No documented trait of the movement supports an inference here about regulation or commercial freedom; the central value reflects the lack of evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "cb7fd06e845743ea9ecf9f977805285b": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La descripción no aborda alimentación, etiquetado nutricional ni obligaciones de información para consumidores. La orientación hacia derechos sociales en vivienda no determina una preferencia sobre esta regulación; la posición central y los márgenes amplios señalan incertidumbre.",
+      "justification_en": "The description does not address food, nutrition labelling, or consumer information requirements. A social rights orientation in housing does not determine a preference on this regulation; the central value and wide margins indicate uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "d67495ca5e744ab49ce0c169d358de7f": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no habla de diseño de productos, obsolescencia programada ni sanciones empresariales. La defensa de la asequibilidad de la vivienda no establece una postura sobre fabricación o duración de bienes; no se puede inferir un polo y el margen permanece amplio.",
+      "justification_en": "The material says nothing about product design, planned obsolescence, or corporate penalties. Advocacy for housing affordability does not establish a position on manufacturing or product lifetimes; neither pole can be inferred, so the margin remains wide.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "e47da01accf943d1b7473d770e5e7a73": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "No se aportan posiciones sobre publicidad de alimentos, salud pública o libertad de expresión comercial. El objeto documentado es el acceso a una vivienda adecuada, sin vínculo suficiente para inferir una postura en este eje; el valor central expresa esa incertidumbre.",
+      "justification_en": "No positions are provided on food advertising, public health, or commercial speech. The documented subject is access to adequate housing, with no sufficient link to infer a position on this axis; the central value expresses that uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "ee127865f5424bf4be196933ca356409": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La información no trata videojuegos, cajas de botín ni mecanismos comerciales de azar. El derecho a la vivienda no permite inferir apoyo a prohibiciones o a la libertad absoluta en este sector; la posición central y el margen amplio reflejan falta de evidencia.",
+      "justification_en": "The information does not concern video games, loot boxes, or commercial gambling mechanisms. The right to housing does not support an inference for bans or absolute freedom in this sector; the central value and wide margin reflect a lack of evidence.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "4d0dbe571f034b26bb18d38e06563afd": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material describe un derecho reconocido en instrumentos internacionales, pero no formula una política sobre alianzas entre Estados, cooperación exterior o aislacionismo. Ese reconocimiento jurídico no demuestra una preferencia diplomática; la posición central conserva la incertidumbre en ambas direcciones.",
+      "justification_en": "The material describes a right recognised in international instruments but states no policy on alliances, foreign cooperation, or isolationism. That legal recognition does not establish a diplomatic preference; the central value preserves uncertainty in both directions.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "76d0d18e60444f2c9fc40f772aa71c85": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La descripción no expresa una postura sobre gasto militar, desarme, tamaño de las fuerzas armadas o militarización estatal. La defensa de derechos humanos en materia de vivienda no basta para deducirla; el valor central refleja que ambos polos siguen sin documentar.",
+      "justification_en": "The description gives no position on military spending, disarmament, armed forces, or state militarisation. Advocacy for housing human rights is insufficient to infer one; the central value reflects that neither pole is documented.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "7c738298c96d479791596691304f13d3": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "El material no menciona servicio militar, formación civil obligatoria ni su abolición. No hay rasgos documentados que conecten la reivindicación habitacional con esta política; la posición central evita atribuir una postura y los márgenes amplios reflejan incertidumbre.",
+      "justification_en": "The material does not mention military service, compulsory civil training, or its abolition. No documented traits connect the housing claim to this policy; the central value avoids attributing a position, and the wide margins reflect uncertainty.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    },
+    "8c4a77a6a3af48bfaf7bec385bc58e6e": {
+      "value": 0,
+      "margin_left": 50,
+      "margin_right": 50,
+      "provenance": "family",
+      "justification_es": "La referencia al derecho internacional de los derechos humanos no define una postura sobre intervenciones militares en conflictos externos o neutralidad. El material no establece una política exterior; la posición central y los márgenes amplios indican que no se puede inferir con fiabilidad ninguno de los polos.",
+      "justification_en": "Reference to international human rights law does not define a position on military intervention in external conflicts or neutrality. The material establishes no foreign policy; the central value and wide margins indicate that neither pole can be reliably inferred.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Right_to_housing"
+      ]
+    }
+  }
+}
