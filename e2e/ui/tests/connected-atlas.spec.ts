@@ -24,11 +24,18 @@ const apiBase = process.env.E2E_API_URL ?? "http://localhost:3141";
 test.beforeEach(async ({ page, baseURL }) => {
   if (baseURL?.includes("localhost") && apiBase.startsWith("https://")) {
     await page.route(`${apiBase}/**`, async (route) => {
-      const response = await route.fetch();
-      await route.fulfill({
-        response,
-        headers: { ...response.headers(), "access-control-allow-origin": "*" },
-      });
+      try {
+        const response = await route.fetch();
+        await route.fulfill({
+          response,
+          headers: {
+            ...response.headers(),
+            "access-control-allow-origin": "*",
+          },
+        });
+      } catch (error) {
+        if (!page.isClosed()) throw error;
+      }
     });
   }
 });
@@ -1087,10 +1094,14 @@ test("the reported comparison URL recovers from a stalled request", async ({
   const requested = page.waitForRequest((request) =>
     request.url().includes(`/api/profiles/${profile}/comparison/`),
   );
+  const bootstrap = page.waitForResponse((response) =>
+    response.url().includes("/api/structure/bootstrap/"),
+  );
   await page.goto(
     `/es/profiles/${profile}?level=d0ba1cd5638445c98f676cbd504956c6`,
   );
   await requested;
+  await (await bootstrap).finished();
   await page.clock.fastForward(91_000);
   await expect(
     page.getByRole("button", { name: "Reintentar", exact: true }),
@@ -1129,7 +1140,7 @@ test("cancelled level changes do not produce an error toast or block the compara
   const requested = page.waitForRequest((request) =>
     request.url().includes(`/api/profiles/${profile}/comparison/`),
   );
-  await levels.nth(1).click();
+  await levels.nth(0).click();
   await requested;
   await levels.nth(2).click();
   await expect(page.getByTestId("comparison-workspace")).toBeVisible();
