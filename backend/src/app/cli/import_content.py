@@ -254,8 +254,10 @@ class Importer:
                         "section_uuid": section["section_uuid"],
                         "axes": axes,
                         "source_ids": source_ids,
-                        "model": payload.get("model", ""),
-                        "generated_at": payload.get("generated_at", ""),
+                        "model": profile.get("model", payload.get("model", "")),
+                        "generated_at": profile.get(
+                            "generated_at", payload.get("generated_at", "")
+                        ),
                     }
                 )
                 self.bump("justification")

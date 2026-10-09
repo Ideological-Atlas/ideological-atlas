@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 
@@ -11,6 +12,22 @@ NEUTRAL = "#64748b"
 
 def load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def validate_geometric_silhouette(path: Path, decision: dict) -> list[str]:
+    """Geometric generation already has alpha; it needs no background-removal copy."""
+    if not path.is_file():
+        return [f"Missing geometric portrait: {path.name}"]
+    errors = []
+    raw = path.read_bytes()
+    alpha = decision.get("alpha_review", {})
+    if raw[:8] != b"\x89PNG\r\n\x1a\n" or len(raw) < 26 or raw[25] != 6:
+        errors.append(f"Geometric portrait is not RGBA: {path.name}")
+    if alpha.get("mode") != "RGBA" or alpha.get("alpha_extrema") != [0, 255]:
+        errors.append(f"Geometric transparency was not reviewed: {path.name}")
+    if hashlib.sha256(raw).hexdigest() != alpha.get("sha256"):
+        errors.append(f"Geometric portrait review hash is stale: {path.name}")
+    return errors
 
 
 def validate_figure_visuals(fixtures: Path) -> list[str]:
@@ -47,6 +64,15 @@ def validate_figure_visuals(fixtures: Path) -> list[str]:
             continue
         if media.get("style") != "silhouette" or media.get("fit") != "contain":
             errors.append(f"Figure does not use a contained silhouette: {entity['name_es']}")
+        if silhouette.get("visual_style") == "geometric":
+            if silhouette.get("path") != media.get("path"):
+                errors.append(f"Silhouette ledger is stale: {entity['name_es']}")
+            errors.extend(
+                validate_geometric_silhouette(
+                    fixtures / "connected-media" / Path(media["path"]).name, silhouette
+                )
+            )
+            continue
         filename = f"{entity['uuid']}-silhouette-transparent-v3.png"
         if media.get("path") != f"Connected/{filename}":
             errors.append(f"Figure does not use its transparent silhouette: {entity['name_es']}")

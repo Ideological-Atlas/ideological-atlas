@@ -4655,5 +4655,42 @@
       "license": "CC BY 2.5 es",
       "license_url": "https://creativecommons.org/licenses/by/2.5/es/deed.en"
     }
+  },
+  {
+    "entity_uuid": "d232b3884ac0501391e9ebd7159cd5b4",
+    "name": "Miriam González Durántez",
+    "path": "Connected/d232b3884ac0501391e9ebd7159cd5b4-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-10-09",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white portrait of Miriam González Durántez.\nINPUT 1 is the IDENTITY reference photograph of Miriam González Durántez: preserve her recognizable face proportions, dark side-swept short bob, hairline, eyebrows, eyes, subtle smile and small pearl earring. Show ONLY Miriam, from head to upper shoulders; omit the baby and any objects in the photograph. Keep the scarf and coat as simple broad shapes.\nINPUT 2 is ONLY the APPROVED STYLE reference of Pedro Sánchez. Match its angular flat graphic treatment, bold black and opaque white planes and degree of simplification. Do not copy Pedro's identity or clothing.\nGeometric cut-paper bust built from a small number of large angular black and opaque white shapes, chiselled polygonal nose, cheek and jaw, hair simplified into angular masses. Clean straight edges; readable at small card size; recognizable Miriam, not a generic woman. Centered head-and-upper-shoulders, near frontal or mild three-quarter view, whole hair silhouette and shoulders included, about 8 percent transparent margin.\nSTRICT palette: solid black and opaque white only. Exterior genuinely transparent with alpha. White face and clothing details must remain opaque. No background panel or drawn checkerboard, gradients, texture, realistic skin modelling, intricate wrinkles, fine hair detail, text, label, border, symbols, signature or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Office of Nick Clegg; recorte de referencia: Off2riorob; retrato geométrico: Atlas Ideológico con OpenAI image_gen",
+    "rights_status": "attribution_verified",
+    "sha256": "292e7d04415a6f800a7ccc9f700f2d215b568d266d701a2ff318948a98800c04",
+    "review_note": "Compared against credited identity photograph and approved Pedro Sánchez geometric style. Recognisable side-swept bob, facial proportions, subtle smile and pearl earring retained; baby and background omitted. Whole bust present, opaque white details and transparent exterior verified.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        1456
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 670659,
+      "white_detail_pixels": 416309,
+      "sha256": "292e7d04415a6f800a7ccc9f700f2d215b568d266d701a2ff318948a98800c04"
+    },
+    "modifications": "Ilustración geométrica generada con IA a partir de la fotografía acreditada; rasgos y peinado reconocibles, planos negros y blancos opacos y exterior transparente. Se omiten el bebé y el fondo; la fotografía original se conserva sin cambios. / AI-generated geometric illustration based on the credited photograph; recognisable facial features and hairstyle, opaque black and white planes and transparent exterior. Baby and background omitted; original photograph preserved unchanged.",
+    "reference_media": {
+      "original_path": "Connected/d232b3884ac0501391e9ebd7159cd5b4-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gonz%C3%A1lez_Dur%C3%A1ntez.jpg",
+      "license": "CC BY 3.0 (fotografía de referencia y adaptación)",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
   }
 ]
