@@ -106,7 +106,7 @@ def public_entity(uuid: str) -> dict:
             raise NotFoundError("Circular entity redirect")
         visited.add(item["uuid"])
         item = get_content().entities.get(item["redirect_uuid"])
-    if not item or item.get("status") == "retired":
+    if not item or item.get("status") != "published":
         raise NotFoundError("Entity not found")
     return item
 
@@ -144,7 +144,7 @@ def entities_list(
     offset: int = Query(default=0, ge=0),
 ) -> dict:
     items = [
-        entity for entity in get_content().entities.values() if entity.get("status") != "retired"
+        entity for entity in get_content().entities.values() if entity.get("status") == "published"
     ]
     if period_start is not None or period_end is not None:
         if period_start is not None and period_end is not None and period_start > period_end:
@@ -196,7 +196,7 @@ def entities_list(
 
 @router.get("/api/entities/facets/", operation_id="entityFacets")
 def entity_facets() -> dict[str, list[str]]:
-    items = [e for e in get_content().entities.values() if e.get("status") != "retired"]
+    items = [e for e in get_content().entities.values() if e.get("status") == "published"]
     return {
         field: sorted({value for item in items for value in item.get(field, [])})
         for field in ("traditions", "topics", "places")
@@ -208,6 +208,8 @@ def entity_facet_labels(language: Language = Depends(get_language)) -> dict[str,
     content = get_content()
     labels = {}
     for entity in content.entities.values():
+        if entity.get("status") != "published":
+            continue
         for alias in [entity["name_es"], entity["name_en"], *entity.get("aliases", [])]:
             labels[alias] = localized(entity, "name", language.code)
     places = {
@@ -252,7 +254,7 @@ def relationships(uuid: str, language: Language = Depends(get_language)) -> list
         other = content.entities.get(
             relation["target_uuid"] if outgoing else relation["source_uuid"]
         )
-        if other and other.get("status") != "retired":
+        if other and other.get("status") == "published":
             result.append(
                 {
                     "relation": relation,

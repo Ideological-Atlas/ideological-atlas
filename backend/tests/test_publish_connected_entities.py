@@ -163,6 +163,36 @@ class SelectivePublisherTests(BaseTestCase):
         session.resource.assert_not_called()
         self.assertFalse(self.backup.exists())
 
+    def test_draft_entities_and_profiles_are_hidden_by_public_api(self):
+        for entity in self.entities:
+            entity["status"] = "draft"
+        for profile in self.profiles:
+            profile["status"] = "draft"
+        self.write("13_connected_catalogue.json", self.catalogue)
+        table().batch_put(self.selection()["items"])
+        for locale in ("es", "en"):
+            client = self.api()
+            headers = {"Accept-Language": locale}
+            response = client.get("/api/entities/", headers=headers)
+            self.assertEqual(response.status_code, 200, response.text)
+            self.assertEqual(response.json()["results"], [])
+            self.assertEqual(response.json()["count"], 0)
+            self.assertEqual(
+                client.get("/api/entities/facets/").json(),
+                {
+                    "traditions": [],
+                    "topics": [],
+                    "places": [],
+                },
+            )
+            self.assertNotIn(
+                "party", client.get("/api/entities/facet-labels/", headers=headers).json()
+            )
+            self.assertEqual(client.get("/api/entities/party/", headers=headers).status_code, 404)
+            self.assertEqual(
+                client.get("/api/profiles/party-profile/", headers=headers).status_code, 404
+            )
+
     def test_publication_sets_pointers_is_idempotent_and_preserves_user_answers(self):
         first = self.publish()
         self.assertTrue(first["applied"])

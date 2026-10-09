@@ -592,6 +592,16 @@ class FixtureIntegrityTest(unittest.TestCase):
         for item in active:
             if item["entity_type"] == "pensamiento":
                 continue
+            if item["status"] == "draft":
+                self.assertTrue(
+                    any(
+                        profile["entity_uuid"] == item["uuid"] and profile["status"] == "draft"
+                        for profile in self.connected_catalogue["profiles"]
+                    ),
+                    f"Missing own draft profile: {item['name_es']}",
+                )
+                self.assertTrue(item["media"], f"Missing media: {item['name_es']}")
+                continue
             if item["uuid"] in expansion_drafts:
                 self.assertTrue(item["media"], f"Missing media: {item['name_es']}")
                 continue

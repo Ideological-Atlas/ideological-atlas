@@ -59,6 +59,14 @@ cinco avisos preexistentes correspondientes a la ficha de Adolf Hitler; no son
 una aprobación de esa ficha ni deben ocultarse. Las dos incorporaciones deben
 pasar sus revisiones sin avisos propios.
 
+La API ahora exige `published` también para búsquedas, detalles, facetas,
+etiquetas y relaciones de entidades. Antes de importar estas fichas, construir
+el paquete con `make build-backend` y desplegarlo mediante el flujo CDK del
+proyecto. Revisar el diff y confirmar que no se introducen cambios ajenos a esta
+API. El frontend y las interfaces HTTP conservan su forma actual. Las pruebas
+comprueban que los borradores no aparecen públicamente en ninguno de los dos
+idiomas.
+
 Hacer commit y push con los filtros de Git LFS activos. A continuación, simular
 contra producción añadiendo estos argumentos al comando anterior:
 
