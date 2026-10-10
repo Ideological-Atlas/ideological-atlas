@@ -1,0 +1,492 @@
+{
+  "reviewed_at": "2026-10-10",
+  "policy": "Direct statements only; editorial calibration against the actual axis endpoints. No automatic transfer through relationships.",
+  "sources": [
+    {
+      "uuid": "democracia21-launch-site-2026-10-10",
+      "title": "Democracia 21: manifiesto y Tablón de Soluciones tras la presentación",
+      "url": "https://democracia21.es/",
+      "publisher": "Democracia 21",
+      "accessed": "2026-10-10",
+      "locator": "Quién: manifiesto firmado por Miriam González Durántez. Tablón de Soluciones: limpieza política radical, inhabilitación por corrupción y fin de aforamientos. Transparencia. Consulta posterior a la presentación."
+    },
+    {
+      "uuid": "democracia21-statutes-2026-09-reviewed-2026-10-10",
+      "title": "Democracia 21: Estatutos, septiembre de 2026",
+      "url": "https://democracia21.es/docs/estatutos-democracia21.pdf",
+      "publisher": "Democracia 21",
+      "accessed": "2026-10-10",
+      "locator": "Páginas impresas 3 a 6: preámbulo, artículos 1 a 4; separación de poderes, Estado de derecho, bienestar, sostenibilidad, ámbito estatal y emblema denominativo."
+    },
+    {
+      "uuid": "democracia21-ethics-reviewed-2026-10-10",
+      "title": "Democracia 21: Código Ético",
+      "url": "https://democracia21.es/docs/codigo-etico-democracia21.pdf",
+      "publisher": "Democracia 21",
+      "accessed": "2026-10-10",
+      "locator": "Página impresa 12, artículo 46: rendición de cuentas, agendas e intereses de cargos públicos. Página 27, artículo 115: portal público de integridad y transparencia. Compromisos propios, no ley estatal ya aprobada."
+    },
+    {
+      "uuid": "miriam-elpais-interview-2026-10-10",
+      "title": "Miriam González: entrevista directa sobre democracia y reformas institucionales",
+      "url": "https://elpais.com/espana/2026-10-10/miriam-gonzalez-hay-elementos-en-espana-que-ponen-en-cuestion-el-sistema-democratico.html",
+      "publisher": "EL PAÍS; entrevista de Javier Casqueiro",
+      "accessed": "2026-10-10",
+      "locator": "Respuestas a las preguntas sobre límites al poder, principios constitucionales para pactos, devolución del poder a ciudadanos, elección del CGPJ y recentralización. Se utilizan sus respuestas, no la clasificación ideológica del periodista."
+    },
+    {
+      "uuid": "miriam-launch-speech-ep-2026-10-10",
+      "title": "Miriam González: propuestas declaradas en la presentación de Democracia 21",
+      "url": "https://www.europapress.es/nacional/noticia-democracia-21-presenta-elecciones-madrid-barcelona-abogada-miriam-gonzalez-candidata-20261010151421.html",
+      "publisher": "Europa Press; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Crónica del acto en Madrid: apartados Plan nacional de construcción de barrios y Fin de aforamientos y subidas de salario; declaraciones de la candidata sobre fondo de vivienda, subvenciones políticas e inmigración. Atribución expresa al programa del partido. No se da por revisado todo el vídeo del discurso."
+    },
+    {
+      "uuid": "miriam-launch-mandates-lasexta-2026-10-10",
+      "title": "Miriam González: presentación y propuesta de limitar los mandatos",
+      "url": "https://www.lasexta.com/elecciones/generales/miriam-gonzalez-presenta-partido-democracia21-poniendo-foco-jovenes-les-vamos-poner-sistema-favor_202610106aca30186e8df44596ae020f.html",
+      "publisher": "laSexta; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Cuerpo de la noticia de la presentación del 10 de octubre: propuesta de limitar todos los mandatos a dos. No se usa el resumen generado por IA ni la etiqueta izquierda/derecha."
+    },
+    {
+      "uuid": "democracia21-official-launch-speech-oversight-2026-10-10",
+      "title": "Miriam González: discurso oficial de presentación, Control del poder y reforma institucional",
+      "url": "https://www.youtube.com/watch?v=0YMehX5WlKA&t=1019s",
+      "publisher": "Democracia 21; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Discurso oficial enlazado desde democracia21.es; intervalo 16:59-19:28. Revisado con subtítulos automáticos españoles: se usan propuestas explícitas, sin confiar en cifras ambiguas de la transcripción."
+    },
+    {
+      "uuid": "democracia21-official-launch-speech-housing-2026-10-10",
+      "title": "Miriam González: discurso oficial de presentación, Plan de vivienda protegida y asequible",
+      "url": "https://www.youtube.com/watch?v=0YMehX5WlKA&t=1324s",
+      "publisher": "Democracia 21; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Discurso oficial enlazado desde democracia21.es; intervalo 22:04-25:48. Revisado con subtítulos automáticos españoles: se usan propuestas explícitas, sin confiar en cifras ambiguas de la transcripción."
+    },
+    {
+      "uuid": "democracia21-official-launch-speech-urbanism-2026-10-10",
+      "title": "Miriam González: discurso oficial de presentación, Oferta de vivienda, licencias y burocracia",
+      "url": "https://www.youtube.com/watch?v=0YMehX5WlKA&t=1184s",
+      "publisher": "Democracia 21; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Discurso oficial enlazado desde democracia21.es; intervalo 19:44-22:41. Revisado con subtítulos automáticos españoles: se usan propuestas explícitas, sin confiar en cifras ambiguas de la transcripción."
+    },
+    {
+      "uuid": "democracia21-official-launch-speech-welfare-2026-10-10",
+      "title": "Miriam González: discurso oficial de presentación, Estado de bienestar, iniciativa privada y servicios públicos",
+      "url": "https://www.youtube.com/watch?v=0YMehX5WlKA&t=1710s",
+      "publisher": "Democracia 21; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Discurso oficial enlazado desde democracia21.es; intervalo 28:30-31:31. Revisado con subtítulos automáticos españoles: se usan propuestas explícitas, sin confiar en cifras ambiguas de la transcripción."
+    },
+    {
+      "uuid": "democracia21-official-launch-speech-immigration-2026-10-10",
+      "title": "Miriam González: discurso oficial de presentación, Inmigración regulada y rechazo de la xenofobia",
+      "url": "https://www.youtube.com/watch?v=0YMehX5WlKA&t=1900s",
+      "publisher": "Democracia 21; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Discurso oficial enlazado desde democracia21.es; intervalo 31:40-32:22. Revisado con subtítulos automáticos españoles: se usan propuestas explícitas, sin confiar en cifras ambiguas de la transcripción."
+    },
+    {
+      "uuid": "democracia21-official-launch-speech-europe-2026-10-10",
+      "title": "Miriam González: discurso oficial de presentación, Contribuir a Europa y defender su continuidad",
+      "url": "https://www.youtube.com/watch?v=0YMehX5WlKA&t=1956s",
+      "publisher": "Democracia 21; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Discurso oficial enlazado desde democracia21.es; intervalo 32:36-33:17. Revisado con subtítulos automáticos españoles: se usan propuestas explícitas, sin confiar en cifras ambiguas de la transcripción."
+    },
+    {
+      "uuid": "democracia21-official-launch-speech-scope-2026-10-10",
+      "title": "Miriam González: discurso oficial de presentación, Ámbito nacional y concurrencia a elecciones",
+      "url": "https://www.youtube.com/watch?v=0YMehX5WlKA&t=2088s",
+      "publisher": "Democracia 21; intervención de Miriam González Durántez",
+      "accessed": "2026-10-10",
+      "locator": "Discurso oficial enlazado desde democracia21.es; intervalo 34:48-36:39. Revisado con subtítulos automáticos españoles: se usan propuestas explícitas, sin confiar en cifras ambiguas de la transcripción."
+    }
+  ],
+  "positions": {
+    "a07bd7e910415907ac92cec3e8019afd": {
+      "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+        "value": -90,
+        "margin_left": 10,
+        "margin_right": 10,
+        "source_ids": [
+          "democracia21-statutes-2026-09-reviewed-2026-10-10"
+        ],
+        "justification_es": "Los Estatutos sitúan el Estado de derecho y las garantías democráticas entre los principios del partido. Esa declaración lo aproxima al polo constitucionalista; describe un compromiso normativo, no una evaluación de su cumplimiento futuro.",
+        "justification_en": "The party statutes expressly support the rule of law and democratic safeguards. This places its declared position towards constitutional government; it is a commitment, not proof of future compliance."
+      },
+      "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+        "value": 75,
+        "margin_left": 20,
+        "margin_right": 20,
+        "source_ids": [
+          "democracia21-statutes-2026-09-reviewed-2026-10-10"
+        ],
+        "justification_es": "El preámbulo exige separación de poderes e instituciones independientes, y los fines incluyen devolver capacidad de control a la ciudadanía. Apoya el poder distribuido, aunque los documentos no describen todos los mecanismos de equilibrio institucional.",
+        "justification_en": "The preamble calls for separation of powers and independent institutions, with citizen oversight among the party objectives. This supports distributed power, although the documents do not specify every institutional check."
+      },
+      "5df245eee2d04fed92c266c00c16dfef": {
+        "value": -55,
+        "margin_left": 25,
+        "margin_right": 25,
+        "source_ids": [
+          "democracia21-statutes-2026-09-reviewed-2026-10-10",
+          "democracia21-official-launch-speech-welfare-2026-10-10"
+        ],
+        "justification_es": "Los Estatutos proponen recuperar el Estado de bienestar y sostenerlo para las generaciones siguientes. Se aproxima al polo de protección pública frente a la beneficencia exclusivamente privada, sin precisar una cobertura universal de todos los riesgos vitales.",
+        "justification_en": "The statutes commit to restoring and sustaining the welfare state for future generations. This favours public protection over exclusively private charity, without specifying universal coverage of every life risk."
+      },
+      "45b98ae7291a4832aa9de8f1defc014f": {
+        "value": -40,
+        "margin_left": 30,
+        "margin_right": 30,
+        "source_ids": [
+          "democracia21-statutes-2026-09-reviewed-2026-10-10",
+          "democracia21-launch-site-2026-10-10"
+        ],
+        "justification_es": "El partido declara sostenibilidad ambiental y adaptación climática. Esto descarta el productivismo ilimitado como objetivo declarado, pero no documenta un programa ecologista radical; el margen conserva esa falta de precisión.",
+        "justification_en": "The party explicitly supports environmental sustainability and climate adaptation. This weighs against unlimited productivism, but does not establish a radical environmental programme; the margin reflects that limited specificity."
+      },
+      "681b5db66b494b4f9ef68683e5c9c80b": {
+        "value": -100,
+        "margin_left": 0,
+        "margin_right": 0,
+        "source_ids": [
+          "democracia21-launch-site-2026-10-10"
+        ],
+        "justification_es": "El Tablón de Soluciones exige excluir permanentemente del ámbito público a quien robe recursos públicos. La propuesta corresponde al polo de inhabilitación perpetua por corrupción; su aplicación jurídica todavía no está desarrollada en esa página.",
+        "justification_en": "The official solutions board calls for permanent exclusion from public life after stealing public resources. This matches the permanent disqualification pole; the page does not yet develop its legal implementation."
+      },
+      "74425c5b4f364d57833593b4b69f0a39": {
+        "value": -100,
+        "margin_left": 0,
+        "margin_right": 0,
+        "source_ids": [
+          "democracia21-launch-site-2026-10-10"
+        ],
+        "justification_es": "El Tablón de Soluciones propone expresamente poner fin a los aforamientos. La declaración respalda su eliminación, sin confundirla con una reforma general de todas las garantías procesales.",
+        "justification_en": "The official solutions board explicitly proposes ending special jurisdiction privileges for officeholders. It supports their abolition, without implying a general removal of procedural safeguards."
+      },
+      "4a2aed6e59754929873ce075bb41373d": {
+        "value": -80,
+        "margin_left": 20,
+        "margin_right": 20,
+        "source_ids": [
+          "democracia21-ethics-reviewed-2026-10-10"
+        ],
+        "justification_es": "El Código Ético compromete a los cargos públicos a informar de sus agendas e intereses y establece un portal de transparencia. Favorece la publicidad, con límites legales; es una obligación asumida por el partido, no una reforma estatal ya ejecutada.",
+        "justification_en": "The ethics code commits public officeholders to reporting agendas and interests through a transparency portal. It favours disclosure subject to legal limits; this is a party commitment, not an enacted nationwide reform."
+      },
+      "2d33a475476e45198421068c4a89de0d": {
+        "value": -40,
+        "margin_left": 30,
+        "margin_right": 30,
+        "source_ids": [
+          "democracia21-official-launch-speech-housing-2026-10-10"
+        ],
+        "justification_es": "El programa presentado por Democracia 21 propone un fondo nacional destinado a vivienda protegida y asequible, junto a un plan de construcción de barrios. Favorece una intervención pública sobre la oferta, pero no concreta un parque mayoritariamente público ni excluye operadores privados.",
+        "justification_en": "The programme presented by Democracia 21 proposes a national fund for protected, affordable housing and a neighbourhood construction plan. This supports public intervention in supply without establishing a predominantly public housing stock or excluding private providers."
+      },
+      "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+        "value": 80,
+        "margin_left": 20,
+        "margin_right": 20,
+        "source_ids": [
+          "democracia21-official-launch-speech-oversight-2026-10-10"
+        ],
+        "justification_es": "El programa presentado por Democracia 21 plantea recortar las subvenciones a partidos y fundaciones políticas. Se orienta hacia una financiación menos pública, aunque el alcance exacto de la supresión no queda desarrollado; las cuotas actuales del partido no bastan por sí solas para responder este eje.",
+        "justification_en": "The programme presented by Democracia 21 calls for cutting subsidies to parties and political foundations. This favours less public funding, with uncertainty about the precise scope of removal; the party current membership funding alone would not answer this policy axis."
+      },
+      "a3cde7ad50e64154a2b042d47d0368d1": {
+        "value": 65,
+        "margin_left": 25,
+        "margin_right": 25,
+        "source_ids": [
+          "democracia21-official-launch-speech-oversight-2026-10-10"
+        ],
+        "justification_es": "El programa presentado por Democracia 21 propone un límite de dos mandatos. Favorece limitar la permanencia frente a mandatos ilimitados, pero permite más de un mandato; por ello la estimación no alcanza el extremo de mandato único.",
+        "justification_en": "The programme presented by Democracia 21 proposes a two-term limit. This favours limiting tenure over unlimited terms, while allowing more than a single term; the estimate therefore stops short of the single-term endpoint."
+      },
+      "6a766f2608004b23b142ed927758cecf": {
+        "value": -20,
+        "margin_left": 30,
+        "margin_right": 30,
+        "source_ids": [
+          "democracia21-official-launch-speech-immigration-2026-10-10"
+        ],
+        "justification_es": "El programa presentado por Democracia 21 considera la inmigración una ventaja y rechaza la xenofobia, al tiempo que exige controlar las condiciones de entrada y salida. Admite inmigración regulada; la estimación mantiene margen porque no defiende ni fronteras totalmente abiertas ni su cierre total.",
+        "justification_en": "The programme presented by Democracia 21 describes immigration as an advantage and rejects xenophobia while retaining control over entry and exit conditions. This supports regulated immigration, with a margin because neither fully open nor fully closed borders are advocated."
+      },
+      "c38af527891f4acba9093c2a80ff8244": {
+        "value": 40,
+        "margin_left": 30,
+        "margin_right": 30,
+        "source_ids": [
+          "democracia21-official-launch-speech-urbanism-2026-10-10"
+        ],
+        "justification_es": "El partido, por medio de su presidenta, critica la acumulación de licencias y trámites que obstaculizan construir vivienda. Favorece simplificar la regulación urbanística, manteniendo un plan nacional; no propone eliminar toda planificación ni liberalizar todo el suelo.",
+        "justification_en": "Through its chair, the party criticises licensing and administrative burdens that obstruct housing construction. It favours simpler urban regulation while retaining a national plan, without abolishing all planning or liberalising all land."
+      },
+      "4d0dbe571f034b26bb18d38e06563afd": {
+        "value": -65,
+        "margin_left": 25,
+        "margin_right": 25,
+        "source_ids": [
+          "democracia21-official-launch-speech-europe-2026-10-10"
+        ],
+        "justification_es": "La presidenta presenta como compromiso del partido contribuir al proyecto europeo y evitar su ruptura. Ese respaldo a la cooperación europea se aproxima al polo de alianzas frente al aislamiento absoluto, sin definir una posición sobre toda alianza internacional.",
+        "justification_en": "The chair states a party commitment to contributing to the European project and preventing its breakup. This support for European cooperation favours alliances over absolute isolation, without defining a position on every international alliance."
+      }
+    },
+    "d232b3884ac0501391e9ebd7159cd5b4": {
+      "2d33a475476e45198421068c4a89de0d": {
+        "value": -40,
+        "margin_left": 30,
+        "margin_right": 30,
+        "source_ids": [
+          "democracia21-official-launch-speech-housing-2026-10-10"
+        ],
+        "justification_es": "González Durántez, en su intervención de presentación, propone un fondo nacional destinado a vivienda protegida y asequible, junto a un plan de construcción de barrios. Favorece una intervención pública sobre la oferta, pero no concreta un parque mayoritariamente público ni excluye operadores privados.",
+        "justification_en": "In her launch speech, González Durántez proposes a national fund for protected, affordable housing and a neighbourhood construction plan. This supports public intervention in supply without establishing a predominantly public housing stock or excluding private providers."
+      },
+      "9ca0ce9f20c840b0aeda31f3f17bddcc": {
+        "value": 80,
+        "margin_left": 20,
+        "margin_right": 20,
+        "source_ids": [
+          "democracia21-official-launch-speech-oversight-2026-10-10"
+        ],
+        "justification_es": "González Durántez, en su intervención de presentación, plantea recortar las subvenciones a partidos y fundaciones políticas. Se orienta hacia una financiación menos pública, aunque el alcance exacto de la supresión no queda desarrollado; las cuotas actuales del partido no bastan por sí solas para responder este eje.",
+        "justification_en": "In her launch speech, González Durántez calls for cutting subsidies to parties and political foundations. This favours less public funding, with uncertainty about the precise scope of removal; the party current membership funding alone would not answer this policy axis."
+      },
+      "a3cde7ad50e64154a2b042d47d0368d1": {
+        "value": 65,
+        "margin_left": 25,
+        "margin_right": 25,
+        "source_ids": [
+          "democracia21-official-launch-speech-oversight-2026-10-10"
+        ],
+        "justification_es": "González Durántez, en su intervención de presentación, propone un límite de dos mandatos. Favorece limitar la permanencia frente a mandatos ilimitados, pero permite más de un mandato; por ello la estimación no alcanza el extremo de mandato único.",
+        "justification_en": "In her launch speech, González Durántez proposes a two-term limit. This favours limiting tenure over unlimited terms, while allowing more than a single term; the estimate therefore stops short of the single-term endpoint."
+      },
+      "6a766f2608004b23b142ed927758cecf": {
+        "value": -20,
+        "margin_left": 30,
+        "margin_right": 30,
+        "source_ids": [
+          "democracia21-official-launch-speech-immigration-2026-10-10"
+        ],
+        "justification_es": "González Durántez, en su intervención de presentación, considera la inmigración una ventaja y rechaza la xenofobia, al tiempo que exige controlar las condiciones de entrada y salida. Admite inmigración regulada; la estimación mantiene margen porque no defiende ni fronteras totalmente abiertas ni su cierre total.",
+        "justification_en": "In her launch speech, González Durántez describes immigration as an advantage and rejects xenophobia while retaining control over entry and exit conditions. This supports regulated immigration, with a margin because neither fully open nor fully closed borders are advocated."
+      },
+      "74425c5b4f364d57833593b4b69f0a39": {
+        "value": -95,
+        "margin_left": 5,
+        "margin_right": 5,
+        "source_ids": [
+          "democracia21-official-launch-speech-oversight-2026-10-10"
+        ],
+        "justification_es": "Durante la presentación, González Durántez propone eliminar los aforamientos. La respuesta documenta esa declaración personal y se aproxima al extremo de eliminación; el detalle de la reforma permanece sin especificar.",
+        "justification_en": "At the launch, González Durántez proposes abolishing special jurisdiction privileges for officeholders. This personal statement supports the abolition pole, with the detailed reform still unspecified."
+      },
+      "ba69d43ed5bb4e3fa63051a86e34eb3f": {
+        "value": 75,
+        "margin_left": 20,
+        "margin_right": 20,
+        "source_ids": [
+          "miriam-elpais-interview-2026-10-10"
+        ],
+        "justification_es": "González Durántez reclama controles independientes del Gobierno y capacidad de supervisión ciudadana. Su propuesta reparte el control institucional; el margen refleja que no define toda la arquitectura del poder.",
+        "justification_en": "González Durántez calls for independent government oversight and citizen scrutiny. This distributes institutional control, with uncertainty about the complete architecture of power."
+      },
+      "ad0bb1c1a26041a8bcdb994df0aba2c0": {
+        "value": -85,
+        "margin_left": 15,
+        "margin_right": 15,
+        "source_ids": [
+          "miriam-elpais-interview-2026-10-10"
+        ],
+        "justification_es": "En la entrevista identifica los principios constitucionales como límite para apoyar gobiernos. Respalda un marco constitucional vinculante sin detallar todas sus reformas posibles.",
+        "justification_en": "In the interview she identifies constitutional principles as limits on supporting governments. This supports a binding constitutional framework without detailing every possible reform."
+      },
+      "621a6e51d245420884770100767239ea": {
+        "value": 25,
+        "margin_left": 25,
+        "margin_right": 25,
+        "source_ids": [
+          "miriam-elpais-interview-2026-10-10"
+        ],
+        "justification_es": "González Durántez rechaza recentralizar y pide coordinación y evaluación entre administraciones. Se aproxima a una distribución territorial del poder, pero no declara una transformación federal; esa diferencia limita la estimación.",
+        "justification_en": "González Durántez rejects recentralisation and calls for coordination and evaluation across administrations. This favours territorial distribution of power without declaring a federal transformation, limiting the estimate."
+      },
+      "c5dfc6d162fb420088656bf92e26775a": {
+        "value": 85,
+        "margin_left": 15,
+        "margin_right": 15,
+        "source_ids": [
+          "miriam-efe-interview-2026-07-18",
+          "miriam-elpais-interview-2026-10-10"
+        ],
+        "justification_es": "González Durántez defiende que los jueces elijan directamente el Consejo, sin intervención de partidos ni asociaciones judiciales. Respalda el autogobierno judicial, con margen porque no desarrolla el procedimiento completo de selección.",
+        "justification_en": "González Durántez supports judges directly choosing the Council without party or judicial-association intervention. This favours judicial self-government, with uncertainty about the full selection procedure."
+      },
+      "c38af527891f4acba9093c2a80ff8244": {
+        "value": 40,
+        "margin_left": 30,
+        "margin_right": 30,
+        "source_ids": [
+          "democracia21-official-launch-speech-urbanism-2026-10-10"
+        ],
+        "justification_es": "En su discurso, González Durántez critica la acumulación de licencias y trámites que obstaculizan construir vivienda. Favorece simplificar la regulación urbanística, manteniendo un plan nacional; no propone eliminar toda planificación ni liberalizar todo el suelo.",
+        "justification_en": "In her speech, González Durántez criticises licensing and administrative burdens that obstruct housing construction. It favours simpler urban regulation while retaining a national plan, without abolishing all planning or liberalising all land."
+      },
+      "4d0dbe571f034b26bb18d38e06563afd": {
+        "value": -65,
+        "margin_left": 25,
+        "margin_right": 25,
+        "source_ids": [
+          "democracia21-official-launch-speech-europe-2026-10-10"
+        ],
+        "justification_es": "González Durántez defiende contribuir al proyecto europeo y evitar su ruptura. Ese respaldo a la cooperación europea se aproxima al polo de alianzas frente al aislamiento absoluto, sin definir una posición sobre toda alianza internacional.",
+        "justification_en": "González Durántez advocates contributing to the European project and preventing its breakup. This support for European cooperation favours alliances over absolute isolation, without defining a position on every international alliance."
+      },
+      "5df245eee2d04fed92c266c00c16dfef": {
+        "value": -55,
+        "margin_left": 25,
+        "margin_right": 25,
+        "source_ids": [
+          "democracia21-official-launch-speech-welfare-2026-10-10"
+        ],
+        "justification_es": "González Durántez defiende mantener el Estado de bienestar y financiar servicios públicos con impuestos. Favorece protección pública frente a beneficencia privada exclusiva; el discurso no precisa una cobertura pública completa de cada riesgo vital.",
+        "justification_en": "González Durántez supports maintaining the welfare state and funding public services through taxation. This favours public protection over exclusively private charity, without specifying complete public coverage of every life risk."
+      }
+    }
+  },
+  "contexts": {
+    "a07bd7e910415907ac92cec3e8019afd": {
+      "ea9aae1e9fe942c187627ceb02673b94": {
+        "answer": "España",
+        "source_ids": [
+          "democracia21-statutes-2026-09-reviewed-2026-10-10"
+        ],
+        "justification_es": "Los Estatutos fijan expresamente todo el territorio del Estado español como ámbito de actuación. Es el contexto de este perfil, no una deducción a partir del domicilio. La respuesta describe el ámbito de las propuestas documentadas y no añade preferencias territoriales distintas de las declaradas.",
+        "justification_en": "The statutes expressly define the whole Spanish state as the party scope. This is the profile context, not an inference from its registered address. The answer describes the scope of the documented proposals and does not add territorial preferences beyond those expressly declared."
+      },
+      "47a93f3de5ae4d5390085ba5b75f0d26": {
+        "answer": "false",
+        "source_ids": [
+          "democracia21-official-launch-speech-europe-2026-10-10"
+        ],
+        "justification_es": "En el discurso oficial se defiende contribuir al proyecto europeo y evitar que se rompa, presentándolo como esencial para España. Respalda su continuidad, sin atribuir una opinión sobre cada reforma de los tratados.",
+        "justification_en": "The official speech advocates contributing to the European project and preventing its breakup, describing it as essential for Spain. This supports continued membership without implying a view on every treaty reform."
+      }
+    },
+    "d232b3884ac0501391e9ebd7159cd5b4": {
+      "ea9aae1e9fe942c187627ceb02673b94": {
+        "answer": "España",
+        "source_ids": [
+          "democracia21-official-launch-speech-scope-2026-10-10"
+        ],
+        "justification_es": "La intervención presenta sus propuestas para las elecciones generales españolas. El contexto corresponde a esa actividad política declarada, no a su nacionalidad ni a su residencia. La respuesta describe el ámbito de las propuestas documentadas y no añade preferencias territoriales distintas de las declaradas.",
+        "justification_en": "Her speech presents proposals for Spanish general elections. This context follows the declared political activity, not her nationality or residence. The answer describes the scope of the documented proposals and does not add territorial preferences beyond those expressly declared."
+      },
+      "47a93f3de5ae4d5390085ba5b75f0d26": {
+        "answer": "false",
+        "source_ids": [
+          "democracia21-official-launch-speech-europe-2026-10-10"
+        ],
+        "justification_es": "En el discurso oficial se defiende contribuir al proyecto europeo y evitar que se rompa, presentándolo como esencial para España. Respalda su continuidad, sin atribuir una opinión sobre cada reforma de los tratados.",
+        "justification_en": "The official speech advocates contributing to the European project and preventing its breakup, describing it as essential for Spain. This supports continued membership without implying a view on every treaty reform."
+      }
+    }
+  },
+  "review_limits": [
+    "All current public axes and context questions were reviewed. Unsupported answers remain no_evidence with null values.",
+    "The complete political speech was reviewed using its Spanish automatic captions. Timestamped official recording chapters are the scoring sources. Caption errors in monetary figures are not used as facts.",
+    "No transfer from España Mejor, team biographies, employment, relatives or journalistic centre/liberal labels.",
+    "Current private party funding is descriptive and is not itself a proposal to abolish public party subsidies.",
+    "No rent-control score is inferred from a housing affordability target. No federal-state context is inferred from opposing recentralisation.",
+    "No CGPJ selection score for the party is copied from Miriam personal interviews."
+  ],
+  "entity_updates": {
+    "a07bd7e910415907ac92cec3e8019afd": {
+      "description_es": "Partido español fundado y presidido por Miriam González Durántez, presentado públicamente el diez de octubre. Propone regeneración institucional, modernización de la administración y medidas de vivienda asequible.",
+      "description_en": "Spanish party founded and chaired by Miriam González Durántez, publicly launched on the tenth of October. It proposes institutional renewal, modernisation of public administration and affordable housing measures.",
+      "description_neutral_es": "Democracia 21 es un partido español fundado y presidido por Miriam González Durántez. Su presentación pública reúne propuestas de control del poder, modernización de la administración y recuperación del Estado de bienestar. Sus Estatutos declaran separación de poderes, igualdad de oportunidades y sostenibilidad.\n\nEl partido propone acabar con los aforamientos y excluir permanentemente de la vida pública a quienes roben recursos públicos. También presenta un plan de vivienda protegida y asequible. Su perfil recoge estas propuestas como compromisos declarados y distingue las políticas propias de las opiniones personales de su fundadora.",
+      "description_neutral_en": "Democracia 21 is a Spanish party founded and chaired by Miriam González Durántez. Its public launch presents proposals for oversight of power, modernisation of administration and restoration of the welfare state. Its statutes support separation of powers, equal opportunities and sustainability.\n\nThe party proposes ending officeholders special jurisdiction privileges and permanently excluding people who steal public resources from public life. It also presents a protected, affordable housing plan. This profile records declared commitments and distinguishes party policies from its founder personal opinions.",
+      "description_supporter_es": "Desde una perspectiva favorable, Democracia 21 ofrece medidas identificables frente al clientelismo: limitar privilegios judiciales, reforzar la rendición de cuentas y separar los recursos públicos de los intereses partidistas. La publicación de Estatutos y Código Ético permite contrastar su promesa de regeneración con reglas concretas.\n\nSu combinación de bienestar público, vivienda asequible y simplificación administrativa puede atraer a quienes desean soluciones compartidas entre sensibilidades políticas. El valor de esa propuesta dependerá de su capacidad para convertir compromisos escritos en decisiones financiables y sometidas a control.",
+      "description_supporter_en": "From a favourable perspective, Democracia 21 offers identifiable measures against patronage: limiting jurisdiction privileges, strengthening accountability and separating public resources from party interests. Published statutes and an ethics code allow its promise of renewal to be assessed against concrete rules.\n\nIts combination of public welfare, affordable housing and simpler administration may appeal to people seeking agreement across political differences. Its value will depend on turning written commitments into funded decisions subject to oversight.",
+      "description_detractor_es": "Desde una perspectiva crítica, una propuesta transversal de renovación no resuelve por sí sola los conflictos entre prioridades, impuestos y gasto. El plan de vivienda, la recuperación del bienestar y el alivio fiscal requieren costes, plazos y mecanismos de ejecución que permitan evaluar sus resultados.\n\nLa inhabilitación permanente por corrupción exige definir supuestos y garantías, y la transparencia interna debe demostrar eficacia en la práctica. El partido acaba de presentarse: su programa y sus reglas constituyen compromisos verificables, pero todavía no una trayectoria de gobierno.",
+      "description_detractor_en": "From a critical perspective, a broad renewal platform does not itself settle conflicts between priorities, taxation and spending. Its housing plan, welfare commitments and tax relief require costs, timelines and implementation mechanisms against which results can be measured.\n\nPermanent disqualification for corruption needs clear conditions and safeguards, while internal transparency must prove effective in practice. The newly launched party has documented commitments and rules, but no governing record yet.",
+      "status": "published",
+      "color": "#FFFD38",
+      "editorial_note": "Post-launch documentary review completed on 2026-10-10. Direct attributable statements only; estimates are editorial calibration, not measured facts. Missing evidence remains null. No inherited positions from relatives, employment, España Mejor, team members or linked entities.",
+      "source_ids": [
+        "democracia21-launch-site-2026-10-10",
+        "democracia21-statutes-2026-09-reviewed-2026-10-10",
+        "democracia21-ethics-reviewed-2026-10-10",
+        "democracia21-official-launch-speech-oversight-2026-10-10",
+        "democracia21-official-launch-speech-housing-2026-10-10",
+        "democracia21-official-launch-speech-urbanism-2026-10-10",
+        "democracia21-official-launch-speech-welfare-2026-10-10",
+        "democracia21-official-launch-speech-immigration-2026-10-10",
+        "democracia21-official-launch-speech-europe-2026-10-10",
+        "democracia21-official-launch-speech-scope-2026-10-10"
+      ],
+      "media": {
+        "path": "Connected/a07bd7e910415907ac92cec3e8019afd-symbol-v1.svg",
+        "original_path": "Connected/a07bd7e910415907ac92cec3e8019afd-symbol-v1.svg",
+        "role": "symbol",
+        "alt_es": "Logotipo oficial de Democracia 21 adaptado al formato de tarjeta del atlas",
+        "alt_en": "Official Democracia 21 wordmark adapted to the atlas card format",
+        "source_url": "https://democracia21.es/",
+        "author": "Democracia 21; adaptación vectorial: Atlas Ideológico",
+        "license": "Adaptación editorial identificativa; los derechos de marca corresponden a su titular",
+        "license_url": "",
+        "modifications": "Logotipo denominativo oficial contrastado con el artículo segundo de los Estatutos. Se conservan los trazados y las proporciones; adaptación a marfil sobre panel oscuro y fondo amarillo de la web. / Official wordmark verified against the second article of the statutes. Paths and proportions retained; ivory on a dark panel with the website yellow background.",
+        "framing": "50% 50%",
+        "fit": "cover",
+        "style": "adapted-symbol"
+      }
+    },
+    "d232b3884ac0501391e9ebd7159cd5b4": {
+      "description_es": "Abogada española de comercio internacional y fundadora de Democracia 21, España Mejor e Inspiring Girls. Preside Democracia 21 y defiende reformas de control institucional y vivienda asequible.",
+      "description_en": "Spanish international trade lawyer and founder of Democracia 21, España Mejor and Inspiring Girls. She chairs Democracia 21 and advocates institutional oversight reforms and affordable housing.",
+      "description_neutral_es": "Miriam González Durántez es una abogada española especializada en comercio internacional y fundadora y presidenta de Democracia 21. Su trayectoria incluye España Mejor, una plataforma de participación ciudadana, e Inspiring Girls, dedicada a ampliar las aspiraciones de niñas mediante referentes femeninos.\n\nEn sus entrevistas y en la presentación del partido defiende instituciones de control independientes, elección judicial del Consejo y políticas de vivienda asequible. Este perfil documenta sus propias declaraciones; la profesión, los vínculos familiares y la relación con organizaciones no transfieren respuestas políticas.",
+      "description_neutral_en": "Miriam González Durántez is a Spanish international trade lawyer and the founder and chair of Democracia 21. Her career includes España Mejor, a citizen participation platform, and Inspiring Girls, which broadens girls aspirations through female role models.\n\nIn interviews and at the party launch she advocates independent oversight institutions, judges selecting the judicial Council and affordable housing policies. This profile records her own statements; profession, family ties and organisational relationships do not transfer political answers.",
+      "description_supporter_es": "Desde una perspectiva favorable, González Durántez concreta la regeneración institucional en controles independientes, selección por mérito y rendición de cuentas de representantes. Su negativa a recentralizar, junto a la petición de coordinar administraciones, permite valorar una reforma que no identifica automáticamente eficiencia con concentración del poder.\n\nSu énfasis en movilidad social y vivienda asequible da una prioridad material al proyecto político. La valoración favorable depende de que esas propuestas puedan desarrollarse con presupuestos, garantías y capacidad de negociación, más allá de la presentación inicial.",
+      "description_supporter_en": "From a favourable perspective, González Durántez turns institutional renewal into proposals for independent oversight, merit-based appointments and representative accountability. Rejecting recentralisation while calling for coordination allows reform to be assessed without automatically equating efficiency with concentrated power.\n\nHer emphasis on social mobility and affordable housing gives the project a material priority. A favourable assessment depends on developing these proposals through budgets, safeguards and negotiation beyond the initial launch.",
+      "description_detractor_es": "Desde una perspectiva crítica, sustituir el control partidista del Consejo por la selección entre jueces plantea también cómo asegurar pluralismo y responsabilidad pública. Reducir asesores y profesionalizar la administración exige distinguir el clientelismo de las funciones legítimas de apoyo a representantes elegidos.\n\nSu plan de vivienda y las medidas fiscales necesitan precisar recursos y efectos distributivos. La experiencia profesional y cívica no acredita por sí sola capacidad de gobierno; sus declaraciones deben contrastarse con decisiones, organización y resultados futuros.",
+      "description_detractor_en": "From a critical perspective, replacing party control of the judicial Council with selection by judges also raises questions of pluralism and public accountability. Cutting advisers and professionalising administration require distinguishing patronage from legitimate support for elected representatives.\n\nHer housing plan and tax measures need clear funding and distributional effects. Professional and civic experience alone does not demonstrate governing capacity; her statements need assessment against future decisions, organisation and results.",
+      "status": "published",
+      "color": "#FFFD38",
+      "editorial_note": "Post-launch documentary review completed on 2026-10-10. Direct attributable statements only; estimates are editorial calibration, not measured facts. Missing evidence remains null. No inherited positions from relatives, employment, España Mejor, team members or linked entities.",
+      "source_ids": [
+        "miriam-official-biography-2026-10-09",
+        "miriam-efe-interview-2026-07-18",
+        "democracia21-launch-site-2026-10-10",
+        "miriam-elpais-interview-2026-10-10",
+        "democracia21-official-launch-speech-oversight-2026-10-10",
+        "democracia21-official-launch-speech-housing-2026-10-10",
+        "democracia21-official-launch-speech-urbanism-2026-10-10",
+        "democracia21-official-launch-speech-welfare-2026-10-10",
+        "democracia21-official-launch-speech-immigration-2026-10-10",
+        "democracia21-official-launch-speech-europe-2026-10-10",
+        "democracia21-official-launch-speech-scope-2026-10-10"
+      ]
+    }
+  },
+  "speech_review": {
+    "recording_url": "https://www.youtube.com/watch?v=0YMehX5WlKA",
+    "linked_from": "https://democracia21.es/",
+    "caption_language": "es-orig",
+    "caption_type": "automatic",
+    "reviewed_interval": "00:00-38:28 (political speech); remaining interval contains applause and music",
+    "caption_sha256": "89e7a01f4c9c3aacc8bdc10894f36cdc6c966515b42186d1464a84742edf3bfe",
+    "retained_material": "Timestamp locators, paraphrased justification and checksum only; no republished full transcript."
+  }
+}

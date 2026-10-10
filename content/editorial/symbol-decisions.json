@@ -4746,18 +4746,18 @@
     "asset_path": "Connected/a07bd7e910415907ac92cec3e8019afd-symbol-v1.svg",
     "status": "reviewed",
     "style": "adapted-symbol",
-    "selection": "Adaptación del icono documentado de la web oficial anterior a la presentación",
-    "source_title": "Democracia 21: favicon de la página oficial",
-    "source_url": "https://democracia21.es/favicon.svg",
+    "selection": "Logotipo denominativo democracia21 de la web oficial",
+    "source_title": "Democracia 21: logotipo oficial y Estatutos, artículo 2",
+    "source_url": "https://democracia21.es/",
     "source_author": "Democracia 21",
     "source_license": "Adaptación editorial identificativa; los derechos de marca corresponden a su titular",
     "source_license_url": "",
     "rights_status": "reference_only_disclosed",
-    "source_asset_path": "Connected/a07bd7e910415907ac92cec3e8019afd-symbol-reference.svg",
-    "modifications_es": "Círculo sobre cuadrado redondeado, conservando sus proporciones. Adaptación a marfil sobre el amarillo de la referencia. Icono previo a la presentación; verificar la identidad gráfica definitiva tras ella.",
-    "modifications_en": "Circle on a rounded square, retaining its proportions. Adapted to ivory on the reference yellow. Pre-launch icon; verify the definitive visual identity after launch.",
-    "review_note": "Geometry and colours checked against the SVG served by the official website. Legible at card size. Disclosed as a pre-launch website icon, without claiming this is the definitive party logo.",
-    "reviewed_at": "2026-10-09",
-    "sha256": "ddf1599063e8b57bd06326bb92db574fc5b51b0eabdec241522c82cbcd7fd7ce"
+    "source_asset_path": "Connected/a07bd7e910415907ac92cec3e8019afd-launch-symbol-reference.svg",
+    "modifications_es": "Trazados oficiales y proporciones conservados, composición monocroma marfil sobre panel oscuro con fondo amarillo de la web.",
+    "modifications_en": "Official paths and proportions retained, composed in ivory on a dark panel with the website yellow background.",
+    "review_note": "Verified after launch against the live official SVG and statutes article 2. Provisional favicon adaptation archived separately. Reviewed in desktop and mobile cards.",
+    "reviewed_at": "2026-10-10",
+    "sha256": "eaa61d9236dd84aed823ef0f77d72160ee19efa02dbbe9732b59a5d5ba2b97b1"
   }
 ]

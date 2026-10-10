@@ -1,31 +1,43 @@
 # Democracia 21 y Miriam González Durántez
 
-Preparación: 9 de octubre de 2026. Estado: dos borradores; publicación pendiente de
-revisión documental después de la presentación del 10 de octubre.
+Preparación: 9 de octubre de 2026. Revisión documental completada después de la
+presentación del 10 de octubre. Las dos fichas y su relación están aprobadas para
+publicación selectiva; la verificación de producción forma parte del release.
 
-## Preparado
+## Contenido revisado
 
 - Democracia 21: entidad `a07bd7e910415907ac92cec3e8019afd`, perfil
   `cec539bbf6ee5429832f1041eb54bf6f`.
 - Miriam González Durántez: entidad `d232b3884ac0501391e9ebd7159cd5b4`, perfil
   `2785014be9e35278b70042545b22686c`.
-- Relación `led_by` documentada por la entrevista con EFE del 18 de julio.
-- Cada perfil recoge los 279 ejes públicos actuales, incluidas las preguntas
-  condicionales, y las 35 preguntas de contexto. La ausencia de documentación
-  mantiene valores nulos y explicaciones bilingües, sin respuestas indiferentes.
-- Miriam tiene una posición documentada sobre la elección judicial del CGPJ:
-  `c5dfc6d162fb420088656bf92e26775a`. La fuente defiende que los jueces elijan a
-  los jueces sin intervención partidista. La asignación al polo de autogobierno
-  judicial es una calibración editorial, con margen, sin extenderla a todo el
-  modelo de justicia ni al partido.
+- Relación `led_by` contrastada con la web oficial posterior a la presentación.
+- Cada perfil revisa los 279 ejes públicos actuales y las 35 preguntas de contexto.
+  Democracia 21 tiene 13 posiciones numéricas con evidencia; Miriam, 12.
+  Cada ficha responde expresamente al contexto español y a la continuidad en la UE.
+  Los restantes ejes y contextos conservan valores nulos y explicaciones bilingües.
+- Las fuentes y calibraciones independientes se conservan en
+  `democracia21-launch-evidence.json`; `review_democracia21_launch.py` las aplica
+  exclusivamente a las dos identidades preparadas. Las justificaciones por sección
+  coinciden con los perfiles. La escala representa una interpretación editorial,
+  con margen cuando la declaración no cubre completamente los polos del eje.
+- Se revisó el discurso oficial enlazado desde la web mediante sus subtítulos
+  automáticos españoles, desde el inicio hasta el final de la intervención política.
+  Las fuentes de puntuación enlazan intervalos concretos. No se usan como hechos
+  las cifras monetarias que la transcripción automática confunde. El checksum y
+  el alcance de esta revisión están registrados, sin republicar la transcripción.
+- Las entrevistas personales de Miriam no trasladan al partido su método de
+  elección del CGPJ. La inhabilitación permanente declarada por el partido no se
+  atribuye a Miriam sin una declaración personal equivalente. El objetivo de
+  alquiler asequible tampoco se convierte en una postura sobre control de precios.
 - Retrato geométrico generado con la herramienta integrada `image_gen`. La
   fotografía de referencia y la adaptación se acreditan bajo CC BY 3.0.
   Instrucciones y referencias: `miriam-portrait-generation.json`.
-- SVG de organización adaptado del favicon servido por la web oficial. Es una
-  referencia gráfica anterior a la presentación, identificada como tal, pendiente
-  de contrastar con la marca definitiva. El original se conserva sin cambios.
+- SVG adaptado de los trazados del logotipo denominativo oficial, contrastado con
+  los Estatutos, artículo segundo. El color amarillo corresponde a la web actual.
+  Se conserva la referencia oficial y se archiva el icono provisional anterior.
+  Las imágenes se revisaron conjuntamente al tamaño de tarjeta.
 
-## Revisión después de la presentación
+## Criterios de revisión y futuras ampliaciones
 
 1. Consultar https://democracia21.es/ y sus documentos, intervenciones o vídeos
    oficiales publicados tras la presentación. Registrar fecha de acceso y
@@ -55,7 +67,7 @@ PYTHONPATH=backend/src backend/.venv/bin/python backend/scripts/publish_connecte
 
 Comprobar esquemas, referencias, medios y cobertura mediante el validador de
 release y las pruebas de contenido/importación. El chequeo visual global tiene
-cinco avisos preexistentes correspondientes a la ficha de Adolf Hitler; no son
+cuatro avisos preexistentes correspondientes a la ficha de Adolf Hitler; no son
 una aprobación de esa ficha ni deben ocultarse. Las dos incorporaciones deben
 pasar sus revisiones sin avisos propios.
 
@@ -96,5 +108,6 @@ restaura únicamente los registros afectados y renueva la versión. Rechaza
 registros modificados posteriormente. Conserva medios inmutables y fuentes
 nuevas, que pueden haber empezado a utilizar otras fichas.
 
-La segunda fase requiere retomar el trabajo cuando las fuentes existan. No se
-ha creado ninguna ejecución programada.
+La revisión posterior a la presentación ya está completada. La publicación no
+altera las reglas de cobertura de afinidades: una ficha parcial puede consultarse
+y compararse sin resultar elegible para cualquier conjunto de respuestas.

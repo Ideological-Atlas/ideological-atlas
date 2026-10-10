@@ -1290,9 +1290,10 @@
   {
     "entity_uuid": "d232b3884ac0501391e9ebd7159cd5b4",
     "name_es": "Miriam González Durántez",
-    "color": "#F7D416",
-    "reason": "Amarillo del icono de la web oficial de Democracia 21, cuya fundadora es Miriam. Identificación visual de la entidad, sin inferir posiciones políticas del color.",
+    "color": "#FFFD38",
+    "reason": "Yellow used by Democracia 21 on the official website after its public launch; verified against --color-d21-amarillo. Visual identity only, without transferring political positions.",
     "source_url": "https://democracia21.es/favicon.svg",
-    "status": "reviewed"
+    "status": "reviewed",
+    "reviewed_at": "2026-10-10"
   }
 ]
