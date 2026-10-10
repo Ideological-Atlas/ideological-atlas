@@ -111,6 +111,8 @@ class Democracia21LaunchTests(unittest.TestCase):
                     self.assertNotIn("espera la revisión", text)
 
     def test_detailed_justifications_match_the_independent_profile_evidence(self):
+        from app.schemas.connected import PositionJustification
+
         profiles = {row["uuid"]: row for row in self.profiles.values()}
         details = json.loads((FIXTURES / "14_position_justifications.json").read_text())
         for detail in details["profiles"]:
@@ -122,6 +124,7 @@ class Democracia21LaunchTests(unittest.TestCase):
             seen = set()
             for section in detail["sections"]:
                 for axis, row in section["axes"].items():
+                    PositionJustification.model_validate(row)
                     seen.add(axis)
                     self.assertEqual(row["source_ids"], positions[axis]["source_ids"])
                     for locale in ("es", "en"):

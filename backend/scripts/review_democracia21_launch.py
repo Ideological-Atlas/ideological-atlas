@@ -106,7 +106,8 @@ def main() -> None:
                     es=position["justification_es"],
                     en=position["justification_en"],
                     source_ids=position["source_ids"],
-                    status="ok" if position["status"] == "numeric" else "no_evidence",
+                    # Text quality is reviewed even when the position has no evidence.
+                    status="ok",
                 )
     manifest_path = FIXTURES / "media-manifest.json"
     manifest = load(manifest_path)

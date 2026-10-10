@@ -11,10 +11,16 @@ for (const locale of ['es', 'en']) {
       test.setTimeout(180_000);
       const errors: string[] = [];
       page.on('pageerror', error => errors.push(error.message));
+      page.on('response', response => {
+        if (response.url().includes('/api/') && response.status() >= 500) {
+          errors.push(`${response.status()} ${response.url()}`);
+        }
+      });
       await page.setViewportSize({ width, height: 960 });
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(`/${locale}/encyclopedia`, { waitUntil: 'domcontentloaded' });
       for (const addition of additions) {
+        await expect(page.locator('main article').first()).toBeVisible({ timeout: 45_000 });
         await page.getByRole('searchbox').fill(addition.name);
         await expect(page.getByRole('heading', { name: addition.name, exact: true })).toBeVisible({ timeout: 45_000 });
         await page.goto(`/${locale}/entities/${addition.entity}`, { waitUntil: 'domcontentloaded' });

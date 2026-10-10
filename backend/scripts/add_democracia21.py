@@ -196,7 +196,7 @@ def main() -> None:
                 "es": answer["justification_es"],
                 "en": answer["justification_en"],
                 "source_ids": answer["source_ids"],
-                "status": "ok" if answer["status"] == "numeric" else "no_evidence",
+                "status": "ok",
             }
         details["profiles"].append(
             {

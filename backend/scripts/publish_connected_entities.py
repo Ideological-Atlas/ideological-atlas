@@ -29,6 +29,7 @@ from app.schemas.connected import (  # noqa: E402
     ConnectedCatalogue,
     Entity,
     Media,
+    PositionJustification,
     Profile,
     Relation,
     Source,
@@ -107,6 +108,7 @@ def build_selection(fixtures: Path, entity_ids: set[str]) -> dict:
         positions = {row.axis_uuid: row for row in detail_profile.positions}
         for section in detail["sections"]:
             for axis, row in section["axes"].items():
+                PositionJustification.model_validate(row)
                 if axis not in positions:
                     raise ValueError("Justification does not belong to its profile")
                 if set(row.get("source_ids", [])) != set(positions[axis].source_ids):

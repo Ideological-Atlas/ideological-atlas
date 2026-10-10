@@ -71,6 +71,13 @@ cuatro avisos preexistentes correspondientes a la ficha de Adolf Hitler; no son
 una aprobación de esa ficha ni deben ocultarse. Las dos incorporaciones deben
 pasar sus revisiones sin avisos propios.
 
+El estado de evidencia pertenece a la posición del perfil. En las justificaciones
+detalladas, `status` representa la calidad del texto y debe respetar el contrato
+`ok`, `partial` o `fallback`. Una explicación revisada de falta de evidencia usa
+`ok`, mientras que la posición sigue siendo `no_evidence` con valor nulo. El
+publicador valida ese contrato antes de escribir y las pruebas de navegador
+comprueban también las respuestas de API con errores de servidor.
+
 La API ahora exige `published` también para búsquedas, detalles, facetas,
 etiquetas y relaciones de entidades. Antes de importar estas fichas, construir
 el paquete con `make build-backend` y desplegarlo mediante el flujo CDK del

@@ -308,7 +308,7 @@ class SelectivePublisherTests(BaseTestCase):
                                         "es": "Sin evidencia",
                                         "en": "No evidence",
                                         "source_ids": [],
-                                        "status": "no_evidence",
+                                        "status": "ok",
                                     }
                                 },
                             }
@@ -328,6 +328,13 @@ class SelectivePublisherTests(BaseTestCase):
         importer._import_justifications()
         self.assertEqual(importer.items[0]["model"], "editorial-direct-evidence")
         self.assertEqual(importer.items[0]["generated_at"], "2026-10-09")
+
+        # Axis evidence status and detailed text quality are different contracts.
+        details = json.loads((self.root / "14_position_justifications.json").read_text())
+        details["profiles"][0]["sections"][0]["axes"]["axis"]["status"] = "no_evidence"
+        self.write("14_position_justifications.json", details)
+        with self.assertRaisesRegex(ValueError, "literal_error"):
+            self.selection()
 
     def test_atomic_limit_is_checked_before_uploads(self):
         selection = self.selection()
