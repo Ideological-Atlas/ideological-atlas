@@ -32,8 +32,8 @@ class Democracia21LaunchTests(unittest.TestCase):
         party = {r["axis_uuid"]: r for r in self.profiles[PARTY]["positions"]}
         person = {r["axis_uuid"]: r for r in self.profiles[MIRIAM]["positions"]}
         self.assertEqual(set(party), set(person))
-        self.assertEqual(sum(r["status"] == "numeric" for r in party.values()), 13)
-        self.assertEqual(sum(r["status"] == "numeric" for r in person.values()), 12)
+        self.assertEqual(sum(r["status"] == "numeric" for r in party.values()), 18)
+        self.assertEqual(sum(r["status"] == "numeric" for r in person.values()), 18)
         direct = person[JUDICIAL]
         self.assertGreater(direct["value"], 0)
         self.assertIn("miriam-efe-interview-2026-07-18", direct["source_ids"])
@@ -45,6 +45,10 @@ class Democracia21LaunchTests(unittest.TestCase):
         corruption = "681b5db66b494b4f9ef68683e5c9c80b"
         self.assertEqual(party[corruption]["value"], -100)
         self.assertEqual(person[corruption]["status"], "no_evidence")
+        electoral_lists = "0feb22b654dd4b2baa6f74dc49d6eedd"
+        self.assertLess(person[electoral_lists]["value"], 0)
+        self.assertIn("miriam-del-pino-electoral-reform", person[electoral_lists]["source_ids"][0])
+        self.assertIsNone(party[electoral_lists]["value"])
         rent_control = "0a0529d1b73a4b908652a7fa9baa33f9"
         for rows in (party, person):
             self.assertIsNone(rows[rent_control]["value"])
