@@ -19,7 +19,7 @@ async function get<T>(path: string, locale: Locale): Promise<T | null> {
   // The build reads the API that is still in production. Its answers get their own address, so
   // that the new version does not find them in the cache.
   const url = new URL(path, env.NEXT_PUBLIC_API_BASE_URL);
-  if (isBuild()) url.searchParams.set('build', '1');
+  if (isBuild()) url.searchParams.set('at_build', '1');
   const response = await fetch(url, {
     headers: { 'Accept-Language': locale },
     next: { revalidate: CATALOGUE_REVALIDATE, tags: ['catalogue'] },
