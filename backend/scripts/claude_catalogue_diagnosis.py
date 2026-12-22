@@ -20,8 +20,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import claude_enrich_catalogue as enrich
 
-# Generic on purpose: requests to outside services do not name the project.
-USER_AGENT = "python-urllib/3 (encyclopedia article reader)"
+# Wikimedia asks automated clients to identify themselves with a public address.
+USER_AGENT = "IdeologicalAtlas/1.0 (https://ideologicalatlas.com)"
 COVERAGES = (0.7, 0.5, 0.3)
 ABSENCE = re.compile(
     r"\bno (?:se (?:documenta|conoce|ha(?:n)? (?:documentado|hallado|encontrado|localizado))"
