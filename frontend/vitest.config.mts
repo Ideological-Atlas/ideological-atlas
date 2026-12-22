@@ -9,6 +9,12 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
+    env: {
+      NEXT_PUBLIC_API_BASE_URL: 'http://localhost:8080',
+      NEXT_PUBLIC_GOOGLE_CLIENT_ID: 'test',
+    },
+    // It imports `next/server` without the extension, which only a bundler resolves.
+    server: { deps: { inline: ['next-intl'] } },
     include: ['src/**/*.test.ts'],
   },
 });
