@@ -4,6 +4,7 @@ import hashlib
 import json
 import time
 from contextvars import ContextVar
+from datetime import UTC, datetime
 from decimal import Decimal
 from typing import Any
 
@@ -117,8 +118,9 @@ def remove_item(pk: str, sk: str) -> None:
         table().delete(pk, sk)
 
 
-def record_audit(actor: str | None, action: str, entity: str, entity_uuid: str) -> None:
-    timestamp = _now()
+def record_audit(actor: str | None, action: str, entity: str, entity_uuid: str) -> dict[str, Any]:
+    # Down to the microsecond: the key gives the order of the history.
+    timestamp = datetime.now(UTC).isoformat(timespec="microseconds")
     key = audit_key(timestamp, entity, f"{entity_uuid}#{new_uuid()[:8]}")
     changes = _tracked.get() or []
     expiry = int(time.time()) + CHANGE_TTL_SECONDS
@@ -136,20 +138,25 @@ def record_audit(actor: str | None, action: str, entity: str, entity_uuid: str) 
                 "ttl": expiry,
             }
         )
-    table().put(
-        {
-            **key,
-            "timestamp": timestamp,
-            "actor": actor,
-            "action": action,
-            "entity": entity,
-            "entity_uuid": entity_uuid,
-            "changes": len(changes),
-            "revertible_until": expiry if changes else 0,
-        }
-    )
+    entry = {
+        **key,
+        "timestamp": timestamp,
+        "actor": actor,
+        "action": action,
+        "entity": entity,
+        "entity_uuid": entity_uuid,
+        "changes": len(changes),
+        "revertible_until": expiry if changes else 0,
+    }
+    table().put(entry)
     if changes:
         track_changes()
+    return _shown_entry(entry)
+
+
+def _shown_entry(entry: dict[str, Any]) -> dict[str, Any]:
+    until = int(entry.get("revertible_until") or 0)
+    return {**entry, "id": audit_id(entry), "revertible": until > int(time.time())}
 
 
 class NotRevertibleError(Exception):
@@ -206,11 +213,11 @@ def revert_audit(actor: str | None, identifier: str) -> dict[str, Any] | None:
     for ideology_uuid in ideologies:
         if table().get(**ideology_key(ideology_uuid)):
             _refresh_definition_count(ideology_uuid)
-    record_audit(actor, "revert", entry["entity"], entry["entity_uuid"])
+    undone = record_audit(actor, "revert", entry["entity"], entry["entity_uuid"])
     version = bump_version(profiles=touches_profiles)
     if edited_profile:
         replace_profile(previous_profiles, version, edited_profile)
-    return entry
+    return undone
 
 
 def sync_profile_pointers(profile: dict[str, Any]) -> None:
@@ -720,13 +727,7 @@ def list_audit(entity: str | None = None, limit: int = 100) -> list[dict[str, An
         for item in response.get("Items", []):
             if entity and item.get("entity") != entity:
                 continue
-            found.append(
-                {
-                    **item,
-                    "id": audit_id(item),
-                    "revertible": int(item.get("revertible_until") or 0) > int(time.time()),
-                }
-            )
+            found.append(_shown_entry(item))
             if len(found) == limit:
                 return found
         start_key = response.get("LastEvaluatedKey")

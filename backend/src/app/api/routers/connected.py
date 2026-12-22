@@ -1,5 +1,6 @@
 import base64
 import binascii
+import json
 from typing import Annotated, Any
 from uuid import uuid4
 
@@ -64,6 +65,7 @@ from app.services.discovery import (
     public_position,
 )
 from app.services.editorial_coverage import coverage_matrix
+from app.services.editorial_export import EDITORIAL, exported_records
 from app.services.facet_names import folded
 from app.services.profile_index import profile_index, replace_profile
 
@@ -532,12 +534,8 @@ def profile_comparison(
 
 
 HEAVY_PROFILE_FIELDS = {"positions", "context_answers", "context_assessments"}
-EDITORIAL: dict[str, tuple[str, type[Entity] | type[Profile] | type[Relation] | type[Source]]] = {
-    "entities": ("ENTITY", Entity),
-    "profiles": ("PROFILE", Profile),
-    "relations": ("ENTITYRELATION", Relation),
-    "sources": ("SOURCE", Source),
-}
+# Lambda cannot answer with more than 6 MB.
+MAX_EXPORT_BYTES = 5_000_000
 
 
 @router.get("/api/admin/connected/coverage/", operation_id="connectedCoverageAudit")
@@ -559,17 +557,15 @@ def editorial_export(
     require_admin(request, language)
     private_response(response)
     response.headers["Content-Disposition"] = 'attachment; filename="13_connected_catalogue.json"'
-    # Explicit content-only allowlist: never export users, answers, sessions or audit actors.
-    return {
-        resource: [
-            model.model_validate(row).model_dump()
-            for row in table().query_all(
-                pk=f"CONTENT#{kind}",
-                index_name="GSI1",
-            )
-        ]
-        for resource, (kind, model) in EDITORIAL.items()
-    }
+    exported: dict[str, list[dict[str, Any]]] = {resource: [] for resource in EDITORIAL}
+    size = 0
+    for resource in EDITORIAL:
+        for row in exported_records(resource):
+            size += len(json.dumps(row, ensure_ascii=False).encode("utf-8"))
+            if size > MAX_EXPORT_BYTES:
+                raise BadRequestError(language.text("export_too_large"))
+            exported[resource].append(row)
+    return exported
 
 
 def stored_record(item: dict[str, Any]) -> dict[str, Any]:

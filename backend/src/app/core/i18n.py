@@ -106,6 +106,10 @@ MESSAGES: dict[str, dict[str, str]] = {
         "es": "Ese cambio no guarda el estado anterior y no se puede revertir.",
         "en": "That change has no previous state and cannot be reverted.",
     },
+    "export_too_large": {
+        "es": "El catálogo es demasiado grande para descargarlo. Usa «make export-production».",
+        "en": "The catalogue is too large to download. Use `make export-production`.",
+    },
     "audit_changed_later": {
         "es": "Ese contenido ha cambiado después. Deshaz antes el cambio más reciente.",
         "en": "That content has changed since. Undo the most recent change first.",

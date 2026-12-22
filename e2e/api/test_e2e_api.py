@@ -1,6 +1,5 @@
 import json
 import os
-import sys
 import time
 import unittest
 import urllib.error
@@ -366,7 +365,7 @@ class AnswersAndAffinityE2ETestCase(E2EBaseTestCase):
 
 class ProfileE2ETestCase(E2EBaseTestCase):
     def test_update_profile_and_password(self) -> None:
-        email, _, token = self.register_and_verify("profile")
+        email, password, token = self.register_and_verify("profile")
 
         status, updated = request(
             "PATCH",
@@ -379,7 +378,10 @@ class ProfileE2ETestCase(E2EBaseTestCase):
         self.assertTrue(updated["is_public"])
 
         status, _ = request(
-            "PUT", "/api/me/password/", {"password": "AnotherSecret7!"}, token=token
+            "PUT",
+            "/api/me/password/",
+            {"current_password": password, "new_password": "AnotherSecret7!"},
+            token=token,
         )
         self.assertEqual(status, 200)
 

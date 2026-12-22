@@ -6,6 +6,7 @@ COMMANDS = {
     "import-content": import_content.main,
     "create-superuser": create_superuser.main,
     "build-catalogue": catalogue.build,
+    "export-content": catalogue.export,
     "index-users": catalogue.index_users,
 }
 

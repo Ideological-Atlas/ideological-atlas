@@ -76,7 +76,7 @@ def serialize_conditioner(
     if depth < MAX_RULE_DEPTH:
         payload["condition_rules"] = [
             serialize_rule(rule, language, content, depth + 1)
-            for rule in content.conditioner_rules.get(item["uuid"], [])
+            for rule in content.conditioner_target_rules.get(item["uuid"], [])
         ]
 
     return payload

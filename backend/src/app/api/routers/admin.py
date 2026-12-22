@@ -121,6 +121,30 @@ def _existing(request: Request, key: dict[str, str], language: Language) -> None
         raise NotFoundError(language.text("not_found"))
 
 
+def _stored(
+    model: type[BaseModel],
+    item: dict[str, Any],
+    serialized: dict[str, Any],
+    *,
+    texts: bool = True,
+) -> dict[str, Any]:
+    """Public form of a record plus the values that its edition form needs.
+
+    The added keys are the ones that the payload accepts, untranslated and with
+    media paths as stored. `texts=False` leaves out the long descriptions, which
+    only the detail brings.
+    """
+    stored = {**item, "abstraction_complexity_uuid": item.get("complexity_uuid")}
+    for name, field in model.model_fields.items():
+        # Both languages of the accepted values are edited through the shown one.
+        if name in {"uuid", "id", "accepted_values"}:
+            continue
+        if not texts and name.startswith("description_"):
+            continue
+        serialized[name] = stored.get(name, None if field.is_required() else field.get_default())
+    return serialized
+
+
 def _page(
     request: Request,
     items: list[Any],
@@ -167,7 +191,7 @@ def revert_audit(
         raise ConflictError(language.text("audit_changed_later")) from exc
     if entry is None:
         raise NotFoundError(language.text("not_found"))
-    return content_repo.list_audit(limit=1)[0]
+    return entry
 
 
 @router.get("/stats/", response_model=AdminStats)
@@ -298,7 +322,10 @@ def list_complexities(
 ) -> dict[str, Any]:
     _actor(request, language)
     content = get_content(force_reload=True)
-    items = [serialize_complexity(item, language.code) for item in content.ordered_complexities]
+    items = [
+        _stored(ComplexityPayload, item, serialize_complexity(item, language.code))
+        for item in content.ordered_complexities
+    ]
     return _page(request, items, limit, offset)
 
 
@@ -311,7 +338,7 @@ def create_complexity(
     actor = _actor(request, language)
     item = content_repo.put_complexity(payload.model_dump())
     _audit(actor, "create", "complexity", item["uuid"])
-    return serialize_complexity(item, language.code)
+    return _stored(ComplexityPayload, item, serialize_complexity(item, language.code))
 
 
 @update_routes("/complexities/{uuid}/", ComplexityPayload)
@@ -326,7 +353,7 @@ def update_complexity(
     _existing(request, complexity_key(identifier), language)
     item = content_repo.put_complexity(_sent(payload), identifier)
     _audit(actor, "update", "complexity", identifier)
-    return serialize_complexity(item, language.code)
+    return _stored(ComplexityPayload, item, serialize_complexity(item, language.code))
 
 
 @router.delete("/complexities/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -352,7 +379,7 @@ def list_sections(
     _actor(request, language)
     content = get_content(force_reload=True)
     items = [
-        serialize_section(item, language.code, content)
+        _stored(SectionPayload, item, serialize_section(item, language.code, content))
         for item in _sorted(list(content.sections.values()))
     ]
     return _page(request, items, limit, offset)
@@ -367,7 +394,9 @@ def create_section(
     actor = _actor(request, language)
     item = content_repo.put_section(payload.model_dump())
     _audit(actor, "create", "section", item["uuid"])
-    return serialize_section(item, language.code, get_content(force_reload=True))
+    return _stored(
+        SectionPayload, item, serialize_section(item, language.code, get_content(force_reload=True))
+    )
 
 
 @update_routes("/sections/{uuid}/", SectionPayload)
@@ -382,7 +411,9 @@ def update_section(
     _existing(request, section_key(identifier), language)
     item = content_repo.put_section(_sent(payload), identifier)
     _audit(actor, "update", "section", identifier)
-    return serialize_section(item, language.code, get_content(force_reload=True))
+    return _stored(
+        SectionPayload, item, serialize_section(item, language.code, get_content(force_reload=True))
+    )
 
 
 @router.delete("/sections/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -412,7 +443,9 @@ def list_axes(
     if section_uuid:
         identifier = normalize_uuid(section_uuid) or section_uuid
         items = [item for item in items if item.get("section_uuid") == identifier]
-    payload = [serialize_axis(item, language.code, content) for item in items]
+    payload = [
+        _stored(AxisPayload, item, serialize_axis(item, language.code, content)) for item in items
+    ]
     return _page(request, payload, limit, offset)
 
 
@@ -427,7 +460,9 @@ def create_axis(
     data["section_uuid"] = normalize_uuid(data["section_uuid"]) or data["section_uuid"]
     item = content_repo.put_axis(data)
     _audit(actor, "create", "axis", item["uuid"])
-    return serialize_axis(item, language.code, get_content(force_reload=True))
+    return _stored(
+        AxisPayload, item, serialize_axis(item, language.code, get_content(force_reload=True))
+    )
 
 
 @update_routes("/axes/{uuid}/", AxisPayload)
@@ -445,7 +480,9 @@ def update_axis(
         data["section_uuid"] = normalize_uuid(data["section_uuid"]) or data["section_uuid"]
     item = content_repo.put_axis(data, identifier)
     _audit(actor, "update", "axis", identifier)
-    return serialize_axis(item, language.code, get_content(force_reload=True))
+    return _stored(
+        AxisPayload, item, serialize_axis(item, language.code, get_content(force_reload=True))
+    )
 
 
 @router.delete("/axes/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -471,7 +508,7 @@ def list_conditioners(
     _actor(request, language)
     content = get_content(force_reload=True)
     payload = [
-        serialize_conditioner(item, language.code, content)
+        _stored(ConditionerPayload, item, serialize_conditioner(item, language.code, content))
         for item in _sorted(list(content.conditioners.values()))
     ]
     return _page(request, payload, limit, offset)
@@ -491,7 +528,11 @@ def create_conditioner(
         )
     item = content_repo.put_conditioner(data)
     _audit(actor, "create", "conditioner", item["uuid"])
-    return serialize_conditioner(item, language.code, get_content(force_reload=True))
+    return _stored(
+        ConditionerPayload,
+        item,
+        serialize_conditioner(item, language.code, get_content(force_reload=True)),
+    )
 
 
 @update_routes("/conditioners/{uuid}/", ConditionerPayload)
@@ -511,7 +552,11 @@ def update_conditioner(
         )
     item = content_repo.put_conditioner(data, identifier)
     _audit(actor, "update", "conditioner", identifier)
-    return serialize_conditioner(item, language.code, get_content(force_reload=True))
+    return _stored(
+        ConditionerPayload,
+        item,
+        serialize_conditioner(item, language.code, get_content(force_reload=True)),
+    )
 
 
 @router.delete("/conditioners/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -657,7 +702,15 @@ def list_ideologies(
     _actor(request, language)
     content = get_content(force_reload=True)
     items = _sorted(list(content.ideologies.values()))
-    payload = [serialize_ideology_list(item, language.code, content) for item in items]
+    payload = [
+        _stored(
+            IdeologyPayload,
+            item,
+            serialize_ideology_list(item, language.code, content),
+            texts=False,
+        )
+        for item in items
+    ]
     return _page(request, payload, limit, offset)
 
 
@@ -673,13 +726,14 @@ def get_ideology(
     ideology = content.ideologies.get(identifier)
     if not ideology:
         raise NotFoundError(language.text("ideology_not_found"))
-    return serialize_ideology_detail(
+    detail = serialize_ideology_detail(
         ideology,
         language.code,
         content,
         content_repo.list_axis_definitions(identifier),
         content_repo.list_conditioner_definitions(identifier),
     )
+    return _stored(IdeologyPayload, ideology, detail)
 
 
 @router.post("/ideologies/", status_code=status.HTTP_201_CREATED)
@@ -694,7 +748,11 @@ def create_ideology(
     data["religion_uuids"] = [normalize_uuid(value) or value for value in data["religion_uuids"]]
     item = content_repo.put_ideology(data)
     _audit(actor, "create", "ideology", item["uuid"])
-    return serialize_ideology_list(item, language.code, get_content(force_reload=True))
+    return _stored(
+        IdeologyPayload,
+        item,
+        serialize_ideology_list(item, language.code, get_content(force_reload=True)),
+    )
 
 
 @update_routes("/ideologies/{uuid}/", IdeologyPayload)
@@ -713,7 +771,11 @@ def update_ideology(
             data[field] = [normalize_uuid(value) or value for value in data[field]]
     item = content_repo.put_ideology(data, identifier)
     _audit(actor, "update", "ideology", identifier)
-    return serialize_ideology_list(item, language.code, get_content(force_reload=True))
+    return _stored(
+        IdeologyPayload,
+        item,
+        serialize_ideology_list(item, language.code, get_content(force_reload=True)),
+    )
 
 
 @router.delete("/ideologies/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -803,7 +865,10 @@ def list_tags(
 ) -> dict[str, Any]:
     _actor(request, language)
     content = get_content(force_reload=True)
-    items = [serialize_tag(item, language.code) for item in _sorted(list(content.tags.values()))]
+    items = [
+        _stored(TagPayload, item, serialize_tag(item, language.code))
+        for item in _sorted(list(content.tags.values()))
+    ]
     return _page(request, items, limit, offset)
 
 
@@ -816,7 +881,7 @@ def create_tag(
     actor = _actor(request, language)
     item = content_repo.put_tag(payload.model_dump())
     _audit(actor, "create", "tag", item["uuid"])
-    return serialize_tag(item, language.code)
+    return _stored(TagPayload, item, serialize_tag(item, language.code))
 
 
 @update_routes("/tags/{uuid}/", TagPayload)
@@ -831,7 +896,7 @@ def update_tag(
     _existing(request, tag_key(identifier), language)
     item = content_repo.put_tag(_sent(payload), identifier)
     _audit(actor, "update", "tag", identifier)
-    return serialize_tag(item, language.code)
+    return _stored(TagPayload, item, serialize_tag(item, language.code))
 
 
 @router.delete("/tags/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -857,7 +922,7 @@ def list_religions(
     _actor(request, language)
     content = get_content(force_reload=True)
     items = [
-        serialize_religion(item, language.code)
+        _stored(ReligionPayload, item, serialize_religion(item, language.code))
         for item in _sorted(list(content.religions.values()))
     ]
     return _page(request, items, limit, offset)
@@ -872,7 +937,7 @@ def create_religion(
     actor = _actor(request, language)
     item = content_repo.put_religion(payload.model_dump())
     _audit(actor, "create", "religion", item["uuid"])
-    return serialize_religion(item, language.code)
+    return _stored(ReligionPayload, item, serialize_religion(item, language.code))
 
 
 @update_routes("/religions/{uuid}/", ReligionPayload)
@@ -887,7 +952,7 @@ def update_religion(
     _existing(request, religion_key(identifier), language)
     item = content_repo.put_religion(_sent(payload), identifier)
     _audit(actor, "update", "religion", identifier)
-    return serialize_religion(item, language.code)
+    return _stored(ReligionPayload, item, serialize_religion(item, language.code))
 
 
 @router.delete("/religions/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -912,7 +977,10 @@ def list_countries(
 ) -> dict[str, Any]:
     _actor(request, language)
     content = get_content(force_reload=True)
-    items = [serialize_country(item, language.code) for item in content.countries.values()]
+    items = [
+        _stored(CountryPayload, item, serialize_country(item, language.code))
+        for item in content.countries.values()
+    ]
     items.sort(key=lambda item: item["id"])
     return _page(request, items, limit, offset)
 
@@ -926,7 +994,7 @@ def create_country(
     actor = _actor(request, language)
     item = content_repo.put_country(payload.model_dump())
     _audit(actor, "create", "country", str(item["id"]))
-    return serialize_country(item, language.code)
+    return _stored(CountryPayload, item, serialize_country(item, language.code))
 
 
 @update_routes("/countries/{country_id}/", CountryPayload)
@@ -940,7 +1008,7 @@ def update_country(
     _existing(request, country_key(country_id), language)
     item = content_repo.put_country(_sent(payload), country_id)
     _audit(actor, "update", "country", str(country_id))
-    return serialize_country(item, language.code)
+    return _stored(CountryPayload, item, serialize_country(item, language.code))
 
 
 @router.delete("/countries/{country_id}/", status_code=status.HTTP_204_NO_CONTENT)
@@ -964,7 +1032,10 @@ def list_regions(
 ) -> dict[str, Any]:
     _actor(request, language)
     content = get_content(force_reload=True)
-    items = [serialize_region(item, language.code) for item in content.regions.values()]
+    items = [
+        _stored(RegionPayload, item, serialize_region(item, language.code))
+        for item in content.regions.values()
+    ]
     items.sort(key=lambda item: item["id"])
     return _page(request, items, limit, offset)
 
@@ -978,7 +1049,7 @@ def create_region(
     actor = _actor(request, language)
     item = content_repo.put_region(payload.model_dump())
     _audit(actor, "create", "region", str(item["id"]))
-    return serialize_region(item, language.code)
+    return _stored(RegionPayload, item, serialize_region(item, language.code))
 
 
 @update_routes("/regions/{region_id}/", RegionPayload)
@@ -992,7 +1063,7 @@ def update_region(
     _existing(request, region_key(region_id), language)
     item = content_repo.put_region(_sent(payload), region_id)
     _audit(actor, "update", "region", str(region_id))
-    return serialize_region(item, language.code)
+    return _stored(RegionPayload, item, serialize_region(item, language.code))
 
 
 @router.delete("/regions/{region_id}/", status_code=status.HTTP_204_NO_CONTENT)
