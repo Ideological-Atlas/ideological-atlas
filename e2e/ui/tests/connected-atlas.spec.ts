@@ -429,8 +429,37 @@ test("derived figure silhouette is served unchanged and keeps its provenance", a
   });
 });
 
-test("not enough answers, explicit failure and retry", async ({ page }) => {
+test("without enough answers discovery invites to the quick test and calls nothing", async ({
+  page,
+}) => {
+  const requests: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().includes("/api/affinities/")) requests.push(request.url());
+  });
+  await page.goto("/es/atlas/discovery");
+  await expect(
+    page.getByRole("heading", { name: "Todavía faltan respuestas" }),
+  ).toBeVisible();
+  await expect(page.locator('main a[href="/es/test"]').first()).toBeVisible();
+  expect(requests).toEqual([]);
+});
+
+test("a failed discovery is explicit and can be retried", async ({ page }) => {
   let attempts = 0;
+  await page.addInitScript((uuid) => {
+    localStorage.setItem(
+      "atlas-storage",
+      JSON.stringify({
+        state: {
+          answers: {
+            [uuid]: { value: -30, margin_left: 15, margin_right: 15 },
+          },
+          conditionerAnswers: {},
+        },
+        version: 0,
+      }),
+    );
+  }, binary);
   await page.route("**/api/affinities/discovery/", (route) => {
     attempts++;
     return attempts === 1
@@ -443,9 +472,7 @@ test("not enough answers, explicit failure and retry", async ({ page }) => {
   });
   await page.goto("/es/atlas/discovery");
   await page.getByRole("button", { name: "Reintentar" }).click();
-  await expect(
-    page.getByText("Todavía faltan respuestas", { exact: true }),
-  ).toBeVisible();
+  await expect(page.getByTestId("affinity-card").first()).toBeVisible();
   expect(attempts).toBe(2);
 });
 
