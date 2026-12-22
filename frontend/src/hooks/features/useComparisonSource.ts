@@ -27,15 +27,20 @@ export function useAnswersAreRemote() {
   return isAuthenticated && !pending;
 }
 
-export function useComparisonSource() {
-  const answers = useAtlasStore(s => s.answers);
-  const conditionerAnswers = useAtlasStore(s => s.conditionerAnswers);
-  const remote = useAnswersAreRemote();
-  const hydrated = useSyncExternalStore(
+/** Whether the answers kept in this browser have been read. */
+export function useStoreHydrated() {
+  return useSyncExternalStore(
     callback => useAtlasStore.persist.onFinishHydration(callback),
     () => useAtlasStore.persist.hasHydrated(),
     () => false,
   );
+}
+
+export function useComparisonSource() {
+  const answers = useAtlasStore(s => s.answers);
+  const conditionerAnswers = useAtlasStore(s => s.conditionerAnswers);
+  const remote = useAnswersAreRemote();
+  const hydrated = useStoreHydrated();
   const source = useMemo(
     () => (remote ? REMOTE_SOURCE : { answers: answersPayload({ answers, conditionerAnswers }) }),
     [answers, conditionerAnswers, remote],

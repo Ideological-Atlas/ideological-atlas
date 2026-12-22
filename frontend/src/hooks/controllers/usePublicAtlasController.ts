@@ -1,10 +1,11 @@
 import { useLocale } from 'next-intl';
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { useAuthStore } from '@/store/useAuthStore';
-import { useAnswersStore } from '@/store/useAnswersStore';
 import { useAtlasStore, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { AnswersService } from '@/lib/client/services/AnswersService';
+import { AnswersSyncService } from '@/lib/client/services/AnswersSyncService';
 import { answersPayload } from '@/hooks/features/useComparisonSource';
+import { ApiError } from '@/lib/client/core/ApiError';
 import type { CompletedAnswer } from '@/lib/client/models/CompletedAnswer';
 import type { AnswerData } from '@/types/atlas';
 import {
@@ -21,8 +22,7 @@ const normalizeUuid = (uuid: string) => (uuid ? uuid.replace(/-/g, '') : '');
 
 export function usePublicAtlasController(targetUuid: string, contextLabel: string) {
   const locale = useLocale();
-  const { isAuthenticated, accessToken } = useAuthStore();
-  const { setAnonymousUuid, anonymousAnswerUuid } = useAnswersStore();
+  const isAuthenticated = useAuthStore(s => s.isAuthenticated);
 
   const {
     complexities,
@@ -54,6 +54,7 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
     isContextSelected: false,
   });
 
+  const [failure, setFailure] = useState<'missing' | 'unavailable' | null>(null);
   const [loading, setLoading] = useState({
     isGlobalLoading: true,
     isSectionLoading: false,
@@ -89,80 +90,64 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
     [combinedTargetAnswers],
   );
 
-  const updateAffinityCalculation = useCallback(
-    async (forceSourceUuid?: string) => {
-      try {
-        let sourceUuid = forceSourceUuid;
+  const updateAffinityCalculation = useCallback(async () => {
+    try {
+      let sourceUuid: string | undefined;
+      if (!isAuthenticated) {
+        const payload = answersPayload(useAtlasStore.getState());
+        // Nothing to compare yet: the page invites the visitor to answer instead.
+        if (!payload.axis.length && !payload.conditioners.length) return;
+        sourceUuid = (await AnswersService.answersCompletedGenerateCreate(payload)).uuid;
+      }
 
-        if (!sourceUuid && !isAuthenticated) {
-          try {
-            const snapshot = await AnswersService.answersCompletedGenerateCreate(
-              answersPayload(useAtlasStore.getState()),
-            );
-            sourceUuid = snapshot.uuid;
-            setAnonymousUuid(snapshot.uuid);
-          } catch (err) {
-            console.error(err);
-          }
-        }
+      const affinityData = await AnswersService.answersCompletedAffinityRetrieve(targetUuid, sourceUuid);
 
-        if (!sourceUuid && !isAuthenticated && anonymousAnswerUuid) {
-          sourceUuid = anonymousAnswerUuid;
-        }
+      const compMap: Record<string, number | null> = {};
+      const secMap: Record<string, number | null> = {};
+      const axMap: Record<string, AxisBreakdown> = {};
+      const extractedTheirAnswers: Record<string, AnswerData> = {};
 
-        const affinityData = await AnswersService.answersCompletedAffinityRetrieve(targetUuid, sourceUuid);
-
-        const compMap: Record<string, number | null> = {};
-        const secMap: Record<string, number | null> = {};
-        const axMap: Record<string, AxisBreakdown> = {};
-        const extractedTheirAnswers: Record<string, AnswerData> = {};
-
-        if (affinityData.complexities) {
-          affinityData.complexities.forEach(c => {
-            if (c.complexity?.uuid) compMap[c.complexity.uuid] = c.affinity;
-            c.sections.forEach(s => {
-              if (s.section?.uuid) secMap[s.section.uuid] = s.affinity;
-              s.axes.forEach(a => {
-                if (a.axis?.uuid) {
-                  axMap[a.axis.uuid] = a;
-                  if (a.their_answer) {
-                    extractedTheirAnswers[a.axis.uuid] = {
-                      value: a.their_answer.value,
-                      margin_left: a.their_answer.margin_left,
-                      margin_right: a.their_answer.margin_right,
-                      is_indifferent: a.their_answer.is_indifferent,
-                    };
-                  }
+      if (affinityData.complexities) {
+        affinityData.complexities.forEach(c => {
+          if (c.complexity?.uuid) compMap[c.complexity.uuid] = c.affinity;
+          c.sections.forEach(s => {
+            if (s.section?.uuid) secMap[s.section.uuid] = s.affinity;
+            s.axes.forEach(a => {
+              if (a.axis?.uuid) {
+                axMap[a.axis.uuid] = a;
+                if (a.their_answer) {
+                  extractedTheirAnswers[a.axis.uuid] = {
+                    value: a.their_answer.value,
+                    margin_left: a.their_answer.margin_left,
+                    margin_right: a.their_answer.margin_right,
+                    is_indifferent: a.their_answer.is_indifferent,
+                  };
                 }
-              });
+              }
             });
           });
-        }
-
-        setState(prev => ({
-          ...prev,
-          affinity: affinityData.total_affinity,
-          complexityAffinityMap: compMap,
-          sectionAffinityMap: secMap,
-          axisAffinityMap: axMap,
-          theirAxisAnswers: { ...prev.theirAxisAnswers, ...extractedTheirAnswers },
-        }));
-      } catch (error) {
-        console.error(error);
+        });
       }
-    },
-    [isAuthenticated, anonymousAnswerUuid, setAnonymousUuid, targetUuid],
-  );
+
+      setState(prev => ({
+        ...prev,
+        affinity: affinityData.total_affinity,
+        complexityAffinityMap: compMap,
+        sectionAffinityMap: secMap,
+        axisAffinityMap: axMap,
+        theirAxisAnswers: { ...prev.theirAxisAnswers, ...extractedTheirAnswers },
+      }));
+    } catch (error) {
+      console.error(error);
+    }
+  }, [isAuthenticated, targetUuid]);
 
   const fetchData = useCallback(async () => {
     if (!isInitialized) return;
 
-    if (isAuthenticated && !accessToken) {
-      return;
-    }
-
+    setFailure(null);
     try {
-      const publicData = await AnswersService.answersCompletedRetrieve(targetUuid);
+      const publicData = await AnswersSyncService.retrieveShared(targetUuid);
 
       const theirAxis = publicData.answers?.axis_answers || {};
       const theirCond = publicData.answers?.conditioners_answers || {};
@@ -183,11 +168,11 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
 
       await updateAffinityCalculation();
     } catch (error) {
-      console.error(error);
+      setFailure(error instanceof ApiError && [404, 422].includes(error.status) ? 'missing' : 'unavailable');
     } finally {
       setLoading(prev => ({ ...prev, isGlobalLoading: false }));
     }
-  }, [isInitialized, isAuthenticated, accessToken, targetUuid, updateAffinityCalculation]);
+  }, [isInitialized, targetUuid, updateAffinityCalculation]);
 
   useEffect(() => {
     fetchData();
@@ -429,6 +414,8 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
       ...loading,
       isGlobalLoading: loading.isGlobalLoading || (!isInitialized && complexities.length === 0),
     },
+    failure,
+    retry: fetchData,
     actions: handlers,
   };
 }

@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import type { CSSProperties } from 'react';
 import { Link } from '@/components/atoms/SmartLink';
 import type { ProfileAffinity } from '@/lib/performance-client/models/ProfileAffinity';
+import { entityHref } from '@/lib/entity-links';
 import { formatPeriod } from '@/lib/period';
 
 export function DiscoveryCard({
@@ -19,10 +20,10 @@ export function DiscoveryCard({
   const locale = useLocale();
   const t = useTranslations('Connected');
   const period = formatPeriod(item.period_start, item.period_end);
-  const stageLabel =
-    item.stage_label.startsWith('Perfil completo de ') || item.stage_label.startsWith('Complete profile of ')
-      ? t('general_profile')
-      : item.stage_label;
+  // General profiles are labelled after the entity, whose name is right above.
+  const stageLabel = /^(Perfil (completo|general) de|(Complete|General) profile of) /.test(item.stage_label)
+    ? t('general_profile')
+    : item.stage_label;
   const accent = item.entity.color || 'var(--primary)';
   return (
     <article
@@ -50,7 +51,7 @@ export function DiscoveryCard({
               {t(`category_${item.entity.entity_type}`)}
             </p>
             <Link
-              href={`/${locale}/entities/${item.entity.uuid}`}
+              href={entityHref(locale, item.entity)}
               className={`${featured ? 'text-xl' : 'text-lg'} hover:text-primary leading-tight font-bold break-words focus-visible:outline-2`}
             >
               {item.entity.name}
@@ -58,7 +59,7 @@ export function DiscoveryCard({
             <p className="text-muted-foreground mt-2 text-sm break-words">{stageLabel}</p>
             {period && <p className="text-muted-foreground text-xs">{period}</p>}
           </div>
-          <div className={`shrink-0 ${featured ? 'flex items-baseline gap-2' : 'text-right'}`}>
+          <div className={`shrink-0 ${featured ? 'flex items-baseline gap-2' : 'sm:text-right'}`}>
             <span className="text-muted-foreground block text-[10px] font-semibold tracking-widest uppercase">
               {t('affinity')}
             </span>

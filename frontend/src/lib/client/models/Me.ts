@@ -39,4 +39,8 @@ export type Me = {
    * Designates that this user has all permissions without explicitly assigning them.
    */
   readonly is_superuser: boolean;
+  /**
+   * Whether the account can sign in with a password; false while it only uses Google.
+   */
+  readonly has_password?: boolean;
 };

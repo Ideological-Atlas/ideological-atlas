@@ -1,4 +1,4 @@
-import { useCallback, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { toast } from 'sonner';
 import { ApiError } from '@/lib/client/core/ApiError';
@@ -26,7 +26,11 @@ export function useShareResult() {
   const [isOpen, setIsOpen] = useState(false);
   const [isGenerating, setIsGenerating] = useState(false);
 
+  // The button is disabled while the link is created, which loses the focus the dialog should give back.
+  const trigger = useRef<HTMLElement | null>(null);
+
   const share = useCallback(async () => {
+    trigger.current = document.activeElement as HTMLElement | null;
     setIsGenerating(true);
     try {
       setUrl(`${window.location.origin}/${locale}/answers/${await createSnapshot()}`);
@@ -40,5 +44,11 @@ export function useShareResult() {
     }
   }, [locale, t]);
 
-  return { url, isOpen, isGenerating, share, close: useCallback(() => setIsOpen(false), []) };
+  const close = useCallback(() => {
+    setIsOpen(false);
+    // After the dialog has left the page.
+    setTimeout(() => trigger.current?.focus({ preventScroll: true }), 400);
+  }, []);
+
+  return { url, isOpen, isGenerating, share, close };
 }

@@ -1,22 +1,26 @@
-import { PublicAtlasView } from '@/components/organisms/Atlas/PublicAtlasView';
-import { getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
+import { getTranslations } from 'next-intl/server';
+import { PublicAtlasView } from '@/components/organisms/Atlas/PublicAtlasView';
+import { pageMetadata } from '@/lib/seo';
+import { sharedResultAuthor } from '@/lib/shared-result';
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'Atlas' });
+type Params = { params: Promise<{ locale: string; uuid: string }> };
 
-  return {
-    title: `${t('public_profile_title')} | Ideological Atlas`,
-    description: t('public_profile_description'),
-  };
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { locale, uuid } = await params;
+  const t = await getTranslations({ locale, namespace: 'Share' });
+  const username = await sharedResultAuthor(uuid);
+  return pageMetadata({
+    locale,
+    path: `/answers/${uuid}`,
+    title: username ? t('preview_title_named', { username }) : t('preview_title'),
+    description: t('preview_description'),
+    index: false,
+    image: false,
+  });
 }
 
-export default async function PublicAnswerPage({ params }: { params: Promise<{ uuid: string }> }) {
+export default async function PublicAnswerPage({ params }: Params) {
   const { uuid } = await params;
-  return (
-    <div className="bg-background min-h-screen">
-      <PublicAtlasView uuid={uuid} />
-    </div>
-  );
+  return <PublicAtlasView uuid={uuid} />;
 }

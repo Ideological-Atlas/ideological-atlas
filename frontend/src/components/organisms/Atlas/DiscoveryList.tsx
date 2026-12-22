@@ -2,13 +2,21 @@
 
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
+import { Button } from '@/components/atoms/Button';
 import { DiscoveryCard } from '@/components/molecules/DiscoveryCard';
 import type { DiscoveryAffinityResponse } from '@/lib/performance-client/models/DiscoveryAffinityResponse';
 import { DISCOVERY_CATEGORIES, type DiscoveryCategory } from '@/hooks/controllers/useDiscoveryController';
 
+const PAGE = 12;
+
 export function DiscoveryList({ data }: { data: DiscoveryAffinityResponse }) {
   const t = useTranslations('Connected');
   const [selected, setSelected] = useState<DiscoveryCategory>('pensamiento');
+  const [shown, setShown] = useState(PAGE);
+  const select = (category: DiscoveryCategory) => {
+    setSelected(category);
+    setShown(PAGE);
+  };
   const items = data.categories[selected] ?? [];
   const thematic = DISCOVERY_CATEGORIES.flatMap(category => data.thematic[category] ?? []);
   const level = data.complexity?.uuid;
@@ -70,7 +78,7 @@ export function DiscoveryList({ data }: { data: DiscoveryAffinityResponse }) {
               {rows.length > 0 && (
                 <a
                   href="#category-ranking"
-                  onClick={() => setSelected(category)}
+                  onClick={() => select(category)}
                   className="text-primary inline-flex w-fit items-center gap-1 py-1 text-sm font-semibold hover:underline"
                 >
                   {t('view_ranking', { count: rows.length })}
@@ -105,22 +113,27 @@ export function DiscoveryList({ data }: { data: DiscoveryAffinityResponse }) {
               key={category}
               type="button"
               aria-pressed={selected === category}
-              onClick={() => setSelected(category)}
+              onClick={() => select(category)}
               className={`rounded-full border px-4 py-2 text-sm transition-colors focus-visible:outline-2 ${selected === category ? 'border-primary bg-primary text-primary-foreground' : 'border-border hover:bg-muted'}`}
             >
               {t(`category_${category}`)} · {data.categories[category]?.length ?? 0}
             </button>
           ))}
         </div>
-        <div className="grid gap-4 lg:grid-cols-2" aria-live="polite">
+        <div className="grid gap-4 lg:grid-cols-2">
           {items.length ? (
-            items.map(item => <DiscoveryCard key={item.profile_uuid} item={item} level={level} />)
+            items.slice(0, shown).map(item => <DiscoveryCard key={item.profile_uuid} item={item} level={level} />)
           ) : (
             <p className="text-muted-foreground py-6">
               {t(`state_${data.category_states[selected] ?? 'insufficient_coverage'}`)}
             </p>
           )}
         </div>
+        {items.length > shown && (
+          <Button variant="outline" size="lg" className="w-full" onClick={() => setShown(count => count + PAGE)}>
+            {t('show_more', { count: Math.min(PAGE, items.length - shown) })}
+          </Button>
+        )}
       </section>
       {thematic.length > 0 && (
         <section className="space-y-4 border-t pt-8">

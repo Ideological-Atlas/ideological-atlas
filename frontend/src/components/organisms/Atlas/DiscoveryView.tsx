@@ -1,8 +1,11 @@
 'use client';
 
+import { useEffect } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { LoadError } from '@/components/molecules/LoadError';
 import { useDiscoveryController } from '@/hooks/controllers/useDiscoveryController';
+import { AnswersSyncNotice } from '@/components/molecules/AnswersSyncNotice';
+import { trackOnce } from '@/lib/events';
 import { DiscoveryCelebration } from '@/components/molecules/DiscoveryCelebration';
 import { DiscoveryListSkeleton } from '@/components/molecules/DiscoveryListSkeleton';
 import { DiscoveryProgress } from '@/components/molecules/DiscoveryProgress';
@@ -12,10 +15,13 @@ import { Link } from '@/components/atoms/SmartLink';
 export function DiscoveryView() {
   const t = useTranslations('Connected');
   const locale = useLocale();
-  const { data, loading, error, retry, setLevel, answered, celebration } = useDiscoveryController();
-  if (error) return <LoadError onRetry={retry} />;
+  const { data, empty, waiting, loading, error, retry, setLevel, answered, celebration } = useDiscoveryController();
+  const seen = Boolean(data?.complexity);
+  useEffect(() => {
+    if (seen) trackOnce('discovery_viewed');
+  }, [seen]);
   return (
-    <main className="mx-auto w-full max-w-7xl space-y-10 px-4 py-10 sm:px-8 lg:py-14">
+    <div className="mx-auto w-full max-w-7xl space-y-10 px-4 py-10 sm:px-8 lg:py-14">
       <header className="border-border bg-card relative isolate overflow-hidden rounded-[2rem] border px-6 py-8 shadow-sm sm:px-10 sm:py-10">
         <div
           aria-hidden="true"
@@ -37,7 +43,33 @@ export function DiscoveryView() {
           <p className="text-muted-foreground max-w-2xl text-base leading-relaxed sm:text-lg">{t('intro')}</p>
         </div>
       </header>
-      {loading ? (
+      <AnswersSyncNotice />
+      {empty ? (
+        <section className="border-border bg-card flex flex-col items-start gap-4 rounded-2xl border p-6 shadow-sm sm:p-8">
+          <h2 className="text-2xl font-bold">{t('start_title')}</h2>
+          <p className="text-muted-foreground max-w-2xl leading-relaxed">
+            {t(answered ? 'start_more' : 'start_quick')}
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href={`/${locale}/test`}
+              className="bg-primary text-primary-foreground hover:bg-primary-hover inline-flex min-h-11 items-center rounded-lg px-5 font-bold"
+            >
+              {t('quick_test')}
+            </Link>
+            <Link
+              href={`/${locale}/atlas`}
+              className="border-border hover:bg-muted inline-flex min-h-11 items-center rounded-lg border px-5 font-bold"
+            >
+              {t('answer')}
+            </Link>
+          </div>
+        </section>
+      ) : error ? (
+        <LoadError onRetry={retry} />
+      ) : waiting ? (
+        <DiscoveryListSkeleton />
+      ) : loading ? (
         <div role="status" aria-label={t('calculating')} className="space-y-6">
           <DiscoveryProgress answered={answered} />
           <DiscoveryListSkeleton />
@@ -77,10 +109,10 @@ export function DiscoveryView() {
                 <h2 className="text-xl font-bold">{t('start_title')}</h2>
                 <p className="text-muted-foreground my-3">{t('start_description')}</p>
                 <Link
-                  href={`/${locale}/atlas`}
+                  href={`/${locale}/test`}
                   className="bg-primary text-primary-foreground inline-flex rounded-lg px-5 py-3 font-semibold"
                 >
-                  {t('answer')}
+                  {t('quick_test')}
                 </Link>
               </div>
             )}
@@ -97,6 +129,6 @@ export function DiscoveryView() {
           </>
         )
       )}
-    </main>
+    </div>
   );
 }

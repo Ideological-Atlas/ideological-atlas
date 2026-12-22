@@ -1,3 +1,4 @@
+import type { CompletedAnswer } from '../models/CompletedAnswer';
 import type { AnswerData } from '@/types/atlas';
 import type { CancelablePromise } from '../core/CancelablePromise';
 import { OpenAPI } from '../core/OpenAPI';
@@ -15,7 +16,7 @@ export interface BulkAnswersResult {
   skipped: number;
 }
 
-/** Hand-written (not regenerated): failures are reported by AnswersSyncNotice, never by a toast. */
+/** Hand-written (not regenerated): failures are reported by the page, never by a toast. */
 export const AnswersSyncService = {
   putBulk({ mode, axis, conditioners }: BulkAnswers): CancelablePromise<BulkAnswersResult> {
     return request(OpenAPI, {
@@ -33,6 +34,15 @@ export const AnswersSyncService = {
         conditioners,
       },
       mediaType: 'application/json',
+      silent: true,
+    });
+  },
+  /** Same as `answersCompletedRetrieve`; the page explains by itself that a link no longer works. */
+  retrieveShared(uuid: string): CancelablePromise<CompletedAnswer> {
+    return request(OpenAPI, {
+      method: 'GET',
+      url: '/api/answers/completed/{uuid}/',
+      path: { uuid },
       silent: true,
     });
   },
