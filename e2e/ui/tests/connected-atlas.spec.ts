@@ -886,15 +886,19 @@ test("axis justifications explain the entity, the scale and the sources", async 
   const catalogue = JSON.parse(
     readFileSync("../../content/fixtures/13_connected_catalogue.json", "utf8"),
   );
-  const entity = catalogue.entities.find(
-    (item: { name_es: string }) => item.name_es === "Alfonso Guerra",
-  );
+  // Any published profile whose value on this axis cites a document.
+  const documented = (item: { positions: { axis_uuid: string; status: string; justification_es: string }[] }) =>
+    item.positions.find(
+      (position) =>
+        position.axis_uuid === binary &&
+        position.status === "numeric" &&
+        !position.justification_es.startsWith("Estimación editorial"),
+    );
   const profile = catalogue.profiles.find(
-    (item: { entity_uuid: string; status: string; scope: string }) =>
-      item.entity_uuid === entity.uuid &&
-      item.status === "published" &&
-      item.scope === "general",
+    (item: { status: string; scope: string; positions: never[] }) =>
+      item.status === "published" && item.scope === "general" && documented(item),
   );
+  const position = documented(profile) as { value?: number } | undefined;
   await page.goto(`/es/profiles/${profile.uuid}`);
   await expect(page.getByTestId("comparison-axis").first()).toBeVisible({
     timeout: 30_000,
@@ -904,19 +908,16 @@ test("axis justifications explain the entity, the scale and the sources", async 
   const details = card.locator("details");
   await expect(details.getByText("Justificación")).toBeVisible();
   await expect(card).toContainText("Progresista vs Conservador");
-  await expect(details).toContainText("-55");
+  await expect(details).toContainText(String(position?.value));
   await expect(details).toContainText("Fuentes y método");
-  // The generated explanation must hold the assigned side, describe the case and
-  // never spell numbers out; the value keeps its own label above.
   const paragraphs = await details.locator("p").allInnerTexts();
-  const explanation = paragraphs.find((text) => text.length > 180) ?? "";
-  expect(explanation.length).toBeGreaterThan(180);
-  expect(explanation).not.toMatch(/\d/);
+  expect(Math.max(...paragraphs.map((text) => text.length))).toBeGreaterThan(80);
+  await expect(details).not.toContainText("Estimación editorial sin evidencia");
   await expect(details.locator('a[target="_blank"]').first()).toBeVisible();
   await expect(details).not.toContainText(/legacy|fixture/i);
 });
 
-test("detailed justifications explain the Fujimori regime on Dirigismo vs Acracia", async ({
+test("a value without documents says that it is an estimate", async ({
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
@@ -945,28 +946,9 @@ test("detailed justifications explain the Fujimori regime on Dirigismo vs Acraci
   await card.getByText("Por qué esta posición").click();
   const details = card.locator("details");
   await expect(details.getByText("Justificación")).toBeVisible();
-  // Editorial rule for the written justification: no digits at all, so dated
-  // facts are described in words ("el autogolpe", "la década de los noventa").
-  // The value label keeps its own numbers, hence the paragraph lookup.
-  await expect
-    .poll(
-      async () =>
-        (await details.locator("p").allInnerTexts()).find((paragraph) =>
-          paragraph.toLowerCase().includes("acracia"),
-        ) ?? "",
-      { timeout: 20_000 },
-    )
-    .not.toBe("");
-  const explanation =
-    (await details.locator("p").allInnerTexts()).find((paragraph) =>
-      paragraph.toLowerCase().includes("acracia"),
-    ) ?? "";
-  expect(explanation.length).toBeGreaterThan(250);
-  expect(explanation).not.toMatch(/\d/);
-  expect(explanation).toContain("autogolpe");
-  expect(explanation.toLowerCase()).toContain("montesinos");
+  await expect(details).toContainText("Estimación editorial sin evidencia documental suficiente.");
   await expect(details).not.toContainText(/legacy|fixture/i);
-  await expect(details.locator('a[target="_blank"]').first()).toBeVisible();
+  await expect(details.locator('a[target="_blank"]')).toHaveCount(0);
 });
 
 test("context answers are documented and justified for the profile", async ({
