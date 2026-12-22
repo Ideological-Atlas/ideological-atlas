@@ -67,8 +67,8 @@
 
 @layer base {
   :root {
-    --primary: #16a34a;
-    --primary-hover: #15803d;
+    --primary: #15803d;
+    --primary-hover: #166534;
     --primary-foreground: #ffffff;
     --background: #ffffff;
     --foreground: #0f172a;
@@ -81,7 +81,7 @@
     --secondary-foreground: #0f172a;
     --muted: #f8fafc;
     --muted-hover: #f1f5f9;
-    --muted-foreground: #64748b;
+    --muted-foreground: #566379;
     --accent: #f1f5f9;
     --accent-hover: #e2e8f0;
     --accent-foreground: #0f172a;
@@ -99,7 +99,7 @@
     --other-user-strong-foreground: #000000;
     --border: #e2e8f0;
     --input: #e2e8f0;
-    --ring: #16a34a;
+    --ring: #15803d;
 
     --affinity-identical: #059669;
     --affinity-almost-identical: #10b981;
@@ -113,7 +113,10 @@
   }
 
   .material-symbols-outlined {
-    font-family: 'Material Symbols Outlined';
+    font-family: var(--font-icons);
+    /* A box of the final size while the font loads, never the name of the icon. */
+    width: 1em;
+    overflow: hidden;
     font-weight: normal;
     font-style: normal;
     font-size: 24px;
@@ -181,6 +184,11 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
   }
 }
 
@@ -345,69 +353,25 @@
   box-shadow: 0 0 20px rgba(var(--strong-accent), 0.5) !important;
 }
 
-@keyframes wipe-in-from-left {
-  from {
-    clip-path: inset(0 100% 0 0);
-  }
-  to {
-    clip-path: inset(0 0 0 0);
-  }
-}
-
-@keyframes wipe-in-from-right {
-  from {
-    clip-path: inset(0 0 0 100%);
-  }
-  to {
-    clip-path: inset(0 0 0 0);
-  }
-}
-
-::view-transition-new(root) {
-  animation: wipe-in-from-left 0.7s cubic-bezier(0.25, 1, 0.5, 1);
-  z-index: 9999;
-  mix-blend-mode: normal;
-}
-
-::view-transition-old(root) {
-  animation: none;
-  z-index: 1;
-  mix-blend-mode: normal;
-}
-
-:root.back-transition ::view-transition-new(root) {
-  animation-name: wipe-in-from-right;
-}
-
-.hero-image-transition {
-  view-transition-name: hero-about-image;
-  contain: layout;
-}
-
-::view-transition-group(hero-about-image) {
-  animation-duration: 0.7s;
-  animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
-  z-index: 10000;
-}
-
-@media (max-width: 768px) {
-  #bmc-wbtn {
-    transform: scale(0.75) !important;
-    transform-origin: bottom right !important;
-  }
-
-  #bmc-wbtn + div,
-  .bmc-btn-container + div {
-    max-height: 70vh !important;
-    max-width: 90vw !important;
-  }
-}
-
 @keyframes comparison-progress {
   0% {
     transform: translateX(-100%);
   }
   100% {
     transform: translateX(400%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after,
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
