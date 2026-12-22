@@ -29,6 +29,22 @@ The shared header logo now transfers 6,767 bytes instead of 897,402 bytes; the f
 A local mobile viewport check (390 × 844, scale 2) showed content at 176 ms, no horizontal overflow,
 and no Google Sign-In script request on the home page. This is a smoke check, not a mobile field metric.
 
+## Catalogue snapshot and discovery cards
+
+Implemented on 22 December 2026 and not deployed. Local runs of the calculation alone, without network,
+over the real fixtures (723 published entities, 726 profiles) and 289 answers:
+
+| Step | Previous | New |
+| --- | ---: | ---: |
+| Complete discovery | 5,374 ms | 286 ms |
+| Discovery of one small level | 2,145 ms | 23 ms |
+| Discovery response | 4,206 KB (812 KB gzip) | 786 KB (130 KB gzip) |
+| Preparing the catalogue in a new instance | about 2,800 ms from DynamoDB items | 345 ms from the snapshot |
+
+The 20 rankings compared (two sets of answers, two languages, every level) are identical to the
+previous ones. The snapshot is two objects of 1.1 MB and 0.9 MB in a private bucket, each marked with
+the version it was built from. The network time of DynamoDB and S3 is not included.
+
 ## Behaviour and API contracts
 
 - `GET /api/structure/bootstrap/` returns the localized catalogue structure and its version in one
