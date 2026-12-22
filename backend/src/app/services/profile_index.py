@@ -31,6 +31,23 @@ SUMMARY_FIELDS = (
 )
 Position = tuple[int, int, int]
 
+# In the catalogue, a value next to the centre often means "nothing is known". The two kinds of
+# profile do not overlap: undocumented ones take a side in less than a third of the questions and
+# real centrists in more than 60 %.
+CENTRE_WIDTH = 10
+MINIMUM_DEFINED_SHARE = 0.4
+MINIMUM_POSITIONS_TO_JUDGE = 100
+
+
+def takes_sides(values: Iterable[int]) -> bool:
+    """False when a long profile is almost empty, whose affinity would mean nothing.
+
+    Otherwise all of them would look alike, even if they belong to rival parties.
+    """
+    known = list(values)
+    defined = sum(abs(value) > CENTRE_WIDTH for value in known)
+    return len(known) < MINIMUM_POSITIONS_TO_JUDGE or defined / len(known) >= MINIMUM_DEFINED_SHARE
+
 
 @dataclass(slots=True)
 class IndexedProfile:
@@ -40,6 +57,10 @@ class IndexedProfile:
     positions: dict[str, Position] = field(default_factory=dict)
     context: dict[str, str] = field(default_factory=dict)
     valid: bool = True
+    comparable: bool = field(init=False)
+
+    def __post_init__(self) -> None:
+        self.comparable = takes_sides(value for value, _, _ in self.positions.values())
 
     @property
     def uuid(self) -> str:

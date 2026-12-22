@@ -13,6 +13,7 @@ from app.services.profile_index import (
     Position,
     context_answers,
     profile_index,
+    takes_sides,
 )
 from app.services.serializers import serialize_conditioner
 
@@ -338,12 +339,19 @@ def compare_profile(
             }
         )
     coverage = len(compared) / len(user_axes) if user_axes else 0
-    eligible = minimum > 0 and len(compared) >= minimum and coverage >= MINIMUM_COVERAGE
+    defined = takes_sides(
+        position.value
+        for position in profile.positions
+        if position.status == "numeric" and position.value is not None
+    )
+    eligible = defined and minimum > 0 and len(compared) >= minimum and coverage >= MINIMUM_COVERAGE
     unavailable_reason = (
         None
         if eligible
         else "insufficient_answers"
         if len(user_axes) < minimum
+        else "undefined_profile"
+        if not defined
         else "insufficient_coverage"
     )
     base_score = sum(row["affinity"] for row in compared) / len(compared) if eligible else None
@@ -424,6 +432,8 @@ class LevelRanking:
 
     def score(self, profile: IndexedProfile, entity: dict) -> dict[str, Any] | None:
         """Row of a profile with enough evidence, or None."""
+        if not profile.comparable:
+            return None
         data = profile.data
         scope = frozenset(data["scope_axis_uuids"] if profile.is_thematic else ())
         answers = [row for row in self.answers if row[0] in scope] if scope else self.answers

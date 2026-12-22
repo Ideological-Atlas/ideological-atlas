@@ -50,6 +50,7 @@
     "state_available": "Results available.",
     "state_insufficient_answers": "You need more numerical answers at this level. Continue the questionnaire or choose a level you have answered.",
     "state_insufficient_coverage": "Documented profiles in this category do not cover enough of your answers at this level.",
+    "state_undefined_profile": "There is not enough documentation about its positions yet, so we do not work out the affinity.",
     "state_no_published_profiles": "This category has no published profiles with sufficient evidence yet.",
     "partial_error": "Some profiles could not be compared. The remaining results are available.",
     "retry": "Retry",

@@ -265,6 +265,23 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         self.content.profiles["figura"]["positions"].pop()
         self.assertEqual(discover(self.content, self.answers, "es")["categories"]["figura"], [])
 
+    def test_almost_empty_profile_has_no_affinity(self):
+        for sided, eligible in ((39, False), (40, True)):
+            values = {f"a{i}": 50 if i < sided else 0 for i in range(100)}
+            self.content.profiles["figura"] = profile("figura", "figura", values)
+            result = discover(self.content, self.answers, "es")
+            self.assertEqual(bool(result["categories"]["figura"]), eligible)
+            level = next(x for x in result["levels"] if x["uuid"] == result["complexity"]["uuid"])
+            comparison = compare_profile(
+                self.content,
+                self.answers,
+                Profile.model_validate(self.content.profiles["figura"]),
+                level,
+                "es",
+            )
+            self.assertEqual(comparison["eligible"], eligible)
+            self.assertEqual(comparison["reason"], None if eligible else "undefined_profile")
+
     def test_indifference_and_context_never_add_matches(self):
         self.answers["a0"].is_indifferent = True
         self.answers["context"] = CalculationItem(

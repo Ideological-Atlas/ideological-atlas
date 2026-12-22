@@ -199,7 +199,7 @@ def compare_entities(
         "differences": [],
     }
     one, two = main_profile(content, first), main_profile(content, second)
-    if one is None or two is None:
+    if one is None or two is None or not (one.comparable and two.comparable):
         return result
 
     levels: dict[str, dict[str, float]] = {}
