@@ -13,8 +13,8 @@ export function AdminSession({ state }: { state: 'expired' | 'unavailable' }) {
   const router = useRouter();
 
   const renew = useCallback(async () => {
-    const result = await refreshAuthTokenAction().catch(() => ({ status: 'unavailable' }) as const);
-    if (result.status === 'unauthorized') router.replace(`/${locale}/login`);
+    const result = await refreshAuthTokenAction().catch(() => undefined);
+    if (result && !result.success && result.reason === 'unauthorized') router.replace(`/${locale}/login`);
     else router.refresh();
   }, [locale, router]);
 
