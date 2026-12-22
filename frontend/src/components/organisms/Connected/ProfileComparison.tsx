@@ -4,6 +4,8 @@ import { useMemo, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
 import { AtlasTemplate } from '@/components/templates/AtlasTemplate';
+import { AnswersSyncNotice } from '@/components/molecules/AnswersSyncNotice';
+import { TrackView } from '@/components/atoms/TrackView';
 import { PageHeader } from '@/components/molecules/PageHeader';
 import { SectionNavigation } from '@/components/molecules/SectionNavigation';
 import { SectionTabs } from '@/components/organisms/Atlas/SectionTabs';
@@ -11,7 +13,7 @@ import { LoadError } from '@/components/molecules/LoadError';
 import { AtlasSkeleton } from '@/components/molecules/AtlasSkeleton';
 import { useProfileComparisonController } from '@/hooks/controllers/useProfileComparisonController';
 import { Link } from '@/components/atoms/SmartLink';
-import { Sources } from './EntityContent';
+import { Sources } from './EntityArticle';
 import { ComparisonAxis } from './ComparisonAxis';
 import { ProfileComparisonSidebar } from './ProfileComparisonSidebar';
 import { useComparisonContext } from '@/hooks/controllers/useComparisonContext';
@@ -130,6 +132,8 @@ export function ProfileComparison({ uuid, level }: { uuid: string; level?: strin
   return (
     <AtlasTemplate sidebar={<ProfileComparisonSidebar data={data} selectLevel={selectLevel} />}>
       <div data-testid="comparison-workspace" className="flex min-w-0 flex-col gap-6">
+        <TrackView name="comparison_viewed" />
+        <AnswersSyncNotice />
         <PageHeader
           title={activeLevel?.name ?? t('comparison')}
           description={

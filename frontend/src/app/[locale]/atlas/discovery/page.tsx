@@ -1,13 +1,18 @@
 import { DiscoveryView } from '@/components/organisms/Atlas/DiscoveryView';
+import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Atlas' });
-  return {
-    title: `${t('discovery_title')} | Ideological Atlas`,
-  };
+  return pageMetadata({
+    locale,
+    path: '/atlas/discovery',
+    title: t('discovery_title'),
+    description: t('header_description'),
+    index: false,
+  });
 }
 
 export default function DiscoveryPage() {

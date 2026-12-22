@@ -7,8 +7,9 @@ import { AtlasMedia } from '@/components/molecules/AtlasMedia';
 import { ComplexitySelector } from '@/components/organisms/Atlas/ComplexitySelector';
 import { Button } from '@/components/atoms/Button';
 import { Link } from '@/components/atoms/SmartLink';
-import { EntityLinks } from './EntityContent';
-import { QuickView } from './ConnectedEncyclopedia';
+import { EntityLinks } from './EntityArticle';
+import { QuickView } from './EntityQuickView';
+import { entityHref } from '@/lib/entity-links';
 import { formatPeriod } from '@/lib/period';
 
 export function ProfileComparisonSidebar({
@@ -82,7 +83,7 @@ export function ProfileComparisonSidebar({
       <Link href={`/${locale}/atlas/discovery`} className="text-muted-foreground hover:text-primary text-sm">
         ← {t('title')}
       </Link>
-      <Link href={`/${locale}/entities/${entity.uuid}`} className="text-primary text-sm underline">
+      <Link href={entityHref(locale, entity)} className="text-primary text-sm underline">
         {t('open_entity')}
       </Link>
     </div>

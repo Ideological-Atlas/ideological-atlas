@@ -8,7 +8,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: 'Auth' });
 
   return {
-    title: `${t('forgot_password_title')} | Ideological Atlas`,
+    title: t('forgot_password_title'),
     description: t('forgot_password_subtitle'),
   };
 }
