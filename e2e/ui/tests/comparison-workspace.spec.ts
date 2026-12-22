@@ -25,7 +25,7 @@ for (const locale of ['es', 'en']) {
     expect(axis!.y).toBeLessThan(700);
     const levels = page.getByRole('navigation', { name: locale === 'es' ? 'Nivel de comparación' : 'Comparison level' });
     await expect(levels.getByRole('button')).toHaveCount(4);
-    await expect(card.getByRole('button', { name: locale === 'es' ? 'Marcar como indiferente' : 'Mark indifferent', exact: true })).toBeVisible();
+    await expect(card.getByRole('checkbox', { name: locale === 'es' ? 'Marcar como indiferente' : 'Mark indifferent', exact: true })).toBeVisible();
     await sidebar.getByRole('button', { name: locale === 'es' ? 'Leer artículo completo' : 'Read full article' }).click();
     const drawer = page.getByRole('dialog');
     await expect(drawer).toBeVisible();
@@ -70,8 +70,8 @@ test('editing the combined atlas preserves other levels and the editorial profil
   expect(await page.evaluate(uuid => JSON.parse(localStorage.getItem('atlas-storage')!).state.answers[uuid].value, other)).toBe(33);
   await expect(page.locator('#atlas-header-content')).toContainText('% Afinidad');
   await page.screenshot({ path: '/tmp/atlas-restored-comparison-es-dark-1440.png', fullPage: true });
-  await expect(card.getByRole('button', { name: 'Marcar como indiferente', exact: true })).toBeEnabled();
-  await card.getByRole('button', { name: 'Marcar como indiferente', exact: true }).click();
+  await expect(card.getByRole('checkbox', { name: 'Marcar como indiferente', exact: true })).toBeEnabled();
+  await card.getByRole('checkbox', { name: 'Marcar como indiferente', exact: true }).click();
   await expect.poll(() => page.evaluate(uuid => JSON.parse(localStorage.getItem('atlas-storage')!).state.answers[uuid].is_indifferent, binary)).toBe(true);
   expect(await (await request.get(url)).json()).toEqual(original);
   await page.screenshot({ path: '/tmp/atlas-restored-comparison-indifferent.png', fullPage: true });
@@ -82,16 +82,16 @@ test('authenticated comparison saves only personal answers and reports a failed 
   await api(`/api/answers/axis/${binary}/`, { method: 'POST', token: credentials.token, body: { value: -50, margin_left: 15, margin_right: 15 } });
   await loginViaUi(page, credentials.email, credentials.password);
   await page.goto(`/es/profiles/${profile.uuid}`);
-  const indifferent = page.getByRole('button', { name: 'Marcar como indiferente', exact: true }).first();
+  const indifferent = page.getByRole('checkbox', { name: 'Marcar como indiferente', exact: true }).first();
   await expect(indifferent).toBeEnabled();
-  const save = page.waitForResponse(response => response.url().includes(`/api/answers/axis/${binary}/`) && response.request().method() === 'POST');
+  const save = page.waitForResponse(response => response.url().includes('/api/answers/bulk/') && response.request().method() === 'PUT');
   await indifferent.click();
   expect((await save).ok()).toBeTruthy();
   await page.reload();
   await expect(page.getByTestId('comparison-axis').first()).toContainText('Indiferente');
   await page.route(`**/api/answers/axis/${binary}/delete/`, route => route.fulfill({ status: 503, contentType: 'application/json', body: '{"detail":"Test failure"}' }));
-  await page.getByRole('button', { name: 'Marcar como indiferente', exact: true }).first().click();
-  await expect(page.getByTestId('comparison-workspace').getByRole('alert')).toContainText('No se ha podido guardar');
+  await page.getByRole('checkbox', { name: 'Marcar como indiferente', exact: true }).first().click();
+  await expect(page.getByTestId('comparison-workspace').getByRole('alert').filter({ hasText: 'No se ha podido guardar' })).toBeVisible();
 });
 
 test('context and section navigation remain part of the combined questionnaire', async ({ page }) => {
