@@ -12,6 +12,9 @@ Two independent phases share one resumable run:
   must leave an axis in ``no_evidence`` when the supplied documents do not
   support a position, and must back every other row with a literal quote.
 
+A third phase, ``review``, has a second reader judge the riskiest positions
+before they can be applied (see ``claude_position_review.py``).
+
 Nothing is sent by default: the tool only prints a cost estimate. ``--submit``
 reserves the worst possible cost of each request in a ledger shared by every
 run and refuses to go over ``--max-usd`` or over the monthly API credit of the
@@ -42,6 +45,9 @@ from itertools import groupby
 from pathlib import Path
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import claude_position_review as review
+
 ROOT = Path(__file__).resolve().parents[2]
 FIXTURES = ROOT / "content/fixtures"
 CATALOGUE_NAME = "13_connected_catalogue.json"
@@ -55,8 +61,12 @@ DATA = (
 MODEL = "claude-sonnet-5-6"
 EFFORTS = ("low", "medium")
 PHASES = ("descriptions", "positions")
+REVIEW = "review"
 MAX_ATTEMPTS = 3
 MAX_OUTPUT_TOKENS = {"descriptions": 10_000, "positions": 48_000}
+# A review answers a known number of rows, so its room depends on them.
+REVIEW_BASE_TOKENS = 8_000
+REVIEW_TOKENS_PER_ROW = 250
 OUTPUT_TOKENS_CAP = 96_000
 # The API accepts 256 MB per batch; stay below it because the size is measured before encoding.
 MAX_BATCH_BYTES = 180_000_000
@@ -314,7 +324,8 @@ def is_living(entity: dict, documents: list[Document]) -> bool:
         return False
     for document in documents:
         if document.publisher == "Wikipedia" and "es.wikipedia" in document.url:
-            opening = document.text[:400]
+            # Wikipedia leaves zero-width spaces next to the dates.
+            opening = re.sub("[\u200b\u2060\ufeff]", "", document.text[:400])
             first = re.search(r"\b\d{4}\b", opening)
             dates = LIFESPAN.match(opening, first.start()) if first else None
             if dates and 20 <= int(dates[2]) - int(dates[1]) <= 110:
@@ -379,6 +390,8 @@ def axis_catalogue(axes: list[dict]) -> str:
 
 
 def system_prompt(phase: str, axes: list[dict] | None = None) -> str:
+    if phase == REVIEW:
+        return review.RULES
     if phase == "descriptions":
         return f"{COMMON_RULES}\n\n{DESCRIPTION_RULES}"
     return (
@@ -418,6 +431,8 @@ def _object(properties: dict) -> dict:
 
 
 def output_schema(phase: str) -> dict:
+    if phase == REVIEW:
+        return review.output_schema()
     text = {"type": "string"}
     if phase == "descriptions":
         optional = {"anyOf": [{"type": "string"}, {"type": "null"}]}
@@ -462,6 +477,8 @@ class Task:
     # Axis number in the prompt -> axis uuid.
     axes: dict[int, str] = field(default_factory=dict)
     chunk: int = 0
+    # Review only: axis uuid -> proposed value and fingerprint of the proposal.
+    proposals: dict[str, dict] = field(default_factory=dict)
 
     @property
     def owner(self) -> str:
@@ -471,7 +488,7 @@ class Task:
     def key(self) -> str:
         """Stable identifier: it changes only when the prompt itself changes."""
         digest = hashlib.sha256(f"{self.system}\0{self.user}".encode()).hexdigest()[:10]
-        prefix = "d" if self.phase == "descriptions" else f"p{self.chunk}"
+        prefix = {"descriptions": "d", REVIEW: "r"}.get(self.phase, f"p{self.chunk}")
         return f"{prefix}-{self.owner}-{digest}"
 
 
@@ -578,6 +595,66 @@ def build_tasks(
     return tasks, skipped
 
 
+def positions_to_review(
+    run: Run, catalogue: dict
+) -> Iterator[tuple[Task, dict[str, tuple[dict, list[str]]]]]:
+    """Profiles of a run with the rows that need a second reading, and why."""
+    profiles = {row["uuid"]: row for row in catalogue["profiles"]}
+    tasks: dict[str, Task] = {}
+    found: dict[str, dict[str, tuple[dict, list[str]]]] = defaultdict(dict)
+    for key, result in run.keyed_results():
+        if result["phase"] != "positions" or result["profile_uuid"] not in profiles:
+            continue
+        uuid = result["profile_uuid"]
+        task = tasks.setdefault(uuid, run.load_task(key))
+        living = is_living(task.entity, task.documents)
+        old = {row["axis_uuid"]: row for row in profiles[uuid]["positions"]}
+        for axis, row in result["axes"].items():
+            reasons = review.review_reasons(row, old.get(axis), living)
+            if reasons:
+                found[uuid][axis] = (row, reasons)
+    for uuid, rows in found.items():
+        yield tasks[uuid], rows
+
+
+def build_review_tasks(
+    run: Run, catalogue: dict, axes: list[dict], only: set[str] | None = None
+) -> list[Task]:
+    """One request per profile, with the same documents the first reading used."""
+    profiles = {row["uuid"]: row for row in catalogue["profiles"]}
+    tasks = []
+    for source, selected in positions_to_review(run, catalogue):
+        if only and source.entity["uuid"] not in only:
+            continue
+        rows = [(axis, selected[axis["uuid"]][0]) for axis in axes if axis["uuid"] in selected]
+        prompt = user_prompt(source.entity, profiles[source.owner], source.documents)
+        tasks.append(
+            Task(
+                REVIEW,
+                source.entity,
+                source.documents,
+                system_prompt(REVIEW),
+                f"{prompt}\n{review.proposals_prompt(rows)}",
+                source.profile_uuid,
+                {axis["number"]: axis["uuid"] for axis, _ in rows},
+                proposals={
+                    axis["uuid"]: {"value": row["value"], "fingerprint": review.fingerprint(row)}
+                    for axis, row in rows
+                },
+            )
+        )
+    return tasks
+
+
+def missing_reviews(run: Run, catalogue: dict) -> int:
+    verdicts = review.verdicts_by_axis(run.results())
+    return sum(
+        review.verdict_for(row, verdicts.get((task.owner, axis))) is None
+        for task, rows in positions_to_review(run, catalogue)
+        for axis, (row, _) in rows.items()
+    )
+
+
 def request_params(task: Task, effort: str, ttl: str, max_tokens: int) -> dict:
     """Message parameters. Batches accept neither ``stream`` nor ``fallbacks``."""
     return {
@@ -620,14 +697,22 @@ SCENARIOS = (
         0.06,
         0.95,
         1 - TOKEN_MARGIN,
-        {"descriptions": {"low": 200, "medium": 500}, "positions": {"low": 800, "medium": 2000}},
+        {
+            "descriptions": {"low": 200, "medium": 500},
+            "positions": {"low": 800, "medium": 2000},
+            "review": {"low": 500, "medium": 1200},
+        },
     ),
     Assumptions(
         "Central",
         0.10,
         0.80,
         1.0,
-        {"descriptions": {"low": 400, "medium": 1000}, "positions": {"low": 1700, "medium": 4500}},
+        {
+            "descriptions": {"low": 400, "medium": 1000},
+            "positions": {"low": 1700, "medium": 4500},
+            "review": {"low": 1000, "medium": 2500},
+        },
     ),
     Assumptions(
         "Alto",
@@ -637,12 +722,14 @@ SCENARIOS = (
         {
             "descriptions": {"low": 1200, "medium": 3000},
             "positions": {"low": 4000, "medium": 10000},
+            "review": {"low": 2500, "medium": 6000},
         },
     ),
 )
 
 # Expected size of one answered row: two short reasons, 1.2 quotes and JSON keys.
 ROW_TOKENS = 210 / CHARS_PER_TOKEN_ES + 200 / CHARS_PER_TOKEN_EN + 145 / CHARS_PER_TOKEN_ES + 62
+REVIEW_ROW_TOKENS = 170 / CHARS_PER_TOKEN_ES + 60
 DESCRIPTION_TOKENS = 2350 / CHARS_PER_TOKEN_ES + 2250 / CHARS_PER_TOKEN_EN + 90
 
 
@@ -653,6 +740,8 @@ def schema_size(phase: str) -> int:
 def task_output_tokens(task: Task, supported: float) -> float:
     if task.phase == "descriptions":
         return DESCRIPTION_TOKENS
+    if task.phase == REVIEW:
+        return len(task.axes) * REVIEW_ROW_TOKENS + 20
     count = len(task.axes)
     return count * supported * ROW_TOKENS + count * (1 - supported) * 2.5 + 30
 
@@ -892,8 +981,12 @@ def validate_descriptions(task: Task, data: dict) -> dict:
 def validate_answer(task: Task, data: Any) -> dict:
     check = validate_positions if task.phase == "positions" else validate_descriptions
     try:
+        if task.phase == REVIEW:
+            return review.validate(task.axes, task.proposals, data)
         return check(task, data)
-    except (KeyError, TypeError, AttributeError) as error:
+    except InvalidAnswerError:
+        raise
+    except (KeyError, TypeError, AttributeError, ValueError) as error:
         raise InvalidAnswerError(f"unexpected structure: {error!r}") from error
 
 
@@ -955,16 +1048,20 @@ class Run:
         data["axes"] = {int(number): uuid for number, uuid in data["axes"].items()}
         return Task(**data)
 
+    def keyed_results(self) -> Iterator[tuple[str, dict]]:
+        for key, row in sorted(self.state["requests"].items()):
+            if row["status"] == "ok":
+                yield key, load_json(self.result_path(key))
+
     def results(self) -> list[dict]:
-        return [
-            load_json(self.result_path(key))
-            for key, row in sorted(self.state["requests"].items())
-            if row["status"] == "ok"
-        ]
+        return [result for _, result in self.keyed_results()]
 
 
 def output_limit(run: Run, task: Task) -> int:
-    limit = MAX_OUTPUT_TOKENS[task.phase]
+    if task.phase == REVIEW:
+        limit = REVIEW_BASE_TOKENS + REVIEW_TOKENS_PER_ROW * len(task.axes)
+    else:
+        limit = MAX_OUTPUT_TOKENS[task.phase]
     if (run.state["requests"].get(task.key) or {}).get("reason") == "max_tokens":
         return min(OUTPUT_TOKENS_CAP, limit * 2)
     return limit
@@ -1393,6 +1490,7 @@ def apply_run(
     *,
     unsupported: str | None,
     in_place: bool = False,
+    allow_unreviewed: bool = False,
     today: str | None = None,
 ) -> dict[str, int]:
     """Write both fixtures and a change log. In place, the originals are kept first."""
@@ -1401,12 +1499,18 @@ def apply_run(
     if any(result["phase"] == "positions" for result in results) and unsupported is None:
         raise SystemExit("Indica --unsupported no_evidence o --unsupported estimate.")
     catalogue = load_json(fixtures / CATALOGUE_NAME)
+    missing = 0 if allow_unreviewed else missing_reviews(run, catalogue)
+    if missing:
+        raise SystemExit(
+            f"Faltan {missing} verificaciones obligatorias: ejecuta la fase review o usa "
+            "--allow-unreviewed. No se ha escrito nada."
+        )
     justifications = load_json(fixtures / JUSTIFICATIONS_NAME)
     described = apply_descriptions(catalogue, results, today)
     positioned = apply_positions(
         catalogue,
         justifications,
-        results,
+        list(review.reviewed_results(results)),
         load_axes(fixtures),
         unsupported=unsupported or "no_evidence",
         version=f"{MODEL}-{run.folder.name}",
@@ -1455,6 +1559,50 @@ def _score(position: dict | None) -> str:
     return position["status"] if value is None else f"{value:+d}"
 
 
+def _verdict(verdict: dict | None) -> str:
+    if not verdict:
+        return "sin verificar"
+    value = f" a {verdict['value']:+d}" if verdict["verdict"] == "adjust" else ""
+    return f"{verdict['verdict']}{value}: {verdict['reason']}"
+
+
+def _report_reviews(run: Run, catalogue: dict, axes: list[dict]) -> list[str]:
+    """Verdicts by cause of selection, and every rejected value."""
+    verdicts = review.verdicts_by_axis(run.results())
+    labels = {axis["uuid"]: f"{axis['left_es']} ↔ {axis['right_es']}" for axis in axes}
+    columns = (*review.VERDICTS, "sin verificar")
+    table: dict[str, Counter[str]] = defaultdict(Counter)
+    problems: Counter[str] = Counter()
+    rejected = []
+    for task, rows in positions_to_review(run, catalogue):
+        for axis, (row, reasons) in rows.items():
+            verdict = review.verdict_for(row, verdicts.get((task.owner, axis)))
+            state = verdict["verdict"] if verdict else "sin verificar"
+            for name in (*reasons, "Total"):
+                table[name][state] += 1
+            if verdict and state == "reject":
+                problem = review.PROBLEMS[verdict["problem"]]
+                problems[problem] += 1
+                cells = (
+                    task.entity["name_es"],
+                    labels[axis],
+                    _score(row),
+                    problem,
+                    verdict["reason"],
+                )
+                rejected.append("| " + " | ".join(map(_cell, cells)) + " |")
+    lines = ["## Verificación de posiciones", "", "| Causa | " + " | ".join(columns) + " |"]
+    lines.append("| --- |" + " ---: |" * len(columns))
+    for name in sorted(table, key=lambda name: (name == "Total", name)):
+        counts = " | ".join(str(table[name][column]) for column in columns)
+        lines.append(f"| {name} | {counts} |")
+    if rejected:
+        lines += ["", f"Motivos de rechazo: {dict(problems.most_common())}", "", "### Rechazos", ""]
+        lines += ["| Ficha | Eje | Valor propuesto | Problema | Motivo |"]
+        lines += ["| --- | --- | ---: | --- | --- |", *sorted(rejected)]
+    return [*lines, ""]
+
+
 def _report_texts(entity: dict, states: dict[str, str], result: dict) -> list[str]:
     lines = []
     for key, label in TEXT_LABELS.items():
@@ -1473,7 +1621,7 @@ def _report_texts(entity: dict, states: dict[str, str], result: dict) -> list[st
 
 
 def _report_positions(
-    profile: dict, rows: dict, results: list[dict], axes: list[dict]
+    profile: dict, rows: dict, results: list[dict], axes: list[dict], verdicts: dict
 ) -> list[str]:
     old = {row["axis_uuid"]: row for row in profile["positions"]}
     before = Counter(provenance(old[uuid]) for uuid in rows if uuid in old)
@@ -1490,8 +1638,8 @@ def _report_positions(
     if len(rows) < len(axes):
         lines += [f"Incompleto: {len(rows)} de {len(axes)} ejes. No se aplicaría todavía.", ""]
     lines += [
-        "| Eje | Antes | Después | Justificación anterior | Justificación nueva | Cita |",
-        "| --- | ---: | ---: | --- | --- | --- |",
+        "| Eje | Antes | Después | Verificación | Justificación anterior | Justificación nueva | Cita |",
+        "| --- | ---: | ---: | --- | --- | --- | --- |",
     ]
     for axis in axes:
         row, _ = rows.get(axis["uuid"], ({}, None))
@@ -1503,6 +1651,7 @@ def _report_positions(
             f"{axis['left_es']} ↔ {axis['right_es']}",
             _score(previous),
             _score(row),
+            _verdict(review.verdict_for(row, verdicts.get((profile["uuid"], axis["uuid"])))),
             (previous or {}).get("justification_es"),
             row["justification_es"],
             quotes,
@@ -1553,6 +1702,8 @@ def build_report(run: Run, catalogue: dict, axes: list[dict]) -> str:
             f"{row['output_tokens']} | {row['usd']:.4f} | {row['usd'] / max(1, row['cobradas']):.4f} |"
         )
     lines += ["", f"**Coste real total: {sum(costs.values()):.4f} USD**", ""]
+    lines += _report_reviews(run, catalogue, axes)
+    verdicts = review.verdicts_by_axis(result for rows in results.values() for result in rows)
     for uuid in sorted(costs, key=lambda uuid: entities[uuid]["name_es"]):
         entity = entities[uuid]
         kind = f"{entity['entity_type']}{', persona viva' if uuid in living else ''}"
@@ -1562,8 +1713,12 @@ def build_report(run: Run, catalogue: dict, axes: list[dict]) -> str:
             if result["phase"] == "descriptions":
                 lines += _report_texts(entity, states[uuid], result)
         for profile_uuid, rows in merge_chunks(results[uuid]).items():
-            own = [row for row in results[uuid] if row["profile_uuid"] == profile_uuid]
-            lines += _report_positions(profiles[profile_uuid], rows, own, axes)
+            own = [
+                row
+                for row in results[uuid]
+                if row["phase"] == "positions" and row["profile_uuid"] == profile_uuid
+            ]
+            lines += _report_positions(profiles[profile_uuid], rows, own, axes, verdicts)
     return "\n".join(lines) + "\n"
 
 
@@ -1580,6 +1735,14 @@ def print_estimate(tasks: list[Task], effort: str, ttl: str) -> None:
             f"| {assumed.label} | {half['requests']} | {half['input_tokens'] / 1e6:.2f} | "
             f"{half['output_tokens'] / 1e6:.2f} | {half['usd']:.2f} USD | {full['usd']:.2f} USD |"
         )
+
+
+def print_review_selection(run: Run, catalogue: dict) -> None:
+    rows = [
+        reasons for _, found in positions_to_review(run, catalogue) for _, reasons in found.values()
+    ]
+    causes = Counter(reason for reasons in rows for reason in reasons)
+    print(f"Posiciones que verificar: {len(rows)}, por {dict(causes)}")
 
 
 def print_status(run: Run, ledger: Ledger, renewal_day: int | None) -> None:
@@ -1608,7 +1771,7 @@ def parser() -> argparse.ArgumentParser:
     mode.add_argument("--adopt-batch", metavar="ID", help="attach a batch after an interruption")
     mode.add_argument("--discard-intent", action="store_true", help="forget an unsent batch")
     cli.add_argument("--run", default="sonnet-5-6", help="run name")
-    cli.add_argument("--phase", choices=(*PHASES, "all"), default="descriptions")
+    cli.add_argument("--phase", choices=(*PHASES, REVIEW, "all"), default="descriptions")
     cli.add_argument("--scope", choices=("weak", "all"), default="weak")
     cli.add_argument("--pilot", type=int, default=0, metavar="N", help="a varied sample of N cards")
     cli.add_argument("--entity", action="append", default=[], metavar="UUID")
@@ -1631,6 +1794,9 @@ def parser() -> argparse.ArgumentParser:
     writing = cli.add_argument_group("apply")
     writing.add_argument("--output", type=Path, help="folder for the applied copy")
     writing.add_argument("--unsupported", choices=("no_evidence", "estimate"))
+    writing.add_argument(
+        "--allow-unreviewed", action="store_true", help="apply without the mandatory reviews"
+    )
     writing.add_argument("--in-place", action="store_true", help="replace the fixtures")
     writing.add_argument("--confirm", metavar="RUN", help="run name, required by --in-place")
     return cli
@@ -1685,7 +1851,12 @@ def main(argv: list[str] | None = None) -> int:
         if not args.in_place and output.resolve() == FIXTURES.resolve():
             cli.error("para escribir en los fixtures usa --in-place --confirm")
         counts = apply_run(
-            run, FIXTURES, output, unsupported=args.unsupported, in_place=args.in_place
+            run,
+            FIXTURES,
+            output,
+            unsupported=args.unsupported,
+            in_place=args.in_place,
+            allow_unreviewed=args.allow_unreviewed,
         )
         print(f"Escrito en {FIXTURES if args.in_place else output}: {counts}")
         return 0
@@ -1699,15 +1870,20 @@ def main(argv: list[str] | None = None) -> int:
         path.write_text(text, encoding="utf-8")
         print(path)
         return 0
-    tasks, skipped = build_tasks(
-        catalogue,
-        axes,
-        PHASES if args.phase == "all" else (args.phase,),
-        scope=args.scope,
-        pilot=args.pilot,
-        only=set(args.entity) or None,
-        axes_per_request=args.axes_per_request,
-    )
+    only = set(args.entity) or None
+    skipped: list[dict] = []
+    if args.phase == REVIEW:
+        tasks = build_review_tasks(run, catalogue, axes, only)
+    else:
+        tasks, skipped = build_tasks(
+            catalogue,
+            axes,
+            PHASES if args.phase == "all" else (args.phase,),
+            scope=args.scope,
+            pilot=args.pilot,
+            only=only,
+            axes_per_request=args.axes_per_request,
+        )
     if args.submit:
         batches = submit(
             make_client(),
@@ -1735,6 +1911,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"- {task.entity['name_es']} ({task.entity['entity_type']}{living})")
     print_estimate(pending, args.effort, args.cache_ttl)
     ceiling = sum(worst_cost(task, args.cache_ttl, output_limit(run, task)) for task in pending)
+    if args.phase == REVIEW:
+        print_review_selection(run, catalogue)
     print(f"Coste máximo posible, el que se reserva al enviar: {ceiling:.2f} USD")
     return 0
 

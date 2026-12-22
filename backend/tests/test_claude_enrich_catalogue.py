@@ -75,6 +75,20 @@ def answer(*rows: dict, no_evidence=(2, 3), not_applicable=()) -> dict:
     }
 
 
+def verdict(**values) -> dict:
+    return {
+        "axis": 1,
+        "supported_side": "left",
+        "problem": "none",
+        "reason": "Las leyes citadas muestran esa política durante todo el periodo.",
+        "verdict": "keep",
+        "value": None,
+        "margin_left": None,
+        "margin_right": None,
+        **values,
+    }
+
+
 def descriptions(**values) -> dict:
     data = {}
     for key, (low, high) in enrich.DESCRIPTION_LENGTHS.items():
@@ -389,6 +403,53 @@ class PositionValidationTests(unittest.TestCase):
         self.assertEqual(result["axes"]["axis-1"], {"status": "no_evidence"})
 
 
+class ReviewTests(unittest.TestCase):
+    def judge(self, proposed: int = -60, **values) -> dict:
+        task = make_task("review")
+        task.profile_uuid, task.axes = "p1", {1: "axis-1"}
+        task.proposals = {"axis-1": {"value": proposed, "fingerprint": "f"}}
+        data = {"reviews": [verdict(**values)]}
+        return enrich.validate_answer(task, data)["reviews"]["axis-1"]
+
+    def test_only_risky_values_are_reviewed(self):
+        def reasons(new: int, old: int | None, living: bool = False, basis: str = "explicit"):
+            row = {**answer_row(value=new, basis=basis), "status": "numeric"}
+            return enrich.review.review_reasons(row, {"value": old}, living)
+
+        self.assertEqual(reasons(-60, -20), [])
+        self.assertEqual(reasons(-60, 10), [])
+        self.assertEqual(reasons(-60, None), [])
+        self.assertEqual(reasons(-60, 11), ["cambio de lado"])
+        self.assertEqual(reasons(-60, -20, living=True), ["persona viva"])
+        self.assertEqual(reasons(-60, -20, basis="inferred"), ["deducción"])
+
+    def test_answers_that_contradict_themselves_are_rejected(self):
+        inverted = self.judge(supported_side="right")
+        self.assertEqual((inverted["verdict"], inverted["problem"]), ("reject", "inverted_poles"))
+        self.assertEqual(self.judge(supported_side="none")["verdict"], "reject")
+        flipped = {"verdict": "adjust", "value": 40, "margin_left": 5, "margin_right": 5}
+        self.assertEqual(self.judge(**flipped)["verdict"], "reject")
+
+    def test_central_values_have_no_opposite_side(self):
+        self.assertEqual(self.judge(proposed=5, supported_side="left")["verdict"], "keep")
+
+    def test_incomplete_answers_are_repeated(self):
+        for values in (
+            {"axis": 2},
+            {"reason": "Sí."},
+            {"verdict": "adjust"},
+            {"verdict": "adjust", "value": -30, "margin_left": 90, "margin_right": 5},
+        ):
+            with self.subTest(values), self.assertRaises(enrich.InvalidAnswerError):
+                self.judge(**values)
+
+    def test_verdict_does_not_survive_a_change_of_the_proposal(self):
+        row = {**answer_row(), "status": "numeric"}
+        judged = {"verdict": "keep", "fingerprint": enrich.review.fingerprint(row)}
+        self.assertEqual(enrich.review.verdict_for(row, judged), judged)
+        self.assertIsNone(enrich.review.verdict_for({**row, "value": -61}, judged))
+
+
 class DescriptionValidationTests(unittest.TestCase):
     def validate(self, **values) -> dict:
         return enrich.validate_answer(make_task("descriptions"), descriptions(**values))
@@ -426,6 +487,10 @@ class LivingPersonTests(unittest.TestCase):
         self.assertTrue(self.living("Nombre (Lugo, 25 de mayo de 1932) gobernó en 1960-1995"))
         self.assertTrue(self.living("Nombre es un político."))
 
+    def test_invisible_characters_do_not_hide_the_death_date(self):
+        opening = "Nombre \u200b (Lima, 26 de julio de 1938 \u200b-Lima, 11 de septiembre de 2024)"
+        self.assertFalse(self.living(opening))
+
 
 class ApplyTests(WorkspaceCase):
     """Uses one real profile, copied to a small set of fixtures."""
@@ -451,14 +516,14 @@ class ApplyTests(WorkspaceCase):
         enrich.write_json(cls.catalogue_path, small)
         enrich.write_json(cls.fixtures / enrich.JUSTIFICATIONS_NAME, {"profiles": []})
 
-    def store(self, *phases: str, axes: list[dict] | None = None) -> None:
+    def store(self, *phases: str, axes: list[dict] | None = None, **row) -> None:
         for phase in phases:
             task = make_task(phase, owner=self.profile["uuid"])
             task.entity = self.entity
             if phase == "positions":
                 task.axes = {axis["number"]: axis["uuid"] for axis in axes or self.axes}
                 numbers = list(task.axes)
-                data = answer(answer_row(axis=numbers[0]), no_evidence=numbers[1:])
+                data = answer(answer_row(axis=numbers[0], **row), no_evidence=numbers[1:])
             else:
                 data = descriptions()
             self.submit([task])
@@ -527,6 +592,52 @@ class ApplyTests(WorkspaceCase):
         backup = next(self.run_state.folder.glob("backup-*")) / enrich.CATALOGUE_NAME
         self.assertEqual(backup.read_bytes(), self.catalogue_path.read_bytes())
         self.assertNotEqual((fixtures / enrich.CATALOGUE_NAME).read_bytes(), backup.read_bytes())
+
+    def review(self, **values) -> None:
+        """Judge the only value of the stored profile, marked as a deduction."""
+        catalogue = enrich.load_json(self.catalogue_path)
+        tasks = enrich.build_review_tasks(self.reload(), catalogue, self.axes)
+        self.submit(tasks)
+        for task in tasks:
+            rows = [verdict(axis=number, **values) for number in task.axes]
+            self.batches.answers[task.key] = succeeded({"reviews": rows})
+        self.collect()
+        self.reload()
+
+    def test_values_that_need_a_review_block_the_application(self):
+        self.store("positions", basis="inferred")
+        with self.assertRaisesRegex(SystemExit, "Faltan 1 verificaciones"):
+            self.apply(unsupported="no_evidence")
+        rows = self.positions(self.apply(unsupported="no_evidence", allow_unreviewed=True)[0])
+        self.assertEqual(rows[self.axes[0]["uuid"]]["value"], -60)
+
+    def test_verdicts_reach_the_applied_copy_and_the_report(self):
+        adjusted = {"verdict": "adjust", "value": -30, "margin_left": 20, "margin_right": 25}
+        rejected = {"verdict": "reject", "problem": "isolated_episode"}
+        for values, expected in (({}, -60), (adjusted, -30), (rejected, None)):
+            with self.subTest(values):
+                self.run_state = enrich.Run(self.folder / "runs" / f"caso{expected}")
+                self.store("positions", basis="inferred")
+                self.review(**values)
+                rows = self.positions(self.apply(unsupported="no_evidence")[0])
+                self.assertEqual(rows[self.axes[0]["uuid"]]["value"], expected)
+                report = enrich.build_report(
+                    self.run_state, enrich.load_json(self.catalogue_path), self.axes
+                )
+                self.assertIn(verdict()["reason"], report)
+                self.assertEqual("### Rechazos" in report, expected is None)
+
+    def test_reviewer_is_not_told_about_the_old_value(self):
+        self.store("positions", basis="inferred")
+        catalogue = enrich.load_json(self.catalogue_path)
+        old = self.positions(catalogue)[self.axes[0]["uuid"]]
+        task = enrich.build_review_tasks(self.run_state, catalogue, self.axes)[0]
+        prompt = f"{task.system}\n{task.user}"
+        self.assertIn(QUOTE, prompt)
+        self.assertIn(TEXT[:200], prompt)
+        self.assertNotIn(old["justification_es"], prompt)
+        for word in ("anterior", "antiguo", "deducción", "inferred", "cambio de lado"):
+            self.assertNotIn(word, prompt)
 
     def test_report_shows_both_versions_and_the_real_cost(self):
         self.store("descriptions", "positions")
