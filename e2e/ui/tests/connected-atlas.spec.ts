@@ -247,7 +247,8 @@ for (const [locale, quickView, atlas, chooseStage, firstStage] of [
     await page.getByRole("searchbox").fill("Margaret Thatcher");
     await searchResponse;
 
-    const card = page.getByRole("button", { name: quickView, exact: true });
+    const open = page.getByRole("button", { name: quickView, exact: true });
+    const card = page.getByRole("article").filter({ has: open });
     await expect(card).toBeVisible();
     await expect(
       card.getByRole("link", {
@@ -263,7 +264,7 @@ for (const [locale, quickView, atlas, chooseStage, firstStage] of [
     ).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(card.getByRole("menu")).toHaveCount(0);
-    await card.click();
+    await open.click();
 
     const dialog = page.getByRole("dialog");
     await expect(dialog).toBeVisible();
@@ -281,10 +282,7 @@ for (const [locale, quickView, atlas, chooseStage, firstStage] of [
       dialog.getByRole("link", {
         name: locale === "es" ? "Ficha" : "Entry",
       }),
-    ).toHaveAttribute(
-      "href",
-      `/${locale}/entities/81b2569c34a557b49aeb70f6790b15d8`,
-    );
+    ).toHaveAttribute("href", `/${locale}/entities/margaret-thatcher`);
 
     await dialog.getByRole("button", { name: atlas, exact: true }).click();
     const menu = dialog.getByRole("menu", { name: chooseStage });

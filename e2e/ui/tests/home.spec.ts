@@ -41,8 +41,8 @@ for (const locale of ["es", "en"]) {
       await expect(
         page
           .getByTestId("home-cta")
-          .getByRole("link", { name: /Start Now|Comenzar ahora/ }),
-      ).toHaveAttribute("href", `/${locale}/atlas`);
+          .getByRole("link", { name: /Take the test|Hacer el test/ }),
+      ).toHaveAttribute("href", `/${locale}/test`);
 
       expect(
         await page.evaluate(
@@ -70,6 +70,6 @@ test("home CTA remains available with an authenticated persisted session", async
 
   await expect(page.getByTestId("home-cta")).toBeVisible();
   await expect(
-    page.getByTestId("home-cta").getByRole("link", { name: "Comenzar ahora" }),
-  ).toHaveAttribute("href", "/es/atlas");
+    page.getByTestId("home-cta").getByRole("link", { name: "Hacer el test" }),
+  ).toHaveAttribute("href", "/es/test");
 });

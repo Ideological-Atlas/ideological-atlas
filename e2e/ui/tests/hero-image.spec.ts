@@ -174,6 +174,6 @@ test("atlas keeps its illustration when WebGL is unavailable", async ({
     page.getByRole("button", { name: "Página siguiente" }),
   ).toBeDisabled();
   await expect(
-    page.getByRole("link", { name: "Comenzar ahora" }),
+    page.getByRole("link", { name: "Hacer el test rápido" }),
   ).toBeVisible();
 });
