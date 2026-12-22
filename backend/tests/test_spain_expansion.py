@@ -84,10 +84,14 @@ class SpainCatalogueTest(unittest.TestCase):
                 continue
             self.assertGreaterEqual(len(profile["positions"]), 270)
             for position in profile["positions"]:
-                self.assertEqual(position["status"], "numeric")
-                self.assertIsNotNone(position.get("value"))
                 self.assertTrue(position.get("justification_es"), position["axis_uuid"])
                 self.assertTrue(position.get("justification_en"), position["axis_uuid"])
+                # A question that makes no sense for the entity must not get an invented value.
+                if position["status"] == "not_applicable":
+                    self.assertIsNone(position.get("value"))
+                    continue
+                self.assertEqual(position["status"], "numeric")
+                self.assertIsNotNone(position.get("value"))
                 sources = position.get("source_ids") or []
                 self.assertTrue(sources, f"{item['name_es']} {position['axis_uuid']}")
                 for source_id in sources:
