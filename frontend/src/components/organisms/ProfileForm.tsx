@@ -1,44 +1,61 @@
 'use client';
 
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { useTranslations, useLocale } from 'next-intl';
+import { toast } from 'sonner';
+import { AnswersSyncNotice } from '@/components/molecules/AnswersSyncNotice';
+import { createSnapshot } from '@/hooks/features/atlas/useShareResult';
+import { ApiError } from '@/lib/client/core/ApiError';
 import { useProfile } from '@/hooks/useProfile';
 import { Button } from '@/components/atoms/Button';
-import { Dropdown } from '@/components/atoms/Dropdown';
 import { Label } from '@/components/atoms/Label';
 import { AppearanceEnum } from '@/lib/client/models/AppearanceEnum';
-import Link from 'next/link';
 import { ProfilePublicSection } from './profile/ProfilePublicSection';
+import { ProfileDataSection } from './profile/ProfileDataSection';
 import { ProfileSecuritySection } from './profile/ProfileSecuritySection';
+
+const selectClass =
+  'border-border bg-secondary/50 focus-visible:ring-primary h-12 w-full rounded-lg border px-4 text-sm font-semibold focus-visible:ring-2 focus-visible:outline-none';
 
 export function ProfileForm() {
   const t = useTranslations('Profile');
   const tCommon = useTranslations('Common');
+  const tShare = useTranslations('Share');
   const locale = useLocale();
-  const { form, onSubmit, isLoading, isSuccess, user } = useProfile();
+  const { form, onSubmit, onReset, isLoading, isDirty, isSuccess, user } = useProfile();
+  const router = useRouter();
+  const [opening, setOpening] = useState(false);
   const {
     register,
-    watch,
-    setValue,
     formState: { errors },
   } = form;
-
-  const currentAppearance = watch('appearance') || AppearanceEnum.AUTO;
-  const currentLang = watch('preferred_language') || 'es';
-  const isPublic = watch('is_public');
 
   if (!user) return null;
 
   const menuItems = [
     { id: 'public-profile', icon: 'person', label: t('public_profile') },
     { id: 'preferences', icon: 'tune', label: t('preferences_title') },
-    { id: 'security', icon: 'shield', label: t('security_title') },
     { id: 'privacy', icon: 'visibility', label: t('privacy_title') },
+    { id: 'security', icon: 'shield', label: t('security_title') },
+    { id: 'data', icon: 'database', label: t('data_title') },
   ];
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  /** The public page shows a fixed copy of the answers, so a fresh one is made first. */
+  const openPublicProfile = async () => {
+    setOpening(true);
+    try {
+      router.push(`/${locale}/answers/${await createSnapshot()}`);
+    } catch (error) {
+      if (!(error instanceof ApiError)) toast.error(tShare('failed'));
+      setOpening(false);
     }
   };
 
@@ -57,23 +74,21 @@ export function ProfileForm() {
             </div>
           </div>
           <div className="min-w-0 flex-1">
-            <h1 className="text-foreground truncate text-2xl font-bold">{user.username}</h1>
+            <p className="text-foreground truncate text-2xl font-bold">{user.username}</p>
             <p className="text-muted-foreground mt-1 max-w-xl text-sm leading-relaxed break-words">{displayBio}</p>
           </div>
         </div>
-        <Link href={`/${locale}/answers/${user.uuid}`} className="shrink-0">
-          <Button variant="primary" className="shadow-primary/20 shadow-lg">
-            {t('view_public_profile')}
-          </Button>
-        </Link>
+        <Button className="shadow-primary/20 shrink-0 shadow-lg" onClick={openPublicProfile} isLoading={opening}>
+          {t('view_public_profile')}
+        </Button>
       </div>
 
       <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
         <aside className="space-y-6 lg:sticky lg:top-24 lg:col-span-3">
           <div>
-            <h3 className="text-muted-foreground mb-3 px-2 text-xs font-bold tracking-wider uppercase">
+            <h2 className="text-muted-foreground mb-3 px-2 text-xs font-bold tracking-wider uppercase">
               {t('menu_configuration')}
-            </h3>
+            </h2>
             <nav className="flex flex-col gap-1">
               {menuItems.map(item => (
                 <button
@@ -92,7 +107,8 @@ export function ProfileForm() {
           </div>
         </aside>
 
-        <main className="lg:col-span-9">
+        <div className="space-y-8 lg:col-span-9">
+          <AnswersSyncNotice />
           <form onSubmit={onSubmit} className="space-y-8">
             <ProfilePublicSection register={register} errors={errors} />
 
@@ -106,27 +122,24 @@ export function ProfileForm() {
               </div>
               <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                 <div className="space-y-2">
-                  <Label>{t('language_label')}</Label>
-                  <Dropdown
-                    value={currentLang}
-                    options={['es', 'en']}
-                    onChange={val => setValue('preferred_language', val, { shouldDirty: true })}
-                    label={t('language_select')}
-                  />
+                  <Label htmlFor="preferred_language">{t('language_label')}</Label>
+                  <select id="preferred_language" {...register('preferred_language')} className={selectClass}>
+                    <option value="es">Español</option>
+                    <option value="en">English</option>
+                  </select>
                 </div>
                 <div className="space-y-2">
-                  <Label>{t('appearance_label')}</Label>
-                  <Dropdown
-                    value={currentAppearance}
-                    options={Object.values(AppearanceEnum)}
-                    onChange={val => setValue('appearance', val as AppearanceEnum, { shouldDirty: true })}
-                    label={t('theme_select')}
-                  />
+                  <Label htmlFor="appearance">{t('appearance_label')}</Label>
+                  <select id="appearance" {...register('appearance')} className={selectClass}>
+                    {Object.values(AppearanceEnum).map(option => (
+                      <option key={option} value={option}>
+                        {t(`appearance_${option}`)}
+                      </option>
+                    ))}
+                  </select>
                 </div>
               </div>
             </section>
-
-            <ProfileSecuritySection register={register} errors={errors} user={user} />
 
             <section
               id="privacy"
@@ -136,29 +149,27 @@ export function ProfileForm() {
                 <h2 className="text-foreground text-xl font-bold">{t('privacy_title')}</h2>
                 <p className="text-muted-foreground mt-1 text-sm">{t('privacy_desc')}</p>
               </div>
-              <div className="bg-secondary/10 border-border/50 flex items-center justify-between rounded-xl border p-5">
-                <div className="space-y-1">
-                  <Label className="text-base font-semibold">{t('visibility_label')}</Label>
-                  <p className="text-muted-foreground max-w-[400px] text-xs">{t('visibility_description')}</p>
-                </div>
-                <div className="w-[160px]">
-                  <Dropdown
-                    value={isPublic ? t('public') : t('private')}
-                    options={[t('public'), t('private')]}
-                    onChange={val => setValue('is_public', val === t('public'), { shouldDirty: true })}
-                    align="end"
-                  />
-                </div>
-              </div>
+              <label className="bg-secondary/10 border-border/50 flex cursor-pointer items-start gap-4 rounded-xl border p-5">
+                <input type="checkbox" {...register('is_public')} className="accent-primary mt-1 size-5 shrink-0" />
+                <span className="space-y-1">
+                  <span className="block font-semibold">{t('visibility_public_label')}</span>
+                  <span className="text-muted-foreground block text-sm leading-relaxed">
+                    {t('visibility_description')}
+                  </span>
+                </span>
+              </label>
             </section>
 
-            <div className="bg-card/80 border-border sticky bottom-6 z-20 flex justify-end gap-4 rounded-xl border p-4 shadow-2xl backdrop-blur-md">
-              <Button type="button" variant="ghost" onClick={() => window.location.reload()} disabled={isLoading}>
+            <div
+              className={`bg-card/80 border-border z-20 flex justify-end gap-4 rounded-xl border p-4 backdrop-blur-md ${isDirty ? 'sticky bottom-6 shadow-2xl' : ''}`}
+            >
+              <Button type="button" variant="ghost" onClick={onReset} disabled={isLoading || !isDirty}>
                 {tCommon('cancel')}
               </Button>
               <Button
                 type="submit"
                 size="lg"
+                disabled={!isDirty && !isSuccess}
                 isLoading={isLoading}
                 className={isSuccess ? 'w-[180px] bg-green-600 hover:bg-green-700' : 'w-[180px]'}
               >
@@ -173,7 +184,9 @@ export function ProfileForm() {
               </Button>
             </div>
           </form>
-        </main>
+          <ProfileSecuritySection user={user} />
+          <ProfileDataSection user={user} />
+        </div>
       </div>
     </div>
   );

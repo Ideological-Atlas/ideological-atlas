@@ -30,7 +30,7 @@ export function ProfilePublicSection({ register, errors }: ProfilePublicSectionP
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <div className="col-span-1 space-y-2 md:col-span-2">
-          <Label htmlFor="username">{tAuth('username_label')}</Label>
+          <Label htmlFor="username">{t('username_label')}</Label>
           <div className="group relative">
             <span
               className={clsx(
@@ -42,30 +42,37 @@ export function ProfilePublicSection({ register, errors }: ProfilePublicSectionP
             </span>
             <Input
               id="username"
+              autoComplete="username"
+              maxLength={150}
+              aria-invalid={!!errors.username}
+              aria-describedby={errors.username ? 'username-error' : undefined}
               {...register('username')}
-              className={clsx('pl-8', !errors.username && 'bg-background')}
+              className="pl-8"
               error={!!errors.username}
             />
           </div>
           {errors.username?.message && (
-            <p className="text-destructive mt-1 text-xs font-medium">{getErrorMessage(errors.username.message)}</p>
+            <p id="username-error" className="text-destructive mt-1 text-xs font-medium">
+              {getErrorMessage(errors.username.message)}
+            </p>
           )}
         </div>
 
         <div className="space-y-2">
           <Label htmlFor="first_name">{t('first_name_label')}</Label>
-          <Input id="first_name" {...register('first_name')} className="bg-background" />
+          <Input id="first_name" autoComplete="given-name" maxLength={150} {...register('first_name')} />
         </div>
 
         <div className="space-y-2">
           <Label htmlFor="last_name">{t('last_name_label')}</Label>
-          <Input id="last_name" {...register('last_name')} className="bg-background" />
+          <Input id="last_name" autoComplete="family-name" maxLength={150} {...register('last_name')} />
         </div>
 
         <div className="col-span-1 space-y-2 md:col-span-2">
           <Label htmlFor="bio">{t('bio_label')}</Label>
           <textarea
             id="bio"
+            maxLength={1000}
             className="border-border bg-background ring-offset-background placeholder:text-muted-foreground focus-visible:ring-primary focus-visible:border-primary flex min-h-[120px] w-full resize-y rounded-lg border px-4 py-3 text-sm transition-all focus-visible:ring-1 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
             {...register('bio')}
           />

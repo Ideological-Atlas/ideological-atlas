@@ -52,7 +52,7 @@ export function AnswersSyncNotice({ className }: { className?: string }) {
       )}
     >
       <div className="flex items-start gap-3">
-        <span aria-hidden="true" className="material-symbols-outlined text-amber-700 dark:text-amber-400">
+        <span aria-hidden="true" className="material-symbols-outlined shrink-0 text-amber-700 dark:text-amber-400">
           cloud_off
         </span>
         <div className="text-sm leading-relaxed">

@@ -1,35 +1,30 @@
 import { z } from 'zod';
 import { AppearanceEnum } from '@/lib/client/models/AppearanceEnum';
 
-export const profileSchema = z
+export const profileSchema = z.object({
+  username: z
+    .string()
+    .min(1, 'required')
+    .max(150, 'max_length')
+    .regex(/^[\w.@+-]+$/, 'invalid_username_format'),
+  first_name: z.string().max(150, 'max_length'),
+  last_name: z.string().max(150, 'max_length'),
+  bio: z.string().max(1000, 'max_length'),
+  appearance: z.enum(AppearanceEnum),
+  preferred_language: z.enum(['es', 'en']),
+  is_public: z.boolean(),
+});
+
+export const passwordSchema = z
   .object({
-    username: z
-      .string()
-      .min(1, 'required')
-      .max(150, 'max_length')
-      .regex(/^[a-zA-Z0-9@.+-_]+$/, 'invalid_username_format'),
-    first_name: z.string().optional(),
-    last_name: z.string().optional(),
-    email: z.string().email('invalid_email'),
-    bio: z.string().optional().nullable(),
-    website: z.string().url('invalid_url').optional().or(z.literal('')),
-    appearance: z.nativeEnum(AppearanceEnum).optional(),
-    preferred_language: z.string().optional(),
-    is_public: z.boolean().optional(),
-    new_password: z.string().min(8, 'password_too_short').optional().or(z.literal('')),
-    confirm_password: z.string().optional().or(z.literal('')),
+    current_password: z.string(),
+    new_password: z.string().min(8, 'password_too_short').regex(/[0-9]/, 'password_numeric'),
+    confirm_password: z.string(),
   })
-  .refine(
-    data => {
-      if (data.new_password && data.new_password.length > 0) {
-        return data.new_password === data.confirm_password;
-      }
-      return true;
-    },
-    {
-      message: 'password_mismatch',
-      path: ['confirm_password'],
-    },
-  );
+  .refine(data => data.new_password === data.confirm_password, {
+    message: 'password_mismatch',
+    path: ['confirm_password'],
+  });
 
 export type ProfileSchema = z.infer<typeof profileSchema>;
+export type PasswordSchema = z.infer<typeof passwordSchema>;
