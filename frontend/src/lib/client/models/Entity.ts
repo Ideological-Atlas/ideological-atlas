@@ -32,6 +32,7 @@ export type Entity = {
   source_ids?: Array<string>;
   editorial_note?: string;
   redirect_uuid?: string | null;
+  former_slugs?: Array<string>;
 };
 export namespace Entity {
   export enum entity_type {

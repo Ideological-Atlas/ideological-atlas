@@ -2,10 +2,10 @@
 /* istanbul ignore file */
 /* tslint:disable */
 /* eslint-disable */
-import type { EntityView } from './EntityView';
+import type { EntityCard } from './EntityCard';
 export type ProfileAffinity = {
   profile_uuid: string;
-  entity: EntityView;
+  entity: EntityCard;
   stage_label: string;
   period_start: number | null;
   period_end: number | null;

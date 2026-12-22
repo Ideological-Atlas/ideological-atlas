@@ -2,6 +2,7 @@
 /* istanbul ignore file */
 /* tslint:disable */
 /* eslint-disable */
+import type { EntitySlugs } from './EntitySlugs';
 import type { Media } from './Media';
 export type EntityView = {
   uuid: string;
@@ -32,6 +33,9 @@ export type EntityView = {
   source_ids?: Array<string>;
   editorial_note?: string;
   redirect_uuid?: string | null;
+  former_slugs?: Array<string>;
+  slug: string;
+  slugs: EntitySlugs;
   name: string;
   description: string;
   image_url?: string | null;

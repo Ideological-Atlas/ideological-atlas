@@ -2,8 +2,8 @@
 /* istanbul ignore file */
 /* tslint:disable */
 
-import type { EntityView } from './EntityView';
+import type { EntityCard } from './EntityCard';
 export type EntityPage = {
   count: number;
-  results: Array<EntityView>;
+  results: Array<EntityCard>;
 };

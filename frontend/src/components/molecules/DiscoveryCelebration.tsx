@@ -70,7 +70,7 @@ export function DiscoveryCelebration({
               <span
                 aria-hidden="true"
                 className="h-8 w-1.5 shrink-0 rounded-full"
-                style={{ backgroundColor: row.entity.color }}
+                style={{ backgroundColor: row.entity.color ?? undefined }}
               />
               <span className="min-w-0">
                 <span className="text-muted-foreground block text-xs">{t(`category_${category}`)}</span>

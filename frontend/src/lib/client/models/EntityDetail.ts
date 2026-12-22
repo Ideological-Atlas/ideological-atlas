@@ -3,12 +3,12 @@
 /* tslint:disable */
 
 import type { EntityView } from './EntityView';
-import type { Profile } from './Profile';
+import type { ProfileSummary } from './ProfileSummary';
 import type { RelatedEntity } from './RelatedEntity';
 import type { Source } from './Source';
 export type EntityDetail = {
   entity: EntityView;
-  profiles: Array<Profile>;
+  profiles: Array<ProfileSummary>;
   relations: Array<RelatedEntity>;
   sources: Array<Source>;
 };

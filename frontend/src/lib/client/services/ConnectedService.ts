@@ -4,12 +4,14 @@
 /* eslint-disable */
 import type { ConnectedCatalogue } from '../models/ConnectedCatalogue';
 import type { DiscoveryAffinityRequest } from '../models/DiscoveryAffinityRequest';
+import type { EntityComparison } from '../models/EntityComparison';
 import type { EntityDetail } from '../models/EntityDetail';
 import type { EntityPage } from '../models/EntityPage';
+import type { EntitySitemapRow } from '../models/EntitySitemapRow';
 import type { Position } from '../models/Position';
-import type { Profile } from '../models/Profile';
 import type { ProfileComparisonResponse } from '../models/ProfileComparisonResponse';
 import type { ProfileDetail } from '../models/ProfileDetail';
+import type { ProfileSummary } from '../models/ProfileSummary';
 import type { RelatedEntity } from '../models/RelatedEntity';
 import type { SectionJustifications } from '../models/SectionJustifications';
 import type { CancelablePromise } from '../core/CancelablePromise';
@@ -95,6 +97,35 @@ export class ConnectedService {
     });
   }
   /**
+   * Entity Sitemap
+   * @returns EntitySitemapRow Successful Response
+   * @throws ApiError
+   */
+  public static entitySitemap(): CancelablePromise<Array<EntitySitemapRow>> {
+    return __request(OpenAPI, {
+      method: 'GET',
+      url: '/api/entities/sitemap/',
+    });
+  }
+  /**
+   * Entity Comparison
+   * @returns EntityComparison Successful Response
+   * @throws ApiError
+   */
+  public static entityComparison({ a, b }: { a: string; b: string }): CancelablePromise<EntityComparison> {
+    return __request(OpenAPI, {
+      method: 'GET',
+      url: '/api/entities/compare/{a}/{b}/',
+      path: {
+        a: a,
+        b: b,
+      },
+      errors: {
+        422: `Validation Error`,
+      },
+    });
+  }
+  /**
    * Relationships
    * @returns RelatedEntity Successful Response
    * @throws ApiError
@@ -130,10 +161,11 @@ export class ConnectedService {
   }
   /**
    * Profiles List
-   * @returns Profile Successful Response
+   * Stages of one entity, or a summary of every published stage.
+   * @returns ProfileSummary Successful Response
    * @throws ApiError
    */
-  public static profilesList({ entityUuid }: { entityUuid?: string | null }): CancelablePromise<Array<Profile>> {
+  public static profilesList({ entityUuid }: { entityUuid?: string | null }): CancelablePromise<Array<ProfileSummary>> {
     return __request(OpenAPI, {
       method: 'GET',
       url: '/api/profiles/',
@@ -260,6 +292,10 @@ export class ConnectedService {
   }
   /**
    * Editorial List
+   * Records of a kind. Profiles come without positions or context answers.
+   *
+   * All of them together weigh over 100 MB and Lambda answers at most 6 MB. Read
+   * the single record before editing a profile.
    * @returns any Successful Response
    * @throws ApiError
    */
@@ -276,16 +312,72 @@ export class ConnectedService {
     });
   }
   /**
+   * Editorial Detail
+   * @returns any Successful Response
+   * @throws ApiError
+   */
+  public static connectedEditorialDetail({
+    resource,
+    uuid,
+  }: {
+    resource: string;
+    uuid: string;
+  }): CancelablePromise<Record<string, any>> {
+    return __request(OpenAPI, {
+      method: 'GET',
+      url: '/api/admin/connected/{resource}/{uuid}/',
+      path: {
+        resource: resource,
+        uuid: uuid,
+      },
+      errors: {
+        422: `Validation Error`,
+      },
+    });
+  }
+  /**
    * Editorial Save
+   * Create or edit a record. Whatever the request does not mention keeps its value.
+   * @returns any Successful Response
+   * @throws ApiError
+   */
+  public static connectedEditorialPatch({
+    resource,
+    uuid,
+    requestBody,
+  }: {
+    resource: string;
+    uuid: string;
+    requestBody: Record<string, any>;
+  }): CancelablePromise<Record<string, any>> {
+    return __request(OpenAPI, {
+      method: 'PATCH',
+      url: '/api/admin/connected/{resource}/{uuid}/',
+      path: {
+        resource: resource,
+        uuid: uuid,
+      },
+      body: requestBody,
+      mediaType: 'application/json',
+      errors: {
+        422: `Validation Error`,
+      },
+    });
+  }
+  /**
+   * Editorial Save
+   * Create or edit a record. Whatever the request does not mention keeps its value.
    * @returns any Successful Response
    * @throws ApiError
    */
   public static connectedEditorialSave({
     resource,
     uuid,
+    requestBody,
   }: {
     resource: string;
     uuid: string;
+    requestBody: Record<string, any>;
   }): CancelablePromise<Record<string, any>> {
     return __request(OpenAPI, {
       method: 'PUT',
@@ -294,6 +386,8 @@ export class ConnectedService {
         resource: resource,
         uuid: uuid,
       },
+      body: requestBody,
+      mediaType: 'application/json',
       errors: {
         422: `Validation Error`,
       },
