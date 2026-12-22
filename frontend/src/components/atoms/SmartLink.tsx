@@ -11,7 +11,8 @@ export function Link({ href, onClick, children, onPointerEnter, onFocus, ...prop
   const locale = useLocale();
   const router = useRouter();
   const localizedHref = typeof href === 'string' && href.startsWith('/encyclopedia/') ? `/${locale}${href}` : href;
-  const isDetail = localizedHref.toString().includes('/encyclopedia/');
+  // Long lists of links: they are only prefetched when someone is about to follow one.
+  const isDetail = /\/(encyclopedia|entities|compare)\//.test(localizedHref.toString());
   const prefetchDetail = () => {
     if (isDetail) router.prefetch(localizedHref.toString());
   };

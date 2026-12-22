@@ -1,9 +1,9 @@
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
+import { POLITICAL_TEST_SLUG, toLocale } from '@/lib/seo';
 
 export function CTA() {
   const t = useTranslations('CTA');
-  const tCommon = useTranslations('Common');
   const locale = useLocale();
 
   return (
@@ -20,12 +20,20 @@ export function CTA() {
             <p className="text-muted-foreground mt-4 text-lg leading-relaxed">{t('text')}</p>
           </div>
 
-          <Link
-            href={`/${locale}/atlas`}
-            className="bg-primary text-primary-foreground hover:bg-primary-hover focus-visible:outline-primary inline-flex h-12 w-full items-center justify-center rounded-lg px-8 text-base font-bold whitespace-nowrap shadow-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 lg:w-auto lg:min-w-[190px]"
-          >
-            {tCommon('start_now')}
-          </Link>
+          <div className="flex flex-col items-center gap-4">
+            <Link
+              href={`/${locale}/test`}
+              className="bg-primary text-primary-foreground hover:bg-primary-hover focus-visible:outline-primary inline-flex h-12 w-full items-center justify-center rounded-lg px-8 text-base font-bold whitespace-nowrap shadow-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 lg:w-auto lg:min-w-[190px]"
+            >
+              {t('button')}
+            </Link>
+            <Link
+              href={`/${locale}/${POLITICAL_TEST_SLUG[toLocale(locale)]}`}
+              className="text-primary rounded-sm text-sm font-semibold underline-offset-4 hover:underline"
+            >
+              {t('secondary')}
+            </Link>
+          </div>
         </div>
       </div>
     </section>

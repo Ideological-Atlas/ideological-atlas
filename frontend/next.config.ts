@@ -15,7 +15,16 @@ const serverActionOrigins = [
   `localhost:${process.env.FRONTEND_PORT ?? '3000'}`,
 ].filter((origin): origin is string => Boolean(origin));
 
+const securityHeaders = [
+  { key: 'Strict-Transport-Security', value: 'max-age=31536000' },
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+];
+
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
   distDir: process.env.NEXT_BUILD_DIR || '.next',
   agentRules: false,
   experimental: {
@@ -23,7 +32,13 @@ const nextConfig: NextConfig = {
       allowedOrigins: serverActionOrigins,
     },
   },
+  async headers() {
+    return [{ source: '/:path*', headers: securityHeaders }];
+  },
   images: {
+    // Catalogue images get a new name when they change, so an optimised copy never goes stale.
+    minimumCacheTTL: 31_536_000,
+    dangerouslyAllowLocalIP: process.env.NODE_ENV !== 'production',
     remotePatterns: [
       {
         protocol: 'https',

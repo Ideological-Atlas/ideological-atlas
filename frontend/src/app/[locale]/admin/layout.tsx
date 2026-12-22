@@ -1,6 +1,9 @@
 import { redirect } from 'next/navigation';
 
 import { fetchCurrentUser } from '@/lib/admin/api';
+import { NO_INDEX } from '@/lib/seo';
+
+export const metadata = NO_INDEX;
 
 export default async function AdminLayout({
   children,

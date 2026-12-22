@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Button } from '@/components/atoms/Button';
+import { button } from '@/components/atoms/button-variants';
 import { MagneticBackground } from '@/components/molecules/MagneticBackground';
 import { cn } from '@/lib/utils';
 
@@ -28,11 +28,13 @@ export function HeroSection({ title, subtitle, primaryAction, className }: HeroS
         <p className="text-muted-foreground mx-auto max-w-2xl text-xl">{subtitle}</p>
         <div className="flex justify-center gap-4">
           {primaryAction && (
-            <a href={primaryAction.href} target="_blank" rel="noopener noreferrer">
-              <Button variant="outline" className="gap-2">
-                {primaryAction.icon && <span className="material-symbols-outlined">{primaryAction.icon}</span>}
-                {primaryAction.label}
-              </Button>
+            <a href={primaryAction.href} className={button({ variant: 'outline', className: 'gap-2' })}>
+              {primaryAction.icon && (
+                <span aria-hidden="true" className="material-symbols-outlined">
+                  {primaryAction.icon}
+                </span>
+              )}
+              {primaryAction.label}
             </a>
           )}
         </div>

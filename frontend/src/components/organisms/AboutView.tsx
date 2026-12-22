@@ -5,7 +5,6 @@ import { HeroSection } from '@/components/molecules/HeroSection';
 import { FeatureSplit } from '@/components/molecules/FeatureSplit';
 import { AlgorithmSection } from '@/components/organisms/about/AlgorithmSection';
 import { ContributeSection } from '@/components/organisms/about/ContributeSection';
-import { env } from '@/env';
 import { HERO_IMAGE_SRC } from '@/lib/brand';
 
 export function AboutView() {
@@ -18,9 +17,9 @@ export function AboutView() {
         title={t('hero.title')}
         subtitle={t('hero.subtitle')}
         primaryAction={{
-          label: t('hero.github_btn'),
-          href: env.NEXT_PUBLIC_GITHUB_URL,
-          icon: 'code',
+          label: t('hero.contribute_btn'),
+          href: '#contribute',
+          icon: 'group_add',
         }}
       />
 

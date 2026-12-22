@@ -1,22 +1,17 @@
-import { setRequestLocale } from 'next-intl/server';
-import { getTranslations } from 'next-intl/server';
-import { AboutView } from '@/components/organisms/AboutView';
 import type { Metadata } from 'next';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { AboutView } from '@/components/organisms/AboutView';
+import { pageMetadata } from '@/lib/seo';
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+type Params = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'AboutPage' });
-  return {
-    title: `${t('hero.title')} | Ideological Atlas`,
-    description: t('hero.subtitle'),
-  };
+  return pageMetadata({ locale, path: '/about', title: t('hero.title'), description: t('seo_description') });
 }
 
-export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function AboutPage({ params }: Params) {
   setRequestLocale((await params).locale);
-  return (
-    <div className="bg-background min-h-screen">
-      <AboutView />
-    </div>
-  );
+  return <AboutView />;
 }

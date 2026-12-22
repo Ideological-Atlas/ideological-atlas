@@ -1,7 +1,7 @@
 import { useTranslations } from 'next-intl';
-import { Button } from '@/components/atoms/Button';
+import { button } from '@/components/atoms/button-variants';
+import { SUPPORT_EMAIL } from '@/lib/brand';
 import { InfoGrid } from '@/components/molecules/InfoGrid';
-import { env } from '@/env';
 
 export function ContributeSection() {
   const t = useTranslations('AboutPage');
@@ -16,7 +16,10 @@ export function ContributeSection() {
   ];
 
   return (
-    <section className="bg-primary text-primary-foreground relative overflow-hidden rounded-3xl px-6 py-16 text-center shadow-2xl">
+    <section
+      id="contribute"
+      className="bg-primary text-primary-foreground relative scroll-mt-24 overflow-hidden rounded-3xl px-6 py-16 text-center shadow-2xl"
+    >
       <div
         className="absolute inset-0 opacity-10 mix-blend-soft-light"
         style={{ backgroundImage: "url('/noise.svg')" }}
@@ -27,11 +30,14 @@ export function ContributeSection() {
 
         <InfoGrid items={contributeItems} className="mb-10" />
 
-        <a href={env.NEXT_PUBLIC_GITHUB_URL} target="_blank" rel="noopener noreferrer">
-          <Button variant="secondary" size="lg" className="font-bold shadow-lg">
-            <span className="material-symbols-outlined mr-2">group_add</span>
-            GitHub Repository
-          </Button>
+        <a
+          href={`mailto:${SUPPORT_EMAIL}`}
+          className={button({ variant: 'secondary', size: 'lg', className: 'gap-2 shadow-lg' })}
+        >
+          <span aria-hidden="true" className="material-symbols-outlined">
+            mail
+          </span>
+          {t('contribute.button')}
         </a>
       </div>
     </section>

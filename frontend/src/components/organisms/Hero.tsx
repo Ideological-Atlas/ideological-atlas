@@ -2,18 +2,15 @@
 
 import { useTranslations, useLocale } from 'next-intl';
 import { motion } from 'framer-motion';
-import { Button } from '@/components/atoms/Button';
+import { button } from '@/components/atoms/button-variants';
 import { Link } from '@/components/atoms/SmartLink';
 import { MagneticBackground } from '@/components/molecules/MagneticBackground';
 import { SectionHeader } from '@/components/molecules/SectionHeader';
 import { InteractiveAtlas } from '@/components/organisms/InteractiveAtlas/InteractiveAtlas';
-import { useSmartRouter } from '@/hooks/useSmartRouter';
 
 export function Hero() {
   const t = useTranslations('Hero');
-  const tCommon = useTranslations('Common');
   const locale = useLocale();
-  const router = useSmartRouter();
 
   return (
     <div className="relative flex flex-1 justify-center overflow-hidden px-5 py-5 md:px-20 xl:px-40">
@@ -39,19 +36,25 @@ export function Hero() {
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="flex flex-wrap justify-center gap-3 lg:justify-start"
               >
-                <Link href={`/${locale}/atlas`}>
-                  <Button variant="primary" className="shadow-primary/20 h-12 px-6 text-base shadow-lg">
-                    {tCommon('start_now')}
-                  </Button>
-                </Link>
-                <Button
-                  variant="outline"
-                  className="h-12 px-6 text-base"
-                  onClick={() => router.push(`/${locale}/encyclopedia`)}
+                <Link
+                  href={`/${locale}/test`}
+                  className={button({ size: 'lg', className: 'shadow-primary/20 px-6 shadow-lg' })}
                 >
-                  {tCommon('explore_ideologies')}
-                </Button>
+                  {t('primary_cta')}
+                </Link>
+                <Link
+                  href={`/${locale}/atlas`}
+                  className={button({ variant: 'outline', size: 'lg', className: 'px-6' })}
+                >
+                  {t('secondary_cta')}
+                </Link>
               </motion.div>
+              <Link
+                href={`/${locale}/encyclopedia`}
+                className="text-primary rounded-sm text-sm font-semibold underline-offset-4 hover:underline"
+              >
+                {t('encyclopedia_link')}
+              </Link>
             </div>
 
             <InteractiveAtlas />

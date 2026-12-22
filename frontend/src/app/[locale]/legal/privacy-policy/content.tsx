@@ -44,7 +44,7 @@ export default function PrivacyPolicyPage() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <LegalSidebar items={sidebarItems} />
 
-          <main className="lg:col-span-9">
+          <div className="lg:col-span-9">
             <motion.div
               variants={headerVariants}
               initial={false}
@@ -69,7 +69,7 @@ export default function PrivacyPolicyPage() {
               <div className="bg-secondary/50 text-muted-foreground flex w-fit items-center gap-2 rounded-md px-3 py-1.5 text-sm">
                 <span className="material-symbols-outlined text-[18px]">schedule</span>
                 <p>
-                  {t('last_updated')}: <span className="text-foreground font-medium">2026-01-23</span>
+                  {t('last_updated')}: <span className="text-foreground font-medium">2026-12-22</span>
                 </p>
               </div>
             </motion.div>
@@ -88,7 +88,7 @@ export default function PrivacyPolicyPage() {
                   {[
                     { icon: 'person', title: t('col_account_title'), description: t('col_account_desc') },
                     { icon: 'psychology', title: t('col_interaction_title'), description: t('col_interaction_desc') },
-                    { icon: 'devices', title: t('col_tech_title'), description: t('col_tech_desc') },
+                    { icon: 'bar_chart', title: t('col_tech_title'), description: t('col_tech_desc') },
                     { icon: 'folder_shared', title: t('col_contrib_title'), description: t('col_contrib_desc') },
                   ].map((item, idx) => (
                     <LegalGridCard key={idx} {...item} />
@@ -171,7 +171,7 @@ export default function PrivacyPolicyPage() {
                         <span className="material-symbols-outlined">mail</span>
                         {t('contact_title')}
                       </h2>
-                      <p className="mb-6 max-w-lg text-blue-50">{t('contact_desc')}</p>
+                      <p className="mb-6 max-w-lg text-white/90">{t('contact_desc')}</p>
                       <div className="flex flex-col gap-2">
                         <a
                           href="mailto:legal@ideologicalatlas.com"
@@ -183,17 +183,18 @@ export default function PrivacyPolicyPage() {
                       </div>
                     </div>
                     <div className="shrink-0">
-                      <a href="mailto:legal@ideologicalatlas.com">
-                        <button className="text-primary rounded-xl bg-white px-6 py-3 font-bold shadow-xl transition-transform hover:-translate-y-1 hover:bg-blue-50 active:translate-y-0">
-                          {t('contact_btn')}
-                        </button>
+                      <a
+                        href="mailto:legal@ideologicalatlas.com"
+                        className="inline-flex rounded-xl bg-white px-6 py-3 font-bold text-green-800 shadow-xl transition-colors hover:bg-green-50 focus-visible:outline-white"
+                      >
+                        {t('contact_btn')}
                       </a>
                     </div>
                   </div>
                 </div>
               </motion.section>
             </motion.div>
-          </main>
+          </div>
         </div>
       </div>
     </div>

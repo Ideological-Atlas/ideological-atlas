@@ -34,11 +34,11 @@ export default function TermsOfUsePage() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <LegalSidebar items={sidebarItems} />
 
-          <main className="lg:col-span-9">
+          <div className="lg:col-span-9">
             <LegalPageHeader
               title={t('title')}
               subtitle={t('subtitle')}
-              lastUpdated={`${t('last_updated')}: 2026-02-05`}
+              lastUpdated={`${t('last_updated')}: 2026-12-22`}
               version={t('version')}
             />
 
@@ -101,9 +101,7 @@ export default function TermsOfUsePage() {
                       </div>
                       <h3 className="text-foreground mb-2 text-lg font-bold">{t('responsible.license_title')}</h3>
                       <p className="text-muted-foreground mb-4 text-sm">{t('responsible.license_desc')}</p>
-                      <div className="bg-secondary/50 border-border rounded border p-3 font-mono text-xs opacity-80">
-                        &quot;{t('responsible.license_quote')}&quot;
-                      </div>
+                      <p className="text-foreground text-sm font-medium">{t('responsible.license_quote')}</p>
                     </div>
                   </div>
                 </div>
@@ -130,7 +128,7 @@ export default function TermsOfUsePage() {
 
               <LegalContactCard />
             </motion.div>
-          </main>
+          </div>
         </div>
       </div>
     </div>
