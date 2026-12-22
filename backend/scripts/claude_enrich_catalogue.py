@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.14"
-# dependencies = ["anthropic>=2.24,<3", "pydantic==2.13.5"]
+# dependencies = ["anthropic>=2.24,<3", "pydantic[email]==2.13.5"]
 # ///
 """Rewrite the connected catalogue with Claude Sonnet 5.6 through the Batch API.
 
@@ -72,7 +72,7 @@ BATCH_DISCOUNT = 0.5
 CYCLE_BUDGET = 100.0
 
 # Characters per token. Input was measured with ``count_tokens`` on the pilot (2.4 to 2.7);
-# output is an assumption until the first batch. Reservations use a more pessimistic ratio.
+# output was calibrated with its results. Reservations use a more pessimistic ratio.
 INPUT_CHARS_PER_TOKEN = 2.5
 CHARS_PER_TOKEN_ES = 2.6
 CHARS_PER_TOKEN_EN = 3.3
@@ -612,29 +612,31 @@ class Assumptions:
     thinking: dict[str, dict[str, int]]
 
 
+# The central row is slightly dearer than the pilot at low effort: 7 % of the axes had evidence
+# and 90 % of the shared input came from the cache. Medium effort has not been measured.
 SCENARIOS = (
     Assumptions(
         "Bajo",
-        0.10,
+        0.06,
         0.95,
         1 - TOKEN_MARGIN,
-        {"descriptions": {"low": 400, "medium": 1200}, "positions": {"low": 1500, "medium": 4000}},
+        {"descriptions": {"low": 200, "medium": 500}, "positions": {"low": 800, "medium": 2000}},
     ),
     Assumptions(
         "Central",
-        0.25,
-        0.70,
+        0.10,
+        0.80,
         1.0,
-        {"descriptions": {"low": 1000, "medium": 2500}, "positions": {"low": 4000, "medium": 9000}},
+        {"descriptions": {"low": 400, "medium": 1000}, "positions": {"low": 1700, "medium": 4500}},
     ),
     Assumptions(
         "Alto",
-        0.45,
-        0.0,
+        0.25,
+        0.40,
         1 + TOKEN_MARGIN,
         {
-            "descriptions": {"low": 2500, "medium": 6000},
-            "positions": {"low": 9000, "medium": 20000},
+            "descriptions": {"low": 1200, "medium": 3000},
+            "positions": {"low": 4000, "medium": 10000},
         },
     ),
 )
@@ -1527,7 +1529,10 @@ def build_report(run: Run, catalogue: dict, axes: list[dict]) -> str:
         if is_living(task.entity, task.documents):
             living.add(uuid)
         costs[uuid] += usd
-        phases[task.phase].update({"peticiones": 1, row["status"]: 1, "usd": usd})
+        billed = int("usd" in row)
+        phases[task.phase].update(
+            {"peticiones": 1, "cobradas": billed, row["status"]: 1, "usd": usd}
+        )
         phases[task.phase].update(row.get("tokens") or {})
         if row["status"] != "ok":
             problems[uuid].append(
@@ -1538,14 +1543,14 @@ def build_report(run: Run, catalogue: dict, axes: list[dict]) -> str:
         "",
         f"Modelo {MODEL}. Coste calculado con el `usage` de cada respuesta y las tarifas de Batch.",
         "",
-        "| Fase | Peticiones | Correctas | Entrada | Caché escrita | Caché leída | Salida | USD | USD por petición |",
+        "| Fase | Peticiones | Correctas | Entrada | Caché escrita | Caché leída | Salida | USD | USD por respuesta |",
         "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
     ]
     for phase, row in sorted(phases.items()):
         lines.append(
             f"| {phase} | {row['peticiones']} | {row['ok']} | {row['input_tokens']} | "
             f"{row['cache_creation_input_tokens']} | {row['cache_read_input_tokens']} | "
-            f"{row['output_tokens']} | {row['usd']:.4f} | {row['usd'] / row['peticiones']:.4f} |"
+            f"{row['output_tokens']} | {row['usd']:.4f} | {row['usd'] / max(1, row['cobradas']):.4f} |"
         )
     lines += ["", f"**Coste real total: {sum(costs.values()):.4f} USD**", ""]
     for uuid in sorted(costs, key=lambda uuid: entities[uuid]["name_es"]):
