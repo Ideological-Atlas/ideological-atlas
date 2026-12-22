@@ -1,3 +1,4 @@
+from collections.abc import Iterator
 from decimal import Decimal
 from functools import lru_cache
 from typing import Any
@@ -177,6 +178,16 @@ class DynamoTable:
                 break
 
         return items
+
+    def iterate(self, pk: str, index_name: str | None = None) -> Iterator[dict[str, Any]]:
+        """Walk a partition page by page, without holding all of it in memory."""
+        start_key: dict[str, Any] | None = None
+        while True:
+            response = self.query(pk=pk, index_name=index_name, exclusive_start_key=start_key)
+            yield from response.get("Items", [])
+            start_key = response.get("LastEvaluatedKey")
+            if not start_key:
+                return
 
     def batch_put(self, items: list[dict[str, Any]]) -> None:
         with self.table.batch_writer() as batch:

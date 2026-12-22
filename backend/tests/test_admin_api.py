@@ -643,11 +643,10 @@ class AdminFullCrudTestCase(BaseTestCase):
         self.assertEqual(response.status_code, 200)
         self.assertTrue(all(entry["entity"] == "tag" for entry in response.json()["results"]))
 
-    def test_admin_ideology_detail_unknown_returns_empty(self) -> None:
+    def test_admin_ideology_detail_unknown_returns_404(self) -> None:
         response = self.client.get(f"/api/admin/ideologies/{'9' * 32}/", headers=self.headers)
 
-        self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.json(), {})
+        self.assertEqual(response.status_code, 404)
 
 
 if __name__ == "__main__":

@@ -2,6 +2,7 @@ import time
 from datetime import date, timedelta
 from typing import Any, Literal
 
+from app.cli.catalogue import build
 from app.core.config import settings
 from app.core.logging import logger
 from app.repositories import users as users_repo
@@ -112,6 +113,8 @@ def handler(event: dict[str, Any], context: Any = None) -> dict[str, Any]:
         return send_verification_reminders()
     if action == "delete_unverified_users":
         return delete_unverified_users()
+    if action == "build_catalogue":
+        return {"status": build()}
     if action == "ses_feedback":
         return handle_ses_feedback(event)
 

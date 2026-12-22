@@ -88,7 +88,7 @@ def personal_answers(
             for item in answers_repo.list_axis_answers(user["uuid"])
         ],
         "conditioners": [
-            answers_repo.serialize_conditioner_answer(item)
+            answers_repo.serialize_conditioner_answer(item, language.code)
             for item in answers_repo.list_conditioner_answers(user["uuid"])
         ],
     }

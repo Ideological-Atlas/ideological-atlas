@@ -280,12 +280,13 @@ class IdeologyApiTestCase(BaseTestCase):
 
         self.seed_connected_catalogue()
         with patch(
-            "app.api.routers.connected.ensure_profiles",
+            "app.api.routers.connected.profile_index",
             side_effect=AssertionError("the whole profile partition must not be read"),
         ):
             detail = self.api().get(f"/api/entities/{IDEOLOGY_UUID}/")
         self.assertEqual(detail.status_code, 200, detail.text)
         self.assertEqual(len(detail.json()["profiles"]), 1)
+        self.assertNotIn("positions", detail.json()["profiles"][0])
 
     def test_entities_have_independent_identity_and_profiles(self) -> None:
         self.seed_connected_catalogue()
@@ -303,7 +304,7 @@ class IdeologyApiTestCase(BaseTestCase):
 
         self.seed_connected_catalogue()
         with patch(
-            "app.api.routers.connected.ensure_profiles",
+            "app.api.routers.connected.profile_index",
             side_effect=AssertionError("the whole profile partition must not be read"),
         ):
             response = self.api().get(f"/api/profiles/?entity_uuid={IDEOLOGY_UUID}")
@@ -399,7 +400,7 @@ class IdeologyApiTestCase(BaseTestCase):
         self.assertIn("Primer párrafo", row["es"])
         self.assertEqual(row["source_ids"], ["web-verified"])
         self.assertEqual([source["uuid"] for source in body["sources"]], ["web-verified"])
-        self.assertEqual(response.headers["cache-control"], "private, no-store")
+        self.assertEqual(response.headers["cache-control"], "public, max-age=60, s-maxage=300")
 
     def test_section_justifications_fall_back_to_the_profile_text(self) -> None:
         self.seed_connected_catalogue()

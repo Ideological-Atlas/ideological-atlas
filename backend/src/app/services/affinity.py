@@ -1,3 +1,4 @@
+from collections.abc import Iterable
 from typing import Any
 
 from app.services.calculation import CalculationItem
@@ -137,34 +138,34 @@ class AffinityCalculator:
         return {"total": total_affinity, "complexities": formatted_complexities}
 
     def _calculate_conditioner_modifier(self, conditioner_keys: list[str]) -> float:
-        current_bonus = 0.0
-        current_penalty = 0.0
-
+        pairs = []
         for key in conditioner_keys:
             item_a = self.data_a.get(key)
             item_b = self.data_b.get(key)
-
             if not item_a or not item_b:
                 continue
+            pairs.append(
+                (
+                    str(item_a.value or "").strip().lower(),
+                    str(item_b.value or "").strip().lower(),
+                    item_a.is_indifferent or item_b.is_indifferent,
+                )
+            )
+        return self.context_modifier(pairs)
 
-            value_a = str(item_a.value or "").strip().lower()
-            value_b = str(item_b.value or "").strip().lower()
-
-            is_indifferent_a = item_a.is_indifferent
-            is_indifferent_b = item_b.is_indifferent
-
-            if value_a == value_b:
-                if is_indifferent_a or is_indifferent_b:
-                    current_bonus += self.COND_INDIFFERENT_BONUS
-                else:
-                    current_bonus += self.COND_MATCH_BONUS
+    @classmethod
+    def context_modifier(cls, pairs: Iterable[tuple[str, str, bool]]) -> float:
+        """Bounded modifier for pairs of comparable answers and whether one is indifferent."""
+        bonus = 0.0
+        penalty = 0.0
+        for answer_a, answer_b, is_indifferent in pairs:
+            if answer_a != answer_b:
+                penalty += cls.COND_MISMATCH_PENALTY
+            elif is_indifferent:
+                bonus += cls.COND_INDIFFERENT_BONUS
             else:
-                current_penalty += self.COND_MISMATCH_PENALTY
-
-        final_bonus = min(current_bonus, self.MAX_COND_POSITIVE_CAP)
-        final_penalty = min(current_penalty, self.MAX_COND_NEGATIVE_CAP)
-
-        return final_bonus - final_penalty
+                bonus += cls.COND_MATCH_BONUS
+        return min(bonus, cls.MAX_COND_POSITIVE_CAP) - min(penalty, cls.MAX_COND_NEGATIVE_CAP)
 
     def conditioner_modifier(self, conditioner_keys: set[str] | list[str]) -> float:
         """Return the bounded context modifier for an explicit set of questions."""
@@ -192,16 +193,18 @@ class AffinityCalculator:
     def _compute_quadratic_affinity(
         self, data_a: CalculationItem, data_b: CalculationItem
     ) -> float:
-        value_1, margin_left_1, margin_right_1 = (
-            float(data_a.value),
-            float(data_a.margin_left),
-            float(data_a.margin_right),
+        return self.numeric_affinity(
+            (data_a.value, data_a.margin_left, data_a.margin_right),
+            (data_b.value, data_b.margin_left, data_b.margin_right),
         )
-        value_2, margin_left_2, margin_right_2 = (
-            float(data_b.value),
-            float(data_b.margin_left),
-            float(data_b.margin_right),
-        )
+
+    @classmethod
+    def numeric_affinity(
+        cls, answer_a: tuple[float, float, float], answer_b: tuple[float, float, float]
+    ) -> float:
+        """Affinity between two values with their left and right margins."""
+        value_1, margin_left_1, margin_right_1 = map(float, answer_a)
+        value_2, margin_left_2, margin_right_2 = map(float, answer_b)
 
         min_1, max_1 = value_1 - margin_left_1, value_1 + margin_right_1
         min_2, max_2 = value_2 - margin_left_2, value_2 + margin_right_2
@@ -213,7 +216,7 @@ class AffinityCalculator:
             gap = min_2 - max_1
 
         if gap > 0:
-            ratio = min(gap / self.MAX_POSSIBLE_GAP, 1.0)
+            ratio = min(gap / cls.MAX_POSSIBLE_GAP, 1.0)
             return 50.0 * ((1.0 - ratio) ** 2)
 
         distance = abs(value_1 - value_2)

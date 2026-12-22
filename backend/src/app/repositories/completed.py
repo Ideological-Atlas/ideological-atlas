@@ -177,7 +177,7 @@ def map_answers_for_calculation(
         value = str(entry.get("value") or "").strip()
         mapped[conditioner_uuid] = format_mapped_item(
             item_type="conditioner",
-            value=value,
+            value=content.canonical_answer(conditioner_uuid, value),
             complexity_uuid=content.conditioner_inferred_complexity(conditioner_uuid),
             is_indifferent=answers_repo.is_indifferent_answer(value),
         )
@@ -194,10 +194,17 @@ def copy_to_user(answer_uuid: str, user_uuid: str) -> dict[str, Any] | None:
     return item
 
 
-def serialize(item: dict[str, Any]) -> dict[str, Any]:
+def serialize(item: dict[str, Any], language: str | None = None) -> dict[str, Any]:
+    answers = dict(item.get("answers") or {})
+    if language:
+        content = get_content()
+        answers["conditioners"] = [
+            {**entry, "value": content.answer_in(entry["uuid"], entry.get("value"), language)}
+            for entry in answers.get("conditioners", [])
+        ]
     return {
         "uuid": item["uuid"],
         "created": item.get("created"),
-        "answers": item.get("answers") or {},
+        "answers": answers,
         "completed_by": item.get("completed_by"),
     }

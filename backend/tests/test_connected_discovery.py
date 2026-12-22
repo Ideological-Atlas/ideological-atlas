@@ -232,7 +232,8 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         target = Profile.model_validate(data)
         view = entity_view(self.content.entities["figura"], "en", target)
         ranked = discover(self.content, self.answers, "en")["categories"]["figura"][0]["entity"]
-        self.assertEqual(view["media"], ranked["media"])
+        self.assertEqual(ranked["media"]["style"], view["media"]["style"])
+        self.assertNotIn("source_url", ranked["media"])
         self.assertEqual(view["image_url"], ranked["image_url"])
         self.assertEqual(view["image_alt"], "Stage")
 

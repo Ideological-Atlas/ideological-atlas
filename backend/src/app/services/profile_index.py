@@ -1,0 +1,182 @@
+"""Published profiles reduced to what a ranking needs.
+
+A profile item carries hundreds of bilingual justifications. Ranking all of them
+only takes the numeric positions and the context answers, which are about one
+hundredth of the size.
+"""
+
+import threading
+from collections.abc import Iterable, Mapping
+from dataclasses import dataclass, field
+from typing import Any
+
+from app.db.client import table
+from app.schemas.connected import Profile
+from app.services import catalogue_snapshot
+from app.services.content_cache import Content, is_settled
+
+SUMMARY_FIELDS = (
+    "uuid",
+    "entity_uuid",
+    "name_es",
+    "name_en",
+    "period_start",
+    "period_end",
+    "editorial_version",
+    "scope",
+    "scope_axis_uuids",
+    "scope_label_es",
+    "scope_label_en",
+    "media",
+)
+Position = tuple[int, int, int]
+
+
+@dataclass(slots=True)
+class IndexedProfile:
+    """`positions` maps an axis to its value and margins; only numeric ones are kept."""
+
+    data: dict[str, Any]
+    positions: dict[str, Position] = field(default_factory=dict)
+    context: dict[str, str] = field(default_factory=dict)
+    valid: bool = True
+
+    @property
+    def uuid(self) -> str:
+        return str(self.data["uuid"])
+
+    @property
+    def entity_uuid(self) -> str:
+        return str(self.data.get("entity_uuid", ""))
+
+    @property
+    def is_thematic(self) -> bool:
+        return bool(self.data.get("scope") == "thematic")
+
+
+ProfileIndex = dict[str, IndexedProfile]
+
+
+def context_answers(profile: Profile) -> dict[str, str]:
+    """Decided context answers; a structured assessment always wins over the old field."""
+    answers = {
+        uuid: assessment.answer
+        for uuid, assessment in profile.context_assessments.items()
+        if assessment.status == "answered" and assessment.answer
+    }
+    for uuid, answer in profile.context_answers.items():
+        if uuid not in profile.context_assessments and answer:
+            answers[uuid] = answer
+    return answers
+
+
+def index_profile(item: Mapping[str, Any]) -> IndexedProfile:
+    try:
+        profile = Profile.model_validate(item)
+    except ValueError:
+        summary = {key: item.get(key) for key in ("uuid", "entity_uuid", "scope")}
+        return IndexedProfile({**summary, "scope": summary["scope"] or "general"}, valid=False)
+    return IndexedProfile(
+        profile.model_dump(include=set(SUMMARY_FIELDS)),
+        {
+            row.axis_uuid: (row.value, row.margin_left, row.margin_right)
+            for row in profile.positions
+            if row.status == "numeric" and row.value is not None
+        },
+        context_answers(profile),
+    )
+
+
+def build_index(items: Iterable[Mapping[str, Any]]) -> ProfileIndex:
+    return {
+        item["uuid"]: index_profile(item) for item in items if item.get("status") == "published"
+    }
+
+
+def to_document(index: ProfileIndex) -> dict[str, Any]:
+    axes = sorted({axis for profile in index.values() for axis in profile.positions})
+    number = {axis: position for position, axis in enumerate(axes)}
+    return {
+        "axes": axes,
+        "profiles": [
+            {
+                "data": profile.data,
+                "positions": [
+                    value
+                    for axis, numbers in profile.positions.items()
+                    for value in (number[axis], *numbers)
+                ],
+                "context": profile.context,
+                "valid": profile.valid,
+            }
+            for profile in index.values()
+        ],
+    }
+
+
+def from_document(document: dict[str, Any]) -> ProfileIndex:
+    axes = document["axes"]
+    index: ProfileIndex = {}
+    for row in document["profiles"]:
+        flat = row["positions"]
+        index[row["data"]["uuid"]] = IndexedProfile(
+            row["data"],
+            {
+                axes[flat[start]]: (flat[start + 1], flat[start + 2], flat[start + 3])
+                for start in range(0, len(flat), 4)
+            },
+            row["context"],
+            row["valid"],
+        )
+    return index
+
+
+_lock = threading.Lock()
+_cached: tuple[str, ProfileIndex] | None = None
+
+
+def clear_profile_index() -> None:
+    global _cached
+    _cached = None
+
+
+def profile_index(content: Content) -> ProfileIndex:
+    """Index for the catalogue version of `content`."""
+    global _cached
+    if content.profiles:
+        # Fixtures and scripts hold the whole profiles in memory.
+        return build_index(content.profiles.values())
+
+    version = content.profiles_version
+    cached = _cached
+    if cached and cached[0] == version:
+        return cached[1]
+    with _lock:
+        if _cached and _cached[0] == version:
+            return _cached[1]
+        document = catalogue_snapshot.read("profiles", version)
+        if document:
+            index = from_document(document)
+        else:
+            index = build_index(table().iterate(pk="CONTENT#PROFILE", index_name="GSI1"))
+            if is_settled(version):
+                catalogue_snapshot.write("profiles", version, to_document(index))
+        _cached = (version, index)
+        return index
+
+
+def replace_profile(previous_version: str, version: str, item: Mapping[str, Any]) -> None:
+    """Carry one edited profile over to the next version without reading the other 725."""
+    global _cached
+    with _lock:
+        if _cached and _cached[0] == previous_version:
+            index = dict(_cached[1])
+        else:
+            document = catalogue_snapshot.read("profiles", previous_version)
+            if not document:
+                return
+            index = from_document(document)
+        index.pop(item["uuid"], None)
+        index.update(build_index([item]))
+        _cached = (version, index)
+        catalogue_snapshot.write("profiles", version, to_document(index))

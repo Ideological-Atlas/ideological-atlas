@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from app.cli.catalogue import build
 from app.core.config import settings
 from app.core.logging import logger
 from app.db.client import table
@@ -793,6 +794,7 @@ def main(argv: list[str] | None = None) -> int:
     counters = importer.run()
     uploaded = importer.upload_flags()
     counters["images"] = uploaded
+    build()
 
     for entity, total in sorted(counters.items()):
         logger.info("Imported %s: %s", entity, total)

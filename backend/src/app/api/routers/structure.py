@@ -1,11 +1,13 @@
 from typing import Any
 
-from fastapi import APIRouter, Depends, Query, Request
+from fastapi import APIRouter, Depends, Query, Request, Response
 
-from app.api.deps import get_language, optional_user
+from app.api.deps import get_language, optional_user, public_response
 from app.core.i18n import Language
 from app.core.pagination import DEFAULT_PAGE_SIZE, paginate
 from app.db.keys import normalize_uuid
+from app.schemas.performance import QuickTest
+from app.services.catalogue import quick_test
 from app.services.content_cache import get_content
 from app.services.serializers import (
     serialize_axis,
@@ -15,6 +17,14 @@ from app.services.serializers import (
 )
 
 router = APIRouter(tags=["structure"])
+
+
+@router.get("/api/structure/quick-test/", response_model=QuickTest, operation_id="quickTest")
+def get_quick_test(
+    response: Response, language: Language = Depends(get_language)
+) -> dict[str, Any]:
+    public_response(response)
+    return quick_test(get_content(), language.code)
 
 
 @router.get("/api/structure/complexities/")

@@ -33,6 +33,9 @@ class MeModel(BaseModel):
     atlas_onboarding_completed: bool = False
     is_superuser: bool = False
     has_password: bool = False
+    is_active: bool = True
+    created: str | None = None
+    modified: str | None = None
 
 
 class MeUpdateRequest(BaseModel):

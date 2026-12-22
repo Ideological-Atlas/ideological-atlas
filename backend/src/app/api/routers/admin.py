@@ -1,20 +1,25 @@
+import inspect
 import time
+from collections.abc import Callable
 from typing import Any
 
 import boto3
 from fastapi import APIRouter, Depends, Query, Request, status
 from fastapi.responses import Response
+from pydantic import BaseModel
 
 from app.api.deps import get_language, require_admin
-from app.api.routing import route_methods
 from app.core.config import settings
+from app.core.errors import BadRequestError, ConflictError, ForbiddenError, NotFoundError
 from app.core.i18n import Language
 from app.core.pagination import DEFAULT_PAGE_SIZE, paginate
+from app.db.client import table
 from app.db.keys import (
     axis_key,
     complexity_key,
     conditioner_key,
     country_key,
+    ideology_key,
     new_uuid,
     normalize_uuid,
     region_key,
@@ -23,7 +28,15 @@ from app.db.keys import (
     tag_key,
 )
 from app.repositories import content as content_repo
+from app.repositories import events as events_repo
+from app.repositories import users as users_repo
 from app.schemas.admin import (
+    AdminStats,
+    AdminUserModel,
+    AdminUserPage,
+    AdminUserUpdateRequest,
+    AuditEntryModel,
+    AuditPage,
     AxisDefinitionPayload,
     AxisPayload,
     ComplexityPayload,
@@ -37,7 +50,9 @@ from app.schemas.admin import (
     SectionPayload,
     TagPayload,
     UploadUrlRequest,
+    partial,
 )
+from app.services.catalogue import published_entities
 from app.services.content_cache import get_content, invalidate_content
 from app.services.media import media_url
 from app.services.serializers import (
@@ -61,7 +76,49 @@ router = APIRouter(prefix="/api/admin", tags=["admin"])
 
 
 def _actor(request: Request, language: Language) -> dict[str, Any]:
-    return require_admin(request, language)
+    actor = require_admin(request, language)
+    content_repo.track_changes()
+    return actor
+
+
+def _sent(payload: BaseModel) -> dict[str, Any]:
+    """Only the fields present in the request: the others keep their stored value."""
+    return payload.model_dump(exclude_unset=True)
+
+
+def update_routes(
+    path: str, model: type[BaseModel]
+) -> Callable[[Callable[..., Any]], Callable[..., Any]]:
+    """Register one handler as PUT, which needs the required fields, and as a partial PATCH.
+
+    The handler declares `payload: BaseModel`; each route validates its own model.
+    """
+
+    def decorator(handler: Callable[..., Any]) -> Callable[..., Any]:
+        signature = inspect.signature(handler)
+        for method, body in (("PUT", model), ("PATCH", partial(model))):
+
+            def endpoint(*args: Any, **kwargs: Any) -> Any:
+                return handler(*args, **kwargs)
+
+            parameters = [
+                item.replace(annotation=body) if name == "payload" else item
+                for name, item in signature.parameters.items()
+            ]
+            endpoint.__signature__ = signature.replace(  # type: ignore[attr-defined]
+                parameters=parameters
+            )
+            name = f"{handler.__name__}_{method.lower()}"
+            router.add_api_route(path, endpoint, methods=[method], name=name, operation_id=name)
+        return handler
+
+    return decorator
+
+
+def _existing(request: Request, key: dict[str, str], language: Language) -> None:
+    """A partial update has nothing to complete when the resource does not exist."""
+    if request.method == "PATCH" and not table().get(**key):
+        raise NotFoundError(language.text("not_found"))
 
 
 def _page(
@@ -84,7 +141,7 @@ def _audit(actor: dict[str, Any], action: str, entity: str, entity_uuid: str) ->
     invalidate_content()
 
 
-@router.get("/audit/")
+@router.get("/audit/", response_model=AuditPage)
 def list_audit(
     request: Request,
     language: Language = Depends(get_language),
@@ -96,11 +153,47 @@ def list_audit(
     return {"count": len(items), "results": items}
 
 
-@router.get("/stats/")
-def resource_stats(request: Request, language: Language = Depends(get_language)) -> dict[str, int]:
+@router.post("/audit/{id}/revert/", response_model=AuditEntryModel)
+def revert_audit(
+    id: str, request: Request, language: Language = Depends(get_language)
+) -> dict[str, Any]:
+    """Undo one change. Answers with the new entry, which can be undone as well."""
+    actor = _actor(request, language)
+    try:
+        entry = content_repo.revert_audit(actor.get("username"), id)
+    except content_repo.NotRevertibleError as exc:
+        raise BadRequestError(language.text("audit_not_revertible")) from exc
+    except content_repo.ChangedLaterError as exc:
+        raise ConflictError(language.text("audit_changed_later")) from exc
+    if entry is None:
+        raise NotFoundError(language.text("not_found"))
+    return content_repo.list_audit(limit=1)[0]
+
+
+@router.get("/stats/", response_model=AdminStats)
+def resource_stats(
+    request: Request,
+    language: Language = Depends(get_language),
+    days: int = Query(default=30, ge=1, le=365),
+) -> dict[str, Any]:
     _actor(request, language)
     content = get_content(force_reload=True)
+    users = users_repo.list_all_users()
+    verified = sum(bool(user.get("is_verified")) for user in users)
+    since = events_repo.first_day(days)
+    published = published_entities(content)
     return {
+        "users": {"total": len(users), "verified": verified, "unverified": len(users) - verified},
+        "content": {
+            "entities": len(published),
+            "profiles": sum(
+                len(entity.get("published_profile_uuids") or []) for entity in published
+            ),
+        },
+        "events": events_repo.counts_since(since),
+        "signups": events_repo.daily(
+            (user["created"][:10], 1) for user in users if (user.get("created") or "") >= since
+        ),
         "complexities": len(content.complexities),
         "sections": len(content.sections),
         "axes": len(content.axes),
@@ -111,6 +204,62 @@ def resource_stats(request: Request, language: Language = Depends(get_language))
         "countries": len(content.countries),
         "regions": len(content.regions),
     }
+
+
+@router.get("/users/", response_model=AdminUserPage)
+def list_users(
+    request: Request,
+    language: Language = Depends(get_language),
+    q: str = Query(default="", max_length=254),
+    cursor: str | None = Query(default=None, max_length=100),
+    limit: int = Query(default=25, ge=1, le=100),
+) -> dict[str, Any]:
+    _actor(request, language)
+    users, next_cursor = users_repo.list_users(q, limit, cursor)
+    return {
+        "results": [users_repo.to_admin_user(user) for user in users],
+        "next_cursor": next_cursor,
+    }
+
+
+def _managed_user(uuid: str, language: Language) -> dict[str, Any]:
+    """Account that the panel may change: never an administrator, so never oneself."""
+    user = users_repo.get_by_uuid(normalize_uuid(uuid) or uuid)
+    if not user:
+        raise NotFoundError(language.text("not_found"))
+    if user.get("is_superuser"):
+        raise ForbiddenError(language.text("superuser_protected"))
+    return user
+
+
+@router.patch("/users/{uuid}/", response_model=AdminUserModel)
+def update_user(
+    uuid: str,
+    payload: AdminUserUpdateRequest,
+    request: Request,
+    language: Language = Depends(get_language),
+) -> dict[str, Any]:
+    actor = _actor(request, language)
+    user = _managed_user(uuid, language)
+    if payload.is_verified and not user.get("is_verified"):
+        user = users_repo.verify_user(user["uuid"])
+    elif payload.is_verified is False and user.get("is_verified"):
+        user = users_repo.update_user(user["uuid"], {"is_verified": False})
+    if payload.is_active is not None:
+        user = users_repo.update_user(user["uuid"], {"is_active": payload.is_active})
+    _audit(actor, "update", "user", user["uuid"])
+    return users_repo.to_admin_user(user)
+
+
+@router.delete("/users/{uuid}/", status_code=status.HTTP_204_NO_CONTENT)
+def delete_user(
+    uuid: str, request: Request, language: Language = Depends(get_language)
+) -> Response:
+    actor = _actor(request, language)
+    user = _managed_user(uuid, language)
+    users_repo.delete_user(user["uuid"])
+    _audit(actor, "delete", "user", user["uuid"])
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @router.post("/media/upload-url/")
@@ -165,16 +314,17 @@ def create_complexity(
     return serialize_complexity(item, language.code)
 
 
-@route_methods(router, "/complexities/{uuid}/", ["PUT", "PATCH"])
+@update_routes("/complexities/{uuid}/", ComplexityPayload)
 def update_complexity(
     uuid: str,
-    payload: ComplexityPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
     identifier = normalize_uuid(uuid) or uuid
-    item = content_repo.put_complexity(payload.model_dump(), identifier)
+    _existing(request, complexity_key(identifier), language)
+    item = content_repo.put_complexity(_sent(payload), identifier)
     _audit(actor, "update", "complexity", identifier)
     return serialize_complexity(item, language.code)
 
@@ -220,16 +370,17 @@ def create_section(
     return serialize_section(item, language.code, get_content(force_reload=True))
 
 
-@route_methods(router, "/sections/{uuid}/", ["PUT", "PATCH"])
+@update_routes("/sections/{uuid}/", SectionPayload)
 def update_section(
     uuid: str,
-    payload: SectionPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
     identifier = normalize_uuid(uuid) or uuid
-    item = content_repo.put_section(payload.model_dump(), identifier)
+    _existing(request, section_key(identifier), language)
+    item = content_repo.put_section(_sent(payload), identifier)
     _audit(actor, "update", "section", identifier)
     return serialize_section(item, language.code, get_content(force_reload=True))
 
@@ -279,17 +430,19 @@ def create_axis(
     return serialize_axis(item, language.code, get_content(force_reload=True))
 
 
-@route_methods(router, "/axes/{uuid}/", ["PUT", "PATCH"])
+@update_routes("/axes/{uuid}/", AxisPayload)
 def update_axis(
     uuid: str,
-    payload: AxisPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
     identifier = normalize_uuid(uuid) or uuid
-    data = payload.model_dump()
-    data["section_uuid"] = normalize_uuid(data["section_uuid"]) or data["section_uuid"]
+    _existing(request, axis_key(identifier), language)
+    data = _sent(payload)
+    if data.get("section_uuid"):
+        data["section_uuid"] = normalize_uuid(data["section_uuid"]) or data["section_uuid"]
     item = content_repo.put_axis(data, identifier)
     _audit(actor, "update", "axis", identifier)
     return serialize_axis(item, language.code, get_content(force_reload=True))
@@ -341,16 +494,17 @@ def create_conditioner(
     return serialize_conditioner(item, language.code, get_content(force_reload=True))
 
 
-@route_methods(router, "/conditioners/{uuid}/", ["PUT", "PATCH"])
+@update_routes("/conditioners/{uuid}/", ConditionerPayload)
 def update_conditioner(
     uuid: str,
-    payload: ConditionerPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
     identifier = normalize_uuid(uuid) or uuid
-    data = payload.model_dump()
+    _existing(request, conditioner_key(identifier), language)
+    data = _sent(payload)
     if data.get("source_axis_uuid"):
         data["source_axis_uuid"] = (
             normalize_uuid(data["source_axis_uuid"]) or data["source_axis_uuid"]
@@ -373,6 +527,19 @@ def delete_conditioner(
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
+def _rule_values(payload: ConditionerRulePayload, conditioner_uuid: str) -> dict[str, list[str]]:
+    """Condition values in both languages, whichever one the panel was using."""
+    content = get_content()
+    spanish, english = (
+        [
+            str(content.answer_in(conditioner_uuid, value, code))
+            for value in payload.condition_values
+        ]
+        for code in ("es", "en")
+    )
+    return {"condition_values": spanish, "condition_values_en": english}
+
+
 @router.post("/conditioners/{uuid}/rules/", status_code=status.HTTP_201_CREATED)
 def create_conditioner_rule(
     uuid: str,
@@ -390,7 +557,7 @@ def create_conditioner_rule(
         {
             "name": payload.name,
             "description": payload.description,
-            "condition_values": payload.condition_values,
+            **_rule_values(payload, conditioner_uuid),
         },
     )
     _audit(actor, "create", "conditioner_rule", rule["uuid"])
@@ -414,7 +581,7 @@ def create_section_rule(
         {
             "name": payload.name,
             "description": payload.description,
-            "condition_values": payload.condition_values,
+            **_rule_values(payload, conditioner_uuid),
         },
     )
     _audit(actor, "create", "section_rule", rule["uuid"])
@@ -438,7 +605,7 @@ def create_axis_rule(
         {
             "name": payload.name,
             "description": payload.description,
-            "condition_values": payload.condition_values,
+            **_rule_values(payload, conditioner_uuid),
         },
     )
     _audit(actor, "create", "axis_rule", rule["uuid"])
@@ -505,7 +672,7 @@ def get_ideology(
     identifier = normalize_uuid(uuid) or uuid
     ideology = content.ideologies.get(identifier)
     if not ideology:
-        return {}
+        raise NotFoundError(language.text("ideology_not_found"))
     return serialize_ideology_detail(
         ideology,
         language.code,
@@ -530,18 +697,20 @@ def create_ideology(
     return serialize_ideology_list(item, language.code, get_content(force_reload=True))
 
 
-@route_methods(router, "/ideologies/{uuid}/", ["PUT", "PATCH"])
+@update_routes("/ideologies/{uuid}/", IdeologyPayload)
 def update_ideology(
     uuid: str,
-    payload: IdeologyPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
     identifier = normalize_uuid(uuid) or uuid
-    data = payload.model_dump()
-    data["tag_uuids"] = [normalize_uuid(value) or value for value in data["tag_uuids"]]
-    data["religion_uuids"] = [normalize_uuid(value) or value for value in data["religion_uuids"]]
+    _existing(request, ideology_key(identifier), language)
+    data = _sent(payload)
+    for field in ("tag_uuids", "religion_uuids"):
+        if data.get(field):
+            data[field] = [normalize_uuid(value) or value for value in data[field]]
     item = content_repo.put_ideology(data, identifier)
     _audit(actor, "update", "ideology", identifier)
     return serialize_ideology_list(item, language.code, get_content(force_reload=True))
@@ -650,16 +819,17 @@ def create_tag(
     return serialize_tag(item, language.code)
 
 
-@route_methods(router, "/tags/{uuid}/", ["PUT", "PATCH"])
+@update_routes("/tags/{uuid}/", TagPayload)
 def update_tag(
     uuid: str,
-    payload: TagPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
     identifier = normalize_uuid(uuid) or uuid
-    item = content_repo.put_tag(payload.model_dump(), identifier)
+    _existing(request, tag_key(identifier), language)
+    item = content_repo.put_tag(_sent(payload), identifier)
     _audit(actor, "update", "tag", identifier)
     return serialize_tag(item, language.code)
 
@@ -705,16 +875,17 @@ def create_religion(
     return serialize_religion(item, language.code)
 
 
-@route_methods(router, "/religions/{uuid}/", ["PUT", "PATCH"])
+@update_routes("/religions/{uuid}/", ReligionPayload)
 def update_religion(
     uuid: str,
-    payload: ReligionPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
     identifier = normalize_uuid(uuid) or uuid
-    item = content_repo.put_religion(payload.model_dump(), identifier)
+    _existing(request, religion_key(identifier), language)
+    item = content_repo.put_religion(_sent(payload), identifier)
     _audit(actor, "update", "religion", identifier)
     return serialize_religion(item, language.code)
 
@@ -758,15 +929,16 @@ def create_country(
     return serialize_country(item, language.code)
 
 
-@route_methods(router, "/countries/{country_id}/", ["PUT", "PATCH"])
+@update_routes("/countries/{country_id}/", CountryPayload)
 def update_country(
     country_id: int,
-    payload: CountryPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
-    item = content_repo.put_country(payload.model_dump(), country_id)
+    _existing(request, country_key(country_id), language)
+    item = content_repo.put_country(_sent(payload), country_id)
     _audit(actor, "update", "country", str(country_id))
     return serialize_country(item, language.code)
 
@@ -809,15 +981,16 @@ def create_region(
     return serialize_region(item, language.code)
 
 
-@route_methods(router, "/regions/{region_id}/", ["PUT", "PATCH"])
+@update_routes("/regions/{region_id}/", RegionPayload)
 def update_region(
     region_id: int,
-    payload: RegionPayload,
+    payload: BaseModel,
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
     actor = _actor(request, language)
-    item = content_repo.put_region(payload.model_dump(), region_id)
+    _existing(request, region_key(region_id), language)
+    item = content_repo.put_region(_sent(payload), region_id)
     _audit(actor, "update", "region", str(region_id))
     return serialize_region(item, language.code)
 

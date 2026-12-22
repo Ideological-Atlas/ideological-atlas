@@ -11,6 +11,7 @@ from app.api.routers import (
     answers,
     auth,
     connected,
+    events,
     geography,
     ideologies,
     performance,
@@ -19,7 +20,8 @@ from app.api.routers import (
 )
 from app.core.config import settings
 from app.core.errors import register_exception_handlers
-from app.services.content_cache import ensure_profiles, get_content
+from app.services.content_cache import get_content
+from app.services.profile_index import profile_index
 
 logger = logging.getLogger(__name__)
 
@@ -33,7 +35,7 @@ def warm_content_cache() -> None:
     stays instant either way.
     """
     try:
-        ensure_profiles(get_content())
+        profile_index(get_content())
         logger.info("Content cache warmed")
     except Exception:  # pragma: no cover - never break startup on a warm-up
         logger.warning("Content cache warm-up failed", exc_info=True)
@@ -76,6 +78,7 @@ for module in (
     structure,
     ideologies,
     answers,
+    events,
     admin,
 ):
     app.include_router(module.router)

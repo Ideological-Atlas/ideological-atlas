@@ -346,9 +346,9 @@ class ImportContentTestCase(BaseTestCase):
             self.assertEqual(main(args), 0)
             content = get_content(force_reload=True)
             self.assertEqual(set(content.entities), {"entity"})
-            from app.services.content_cache import ensure_profiles
+            from app.services.profile_index import profile_index
 
-            self.assertEqual(set(ensure_profiles(content)), {"profile"})
+            self.assertEqual(set(profile_index(content)), {"profile"})
             self.assertEqual(set(content.sources), {"source"})
             self.assertFalse(content.axis_rules)
 

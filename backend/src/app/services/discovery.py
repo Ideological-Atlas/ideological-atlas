@@ -5,12 +5,20 @@ from app.schemas.connected import Profile
 from app.services.affinity import AffinityCalculator
 from app.services.applicability import active_axes
 from app.services.calculation import CalculationItem
-from app.services.content_cache import Content, ensure_profiles, localized
+from app.services.catalogue import LANGUAGES, entity_card, entity_slugs
+from app.services.content_cache import Content, localized
 from app.services.media import media_url
+from app.services.profile_index import (
+    IndexedProfile,
+    Position,
+    context_answers,
+    profile_index,
+)
 from app.services.serializers import serialize_conditioner
 
 CATEGORIES = ("pensamiento", "movimiento", "organizacion", "figura", "regimen")
 CONTEXT_COMPARISON_COMPLEXITY = 4
+MINIMUM_COVERAGE = 0.7
 
 # Internal method references are documented in the repository, but they are not
 # documentary sources and never reach the public interface.
@@ -51,29 +59,15 @@ def profile_context_items(content: Content, profile: Profile) -> dict[str, Calcu
     generated before structured assessments existed. New assessments always
     take precedence and unresolved statuses never affect affinity.
     """
-    items: dict[str, CalculationItem] = {}
-    for uuid, assessment in profile.context_assessments.items():
-        if assessment.status != "answered" or not assessment.answer:
-            continue
-        items[uuid] = CalculationItem(
+    return {
+        uuid: CalculationItem(
             type="conditioner",
-            value=assessment.answer,
+            value=content.canonical_answer(uuid, answer),
             complexity_uuid=content.conditioner_inferred_complexity(uuid),
         )
-    for uuid, answer in profile.context_answers.items():
-        if (
-            uuid in items
-            or uuid in profile.context_assessments
-            or not answer
-            or uuid not in content.conditioners
-        ):
-            continue
-        items[uuid] = CalculationItem(
-            type="conditioner",
-            value=answer,
-            complexity_uuid=content.conditioner_inferred_complexity(uuid),
-        )
-    return items
+        for uuid, answer in context_answers(profile).items()
+        if uuid in content.conditioners or uuid in profile.context_assessments
+    }
 
 
 def context_comparison_rows(
@@ -101,27 +95,27 @@ def context_comparison_rows(
             if assessment and assessment.status == "answered"
             else ["legacy-fixture-context"]
         )
-        target_answer = str(item.value)
+        target_answer = content.canonical_answer(uuid, item.value)
         mine = source.get(uuid)
-        my_answer = str(mine.value) if mine and mine.value is not None else None
-        match = (
-            my_answer.strip().lower() == target_answer.strip().lower()
-            if my_answer is not None
-            else None
+        my_answer = (
+            content.canonical_answer(uuid, mine.value) if mine and mine.value is not None else None
         )
+        match = my_answer == target_answer if my_answer is not None else None
         justification = ""
         if assessment:
             justification = getattr(assessment, f"justification_{language}")
         rows.append(
             {
                 "conditioner": serialize_conditioner(conditioner, language, content),
-                "target_answer": target_answer,
+                "target_answer": str(content.answer_in(uuid, target_answer, language)),
                 "target_status": assessment.status if assessment else "answered",
                 "target_source_ids": [
                     source_id for source_id in source_ids if source_id not in INTERNAL_SOURCE_IDS
                 ],
                 "target_justification": justification,
-                "my_answer": my_answer,
+                "my_answer": (
+                    None if my_answer is None else str(content.answer_in(uuid, my_answer, language))
+                ),
                 "match": match,
                 "affinity": 100.0 if match else 0.0 if match is False else None,
             }
@@ -148,10 +142,18 @@ def level_axes(content: Content, level_uuid: str) -> set[str]:
     }
 
 
-def entity_view(entity: dict, language: str, profile: Profile | None = None) -> dict:
+def entity_view(
+    entity: dict,
+    language: str,
+    profile: Profile | None = None,
+    content: Content | None = None,
+) -> dict:
+    """Whole entity, for its own page. Lists use the much lighter `entity_card`."""
     media = profile.media.model_dump() if profile and profile.media else entity.get("media")
     if media and media.get("source_url", "").startswith("Connected/"):
         media = {**media, "source_url": media_url(media["source_url"])}
+    slugs = entity_slugs(content).get(entity["uuid"]) if content else None
+    slugs = slugs or dict.fromkeys(LANGUAGES, entity["uuid"])
     published_pointers = entity.get("published_profile_uuids")
     return {
         **{
@@ -159,6 +161,8 @@ def entity_view(entity: dict, language: str, profile: Profile | None = None) -> 
             for key, value in entity.items()
             if key not in {"pk", "sk", "gsi1pk", "gsi1sk"}
         },
+        "slug": slugs[language],
+        "slugs": slugs,
         "name": localized(entity, "name", language),
         "media": media,
         "description": localized(entity, "description", language),
@@ -170,8 +174,10 @@ def entity_view(entity: dict, language: str, profile: Profile | None = None) -> 
     }
 
 
-def level_summaries(content: Content, source: dict[str, CalculationItem]) -> list[dict]:
-    active = active_axes(content, source)
+def level_summaries(
+    content: Content, source: dict[str, CalculationItem], active: set[str] | None = None
+) -> list[dict]:
+    active = active_axes(content, source) if active is None else active
     levels = []
     for level in content.visible_complexities():
         axes = {
@@ -215,9 +221,10 @@ def comparison_rows(
     level: dict,
     comparison: dict,
     language: str,
+    active: set[str] | None = None,
 ) -> list[dict]:
     """Display every public axis in order, independently of aggregate eligibility."""
-    active = active_axes(content, source)
+    active = active_axes(content, source) if active is None else active
     positions = {position.axis_uuid: position for position in profile.positions}
     scores = {row["axis_uuid"]: row["affinity"] for row in comparison["axes"]}
     rows = []
@@ -275,8 +282,9 @@ def compare_profile(
     profile: Profile,
     level: dict,
     language: str,
+    active: set[str] | None = None,
 ) -> dict:
-    active = active_axes(content, source)
+    active = active_axes(content, source) if active is None else active
     in_level = {
         uuid for uuid in active if content.axis_definition_complexity(uuid)[1] == level["uuid"]
     }
@@ -330,7 +338,7 @@ def compare_profile(
             }
         )
     coverage = len(compared) / len(user_axes) if user_axes else 0
-    eligible = minimum > 0 and len(compared) >= minimum and coverage >= 0.7
+    eligible = minimum > 0 and len(compared) >= minimum and coverage >= MINIMUM_COVERAGE
     unavailable_reason = (
         None
         if eligible
@@ -357,7 +365,8 @@ def compare_profile(
         if base_score is not None
         else None
     )
-    entity = entity_view(content.entities[profile.entity_uuid], language, profile)
+    media = profile.media.model_dump() if profile.media else None
+    entity = entity_card(content, content.entities[profile.entity_uuid], language, media)
     return {
         "profile_uuid": profile.uuid,
         "entity": entity,
@@ -380,13 +389,103 @@ def compare_profile(
     }
 
 
+class LevelRanking:
+    """Scores indexed profiles of one level against one set of answers.
+
+    Everything that depends only on the answers is worked out once: the active
+    questions, the answered ones and the affinity of each value already seen.
+    """
+
+    def __init__(
+        self,
+        content: Content,
+        source: dict[str, CalculationItem],
+        level: dict,
+        active: set[str],
+        language: str,
+    ) -> None:
+        self.content = content
+        self.language = language
+        self.minimum = level["minimum_axes"]
+        self.answers: list[tuple[str, Position, dict[Position, float]]] = []
+        for uuid in sorted(active):
+            mine = source.get(uuid)
+            if (
+                mine
+                and is_numeric(mine)
+                and content.axis_definition_complexity(uuid)[1] == level["uuid"]
+            ):
+                self.answers.append((uuid, (mine.value, mine.margin_left, mine.margin_right), {}))
+        self.context = {
+            uuid: (content.canonical_answer(uuid, item.value), item.is_indifferent)
+            for uuid, item in source.items()
+            if item.type == "conditioner"
+        }
+
+    def score(self, profile: IndexedProfile, entity: dict) -> dict[str, Any] | None:
+        """Row of a profile with enough evidence, or None."""
+        data = profile.data
+        scope = frozenset(data["scope_axis_uuids"] if profile.is_thematic else ())
+        answers = [row for row in self.answers if row[0] in scope] if scope else self.answers
+        if self.minimum < 1 or len(answers) < self.minimum:
+            return None
+
+        positions = profile.positions
+        scores: list[float] = []
+        for uuid, mine, known in answers:
+            theirs = positions.get(uuid)
+            if theirs is None:
+                continue
+            affinity = known.get(theirs)
+            if affinity is None:
+                affinity = round(AffinityCalculator.numeric_affinity(mine, theirs), 2)
+                known[theirs] = affinity
+            scores.append(affinity)
+        coverage = len(scores) / len(answers)
+        if len(scores) < self.minimum or coverage < MINIMUM_COVERAGE:
+            return None
+
+        modifier = AffinityCalculator.context_modifier(
+            (answer, self.content.canonical_answer(uuid, other), is_indifferent)
+            for uuid, (answer, is_indifferent) in self.context.items()
+            if (other := profile.context.get(uuid))
+        )
+        total = sum(scores) / len(scores) + modifier
+        return {
+            "profile_uuid": profile.uuid,
+            "entity": entity_card(self.content, entity, self.language, data.get("media")),
+            "stage_label": data[f"name_{self.language}"],
+            "period_start": data["period_start"],
+            "period_end": data["period_end"],
+            "editorial_version": data["editorial_version"],
+            "scope": data["scope"],
+            "scope_label": data[f"scope_label_{self.language}"],
+            "affinity": round(
+                max(
+                    AffinityCalculator.MIN_AFFINITY,
+                    min(AffinityCalculator.MAX_AFFINITY, total),
+                ),
+                2,
+            ),
+            "context_modifier": round(modifier, 2),
+            "coverage": round(coverage, 4),
+            "comparable_axes": len(scores),
+            "user_axes": len(answers),
+            "minimum_axes": self.minimum,
+            "eligible": True,
+            "reason": None,
+            "scope_axes": scope,
+        }
+
+
 def discover(
     content: Content,
     source: dict[str, CalculationItem],
     language: str,
     complexity_uuid: str | None = None,
 ) -> dict[str, Any]:
-    levels = level_summaries(content, source)
+    active = active_axes(content, source)
+    levels = level_summaries(content, source, active)
     level = next((item for item in levels if item["uuid"] == complexity_uuid), None)
     if complexity_uuid and level is None:
         raise NotFoundError("Public level not found")
@@ -397,48 +496,40 @@ def discover(
     errors: dict[str, str] = {}
     published_counts = dict.fromkeys(CATEGORIES, 0)
     thematic_counts = dict.fromkeys(CATEGORIES, 0)
-    for data in ensure_profiles(content).values():
-        entity = content.entities.get(data.get("entity_uuid", ""))
-        if data.get("status") != "published" or not entity or entity.get("status") != "published":
+    ranking = LevelRanking(content, source, level, active, language) if level else None
+    for profile in profile_index(content).values():
+        entity = content.entities.get(profile.entity_uuid)
+        if not entity or entity.get("status") != "published":
             continue
         category = entity["entity_type"]
         if category not in categories:
             continue
-        if data.get("scope", "general") == "general":
-            published_counts[category] += 1
-        else:
+        if profile.is_thematic:
             thematic_counts[category] += 1
-        if not level:
+        else:
+            published_counts[category] += 1
+        if not ranking:
             continue
-        try:
-            profile = Profile.model_validate(data)
-            result = compare_profile(content, source, profile, level, language)
-            if result["eligible"]:
-                result.pop("axes")
-                result.pop("exclusions")
-                (thematic if profile.scope == "thematic" else categories)[category].append(result)
-        except (ValueError, KeyError, TypeError):
-            errors[data["uuid"]] = "invalid_profile"
+        if not profile.valid:
+            errors[profile.uuid] = "invalid_profile"
+            continue
+        result = ranking.score(profile, entity)
+        if result:
+            (thematic if profile.is_thematic else categories)[category].append(result)
     for group in (categories, thematic):
         for items in group.values():
             items.sort(
                 key=lambda item: (-item["affinity"], item["entity"]["name"], item["profile_uuid"])
             )
+            # Only identical thematic scopes form a ranking. A high score on voting
+            # rights must not outrank a profile about an unrelated environmental scope.
+            peers: dict[frozenset[str], list[float]] = {}
             for item in items:
-                # Only identical thematic scopes form a ranking. A high score on voting
-                # rights must not outrank a profile about an unrelated environmental scope.
-                peers = items
-                if group is thematic:
-                    scope = set(content.profiles[item["profile_uuid"]]["scope_axis_uuids"])
-                    peers = [
-                        other
-                        for other in items
-                        if set(content.profiles[other["profile_uuid"]]["scope_axis_uuids"]) == scope
-                    ]
-                item["rank"] = next(
-                    i + 1 for i, other in enumerate(peers) if other["affinity"] == item["affinity"]
-                )
-                item["tied"] = sum(other["affinity"] == item["affinity"] for other in peers) > 1
+                peers.setdefault(item["scope_axes"], []).append(item["affinity"])
+            for item in items:
+                scores = peers[item.pop("scope_axes")]
+                item["rank"] = scores.index(item["affinity"]) + 1
+                item["tied"] = scores.count(item["affinity"]) > 1
     states = {
         category: "available"
         if categories[category]

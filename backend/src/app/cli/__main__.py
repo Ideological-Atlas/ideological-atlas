@@ -1,10 +1,12 @@
 import sys
 
-from app.cli import create_superuser, import_content
+from app.cli import catalogue, create_superuser, import_content
 
 COMMANDS = {
     "import-content": import_content.main,
     "create-superuser": create_superuser.main,
+    "build-catalogue": catalogue.build,
+    "index-users": catalogue.index_users,
 }
 
 

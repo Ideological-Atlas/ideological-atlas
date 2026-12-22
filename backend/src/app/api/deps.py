@@ -1,7 +1,7 @@
 from typing import Any
 
 import jwt
-from fastapi import Request
+from fastapi import Request, Response
 
 from app.core.errors import ForbiddenError, UnauthorizedError
 from app.core.i18n import Language, resolve_language
@@ -11,6 +11,12 @@ from app.repositories import users as users_repo
 
 def get_language(request: Request) -> Language:
     return resolve_language(request.headers.get("accept-language"))
+
+
+def public_response(response: Response) -> None:
+    """Let browsers and proxies share, for a short time, a reading that is the same for all."""
+    response.headers["Cache-Control"] = "public, max-age=60, s-maxage=300"
+    response.headers["Vary"] = "Accept-Language"
 
 
 def get_bearer_token(request: Request) -> str | None:

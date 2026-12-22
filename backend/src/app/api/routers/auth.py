@@ -25,6 +25,7 @@ from app.schemas.users import (
     PasswordResetConfirmRequest,
     PasswordResetRequest,
     RegisterRequest,
+    TokenPairModel,
 )
 from app.services import email as email_service
 
@@ -127,7 +128,7 @@ async def token_verify(
     return JSONResponse(status_code=status.HTTP_200_OK, content={})
 
 
-@router.post("/api/register/", status_code=status.HTTP_201_CREATED)
+@router.post("/api/register/", status_code=status.HTTP_201_CREATED, response_model=TokenPairModel)
 def register(
     payload: RegisterRequest, language: Language = Depends(get_language)
 ) -> dict[str, Any]:
@@ -208,7 +209,7 @@ def _fetch_google_profile(token: str) -> dict[str, str]:
     }
 
 
-@router.post("/api/login/google/")
+@router.post("/api/login/google/", response_model=TokenPairModel)
 def google_login(
     payload: GoogleLoginRequest, language: Language = Depends(get_language)
 ) -> dict[str, Any]:

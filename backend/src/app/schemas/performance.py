@@ -17,6 +17,20 @@ class StructureBootstrap(BaseModel):
     conditioners: dict[str, list[ConditionerModel]]
 
 
+class QuickTestAxis(BaseModel):
+    uuid: str
+    section_uuid: str
+    name: str
+    description: str
+    left_label: str
+    right_label: str
+
+
+class QuickTest(BaseModel):
+    complexity_uuid: str | None
+    axes: list[QuickTestAxis]
+
+
 class PersonalAnswers(BaseModel):
     axis: list[AxisAnswerReadModel]
     conditioners: list[ConditionerAnswerReadModel]

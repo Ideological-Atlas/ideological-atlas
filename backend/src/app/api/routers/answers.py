@@ -121,7 +121,7 @@ def upsert_conditioner_answer(
         raise NotFoundError(language.text("conditioner_not_found"))
 
     item = answers_repo.upsert_conditioner_answer(user["uuid"], conditioner_uuid, payload.answer)
-    return answers_repo.serialize_conditioner_answer(item)
+    return answers_repo.serialize_conditioner_answer(item, language.code)
 
 
 @router.delete("/api/answers/conditioner/{uuid}/delete/", status_code=status.HTTP_204_NO_CONTENT)
@@ -152,7 +152,7 @@ def list_conditioner_answers(
     identifier = normalize_uuid(complexity_uuid) or complexity_uuid
 
     items = [
-        answers_repo.serialize_conditioner_answer(item)
+        answers_repo.serialize_conditioner_answer(item, language.code)
         for item in answers_repo.list_conditioner_answers(user["uuid"])
         if identifier
         in (content.conditioners.get(item["conditioner_uuid"], {}) or {}).get(
@@ -174,10 +174,12 @@ def visible_author(item: dict[str, Any], reader: dict[str, Any] | None) -> dict[
     return author if is_owner or author.get("is_public") else None
 
 
-def _serialize_completed(item: dict[str, Any], reader: dict[str, Any] | None) -> dict[str, Any]:
+def _serialize_completed(
+    item: dict[str, Any], reader: dict[str, Any] | None, language: Language
+) -> dict[str, Any]:
     author = visible_author(item, reader)
     return {
-        **completed_repo.serialize(item),
+        **completed_repo.serialize(item, language.code),
         "completed_by": users_repo.to_simple_user(author) if author else None,
     }
 
@@ -190,7 +192,7 @@ def latest_completed_answer(
     item = completed_repo.latest_for_user(user["uuid"])
     if not item:
         raise NotFoundError(language.text("completed_answer_not_found"))
-    return _serialize_completed(item, user)
+    return _serialize_completed(item, user, language)
 
 
 @router.post("/api/answers/completed/generate/", status_code=status.HTTP_201_CREATED)
@@ -206,7 +208,7 @@ def generate_completed_answer(
     )
     if not item:
         raise BadRequestError(language.text("anonymous_answers_required"))
-    return _serialize_completed(item, user)
+    return _serialize_completed(item, user, language)
 
 
 @router.get("/api/answers/completed/{uuid}/")
@@ -217,7 +219,7 @@ def retrieve_completed_answer(
     item = completed_repo.get_by_uuid(identifier)
     if not item:
         raise NotFoundError(language.text("completed_answer_not_found"))
-    return _serialize_completed(item, optional_user(request))
+    return _serialize_completed(item, optional_user(request), language)
 
 
 @router.get("/api/answers/completed/{target_answer_uuid}/affinity/")
@@ -268,4 +270,4 @@ def copy_completed_answer(
     item = completed_repo.copy_to_user(identifier, user["uuid"])
     if not item:
         raise NotFoundError(language.text("completed_answer_not_found"))
-    return _serialize_completed(item, user)
+    return _serialize_completed(item, user, language)

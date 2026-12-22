@@ -29,11 +29,17 @@ def serialize_axis_answer(item: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def serialize_conditioner_answer(item: dict[str, Any]) -> dict[str, Any]:
+def serialize_conditioner_answer(
+    item: dict[str, Any], language: str | None = None
+) -> dict[str, Any]:
+    """With a language, the answer comes as the interface lists it in that language."""
+    answer = item.get("answer", "")
+    if language:
+        answer = get_content().answer_in(item["conditioner_uuid"], answer, language)
     return {
         "uuid": item["uuid"],
         "conditioner_uuid": item["conditioner_uuid"],
-        "answer": item.get("answer", ""),
+        "answer": answer,
     }
 
 
@@ -220,7 +226,7 @@ def map_conditioner_answers_for_calculation(
         answer = item.get("answer")
         mapped[item["conditioner_uuid"]] = format_mapped_item(
             item_type="conditioner",
-            value=answer,
+            value=content.canonical_answer(item["conditioner_uuid"], answer),
             complexity_uuid=content.conditioner_inferred_complexity(item["conditioner_uuid"]),
             is_indifferent=is_indifferent_answer(answer),
         )

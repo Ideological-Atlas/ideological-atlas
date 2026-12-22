@@ -96,6 +96,8 @@ class Entity(BaseModel):
     source_ids: list[str] = Field(default_factory=list)
     editorial_note: str = ""
     redirect_uuid: str | None = None
+    # Slugs of previous names: links to them keep working after a rename.
+    former_slugs: list[str] = Field(default_factory=list)
 
     @model_validator(mode="after")
     def check_identity_links(self):
@@ -273,7 +275,47 @@ class ConnectedCatalogue(BaseModel):
         return self
 
 
+class EntitySlugs(BaseModel):
+    es: str
+    en: str
+
+
+class CardMedia(BaseModel):
+    """What a card needs to frame the image. Credits belong to the entity page."""
+
+    role: str | None = None
+    style: str | None = None
+    fit: str | None = None
+    framing: str | None = None
+
+
+class EntityCard(BaseModel):
+    uuid: str
+    slug: str
+    name: str
+    description: str
+    entity_type: EntityType
+    image_url: str | None = None
+    image_alt: str | None = None
+    color: str | None = None
+    period_start: int | None = None
+    period_end: int | None = None
+    media: CardMedia | None = None
+    # Published stages of the entity. ``None`` means the entity item predates the
+    # pointer and the client has to ask the profile endpoint.
+    published_profile_uuids: list[str] | None = None
+
+
+class EntitySitemapRow(BaseModel):
+    uuid: str
+    slug_es: str
+    slug_en: str
+    entity_type: EntityType
+
+
 class EntityView(Entity):
+    slug: str
+    slugs: EntitySlugs
     name: str
     description: str
     image_url: str | None = None
@@ -285,18 +327,56 @@ class EntityView(Entity):
 
 class EntityPage(BaseModel):
     count: int
-    results: list[EntityView]
+    results: list[EntityCard]
 
 
 class RelatedEntity(BaseModel):
     relation: Relation
     direction: Literal["incoming", "outgoing"]
-    entity: EntityView
+    entity: EntityCard
+
+
+class ProfileSummary(BaseModel):
+    """Stage of an entity without its positions, which `/api/profiles/{uuid}/` returns."""
+
+    uuid: str
+    entity_uuid: str
+    name_es: str
+    name_en: str
+    period_start: int | None = None
+    period_end: int | None = None
+    editorial_version: str = ""
+    scope: Literal["general", "thematic"] = "general"
+    scope_label_es: str = ""
+    scope_label_en: str = ""
+    interpretation_es: str = ""
+    interpretation_en: str = ""
+
+
+class ComparedEntityAxis(BaseModel):
+    uuid: str
+    name: str
+    left_label: str
+    right_label: str
+
+
+class EntityComparisonRow(BaseModel):
+    axis: ComparedEntityAxis
+    value_a: int
+    value_b: int
+
+
+class EntityComparison(BaseModel):
+    a: EntityCard
+    b: EntityCard
+    affinity: float | None
+    agreements: list[EntityComparisonRow]
+    differences: list[EntityComparisonRow]
 
 
 class EntityDetail(BaseModel):
     entity: EntityView
-    profiles: list[Profile]
+    profiles: list[ProfileSummary]
     relations: list[RelatedEntity]
     sources: list[Source]
 
@@ -355,7 +435,7 @@ class ComparisonLevel(DiscoveryLevel):
 
 class ProfileAffinity(BaseModel):
     profile_uuid: str
-    entity: EntityView
+    entity: EntityCard
     stage_label: str
     period_start: int | None
     period_end: int | None

@@ -5,7 +5,11 @@ from app.services.content_cache import Content
 
 
 def active_axes(content: Content, answers: dict[str, CalculationItem]) -> set[str]:
-    context = {key: str(item.value) for key, item in answers.items() if item.type == "conditioner"}
+    context = {
+        key: content.canonical_answer(key, item.value)
+        for key, item in answers.items()
+        if item.type == "conditioner"
+    }
     for uuid, conditioner in content.conditioners.items():
         if conditioner.get("type") != "axis_range":
             continue
@@ -41,13 +45,13 @@ def active_axes(content: Content, answers: dict[str, CalculationItem]) -> set[st
                     seen | {uuid},
                 ):
                     return False
-            values = [
-                str(value).lower() if isinstance(value, bool) else str(value)
+            values = {
+                content.canonical_answer(uuid, value if isinstance(value, str) else str(value))
                 for field in ("condition_values", "condition_values_es", "condition_values_en")
                 for value in (rule.get(field) or [])
-            ]
+            }
             if not values and content.conditioners.get(uuid, {}).get("type") == "axis_range":
-                values = ["true"]
+                values = {"true"}
             if context.get(uuid) not in values:
                 return False
         return True

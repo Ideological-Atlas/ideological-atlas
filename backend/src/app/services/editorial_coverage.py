@@ -1,8 +1,8 @@
 """Conservative coverage gate, independent of user answers and ranking scores."""
 
-from app.schemas.connected import Profile
-from app.services.content_cache import Content, ensure_profiles, localized
+from app.services.content_cache import Content, localized
 from app.services.discovery import CATEGORIES, level_axes
+from app.services.profile_index import profile_index
 
 
 def coverage_matrix(content: Content, language: str = "es") -> dict:
@@ -15,16 +15,12 @@ def coverage_matrix(content: Content, language: str = "es") -> dict:
     """
     profiles = []
     errors = {}
-    for data in ensure_profiles(content).values():
-        entity = content.entities.get(data.get("entity_uuid", ""), {})
-        if data.get("status") != "published" or entity.get("status") != "published":
+    for profile in profile_index(content).values():
+        if content.entities.get(profile.entity_uuid, {}).get("status") != "published":
             continue
-        try:
-            profile = Profile.model_validate(data)
-        except ValueError:
-            errors[data["uuid"]] = "invalid_profile"
-            continue
-        if profile.scope == "general":
+        if not profile.valid:
+            errors[profile.uuid] = "invalid_profile"
+        elif not profile.is_thematic:
             profiles.append(profile)
     cells = []
     for level in content.visible_complexities():
@@ -36,18 +32,14 @@ def coverage_matrix(content: Content, language: str = "es") -> dict:
                 entity = content.entities[profile.entity_uuid]
                 if entity["entity_type"] != category:
                     continue
-                covered = {
-                    p.axis_uuid
-                    for p in profile.positions
-                    if p.status == "numeric" and p.axis_uuid in axes
-                }
+                covered = axes & profile.positions.keys()
                 coverage = len(covered) / len(axes) if axes else 0
                 candidates.append(
                     {
                         "profile_uuid": profile.uuid,
                         "entity_uuid": profile.entity_uuid,
                         "name": localized(entity, "name", language),
-                        "stage": getattr(profile, f"name_{language}"),
+                        "stage": profile.data[f"name_{language}"],
                         "numeric_axes": len(covered),
                         "coverage": round(coverage, 4),
                         "eligible": minimum > 0 and len(covered) >= minimum and coverage >= 0.7,

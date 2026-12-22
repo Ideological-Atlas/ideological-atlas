@@ -20,6 +20,7 @@ from app.repositories import completed as completed_repo
 from app.repositories import users as users_repo
 from app.schemas.users import (
     AccountDeleteRequest,
+    MeModel,
     MeUpdateRequest,
     PasswordChangeRequest,
     SessionTokensModel,
@@ -28,12 +29,12 @@ from app.schemas.users import (
 router = APIRouter(tags=["users"])
 
 
-@router.get("/api/me/")
+@router.get("/api/me/", response_model=MeModel)
 def get_me(request: Request, language: Language = Depends(get_language)) -> dict[str, Any]:
     return users_repo.to_me(require_user(request, language))
 
 
-@route_methods(router, "/api/me/", ["PUT", "PATCH"])
+@route_methods(router, "/api/me/", ["PUT", "PATCH"], response_model=MeModel)
 def update_me(
     payload: MeUpdateRequest,
     request: Request,

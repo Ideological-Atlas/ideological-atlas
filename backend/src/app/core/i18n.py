@@ -106,6 +106,10 @@ MESSAGES: dict[str, dict[str, str]] = {
         "es": "Ese cambio no guarda el estado anterior y no se puede revertir.",
         "en": "That change has no previous state and cannot be reverted.",
     },
+    "audit_changed_later": {
+        "es": "Ese contenido ha cambiado después. Deshaz antes el cambio más reciente.",
+        "en": "That content has changed since. Undo the most recent change first.",
+    },
     "password_unset": {
         "es": "El usuario no tiene contraseña establecida.",
         "en": "User has no password set.",

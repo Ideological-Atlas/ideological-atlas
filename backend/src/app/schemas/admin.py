@@ -1,6 +1,17 @@
 from typing import Any
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, create_model
+
+
+def partial(model: type[BaseModel]) -> type[BaseModel]:
+    """Same fields with none of them required, for PATCH.
+
+    Handlers dump it with `exclude_unset`, so what was not sent keeps its value.
+    """
+    fields: dict[str, Any] = {
+        name: (field.annotation, None) for name, field in model.model_fields.items()
+    }
+    return create_model(f"Partial{model.__name__}", **fields)
 
 
 class ComplexityPayload(BaseModel):
@@ -150,8 +161,67 @@ class UploadUrlResponse(BaseModel):
 
 
 class AuditEntryModel(BaseModel):
+    id: str
     timestamp: str
     actor: str | None = None
     action: str
     entity: str
     entity_uuid: str
+    revertible: bool = False
+
+
+class AuditPage(BaseModel):
+    count: int
+    results: list[AuditEntryModel]
+
+
+class AdminUserModel(BaseModel):
+    uuid: str
+    email: str | None = None
+    username: str | None = None
+    is_verified: bool
+    is_staff: bool
+    is_active: bool
+    date_joined: str | None = None
+
+
+class AdminUserPage(BaseModel):
+    results: list[AdminUserModel]
+    next_cursor: str | None = None
+
+
+class AdminUserUpdateRequest(BaseModel):
+    is_verified: bool | None = None
+    is_active: bool | None = None
+
+
+class UserTotals(BaseModel):
+    total: int
+    verified: int
+    unverified: int
+
+
+class ContentTotals(BaseModel):
+    entities: int
+    profiles: int
+
+
+class DailyCount(BaseModel):
+    date: str
+    count: int
+
+
+class AdminStats(BaseModel):
+    users: UserTotals
+    content: ContentTotals
+    events: dict[str, list[DailyCount]]
+    signups: list[DailyCount]
+    complexities: int
+    sections: int
+    axes: int
+    conditioners: int
+    ideologies: int
+    tags: int
+    religions: int
+    countries: int
+    regions: int
