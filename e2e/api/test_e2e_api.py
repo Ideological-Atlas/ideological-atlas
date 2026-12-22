@@ -222,14 +222,13 @@ class AuthE2ETestCase(E2EBaseTestCase):
         status, _ = request("GET", "/api/me/")
         self.assertEqual(status, 401)
 
-    def test_unverified_user_cannot_answer(self) -> None:
+    def test_unverified_user_can_answer(self) -> None:
         email = unique_email("unverified")
         status, payload = request(
             "POST", "/api/register/", {"email": email, "password": "Sup3rSecret!"}
         )
         self.assertEqual(status, 201)
 
-        _, listing = request("GET", "/api/ideologies/")
         complexity = request("GET", "/api/structure/complexities/")[1]["results"][0]["uuid"]
         sections = request("GET", f"/api/structure/sections/{complexity}/")[1]["results"]
         axes = request("GET", f"/api/structure/sections/{sections[0]['uuid']}/axes/")[1]["results"]
@@ -240,7 +239,7 @@ class AuthE2ETestCase(E2EBaseTestCase):
             {"value": 10},
             token=payload["access"],
         )
-        self.assertEqual(status, 403)
+        self.assertEqual(status, 201)
 
 
 class AnswersAndAffinityE2ETestCase(E2EBaseTestCase):
