@@ -263,6 +263,11 @@ def _cached_extract(editorial: Path, language: str, url: str) -> str:
     return ""
 
 
+def downloaded_path(url: str) -> Path:
+    """Article stored by ``claude_catalogue_diagnosis.py --fetch-evidence``."""
+    return DATA / "evidence" / f"{hashlib.sha1(url.encode()).hexdigest()}.txt"
+
+
 def load_documents(entity: dict, editorial: Path = EDITORIAL) -> list[Document]:
     """Documents the model may cite. A source without text is never offered."""
     folder = editorial / "evidence-cache" / entity["uuid"]
@@ -276,6 +281,7 @@ def load_documents(entity: dict, editorial: Path = EDITORIAL) -> list[Document]:
         text = max(
             _read(folder / f"wikipedia_{language}.txt"),
             _cached_extract(editorial, language, url),
+            _read(downloaded_path(url)),
             key=len,
         )
         rows.append((url, f"Wikipedia ({language})", "Wikipedia", text, LIMITS[f"wiki_{language}"]))
@@ -942,6 +948,7 @@ class Run:
 
     def load_task(self, key: str) -> Task:
         data = load_json(self.folder / "tasks" / f"{key}.json")
+        # Prompts are not stored, so ``Task.key`` is not valid in a loaded task.
         data["documents"] = [Document(**row) for row in data["documents"]]
         data["axes"] = {int(number): uuid for number, uuid in data["axes"].items()}
         return Task(**data)
@@ -1099,23 +1106,7 @@ def to_dict(value: Any) -> Any:
     return value.model_dump(mode="json") if hasattr(value, "model_dump") else value
 
 
-def record_result(run: Run, entry: dict) -> float:
-    """Checkpoint one batch result and return its billed cost."""
-    key, attempt = entry["custom_id"].rsplit("-", 1)
-    row = run.state["requests"].setdefault(key, {})
-    result = entry["result"]
-    message = result.get("message") or {}
-    usage = message.get("usage") or {}
-    usd = usage_cost(usage)
-    if row.get("collected_attempt", 0) >= int(attempt):
-        return usd
-    row.update(attempts=int(attempt), collected_attempt=int(attempt))
-    if result["type"] != "succeeded":
-        error = ((result.get("error") or {}).get("error") or {}).get("type") or result["type"]
-        # A malformed request fails again however often it is sent.
-        row.update(status="failed" if error == "invalid_request_error" else "retry", reason=error)
-        return usd
-    row["usd"] = row.get("usd", 0.0) + usd
+def add_tokens(row: dict, usage: dict) -> None:
     totals = row.setdefault("tokens", {})
     for name in (
         "input_tokens",
@@ -1124,17 +1115,16 @@ def record_result(run: Run, entry: dict) -> float:
         "output_tokens",
     ):
         totals[name] = totals.get(name, 0) + (usage.get(name) or 0)
-    write_json(run.folder / "raw" / f"{entry['custom_id']}.json", message)
-    if message.get("stop_reason") == "refusal":
-        details = message.get("stop_details") or {}
-        row.update(status="refused", reason=details.get("category") or "refusal")
-        return usd
+
+
+def store_answer(run: Run, key: str, row: dict, message: dict) -> None:
+    """Validate one finished message and keep it only if it can be used."""
     task = run.load_task(key)
     try:
         answer = validate_answer(task, read_answer(message))
     except InvalidAnswerError as error:
         row.update(status="retry", reason=str(error))
-        return usd
+        return
     write_json(
         run.result_path(key),
         {
@@ -1153,6 +1143,32 @@ def record_result(run: Run, entry: dict) -> float:
         },
     )
     row.update(status="ok", reason=None)
+
+
+def record_result(run: Run, entry: dict) -> float:
+    """Checkpoint one batch result and return its billed cost."""
+    key, attempt = entry["custom_id"].rsplit("-", 1)
+    row = run.state["requests"].setdefault(key, {})
+    result = entry["result"]
+    message = result.get("message") or {}
+    usage = message.get("usage") or {}
+    usd = usage_cost(usage)
+    if row.get("collected_attempt", 0) >= int(attempt):
+        return usd
+    row.update(attempts=int(attempt), collected_attempt=int(attempt))
+    if result["type"] != "succeeded":
+        error = ((result.get("error") or {}).get("error") or {}).get("type") or result["type"]
+        # A malformed request fails again however often it is sent.
+        row.update(status="failed" if error == "invalid_request_error" else "retry", reason=error)
+        return usd
+    row["usd"] = row.get("usd", 0.0) + usd
+    add_tokens(row, usage)
+    write_json(run.folder / "raw" / f"{entry['custom_id']}.json", message)
+    if message.get("stop_reason") == "refusal":
+        details = message.get("stop_details") or {}
+        row.update(status="refused", reason=details.get("category") or "refusal")
+        return usd
+    store_answer(run, key, row, message)
     return usd
 
 
