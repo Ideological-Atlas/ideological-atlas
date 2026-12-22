@@ -94,6 +94,8 @@ export function AxisCard({
   return (
     <div
       id={id}
+      role="group"
+      aria-label={axis.name}
       className={clsx(
         'relative flex flex-col gap-6 rounded-xl border p-6 shadow-sm transition-all duration-300',
         !readOnly && 'hover:shadow-md',
@@ -137,30 +139,30 @@ export function AxisCard({
       {!readOnly && (
         <div id={isTarget ? 'atlas-axis-indifferent' : undefined} className="flex items-center gap-2">
           <button
+            type="button"
+            role="checkbox"
+            aria-checked={state.isIndifferent}
             onClick={actions.toggleIndifferent}
-            disabled={readOnly}
-            className={clsx(
-              'flex h-5 w-5 items-center justify-center rounded border transition-colors',
-              state.isIndifferent
-                ? 'bg-primary border-primary'
-                : 'border-muted-foreground hover:border-foreground bg-transparent',
-              readOnly && 'cursor-default opacity-50',
-            )}
-            style={
-              state.isIndifferent && customHexColor
-                ? { backgroundColor: customHexColor, borderColor: customHexColor }
-                : undefined
-            }
+            className="text-muted-foreground hover:text-foreground group flex min-h-8 items-center gap-2 text-sm transition-colors"
           >
-            {state.isIndifferent && (
-              <span className="material-symbols-outlined text-primary-foreground text-[16px] font-bold">check</span>
-            )}
-          </button>
-          <button
-            onClick={actions.toggleIndifferent}
-            disabled={readOnly}
-            className={clsx('text-muted-foreground text-sm transition-colors', !readOnly && 'hover:text-foreground')}
-          >
+            <span
+              aria-hidden="true"
+              className={clsx(
+                'flex h-5 w-5 items-center justify-center rounded border transition-colors',
+                state.isIndifferent
+                  ? 'bg-primary border-primary'
+                  : 'border-muted-foreground group-hover:border-foreground bg-transparent',
+              )}
+              style={
+                state.isIndifferent && customHexColor
+                  ? { backgroundColor: customHexColor, borderColor: customHexColor }
+                  : undefined
+              }
+            >
+              {state.isIndifferent && (
+                <span className="material-symbols-outlined text-primary-foreground text-[16px] font-bold">check</span>
+              )}
+            </span>
             {t('indifferent_label')}
           </button>
         </div>

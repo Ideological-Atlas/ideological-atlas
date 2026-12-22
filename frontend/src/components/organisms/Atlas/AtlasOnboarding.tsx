@@ -5,10 +5,10 @@ import { driver } from 'driver.js';
 import 'driver.js/dist/driver.css';
 import { useTranslations } from 'next-intl';
 import { useAuthStore } from '@/store/useAuthStore';
-import { useAtlasStore } from '@/store/useAtlasStore';
+import { useAtlasStore, type AnswerData } from '@/store/useAtlasStore';
 import { UsersService } from '@/lib/client/services/UsersService';
 import { Button } from '@/components/atoms/Button';
-import { AnimatePresence, motion } from 'framer-motion';
+import { Modal } from '@/components/molecules/Modal';
 import { getTutorialSteps } from '@/hooks/features/atlas/useAtlasTutorialSteps';
 
 interface AtlasOnboardingProps {
@@ -46,48 +46,44 @@ export function AtlasOnboarding({ mode = 'atlas', autoWelcome = true }: AtlasOnb
     return null;
   }, []);
 
+  /** The tour moves the first question by itself; the real answer is put back when it ends. */
+  const original = useRef<{ uuid: string; answer: AnswerData | undefined } | null>(null);
+
   const simulateAction = useCallback(
     (type: 'move' | 'margin' | 'reset') => {
-      const uuid = getFirstAxisUuid();
-      if (!uuid) return;
-      const authState = useAuthStore.getState();
-      const isVerified = authState.user?.is_verified ?? false;
+      const show = (uuid: string, answer: AnswerData | undefined) =>
+        useAtlasStore.setState(({ answers }) => {
+          const next = { ...answers };
+          if (answer) next[uuid] = answer;
+          else delete next[uuid];
+          return { answers: next };
+        });
 
-      if (type === 'move') {
-        useAtlasStore
-          .getState()
-          .saveAnswer(
-            uuid,
-            { value: 85, margin_left: 50, margin_right: 10, is_indifferent: false },
-            authState.isAuthenticated,
-            isVerified,
-          );
-      } else if (type === 'margin') {
-        useAtlasStore
-          .getState()
-          .saveAnswer(
-            uuid,
-            { value: -60, margin_left: 20, margin_right: 20, is_indifferent: false },
-            authState.isAuthenticated,
-            isVerified,
-          );
-      } else {
-        useAtlasStore.getState().deleteAnswer(uuid, authState.isAuthenticated, isVerified);
+      if (type === 'reset') {
+        if (original.current) show(original.current.uuid, original.current.answer);
+        original.current = null;
+        return;
       }
+      // The steps act with a delay: the tour may be over by then.
+      if (!driverObj.current?.isActive()) return;
+      const uuid = original.current?.uuid ?? getFirstAxisUuid();
+      if (!uuid) return;
+      original.current ??= { uuid, answer: useAtlasStore.getState().answers[uuid] };
+      show(
+        uuid,
+        type === 'move'
+          ? { value: 85, margin_left: 50, margin_right: 10, is_indifferent: false }
+          : { value: -60, margin_left: 20, margin_right: 20, is_indifferent: false },
+      );
     },
     [getFirstAxisUuid],
   );
 
   const toggleHeaderDescription = useCallback((action: 'expand' | 'collapse') => {
-    const btn = document.getElementById('atlas-header-toggle');
-    if (btn) {
-      const currentLabel = btn.getAttribute('aria-label');
-      const isExpanded = currentLabel === 'Collapse description';
-      if ((action === 'expand' && !isExpanded) || (action === 'collapse' && isExpanded)) {
-        btn.click();
-        setTimeout(() => driverObj.current?.refresh(), 400);
-      }
-    }
+    const button = document.getElementById('atlas-header-toggle');
+    if (!button || (button.getAttribute('aria-expanded') === 'true') === (action === 'expand')) return;
+    button.click();
+    setTimeout(() => driverObj.current?.refresh(), 400);
   }, []);
 
   const startTour = useCallback(() => {
@@ -173,9 +169,11 @@ export function AtlasOnboarding({ mode = 'atlas', autoWelcome = true }: AtlasOnb
     return () => {
       clearTimeout(timer);
       window.removeEventListener('start-atlas-tour', handleManualStart);
+      // Leaving the page in the middle of the tour must not keep its sample answer.
+      simulateAction('reset');
       if (driverObj.current) driverObj.current.destroy();
     };
-  }, [isAuthenticated, user, startTour, autoWelcome]);
+  }, [isAuthenticated, user, startTour, autoWelcome, simulateAction]);
 
   const markAsSeen = () => {
     if (isAuthenticated) {
@@ -199,65 +197,46 @@ export function AtlasOnboarding({ mode = 'atlas', autoWelcome = true }: AtlasOnb
   };
 
   return (
-    <AnimatePresence>
-      {showWelcomeModal && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center px-4">
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="absolute inset-0 bg-black/60 backdrop-blur-sm"
-            onClick={() => setShowWelcomeModal(false)}
-          />
+    <Modal isOpen={showWelcomeModal} onClose={handleSkipTutorial} maxWidth="max-w-sm" labelledBy="welcome-title">
+      <div className="p-6">
+        <div className="flex flex-col items-center text-center">
+          <div className="bg-primary/10 text-primary mb-5 flex h-16 w-16 items-center justify-center rounded-full">
+            <span className="material-symbols-outlined text-[32px]">school</span>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95, y: 20 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            className="bg-card text-card-foreground border-border relative w-full max-w-sm overflow-hidden rounded-2xl border p-6 shadow-2xl"
-          >
-            <div className="flex flex-col items-center text-center">
-              <div className="bg-primary/10 text-primary mb-5 flex h-16 w-16 items-center justify-center rounded-full">
-                <span className="material-symbols-outlined text-[32px]">school</span>
-              </div>
+          <h2 id="welcome-title" className="text-foreground mb-2 text-2xl font-black tracking-tight">
+            {tAtlas('welcome_modal.title')}
+          </h2>
 
-              <h2 className="text-foreground mb-2 text-2xl font-black tracking-tight">
-                {tAtlas('welcome_modal.title')}
-              </h2>
+          <p className="text-muted-foreground mb-6 text-sm leading-relaxed">{tAtlas('welcome_modal.description')}</p>
 
-              <p className="text-muted-foreground mb-6 text-sm leading-relaxed">
-                {tAtlas('welcome_modal.description')}
-              </p>
-
-              {!isAuthenticated && (
-                <div className="bg-secondary/50 mb-6 w-full rounded-lg p-3 text-xs font-medium text-amber-600 dark:text-amber-500">
-                  <span className="material-symbols-outlined mr-1 inline-block align-middle text-[14px]">warning</span>
-                  {tAtlas('welcome_modal.guest_note')}
-                </div>
-              )}
-
-              <div className="flex w-full flex-col gap-3">
-                <Button
-                  variant="primary"
-                  size="lg"
-                  onClick={handleStartTutorial}
-                  className="shadow-primary/20 w-full shadow-lg"
-                >
-                  {tAtlas('welcome_modal.start_btn')}
-                </Button>
-
-                <Button
-                  variant="ghost"
-                  onClick={handleSkipTutorial}
-                  className="text-muted-foreground hover:text-foreground w-full"
-                >
-                  {tAtlas('welcome_modal.skip_btn')}
-                </Button>
-              </div>
+          {!isAuthenticated && (
+            <div className="bg-secondary/50 mb-6 w-full rounded-lg p-3 text-xs font-medium text-amber-600 dark:text-amber-500">
+              <span className="material-symbols-outlined mr-1 inline-block align-middle text-[14px]">warning</span>
+              {tAtlas('welcome_modal.guest_note')}
             </div>
-          </motion.div>
+          )}
+
+          <div className="flex w-full flex-col gap-3">
+            <Button
+              variant="primary"
+              size="lg"
+              onClick={handleStartTutorial}
+              className="shadow-primary/20 w-full shadow-lg"
+            >
+              {tAtlas('welcome_modal.start_btn')}
+            </Button>
+
+            <Button
+              variant="ghost"
+              onClick={handleSkipTutorial}
+              className="text-muted-foreground hover:text-foreground w-full"
+            >
+              {tAtlas('welcome_modal.skip_btn')}
+            </Button>
+          </div>
         </div>
-      )}
-    </AnimatePresence>
+      </div>
+    </Modal>
   );
 }

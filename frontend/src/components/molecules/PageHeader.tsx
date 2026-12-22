@@ -69,7 +69,8 @@ export function PageHeader({ title, description, affinity, variant = 'default' }
           id="atlas-header-toggle"
           onClick={() => setIsExpanded(!isExpanded)}
           className="text-muted-foreground hover:bg-background/50 hover:text-foreground flex h-8 w-8 items-center justify-center rounded-full backdrop-blur-sm transition-colors"
-          aria-label={isExpanded ? 'Collapse description' : 'Expand description'}
+          aria-expanded={isExpanded}
+          aria-label={t('toggle_description')}
         >
           <motion.span
             animate={{ rotate: isExpanded ? 180 : 0 }}

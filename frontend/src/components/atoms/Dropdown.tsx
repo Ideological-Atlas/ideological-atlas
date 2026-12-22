@@ -54,9 +54,20 @@ export function Dropdown<T extends string | number>({
   const selectedBg = isOther ? 'bg-other-user text-white' : 'bg-primary text-primary-foreground';
 
   return (
-    <div ref={scope} className="relative inline-block w-full text-left">
+    <div
+      ref={scope}
+      className="relative inline-block w-full text-left"
+      onKeyDown={event => {
+        if (event.key !== 'Escape' || !isOpen) return;
+        event.stopPropagation();
+        setIsOpen(false);
+        scope.current?.querySelector('button')?.focus();
+      }}
+    >
       <motion.button
+        type="button"
         whileTap={{ scale: 0.97 }}
+        aria-expanded={isOpen}
         onClick={() => setIsOpen(!isOpen)}
         className={clsx(
           'flex w-full items-center justify-between gap-3 rounded-lg border px-3 py-2 transition-colors',
@@ -77,6 +88,7 @@ export function Dropdown<T extends string | number>({
           </span>
         </div>
         <span
+          aria-hidden="true"
           className="material-symbols-outlined text-muted-foreground shrink-0 text-[20px] transition-transform duration-300"
           style={{ transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
         >
@@ -85,6 +97,8 @@ export function Dropdown<T extends string | number>({
       </motion.button>
 
       <nav
+        aria-label={label}
+        inert={!isOpen}
         className={clsx(
           'border-border/50 absolute top-full z-50 mt-2 w-max min-w-full rounded-xl border shadow-2xl',
           'bg-zinc-900',
@@ -95,22 +109,25 @@ export function Dropdown<T extends string | number>({
       >
         <ul className="scrollbar-thin scrollbar-thumb-zinc-700 scrollbar-track-transparent flex max-h-[240px] flex-col gap-1 overflow-y-auto p-1">
           {options.map(option => (
-            <motion.li
-              key={String(option)}
-              className={clsx(
-                'flex cursor-pointer items-center justify-between rounded-lg px-3 py-2 text-left text-sm font-bold transition-colors',
-                value === option ? selectedBg : 'text-zinc-300 hover:bg-zinc-800 hover:text-white',
-              )}
-              onClick={() => {
-                onChange(option);
-                setIsOpen(false);
-              }}
-            >
-              <span className="mr-4 truncate">
-                {option}
-                {suffix}
-              </span>
-              {value === option && <span className="text-[10px] font-normal opacity-70">{t('current')}</span>}
+            <motion.li key={String(option)}>
+              <button
+                type="button"
+                aria-pressed={value === option}
+                className={clsx(
+                  'flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm font-bold transition-colors',
+                  value === option ? selectedBg : 'text-zinc-300 hover:bg-zinc-800 hover:text-white',
+                )}
+                onClick={() => {
+                  onChange(option);
+                  setIsOpen(false);
+                }}
+              >
+                <span className="mr-4 truncate">
+                  {option}
+                  {suffix}
+                </span>
+                {value === option && <span className="text-[10px] font-normal opacity-70">{t('current')}</span>}
+              </button>
             </motion.li>
           ))}
         </ul>

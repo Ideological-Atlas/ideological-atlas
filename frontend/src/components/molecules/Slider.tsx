@@ -1,9 +1,11 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useTranslations } from 'next-intl';
 import { clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 import { SliderThumb } from '@/components/atoms/slider/SliderThumb';
+import { DEFAULT_MARGIN } from '@/lib/domain/answer-defaults';
 import { SliderTrackVisuals } from '@/components/atoms/slider/SliderTrackVisuals';
 
 interface SliderProps {
@@ -67,6 +69,7 @@ export const Slider = ({
   otherCustomColor,
   primaryOverlay,
 }: SliderProps) => {
+  const t = useTranslations('Atlas');
   const containerRef = useRef<HTMLDivElement>(null);
   const [isDragging, setIsDragging] = useState<null | 'center' | 'left' | 'right'>(null);
 
@@ -80,20 +83,71 @@ export const Slider = ({
 
   const activeColor = customHexColor ? customHexColor : variant === 'other' ? 'var(--other-user)' : 'var(--primary)';
 
-  const hasOther = otherValue !== undefined || otherIsNotAnswered || otherIsIndifferent;
+  const hasOther = (otherValue !== undefined && otherValue !== null) || otherIsNotAnswered || otherIsIndifferent;
   const otherCenterPercent = hasOther && otherValue !== null && otherValue !== undefined ? toPercent(otherValue) : 50;
   const otherColor = otherCustomColor || 'var(--other-user-strong)';
 
   let otherLeftPercent = 0;
   let otherRightPercent = 0;
   if (hasOther && otherValue !== null && otherValue !== undefined) {
-    const omL = otherMarginLeft ?? 25;
-    const omR = otherMarginRight ?? 25;
+    const omL = otherMarginLeft ?? DEFAULT_MARGIN;
+    const omR = otherMarginRight ?? DEFAULT_MARGIN;
     const otherLeftVal = Math.max(-100, otherValue - omL);
     const otherRightVal = Math.min(100, otherValue + omR);
     otherLeftPercent = toPercent(otherLeftVal);
     otherRightPercent = toPercent(otherRightVal);
   }
+
+  const moveCenter = (next: number) =>
+    onChange?.({
+      value: next,
+      marginLeft: Math.min(marginLeft, next + 100),
+      marginRight: Math.min(marginRight, 100 - next),
+    });
+
+  /** "80 % towards Equality": the numbers mean nothing without the side they lean to. */
+  const describe = (position: number) => {
+    if (position === 0) return t('slider_center');
+    return t('slider_towards', { percent: Math.abs(position), side: (position < 0 ? leftLabel : rightLabel) ?? '' });
+  };
+  const interactive = !readOnly && Boolean(onChange);
+  const controls = interactive && {
+    left: {
+      label: t('slider_left_margin'),
+      value: marginLeft,
+      min: 0,
+      max: value + 100,
+      valueText: describe(leftBoundVal),
+      onChange: (next: number) => onChange?.({ marginLeft: next }),
+      onCommit,
+    },
+    center: {
+      label: t('slider_position'),
+      value,
+      min: -100,
+      max: 100,
+      valueText: describe(value),
+      onChange: moveCenter,
+      onCommit,
+    },
+    right: {
+      label: t('slider_right_margin'),
+      value: marginRight,
+      min: 0,
+      max: 100 - value,
+      valueText: describe(rightBoundVal),
+      onChange: (next: number) => onChange?.({ marginRight: next }),
+      onCommit,
+    },
+  };
+  const summary = [
+    hasOther && topLabel
+      ? `${topLabel}: ${otherIsNotAnswered ? otherNotAnsweredLabel : otherIsIndifferent ? otherIndifferentLabel : describe(otherValue ?? 0)}`
+      : null,
+    `${bottomLabel ?? t('slider_position')}: ${isNotAnswered ? notAnsweredLabel : isIndifferent ? indifferentLabel : describe(value)}`,
+  ]
+    .filter(Boolean)
+    .join('. ');
 
   const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (readOnly || !onChange || isIndifferent || isNotAnswered || primaryOverlay) return;
@@ -120,6 +174,7 @@ export const Slider = ({
     else setIsDragging('right');
 
     (e.target as Element).setPointerCapture(e.pointerId);
+    containerRef.current?.querySelector<HTMLElement>('[data-thumb="center"]')?.focus({ preventScroll: true });
   };
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
@@ -133,12 +188,7 @@ export const Slider = ({
     const rawVal = Math.round((percent / 100) * 200 - 100);
 
     if (isDragging === 'center') {
-      const newVal = rawVal;
-      const maxAllowedLeft = newVal + 100;
-      const maxAllowedRight = 100 - newVal;
-      const newMarginLeft = Math.min(marginLeft, maxAllowedLeft);
-      const newMarginRight = Math.min(marginRight, maxAllowedRight);
-      onChange({ value: newVal, marginLeft: newMarginLeft, marginRight: newMarginRight });
+      moveCenter(rawVal);
     } else if (isDragging === 'left') {
       const cappedVal = Math.min(rawVal, value);
       const newMarginLeft = value - cappedVal;
@@ -167,6 +217,8 @@ export const Slider = ({
     if (!container || !onThumbWheel) return;
 
     const handleWheel = (e: WheelEvent) => {
+      // Scrolling the page over a question must not answer it: the slider has to be in use.
+      if (!container.contains(document.activeElement)) return;
       const rect = container.getBoundingClientRect();
       const mouseX = e.clientX - rect.left;
       const thumbX = (centerPercent / 100) * rect.width;
@@ -185,6 +237,7 @@ export const Slider = ({
 
   return (
     <div className={twMerge('flex w-full flex-col select-none', readOnly && 'opacity-90', className)}>
+      {!interactive && <p className="sr-only">{summary}</p>}
       <div ref={containerRef} className="relative flex flex-col pt-6 pb-2">
         {hasOther &&
           !isDraft &&
@@ -271,6 +324,7 @@ export const Slider = ({
                   <>
                     <SliderThumb
                       left={leftPercent}
+                      control={controls ? controls.left : undefined}
                       active={isDragging === 'left'}
                       type="bracket"
                       color={activeColor}
@@ -278,6 +332,7 @@ export const Slider = ({
                     />
                     <SliderThumb
                       left={rightPercent}
+                      control={controls ? controls.right : undefined}
                       active={isDragging === 'right'}
                       type="bracket"
                       color={activeColor}
@@ -285,6 +340,7 @@ export const Slider = ({
                     />
                     <SliderThumb
                       left={centerPercent}
+                      control={controls ? controls.center : undefined}
                       active={isDragging === 'center'}
                       type="center"
                       color={activeColor}

@@ -15,8 +15,19 @@ export const FormField = forwardRef<HTMLInputElement, FormFieldProps>(
         <Label htmlFor={id} className="mb-2 block">
           {label}
         </Label>
-        <Input ref={ref} id={id} error={!!error} {...props} />
-        {error && <p className="text-destructive mt-1 text-xs">{error}</p>}
+        <Input
+          ref={ref}
+          id={id}
+          error={!!error}
+          aria-invalid={!!error}
+          aria-describedby={error ? `${id}-error` : undefined}
+          {...props}
+        />
+        {error && (
+          <p id={`${id}-error`} className="text-destructive mt-1 text-xs">
+            {error}
+          </p>
+        )}
       </div>
     );
   },

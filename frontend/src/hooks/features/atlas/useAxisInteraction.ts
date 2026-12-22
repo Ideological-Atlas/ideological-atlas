@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
+import { DEFAULT_MARGIN } from '@/lib/domain/answer-defaults';
 import type { AnswerData, AnswerUpdatePayload } from '@/store/useAtlasStore';
 
 interface UseAxisInteractionProps {
@@ -11,18 +12,15 @@ interface UseAxisInteractionProps {
 
 export function useAxisInteraction({ axisUuid, answerData, onSave, onDelete, readOnly }: UseAxisInteractionProps) {
   const [value, setValue] = useState(0);
-  const [marginLeft, setMarginLeft] = useState(25);
-  const [marginRight, setMarginRight] = useState(25);
+  const [marginLeft, setMarginLeft] = useState(DEFAULT_MARGIN);
+  const [marginRight, setMarginRight] = useState(DEFAULT_MARGIN);
   const [isIndifferent, setIsIndifferent] = useState(false);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
   const saveTimeoutRef = useRef<NodeJS.Timeout | null>(null);
-  const isMounted = useRef(false);
 
   useEffect(() => {
-    isMounted.current = true;
     return () => {
-      isMounted.current = false;
       if (saveTimeoutRef.current) clearTimeout(saveTimeoutRef.current);
     };
   }, []);
@@ -37,28 +35,13 @@ export function useAxisInteraction({ axisUuid, answerData, onSave, onDelete, rea
 
       setIsIndifferent(prev => (prev !== newIndifferent ? newIndifferent : prev));
 
-      const newMl = answerData.margin_left;
-      const newMr = answerData.margin_right;
-
-      if (newMl !== undefined && newMl !== null) {
-        setMarginLeft(newMl);
-      } else if (!isMounted.current) {
-        const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
-        setMarginLeft(isMobile ? 35 : 25);
-      }
-
-      if (newMr !== undefined && newMr !== null) {
-        setMarginRight(newMr);
-      } else if (!isMounted.current) {
-        const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
-        setMarginRight(isMobile ? 35 : 25);
-      }
+      setMarginLeft(answerData.margin_left ?? DEFAULT_MARGIN);
+      setMarginRight(answerData.margin_right ?? DEFAULT_MARGIN);
     } else {
       setValue(0);
       setIsIndifferent(false);
-      const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
-      setMarginLeft(isMobile ? 35 : 25);
-      setMarginRight(isMobile ? 35 : 25);
+      setMarginLeft(DEFAULT_MARGIN);
+      setMarginRight(DEFAULT_MARGIN);
     }
   }, [answerData]);
 
@@ -143,10 +126,8 @@ export function useAxisInteraction({ axisUuid, answerData, onSave, onDelete, rea
 
     if (nextState) {
       setValue(0);
-      const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
-      const defaultM = isMobile ? 35 : 25;
-      setMarginLeft(defaultM);
-      setMarginRight(defaultM);
+      setMarginLeft(DEFAULT_MARGIN);
+      setMarginRight(DEFAULT_MARGIN);
 
       commitSave({ is_indifferent: true, value: null, margin_left: null, margin_right: null });
     } else {
@@ -170,8 +151,8 @@ export function useAxisInteraction({ axisUuid, answerData, onSave, onDelete, rea
       } else {
         setIsIndifferent(false);
         setValue(newData.value ?? 0);
-        setMarginLeft(newData.margin_left ?? 10);
-        setMarginRight(newData.margin_right ?? 10);
+        setMarginLeft(newData.margin_left ?? DEFAULT_MARGIN);
+        setMarginRight(newData.margin_right ?? DEFAULT_MARGIN);
       }
 
       commitSave(newData);

@@ -34,6 +34,8 @@ export const PasswordField = forwardRef<HTMLInputElement, PasswordFieldProps>(
           id={id}
           type={showPassword ? 'text' : 'password'}
           error={!!error}
+          aria-invalid={!!error}
+          aria-describedby={error ? `${id}-error` : undefined}
           disabled={disabled}
           startIcon={<span className="material-symbols-outlined text-[20px]">lock</span>}
           endIcon={
@@ -41,8 +43,8 @@ export const PasswordField = forwardRef<HTMLInputElement, PasswordFieldProps>(
               type="button"
               onClick={() => setShowPassword(!showPassword)}
               disabled={disabled}
-              className="text-muted-foreground hover:text-foreground flex items-center justify-center focus:outline-none"
-              tabIndex={-1}
+              aria-label={showPassword ? t('hide_password') : t('show_password')}
+              className="text-muted-foreground hover:text-foreground focus-visible:ring-ring flex items-center justify-center rounded focus-visible:ring-2 focus-visible:outline-none"
             >
               <span className="material-symbols-outlined text-[20px]">
                 {showPassword ? 'visibility_off' : 'visibility'}
@@ -51,7 +53,11 @@ export const PasswordField = forwardRef<HTMLInputElement, PasswordFieldProps>(
           }
           {...props}
         />
-        {error && <p className="text-destructive text-xs">{error}</p>}
+        {error && (
+          <p id={`${id}-error`} className="text-destructive text-xs">
+            {error}
+          </p>
+        )}
       </div>
     );
   },

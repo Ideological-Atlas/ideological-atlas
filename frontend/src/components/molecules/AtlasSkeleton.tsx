@@ -11,10 +11,10 @@ export function AtlasSkeleton() {
           <Skeleton className="h-12 w-full rounded-xl" />
         </div>
       </aside>
-      <main className="flex-1 space-y-8">
+      <div className="flex-1 space-y-8">
         <Skeleton className="h-48 w-full rounded-2xl" />
         <Skeleton className="h-96 w-full rounded-2xl" />
-      </main>
+      </div>
     </div>
   );
 }

@@ -66,6 +66,11 @@ export function AxisHeader({
             >
               <button
                 type="button"
+                aria-label={tCommon('info')}
+                aria-expanded={showDescription}
+                onKeyDown={e => {
+                  if (e.key === 'Escape') setShowDescription(false);
+                }}
                 className="text-muted-foreground hover:text-foreground hover:bg-secondary flex h-5 w-5 cursor-help items-center justify-center rounded-full border border-current text-[10px] font-bold transition-colors"
                 onClick={e => {
                   e.stopPropagation();
@@ -101,6 +106,8 @@ export function AxisHeader({
                         <div className="mb-3 flex shrink-0 items-center justify-between">
                           <span className="text-sm font-bold tracking-wider uppercase">{tCommon('info')}</span>
                           <button
+                            type="button"
+                            aria-label={t('close_modal')}
                             onClick={e => {
                               e.stopPropagation();
                               setShowDescription(false);

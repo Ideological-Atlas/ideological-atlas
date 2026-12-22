@@ -32,11 +32,15 @@ export function AxisControls({
   return (
     <div className="flex w-full shrink-0 items-center justify-end gap-2 md:w-auto md:justify-start">
       <button
+        type="button"
         onClick={onReset}
         title={t('reset_label')}
+        aria-label={t('reset_label')}
         className="text-muted-foreground hover:bg-secondary hover:text-foreground flex h-8 w-8 items-center justify-center rounded-full transition-colors"
       >
-        <span className="material-symbols-outlined text-[20px]">restart_alt</span>
+        <span aria-hidden="true" className="material-symbols-outlined text-[20px]">
+          restart_alt
+        </span>
       </button>
       {!isIndifferent && !readOnly && (
         <div className="relative z-20 min-w-[120px]">

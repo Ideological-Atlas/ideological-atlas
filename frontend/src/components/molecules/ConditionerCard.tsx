@@ -84,8 +84,9 @@ export function ConditionerCard({
   const renderInput = () => {
     if (conditioner.type === TypeEnum.BOOLEAN) {
       return (
-        <div className="flex gap-4">
+        <div role="group" aria-label={conditioner.name} className="flex gap-4">
           <Button
+            aria-pressed={value === 'true'}
             variant={value === 'true' ? activeBtnVariant : 'secondary'}
             onClick={() => handleChange('true')}
             className="w-24"
@@ -94,6 +95,7 @@ export function ConditionerCard({
             {t('yes')}
           </Button>
           <Button
+            aria-pressed={value === 'false'}
             variant={value === 'false' ? activeBtnVariant : 'secondary'}
             onClick={() => handleChange('false')}
             className="w-24"
@@ -136,6 +138,7 @@ export function ConditionerCard({
           <div className="w-full max-w-xs">
             <Input
               type="number"
+              aria-label={conditioner.name}
               value={value}
               onChange={e => handleChange(e.target.value)}
               placeholder={t('numeric_placeholder')}
@@ -149,6 +152,7 @@ export function ConditionerCard({
           <div className="w-full">
             <Input
               type="text"
+              aria-label={conditioner.name}
               value={value}
               onChange={e => handleChange(e.target.value)}
               placeholder={t('text_placeholder')}
@@ -203,11 +207,15 @@ export function ConditionerCard({
 
         {!readOnly && isAnswered && (
           <button
+            type="button"
             onClick={handleReset}
             title={t('reset_label')}
+            aria-label={t('reset_label')}
             className="text-muted-foreground hover:bg-secondary hover:text-foreground mr-8 flex h-8 w-8 items-center justify-center rounded-full transition-colors md:mr-0"
           >
-            <span className="material-symbols-outlined text-[20px]">restart_alt</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-[20px]">
+              restart_alt
+            </span>
           </button>
         )}
       </div>
