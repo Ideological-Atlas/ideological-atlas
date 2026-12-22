@@ -5,10 +5,11 @@ import { useLocale, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
 import { Link } from '@/components/atoms/SmartLink';
 import { ConnectedService } from '@/lib/client/services/ConnectedService';
-import type { Profile } from '@/lib/client/models/Profile';
+import type { ProfileSummary } from '@/lib/client/models/ProfileSummary';
+import { entityHref } from '@/lib/entity-links';
 import { formatPeriod } from '@/lib/period';
 
-function profileName(profile: Profile, locale: string) {
+function profileName(profile: ProfileSummary, locale: string) {
   return locale === 'es' ? profile.name_es : profile.name_en;
 }
 
@@ -17,17 +18,18 @@ function profileHref(locale: string, uuid: string) {
 }
 
 export function EntityCardActions({
-  entityUuid,
+  entity,
   publishedProfileUuids,
 }: {
-  entityUuid: string;
+  entity: { uuid: string; slug?: string | null; name: string };
   /** Published stages of the entity, when the catalogue already resolved them. */
   publishedProfileUuids?: string[] | null;
 }) {
   const locale = useLocale();
+  const entityUuid = entity.uuid;
   const router = useRouter();
   const t = useTranslations('Connected');
-  const [profiles, setProfiles] = useState<Profile[]>();
+  const [profiles, setProfiles] = useState<ProfileSummary[]>();
   const [isLoading, setIsLoading] = useState(false);
   const [isStagePickerOpen, setIsStagePickerOpen] = useState(false);
   const atlasButtonRef = useRef<HTMLButtonElement>(null);
@@ -86,23 +88,27 @@ export function EntityCardActions({
     <nav
       aria-label={t('quick_actions')}
       className="border-border relative z-10 mt-auto grid gap-2 border-t p-4 sm:grid-cols-2"
-      onClick={event => event.stopPropagation()}
-      onKeyDown={event => event.stopPropagation()}
     >
       <Link
-        href={`/${locale}/entities/${entityUuid}`}
+        href={entityHref(locale, entity)}
         className="border-border bg-background text-foreground hover:bg-accent focus-visible:ring-ring inline-flex min-h-11 min-w-0 items-center justify-center gap-2 rounded-lg border px-3 text-center text-xs font-bold transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none sm:text-sm"
       >
         <span aria-hidden="true" className="material-symbols-outlined text-lg">
           article
         </span>
-        <span className="truncate">{t('open_entity_short')}</span>
+        <span className="truncate">
+          {t('open_entity_short')}
+          <span className="sr-only">: {entity.name}</span>
+        </span>
       </Link>
       <div className="relative min-w-0">
         {singleStageHref ? (
           <Link href={singleStageHref} className={atlasActionClass}>
             {atlasIcon}
-            <span>{t('open_atlas')}</span>
+            <span>
+              {t('open_atlas')}
+              <span className="sr-only">: {entity.name}</span>
+            </span>
           </Link>
         ) : (
           <button

@@ -1,0 +1,72 @@
+import { useLocale, useTranslations } from 'next-intl';
+import { entityHref } from '@/lib/entity-links';
+
+interface IndexEntry {
+  uuid: string;
+  slug?: string | null;
+  name: string;
+}
+
+const letterOf = (name: string) => {
+  const first =
+    name
+      .normalize('NFD')
+      .replace(/[^\p{L}\p{N}]/gu, '')[0]
+      ?.toUpperCase() ?? '#';
+  return /[A-Z]/.test(first) ? first : '#';
+};
+
+/** Every entity in one page: the shortest way to any of them for people and for search engines. */
+export function EncyclopediaIndex({ entities }: { entities: IndexEntry[] }) {
+  const locale = useLocale();
+  const t = useTranslations('Catalogue');
+  const letters = new Map<string, IndexEntry[]>();
+  for (const entity of [...entities].sort((a, b) => a.name.localeCompare(b.name, locale))) {
+    const letter = letterOf(entity.name);
+    letters.set(letter, [...(letters.get(letter) ?? []), entity]);
+  }
+  return (
+    <>
+      <header className="max-w-3xl space-y-3">
+        <h1 className="text-4xl font-black tracking-tight">{t('index_title')}</h1>
+        <p className="text-muted-foreground leading-relaxed">
+          {entities.length ? t('index_intro', { count: entities.length }) : t('index_empty')}
+        </p>
+      </header>
+      {letters.size > 0 && (
+        <nav aria-label={t('index_letters')} className="mt-6">
+          <ul className="flex flex-wrap gap-1">
+            {[...letters.keys()].map(letter => (
+              <li key={letter}>
+                <a
+                  href={`#letter-${letter}`}
+                  className="border-border hover:border-primary hover:text-primary inline-flex size-11 items-center justify-center rounded-lg border font-bold transition-colors"
+                >
+                  {letter}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+      {[...letters].map(([letter, entries]) => (
+        <section key={letter} id={`letter-${letter}`} className="mt-10 scroll-mt-24">
+          <h2 className="border-border mb-2 border-b pb-2 text-2xl font-black">{letter}</h2>
+          <ul className="gap-x-8 sm:columns-2 lg:columns-3">
+            {entries.map(entity => (
+              <li key={entity.uuid} className="break-inside-avoid">
+                {/* Plain links: hundreds of client components would weigh more than the list. */}
+                <a
+                  href={entityHref(locale, entity)}
+                  className="hover:text-primary flex min-h-11 items-center py-1 underline-offset-4 hover:underline"
+                >
+                  {entity.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  );
+}
