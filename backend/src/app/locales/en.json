@@ -50,7 +50,7 @@
   "registration_reminder_30_days": {
     "button": "Verify and Save Account",
     "fallback_text": "Direct link:",
-    "intro": "It's been a month since you signed up. To keep our database clean, unverified accounts are periodically removed.",
+    "intro": "It's been a month since you signed up. To keep our database clean, unverified accounts without saved answers are periodically removed.",
     "salutation": "Regards,",
     "subject": "Last chance to verify your account",
     "team": "The Ideological Atlas Team",

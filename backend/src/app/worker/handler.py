@@ -5,6 +5,8 @@ from typing import Any, Literal
 from app.cli.catalogue import build
 from app.core.config import settings
 from app.core.logging import logger
+from app.repositories import answers as answers_repo
+from app.repositories import completed as completed_repo
 from app.repositories import users as users_repo
 from app.services import email as email_service
 
@@ -39,10 +41,25 @@ def send_verification_reminders() -> dict[str, Any]:
     return {"sent": sent}
 
 
+def _has_answers(user_uuid: str) -> bool:
+    return bool(
+        answers_repo.list_axis_answers(user_uuid)
+        or answers_repo.list_conditioner_answers(user_uuid)
+        or completed_repo.latest_for_user(user_uuid)
+    )
+
+
 def delete_unverified_users() -> dict[str, Any]:
+    """Remove the accounts that nobody confirmed nor used.
+
+    Answers can be saved before verifying the email, and that email may never have
+    arrived, so an account with answers is kept.
+    """
     cutoff = (_today() - timedelta(days=31)).isoformat()
     deleted = 0
     for user in users_repo.list_unverified_before(cutoff):
+        if _has_answers(user["uuid"]):
+            continue
         email = user.get("email")
         language = user.get("preferred_language") or "es"
         username = user.get("username")

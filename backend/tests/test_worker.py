@@ -52,6 +52,22 @@ class WorkerTestCase(BaseTestCase):
         self.assertEqual(result["deleted"], 1)
         self.assertIsNone(users_repo.get_by_email("old@example.com"))
 
+    def test_delete_keeps_unverified_users_with_answers(self) -> None:
+        from app.repositories import answers as answers_repo
+        from app.repositories import users as users_repo
+        from app.services.content_cache import get_content
+        from app.worker.handler import handler
+
+        user = users_repo.create_user(email="answers@example.com", password="Sup3rSecret!")
+        self._backdate_user(user, 40)
+        conditioner_uuid = next(iter(get_content().conditioners))
+        answers_repo.upsert_conditioner_answer(user["uuid"], conditioner_uuid, "Sí")
+
+        result = handler({"action": "delete_unverified_users"})
+
+        self.assertEqual(result["deleted"], 0)
+        self.assertIsNotNone(users_repo.get_by_email("answers@example.com"))
+
     def test_delete_keeps_recent_users(self) -> None:
         from app.repositories import users as users_repo
         from app.worker.handler import handler
