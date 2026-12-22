@@ -3,7 +3,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, Query, Request, status
 from fastapi.responses import Response
 
-from app.api.deps import get_language, optional_user, require_user, require_verified
+from app.api.deps import get_language, optional_user, require_user
 from app.core.errors import BadRequestError, NotFoundError
 from app.core.i18n import Language
 from app.core.pagination import DEFAULT_PAGE_SIZE, paginate
@@ -11,12 +11,33 @@ from app.db.keys import normalize_uuid
 from app.repositories import answers as answers_repo
 from app.repositories import completed as completed_repo
 from app.repositories import users as users_repo
-from app.schemas.answers import AxisAnswerUpsertRequest, ConditionerAnswerUpsertRequest
+from app.schemas.answers import (
+    AxisAnswerUpsertRequest,
+    BulkAnswersRequest,
+    BulkAnswersResponse,
+    CompletedAnswerRequest,
+    ConditionerAnswerUpsertRequest,
+)
 from app.services.affinity import AffinityCalculator
 from app.services.affinity_payload import build_affinity_payload
 from app.services.content_cache import get_content
 
 router = APIRouter(tags=["answers"])
+
+
+@router.put("/api/answers/bulk/", response_model=BulkAnswersResponse)
+def save_answers(
+    payload: BulkAnswersRequest,
+    request: Request,
+    language: Language = Depends(get_language),
+) -> dict[str, int]:
+    user = require_user(request, language)
+    return answers_repo.save_many(
+        user["uuid"],
+        payload.model_dump(exclude={"mode"}),
+        get_content(),
+        overwrite=payload.mode == "overwrite",
+    )
 
 
 @router.post("/api/answers/axis/{uuid}/", status_code=status.HTTP_201_CREATED)
@@ -26,7 +47,7 @@ def upsert_axis_answer(
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     content = get_content()
 
     axis_uuid = normalize_uuid(uuid)
@@ -53,7 +74,7 @@ def delete_axis_answer(
     request: Request,
     language: Language = Depends(get_language),
 ) -> Response:
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     axis_uuid = normalize_uuid(uuid)
     if not axis_uuid:
         raise NotFoundError(language.text("axis_not_found"))
@@ -73,7 +94,7 @@ def list_axis_answers(
     limit: int | None = Query(default=None),
     offset: int = Query(default=0, ge=0),
 ) -> dict[str, Any]:
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     identifier = normalize_uuid(section_uuid) or section_uuid
 
     items = [
@@ -92,7 +113,7 @@ def upsert_conditioner_answer(
     request: Request,
     language: Language = Depends(get_language),
 ) -> dict[str, Any]:
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     content = get_content()
 
     conditioner_uuid = normalize_uuid(uuid)
@@ -109,7 +130,7 @@ def delete_conditioner_answer(
     request: Request,
     language: Language = Depends(get_language),
 ) -> Response:
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     conditioner_uuid = normalize_uuid(uuid)
     if not conditioner_uuid:
         raise NotFoundError(language.text("conditioner_not_found"))
@@ -126,7 +147,7 @@ def list_conditioner_answers(
     limit: int | None = Query(default=None),
     offset: int = Query(default=0, ge=0),
 ) -> dict[str, Any]:
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     content = get_content()
     identifier = normalize_uuid(complexity_uuid) or complexity_uuid
 
@@ -143,62 +164,60 @@ def list_conditioner_answers(
     return paginate(request, items[offset : offset + page_size], count, limit, offset)
 
 
-def _serialize_completed(item: dict[str, Any]) -> dict[str, Any]:
-    payload = completed_repo.serialize(item)
-    user_uuid = payload.get("completed_by")
-    if user_uuid:
-        user = users_repo.get_by_uuid(user_uuid)
-        payload["completed_by"] = users_repo.to_simple_user(user) if user else None
-    else:
-        payload["completed_by"] = None
-    return payload
+def visible_author(item: dict[str, Any], reader: dict[str, Any] | None) -> dict[str, Any] | None:
+    """Author of a shared result, unless the profile is private and somebody else reads it."""
+    user_uuid = item.get("completed_by")
+    author = users_repo.get_by_uuid(user_uuid) if user_uuid else None
+    if not author:
+        return None
+    is_owner = reader is not None and reader["uuid"] == author["uuid"]
+    return author if is_owner or author.get("is_public") else None
+
+
+def _serialize_completed(item: dict[str, Any], reader: dict[str, Any] | None) -> dict[str, Any]:
+    author = visible_author(item, reader)
+    return {
+        **completed_repo.serialize(item),
+        "completed_by": users_repo.to_simple_user(author) if author else None,
+    }
 
 
 @router.get("/api/answers/completed/latest/")
 def latest_completed_answer(
     request: Request, language: Language = Depends(get_language)
 ) -> dict[str, Any]:
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     item = completed_repo.latest_for_user(user["uuid"])
     if not item:
         raise NotFoundError(language.text("completed_answer_not_found"))
-    return _serialize_completed(item)
+    return _serialize_completed(item, user)
 
 
 @router.post("/api/answers/completed/generate/", status_code=status.HTTP_201_CREATED)
-async def generate_completed_answer(
-    request: Request, language: Language = Depends(get_language)
+def generate_completed_answer(
+    request: Request,
+    payload: CompletedAnswerRequest | None = None,
+    language: Language = Depends(get_language),
 ) -> dict[str, Any]:
+    """Freeze a result to share it. Signed-in readers share the answers in their account."""
     user = optional_user(request)
-    body: dict[str, Any] = {}
-    content_type = request.headers.get("content-type", "")
-    if "application/json" in content_type:
-        try:
-            body = await request.json()
-        except ValueError:
-            body = {}
-
-    if not user:
-        if not body.get("axis") and not body.get("conditioners"):
-            raise BadRequestError(language.text("anonymous_answers_required"))
-        has_axis = "axis" in body
-        has_conditioners = "conditioners" in body
-        if not (has_axis and has_conditioners):
-            raise BadRequestError(language.text("anonymous_answers_required"))
-
-    item = completed_repo.generate_snapshot(user["uuid"] if user else None, body)
-    return _serialize_completed(item)
+    item = completed_repo.generate_snapshot(
+        user["uuid"] if user else None, payload.model_dump() if payload else None
+    )
+    if not item:
+        raise BadRequestError(language.text("anonymous_answers_required"))
+    return _serialize_completed(item, user)
 
 
 @router.get("/api/answers/completed/{uuid}/")
 def retrieve_completed_answer(
-    uuid: str, language: Language = Depends(get_language)
+    uuid: str, request: Request, language: Language = Depends(get_language)
 ) -> dict[str, Any]:
     identifier = normalize_uuid(uuid) or uuid
     item = completed_repo.get_by_uuid(identifier)
     if not item:
         raise NotFoundError(language.text("completed_answer_not_found"))
-    return _serialize_completed(item)
+    return _serialize_completed(item, optional_user(request))
 
 
 @router.get("/api/answers/completed/{target_answer_uuid}/affinity/")
@@ -214,6 +233,7 @@ def completed_answer_affinity(
     if not target:
         raise NotFoundError(language.text("completed_answer_not_found"))
 
+    user = optional_user(request)
     if source_answer_uuid:
         source_identifier = normalize_uuid(source_answer_uuid) or source_answer_uuid
         source_snapshot = completed_repo.get_by_uuid(source_identifier)
@@ -221,7 +241,6 @@ def completed_answer_affinity(
             raise NotFoundError(language.text("source_answer_not_found"))
         source_data = completed_repo.map_answers_for_calculation(source_snapshot, content)
     else:
-        user = optional_user(request)
         if not user:
             raise BadRequestError(language.text("anonymous_source_required"))
         source_data = answers_repo.map_answers_for_calculation(user["uuid"], content)
@@ -229,8 +248,7 @@ def completed_answer_affinity(
     target_data = completed_repo.map_answers_for_calculation(target, content)
     calculation = AffinityCalculator(source_data, target_data).calculate_detailed()
 
-    completed_by = target.get("completed_by")
-    target_user = users_repo.get_by_uuid(completed_by) if completed_by else None
+    target_user = visible_author(target, user)
 
     return build_affinity_payload(
         calculation,
@@ -250,4 +268,4 @@ def copy_completed_answer(
     item = completed_repo.copy_to_user(identifier, user["uuid"])
     if not item:
         raise NotFoundError(language.text("completed_answer_not_found"))
-    return _serialize_completed(item)
+    return _serialize_completed(item, user)

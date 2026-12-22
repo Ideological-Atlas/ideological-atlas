@@ -1,3 +1,5 @@
+from typing import Literal
+
 from pydantic import BaseModel, EmailStr, Field
 
 
@@ -30,27 +32,39 @@ class MeModel(BaseModel):
     is_public: bool = False
     atlas_onboarding_completed: bool = False
     is_superuser: bool = False
+    has_password: bool = False
 
 
 class MeUpdateRequest(BaseModel):
-    username: str | None = None
-    first_name: str | None = None
-    last_name: str | None = None
-    preferred_language: str | None = None
-    bio: str | None = None
-    appearance: str | None = None
+    username: str | None = Field(default=None, max_length=150)
+    first_name: str | None = Field(default=None, max_length=150)
+    last_name: str | None = Field(default=None, max_length=150)
+    preferred_language: Literal["es", "en"] | None = None
+    bio: str | None = Field(default=None, max_length=1000)
+    appearance: Literal["auto", "light", "dark"] | None = None
     is_public: bool | None = None
     atlas_onboarding_completed: bool | None = None
 
 
-class UserSetPasswordRequest(BaseModel):
-    password: str = Field(min_length=1)
+class PasswordChangeRequest(BaseModel):
+    current_password: str | None = Field(default=None, max_length=1024)
+    new_password: str = Field(min_length=1, max_length=1024)
+
+
+class SessionTokensModel(BaseModel):
+    access: str
+    refresh: str
+
+
+class AccountDeleteRequest(BaseModel):
+    password: str | None = Field(default=None, max_length=1024)
+    confirm: str = Field(max_length=150)
 
 
 class RegisterRequest(BaseModel):
     email: EmailStr
-    password: str
-    username: str | None = None
+    password: str = Field(max_length=1024)
+    username: str | None = Field(default=None, max_length=150)
 
 
 class GoogleLoginRequest(BaseModel):
@@ -62,7 +76,7 @@ class PasswordResetRequest(BaseModel):
 
 
 class PasswordResetConfirmRequest(BaseModel):
-    new_password: str
+    new_password: str = Field(max_length=1024)
 
 
 class TokenRefreshRequest(BaseModel):

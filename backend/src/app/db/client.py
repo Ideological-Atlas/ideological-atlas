@@ -49,6 +49,41 @@ class DynamoTable:
         self.table.put_item(Item=item)
         return item
 
+    def transact(self, operations: list[dict[str, Any]]) -> bool:
+        """Run several writes as one. False when any of their conditions is not met."""
+        client = self.table.meta.client
+        for operation in operations:
+            for request in operation.values():
+                request.setdefault("TableName", self.name)
+        try:
+            client.transact_write_items(TransactItems=operations)
+        except client.exceptions.TransactionCanceledException as exc:
+            codes = {reason.get("Code") for reason in exc.response.get("CancellationReasons", [])}
+            if codes <= {None, "None", "ConditionalCheckFailed", "TransactionConflict"}:
+                return False
+            raise
+        return True
+
+    def delete_owned(self, key: dict[str, str], attribute: str, owner: str) -> None:
+        """Delete an item only when it still points to its expected owner."""
+        try:
+            self.table.delete_item(
+                Key=key,
+                ConditionExpression="#owner = :owner",
+                ExpressionAttributeNames={"#owner": attribute},
+                ExpressionAttributeValues={":owner": owner},
+            )
+        except self.table.meta.client.exceptions.ConditionalCheckFailedException:
+            return
+
+    def increment(self, pk: str, sk: str, attribute: str) -> None:
+        self.table.update_item(
+            Key={"pk": pk, "sk": sk},
+            UpdateExpression="ADD #counter :one",
+            ExpressionAttributeNames={"#counter": attribute},
+            ExpressionAttributeValues={":one": 1},
+        )
+
     def delete(self, pk: str, sk: str) -> None:
         self.table.delete_item(Key={"pk": pk, "sk": sk})
 
@@ -82,6 +117,7 @@ class DynamoTable:
         scan_forward: bool = True,
         limit: int | None = None,
         exclusive_start_key: dict[str, Any] | None = None,
+        sk_from: str | None = None,
     ) -> dict[str, Any]:
         pk_attribute = (
             "pk" if index_name is None else f"{index_name.replace('GSI', 'gsi').lower()}pk"
@@ -93,6 +129,8 @@ class DynamoTable:
         condition: Any = Key(pk_attribute).eq(pk)
         if sk_prefix:
             condition = condition & Key(sk_attribute).begins_with(sk_prefix)
+        elif sk_from:
+            condition = condition & Key(sk_attribute).gte(sk_from)
 
         kwargs: dict[str, Any] = {
             "KeyConditionExpression": condition,
@@ -116,6 +154,7 @@ class DynamoTable:
         index_name: str | None = None,
         scan_forward: bool = True,
         limit: int | None = None,
+        sk_from: str | None = None,
     ) -> list[dict[str, Any]]:
         items: list[dict[str, Any]] = []
         start_key: dict[str, Any] | None = None
@@ -128,6 +167,7 @@ class DynamoTable:
                 scan_forward=scan_forward,
                 limit=limit,
                 exclusive_start_key=start_key,
+                sk_from=sk_from,
             )
             items.extend(response.get("Items", []))
             start_key = response.get("LastEvaluatedKey")

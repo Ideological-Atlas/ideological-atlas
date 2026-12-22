@@ -5,6 +5,8 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
+from app.core.logging import logger
+
 
 class ApiError(Exception):
     status_code = status.HTTP_500_INTERNAL_SERVER_ERROR
@@ -114,7 +116,15 @@ def register_exception_handlers(app: FastAPI) -> None:
         return error_response(exc.status_code, message, "HTTPException")
 
     @app.exception_handler(Exception)
-    async def handle_unexpected_error(_: Request, exc: Exception) -> JSONResponse:
+    async def handle_unexpected_error(request: Request, exc: Exception) -> JSONResponse:
+        # Only the route goes to the log: queries and bodies can carry personal data.
+        logger.error(
+            "Unhandled error in %s %s: %s",
+            request.method,
+            request.url.path,
+            type(exc).__name__,
+            exc_info=exc,
+        )
         return error_response(
             status.HTTP_500_INTERNAL_SERVER_ERROR,
             "A server error occurred.",

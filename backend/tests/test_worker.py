@@ -110,6 +110,24 @@ class WorkerTestCase(BaseTestCase):
             EmailAddress="bounced@example.com", Reason="BOUNCE"
         )
 
+    def test_complaints_are_suppressed_as_complaints(self) -> None:
+        import json
+        from unittest.mock import MagicMock, patch
+
+        from app.worker.handler import handler
+
+        message = {
+            "eventType": "Complaint",
+            "complaint": {"complainedRecipients": [{"emailAddress": "spam@example.com"}]},
+        }
+        client = MagicMock()
+        with patch("boto3.client", return_value=client):
+            handler({"Records": [{"Sns": {"Message": json.dumps(message)}}]})
+
+        client.put_suppressed_destination.assert_called_once_with(
+            EmailAddress="spam@example.com", Reason="COMPLAINT"
+        )
+
     def test_unknown_action_raises(self) -> None:
         from app.worker.handler import handler
 

@@ -3,6 +3,7 @@ import sys
 
 from app.core.config import settings
 from app.core.logging import logger
+from app.core.security import verify_password
 from app.repositories import users as users_repo
 
 
@@ -32,7 +33,10 @@ def main(argv: list[str] | None = None) -> int:
                 "is_active": True,
             },
         )
-        users_repo.set_password(existing["uuid"], args.password)
+        # Changing the password signs the admin out, so repeating the command does not.
+        if not verify_password(args.password, existing.get("password_hash")):
+            users_repo.set_password(existing["uuid"], args.password)
+        users_repo.index_user(existing)
         logger.info("Superusuario actualizado: %s", email)
         return 0
 

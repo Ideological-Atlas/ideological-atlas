@@ -138,6 +138,15 @@ def unverified_status_key(created: str, user_uuid: str) -> dict[str, str]:
     return {"pk": "STATUS#UNVERIFIED", "sk": f"{created}#{user_uuid}"}
 
 
+def user_gsi(created: str, user_uuid: str) -> dict[str, str]:
+    """Index entry that lets the admin list users by date without scanning the table."""
+    return gsi1("USERS", f"{created}#{user_uuid}")
+
+
+def event_key(day: str, name: str) -> dict[str, str]:
+    return {"pk": "EVENTS", "sk": f"{day}#{name}"}
+
+
 def lockout_key(identifier: str) -> dict[str, str]:
     digest = hashlib.sha256(identifier.strip().lower().encode("utf-8")).hexdigest()
     return {"pk": f"LOCKOUT#{digest}", "sk": "META"}

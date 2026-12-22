@@ -156,7 +156,7 @@ class VerifyUserTestCase(BaseTestCase):
         self.assertTrue(refreshed["is_verified"])
         self.assertIsNone(refreshed["verification_uuid"])
 
-    def test_verify_twice_returns_404(self) -> None:
+    def test_verify_twice_answers_the_same(self) -> None:
         from app.repositories import users as users_repo
 
         self.register_user()
@@ -165,7 +165,8 @@ class VerifyUserTestCase(BaseTestCase):
         self.api().patch(f"/api/users/verify/{user['verification_uuid']}/")
         response = self.api().patch(f"/api/users/verify/{user['verification_uuid']}/")
 
-        self.assertEqual(response.status_code, 404)
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.json()["is_verified"])
 
     def test_verify_unknown_token_returns_404(self) -> None:
         response = self.api().patch("/api/users/verify/unknown-token/")
@@ -423,7 +424,7 @@ class MeTestCase(BaseTestCase):
         response = self.api().put(
             "/api/me/password/",
             headers=self.auth_headers(token),
-            json={"password": "BrandNewPass5!"},
+            json={"current_password": "Sup3rSecret!", "new_password": "BrandNewPass5!"},
         )
 
         self.assertEqual(response.status_code, 200, response.text)

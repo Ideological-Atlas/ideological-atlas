@@ -2,7 +2,7 @@ from typing import Any
 
 from fastapi import APIRouter, Depends, Request, Response
 
-from app.api.deps import get_language, optional_user, require_user, require_verified
+from app.api.deps import get_language, optional_user, require_user
 from app.core.errors import NotFoundError
 from app.core.i18n import Language
 from app.db.keys import normalize_uuid
@@ -81,7 +81,7 @@ def personal_answers(
     request: Request, response: Response, language: Language = Depends(get_language)
 ) -> dict[str, Any]:
     private_response(response)
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     return {
         "axis": [
             answers_repo.serialize_axis_answer(item)
@@ -110,7 +110,7 @@ def source_answers(
         if source is None:
             raise NotFoundError(language.text("source_answer_not_found"))
         return completed_repo.map_answers_for_calculation(source, content)
-    user = require_verified(require_user(request, language), language)
+    user = require_user(request, language)
     return answers_repo.map_answers_for_calculation(user["uuid"], content)
 
 

@@ -112,8 +112,8 @@ def send_email(
             result = _send_via_smtp(to_email, subject, html)
         else:
             result = _send_via_ses(to_email, subject, html)
-        logger.info("Email '%s' sent to %s", template_name, to_email)
+        logger.info("Email '%s' sent", template_name)
         return result
     except Exception as exc:
-        logger.error("Failed to send email '%s' to %s: %s", template_name, to_email, exc)
+        logger.error("Failed to send email '%s': %s", template_name, exc)
         raise

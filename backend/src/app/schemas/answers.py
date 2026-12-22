@@ -1,4 +1,4 @@
-from typing import Any
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
@@ -37,22 +37,39 @@ class ConditionerAnswerReadModel(BaseModel):
     answer: str
 
 
+# Comfortably above the size of the catalogue, and far below DynamoDB's item limit.
+MAX_AXIS_ANSWERS = 400
+MAX_CONDITIONER_ANSWERS = 200
+
+
 class AxisAnswerInput(BaseModel):
-    uuid: str
-    value: int | None = None
-    margin_left: int = 0
-    margin_right: int = 0
+    uuid: str = Field(max_length=36)
+    value: int | None = Field(default=None, ge=-100, le=100)
+    margin_left: int | None = Field(default=0, ge=0, le=200)
+    margin_right: int | None = Field(default=0, ge=0, le=200)
     is_indifferent: bool = False
 
 
 class ConditionerAnswerInput(BaseModel):
-    uuid: str
-    value: str
+    uuid: str = Field(max_length=36)
+    value: str = Field(max_length=255)
 
 
 class CompletedAnswerRequest(BaseModel):
-    axis: list[AxisAnswerInput] = Field(default_factory=list)
-    conditioners: list[ConditionerAnswerInput] = Field(default_factory=list)
+    axis: list[AxisAnswerInput] = Field(default_factory=list, max_length=MAX_AXIS_ANSWERS)
+    conditioners: list[ConditionerAnswerInput] = Field(
+        default_factory=list, max_length=MAX_CONDITIONER_ANSWERS
+    )
+
+
+class BulkAnswersRequest(CompletedAnswerRequest):
+    mode: Literal["fill", "overwrite"] = "fill"
+
+
+class BulkAnswersResponse(BaseModel):
+    saved_axes: int
+    saved_conditioners: int
+    skipped: int
 
 
 class CompletedAnswerModel(BaseModel):

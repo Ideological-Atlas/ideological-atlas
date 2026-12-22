@@ -125,12 +125,27 @@ def _encode(payload: dict[str, Any], lifetime: int) -> str:
     return jwt.encode(body, settings.jwt_secret, algorithm=settings.jwt_algorithm)
 
 
-def create_access_token(user_uuid: str) -> str:
-    return _encode({"sub": user_uuid, "token_type": "access"}, settings.access_token_lifetime)
+def create_access_token(user_uuid: str, version: int = 0) -> str:
+    return _encode(
+        {"sub": user_uuid, "ver": version, "token_type": "access"},
+        settings.access_token_lifetime,
+    )
 
 
-def create_refresh_token(user_uuid: str) -> str:
-    return _encode({"sub": user_uuid, "token_type": "refresh"}, settings.refresh_token_lifetime)
+def create_refresh_token(user_uuid: str, version: int = 0) -> str:
+    return _encode(
+        {"sub": user_uuid, "ver": version, "token_type": "refresh"},
+        settings.refresh_token_lifetime,
+    )
+
+
+def is_current_session(payload: dict[str, Any], user: dict[str, Any]) -> bool:
+    """Tell whether a token was issued after the last password change.
+
+    Tokens issued before session versions existed carry no `ver` claim and count
+    as version 0, so nobody is signed out until they change their password.
+    """
+    return int(payload.get("ver") or 0) == int(user.get("token_version") or 0)
 
 
 def decode_token(token: str, expected_type: str | None = None) -> dict[str, Any]:
@@ -144,7 +159,7 @@ def _lockout_item(identifier: str) -> dict[str, Any] | None:
     return table().get(**lockout_key(identifier))
 
 
-def is_locked_out(identifier: str) -> bool:
+def is_locked_out(identifier: str, max_attempts: int | None = None) -> bool:
     item = _lockout_item(identifier)
     if not item:
         return False
@@ -153,25 +168,31 @@ def is_locked_out(identifier: str) -> bool:
     expires_at = int(item.get("expires_at", 0))
     if expires_at and expires_at < int(time.time()):
         return False
-    return attempts >= settings.lockout_max_attempts
+    return attempts >= (max_attempts or settings.lockout_max_attempts)
 
 
 def register_failed_attempt(identifier: str) -> int:
+    """Count a failure inside the current window, or open a new one.
+
+    DynamoDB deletes expired items up to days later, so the window has to be
+    restarted here instead of relying on the TTL.
+    """
     now = int(time.time())
     key = lockout_key(identifier)
-    table().table.update_item(
-        Key={"pk": key["pk"], "sk": key["sk"]},
-        UpdateExpression="ADD attempts :one SET expires_at = :expires, #ttl = :ttl",
-        ExpressionAttributeNames={"#ttl": "ttl"},
-        ExpressionAttributeValues={
-            ":one": 1,
-            ":expires": now + settings.lockout_window_seconds,
-            ":ttl": now + settings.lockout_window_seconds,
-        },
-        ReturnValues="UPDATED_NEW",
-    )
-    item = _lockout_item(identifier) or {}
-    return int(item.get("attempts", 1))
+    dynamo = table().table
+    try:
+        response = dynamo.update_item(
+            Key=key,
+            UpdateExpression="ADD attempts :one",
+            ConditionExpression="expires_at >= :now",
+            ExpressionAttributeValues={":one": 1, ":now": now},
+            ReturnValues="UPDATED_NEW",
+        )
+        return int(response["Attributes"]["attempts"])
+    except dynamo.meta.client.exceptions.ConditionalCheckFailedException:
+        expires_at = now + settings.lockout_window_seconds
+        table().put({**key, "attempts": 1, "expires_at": expires_at, "ttl": expires_at})
+        return 1
 
 
 def clear_failed_attempts(identifier: str) -> None:

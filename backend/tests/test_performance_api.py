@@ -132,15 +132,15 @@ class PerformanceApiTestCase(BaseTestCase):
         self.assertEqual(saved.status_code, 200, saved.text)
         self.assertEqual(saved.json()["results"], response.json()["results"])
 
-    def test_unverified_users_cannot_read_saved_personal_answers(self):
+    def test_unverified_users_can_use_their_saved_answers(self):
         session = self.register_user()
         headers = self.auth_headers(session["access"])
         client = self.api()
-        self.assertEqual(client.get("/api/answers/me/", headers=headers).status_code, 403)
+        self.assertEqual(client.get("/api/answers/me/", headers=headers).status_code, 200)
         response = client.post(
             "/api/ideologies/affinities/", headers=headers, json={"ideology_uuids": [IDEOLOGY_UUID]}
         )
-        self.assertEqual(response.status_code, 403)
+        self.assertEqual(response.status_code, 200)
 
     def test_conflicting_sources_are_rejected(self):
         response = self.api().post(

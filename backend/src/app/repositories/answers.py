@@ -6,6 +6,7 @@ from app.db.keys import (
     axis_answer_key,
     conditioner_answer_key,
     new_uuid,
+    normalize_uuid,
 )
 from app.services.calculation import CalculationItem, format_mapped_item
 from app.services.content_cache import Content, get_content
@@ -36,28 +37,18 @@ def serialize_conditioner_answer(item: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def upsert_axis_answer(
+def _axis_item(
     user_uuid: str,
     axis_uuid: str,
     section_uuid: str,
     complexity_uuid: str,
     values: dict[str, Any],
+    existing: dict[str, Any] | None,
 ) -> dict[str, Any]:
-    key = axis_answer_key(user_uuid, axis_uuid)
-    existing = table().get(**key)
+    is_indifferent = bool(values.get("is_indifferent"))
     now = _now()
-
-    if values.get("is_indifferent"):
-        value = None
-        margin_left = None
-        margin_right = None
-    else:
-        value = values.get("value")
-        margin_left = values.get("margin_left")
-        margin_right = values.get("margin_right")
-
-    item = {
-        **key,
+    return {
+        **axis_answer_key(user_uuid, axis_uuid),
         "gsi1pk": f"USER#{user_uuid}#SECTION#{section_uuid}",
         "gsi1sk": f"AXISANSWER#{axis_uuid}",
         "uuid": existing["uuid"] if existing else new_uuid(),
@@ -65,15 +56,70 @@ def upsert_axis_answer(
         "axis_uuid": axis_uuid,
         "section_uuid": section_uuid,
         "complexity_uuid": complexity_uuid,
-        "value": value,
-        "margin_left": margin_left,
-        "margin_right": margin_right,
-        "is_indifferent": bool(values.get("is_indifferent", False)),
+        "value": None if is_indifferent else values.get("value"),
+        "margin_left": None if is_indifferent else values.get("margin_left"),
+        "margin_right": None if is_indifferent else values.get("margin_right"),
+        "is_indifferent": is_indifferent,
         "created": existing["created"] if existing else now,
         "modified": now,
     }
-    table().put(item)
-    return item
+
+
+def upsert_axis_answer(
+    user_uuid: str,
+    axis_uuid: str,
+    section_uuid: str,
+    complexity_uuid: str,
+    values: dict[str, Any],
+) -> dict[str, Any]:
+    existing = get_axis_answer(user_uuid, axis_uuid)
+    return table().put(
+        _axis_item(user_uuid, axis_uuid, section_uuid, complexity_uuid, values, existing)
+    )
+
+
+def save_many(
+    user_uuid: str, answers: dict[str, Any], content: Content, overwrite: bool
+) -> dict[str, int]:
+    """Save a whole set of answers with one read and batched writes.
+
+    Without `overwrite` the answers already stored win, so merging the answers
+    given before signing in never replaces what the account already had. Entries
+    without a value, or for questions no longer in the catalogue, are skipped.
+    """
+    axes = {item["axis_uuid"]: item for item in list_axis_answers(user_uuid)}
+    conditioners = {item["conditioner_uuid"]: item for item in list_conditioner_answers(user_uuid)}
+    items: dict[tuple[str, str], dict[str, Any]] = {}
+    received = [*answers.get("axis", []), *answers.get("conditioners", [])]
+
+    for entry in answers.get("axis", []):
+        uuid = normalize_uuid(entry.get("uuid")) or ""
+        section_uuid, complexity_uuid = content.axis_definition_complexity(uuid)
+        answered = entry.get("value") is not None or entry.get("is_indifferent")
+        if not section_uuid or not complexity_uuid or not answered:
+            continue
+        if overwrite or uuid not in axes:
+            items["axis", uuid] = _axis_item(
+                user_uuid, uuid, section_uuid, complexity_uuid, entry, axes.get(uuid)
+            )
+
+    for entry in answers.get("conditioners", []):
+        uuid = normalize_uuid(entry.get("uuid")) or ""
+        value = str(entry.get("value") or "").strip()
+        if uuid not in content.conditioners or not value:
+            continue
+        if overwrite or uuid not in conditioners:
+            items["conditioner", uuid] = _conditioner_item(
+                user_uuid, uuid, value, conditioners.get(uuid)
+            )
+
+    table().batch_put(list(items.values()))
+    saved_axes = sum(kind == "axis" for kind, _ in items)
+    return {
+        "saved_axes": saved_axes,
+        "saved_conditioners": len(items) - saved_axes,
+        "skipped": len(received) - len(items),
+    }
 
 
 def delete_axis_answer(user_uuid: str, axis_uuid: str) -> None:
@@ -103,13 +149,12 @@ def list_conditioner_answers(user_uuid: str) -> list[dict[str, Any]]:
     return sorted(items, key=lambda item: item.get("conditioner_uuid", ""))
 
 
-def upsert_conditioner_answer(user_uuid: str, conditioner_uuid: str, answer: str) -> dict[str, Any]:
-    key = conditioner_answer_key(user_uuid, conditioner_uuid)
-    existing = table().get(**key)
+def _conditioner_item(
+    user_uuid: str, conditioner_uuid: str, answer: str, existing: dict[str, Any] | None
+) -> dict[str, Any]:
     now = _now()
-
-    item = {
-        **key,
+    return {
+        **conditioner_answer_key(user_uuid, conditioner_uuid),
         "uuid": existing["uuid"] if existing else new_uuid(),
         "user_uuid": user_uuid,
         "conditioner_uuid": conditioner_uuid,
@@ -117,8 +162,11 @@ def upsert_conditioner_answer(user_uuid: str, conditioner_uuid: str, answer: str
         "created": existing["created"] if existing else now,
         "modified": now,
     }
-    table().put(item)
-    return item
+
+
+def upsert_conditioner_answer(user_uuid: str, conditioner_uuid: str, answer: str) -> dict[str, Any]:
+    existing = table().get(**conditioner_answer_key(user_uuid, conditioner_uuid))
+    return table().put(_conditioner_item(user_uuid, conditioner_uuid, answer, existing))
 
 
 def delete_conditioner_answer(user_uuid: str, conditioner_uuid: str) -> None:

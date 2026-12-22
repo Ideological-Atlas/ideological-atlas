@@ -16,10 +16,6 @@ MESSAGES: dict[str, dict[str, str]] = {
         "es": "Demasiados intentos fallidos. Vuelve a intentarlo más tarde.",
         "en": "Too many failed attempts. Try again later.",
     },
-    "user_already_verified": {
-        "es": "El usuario ya está verificado.",
-        "en": "User already verified.",
-    },
     "not_found": {"es": "No encontrado.", "en": "Not found."},
     "axis_not_found": {"es": "Eje no encontrado.", "en": "Axis not found."},
     "conditioner_not_found": {
@@ -81,6 +77,34 @@ MESSAGES: dict[str, dict[str, str]] = {
     "invalid_google_token": {
         "es": "Token de Google no válido.",
         "en": "Invalid Google Token.",
+    },
+    "username_taken": {
+        "es": "Ese nombre de usuario ya está en uso.",
+        "en": "That username is already taken.",
+    },
+    "username_invalid": {
+        "es": "Usa entre 1 y 150 letras, números, puntos, guiones o signos +.",
+        "en": "Use 1 to 150 letters, numbers, dots, hyphens, underscores or + signs.",
+    },
+    "current_password_required": {
+        "es": "Indica tu contraseña actual.",
+        "en": "Enter your current password.",
+    },
+    "current_password_wrong": {
+        "es": "La contraseña no es correcta.",
+        "en": "The password is not correct.",
+    },
+    "confirm_username": {
+        "es": "Escribe tu nombre de usuario para confirmar.",
+        "en": "Type your username to confirm.",
+    },
+    "superuser_protected": {
+        "es": "Las cuentas de administración no se pueden borrar ni desactivar desde aquí.",
+        "en": "Administrator accounts cannot be deleted or disabled from here.",
+    },
+    "audit_not_revertible": {
+        "es": "Ese cambio no guarda el estado anterior y no se puede revertir.",
+        "en": "That change has no previous state and cannot be reverted.",
     },
     "password_unset": {
         "es": "El usuario no tiene contraseña establecida.",

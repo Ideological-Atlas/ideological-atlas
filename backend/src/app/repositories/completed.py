@@ -3,12 +3,14 @@ import json
 import time
 from typing import Any
 
+from app.core.config import settings
 from app.db.client import table
 from app.db.keys import (
     answer_hash_lookup_key,
     completed_answer_key,
     gsi1,
     new_uuid,
+    normalize_uuid,
 )
 from app.repositories import answers as answers_repo
 from app.services.calculation import CalculationItem, format_mapped_item
@@ -19,79 +21,89 @@ def _now() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%S+00:00", time.gmtime())
 
 
-def _calculate_hash(data: dict[str, Any]) -> str:
-    json_string = json.dumps(data, sort_keys=True, default=str)
+def _calculate_hash(data: dict[str, Any], owner: str | None) -> str:
+    # The owner is part of the hash: two people with the same answers have two
+    # results, and deleting one account must not touch anybody else's.
+    json_string = json.dumps({"owner": owner, "answers": data}, sort_keys=True, default=str)
     return hashlib.sha256(json_string.encode("utf-8")).hexdigest()
 
 
-def _build_from_user(user_uuid: str) -> dict[str, list[dict[str, Any]]]:
-    axis_answers = answers_repo.list_axis_answers(user_uuid)
-    conditioner_answers = answers_repo.list_conditioner_answers(user_uuid)
+def _axis_entry(uuid: str, source: dict[str, Any]) -> dict[str, Any]:
+    is_indifferent = bool(source.get("is_indifferent"))
+    return {
+        "uuid": uuid,
+        "value": None if is_indifferent else source.get("value"),
+        "margin_left": 0 if is_indifferent else source.get("margin_left") or 0,
+        "margin_right": 0 if is_indifferent else source.get("margin_right") or 0,
+        "is_indifferent": is_indifferent,
+    }
 
+
+def _build_from_user(user_uuid: str) -> dict[str, list[dict[str, Any]]]:
     return {
         "conditioners": [
-            {
-                "uuid": item["conditioner_uuid"],
-                "value": item.get("answer"),
-            }
-            for item in conditioner_answers
+            {"uuid": item["conditioner_uuid"], "value": item.get("answer")}
+            for item in answers_repo.list_conditioner_answers(user_uuid)
         ],
         "axis": [
-            {
-                "uuid": item["axis_uuid"],
-                "value": item.get("value"),
-                "margin_left": item.get("margin_left"),
-                "margin_right": item.get("margin_right"),
-            }
-            for item in axis_answers
+            _axis_entry(item["axis_uuid"], item)
+            for item in answers_repo.list_axis_answers(user_uuid)
         ],
     }
 
 
-def _normalize(data: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+def _build_from_input(data: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+    """Keep the answered questions of the current catalogue, once each and in a stable order."""
+    content = get_content()
+    axes: dict[str, dict[str, Any]] = {}
+    conditioners: dict[str, dict[str, Any]] = {}
+    for entry in data.get("axis", []):
+        uuid = normalize_uuid(entry.get("uuid")) or ""
+        answered = entry.get("value") is not None or entry.get("is_indifferent")
+        if uuid in content.axes and answered:
+            axes[uuid] = _axis_entry(uuid, entry)
+    for entry in data.get("conditioners", []):
+        uuid = normalize_uuid(entry.get("uuid")) or ""
+        value = str(entry.get("value") or "").strip()
+        if uuid in content.conditioners and value:
+            conditioners[uuid] = {"uuid": uuid, "value": value}
     return {
-        "conditioners": sorted(data.get("conditioners", []), key=lambda item: item.get("uuid", "")),
-        "axis": sorted(data.get("axis", []), key=lambda item: item.get("uuid", "")),
+        "conditioners": [conditioners[uuid] for uuid in sorted(conditioners)],
+        "axis": [axes[uuid] for uuid in sorted(axes)],
     }
 
 
 def generate_snapshot(
     user_uuid: str | None, input_data: dict[str, Any] | None = None
-) -> dict[str, Any]:
-    if user_uuid:
-        final_data = _build_from_user(user_uuid)
-    else:
-        normalized_input = {
-            "axis": [
-                {
-                    "uuid": entry["uuid"],
-                    "value": entry.get("value"),
-                    "margin_left": entry.get("margin_left", 0),
-                    "margin_right": entry.get("margin_right", 0),
-                }
-                for entry in (input_data or {}).get("axis", [])
-            ],
-            "conditioners": [
-                {"uuid": entry["uuid"], "value": entry.get("value")}
-                for entry in (input_data or {}).get("conditioners", [])
-            ],
-        }
-        final_data = _normalize(normalized_input)
+) -> dict[str, Any] | None:
+    """Store a shareable result. None when there is no usable answer in it.
 
-    data_hash = _calculate_hash(final_data)
-    lookup = table().get(**answer_hash_lookup_key(data_hash))
+    Results without an owner expire after a year, counted from the last time the
+    same answers were shared.
+    """
+    final_data = _build_from_user(user_uuid) if user_uuid else _build_from_input(input_data or {})
+    if not user_uuid and not final_data["axis"] and not final_data["conditioners"]:
+        return None
 
+    expiry = (
+        {} if user_uuid else {"ttl": int(time.time()) + settings.anonymous_answer_ttl_days * 86400}
+    )
+    data_hash = _calculate_hash(final_data, user_uuid)
+    hash_key = answer_hash_lookup_key(data_hash)
+    lookup = table().get(**hash_key)
     if lookup:
         existing = get_by_uuid(lookup["answer_uuid"])
-        if existing and (existing.get("completed_by") or None) == (user_uuid or None):
+        if existing:
+            if expiry:
+                table().update(**completed_answer_key(existing["uuid"]), values=expiry)
+                table().update(**hash_key, values=expiry)
             return existing
 
     answer_uuid = new_uuid()
     created = _now()
-    key = completed_answer_key(answer_uuid)
     index_partition = f"USER#{user_uuid}#ANSWERS" if user_uuid else "ANON#ANSWERS"
     item = {
-        **key,
+        **completed_answer_key(answer_uuid),
         **gsi1(index_partition, f"{created}#{answer_uuid}"),
         "uuid": answer_uuid,
         "completed_by": user_uuid,
@@ -99,17 +111,24 @@ def generate_snapshot(
         "answer_hash": data_hash,
         "created": created,
         "modified": created,
+        **expiry,
     }
     table().put(item)
-
-    hash_key = answer_hash_lookup_key(data_hash)
-    table().put({**hash_key, "answer_uuid": answer_uuid, "completed_by": user_uuid})
+    table().put({**hash_key, "answer_uuid": answer_uuid, "completed_by": user_uuid, **expiry})
 
     return item
 
 
 def get_by_uuid(answer_uuid: str) -> dict[str, Any] | None:
-    return table().get(**completed_answer_key(answer_uuid))
+    item = table().get(**completed_answer_key(answer_uuid))
+    # DynamoDB can take days to remove an expired item.
+    if item and item.get("ttl") and int(item["ttl"]) < int(time.time()):
+        return None
+    return item
+
+
+def list_for_user(user_uuid: str) -> list[dict[str, Any]]:
+    return table().query_all(pk=f"USER#{user_uuid}#ANSWERS", index_name="GSI1", scan_forward=False)
 
 
 def latest_for_user(user_uuid: str) -> dict[str, Any] | None:
@@ -171,35 +190,7 @@ def copy_to_user(answer_uuid: str, user_uuid: str) -> dict[str, Any] | None:
     if not item:
         return None
 
-    content = get_content()
-    payload = item.get("answers") or {}
-
-    for entry in payload.get("axis", []):
-        axis_uuid = entry.get("uuid")
-        section_uuid, complexity_uuid = content.axis_definition_complexity(axis_uuid or "")
-        if not axis_uuid or not section_uuid or not complexity_uuid:
-            continue
-        answers_repo.upsert_axis_answer(
-            user_uuid,
-            axis_uuid,
-            section_uuid,
-            complexity_uuid,
-            {
-                "value": entry.get("value"),
-                "margin_left": entry.get("margin_left"),
-                "margin_right": entry.get("margin_right"),
-                "is_indifferent": entry.get("is_indifferent", False),
-            },
-        )
-
-    for entry in payload.get("conditioners", []):
-        conditioner_uuid = entry.get("uuid")
-        if not conditioner_uuid or conditioner_uuid not in content.conditioners:
-            continue
-        answers_repo.upsert_conditioner_answer(
-            user_uuid, conditioner_uuid, entry.get("value") or ""
-        )
-
+    answers_repo.save_many(user_uuid, item.get("answers") or {}, get_content(), overwrite=True)
     return item
 
 

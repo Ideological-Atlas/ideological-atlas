@@ -1,6 +1,6 @@
 import time
 from datetime import date, timedelta
-from typing import Any
+from typing import Any, Literal
 
 from app.core.config import settings
 from app.core.logging import logger
@@ -34,7 +34,7 @@ def send_verification_reminders() -> dict[str, Any]:
                 )
                 sent += 1
             except Exception as exc:
-                logger.error("Reminder %s failed for %s: %s", template_name, user["email"], exc)
+                logger.error("Reminder %s failed for %s: %s", template_name, user["uuid"], exc)
     return {"sent": sent}
 
 
@@ -57,7 +57,7 @@ def delete_unverified_users() -> dict[str, Any]:
                 context={"username": username},
             )
         except Exception as exc:
-            logger.error("Deletion notice failed for %s: %s", email, exc)
+            logger.error("Deletion notice failed for user %s: %s", user["uuid"], exc)
     return {"deleted": deleted}
 
 
@@ -74,6 +74,9 @@ def handle_ses_feedback(event: dict[str, Any]) -> dict[str, Any]:
         payload = json.loads(message)
         event_type = payload.get("eventType") or payload.get("notificationType")
         addresses: list[str] = []
+        reason: Literal["BOUNCE", "COMPLAINT"] = (
+            "COMPLAINT" if event_type == "Complaint" else "BOUNCE"
+        )
 
         if event_type == "Bounce" and payload.get("bounce", {}).get("bounceType") == "Permanent":
             addresses = [
@@ -90,7 +93,7 @@ def handle_ses_feedback(event: dict[str, Any]) -> dict[str, Any]:
 
         client = boto3.client("sesv2", region_name=settings.aws_region)
         for address in addresses:
-            client.put_suppressed_destination(EmailAddress=address, Reason="BOUNCE")
+            client.put_suppressed_destination(EmailAddress=address, Reason=reason)
             suppressed += 1
 
     return {"suppressed": suppressed}

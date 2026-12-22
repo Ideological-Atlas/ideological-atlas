@@ -1,11 +1,10 @@
 from typing import Any
 
 import httpx
-import jwt
 from fastapi import APIRouter, Depends, Request, status
 from fastapi.responses import JSONResponse
 
-from app.api.deps import get_client_ip, get_language
+from app.api.deps import get_client_ip, get_language, user_from_token
 from app.api.routing import route_methods
 from app.core.config import settings
 from app.core.errors import BadRequestError, ForbiddenError, NotFoundError, UnauthorizedError
@@ -15,7 +14,6 @@ from app.core.security import (
     clear_failed_attempts,
     create_access_token,
     create_refresh_token,
-    decode_token,
     is_locked_out,
     register_failed_attempt,
     validate_password_strength,
@@ -36,10 +34,17 @@ GOOGLE_TOKENINFO_URL = "https://oauth2.googleapis.com/tokeninfo"
 GOOGLE_USERINFO_URL = "https://www.googleapis.com/oauth2/v3/userinfo"
 
 
+def session_tokens(user: dict[str, Any]) -> dict[str, str]:
+    version = int(user.get("token_version") or 0)
+    return {
+        "access": create_access_token(user["uuid"], version),
+        "refresh": create_refresh_token(user["uuid"], version),
+    }
+
+
 def _token_pair(user: dict[str, Any]) -> dict[str, Any]:
     return {
-        "access": create_access_token(user["uuid"]),
-        "refresh": create_refresh_token(user["uuid"]),
+        **session_tokens(user),
         "user": users_repo.to_me(user),
     }
 
@@ -73,18 +78,24 @@ async def token_login(request: Request, language: Language = Depends(get_languag
 
     user = users_repo.get_by_email(identifier) or users_repo.get_by_username(identifier)
     lockout_id = f"{identifier}|{get_client_ip(request)}"
+    account_id = f"account|{user['uuid'] if user else identifier}"
 
-    if is_locked_out(lockout_id):
+    if is_locked_out(lockout_id) or is_locked_out(
+        account_id, settings.lockout_max_attempts_per_account
+    ):
         raise ForbiddenError(language.text("account_locked"))
 
     if not user or not verify_password(password, user.get("password_hash")):
         register_failed_attempt(lockout_id)
+        register_failed_attempt(account_id)
         raise UnauthorizedError(language.text("invalid_credentials"))
 
     if not user.get("is_active", True):
         raise ForbiddenError(language.text("account_disabled"))
 
     clear_failed_attempts(lockout_id)
+    clear_failed_attempts(account_id)
+    users_repo.index_user(user)
     return JSONResponse(status_code=status.HTTP_200_OK, content=_token_pair(user))
 
 
@@ -95,19 +106,12 @@ async def token_refresh(
     payload = await read_payload(request)
     token = str(payload.get("refresh") or "")
 
-    try:
-        decoded = decode_token(token, expected_type="refresh")
-    except jwt.PyJWTError as exc:
-        raise UnauthorizedError(language.text("token_not_valid")) from exc
-
-    user = users_repo.get_by_uuid(decoded.get("sub", ""))
-    if not user or not user.get("is_active", True):
+    user = user_from_token(token, "refresh")
+    if not user:
         raise UnauthorizedError(language.text("token_not_valid"))
 
-    return JSONResponse(
-        status_code=status.HTTP_200_OK,
-        content={"access": create_access_token(user["uuid"]), "refresh": token},
-    )
+    # A new refresh token on every use keeps active readers signed in.
+    return JSONResponse(status_code=status.HTTP_200_OK, content=session_tokens(user))
 
 
 @router.post("/api/token/verify/")
@@ -117,10 +121,8 @@ async def token_verify(
     payload = await read_payload(request)
     token = str(payload.get("token") or "")
 
-    try:
-        decode_token(token)
-    except jwt.PyJWTError as exc:
-        raise UnauthorizedError(language.text("token_not_valid")) from exc
+    if not user_from_token(token):
+        raise UnauthorizedError(language.text("token_not_valid"))
 
     return JSONResponse(status_code=status.HTTP_200_OK, content={})
 
@@ -130,19 +132,28 @@ def register(
     payload: RegisterRequest, language: Language = Depends(get_language)
 ) -> dict[str, Any]:
     email = str(payload.email).strip().lower()
+    username = (payload.username or "").strip() or None
     if users_repo.get_by_email(email):
         raise BadRequestError(language.text("email_exists"), email=[language.text("email_exists")])
+    if username and not users_repo.is_valid_username(username):
+        message = language.text("username_invalid")
+        raise BadRequestError(message, username=[message])
 
-    _validate_new_password(
-        payload.password, {"email": email, "username": payload.username}, language
-    )
+    _validate_new_password(payload.password, {"email": email, "username": username}, language)
 
-    user = users_repo.create_user(
-        email=email,
-        password=payload.password,
-        username=payload.username,
-        preferred_language=language.code,
-    )
+    try:
+        user = users_repo.create_user(
+            email=email,
+            password=payload.password,
+            username=username,
+            preferred_language=language.code,
+        )
+    except users_repo.EmailTakenError as exc:
+        message = language.text("email_exists")
+        raise BadRequestError(message, email=[message]) from exc
+    except users_repo.UsernameTakenError as exc:
+        message = language.text("username_taken")
+        raise BadRequestError(message, username=[message]) from exc
 
     try:
         email_service.send_email(
@@ -152,7 +163,7 @@ def register(
             context={"verification_token": user["verification_uuid"]},
         )
     except Exception as exc:
-        logger.error("Verification email failed for %s: %s", user["email"], exc)
+        logger.error("Verification email failed for user %s: %s", user["uuid"], exc)
 
     return _token_pair(user)
 
@@ -229,10 +240,13 @@ def google_login(
                 context={"name": user.get("first_name", "")},
             )
         except Exception as exc:
-            logger.error("Google welcome email failed for %s: %s", user["email"], exc)
+            logger.error("Google welcome email failed for user %s: %s", user["uuid"], exc)
 
     if not user.get("is_active", True):
         raise ForbiddenError(language.text("account_disabled"))
+    if not user.get("is_verified"):
+        user = users_repo.adopt_with_google(user)
+    users_repo.index_user(user)
 
     return _token_pair(user)
 
@@ -245,11 +259,10 @@ def verify_user(
     if not user:
         raise NotFoundError(language.text("not_found"))
 
-    if user.get("is_verified"):
-        raise ForbiddenError(language.text("user_already_verified"))
-
-    updated = users_repo.verify_user(user["uuid"])
-    return users_repo.to_me(updated)
+    # Mail clients and impatient readers open the link more than once.
+    if not user.get("is_verified"):
+        user = users_repo.verify_user(user["uuid"])
+    return users_repo.to_me(user)
 
 
 @router.post("/api/password/reset/request/")
@@ -267,7 +280,7 @@ def password_reset_request(
                 context={"reset_token": token},
             )
         except Exception as exc:
-            logger.error("Reset password email failed for %s: %s", user["email"], exc)
+            logger.error("Reset password email failed for user %s: %s", user["uuid"], exc)
 
     return {"message": language.text("verification_sent")}
 

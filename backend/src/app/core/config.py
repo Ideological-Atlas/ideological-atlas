@@ -24,6 +24,9 @@ class Settings(BaseSettings):
 
     media_bucket: str = ""
     media_base_url: str = "http://localhost:9010"
+    # Private bucket with the precomputed catalogue. It holds drafts, so it must never
+    # be the media bucket, which is public. Empty disables the snapshot.
+    catalogue_bucket: str = ""
 
     jwt_secret: str = "change-me"
     jwt_algorithm: str = "HS256"
@@ -44,8 +47,12 @@ class Settings(BaseSettings):
     password_min_length: int = 7
 
     lockout_max_attempts: int = 5
+    # Second limit per account whatever the source address. It is higher so that a
+    # third party cannot block somebody else's account with a handful of requests.
+    lockout_max_attempts_per_account: int = 25
     lockout_window_seconds: int = 1800
     reset_token_ttl_seconds: int = 1800
+    anonymous_answer_ttl_days: int = 365
 
     superuser_email: str | None = None
     superuser_username: str = "admin"
