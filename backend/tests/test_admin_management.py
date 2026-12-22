@@ -200,13 +200,15 @@ class EditorialTestCase(ManagementTestCase):
     def test_profile_list_is_light_and_an_edit_without_positions_keeps_them(self) -> None:
         row = self.call("GET", "connected/profiles/")["results"][0]
         self.assertNotIn("positions", row)
-        self.assertEqual(row["positions_count"], 1)
+        self.assertEqual((row["uuid"], row["status"]), (self.stage, "published"))
         detail = self.call("GET", f"connected/profiles/{self.stage}/")
         self.assertEqual(len(detail["positions"]), 1)
         self.call("PATCH", f"connected/profiles/{self.stage}/", json={"status": "draft"})
         self.assertEqual(len(self.item(f"PROFILE#{self.stage}")["positions"]), 1)
         # The entity no longer offers a stage that is not published.
         self.assertEqual(self.item(f"ENTITY#{self.owner}")["published_profile_uuids"], [])
+        rows = self.call("GET", "connected/profiles/")["results"]
+        self.assertEqual([(row["uuid"], row["status"]) for row in rows], [(self.stage, "draft")])
         self.call("POST", f"audit/{self.latest()['id']}/revert/")
         self.assertEqual(self.item(f"ENTITY#{self.owner}")["published_profile_uuids"], [self.stage])
         self.assertEqual(self.item(f"PROFILE#{self.stage}")["status"], "published")

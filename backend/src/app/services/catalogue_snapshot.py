@@ -23,7 +23,7 @@ from app.core.logging import logger
 
 Kind = Literal["content", "profiles"]
 # Bump it whenever the shape of the documents changes.
-FORMAT = "1"
+FORMAT = "2"
 
 
 @lru_cache

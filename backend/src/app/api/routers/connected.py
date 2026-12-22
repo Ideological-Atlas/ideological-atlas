@@ -67,7 +67,7 @@ from app.services.discovery import (
 from app.services.editorial_coverage import coverage_matrix
 from app.services.editorial_export import EDITORIAL, exported_records
 from app.services.facet_names import folded
-from app.services.profile_index import profile_index, replace_profile
+from app.services.profile_index import all_profiles, profile_index, replace_profile
 
 router = APIRouter(tags=["connected"])
 
@@ -533,7 +533,6 @@ def profile_comparison(
     }
 
 
-HEAVY_PROFILE_FIELDS = {"positions", "context_answers", "context_assessments"}
 # Lambda cannot answer with more than 6 MB.
 MAX_EXPORT_BYTES = 5_000_000
 
@@ -582,21 +581,15 @@ def editorial_resource(resource: str) -> tuple[str, Any]:
 def editorial_list(
     resource: str, request: Request, language: Language = Depends(get_language)
 ) -> dict:
-    """Records of a kind. Profiles come without positions or context answers.
+    """Records of a kind. Profiles come summarised, from the index.
 
-    All of them together weigh over 100 MB and Lambda answers at most 6 MB. Read
-    the single record before editing a profile.
+    Reading all of them takes over 100 MB, longer than a request may last. Read the
+    single record before editing a profile.
     """
     require_admin(request, language)
     kind, _ = editorial_resource(resource)
     if resource == "profiles":
-        items = [
-            {
-                **{key: value for key, value in item.items() if key not in HEAVY_PROFILE_FIELDS},
-                "positions_count": len(item.get("positions") or []),
-            }
-            for item in table().iterate(pk=f"CONTENT#{kind}", index_name="GSI1")
-        ]
+        items = [item.data for item in all_profiles(get_content()).values()]
     else:
         items = table().query_all(pk=f"CONTENT#{kind}", index_name="GSI1")
     return {"count": len(items), "results": [stored_record(item) for item in items]}

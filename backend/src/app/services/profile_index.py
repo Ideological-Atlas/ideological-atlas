@@ -1,4 +1,4 @@
-"""Published profiles reduced to what a ranking needs.
+"""Profiles reduced to what a ranking or a list needs.
 
 A profile item carries hundreds of bilingual justifications. Ranking all of them
 only takes the numeric positions and the context answers, which are about one
@@ -17,6 +17,7 @@ from app.services.content_cache import Content, is_settled
 
 SUMMARY_FIELDS = (
     "uuid",
+    "status",
     "entity_uuid",
     "name_es",
     "name_en",
@@ -95,7 +96,7 @@ def index_profile(item: Mapping[str, Any]) -> IndexedProfile:
     try:
         profile = Profile.model_validate(item)
     except ValueError:
-        summary = {key: item.get(key) for key in ("uuid", "entity_uuid", "scope")}
+        summary = {key: item.get(key) for key in SUMMARY_FIELDS}
         return IndexedProfile({**summary, "scope": summary["scope"] or "general"}, valid=False)
     return IndexedProfile(
         profile.model_dump(include=set(SUMMARY_FIELDS)),
@@ -109,9 +110,11 @@ def index_profile(item: Mapping[str, Any]) -> IndexedProfile:
 
 
 def build_index(items: Iterable[Mapping[str, Any]]) -> ProfileIndex:
-    return {
-        item["uuid"]: index_profile(item) for item in items if item.get("status") == "published"
-    }
+    return {item["uuid"]: index_profile(item) for item in items}
+
+
+def published(index: ProfileIndex) -> ProfileIndex:
+    return {uuid: item for uuid, item in index.items() if item.data.get("status") == "published"}
 
 
 def to_document(index: ProfileIndex) -> dict[str, Any]:
@@ -153,7 +156,8 @@ def from_document(document: dict[str, Any]) -> ProfileIndex:
 
 
 _lock = threading.Lock()
-_cached: tuple[str, ProfileIndex] | None = None
+# Version, every profile and the published ones.
+_cached: tuple[str, ProfileIndex, ProfileIndex] | None = None
 
 
 def clear_profile_index() -> None:
@@ -162,19 +166,26 @@ def clear_profile_index() -> None:
 
 
 def profile_index(content: Content) -> ProfileIndex:
-    """Index for the catalogue version of `content`."""
-    global _cached
+    """Published profiles for the catalogue version of `content`."""
     if content.profiles:
         # Fixtures and scripts hold the whole profiles in memory.
-        return build_index(content.profiles.values())
+        return published(build_index(content.profiles.values()))
+    return _load(content.profiles_version)[2]
 
-    version = content.profiles_version
+
+def all_profiles(content: Content) -> ProfileIndex:
+    """Every profile, drafts included. Only for the panel."""
+    return _load(content.profiles_version)[1]
+
+
+def _load(version: str) -> tuple[str, ProfileIndex, ProfileIndex]:
+    global _cached
     cached = _cached
     if cached and cached[0] == version:
-        return cached[1]
+        return cached
     with _lock:
         if _cached and _cached[0] == version:
-            return _cached[1]
+            return _cached
         document = catalogue_snapshot.read("profiles", version)
         if document:
             index = from_document(document)
@@ -182,8 +193,8 @@ def profile_index(content: Content) -> ProfileIndex:
             index = build_index(table().iterate(pk="CONTENT#PROFILE", index_name="GSI1"))
             if is_settled(version):
                 catalogue_snapshot.write("profiles", version, to_document(index))
-        _cached = (version, index)
-        return index
+        _cached = (version, index, published(index))
+        return _cached
 
 
 def replace_profile(previous_version: str, version: str, item: Mapping[str, Any]) -> None:
@@ -197,7 +208,6 @@ def replace_profile(previous_version: str, version: str, item: Mapping[str, Any]
             if not document:
                 return
             index = from_document(document)
-        index.pop(item["uuid"], None)
         index.update(build_index([item]))
-        _cached = (version, index)
+        _cached = (version, index, published(index))
         catalogue_snapshot.write("profiles", version, to_document(index))
