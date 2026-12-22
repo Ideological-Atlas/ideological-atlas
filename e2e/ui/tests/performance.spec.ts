@@ -9,9 +9,9 @@ test('the initial public HTML is visible without JavaScript and has no session c
    for (const path of ['', '/about', '/features', '/contribute', '/legal/terms-of-use', '/legal/privacy-policy']) {
     const response = await page.goto(`${process.env.E2E_BASE_URL ?? 'http://localhost:3000'}/${locale}${path}`);
     await expect(page.locator('h1').first()).toBeVisible();
-    await expect(page.locator('header')).toBeVisible();
+    await expect(page.getByRole('banner')).toBeVisible();
     expect(response?.headers()['set-cookie']).toBeUndefined();
-    expect(response?.headers()['cache-control']).toContain('s-maxage=60');
+    expect(response?.headers()['cache-control']).toMatch(/s-maxage=\d{4,}/);
   }
   }
   await context.close();

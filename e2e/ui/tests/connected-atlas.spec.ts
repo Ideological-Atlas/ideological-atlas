@@ -306,13 +306,9 @@ for (const width of [320, 375, 414, 768]) {
   test(`entity quick view fits ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 960 });
     await page.goto("/es/encyclopedia");
-    const searchResponse = page.waitForResponse(
-      (response) =>
-        response.url().includes("/api/entities/?search=Frente%20Polisario") &&
-        response.status() === 200,
-    );
+    // Typed at once: the text must survive even if the page was not listening yet.
     await page.getByRole("searchbox").fill("Frente Polisario");
-    await searchResponse;
+    await expect(page).toHaveURL(/q=Frente/);
     await page
       .getByRole("button", {
         name: "Vista rápida: Frente Polisario",
@@ -339,24 +335,26 @@ test("figure silhouettes share framing and remain visible in both themes", async
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 960 });
-  for (const [locale, searchLabel, typeLabel] of [
-    ["es", "Enciclopedia política", "Tipo"],
-    ["en", "Political encyclopedia", "Type"],
+  for (const [locale, searchLabel, typeLabel, toggle] of [
+    ["es", "Enciclopedia política", "Tipo", "Filtros"],
+    ["en", "Political encyclopedia", "Type", "Filters"],
   ]) {
     await page.goto(`/${locale}/encyclopedia`);
     await expect(
       page.getByRole("heading", { name: searchLabel, exact: true }),
     ).toBeVisible();
     await page.getByRole("searchbox").fill("Thatcher");
+    await expect(page).toHaveURL(/q=Thatcher/);
+    await page.getByRole("button", { name: toggle }).click();
     await page.getByLabel(typeLabel, { exact: true }).selectOption("figura");
     const image = page.locator('main img[src*="silhouette"]').first();
     await expect(image).toBeVisible();
     await expect(image).toHaveCSS("object-fit", "contain");
     await expect(image).toHaveCSS("object-position", "50% 50%");
-    // Entity colours only stay behind the ink when black keeps a readable contrast.
+    // The colour of the entity (#0087dc) is lightened so the black ink stays readable.
     await expect(image.locator("..")).toHaveCSS(
       "background-color",
-      "rgb(0, 135, 220)",
+      "color(srgb 0.58 0.802353 0.942353)",
     );
     for (const theme of ["light", "dark"]) {
       await page.evaluate((value) => {
@@ -364,7 +362,7 @@ test("figure silhouettes share framing and remain visible in both themes", async
       }, theme);
       await expect(image.locator("..")).toHaveCSS(
         "background-color",
-        "rgb(0, 135, 220)",
+        "color(srgb 0.58 0.802353 0.942353)",
       );
       expect(
         await page.evaluate(
@@ -547,10 +545,10 @@ test("translated place filters, documented relations and Wikipedia language fall
     ["en", "Place", "Spain"],
   ]) {
     await page.goto(`/${locale}/encyclopedia`);
-    await expect(
-      page.getByLabel(label, { exact: true }).locator('option[value="ES"]'),
-    ).toHaveText(country);
-    await page.getByLabel(label, { exact: true }).selectOption("ES");
+    await page
+      .getByLabel(label, { exact: true })
+      .selectOption({ label: country });
+    await expect(page).toHaveURL(/place=/);
     await expect(page.locator("main article").first()).toBeVisible();
   }
 });
