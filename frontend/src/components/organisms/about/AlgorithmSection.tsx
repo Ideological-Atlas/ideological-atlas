@@ -15,7 +15,6 @@ export function AlgorithmSection() {
           title={t('algorithm.indifference_title')}
           description={t('algorithm.indifference_desc')}
           icon="sentiment_neutral"
-          delay={0.1}
           formula={
             <div className="flex flex-col gap-1 text-center">
               <span>{t('algorithm.indifference_formula_both')}</span>
@@ -27,7 +26,6 @@ export function AlgorithmSection() {
           title={t('algorithm.quadratic_title')}
           description={t('algorithm.quadratic_desc')}
           icon="function"
-          delay={0.2}
           formula={
             <div className="flex flex-col gap-1 text-[10px]">
               <span>{t('algorithm.quadratic_formula_overlap')}</span>
@@ -39,7 +37,6 @@ export function AlgorithmSection() {
           title={t('algorithm.modifiers_title')}
           description={t('algorithm.modifiers_desc')}
           icon="tune"
-          delay={0.3}
           formula={
             <div className="flex flex-col gap-1 text-center">
               <span>{t('algorithm.modifiers_formula_base')}</span>

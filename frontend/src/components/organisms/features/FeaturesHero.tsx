@@ -63,9 +63,9 @@ export function FeaturesHero() {
         <div
           role="img"
           aria-label={t('hero_diagram_label')}
-          className="border-border bg-card/80 relative mx-auto aspect-square w-full max-w-[520px] rounded-[2rem] border p-4 shadow-2xl shadow-black/20 sm:p-8"
+          className="border-border bg-card/80 relative mx-auto w-full max-w-[520px] rounded-[2rem] border p-4 shadow-2xl shadow-black/20 sm:p-8"
         >
-          <div className="border-border/70 bg-background/80 relative h-full w-full overflow-hidden rounded-[1.5rem] border">
+          <div className="border-border/70 bg-background/80 relative aspect-square w-full overflow-hidden rounded-[1.5rem] border">
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_18%,var(--color-background)_72%)]" />
             <div className="bg-primary/10 absolute top-1/2 left-1/2 h-48 w-48 -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl" />
 
@@ -90,11 +90,8 @@ export function FeaturesHero() {
                 <span className="text-foreground text-xs leading-4 font-bold">{t(`diagram_nodes.${branch.id}`)}</span>
               </div>
             ))}
-
-            <p className="text-muted-foreground absolute right-0 bottom-6 left-0 hidden px-10 text-center text-xs leading-5 sm:block">
-              {t('hero_diagram_caption')}
-            </p>
           </div>
+          <p className="text-muted-foreground mt-4 text-center text-xs leading-5">{t('hero_diagram_caption')}</p>
         </div>
       </div>
     </section>

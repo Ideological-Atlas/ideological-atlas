@@ -1,6 +1,3 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import { clsx } from 'clsx';
 
 interface SectionHeaderProps {
@@ -22,11 +19,7 @@ export function SectionHeader({
   as: Title = 'h2',
 }: SectionHeaderProps) {
   return (
-    <motion.div
-      initial={false}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.5 }}
+    <div
       className={clsx(
         'flex flex-col gap-4',
         align === 'center' ? 'items-center text-center' : 'items-start text-left',
@@ -42,6 +35,6 @@ export function SectionHeader({
         {title}
       </Title>
       <p className="text-muted-foreground max-w-[600px] text-lg leading-relaxed font-normal">{subtitle}</p>
-    </motion.div>
+    </div>
   );
 }

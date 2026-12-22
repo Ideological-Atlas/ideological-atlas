@@ -1,24 +1,13 @@
-'use client';
-
-import { motion } from 'framer-motion';
-
 interface AlgorithmCardProps {
   title: string;
   description: string;
   icon: string;
   formula?: React.ReactNode;
-  delay?: number;
 }
 
-export function AlgorithmCard({ title, description, icon, formula, delay = 0 }: AlgorithmCardProps) {
+export function AlgorithmCard({ title, description, icon, formula }: AlgorithmCardProps) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      transition={{ delay, duration: 0.5 }}
-      viewport={{ once: true }}
-      className="bg-card border-border hover:border-primary/50 group relative overflow-hidden rounded-2xl border p-6 shadow-sm transition-all"
-    >
+    <div className="bg-card border-border hover:border-primary/50 group relative overflow-hidden rounded-2xl border p-6 shadow-sm transition-all">
       <div className="from-primary/5 absolute inset-0 bg-gradient-to-br to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
 
       <div className="relative z-10 flex flex-col gap-4">
@@ -37,6 +26,6 @@ export function AlgorithmCard({ title, description, icon, formula, delay = 0 }: 
           </div>
         )}
       </div>
-    </motion.div>
+    </div>
   );
 }

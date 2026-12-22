@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
@@ -14,10 +13,7 @@ interface FeatureSplitProps {
 export function FeatureSplit({ title, description, imageSrc, imageAlt, quote, reversed = false }: FeatureSplitProps) {
   return (
     <section className="mb-32 grid gap-12 lg:grid-cols-2 lg:items-center">
-      <motion.div
-        initial={{ opacity: 0, x: reversed ? 50 : -50 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true }}
+      <div
         className={cn(
           'border-border hero-image-transition relative overflow-hidden rounded-2xl border shadow-2xl',
           reversed ? 'lg:order-2' : 'lg:order-1',
@@ -33,14 +29,9 @@ export function FeatureSplit({ title, description, imageSrc, imageAlt, quote, re
             priority
           />
         </div>
-      </motion.div>
+      </div>
 
-      <motion.div
-        initial={{ opacity: 0, x: reversed ? -50 : 50 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true }}
-        className={cn('space-y-6', reversed ? 'lg:order-1' : 'lg:order-2')}
-      >
+      <div className={cn('space-y-6', reversed ? 'lg:order-1' : 'lg:order-2')}>
         <h2 className="text-foreground text-3xl font-bold">{title}</h2>
         <div className="text-muted-foreground space-y-4 text-lg leading-relaxed">{description}</div>
         {quote && (
@@ -48,7 +39,7 @@ export function FeatureSplit({ title, description, imageSrc, imageAlt, quote, re
             &quot;{quote}&quot;
           </blockquote>
         )}
-      </motion.div>
+      </div>
     </section>
   );
 }
