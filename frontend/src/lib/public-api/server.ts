@@ -13,8 +13,14 @@ import type { EntitySitemapRow } from '@/lib/client/models/EntitySitemapRow';
 export const CATALOGUE_REVALIDATE = 3_600;
 const TIMEOUT_MS = 25_000;
 
+const isBuild = () => process.env.NEXT_PHASE === PHASE_PRODUCTION_BUILD;
+
 async function get<T>(path: string, locale: Locale): Promise<T | null> {
-  const response = await fetch(`${env.NEXT_PUBLIC_API_BASE_URL}${path}`, {
+  // The build reads the API that is still in production. Its answers get their own address, so
+  // that the new version does not find them in the cache.
+  const url = new URL(path, env.NEXT_PUBLIC_API_BASE_URL);
+  if (isBuild()) url.searchParams.set('build', '1');
+  const response = await fetch(url, {
     headers: { 'Accept-Language': locale },
     next: { revalidate: CATALOGUE_REVALIDATE, tags: ['catalogue'] },
     signal: AbortSignal.timeout(TIMEOUT_MS),
@@ -28,8 +34,11 @@ async function get<T>(path: string, locale: Locale): Promise<T | null> {
 export const fetchEntity = (key: string, locale: Locale) =>
   get<EntityDetail>(`/api/entities/${encodeURIComponent(key)}/`, locale);
 
-export const fetchEntityPage = (locale: Locale, limit: number, offset = 0) =>
-  get<EntityPage>(`/api/entities/?limit=${limit}&offset=${offset}`, locale);
+export async function fetchEntityPage(locale: Locale, limit: number, offset = 0): Promise<EntityPage | null> {
+  const page = await get<EntityPage>(`/api/entities/?limit=${limit}&offset=${offset}`, locale);
+  if (page?.results.some(entity => !entity.slug)) throw new Error('The API is older than this version of the site');
+  return page;
+}
 
 const PAGE_SIZE = 100;
 
@@ -52,7 +61,7 @@ export async function duringBuild<T>(load: () => Promise<T>): Promise<T | undefi
   try {
     return await load();
   } catch (error) {
-    if (process.env.NEXT_PHASE !== PHASE_PRODUCTION_BUILD) throw error;
+    if (!isBuild()) throw error;
     await retrySoon();
     return undefined;
   }
