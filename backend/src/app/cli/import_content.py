@@ -221,6 +221,20 @@ class Importer:
         bump_version()
         return self.counters
 
+    def _drop_old_justifications(self, profile: dict[str, Any]) -> None:
+        """Delete the sections that the fixture no longer explains.
+
+        The public endpoint prefers these texts, so an old one would keep
+        justifying a value that has changed.
+        """
+        kept = {f"SECTION#{section['section_uuid']}" for section in profile.get("sections", [])}
+        stored = table().query_all(
+            pk=f"JUSTIFICATION#{profile['profile_uuid']}", sk_prefix="SECTION#"
+        )
+        old = [{"pk": row["pk"], "sk": row["sk"]} for row in stored if row["sk"] not in kept]
+        if old:
+            table().batch_delete(old)
+
     def _import_justifications(self) -> None:
         """Import detailed position justifications and their verified sources.
 
@@ -241,6 +255,7 @@ class Importer:
             self.add(item)
             self.bump("source")
         for profile in payload.get("profiles", []):
+            self._drop_old_justifications(profile)
             for section in profile.get("sections", []):
                 axes = section.get("axes", {})
                 source_ids = sorted(

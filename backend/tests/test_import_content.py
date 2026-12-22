@@ -356,6 +356,26 @@ class ImportContentTestCase(BaseTestCase):
         for name, payload in build_fixtures().items():
             (directory / name).write_text(json.dumps(payload), encoding="utf-8")
 
+    def test_justifications_missing_from_the_fixture_are_deleted(self) -> None:
+        from app.cli.import_content import main
+        from app.db.client import table
+
+        def sections(*names: str) -> str:
+            row = {"es": "Texto", "en": "Text", "source_ids": [], "status": "ok"}
+            rows = [{"section_uuid": name, "axes": {"axis": row}} for name in names]
+            profile = {"profile_uuid": "profile", "entity_uuid": "entity", "sections": rows}
+            return json.dumps({"sources": [], "profiles": [profile]})
+
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            self._write_fixtures(directory)
+            path = directory / "14_position_justifications.json"
+            for names in (("first", "second"), ("second",)):
+                path.write_text(sections(*names), encoding="utf-8")
+                main(["--fixtures", str(directory), "--skip-media"])
+                stored = table().query_all(pk="JUSTIFICATION#profile")
+                self.assertEqual([row["sk"] for row in stored], [f"SECTION#{n}" for n in names])
+
     def test_import_content_populates_dynamodb(self) -> None:
         from app.cli.import_content import main
         from app.db.client import table
