@@ -686,6 +686,15 @@ class PilotTests(unittest.TestCase):
             self.assertEqual(sorted(uuids), expected)
 
 
+class LanguageOrderTests(unittest.TestCase):
+    def test_english_goes_right_before_spanish(self):
+        row = {"uuid": "x", "name_es": "Uno", "status": "ok", "name_en": "One"}
+        ordered = enrich.english_first({"axes": [{"es": "a", "en": "b"}, row]})
+        self.assertEqual(list(ordered["axes"][0]), ["en", "es"])
+        self.assertEqual(list(ordered["axes"][1]), ["uuid", "name_en", "name_es", "status"])
+        self.assertEqual(ordered["axes"][1], row)
+
+
 class CommandLineTests(unittest.TestCase):
     def rejected(self, *arguments: str) -> str:
         output = io.StringIO()

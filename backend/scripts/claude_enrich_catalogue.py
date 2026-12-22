@@ -126,6 +126,24 @@ def load_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def english_first(value: Any) -> Any:
+    """The repository keeps the English text right before the Spanish one."""
+    if isinstance(value, list):
+        return [english_first(item) for item in value]
+    if not isinstance(value, dict):
+        return value
+    ordered: dict[str, Any] = {}
+    for key in value:
+        prefix, _, language = key.rpartition("_")
+        if language in ("en", "es"):
+            for pair in ("en", "es"):
+                name = f"{prefix}_{pair}" if prefix else pair
+                if name in value:
+                    ordered.setdefault(name, english_first(value[name]))
+        ordered.setdefault(key, english_first(value[key]))
+    return ordered
+
+
 def write_json(path: Path, payload: Any) -> None:
     """Replace a file atomically so an interrupted run never truncates it."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -1540,8 +1558,8 @@ def apply_run(
         for name in (CATALOGUE_NAME, JUSTIFICATIONS_NAME):
             shutil.copy2(fixtures / name, backup / name)
     target = fixtures if in_place else output
-    write_json(target / CATALOGUE_NAME, catalogue)
-    write_json(target / JUSTIFICATIONS_NAME, justifications)
+    write_json(target / CATALOGUE_NAME, english_first(catalogue))
+    write_json(target / JUSTIFICATIONS_NAME, english_first(justifications))
     log = run.folder / f"changes-{stamp}.jsonl"
     log.parent.mkdir(parents=True, exist_ok=True)
     with log.open("w", encoding="utf-8") as handle:
