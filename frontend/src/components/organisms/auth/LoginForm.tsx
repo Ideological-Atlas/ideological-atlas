@@ -47,6 +47,7 @@ export function LoginForm() {
             id="username"
             label={t('username_label')}
             placeholder={t('username_placeholder')}
+            autoComplete="username"
             disabled={isLoading}
             error={errors.username?.message ? t(errors.username.message) : undefined}
             startIcon={<span className="material-symbols-outlined text-[20px]">person</span>}
@@ -59,6 +60,7 @@ export function LoginForm() {
             id="password"
             label={t('password_label')}
             placeholder={t('password_placeholder')}
+            autoComplete="current-password"
             disabled={isLoading}
             error={errors.password?.message ? t(errors.password.message) : undefined}
             showForgotPassword

@@ -1,12 +1,12 @@
 'use client';
 import { LoadError } from '@/components/molecules/LoadError';
 import { useAtlasStore } from '@/store/useAtlasStore';
-import { useAuthStore } from '@/store/useAuthStore';
 
 import { useTranslations, useLocale } from 'next-intl';
 import { SectionTabs } from './SectionTabs';
 import { AxisList } from './AxisList';
 import { ConditionerList } from './ConditionerList';
+import { AnswersSyncNotice } from '@/components/molecules/AnswersSyncNotice';
 import { PageHeader } from '@/components/molecules/PageHeader';
 import { SectionNavigation } from '@/components/molecules/SectionNavigation';
 import { useAtlasController } from '@/hooks/controllers/useAtlasController';
@@ -28,8 +28,7 @@ export function AtlasView() {
     return (
       <LoadError
         onRetry={() => {
-          const auth = useAuthStore.getState();
-          useAtlasStore.getState().fetchAllData(auth.isAuthenticated, Boolean(auth.user?.is_verified));
+          void useAtlasStore.getState().fetchAllData();
         }}
       />
     );
@@ -63,6 +62,7 @@ export function AtlasView() {
           />
         }
       >
+        <AnswersSyncNotice />
         <div id="atlas-header">
           <PageHeader
             title={state.selectedComplexityObj?.name || t('header_title')}

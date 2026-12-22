@@ -3,18 +3,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLocale } from 'next-intl';
 import { ConnectedService } from '@/lib/client/services/ConnectedService';
-import { AnswersService } from '@/lib/client/services/AnswersService';
 import type { ProfileComparisonResponse } from '@/lib/client/models/ProfileComparisonResponse';
-import { useComparisonSource } from './useDiscoveryController';
-import { useAtlasStore, type AnswerData, type AnswerUpdatePayload } from '@/store/useAtlasStore';
-import { useAuthStore } from '@/store/useAuthStore';
-import { ApiError } from '@/lib/client/core/ApiError';
+import { useComparisonSource } from '@/hooks/features/useComparisonSource';
+import { useAtlasStore, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { requestScope } from '@/lib/catalog';
 
 export function useProfileComparisonController(uuid: string, level?: string) {
   const locale = useLocale();
-  const { source, hydrated, fingerprint } = useComparisonSource();
-  const remote = useAuthStore(s => s.isAuthenticated && Boolean(s.user?.is_verified));
+  const { source, remote, hydrated, fingerprint } = useComparisonSource();
   const [attempt, setAttempt] = useState(0);
   const [saveError, setSaveError] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -61,45 +57,17 @@ export function useProfileComparisonController(uuid: string, level?: string) {
       if (saving) return;
       setSaveError(false);
       setSaving(true);
-      const previous = state?.data?.comparison_rows.find(row => row.axis_uuid === axisUuid)?.my_answer;
-      const answer: AnswerData | null =
-        payload === null
-          ? null
-          : payload.is_indifferent
-            ? { value: null, margin_left: null, margin_right: null, is_indifferent: true }
-            : {
-                value: payload.value ?? previous?.value ?? 0,
-                margin_left: payload.margin_left ?? previous?.margin_left ?? 25,
-                margin_right: payload.margin_right ?? previous?.margin_right ?? 25,
-                is_indifferent: false,
-              };
-      try {
-        if (remote) {
-          if (answer) await AnswersService.answersAxisCreate(axisUuid, answer);
-          else {
-            try {
-              await AnswersService.answersAxisDeleteDestroy(axisUuid);
-            } catch (error) {
-              if (!(error instanceof ApiError && error.status === 404)) throw error;
-            }
-          }
-        }
-        // Editing this question never deletes hidden answers or writes an editorial profile.
-        useAtlasStore.setState(current => {
-          const answers = { ...current.answers };
-          if (answer) answers[axisUuid] = answer;
-          else delete answers[axisUuid];
-          return { answers, tempCompletedAnswerUuid: null };
-        });
-        setAttempt(value => value + 1);
-      } catch {
-        setSaveError(true);
-        setAttempt(value => value + 1);
-      } finally {
-        setSaving(false);
-      }
+      const base = state?.data?.comparison_rows.find(row => row.axis_uuid === axisUuid)?.my_answer;
+      const store = useAtlasStore.getState();
+      // Editing this question never deletes hidden answers or writes an editorial profile.
+      const saved = await (payload === null
+        ? store.deleteAnswer(axisUuid, { cleanup: false })
+        : store.saveAnswer(axisUuid, payload, { cleanup: false, base }));
+      setSaveError(!saved);
+      setAttempt(value => value + 1);
+      setSaving(false);
     },
-    [remote, saving, state?.data],
+    [saving, state?.data],
   );
   return {
     data: state?.scope === scope ? state.data : undefined,

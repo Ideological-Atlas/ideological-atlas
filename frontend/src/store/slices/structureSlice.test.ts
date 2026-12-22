@@ -2,6 +2,7 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { CancelablePromise } from '@/lib/client/core/CancelablePromise';
 import { createStore } from 'zustand/vanilla';
 import { createStructureSlice } from './structureSlice';
+import { createSyncSlice } from './syncSlice';
 import type { AtlasStore } from '@/types/atlas';
 import { PerformanceService } from '@/lib/performance-client/services/PerformanceService';
 import { clearReadCache } from '@/lib/read-cache';
@@ -34,6 +35,7 @@ const store = () =>
     (set, get, api) =>
       ({
         ...createStructureSlice(set, get, api),
+        ...createSyncSlice(set, get, api),
         answers: {},
         conditionerAnswers: {},
       }) as AtlasStore,
@@ -58,7 +60,7 @@ it('uses the hydrated session and deduplicates controller effects', async () => 
     expect(session.accessToken).toBe('restored');
     return new CancelablePromise(resolve => resolve(bootstrap));
   });
-  await Promise.all([state.getState().fetchAllData(false, false), state.getState().fetchAllData(true, true)]);
+  await Promise.all([state.getState().fetchAllData(), state.getState().fetchAllData()]);
   expect(PerformanceService.structureBootstrap).toHaveBeenCalledTimes(1);
   expect(PerformanceService.personalAnswers).toHaveBeenCalledTimes(1);
   expect(state.getState().isAnswersInitialized).toBe(true);
@@ -67,17 +69,17 @@ it('uses the hydrated session and deduplicates controller effects', async () => 
 it('keeps failed loads retryable', async () => {
   const state = store();
   vi.mocked(PerformanceService.structureBootstrap).mockRejectedValueOnce(new Error('offline'));
-  await state.getState().fetchAllData(false, false);
+  await state.getState().fetchAllData();
   expect(state.getState().isInitialized).toBe(false);
   expect(state.getState().structureError).toBe('offline');
-  await state.getState().fetchAllData(false, false);
+  await state.getState().fetchAllData();
   expect(state.getState().isInitialized).toBe(true);
   expect(state.getState().structureError).toBeNull();
 });
 
 it('does not commit a pending response after resetting the session', async () => {
   const state = store();
-  const pending = state.getState().fetchAllData(false, false);
+  const pending = state.getState().fetchAllData();
   state.getState().resetStructure();
   await pending;
   expect(state.getState().isInitialized).toBe(false);
@@ -86,12 +88,12 @@ it('does not commit a pending response after resetting the session', async () =>
 it('does not extend freshness when reusing a cached bootstrap', async () => {
   vi.useFakeTimers();
   const state = store();
-  await state.getState().fetchAllData(false, false);
+  await state.getState().fetchAllData();
   vi.advanceTimersByTime(29_000);
   state.getState().resetStructure();
-  await state.getState().fetchAllData(false, false);
+  await state.getState().fetchAllData();
   expect(PerformanceService.structureBootstrap).toHaveBeenCalledTimes(1);
   vi.advanceTimersByTime(2_000);
-  await state.getState().fetchAllData(false, false);
+  await state.getState().fetchAllData();
   expect(PerformanceService.structureBootstrap).toHaveBeenCalledTimes(2);
 });

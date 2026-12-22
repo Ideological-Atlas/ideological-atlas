@@ -193,7 +193,8 @@
     "clear_filters": "Limpiar filtros",
     "show_all": "Mostrar todo",
     "load_failed": "No se han podido cargar los datos.",
-    "retry": "Reintentar"
+    "retry": "Reintentar",
+    "breadcrumb": "Ruta de navegación"
   },
   "Navigation": {
     "home": "Inicio",
@@ -201,7 +202,15 @@
     "explore": "Explorar",
     "about": "Acerca de",
     "encyclopedia": "Enciclopedia",
-    "contribute": "Contribuir"
+    "contribute": "Contribuir",
+    "main": "Navegación principal",
+    "language": "Idioma",
+    "skip_to_content": "Saltar al contenido",
+    "open_menu": "Abrir el menú",
+    "close_menu": "Cerrar el menú",
+    "user_menu": "Menú de {name}",
+    "admin": "Administración",
+    "compare": "Comparaciones"
   },
   "Hero": {
     "title": "Descubre tu verdadera posición ideológica",
@@ -227,7 +236,10 @@
         "connections": "Relaciones internacionales",
         "society": "Sociedad y Estado"
       }
-    }
+    },
+    "primary_cta": "Hacer el test rápido",
+    "secondary_cta": "Abrir el Atlas completo",
+    "encyclopedia_link": "O explora la enciclopedia de ideologías"
   },
   "Features": {
     "label": "El recorrido",
@@ -253,13 +265,15 @@
   },
   "CTA": {
     "title": "Empieza por tus propias respuestas",
-    "text": "Completa el Atlas a tu ritmo y vuelve después para explorar tus afinidades."
+    "text": "Completa el Atlas a tu ritmo y vuelve después para explorar tus afinidades.",
+    "button": "Hacer el test",
+    "secondary": "Cómo funciona el test"
   },
   "Auth": {
     "login_title": "Iniciar Sesión",
     "login_subtitle": "Introduce tus credenciales para acceder a tu cuenta.",
-    "username_label": "Nombre de usuario",
-    "username_placeholder": "usuario123",
+    "username_label": "Correo electrónico o nombre de usuario",
+    "username_placeholder": "correo@ejemplo.com",
     "password_label": "Contraseña",
     "password_placeholder": "********",
     "forgot_password": "¿Has olvidado tu contraseña?",
@@ -280,16 +294,16 @@
     "registering": "Registrando...",
     "has_account": "¿Ya tienes cuenta?",
     "login_link": "Iniciar Sesión",
-    "password_requirements": "La contraseña debe tener al menos 7 caracteres, no puede ser totalmente numérica ni demasiado común o similar a tus datos.",
+    "password_requirements": "La contraseña debe tener al menos 8 caracteres e incluir algún número; evita las que sean comunes o parecidas a tus datos.",
     "password_mismatch": "Las contraseñas no coinciden",
     "register_error": "Error al crear la cuenta. Inténtalo de nuevo.",
     "network_error": "Error de conexión.",
     "invalid_credentials": "Credenciales incorrectas. Por favor, inténtalo de nuevo.",
     "login_error": "Ocurrió un error al iniciar sesión. Inténtalo más tarde.",
     "post_register_title": "¡Cuenta creada con éxito!",
-    "post_register_subtitle": "Te hemos enviado un correo de confirmación. Por favor, revisa tu bandeja de entrada y sigue el enlace para verificar tu cuenta y comenzar a explorar el atlas.",
+    "post_register_subtitle": "Tus respuestas ya se guardan en tu cuenta. Te hemos enviado un correo para verificar tu dirección: hazlo cuando puedas para poder recuperar el acceso si olvidas la contraseña.",
     "status_completed": "Registro completado",
-    "status_pending": "Esperando verificación de correo...",
+    "status_pending": "Falta verificar el correo; no hace falta para guardar tus respuestas.",
     "explore_button": "Explorar Atlas",
     "dashboard_button": "Ir a mi Panel de Control",
     "forgot_password_title": "Recuperar Contraseña",
@@ -315,13 +329,22 @@
     "invalid_username_format": "Solo letras, números y @/./+/-/_ (sin espacios)",
     "password_too_short": "La contraseña debe tener al menos 8 caracteres",
     "password_numeric": "La contraseña debe contener al menos un número",
-    "invalid_email": "El correo electrónico no es válido"
+    "invalid_email": "El correo electrónico no es válido",
+    "google_error": "No se ha podido iniciar sesión con Google. Vuelve a intentarlo.",
+    "show_password": "Mostrar la contraseña",
+    "hide_password": "Ocultar la contraseña",
+    "required": "Este campo es obligatorio"
   },
   "Footer": {
     "privacy": "Privacidad",
     "terms": "Términos",
     "contact": "Contacto",
-    "copyright": "Todos los derechos reservados."
+    "copyright": "Todos los derechos reservados.",
+    "main": "Enlaces del pie",
+    "political_test": "Test político",
+    "index": "Índice A–Z",
+    "compare": "Comparaciones",
+    "support": "Apoyar el proyecto"
   },
   "Verify": {
     "title_loading": "Verificando...",
@@ -352,10 +375,6 @@
     "their_answer_label": "Su respuesta",
     "anonymous_user": "Usuario Anónimo",
     "sign_in_to_compare": "Inicia sesión para guardar",
-    "discovery_lock_title": "Guarda tu progreso",
-    "discovery_lock_desc": "Para descubrir tus afinidades y guardarlas permanentemente, te recomendamos crear una cuenta. Sin embargo, puedes continuar anónimamente.",
-    "discovery_lock_login": "Iniciar Sesión / Registrarse",
-    "discovery_lock_cancel": "Continuar Anónimo",
     "welcome_modal": {
       "title": "Bienvenido al Atlas",
       "description": "¿Quieres aprender a usar la herramienta con un breve tutorial interactivo? Te enseñaremos cómo funcionan los ejes, márgenes y condicionantes.",
@@ -368,11 +387,6 @@
       "description": "Puedes realizar el test sin cuenta, pero tus respuestas se guardarán solo en este dispositivo y podrías perderlas. Al finalizar podrás comparar tu afinidad igualmente.",
       "login": "Crear Cuenta (Recomendado)",
       "continue_guest": "Continuar Anónimo"
-    },
-    "unverified_warning": {
-      "title": "Verificación Pendiente",
-      "description": "Puedes completar tu Atlas y ver los resultados en tiempo real, pero tus respuestas NO se guardarán en la nube hasta que verifiques tu cuenta. Por favor, revisa tu correo electrónico.",
-      "dismiss": "Entendido, continuaré sin guardar"
     },
     "title": "Atlas Ideológico",
     "context_configuration": "Configuración de Contexto",
@@ -395,12 +409,6 @@
     "conditioned_label": "CONDICIONADA",
     "depends_on_label": "Depende de",
     "asymmetric_label": "ASIMÉTRICO",
-    "share_posture_title": "Compartir Postura",
-    "share_posture_description": "Comparte tu posición en el espectro ideológico mediante este enlace único. Cualquiera con el enlace podrá ver tu configuración.",
-    "direct_link_label": "ENLACE DIRECTO",
-    "copied": "Copiado",
-    "copy": "Copiar",
-    "link_copied_success": "¡Enlace copiado al portapapeles correctamente!",
     "public_profile_badge": "PERFIL PÚBLICO",
     "similarity_label": "SIMILITUD CONTIGO",
     "affinity_identical": "Idéntico",
@@ -435,8 +443,6 @@
     "discovery_subtitle": "Comparamos tus respuestas con pensamientos, movimientos, organizaciones, figuras y regímenes históricos en el mismo nivel de abstracción.",
     "calculating_affinity": "Calculando...",
     "affinity_score": "Afinidad",
-    "discovery_modal_title": "Tus afinidades",
-    "discovery_modal_subtitle": "Estas son las entidades más cercanas a tus respuestas:",
     "view_comparison": "Comparar Respuestas",
     "close_modal": "Cerrar",
     "affinity_pending": "Pendiente...",
@@ -455,7 +461,13 @@
     "discovery_all_affinities": "Todas tus afinidades",
     "discovery_comparable_axes": "ejes comparables",
     "discovery_coverage": "cobertura",
-    "discovery_provisional": "perfil en revisión"
+    "discovery_provisional": "perfil en revisión",
+    "toggle_description": "Descripción del nivel",
+    "slider_center": "En el centro",
+    "slider_towards": "{percent} % hacia «{side}»",
+    "slider_position": "Tu posición",
+    "slider_left_margin": "Margen a la izquierda",
+    "slider_right_margin": "Margen a la derecha"
   },
   "Profile": {
     "page_title": "Ajustes del perfil",
@@ -503,41 +515,42 @@
     "open_ticket": "Contactar soporte",
     "intro_title": "Introducción",
     "intro_p1": "En Ideological Atlas, nos tomamos muy en serio la protección de tus datos personales.",
-    "intro_p2": "Esta política describe qué datos recogemos y cómo los protegemos, garantizando siempre tu anonimato si así lo decides.",
+    "intro_p2": "Esta política describe qué datos recogemos, para qué los usamos y cómo puedes descargarlos o borrarlos. Puedes usar el Atlas sin crear una cuenta.",
     "collection_title": "Recogida de Datos",
-    "col_account_title": "Información de Cuenta",
-    "col_account_desc": "Email y nombre de usuario para usuarios registrados.",
+    "col_account_title": "Información de la cuenta",
+    "col_account_desc": "Correo electrónico, nombre de usuario y los datos de perfil que decidas añadir. Si entras con Google, recibimos de Google tu correo, tu nombre y el identificador de tu cuenta; nunca tu contraseña.",
     "col_interaction_title": "Respuestas del Atlas",
-    "col_interaction_desc": "Tus posiciones en los ejes ideológicos para calcular afinidades.",
-    "col_tech_title": "Datos Técnicos",
-    "col_tech_desc": "Información básica del dispositivo para optimizar la experiencia.",
+    "col_interaction_desc": "Tus posiciones en los ejes y tus respuestas de contexto. Sin cuenta se guardan solo en tu navegador; con cuenta, también en nuestros servidores.",
+    "col_tech_title": "Contadores anónimos",
+    "col_tech_desc": "Sumamos cuántas veces al día ocurre cada acción, como empezar un test. Es solo un número: sin dirección IP, sin identificador y sin relación con tu cuenta.",
     "col_contrib_title": "Contribuciones",
     "col_contrib_desc": "Sugerencias o informes de errores que nos envíes.",
     "usage_title": "Uso de la Información",
     "usage_intro": "Utilizamos tus datos exclusivamente para:",
     "use_algo_title": "Cálculo de Afinidad",
-    "use_algo_desc": "Comparar tu perfil con ideologías u otros usuarios.",
+    "use_algo_desc": "Comparar tus respuestas con ideologías, entidades u otros usuarios cuando tú lo pides.",
     "use_perso_title": "Personalización",
     "use_perso_desc": "Guardar tus preferencias de tema e idioma.",
     "use_sec_title": "Seguridad",
     "use_sec_desc": "Proteger la integridad del sitio y prevenir abusos.",
     "cookies_title": "Cookies",
-    "cookies_desc": "Solo usamos cookies técnicas esenciales para el funcionamiento de la sesión y tus preferencias.",
+    "cookies_desc": "Usamos cookies técnicas y almacenamiento local para la sesión, el idioma, el tema y tus respuestas. Las páginas de acceso y registro cargan el botón de Google, que puede usar sus propias cookies.",
     "cookies_note_label": "Importante",
-    "cookies_note_text": "No usamos cookies de rastreo de terceros ni fines publicitarios.",
+    "cookies_note_text": "No usamos cookies publicitarias ni de seguimiento.",
     "rights_title": "Tus Derechos",
     "rights_intro": "Tienes control total sobre tu información conforme al RGPD.",
     "right_access_title": "Acceso",
-    "right_access_desc": "Puedes ver todos tus datos en tu perfil.",
+    "right_access_desc": "Puedes ver tus datos en tu perfil en cualquier momento.",
     "right_rect_title": "Rectificación",
     "right_rect_desc": "Puedes cambiar tus respuestas en cualquier momento.",
-    "right_del_title": "Eliminación",
-    "right_del_desc": "Puedes borrar tu cuenta y datos permanentemente.",
+    "right_del_title": "Supresión",
+    "right_del_desc": "Puedes borrar tu cuenta desde tu perfil. Se eliminan también tus respuestas y los resultados que hayas compartido, y no se puede deshacer.",
     "right_port_title": "Portabilidad",
-    "right_port_desc": "Exporta tus datos en formato estructurado.",
+    "right_port_desc": "Puedes descargar desde tu perfil un archivo JSON con tu perfil, tus respuestas y tus resultados compartidos.",
     "contact_title": "Contacto Legal",
     "contact_desc": "Para cualquier asunto legal o de privacidad, escríbenos directamente.",
-    "contact_btn": "Enviar email"
+    "contact_btn": "Enviar email",
+    "seo_description": "Qué datos recoge Atlas Ideológico, para qué los usa y cómo puedes descargarlos o borrar tu cuenta desde tu perfil."
   },
   "Terms": {
     "title": "Términos de Uso",
@@ -563,7 +576,7 @@
     },
     "service": {
       "title": "Descripción del servicio",
-      "p1": "Ofrecemos una herramienta de análisis ideológico basada en modelos matemáticos abiertos."
+      "p1": "Ofrecemos una herramienta de análisis ideológico basada en un modelo de cálculo cuyo método explicamos en la web."
     },
     "responsible": {
       "title": "Uso Responsable",
@@ -576,9 +589,9 @@
         "Extracción masiva de datos (scraping) sin permiso.",
         "Suplantación de identidad."
       ],
-      "license_title": "Licencia de Código",
-      "license_desc": "Nuestro código es abierto bajo licencia MIT.",
-      "license_quote": "Libre para usar, estudiar y mejorar."
+      "license_title": "Código y contenidos",
+      "license_desc": "El código de la web no es público. Los textos y las imágenes de terceros conservan su autoría y su licencia, indicadas en cada ficha.",
+      "license_quote": "Si quieres reutilizar algo, escríbenos."
     },
     "accounts": {
       "title": "Gestión de Cuentas",
@@ -598,7 +611,8 @@
       "desc": "Nuestro equipo legal revisará cualquier consulta.",
       "btn": "Consultar"
     },
-    "last_updated": "Última actualización"
+    "last_updated": "Última actualización",
+    "seo_description": "Condiciones de uso de Atlas Ideológico: aceptación, uso responsable, cuentas, cambios y limitación de responsabilidad."
   },
   "Encyclopedia": {
     "title": "Enciclopedia Ideológica",
@@ -727,12 +741,12 @@
     "hero": {
       "title": "Sobre el Proyecto",
       "subtitle": "Explorando las dimensiones del pensamiento político moderno.",
-      "github_btn": "Código Fuente"
+      "contribute_btn": "Cómo participar"
     },
     "story": {
       "title": "Nuestra Historia",
       "content_p1": "El Atlas Ideológico nació de la necesidad de superar la simplificación extrema del eje izquierda-derecha.",
-      "content_p2": "Buscamos proporcionar una herramienta científica y abierta para que cada individuo comprenda su posición en un mundo cada vez más complejo.",
+      "content_p2": "Buscamos ofrecer una herramienta rigurosa y gratuita para que cada persona comprenda su posición en un mundo cada vez más complejo.",
       "quote": "La política no es una línea, es un mapa infinito."
     },
     "algorithm": {
@@ -757,8 +771,8 @@
       "step_global": "Afinidad total"
     },
     "contribute": {
-      "title": "Contribuye al Atlas",
-      "subtitle": "Este es un proyecto comunitario y abierto.",
+      "title": "Participa en el Atlas",
+      "subtitle": "El proyecto está abierto a la colaboración. Cuéntanos en qué te gustaría ayudar.",
       "role_dev": "Desarrollo",
       "role_dev_desc": "React, Next.js, Django y optimización de sistemas.",
       "role_research": "Investigación",
@@ -770,21 +784,28 @@
       "role_data": "Datos",
       "role_data_desc": "Análisis estadístico y modelos de afinidad.",
       "role_translate": "Traducción",
-      "role_translate_desc": "Haciendo el Atlas accesible a todo el mundo."
-    }
+      "role_translate_desc": "Haciendo el Atlas accesible a todo el mundo.",
+      "button": "Escríbenos"
+    },
+    "seo_description": "Por qué existe Atlas Ideológico y cómo calcula la afinidad entre tus respuestas y cada ideología, eje por eje y nivel por nivel."
   },
   "ContributePage": {
-    "hero_title": "Apoya la Misión",
+    "hero_title": "Apoya el proyecto",
     "hero_subtitle": "Ayúdanos a mantener los servidores funcionando y el proyecto independiente.",
     "why_contribute_title": "¿Por qué contribuir?",
-    "why_contribute_desc": "El Atlas Ideológico es un proyecto de código abierto mantenido por la comunidad. Tu donación ayuda a cubrir los costos del servidor, renovaciones de dominio y tiempo de desarrollo.",
+    "why_contribute_desc": "Atlas Ideológico es un proyecto independiente, gratuito y sin publicidad. Tu donación ayuda a pagar los servidores, el dominio y el tiempo de desarrollo.",
     "cost_breakdown": "¿A dónde va el dinero?",
-    "servers": "Servidores y Hosting",
-    "development": "Desarrollo y Mantenimiento",
-    "coffee": "Libros para los desarrolladores",
+    "servers": "Servidores y alojamiento",
+    "development": "Desarrollo y mantenimiento",
+    "coffee": "Libros y documentación",
     "thank_you": "¡Gracias por tu apoyo!",
     "one_time_donation": "Donación puntual",
-    "scan_qr": "Escanea para Donar"
+    "scan_qr": "Escanea para donar",
+    "or": "o",
+    "donate_button": "Invítanos a un libro",
+    "donate_note": "Se abre en Buy Me a Coffee, en una pestaña nueva.",
+    "qr_alt": "Código QR que abre la página de donaciones",
+    "seo_description": "Atlas Ideológico es gratuito y no tiene publicidad. Descubre a qué se destinan las donaciones y cómo puedes ayudar a mantenerlo."
   },
   "Onboarding": {
     "tour": {
@@ -875,5 +896,130 @@
       "done": "Finalizar"
     },
     "restart_tutorial": "Ver Tutorial"
+  },
+  "Catalogue": {
+    "filters_toggle": "Filtros",
+    "filters_active": "{count, plural, one {# filtro activo} other {# filtros activos}}",
+    "quick_view_of": "Vista rápida: {name}",
+    "entity_page_of": "Ficha de {name}",
+    "page_of": "Página {page} de {total}",
+    "load_error_keep": "No se ha podido actualizar la lista.",
+    "index_title": "Índice de la enciclopedia",
+    "index_intro": "{count, plural, one {# entidad} other {# entidades}} por orden alfabético: ideologías, movimientos, organizaciones, figuras y regímenes.",
+    "index_link": "Ver el índice A–Z",
+    "index_letters": "Letras",
+    "index_empty": "El índice no está disponible en este momento. Puedes usar el buscador de la enciclopedia.",
+    "seo_title": "Enciclopedia política: ideologías, partidos y figuras",
+    "seo_description": "Consulta ideologías, movimientos, partidos, figuras y regímenes con tres perspectivas, sus fuentes y su posición eje por eje.",
+    "index_seo_title": "Índice A–Z de ideologías, partidos y figuras",
+    "index_seo_description": "Lista completa de las ideologías, movimientos, organizaciones, figuras y regímenes de la enciclopedia, por orden alfabético.",
+    "what_supporters": "Lo que dicen sus partidarios",
+    "what_critics": "Lo que dicen sus críticos",
+    "overview": "Descripción neutral",
+    "entity_seo_pensamiento": "{name}: qué es y qué defiende",
+    "entity_seo_movimiento": "{name}: qué es y qué defiende",
+    "entity_seo_organizacion": "{name}: ideología y posiciones",
+    "entity_seo_figura": "{name}: ideología y posiciones políticas",
+    "entity_seo_regimen": "{name}: ideología y características",
+    "compare_with_you": "¿Coincides con {name}?",
+    "compare_with_you_text": "Responde el test rápido y comprueba tu afinidad, pregunta por pregunta.",
+    "compare_with_you_button": "Hacer el test",
+    "comparisons_of": "Comparaciones con {name}"
+  },
+  "Compare": {
+    "title": "Comparaciones políticas",
+    "intro": "Dos ideologías, partidos o figuras frente a frente: su afinidad, en qué coinciden y en qué se separan.",
+    "seo_title": "Comparaciones entre ideologías, partidos y figuras",
+    "seo_description": "Compara ideologías, partidos y figuras dos a dos: afinidad, principales coincidencias y diferencias, eje por eje.",
+    "pair_title": "{a} vs {b}",
+    "pair_heading": "{a} y {b}: diferencias y parecidos",
+    "pair_seo_title": "{a} vs {b}: diferencias y similitudes",
+    "pair_seo_description": "En qué se diferencian y en qué coinciden {a} y {b}: comparación eje por eje de sus posiciones y afinidad entre ambos.",
+    "affinity": "Afinidad",
+    "affinity_missing": "No hay suficientes posiciones en común para calcular una afinidad.",
+    "affinity_text": "{a} y {b} tienen una afinidad del {affinity} % según sus posiciones documentadas.",
+    "differences": "En qué se diferencian",
+    "agreements": "En qué coinciden",
+    "no_axes": "No hay ejes documentados en común.",
+    "axis_value": "{name}: {value}",
+    "leans": "{name} se inclina por «{side}» ({value})",
+    "centre": "{name} queda en el centro (0)",
+    "scale": "Cada eje va de −100 a 100.",
+    "see_entity": "Ver la ficha de {name}",
+    "others": "Otras comparaciones",
+    "group_ideologias": "Ideologías",
+    "group_partidos": "Partidos y organizaciones",
+    "group_figuras": "Figuras políticas",
+    "group_regimenes": "Regímenes históricos",
+    "you_title": "¿Y tú, a quién te acercas más?",
+    "you_text": "Responde unas pocas preguntas y compara tus posiciones con todas las entidades del catálogo.",
+    "you_button": "Hacer el test rápido"
+  },
+  "PoliticalTest": {
+    "seo_title": "Test político gratis: descubre tu ideología",
+    "seo_description": "Haz un test político gratis y sin registro. Responde preguntas sobre economía, Estado y sociedad y descubre qué ideologías, partidos y figuras se te parecen.",
+    "title": "Test político: descubre qué ideología se parece a la tuya",
+    "intro": "Responde unas pocas preguntas y compara tus posiciones con ideologías, partidos, figuras y regímenes. Es gratis y no necesitas registrarte.",
+    "start": "Empezar el test rápido",
+    "full": "Ir al Atlas completo",
+    "how_title": "Cómo funciona",
+    "how_1_title": "Respondes a tu ritmo",
+    "how_1_text": "Cada pregunta es un eje entre dos ideas opuestas. Puedes situarte en cualquier punto, marcar un margen o decir que te da igual.",
+    "how_2_title": "Comparamos eje por eje",
+    "how_2_text": "Tus respuestas se contrastan con las posiciones documentadas de cada entidad del catálogo, no con una sola línea de izquierda a derecha.",
+    "how_3_title": "Ves los motivos",
+    "how_3_text": "Cada resultado muestra en qué coincides, en qué no y las fuentes de cada posición.",
+    "why_title": "Más que izquierda y derecha",
+    "why_text": "Los test con dos ejes juntan en el mismo punto a personas que piensan muy distinto. El Atlas separa economía, Estado, sociedad, relaciones internacionales y otros temas, y te deja profundizar por niveles.",
+    "faq_title": "Preguntas frecuentes",
+    "faq_1_q": "¿Es gratis?",
+    "faq_1_a": "Sí. Todo el Atlas es gratuito y no tiene publicidad.",
+    "faq_2_q": "¿Tengo que registrarme?",
+    "faq_2_a": "No. Sin cuenta, tus respuestas se guardan en tu navegador. Con una cuenta puedes continuar en otro dispositivo.",
+    "faq_3_q": "¿Cuánto se tarda?",
+    "faq_3_a": "El test rápido son unos minutos. El Atlas completo tiene varios niveles y puedes dejarlo y retomarlo cuando quieras.",
+    "faq_4_q": "¿El resultado me dice a quién votar?",
+    "faq_4_a": "No. Mide el parecido entre tus respuestas y posiciones documentadas. Úsalo para informarte, no como recomendación de voto.",
+    "faq_5_q": "¿Quién puede ver mis respuestas?",
+    "faq_5_a": "Solo tú, salvo que decidas compartir el resultado con un enlace.",
+    "browse_title": "Consulta antes las ideologías"
+  },
+  "NotFound": {
+    "title": "No encontramos esta página",
+    "text": "Puede que el enlace esté mal escrito o que la página haya cambiado de sitio.",
+    "home": "Ir al inicio",
+    "encyclopedia": "Buscar en la enciclopedia",
+    "seo_title": "Página no encontrada"
+  },
+  "Seo": {
+    "home_title": "Test político y atlas de ideologías",
+    "home_description": "Haz un test político gratuito y detallado, descubre tu posición ideológica y compárala con cientos de ideologías, partidos, figuras y regímenes.",
+    "features_description": "Cómo funciona el Atlas: niveles de preguntas, categorías, ejes y comparación con cada entidad del catálogo, con sus fuentes.",
+    "og_tagline": "Descubre tu posición ideológica"
+  },
+  "Sync": {
+    "pending_title": "{count, plural, one {# respuesta sin guardar} other {# respuestas sin guardar}} en tu cuenta",
+    "pending_help": "Siguen a salvo en este dispositivo y volveremos a intentarlo automáticamente.",
+    "signed_out_title": "Tu sesión ha caducado",
+    "signed_out_help": "{count, plural, one {Hay # respuesta} other {Hay # respuestas}} en este dispositivo que aún no {count, plural, one {está} other {están}} en tu cuenta. Inicia sesión para guardarlas.",
+    "unread_title": "No hemos podido leer las respuestas de tu cuenta",
+    "unread_help": "Puedes seguir respondiendo: lo que cambies se guardará en cuanto haya conexión.",
+    "sign_in": "Iniciar sesión",
+    "retry": "Reintentar"
+  },
+  "Share": {
+    "title": "Comparte tu resultado",
+    "description": "El enlace guarda una copia fija de tus respuestas de ahora; lo que cambies después no la modifica. Quien lo abra podrá verlas y compararse contigo.",
+    "anonymous": "No muestra tu nombre.",
+    "named": "Como tu perfil es público, mostrará tu nombre de usuario (@{username}).",
+    "message": "Este es mi mapa ideológico. ¿En cuánto coincidimos?",
+    "native": "Compartir…",
+    "share_on": "Compartir en {name} (se abre en una pestaña nueva)",
+    "link": "Enlace",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "copied_help": "Enlace copiado.",
+    "copy_failed": "No se ha podido copiar. Selecciona el enlace y cópialo a mano.",
+    "failed": "No se ha podido crear el enlace. Vuelve a intentarlo."
   }
 }

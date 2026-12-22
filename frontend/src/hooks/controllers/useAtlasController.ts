@@ -1,19 +1,19 @@
 import { useLocale } from 'next-intl';
-import { useEffect, useMemo, useCallback, useState } from 'react';
+import { useEffect, useMemo, useCallback, useRef, useState } from 'react';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useAtlasStore, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { useAtlasVisibility } from '@/hooks/features/atlas/useAtlasVisibility';
 import { useAtlasNavigation } from '@/hooks/features/atlas/useAtlasNavigation';
 import { useAtlasProgress } from '@/hooks/features/atlas/useAtlasProgress';
-import { useAtlasSharing } from '@/hooks/features/atlas/useAtlasSharing';
+import { useShareResult } from '@/hooks/features/atlas/useShareResult';
+import { trackOnce } from '@/lib/events';
 import type { IdeologySection } from '@/lib/client/models/IdeologySection';
 
 const normalizeUuid = (uuid: string) => (uuid ? uuid.replace(/-/g, '') : '');
 
 export function useAtlasController(contextSectionLabel: string) {
   const locale = useLocale();
-  const { isAuthenticated, user } = useAuthStore();
-  const isVerified = user?.is_verified ?? false;
+  const isAuthenticated = useAuthStore(s => s.isAuthenticated);
 
   const {
     complexities,
@@ -23,6 +23,7 @@ export function useAtlasController(contextSectionLabel: string) {
     answers,
     conditionerAnswers,
     isInitialized,
+    isAnswersInitialized,
     fetchAllData,
     saveAnswer,
     deleteAnswer,
@@ -45,14 +46,25 @@ export function useAtlasController(contextSectionLabel: string) {
 
   const { progressMap, sectionProgressMap } = useAtlasProgress({ checkVisibility });
 
-  const { isShareModalOpen, shareUrl, isGeneratingShare, handleShare, closeShareModal } = useAtlasSharing();
+  const sharing = useShareResult();
 
   const [isIncompleteModalOpen, setIsIncompleteModalOpen] = useState(false);
   const [incompleteSections, setIncompleteSections] = useState<IdeologySection[]>([]);
 
   useEffect(() => {
-    fetchAllData(isAuthenticated, isVerified);
-  }, [locale, isInitialized, isAuthenticated, isVerified, fetchAllData]);
+    fetchAllData();
+  }, [locale, isInitialized, isAuthenticated, fetchAllData]);
+
+  // Only levels finished while the page is open count, not those already complete when it loads.
+  const completed = useRef<Set<string> | null>(null);
+  useEffect(() => {
+    if (!isInitialized || (isAuthenticated && !isAnswersInitialized)) return;
+    const done = Object.keys(progressMap).filter(uuid => progressMap[uuid] === 100);
+    if (completed.current) {
+      for (const uuid of done) if (!completed.current.has(uuid)) trackOnce('level_completed', uuid);
+    }
+    completed.current = new Set(done);
+  }, [progressMap, isInitialized, isAuthenticated, isAnswersInitialized]);
 
   const dependencyNameMap = useMemo(() => {
     const map: Record<string, string> = {};
@@ -150,21 +162,22 @@ export function useAtlasController(contextSectionLabel: string) {
 
   const handlers = {
     saveAnswer: (axisUuid: string, data: AnswerUpdatePayload) => {
-      saveAnswer(axisUuid, data, isAuthenticated, isVerified);
+      trackOnce('test_started');
+      saveAnswer(axisUuid, data);
     },
     deleteAnswer: (axisUuid: string) => {
-      deleteAnswer(axisUuid, isAuthenticated, isVerified);
+      deleteAnswer(axisUuid);
     },
     saveConditioner: (condUuid: string, value: string) => {
-      saveConditionerAnswer(condUuid, value, isAuthenticated, isVerified);
+      saveConditionerAnswer(condUuid, value);
     },
     deleteConditioner: (condUuid: string) => {
-      deleteConditionerAnswer(condUuid, isAuthenticated, isVerified);
+      deleteConditionerAnswer(condUuid);
     },
     selectComplexity: setSelectedComplexity,
     selectSection: setSelectedSection,
-    share: handleShare,
-    closeShareModal,
+    share: sharing.share,
+    closeShareModal: sharing.close,
     next: handleNext,
     previous: handlePrevious,
     jumpToSection: handleJumpToSection,
@@ -178,7 +191,7 @@ export function useAtlasController(contextSectionLabel: string) {
     isStructureLoading: !isInitialized,
     isSectionLoading: selectedComplexity ? !sections[selectedComplexity] : true,
     isAxesLoading: selectedSection && !isContextSelected ? !axes[selectedSection] : false,
-    isGeneratingShare,
+    isGeneratingShare: sharing.isGenerating,
   };
 
   return {
@@ -197,8 +210,8 @@ export function useAtlasController(contextSectionLabel: string) {
       selectedProgress,
       dependencyNameMap,
       isContextSelected,
-      isShareModalOpen,
-      shareUrl,
+      isShareModalOpen: sharing.isOpen,
+      shareUrl: sharing.url,
       isIncompleteModalOpen,
       incompleteSections,
       navigation: {

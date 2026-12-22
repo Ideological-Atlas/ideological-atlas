@@ -1,38 +1,20 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useLocale } from 'next-intl';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useAtlasStore } from '@/store/useAtlasStore';
 import { loadAffinityBatches, type AffinityScores } from '@/lib/affinity-batches';
 import { requestScope } from '@/lib/catalog';
+import { useComparisonSource } from '@/hooks/features/useComparisonSource';
 
 export function useAffinityScores(ids: string[]) {
   const locale = useLocale();
-  const user = useAuthStore(s => s.user);
+  const { source } = useComparisonSource();
   const isAuthenticated = useAuthStore(s => s.isAuthenticated);
   const answers = useAtlasStore(s => s.answers);
   const conditioners = useAtlasStore(s => s.conditionerAnswers);
   const version = useAtlasStore(s => s.contentVersion);
   const [result, setResult] = useState<{ key: string; scores: AffinityScores; completed: number; done: boolean }>();
-  const remote = isAuthenticated && Boolean(user?.is_verified);
-  const enabled = remote || Object.keys(answers).length > 0 || Object.keys(conditioners).length > 0;
-  const source = useMemo(
-    () =>
-      remote
-        ? {}
-        : {
-            answers: {
-              axis: Object.entries(answers).map(([uuid, data]) => ({
-                uuid,
-                value: data.value,
-                margin_left: data.margin_left ?? 0,
-                margin_right: data.margin_right ?? 0,
-                is_indifferent: data.is_indifferent ?? false,
-              })),
-              conditioners: Object.entries(conditioners).map(([uuid, value]) => ({ uuid, value })),
-            },
-          },
-    [remote, answers, conditioners],
-  );
+  const enabled = isAuthenticated || Object.keys(answers).length > 0 || Object.keys(conditioners).length > 0;
   // Include the local revision even for server-backed answers, which change after every edit.
   const scope = `${requestScope(locale)}:${version}:${JSON.stringify([answers, conditioners])}`;
   const idKey = JSON.stringify(ids);

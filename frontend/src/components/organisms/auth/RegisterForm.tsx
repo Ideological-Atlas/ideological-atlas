@@ -45,6 +45,7 @@ export function RegisterForm() {
           <FormField
             id="email"
             type="email"
+            autoComplete="email"
             label={t('email_label')}
             placeholder={t('email_placeholder')}
             disabled={isLoading}
@@ -59,6 +60,7 @@ export function RegisterForm() {
             id="password"
             label={t('password_label')}
             placeholder="********"
+            autoComplete="new-password"
             disabled={isLoading}
             error={errors.password?.message ? t(errors.password.message) : undefined}
             {...register('password')}
@@ -67,6 +69,7 @@ export function RegisterForm() {
             id="confirmPassword"
             label={t('confirm_password_label')}
             placeholder="********"
+            autoComplete="new-password"
             disabled={isLoading}
             error={errors.confirmPassword?.message ? t(errors.confirmPassword.message) : undefined}
             {...register('confirmPassword')}

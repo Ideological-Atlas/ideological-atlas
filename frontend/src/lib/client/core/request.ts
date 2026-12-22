@@ -9,10 +9,13 @@ import { CancelablePromise } from '@/lib/client/core/CancelablePromise';
 import type { OnCancel } from '@/lib/client/core/CancelablePromise';
 import type { OpenAPIConfig } from '@/lib/client/core/OpenAPI';
 import { refreshAuthTokenClean } from '@/lib/client/auth/clean-actions';
-import { useAuthStore } from '@/store/useAuthStore';
 import { toast } from 'sonner';
 
-let refreshPromise: Promise<boolean> | null = null;
+/** API Gateway answers within 29 s; wait slightly longer so its own error is the one reported. */
+export const REQUEST_TIMEOUT_MS = 32_000;
+
+/** `silent` callers show their own error instead of a toast. */
+type RequestOptions = ApiRequestOptions & { readonly silent?: boolean };
 
 export const isDefined = <T>(value: T | null | undefined): value is Exclude<T, null | undefined> => {
   return value !== undefined && value !== null;
@@ -282,6 +285,9 @@ export const catchErrorCodes = (options: ApiRequestOptions, result: ApiResult): 
   }
 };
 
+const localized = (config: OpenAPIConfig, es: string, en: string) =>
+  (config.HEADERS as Record<string, string> | undefined)?.['Accept-Language'] === 'es' ? es : en;
+
 /**
  * Request method
  * @param config The OpenAPI configuration object
@@ -289,19 +295,20 @@ export const catchErrorCodes = (options: ApiRequestOptions, result: ApiResult): 
  * @returns CancelablePromise<T>
  * @throws ApiError
  */
-export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): CancelablePromise<T> => {
+export const request = <T>(config: OpenAPIConfig, options: RequestOptions): CancelablePromise<T> => {
   return new CancelablePromise(async (resolve, reject, onCancel) => {
     const controller = new AbortController();
     const timeout = setTimeout(() => {
-      const language = (config.HEADERS as Record<string, string> | undefined)?.['Accept-Language'];
       const error = new Error(
-        language === 'es'
-          ? 'La solicitud está tardando demasiado. Vuelve a intentarlo.'
-          : 'The request is taking too long. Please try again.',
+        localized(
+          config,
+          'La solicitud está tardando demasiado. Vuelve a intentarlo.',
+          'The request is taking too long. Please try again.',
+        ),
       );
       reject(error);
       controller.abort(error);
-    }, 90_000);
+    }, REQUEST_TIMEOUT_MS);
     onCancel(() => {
       clearTimeout(timeout);
       controller.abort();
@@ -316,30 +323,23 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
         let response = await sendRequest(config, options, url, body, formData, headers, onCancel, controller);
 
         if (response.status === 401 && typeof window !== 'undefined' && !options.url.startsWith('/api/token/')) {
-          await response.body?.cancel();
-          if (!refreshPromise) {
-            refreshPromise = (async () => {
-              try {
-                const result = await refreshAuthTokenClean();
-                return result.success;
-              } catch (error) {
-                console.error('Failed to execute refresh token action', error);
-                return false;
-              } finally {
-                refreshPromise = null;
-              }
-            })();
-          }
-
-          const success = await refreshPromise;
+          // Ends the local session only when the server rejects the refresh token.
+          const refreshed = await refreshAuthTokenClean();
 
           if (onCancel.isCancelled) return;
           controller.signal.throwIfAborted();
-          if (success) {
+          if (refreshed.success) {
+            await response.body?.cancel();
             const newHeaders = await getHeaders(config, options);
             response = await sendRequest(config, options, url, body, formData, newHeaders, onCancel, controller);
-          } else {
-            useAuthStore.getState().logout();
+          } else if (refreshed.reason === 'unavailable') {
+            throw new Error(
+              localized(
+                config,
+                'No hay conexión con el servidor. Vuelve a intentarlo.',
+                'The server cannot be reached. Please try again.',
+              ),
+            );
           }
         }
 
@@ -360,6 +360,10 @@ export const request = <T>(config: OpenAPIConfig, options: ApiRequestOptions): C
       }
     } catch (error) {
       if (onCancel.isCancelled) return;
+      if (options.silent) {
+        reject(error);
+        return;
+      }
       if (typeof window !== 'undefined' && error instanceof ApiError) {
         if (error.status !== 401) {
           let message = 'An error occurred';

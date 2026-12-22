@@ -5,31 +5,13 @@ import { AuthService } from '@/lib/client/services/AuthService';
 import { ApiError } from '@/lib/client/core/ApiError';
 import { OpenAPI } from '@/lib/client/core/OpenAPI';
 import { env } from '@/env';
+import { clearAuthCookies, renewAccessToken, setAuthCookies } from '@/lib/session';
 import type { LoginSchema, RegisterSchema } from '@/lib/schemas/auth';
 
 OpenAPI.BASE = env.NEXT_PUBLIC_API_BASE_URL;
 OpenAPI.VERSION = env.NEXT_PUBLIC_API_VERSION;
 
-const COOKIE_OPTIONS = {
-  httpOnly: true,
-  secure: process.env.NODE_ENV === 'production',
-  sameSite: 'lax' as const,
-  path: '/',
-};
-
-async function setAuthCookies(access: string, refresh: string) {
-  const cookieStore = await cookies();
-
-  cookieStore.set('access_token', access, {
-    ...COOKIE_OPTIONS,
-    maxAge: 60 * 60 * 24,
-  });
-
-  cookieStore.set('refresh_token', refresh, {
-    ...COOKIE_OPTIONS,
-    maxAge: 60 * 60 * 24 * 7,
-  });
-}
+const API_TIMEOUT_MS = 25_000;
 
 export async function loginAction(data: LoginSchema) {
   OpenAPI.BASE = env.NEXT_PUBLIC_API_BASE_URL;
@@ -42,18 +24,11 @@ export async function loginAction(data: LoginSchema) {
       success: true,
       user: response.user,
       access: response.access,
-      refresh: response.refresh,
     };
   } catch (error: unknown) {
     console.error('Login failed:', error instanceof ApiError ? error.status : 'network');
-
-    let errorMessage = 'Login failed';
-    if (error instanceof ApiError) {
-      errorMessage = error.body?.detail || errorMessage;
-    } else if (error instanceof Error) {
-      errorMessage = error.message;
-    }
-    return { success: false, error: errorMessage };
+    const rejected = error instanceof ApiError && [400, 401, 403].includes(error.status);
+    return { success: false, error: rejected ? 'invalid_credentials' : 'login_error' } as const;
   }
 }
 
@@ -71,7 +46,6 @@ export async function registerAction(data: RegisterSchema) {
       success: true,
       user: response.user,
       access: response.access,
-      refresh: response.refresh,
     };
   } catch (error: unknown) {
     console.error('Registration failed:', error instanceof ApiError ? error.status : 'network');
@@ -94,52 +68,67 @@ export async function googleLoginAction(token: string) {
       success: true,
       user: response.user,
       access: response.access,
-      refresh: response.refresh,
     };
-  } catch {
-    return { success: false, error: 'Google login failed' };
+  } catch (error: unknown) {
+    console.error('Google login failed:', error instanceof ApiError ? error.status : 'network');
+    return { success: false };
   }
 }
 
 export async function logoutAction() {
-  const cookieStore = await cookies();
-  cookieStore.delete('access_token');
-  cookieStore.delete('refresh_token');
+  await clearAuthCookies();
   return { success: true };
 }
 
-export async function refreshAuthTokenAction() {
-  const cookieStore = await cookies();
-  const refreshToken = cookieStore.get('refresh_token')?.value;
+/**
+ * The refresh token never leaves its httpOnly cookie. Only an explicit rejection ends the session:
+ * an unreachable or failing API says nothing about whether it is still valid.
+ */
+export async function refreshAuthTokenAction(): Promise<
+  { success: true; access: string } | { success: false; reason: 'unauthorized' | 'unavailable' }
+> {
+  const access = await renewAccessToken();
+  if (access.status === 'ok') return { success: true, access: access.token };
+  return { success: false, reason: access.status };
+}
 
-  if (!refreshToken) {
-    return { success: false };
-  }
-
-  try {
-    const response = await fetch(`${env.NEXT_PUBLIC_API_BASE_URL}/api/token/refresh/`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ refresh: refreshToken }),
+export async function changePasswordAction(data: {
+  currentPassword?: string;
+  newPassword: string;
+  locale: string;
+}): Promise<{ success: true; access: string } | { success: false; errorBody: Record<string, string[]> | null }> {
+  const send = (token: string) =>
+    fetch(`${env.NEXT_PUBLIC_API_BASE_URL}/api/me/password/`, {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept-Language': data.locale,
+        Authorization: `Bearer ${token}`,
+      },
+      body: JSON.stringify({
+        ...(data.currentPassword ? { current_password: data.currentPassword } : {}),
+        new_password: data.newPassword,
+      }),
+      signal: AbortSignal.timeout(API_TIMEOUT_MS),
     });
 
-    if (!response.ok) {
-      const txt = await response.text();
-      console.error('❌ REFRESH TOKEN FAILED (Status):', response.status, txt);
-      await logoutAction();
-      return { success: false };
+  try {
+    const cookieStore = await cookies();
+    let token = cookieStore.get('access_token')?.value;
+    let response = token ? await send(token) : undefined;
+    if (!response || response.status === 401) {
+      const renewed = await renewAccessToken();
+      if (renewed.status !== 'ok') return { success: false, errorBody: null };
+      token = renewed.token;
+      response = await send(token);
     }
-
-    const data = await response.json();
-    const newAccess = data.access;
-    const newRefresh = data.refresh || refreshToken;
-
-    await setAuthCookies(newAccess, newRefresh);
-
-    return { success: true, access: newAccess, refresh: newRefresh };
+    const body = await response.json().catch(() => null);
+    if (!response.ok) return { success: false, errorBody: response.status === 400 ? body : null };
+    // Changing the password revokes every session, this one included, unless the new pair is kept.
+    await setAuthCookies(body.access, body.refresh);
+    return { success: true, access: body.access };
   } catch (error) {
-    console.error('❌ REFRESH TOKEN ERROR (Network/Server):', error);
-    await logoutAction();
-    return { success: false };
+    console.error('Password change failed:', error instanceof Error ? error.name : 'unknown');
+    return { success: false, errorBody: null };
   }
 }

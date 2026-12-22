@@ -6,6 +6,7 @@ import { motion } from 'framer-motion';
 
 import { Button } from '@/components/atoms/Button';
 import { AuthCard, itemVariants } from '@/components/molecules/AuthCard';
+import { AnswersSyncNotice } from '@/components/molecules/AnswersSyncNotice';
 import { StatusMessage } from '@/components/molecules/StatusMessage';
 import { StatusCallout } from '@/components/molecules/StatusCallout';
 import { DEFAULT_LOGIN_REDIRECT } from '@/routes';
@@ -27,6 +28,8 @@ export function PostRegisterStatus() {
       <motion.div variants={itemVariants} className="mb-8">
         <StatusCallout variant="success" icon="check" title={t('status_completed')} description={t('status_pending')} />
       </motion.div>
+
+      <AnswersSyncNotice className="mb-8" />
 
       <motion.div variants={itemVariants} className="flex flex-col gap-3">
         <Link href={`/${locale}${DEFAULT_LOGIN_REDIRECT}`} className="w-full">

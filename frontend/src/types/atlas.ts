@@ -35,9 +35,18 @@ export interface StructureSlice {
   axes: Record<string, IdeologyAxis[]>;
   isInitialized: boolean;
   isAnswersInitialized: boolean;
-  fetchAllData: (isAuthenticated: boolean, isVerified: boolean) => Promise<void>;
+  /** The account's answers could not be read; the local ones are still usable. */
+  answersError: boolean;
+  fetchAllData: () => Promise<void>;
   initializeStructure: (data: InitialServerData) => void;
   resetStructure: () => void;
+}
+
+export interface AnswerEditOptions {
+  /** Whether answers hidden by this edit are removed too. Default: true. */
+  cleanup?: boolean;
+  /** Answer the payload completes, when it is not the stored one. */
+  base?: AnswerData | null;
 }
 
 export interface AnswersSlice {
@@ -45,23 +54,41 @@ export interface AnswersSlice {
   conditionerAnswers: Record<string, string>;
   tempCompletedAnswerUuid: string | null;
   setTempCompletedAnswerUuid: (uuid: string | null) => void;
-  saveAnswer: (
-    axisUuid: string,
-    data: AnswerUpdatePayload,
-    isAuthenticated: boolean,
-    isVerified: boolean,
-  ) => Promise<void>;
-  deleteAnswer: (axisUuid: string, isAuthenticated: boolean, isVerified: boolean) => Promise<void>;
-  saveConditionerAnswer: (
-    conditionerUuid: string,
-    value: string,
-    isAuthenticated: boolean,
-    isVerified: boolean,
-  ) => Promise<void>;
-  deleteConditionerAnswer: (conditionerUuid: string, isAuthenticated: boolean, isVerified: boolean) => Promise<void>;
-  resetAnswers: () => void;
+  /** Every edit is applied locally at once; the promise tells whether the account has it too. */
+  saveAnswer: (axisUuid: string, data: AnswerUpdatePayload, options?: AnswerEditOptions) => Promise<boolean>;
+  deleteAnswer: (axisUuid: string, options?: AnswerEditOptions) => Promise<boolean>;
+  saveConditionerAnswer: (conditionerUuid: string, value: string, options?: AnswerEditOptions) => Promise<boolean>;
+  deleteConditionerAnswer: (conditionerUuid: string, options?: AnswerEditOptions) => Promise<boolean>;
 }
 
-export interface AtlasStore extends StructureSlice, AnswersSlice {
+export interface PendingMark {
+  /** `fill` never replaces an answer the account already has. */
+  op: 'fill' | 'save' | 'delete';
+  /** The server refused this answer; it is kept here and only sent again on request. */
+  rejected?: boolean;
+}
+
+export interface PendingAnswers {
+  axis: Record<string, PendingMark>;
+  conditioners: Record<string, PendingMark>;
+}
+
+export interface SyncSlice {
+  pending: PendingAnswers;
+  /** Account the local answers belong to; null while they are a guest's. */
+  answersOwner: string | null;
+  syncState: 'idle' | 'saving' | 'error';
+  markPending: (edits: {
+    axis?: Record<string, 'save' | 'delete'>;
+    conditioners?: Record<string, 'save' | 'delete'>;
+  }) => void;
+  adoptAnswers: (userUuid: string) => void;
+  flushPending: () => Promise<boolean>;
+  retryPending: () => Promise<boolean>;
+  forgetAccountAnswers: () => void;
+}
+
+export interface AtlasStore extends StructureSlice, AnswersSlice, SyncSlice {
+  /** Reload the structure. Answers are only cleared by `forgetAccountAnswers`, once they are saved. */
   reset: () => void;
 }

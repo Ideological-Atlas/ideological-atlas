@@ -1,25 +1,32 @@
 import { useAuthStore } from '@/store/useAuthStore';
 import { refreshAuthTokenAction, logoutAction as logoutServerAction } from '@/actions/auth';
 
+export type RefreshResult = { success: true } | { success: false; reason: 'unauthorized' | 'unavailable' };
+
 export async function logoutAction() {
   await logoutServerAction();
   return { success: true };
 }
 
-export async function refreshAuthTokenClean() {
-  try {
-    const result = await refreshAuthTokenAction();
+let refreshing: Promise<RefreshResult> | undefined;
 
-    if (result.success && result.access && result.refresh) {
-      useAuthStore.getState().setTokens(result.access, result.refresh);
-      return { success: true };
+/** Renew the access token once for every caller waiting on it. */
+export function refreshAuthTokenClean(): Promise<RefreshResult> {
+  refreshing ??= (async (): Promise<RefreshResult> => {
+    try {
+      const result = await refreshAuthTokenAction();
+      if (result.success) {
+        useAuthStore.getState().setAccessToken(result.access);
+        return { success: true };
+      }
+      if (result.reason === 'unauthorized') useAuthStore.getState().expireSession();
+      return result;
+    } catch (error) {
+      console.error('Session could not be renewed:', error instanceof Error ? error.name : 'unknown');
+      return { success: false, reason: 'unavailable' };
     }
-
-    useAuthStore.getState().logout();
-    return { success: false };
-  } catch (error) {
-    console.error('Error in clean refresh:', error);
-    useAuthStore.getState().logout();
-    return { success: false };
-  }
+  })().finally(() => {
+    refreshing = undefined;
+  });
+  return refreshing;
 }

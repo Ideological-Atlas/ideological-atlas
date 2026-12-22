@@ -1,52 +1,48 @@
 'use client';
 
 import { useState } from 'react';
+import { toast } from 'sonner';
 import { Button } from '@/components/atoms/Button';
 import { useTranslations, useLocale } from 'next-intl';
 import { useGoogleLogin } from '@react-oauth/google';
 import { googleLoginAction } from '@/actions/auth';
-import { useAuthStore } from '@/store/useAuthStore';
-import { useAtlasStore } from '@/store/useAtlasStore';
 import { useRouter } from 'next/navigation';
-import { syncLocalAnswersToProfile } from '@/lib/client/auth/sync-actions';
+import { startSession } from '@/lib/client/auth/sync-actions';
 import { DEFAULT_LOGIN_REDIRECT } from '@/routes';
 
 export function GoogleButton() {
   const t = useTranslations('Auth');
   const locale = useLocale();
   const router = useRouter();
-  const loginSuccess = useAuthStore(state => state.loginSuccess);
-  const { reset, fetchAllData } = useAtlasStore();
 
   const [isLoading, setIsLoading] = useState(false);
+
+  const fail = () => {
+    setIsLoading(false);
+    toast.error(t('google_error'));
+  };
 
   const handleGoogleLogin = useGoogleLogin({
     onSuccess: async tokenResponse => {
       try {
         const result = await googleLoginAction(tokenResponse.access_token);
 
-        if (result.success && result.user && result.access && result.refresh) {
-          loginSuccess(result.user, result.access, result.refresh);
-
-          await syncLocalAnswersToProfile(false);
-
-          reset();
-          await fetchAllData(true, result.user.is_verified);
+        if (result.success && result.user && result.access) {
+          await startSession(result.user, result.access);
 
           router.push(`/${locale}${DEFAULT_LOGIN_REDIRECT}`);
           router.refresh();
         } else {
-          console.error('Google login server error');
-          setIsLoading(false);
+          fail();
         }
       } catch (error) {
         console.error('Error in Google Login:', error);
-        setIsLoading(false);
+        fail();
       }
     },
     onError: errorResponse => {
-      console.error('Google Login Failed:', errorResponse);
-      setIsLoading(false);
+      console.error('Google Login Failed:', errorResponse.error);
+      fail();
     },
     onNonOAuthError: nonOAuthError => {
       console.warn('Google Login Cancelled/Failed:', nonOAuthError);

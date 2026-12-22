@@ -1,5 +1,6 @@
 import { useAuthStore } from '@/store/useAuthStore';
 import { refreshAuthTokenClean } from '@/lib/client/auth/clean-actions';
+import { overlayPending } from './syncSlice';
 import type { StateCreator } from 'zustand';
 import type { AtlasStore, StructureSlice } from '@/types/atlas';
 import { PerformanceService } from '@/lib/performance-client/services/PerformanceService';
@@ -49,6 +50,7 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
     axes: {},
     isInitialized: false,
     isAnswersInitialized: false,
+    answersError: false,
     contentVersion: '',
     structureError: null,
 
@@ -64,6 +66,7 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
         axes: {},
         isInitialized: false,
         isAnswersInitialized: false,
+        answersError: false,
         contentVersion: '',
         structureError: null,
       });
@@ -73,31 +76,50 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
       // Hydration can update the session before a controller's first effect runs.
       const auth = useAuthStore.getState();
       const scope = requestScope(getApiLocale());
-      const shouldFetchAnswers = auth.isAuthenticated && Boolean(auth.user?.is_verified);
+      const account = auth.isAuthenticated ? auth.user?.uuid : undefined;
       if (pending?.scope === scope) return pending.promise;
       if (
         loadedScope === scope &&
         get().isInitialized &&
         Date.now() - loadedAt < READ_CACHE_MS &&
-        (!shouldFetchAnswers || get().isAnswersInitialized)
+        (!account || get().isAnswersInitialized)
       )
         return Promise.resolve();
       const currentGeneration = ++generation;
-      const initialAnswers = get().answers;
-      const initialConditioners = get().conditionerAnswers;
-      set({ structureError: null });
+      set({ structureError: null, answersError: false });
+
+      const loadStructure = () =>
+        cachedRead(`${scope}:structure`, async () => {
+          const fetchedAt = Date.now();
+          return { data: await PerformanceService.structureBootstrap(), fetchedAt };
+        });
+      /** The questionnaire works without the account, so nothing here may stop it from loading. */
+      const loadPersonal = async (userUuid: string) => {
+        get().adoptAnswers(userUuid);
+        await get().flushPending();
+        const initial = { answers: get().answers, conditionerAnswers: get().conditionerAnswers };
+        try {
+          return { initial, data: await PerformanceService.personalAnswers() };
+        } catch {
+          return null;
+        }
+      };
+
       const promise = (async () => {
         try {
-          if (auth.isAuthenticated && !auth.accessToken) {
-            const restored = await refreshAuthTokenClean();
-            if (!restored.success) throw new Error('Session expired');
+          let restored: Awaited<ReturnType<typeof refreshAuthTokenClean>> | undefined;
+          if (account && !auth.accessToken) {
+            restored = await refreshAuthTokenClean();
+            if (!restored.success && restored.reason === 'unauthorized') {
+              // The session is over: load again as a guest.
+              if (currentGeneration !== generation) return;
+              pending = undefined;
+              return await get().fetchAllData();
+            }
           }
           const [bootstrap, personal] = await Promise.all([
-            cachedRead(`${scope}:structure`, async () => {
-              const fetchedAt = Date.now();
-              return { data: await PerformanceService.structureBootstrap(), fetchedAt };
-            }),
-            shouldFetchAnswers ? PerformanceService.personalAnswers() : Promise.resolve(null),
+            loadStructure(),
+            account && restored?.success !== false ? loadPersonal(account) : null,
           ]);
           if (currentGeneration !== generation || scope !== requestScope(getApiLocale())) return;
           const { data } = bootstrap;
@@ -117,7 +139,7 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
             Object.entries(data.conditioners).map(([key, items]) => [key, items.map(normalizeConditioner)]),
           );
           const remoteAnswers = Object.fromEntries(
-            (personal?.axis ?? []).map(item => [
+            (personal?.data.axis ?? []).map(item => [
               item.axis_uuid,
               {
                 value: item.value ?? null,
@@ -128,7 +150,7 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
             ]),
           );
           const remoteConditioners = Object.fromEntries(
-            (personal?.conditioners ?? []).map(item => [item.conditioner_uuid, item.answer]),
+            (personal?.data.conditioners ?? []).map(item => [item.conditioner_uuid, item.answer]),
           );
           loadedScope = scope;
           loadedAt = bootstrap.fetchedAt;
@@ -140,10 +162,19 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
             contentVersion: data.version,
             isInitialized: true,
             isAnswersInitialized: Boolean(personal),
+            answersError: Boolean(account) && !personal,
             ...(personal
               ? {
-                  answers: mergePending(initialAnswers, state.answers, remoteAnswers),
-                  conditionerAnswers: mergePending(initialConditioners, state.conditionerAnswers, remoteConditioners),
+                  answers: overlayPending(
+                    mergePending(personal.initial.answers, state.answers, remoteAnswers),
+                    state.answers,
+                    state.pending.axis,
+                  ),
+                  conditionerAnswers: overlayPending(
+                    mergePending(personal.initial.conditionerAnswers, state.conditionerAnswers, remoteConditioners),
+                    state.conditionerAnswers,
+                    state.pending.conditioners,
+                  ),
                 }
               : {}),
           }));

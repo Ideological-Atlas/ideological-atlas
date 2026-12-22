@@ -4,6 +4,7 @@ import { useAuthStore } from '@/store/useAuthStore';
 import { useAtlasStore, type AnswerData, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { IdeologiesService } from '@/lib/client/services/IdeologiesService';
 import { AnswersService } from '@/lib/client/services/AnswersService';
+import { answersPayload } from '@/hooks/features/useComparisonSource';
 import type { IdeologyDetail } from '@/lib/client/models/IdeologyDetail';
 import type { IdeologyAxisDefinitionUpsertRequest } from '@/lib/client/models/IdeologyAxisDefinitionUpsertRequest';
 import type { IdeologyConditionerDefinitionUpsertRequest } from '@/lib/client/models/IdeologyConditionerDefinitionUpsertRequest';
@@ -38,7 +39,6 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
   } = useAtlasStore();
 
   const { user, isAuthenticated } = useAuthStore();
-  const isVerified = user?.is_verified ?? false;
   const isSuperUser = user?.is_superuser ?? false;
 
   const [ideologyData, setIdeologyData] = useState<IdeologyDetail | null>(null);
@@ -63,8 +63,8 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
   const allSections = useMemo(() => Object.values(sections).flat(), [sections]);
 
   useEffect(() => {
-    fetchAllData(isAuthenticated, isVerified);
-  }, [locale, isInitialized, fetchAllData, isAuthenticated, isVerified]);
+    fetchAllData();
+  }, [locale, isInitialized, fetchAllData, isAuthenticated]);
 
   const refreshAffinity = useCallback(async () => {
     if (!ideologyUuid) return;
@@ -72,24 +72,11 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
     try {
       let completedAnswerUuid: string | undefined = undefined;
 
-      if (!isAuthenticated || (user && !user.is_verified)) {
-        const { answers, conditionerAnswers } = useAtlasStore.getState();
-        const axisList = Object.entries(answers).map(([key, data]) => ({
-          uuid: key,
-          value: data.value,
-          margin_left: data.margin_left ?? 0,
-          margin_right: data.margin_right ?? 0,
-        }));
-        const conditionersList = Object.entries(conditionerAnswers).map(([key, value]) => ({
-          uuid: key,
-          value,
-        }));
-
+      if (!isAuthenticated) {
         try {
-          const snapshot = await AnswersService.answersCompletedGenerateCreate({
-            axis: axisList,
-            conditioners: conditionersList,
-          });
+          const snapshot = await AnswersService.answersCompletedGenerateCreate(
+            answersPayload(useAtlasStore.getState()),
+          );
           completedAnswerUuid = snapshot.uuid;
         } catch (e) {
           console.error('Error creating snapshot for affinity', e);
@@ -142,7 +129,7 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
     } catch (err) {
       console.error('Error fetching affinity:', err);
     }
-  }, [isAuthenticated, ideologyUuid, user]);
+  }, [isAuthenticated, ideologyUuid]);
 
   const refreshIdeology = useCallback(async () => {
     if (!ideologyUuid) return;
@@ -311,7 +298,7 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
       }
     } else {
       try {
-        await saveUserAnswer(axisUuid, data, isAuthenticated, isVerified);
+        await saveUserAnswer(axisUuid, data);
         refreshAffinity();
       } catch (e) {
         console.error('Failed to save user answer', e);
@@ -322,7 +309,7 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
   const handleDeleteAnswer = async (axisUuid: string) => {
     if (!isSuperUser) {
       try {
-        await deleteUserAnswer(axisUuid, isAuthenticated, isVerified);
+        await deleteUserAnswer(axisUuid);
         refreshAffinity();
       } catch (e) {
         console.error('Failed to delete user answer', e);
@@ -364,7 +351,7 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
       }
     } else {
       try {
-        await saveUserCondAnswer(condUuid, value, isAuthenticated, isVerified);
+        await saveUserCondAnswer(condUuid, value);
         refreshAffinity();
       } catch (e) {
         console.error('Failed to save user conditioner answer', e);
@@ -375,7 +362,7 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
   const handleDeleteConditioner = async (condUuid: string) => {
     if (!isSuperUser) {
       try {
-        await deleteUserCondAnswer(condUuid, isAuthenticated, isVerified);
+        await deleteUserCondAnswer(condUuid);
         refreshAffinity();
       } catch (e) {
         console.error('Failed to delete user conditioner answer', e);

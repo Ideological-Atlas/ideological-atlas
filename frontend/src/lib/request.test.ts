@@ -1,8 +1,8 @@
 import { toast } from 'sonner';
 import { afterEach, expect, it, vi } from 'vitest';
-import { request } from '@/lib/client/core/request';
+import { request, REQUEST_TIMEOUT_MS } from '@/lib/client/core/request';
 import { OpenAPI } from '@/lib/client/core/OpenAPI';
-import { refreshAuthTokenClean } from '@/lib/client/auth/clean-actions';
+import { refreshAuthTokenClean, type RefreshResult } from '@/lib/client/auth/clean-actions';
 
 function deferred<T = void>() {
   let resolve!: (value: T) => void;
@@ -13,7 +13,6 @@ function deferred<T = void>() {
 }
 
 vi.mock('@/lib/client/auth/clean-actions', () => ({ refreshAuthTokenClean: vi.fn() }));
-vi.mock('@/store/useAuthStore', () => ({ useAuthStore: { getState: () => ({ logout: vi.fn() }) } }));
 vi.mock('sonner', () => ({ toast: { error: vi.fn() } }));
 afterEach(() => {
   vi.unstubAllGlobals();
@@ -85,14 +84,14 @@ it('bounds a stalled response body and aborts the network request', async () => 
   const pending = request(OpenAPI, { method: 'GET', url: '/api/profiles/test/' });
   const rejected = expect(pending).rejects.toThrow('The request is taking too long');
   await started.promise;
-  await vi.advanceTimersByTimeAsync(90_000);
+  await vi.advanceTimersByTimeAsync(REQUEST_TIMEOUT_MS);
   await rejected;
   expect(signal?.aborted).toBe(true);
 });
 
 it('does not restart a cancelled request after session refresh', async () => {
   vi.stubGlobal('window', {});
-  const refresh = deferred<{ success: boolean }>();
+  const refresh = deferred<RefreshResult>();
   const refreshing = deferred();
   vi.mocked(refreshAuthTokenClean).mockImplementation(() => {
     refreshing.resolve();
@@ -108,5 +107,22 @@ it('does not restart a cancelled request after session refresh', async () => {
   await rejected;
   await new Promise(resolve => setTimeout(resolve, 0));
   expect(fetch).toHaveBeenCalledTimes(1);
+  expect(toast.error).not.toHaveBeenCalled();
+});
+
+it('reports an unreachable session refresh as a connection problem', async () => {
+  vi.stubGlobal('window', {});
+  vi.mocked(refreshAuthTokenClean).mockResolvedValue({ success: false, reason: 'unavailable' });
+  vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response('{}', { status: 401 })));
+  await expect(request(OpenAPI, { method: 'GET', url: '/api/me/' })).rejects.toThrow('cannot be reached');
+  expect(toast.error).toHaveBeenCalledTimes(1);
+});
+
+it('leaves silent requests to their caller', async () => {
+  vi.stubGlobal('window', {});
+  vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response('{}', { status: 503 })));
+  await expect(request(OpenAPI, { method: 'PUT', url: '/api/answers/bulk/', silent: true })).rejects.toMatchObject({
+    status: 503,
+  });
   expect(toast.error).not.toHaveBeenCalled();
 });

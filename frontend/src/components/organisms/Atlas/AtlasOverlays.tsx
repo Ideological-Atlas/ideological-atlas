@@ -1,7 +1,6 @@
 'use client';
 
 import { ShareModal } from '@/components/molecules/ShareModal';
-import { UnverifiedWarningModal } from './UnverifiedWarningModal';
 import { AtlasOnboarding } from './AtlasOnboarding';
 import { IncompleteLevelModal } from '@/components/molecules/IncompleteLevelModal';
 import { useAtlasController } from '@/hooks/controllers/useAtlasController';
@@ -16,7 +15,6 @@ interface AtlasOverlaysProps {
 export function AtlasOverlays({ state, actions }: AtlasOverlaysProps) {
   return (
     <>
-      <UnverifiedWarningModal />
       <AtlasOnboarding mode="atlas" />
 
       <ShareModal isOpen={state.isShareModalOpen} onClose={actions.closeShareModal} shareUrl={state.shareUrl} />

@@ -4,6 +4,7 @@ import { useAuthStore } from '@/store/useAuthStore';
 import { useAnswersStore } from '@/store/useAnswersStore';
 import { useAtlasStore, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { AnswersService } from '@/lib/client/services/AnswersService';
+import { answersPayload } from '@/hooks/features/useComparisonSource';
 import type { CompletedAnswer } from '@/lib/client/models/CompletedAnswer';
 import type { AnswerData } from '@/types/atlas';
 import {
@@ -20,8 +21,7 @@ const normalizeUuid = (uuid: string) => (uuid ? uuid.replace(/-/g, '') : '');
 
 export function usePublicAtlasController(targetUuid: string, contextLabel: string) {
   const locale = useLocale();
-  const { isAuthenticated, accessToken, user } = useAuthStore();
-  const isVerified = user?.is_verified ?? false;
+  const { isAuthenticated, accessToken } = useAuthStore();
   const { setAnonymousUuid, anonymousAnswerUuid } = useAnswersStore();
 
   const {
@@ -60,8 +60,8 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
   });
 
   useEffect(() => {
-    fetchAllData(isAuthenticated, isVerified);
-  }, [locale, isInitialized, isAuthenticated, isVerified, fetchAllData]);
+    fetchAllData();
+  }, [locale, isInitialized, isAuthenticated, fetchAllData]);
 
   useEffect(() => {
     if (complexities.length > 0 && !state.selectedComplexity) {
@@ -95,24 +95,10 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
         let sourceUuid = forceSourceUuid;
 
         if (!sourceUuid && !isAuthenticated) {
-          const currentStore = useAtlasStore.getState();
-          const axisList = Object.entries(currentStore.answers).map(([uuid, data]) => ({
-            uuid,
-            value: data.value,
-            margin_left: data.margin_left ?? 0,
-            margin_right: data.margin_right ?? 0,
-          }));
-
-          const conditionersList = Object.entries(currentStore.conditionerAnswers).map(([uuid, value]) => ({
-            uuid,
-            value,
-          }));
-
           try {
-            const snapshot = await AnswersService.answersCompletedGenerateCreate({
-              axis: axisList,
-              conditioners: conditionersList,
-            });
+            const snapshot = await AnswersService.answersCompletedGenerateCreate(
+              answersPayload(useAtlasStore.getState()),
+            );
             sourceUuid = snapshot.uuid;
             setAnonymousUuid(snapshot.uuid);
           } catch (err) {
@@ -208,22 +194,22 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
   }, [fetchData]);
 
   const handleSaveAnswer = async (axisUuid: string, data: AnswerUpdatePayload) => {
-    await saveLocalAnswer(axisUuid, data, isAuthenticated, isVerified);
+    await saveLocalAnswer(axisUuid, data);
     await updateAffinityCalculation();
   };
 
   const handleDeleteAnswer = async (axisUuid: string) => {
-    await deleteLocalAnswer(axisUuid, isAuthenticated, isVerified);
+    await deleteLocalAnswer(axisUuid);
     await updateAffinityCalculation();
   };
 
   const handleSaveConditioner = async (condUuid: string, value: string) => {
-    await saveLocalConditionerAnswer(condUuid, value, isAuthenticated, isVerified);
+    await saveLocalConditionerAnswer(condUuid, value);
     await updateAffinityCalculation();
   };
 
   const handleDeleteConditioner = async (condUuid: string) => {
-    await deleteLocalConditionerAnswer(condUuid, isAuthenticated, isVerified);
+    await deleteLocalConditionerAnswer(condUuid);
     await updateAffinityCalculation();
   };
 
