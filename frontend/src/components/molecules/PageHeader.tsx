@@ -77,7 +77,7 @@ export function PageHeader({ title, description, affinity, variant = 'default' }
             transition={{ duration: 0.3 }}
             className="material-symbols-outlined text-[24px]"
           >
-            expand_more
+            keyboard_arrow_down
           </motion.span>
         </button>
       </div>

@@ -33,6 +33,21 @@ export function iconsInSource(source, known) {
   return candidates.filter(name => known.has(name));
 }
 
+/**
+ * Names inside an icon element that are not in the catalogue. Material Symbols renamed several
+ * icons ("expand_more", "done") and the subset cannot include them by their old name.
+ */
+export function unknownIcons(source, known) {
+  const elements = [...source.matchAll(/material-symbols-outlined[^>]*>([\s\S]*?)<\//g)].map(match => match[1]);
+  return elements
+    .flatMap(content => [
+      ...content.matchAll(/(?<![=!]== )(['"])([a-z0-9_]+)\1/g),
+      ...content.matchAll(/^(\s*)([a-z0-9_]+)\s*$/g),
+    ])
+    .map(match => match[2])
+    .filter(name => !known.has(name));
+}
+
 export function iconsInMessages(messages, known) {
   return Object.entries(messages).flatMap(([key, value]) => {
     if (value && typeof value === 'object') return iconsInMessages(value, known);
@@ -55,9 +70,13 @@ async function sourceFiles(directory) {
 export async function usedIcons() {
   const known = await knownIcons();
   const icons = new Set();
+  const unknown = [];
   for (const file of await sourceFiles(path.join(ROOT, 'src'))) {
-    for (const icon of iconsInSource(await readFile(file, 'utf8'), known)) icons.add(icon);
+    const source = await readFile(file, 'utf8');
+    for (const icon of iconsInSource(source, known)) icons.add(icon);
+    for (const icon of unknownIcons(source, known)) unknown.push(`${icon} (${path.relative(ROOT, file)})`);
   }
+  if (unknown.length) throw new Error(`Not Material Symbols, or renamed: ${unknown.join(', ')}`);
   for (const language of ['es', 'en']) {
     const messages = JSON.parse(await readFile(path.join(ROOT, `messages/${language}.json`), 'utf8'));
     for (const icon of iconsInMessages(messages, known)) icons.add(icon);

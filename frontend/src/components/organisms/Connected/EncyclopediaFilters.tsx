@@ -67,7 +67,7 @@ export function EncyclopediaFilters({
           )}
         </span>
         <span aria-hidden="true" className="material-symbols-outlined">
-          {expanded ? 'expand_less' : 'expand_more'}
+          {expanded ? 'keyboard_arrow_up' : 'keyboard_arrow_down'}
         </span>
       </button>
       <div id={panelId} className={`mt-4 space-y-4 sm:block ${expanded ? '' : 'hidden'}`}>

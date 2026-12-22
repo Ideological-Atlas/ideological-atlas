@@ -25,6 +25,8 @@ export function EncyclopediaIndex({ entities }: { entities: IndexEntry[] }) {
     const letter = letterOf(entity.name);
     letters.set(letter, [...(letters.get(letter) ?? []), entity]);
   }
+  // Names starting with a sign sort before the letter they are filed under.
+  const groups = [...letters].sort(([a], [b]) => a.localeCompare(b));
   return (
     <>
       <header className="max-w-3xl space-y-3">
@@ -33,10 +35,10 @@ export function EncyclopediaIndex({ entities }: { entities: IndexEntry[] }) {
           {entities.length ? t('index_intro', { count: entities.length }) : t('index_empty')}
         </p>
       </header>
-      {letters.size > 0 && (
+      {groups.length > 0 && (
         <nav aria-label={t('index_letters')} className="mt-6">
           <ul className="flex flex-wrap gap-1">
-            {[...letters.keys()].map(letter => (
+            {groups.map(([letter]) => (
               <li key={letter}>
                 <a
                   href={`#letter-${letter}`}
@@ -49,7 +51,7 @@ export function EncyclopediaIndex({ entities }: { entities: IndexEntry[] }) {
           </ul>
         </nav>
       )}
-      {[...letters].map(([letter, entries]) => (
+      {groups.map(([letter, entries]) => (
         <section key={letter} id={`letter-${letter}`} className="mt-10 scroll-mt-24">
           <h2 className="border-border mb-2 border-b pb-2 text-2xl font-black">{letter}</h2>
           <ul className="gap-x-8 sm:columns-2 lg:columns-3">

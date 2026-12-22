@@ -21,7 +21,7 @@
     "icons:check": "node scripts/icon-font.mjs",
     "icons:update": "node scripts/icon-font.mjs --update",
     "check:i18n": "node scripts/check-i18n.mjs --fix",
-    "test:i18n": "node --test scripts/tests/check-i18n.test.mjs",
+    "test:i18n": "node --test scripts/tests/*.test.mjs",
     "validate": "pnpm run format && pnpm run format:check && pnpm run lint:fix && pnpm run typecheck && pnpm run audit",
     "regenerateClient:performance": "node scripts/generate-performance-client.mjs",
     "regenerateClient:connected": "node scripts/generate-connected-client.mjs",

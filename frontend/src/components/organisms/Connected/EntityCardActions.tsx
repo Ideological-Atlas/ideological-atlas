@@ -126,7 +126,7 @@ export function EntityCardActions({
             <span>{isLoading ? t('loading') : t('open_atlas')}</span>
             {opensStagePicker && !isLoading && (
               <span aria-hidden="true" className="material-symbols-outlined text-base">
-                expand_more
+                keyboard_arrow_down
               </span>
             )}
           </button>
@@ -151,8 +151,9 @@ export function EntityCardActions({
                 <span className="min-w-0">
                   <span className="block truncate text-sm font-semibold">{profileName(profile, locale)}</span>
                   <span className="text-muted-foreground mt-0.5 block text-xs">
-                    {formatPeriod(profile.period_start, profile.period_end)} ·{' '}
-                    {t(`scope_${profile.scope ?? 'general'}`)}
+                    {[formatPeriod(profile.period_start, profile.period_end), t(`scope_${profile.scope ?? 'general'}`)]
+                      .filter(Boolean)
+                      .join(' · ')}
                   </span>
                 </span>
                 <span aria-hidden="true" className="material-symbols-outlined shrink-0 text-lg">
