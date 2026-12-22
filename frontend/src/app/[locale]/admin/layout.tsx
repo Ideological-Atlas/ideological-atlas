@@ -1,5 +1,7 @@
 import { redirect } from 'next/navigation';
 
+import { AdminNav } from '@/components/organisms/admin/AdminNav';
+import { AdminSession } from '@/components/organisms/admin/AdminSession';
 import { fetchCurrentUser } from '@/lib/admin/api';
 import { NO_INDEX } from '@/lib/seo';
 
@@ -15,13 +17,13 @@ export default async function AdminLayout({
   const { locale } = await params;
   const user = await fetchCurrentUser();
 
-  if (!user) {
-    redirect(`/${locale}/login`);
-  }
+  if (typeof user === 'string') return <AdminSession state={user} />;
+  if (!user.is_superuser) redirect(`/${locale}/atlas`);
 
-  if (!user.is_superuser) {
-    redirect(`/${locale}/atlas`);
-  }
-
-  return <div className="mx-auto w-full max-w-6xl px-4 py-8">{children}</div>;
+  return (
+    <div className="mx-auto w-full max-w-6xl space-y-8 px-4 py-8">
+      <AdminNav />
+      {children}
+    </div>
+  );
 }

@@ -27,12 +27,12 @@ function Spinner() {
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant, size, children, isLoading = false, loadingText, onClick, ...props }, ref) => {
+  ({ className, variant, size, children, isLoading = false, loadingText, onClick, disabled, ...props }, ref) => {
     const t = useTranslations('Common');
     const [ripples, setRipples] = React.useState<{ x: number; y: number; size: number; id: number }[]>([]);
 
     const createRipple = (event: React.MouseEvent<HTMLButtonElement>) => {
-      if (isLoading || props.disabled) return;
+      if (isLoading || disabled) return;
       const btn = event.currentTarget;
       const rect = btn.getBoundingClientRect();
       const s = Math.max(btn.clientWidth, btn.clientHeight);
@@ -48,7 +48,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         ref={ref}
         className={button({ variant, size, className })}
         onClick={createRipple}
-        disabled={props.disabled || isLoading}
+        disabled={disabled || isLoading}
         whileTap={{ scale: 0.98 }}
         transition={{ type: 'spring', stiffness: 500, damping: 30 }}
         {...props}

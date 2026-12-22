@@ -1,25 +1,32 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
-import type { AdminRow } from '@/lib/admin/client';
-import { adminRequest } from '@/lib/admin/client';
+import { inputClass, useAdminErrorText, useAdminLabels } from '@/components/organisms/admin/shared';
+import { adminRequest, type AdminOption, type AdminRow } from '@/lib/admin/client';
 import type { Position } from '@/lib/client/models/Position';
 import type { AxisModel } from '@/lib/performance-client/models/AxisModel';
 import { PerformanceService } from '@/lib/performance-client/services/PerformanceService';
+import { LazyDetails, RecordPicker, RecordSelect } from './EditorialPickers';
 import { DISCOVERY_CATEGORIES } from '@/hooks/controllers/useDiscoveryController';
 
-const inputClass = 'bg-background mt-1 w-full rounded-md border p-2 text-sm';
+export type ChangeField = (name: string, value: unknown | ((current: unknown) => unknown)) => void;
+export type EditorialOptions = { entities: AdminOption[]; sources: AdminOption[] };
+const MAX_IMAGE_BYTES = 5_000_000;
 
 export function EditorialFields({
   draft,
   change,
+  options,
 }: {
   draft: AdminRow;
-  change: (name: string, value: unknown) => void;
+  change: ChangeField;
+  options: EditorialOptions;
 }) {
   const locale = useLocale();
   const t = useTranslations('Connected');
+  const labels = useAdminLabels();
+  const errorText = useAdminErrorText();
   const es = locale === 'es';
   const media = draft.media as Record<string, string> | null;
   const [axes, setAxes] = useState<AxisModel[]>([]);
@@ -28,9 +35,12 @@ export function EditorialFields({
   const upload = async (file?: File) => {
     if (!file || !media) return;
     setUploadError('');
+    if (file.size > MAX_IMAGE_BYTES) {
+      setUploadError(es ? 'La imagen supera los 5 MB' : 'The image is over 5 MB');
+      return;
+    }
     setUploading(true);
     try {
-      if (file.size > 5_000_000) throw new Error(es ? 'Máximo 5 MB' : 'Maximum 5 MB');
       const content = await new Promise<string>((resolve, reject) => {
         const reader = new FileReader();
         reader.onload = () => resolve(String(reader.result).split(',')[1]);
@@ -41,9 +51,10 @@ export function EditorialFields({
         method: 'POST',
         body: { content, content_type: file.type },
       });
-      change('media', { ...media, ...result });
+      // The other fields may have changed while it was uploading.
+      change('media', (current: unknown) => ({ ...(current as Record<string, string>), ...result }));
     } catch (error) {
-      setUploadError(String(error));
+      setUploadError(errorText(error));
     } finally {
       setUploading(false);
     }
@@ -54,6 +65,7 @@ export function EditorialFields({
     return () => request.cancel();
   }, []);
   const positions = (draft.positions ?? []) as Position[];
+  const axisNames = useMemo(() => new Map(axes.map(axis => [axis.uuid, axis.name])), [axes]);
   const updatePosition = (index: number, values: Partial<Position>) =>
     change(
       'positions',
@@ -62,7 +74,7 @@ export function EditorialFields({
   return (
     <div className="space-y-5">
       {'entity_type' in draft && (
-        <label className="block text-sm">
+        <label className="block space-y-1 text-sm font-semibold">
           {t('type')}
           <select
             className={inputClass}
@@ -78,19 +90,26 @@ export function EditorialFields({
           </select>
         </label>
       )}
+      {'entity_uuid' in draft && (
+        <RecordSelect
+          label={labels.field('entity_uuid')}
+          options={options.entities}
+          value={String(draft.entity_uuid ?? '')}
+          onChange={value => change('entity_uuid', value)}
+        />
+      )}
       {'relation_type' in draft && (
         <div className="grid gap-3 sm:grid-cols-2">
           {['source_uuid', 'target_uuid'].map(name => (
-            <label key={name} className="text-sm">
-              {name}
-              <input
-                className={inputClass}
-                value={String(draft[name] ?? '')}
-                onChange={e => change(name, e.target.value.replaceAll('-', ''))}
-              />
-            </label>
+            <RecordSelect
+              key={name}
+              label={labels.field(name)}
+              options={options.entities}
+              value={String(draft[name] ?? '')}
+              onChange={value => change(name, value)}
+            />
           ))}
-          <label className="text-sm">
+          <label className="space-y-1 text-sm font-semibold">
             {t('relations')}
             <select
               className={inputClass}
@@ -124,8 +143,8 @@ export function EditorialFields({
       ]
         .filter(name => name in draft)
         .map(name => (
-          <label key={name} className="block text-sm">
-            {name}
+          <label key={name} className="block space-y-1 text-sm font-semibold">
+            {labels.field(name)}
             <textarea
               className={inputClass}
               rows={3}
@@ -134,21 +153,29 @@ export function EditorialFields({
             />
           </label>
         ))}
-      {['aliases', 'traditions', 'topics', 'places', 'source_ids', 'scope_axis_uuids']
+      {['aliases', 'traditions', 'topics', 'places', 'scope_axis_uuids']
         .filter(name => name in draft)
         .map(name => (
-          <label key={name} className="block text-sm">
-            {name} · {es ? 'Un valor por línea' : 'One value per line'}
+          <label key={name} className="block space-y-1 text-sm font-semibold">
+            {labels.field(name)} · {es ? 'un valor por línea' : 'one value per line'}
             <textarea
               className={inputClass}
               rows={2}
-              value={(draft[name] as string[]).join('\n')}
+              value={((draft[name] as string[] | null) ?? []).join('\n')}
               onChange={e => change(name, e.target.value.split('\n'))}
             />
           </label>
         ))}
+      {'source_ids' in draft && (
+        <RecordPicker
+          label={t('sources')}
+          options={options.sources}
+          value={(draft.source_ids as string[] | null) ?? []}
+          onChange={value => change('source_ids', value)}
+        />
+      )}
       {'scope' in draft && (
-        <label className="block text-sm">
+        <label className="block space-y-1 text-sm font-semibold">
           {es ? 'Ámbito del perfil' : 'Profile scope'}
           <select className={inputClass} value={String(draft.scope)} onChange={e => change('scope', e.target.value)}>
             <option value="general">{t('scope_general')}</option>
@@ -160,12 +187,12 @@ export function EditorialFields({
         <fieldset className="space-y-3 rounded-lg border p-4">
           <legend className="px-2">Wikipedia / Wikidata</legend>
           {['es', 'en'].map(language => (
-            <label key={language} className="block text-sm">
+            <label key={language} className="block space-y-1 text-sm font-semibold">
               Wikipedia ({language.toUpperCase()})
               <input
                 type="url"
                 className={inputClass}
-                value={String((draft.wikipedia_urls as Record<string, string>)[language] ?? '')}
+                value={String((draft.wikipedia_urls as Record<string, string> | null)?.[language] ?? '')}
                 onChange={e => {
                   const urls = { ...(draft.wikipedia_urls as Record<string, string>) };
                   if (e.target.value) urls[language] = e.target.value;
@@ -176,8 +203,8 @@ export function EditorialFields({
             </label>
           ))}
           {['wikidata_id', 'wikipedia_checked'].map(name => (
-            <label key={name} className="block text-sm">
-              {name}
+            <label key={name} className="block space-y-1 text-sm font-semibold">
+              {labels.field(name)}
               <input
                 className={inputClass}
                 type={name === 'wikipedia_checked' ? 'date' : 'text'}
@@ -193,6 +220,7 @@ export function EditorialFields({
           <summary className="cursor-pointer">{t('image_credits')}</summary>
           {!media ? (
             <button
+              type="button"
               className="text-primary mt-3"
               onClick={() =>
                 change('media', {
@@ -236,7 +264,7 @@ export function EditorialFields({
                   </span>
                 )}
               </label>
-              <label className="text-sm">
+              <label className="space-y-1 text-sm font-semibold">
                 {es ? 'Naturaleza de la imagen' : 'Image role'}
                 <select
                   className={inputClass}
@@ -244,14 +272,16 @@ export function EditorialFields({
                   onChange={e => change('media', { ...media, role: e.target.value })}
                 >
                   {['portrait', 'symbol', 'editorial'].map(role => (
-                    <option key={role}>{role}</option>
+                    <option key={role} value={role}>
+                      {labels.option(role)}
+                    </option>
                   ))}
                 </select>
               </label>
-              <label className="text-sm">
+              <label className="space-y-1 text-sm font-semibold">
                 {es ? 'Estilo visual' : 'Visual style'}
                 <select
-                  className="bg-background rounded-md border p-2"
+                  className={inputClass}
                   value={media.style || ''}
                   onChange={e => change('media', { ...media, style: e.target.value || null })}
                 >
@@ -263,7 +293,7 @@ export function EditorialFields({
                   <option value="illustration">{es ? 'Ilustración editorial' : 'Editorial illustration'}</option>
                 </select>
               </label>
-              <label className="block text-sm">
+              <label className="block space-y-1 text-sm font-semibold">
                 {es ? 'Encuadre en tarjetas' : 'Card framing'}
                 <select
                   className={inputClass}
@@ -288,8 +318,8 @@ export function EditorialFields({
                 'modifications',
                 'framing',
               ].map(name => (
-                <label key={name} className="text-sm">
-                  {name}
+                <label key={name} className="space-y-1 text-sm font-semibold">
+                  {labels.field(name)}
                   <input
                     className={inputClass}
                     value={media[name] ?? ''}
@@ -297,7 +327,11 @@ export function EditorialFields({
                   />
                 </label>
               ))}
-              <button className="text-destructive text-left text-sm" onClick={() => change('media', null)}>
+              <button
+                type="button"
+                className="text-destructive text-left text-sm"
+                onClick={() => change('media', null)}
+              >
                 {es ? 'Quitar imagen de este borrador' : 'Remove image from this draft'}
               </button>
             </div>
@@ -308,11 +342,10 @@ export function EditorialFields({
         <fieldset className="space-y-3 rounded-lg border p-4">
           <legend className="px-2">{t('documented_positions')}</legend>
           {positions.map((position, index) => (
-            <details key={`${index}-${position.axis_uuid}`} className="rounded-md border p-3">
-              <summary className="cursor-pointer text-sm">
-                {axes.find(a => a.uuid === position.axis_uuid)?.name ?? position.axis_uuid} · {position.status}{' '}
-                {position.value ?? ''}
-              </summary>
+            <LazyDetails
+              key={index}
+              summary={`${axisNames.get(position.axis_uuid) ?? position.axis_uuid} · ${labels.option(position.status ?? '')} ${position.value ?? ''}`}
+            >
               <div className="mt-4 space-y-3">
                 <select
                   aria-label={es ? 'Pregunta' : 'Question'}
@@ -320,9 +353,7 @@ export function EditorialFields({
                   value={position.axis_uuid}
                   onChange={e => updatePosition(index, { axis_uuid: e.target.value })}
                 >
-                  <option value={position.axis_uuid}>
-                    {axes.find(a => a.uuid === position.axis_uuid)?.name ?? position.axis_uuid}
-                  </option>
+                  <option value={position.axis_uuid}>{axisNames.get(position.axis_uuid) ?? position.axis_uuid}</option>
                   {axes
                     .filter(a => a.uuid !== position.axis_uuid)
                     .map(a => (
@@ -343,14 +374,16 @@ export function EditorialFields({
                   }
                 >
                   {['numeric', 'open', 'not_applicable', 'no_evidence'].map(status => (
-                    <option key={status}>{status}</option>
+                    <option key={status} value={status}>
+                      {labels.option(status)}
+                    </option>
                   ))}
                 </select>
                 {position.status === 'numeric' && (
                   <div className="grid grid-cols-3 gap-2">
                     {(['value', 'margin_left', 'margin_right'] as const).map(name => (
                       <label key={name} className="text-xs">
-                        {name}
+                        {labels.field(name)}
                         <input
                           className={inputClass}
                           type="number"
@@ -364,8 +397,8 @@ export function EditorialFields({
                   </div>
                 )}
                 {(['justification_es', 'justification_en'] as const).map(name => (
-                  <label key={name} className="block text-xs">
-                    {name}
+                  <label key={name} className="block space-y-1 text-xs font-semibold">
+                    {labels.field(name)}
                     <textarea
                       rows={3}
                       className={inputClass}
@@ -374,15 +407,14 @@ export function EditorialFields({
                     />
                   </label>
                 ))}
-                <label className="block text-xs">
-                  {t('sources')} (IDs)
-                  <textarea
-                    className={inputClass}
-                    value={position.source_ids?.join('\n') ?? ''}
-                    onChange={e => updatePosition(index, { source_ids: e.target.value.split('\n').filter(Boolean) })}
-                  />
-                </label>
+                <RecordPicker
+                  label={t('sources')}
+                  options={options.sources}
+                  value={position.source_ids ?? []}
+                  onChange={value => updatePosition(index, { source_ids: value })}
+                />
                 <button
+                  type="button"
                   className="text-destructive text-sm"
                   onClick={() =>
                     change(
@@ -394,9 +426,10 @@ export function EditorialFields({
                   {es ? 'Eliminar de este borrador' : 'Remove from this draft'}
                 </button>
               </div>
-            </details>
+            </LazyDetails>
           ))}
           <button
+            type="button"
             className="text-primary rounded-md border px-3 py-2 text-sm"
             onClick={() =>
               change('positions', [

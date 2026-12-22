@@ -1,394 +1,188 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState, useTransition } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useTranslations } from 'next-intl';
+import { toast } from 'sonner';
+import { Button } from '@/components/atoms/Button';
+import { ADMIN_RESOURCES, type AdminResourceKey } from '@/lib/admin/config';
+import { adminRequest, fetchAll, type AdminRow } from '@/lib/admin/client';
+import { plainText } from '@/lib/admin/search';
+import { ResourceForm } from './ResourceForm';
+import { ConfirmDialog, inputClass, PanelError, PanelHeader, useAdminErrorText, useAdminLabels } from './shared';
 
-import { deleteResource, saveResource } from '@/app/[locale]/admin/actions';
-import type { AdminField, AdminResource } from '@/lib/admin/config';
-import { fetchResourceOptions, fetchResourceRows, type AdminOption } from '@/lib/admin/client';
+const PAGE = 50;
 
-type Props = {
-  resource: AdminResource;
-  conditionerTypes: AdminOption[];
-};
-
-const inputClassName =
-  'w-full rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus:border-primary';
-
-function initialValues(resource: AdminResource, row?: Record<string, unknown>) {
-  const values: Record<string, unknown> = {};
-  for (const field of resource.fields) {
-    const current = row?.[field.name];
-    if (current !== undefined && current !== null) {
-      values[field.name] =
-        field.name === 'wikipedia_urls' && typeof current === 'object' ? JSON.stringify(current, null, 2) : current;
-    } else if (field.type === 'boolean') {
-      values[field.name] = field.defaultValue ?? false;
-    } else if (field.type === 'multiselect') {
-      values[field.name] = [];
-    } else {
-      values[field.name] = field.defaultValue ?? '';
-    }
-  }
-  return values;
-}
-
-function buildPayload(resource: AdminResource, values: Record<string, unknown>) {
-  const payload: Record<string, unknown> = {};
-
-  for (const field of resource.fields) {
-    if (field.readOnly) continue;
-    const raw = values[field.name];
-
-    switch (field.type) {
-      case 'number':
-        payload[field.name] = raw === '' || raw === null || raw === undefined ? null : Number(raw);
-        break;
-      case 'boolean':
-        payload[field.name] = Boolean(raw);
-        break;
-      case 'multiselect':
-        payload[field.name] = Array.isArray(raw) ? raw : [];
-        break;
-      case 'stringlist':
-        payload[field.name] = String(raw ?? '')
-          .split('\n')
-          .map(item => item.trim())
-          .filter(Boolean);
-        break;
-      default:
-        if (field.name === 'wikipedia_urls') {
-          try {
-            const parsed = JSON.parse(String(raw ?? '{}'));
-            payload[field.name] = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
-          } catch {
-            payload[field.name] = {};
-          }
-        } else {
-          payload[field.name] = raw === '' ? null : raw;
-        }
-    }
-  }
-
-  return payload;
-}
-
-export function ResourceManager({ resource, conditionerTypes }: Props) {
-  const [editing, setEditing] = useState<Record<string, unknown> | null>(null);
-  const [values, setValues] = useState<Record<string, unknown>>(() => initialValues(resource));
-  const [error, setError] = useState<string | null>(null);
-  const [rows, setRows] = useState<Record<string, unknown>[]>([]);
-  const [options, setOptions] = useState<Record<string, AdminOption[]>>({});
-  const [loading, setLoading] = useState(true);
-  const [pending, startTransition] = useTransition();
-
-  const typeOptions = useMemo(() => conditionerTypes, [conditionerTypes]);
-
-  const loadRows = useCallback(async () => {
-    try {
-      const page = await fetchResourceRows(resource.key);
-      setRows(page.results);
-      setError(null);
-    } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Could not load the records');
-    } finally {
-      setLoading(false);
-    }
-  }, [resource.key]);
+export function ResourceManager({ resourceKey }: { resourceKey: AdminResourceKey }) {
+  const resource = ADMIN_RESOURCES[resourceKey];
+  const t = useTranslations('Admin');
+  const labels = useAdminLabels();
+  const errorText = useAdminErrorText();
+  const [rows, setRows] = useState<AdminRow[]>();
+  const [failure, setFailure] = useState<unknown>();
+  const [version, setVersion] = useState(0);
+  const [search, setSearch] = useState('');
+  const [shown, setShown] = useState(PAGE);
+  const [editing, setEditing] = useState<{ row?: AdminRow }>();
+  const [opening, setOpening] = useState<unknown>();
+  const [deleting, setDeleting] = useState<AdminRow>();
 
   useEffect(() => {
-    void loadRows();
-  }, [loadRows]);
+    let active = true;
+    fetchAll(`${resource.key}/`)
+      .then(list => {
+        if (!active) return;
+        setRows(list);
+        setFailure(undefined);
+      })
+      .catch(caught => {
+        if (active) setFailure(caught);
+      });
+    return () => {
+      active = false;
+    };
+  }, [resource.key, version]);
 
-  const loadOptions = useCallback(async () => {
-    const keys = new Set<string>();
-    for (const field of resource.fields) {
-      if (field.optionsFrom) {
-        keys.add(field.optionsFrom);
-      }
-    }
-
-    const entries = await Promise.all(
-      Array.from(keys).map(async key => {
-        try {
-          return [key, await fetchResourceOptions(key)] as const;
-        } catch {
-          return [key, [] as AdminOption[]] as const;
-        }
-      }),
-    );
-
-    setOptions(Object.fromEntries(entries));
-  }, [resource.fields]);
-
-  const openCreate = () => {
-    setEditing({});
-    setValues(initialValues(resource));
-    setError(null);
-    void loadOptions();
-  };
-
-  const openEdit = (row: Record<string, unknown>) => {
-    setEditing(row);
-    setValues(initialValues(resource, row));
-    setError(null);
-    void loadOptions();
-  };
-
-  const close = () => {
-    setEditing(null);
-    setError(null);
-  };
-
-  const submit = () => {
-    const payload = buildPayload(resource, values);
-    const current = editing ?? {};
-    const id = current[resource.idField];
-
-    startTransition(async () => {
-      try {
-        await saveResource(resource.key, resource.idField, id, payload);
-        close();
-        await loadRows();
-      } catch (caught) {
-        setError(caught instanceof Error ? caught.message : 'Could not save');
-      }
+  const reload = useCallback(() => setVersion(current => current + 1), []);
+  const name = (row: AdminRow) => String(row.name ?? row[resource.idField] ?? '');
+  const found = useMemo(() => {
+    const words = plainText(search).split(/\s+/).filter(Boolean);
+    return (rows ?? []).filter(row => {
+      const text = plainText([row.name, ...resource.columns.map(column => row[column])].join(' '));
+      return words.every(word => text.includes(word));
     });
+  }, [rows, search, resource.columns]);
+
+  const edit = async (row: AdminRow) => {
+    if (!resource.hasDetail) {
+      setEditing({ row });
+      return;
+    }
+    setOpening(row[resource.idField]);
+    try {
+      setEditing({ row: await adminRequest<AdminRow>(`${resource.key}/${String(row[resource.idField])}/`) });
+      setFailure(undefined);
+    } catch (caught) {
+      setFailure(caught);
+    } finally {
+      setOpening(undefined);
+    }
   };
 
-  const remove = (row: Record<string, unknown>) => {
-    const id = row[resource.idField];
-    startTransition(async () => {
-      try {
-        await deleteResource(resource.key, id);
-        await loadRows();
-      } catch (caught) {
-        setError(caught instanceof Error ? caught.message : 'Could not delete');
-      }
-    });
-  };
-
-  const renderInput = (field: AdminField) => {
-    const value = values[field.name];
-    const inputId = `admin-field-${field.name}`;
-    const fieldOptions =
-      field.options ??
-      (field.name === 'type' ? typeOptions : field.optionsFrom ? (options[field.optionsFrom] ?? []) : []);
-
-    if (field.type === 'boolean') {
-      return (
-        <label className="text-foreground flex items-center gap-2 text-sm">
-          <input
-            id={inputId}
-            type="checkbox"
-            checked={Boolean(value)}
-            onChange={event => setValues(current => ({ ...current, [field.name]: event.target.checked }))}
-          />
-          {field.label}
-        </label>
-      );
-    }
-
-    if (field.type === 'select') {
-      return (
-        <select
-          id={inputId}
-          className={inputClassName}
-          value={String(value ?? '')}
-          onChange={event => setValues(current => ({ ...current, [field.name]: event.target.value }))}
-        >
-          <option value="">—</option>
-          {fieldOptions.map(option => (
-            <option key={String(option.value)} value={String(option.value)}>
-              {option.label}
-            </option>
-          ))}
-        </select>
-      );
-    }
-
-    if (field.type === 'multiselect') {
-      const selected = Array.isArray(value) ? value.map(String) : [];
-      return (
-        <select
-          id={inputId}
-          multiple
-          className={`${inputClassName} h-32`}
-          value={selected}
-          onChange={event =>
-            setValues(current => ({
-              ...current,
-              [field.name]: Array.from(event.target.selectedOptions).map(option => {
-                const numeric = fieldOptions.find(entry => String(entry.value) === option.value);
-                return numeric && typeof numeric.value === 'number' ? numeric.value : option.value;
-              }),
-            }))
-          }
-        >
-          {fieldOptions.map(option => (
-            <option key={String(option.value)} value={String(option.value)}>
-              {option.label}
-            </option>
-          ))}
-        </select>
-      );
-    }
-
-    if (field.type === 'textarea' || field.type === 'stringlist') {
-      const text = Array.isArray(value) ? value.join('\n') : String(value ?? '');
-      return (
-        <textarea
-          id={inputId}
-          className={`${inputClassName} h-24`}
-          value={text}
-          onChange={event => setValues(current => ({ ...current, [field.name]: event.target.value }))}
-        />
-      );
-    }
-
-    return (
-      <input
-        id={inputId}
-        className={inputClassName}
-        type={field.type === 'number' ? 'number' : 'text'}
-        value={String(value ?? '')}
-        readOnly={field.readOnly}
-        onChange={event => setValues(current => ({ ...current, [field.name]: event.target.value }))}
-      />
-    );
+  const cell = (value: unknown) => {
+    if (typeof value === 'boolean') return t(value ? 'yes' : 'no');
+    if (value == null || value === '') return '—';
+    const text = Array.isArray(value) ? value.join(', ') : labels.option(String(value));
+    return text.length > 90 ? `${text.slice(0, 90)}…` : text;
   };
 
   return (
-    <section className="flex flex-col gap-4">
-      <header className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h2 className="text-foreground text-xl font-semibold">{resource.label}</h2>
-          <p className="text-muted-foreground text-sm">{resource.description}</p>
-        </div>
-        <button
-          type="button"
-          onClick={openCreate}
-          className="bg-primary text-primary-foreground rounded-md px-4 py-2 text-sm font-semibold"
-        >
-          Add
-        </button>
-      </header>
-
-      {error ? (
-        <p className="border-destructive/40 bg-destructive/10 text-destructive rounded-md border px-3 py-2 text-sm">
-          {error}
-        </p>
-      ) : null}
-
+    <section className="space-y-6">
+      <PanelHeader title={t(`resources.${resource.key}`)} description={t(`resources_help.${resource.key}`)}>
+        <Button onClick={() => setEditing({})}>{t('add')}</Button>
+      </PanelHeader>
+      <input
+        type="search"
+        className={`${inputClass} max-w-md`}
+        placeholder={t('search')}
+        aria-label={t('search')}
+        value={search}
+        onChange={event => {
+          setSearch(event.target.value);
+          setShown(PAGE);
+        }}
+      />
+      <PanelError onRetry={reload}>{failure ? errorText(failure) : ''}</PanelError>
       <div className="border-border overflow-x-auto rounded-lg border">
-        <table className="w-full min-w-[640px] border-collapse text-sm">
-          <thead className="bg-muted text-muted-foreground text-left">
+        <table className="w-full min-w-[640px] text-left text-sm">
+          <thead className="bg-secondary text-muted-foreground">
             <tr>
-              <th className="px-3 py-2 font-medium">Name</th>
-              {resource.fields
-                .filter(field => !['name_es', 'name'].includes(field.name))
-                .slice(0, 4)
-                .map(field => (
-                  <th key={field.name} className="px-3 py-2 font-medium">
-                    {field.label}
-                  </th>
-                ))}
-              <th className="px-3 py-2 font-medium">Actions</th>
+              {['name', ...resource.columns].map(column => (
+                <th key={column} scope="col" className="px-4 py-3 font-semibold">
+                  {labels.field(column)}
+                </th>
+              ))}
+              <th scope="col" className="px-4 py-3 font-semibold">
+                {t('actions')}
+              </th>
             </tr>
           </thead>
-          <tbody>
-            {rows.map(row => (
-              <tr key={String(row[resource.idField])} className="border-border border-t">
-                <td className="text-foreground px-3 py-2">
-                  {String(row[resource.titleField] ?? row[resource.idField] ?? '')}
-                </td>
-                {resource.fields
-                  .filter(field => !['name_es', 'name'].includes(field.name))
-                  .slice(0, 4)
-                  .map(field => (
-                    <td key={field.name} className="text-muted-foreground px-3 py-2">
-                      {Array.isArray(row[field.name])
-                        ? (row[field.name] as unknown[]).length
-                        : typeof row[field.name] === 'boolean'
-                          ? row[field.name]
-                            ? 'Yes'
-                            : 'No'
-                          : String(row[field.name] ?? '—').slice(0, 60)}
-                    </td>
-                  ))}
-                <td className="flex gap-2 px-3 py-2">
-                  <button
-                    type="button"
-                    onClick={() => openEdit(row)}
-                    className="border-border text-foreground rounded border px-2 py-1 text-xs"
-                  >
-                    Edit
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => remove(row)}
-                    className="border-destructive/50 text-destructive rounded border px-2 py-1 text-xs"
-                  >
-                    Delete
-                  </button>
+          <tbody className="divide-border divide-y">
+            {found.slice(0, shown).map(row => (
+              <tr key={String(row[resource.idField])}>
+                <td className="px-4 py-3 font-semibold">{name(row)}</td>
+                {resource.columns.map(column => (
+                  <td key={column} className="text-muted-foreground px-4 py-3">
+                    {cell(row[column])}
+                  </td>
+                ))}
+                <td className="px-4 py-3">
+                  <div className="flex gap-2">
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      isLoading={opening === row[resource.idField]}
+                      loadingText={t('loading')}
+                      onClick={() => void edit(row)}
+                      aria-label={t('edit_named', { name: name(row) })}
+                    >
+                      {t('edit')}
+                    </Button>
+                    <Button
+                      size="sm"
+                      variant="destructive"
+                      onClick={() => setDeleting(row)}
+                      aria-label={t('delete_named', { name: name(row) })}
+                    >
+                      {t('delete')}
+                    </Button>
+                  </div>
                 </td>
               </tr>
             ))}
-            {loading ? (
-              <tr>
-                <td className="text-muted-foreground px-3 py-6 text-center" colSpan={6}>
-                  Loading…
-                </td>
-              </tr>
-            ) : rows.length === 0 ? (
-              <tr>
-                <td className="text-muted-foreground px-3 py-6 text-center" colSpan={6}>
-                  No records yet.
-                </td>
-              </tr>
-            ) : null}
           </tbody>
         </table>
+        {!found.length && (
+          <p className="text-muted-foreground p-6 text-center text-sm">
+            {t(rows ? 'no_records' : failure ? 'not_loaded' : 'loading')}
+          </p>
+        )}
       </div>
-
-      {editing ? (
-        <div className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/50 p-4">
-          <div className="border-border bg-card mt-10 w-full max-w-2xl rounded-lg border p-5">
-            <h3 className="text-card-foreground mb-4 text-lg font-semibold">
-              {editing[resource.idField] ? 'Edit' : 'Create'} {resource.label.slice(0, -1)}
-            </h3>
-            <div className="grid gap-3 md:grid-cols-2">
-              {resource.fields.map(field => (
-                <div key={field.name} className="flex flex-col gap-1">
-                  {field.type !== 'boolean' ? (
-                    <label htmlFor={`admin-field-${field.name}`} className="text-muted-foreground text-xs font-medium">
-                      {field.label}
-                      {field.required ? ' *' : ''}
-                    </label>
-                  ) : null}
-                  {renderInput(field)}
-                </div>
-              ))}
-            </div>
-            <div className="mt-5 flex justify-end gap-2">
-              <button
-                type="button"
-                onClick={close}
-                className="border-border text-foreground rounded-md border px-4 py-2 text-sm"
-              >
-                Cancel
-              </button>
-              <button
-                type="button"
-                disabled={pending}
-                onClick={submit}
-                className="bg-primary text-primary-foreground rounded-md px-4 py-2 text-sm font-semibold disabled:opacity-50"
-              >
-                {pending ? 'Saving…' : 'Save'}
-              </button>
-            </div>
-          </div>
+      {!!found.length && (
+        <div className="text-muted-foreground flex flex-wrap items-center gap-4 text-sm">
+          <span>{t('showing', { shown: Math.min(shown, found.length), total: found.length })}</span>
+          {found.length > shown && (
+            <Button variant="outline" onClick={() => setShown(current => current + PAGE)}>
+              {t('show_more')}
+            </Button>
+          )}
         </div>
-      ) : null}
+      )}
+      {editing && (
+        <ResourceForm
+          resource={resource}
+          row={editing.row}
+          onClose={() => setEditing(undefined)}
+          onSaved={() => {
+            setEditing(undefined);
+            toast.success(t('saved'));
+            reload();
+          }}
+        />
+      )}
+      {deleting && (
+        <ConfirmDialog
+          title={t('delete_title', { name: name(deleting) })}
+          action={t('delete')}
+          onConfirm={async () => {
+            await adminRequest(`${resource.key}/${String(deleting[resource.idField])}/`, { method: 'DELETE' });
+            toast.success(t('deleted'));
+            reload();
+          }}
+          onClose={() => setDeleting(undefined)}
+        >
+          <p>{t('delete_help')}</p>
+        </ConfirmDialog>
+      )}
     </section>
   );
 }

@@ -1,13 +1,19 @@
 'use client';
 
-import { useCallback, useEffect, useState, useTransition } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useTranslations } from 'next-intl';
+import { toast } from 'sonner';
+import { Button } from '@/components/atoms/Button';
+import { Modal } from '@/components/molecules/Modal';
+import { adminRequest, fetchAll, type AdminRow } from '@/lib/admin/client';
+import { possibleValues, RULE_KINDS, ruleRequest, type RuleDraft, type RuleKind } from '@/lib/admin/rules';
+import { plainText } from '@/lib/admin/search';
+import { cn } from '@/lib/utils';
+import { ConfirmDialog, inputClass, PanelError, PanelHeader, useAdminErrorText, useAdminLabels } from './shared';
 
-import { deleteRule, saveRule } from '@/app/[locale]/admin/actions';
-import { adminRequest, fetchResourceOptions, type AdminOption, type AdminRow } from '@/lib/admin/client';
-
-type RuleRow = AdminRow & {
+type RuleRow = {
   uuid: string;
-  kind: string;
+  kind: RuleKind;
   owner_uuid: string;
   owner_name: string | null;
   owner_context: string | null;
@@ -15,305 +21,308 @@ type RuleRow = AdminRow & {
   conditioner_name: string | null;
   condition_values: string[];
 };
+type Options = Record<'axes' | 'sections' | 'conditioners', AdminRow[]>;
 
-type Page = { count: number; results: RuleRow[] };
+const PAGE = 50;
+const rulePath = (row: RuleRow) => `conditions/rules/${row.uuid}/?kind=${row.kind}`;
+const byName = (a: AdminRow, b: AdminRow) => String(a.name).localeCompare(String(b.name));
 
-type Kind = 'axis' | 'section' | 'conditioner';
-
-const KINDS: { value: Kind; label: string; optionsFrom: string; ownerLabel: string }[] = [
-  { value: 'axis', label: 'Axis', optionsFrom: 'axes', ownerLabel: 'Visible axis' },
-  { value: 'section', label: 'Section', optionsFrom: 'sections', ownerLabel: 'Visible section' },
-  {
-    value: 'conditioner',
-    label: 'Conditioner',
-    optionsFrom: 'conditioners',
-    ownerLabel: 'Conditioner that becomes visible',
-  },
-];
-
-const inputClassName =
-  'w-full rounded-md border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus:border-primary';
-
-export function RulesManager() {
-  const [rows, setRows] = useState<RuleRow[]>([]);
-  const [owners, setOwners] = useState<AdminOption[]>([]);
-  const [conditioners, setConditioners] = useState<AdminOption[]>([]);
-  const [kind, setKind] = useState<Kind>('axis');
-  const [ownerUuid, setOwnerUuid] = useState('');
-  const [conditionerUuid, setConditionerUuid] = useState('');
-  const [conditionValues, setConditionValues] = useState('');
-  const [filterKind, setFilterKind] = useState<'' | Kind>('');
-  const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [isFormOpen, setIsFormOpen] = useState(false);
-  const [pending, startTransition] = useTransition();
-
-  const kindConfig = KINDS.find(entry => entry.value === kind) ?? KINDS[0];
-
-  const loadRows = useCallback(async () => {
-    try {
-      const query = filterKind ? `conditions/rules/?limit=500&kind=${filterKind}` : 'conditions/rules/?limit=500';
-      const page = await adminRequest<Page>(query);
-      setRows(page.results);
-      setError(null);
-    } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Could not load the rules');
-    } finally {
-      setLoading(false);
-    }
-  }, [filterKind]);
-
-  const loadOptions = useCallback(async () => {
-    const entries = await Promise.all(
-      ['axes', 'sections', 'conditioners'].map(async key => {
-        try {
-          return [key, await fetchResourceOptions(key)] as const;
-        } catch {
-          return [key, [] as AdminOption[]] as const;
-        }
-      }),
-    );
-    const map = Object.fromEntries(entries);
-    setOwners(map[kindConfig.optionsFrom] ?? []);
-    setConditioners(map.conditioners ?? []);
-  }, [kindConfig.optionsFrom]);
+function RuleForm({ row, onClose, onSaved }: { row?: RuleRow; onClose: () => void; onSaved: () => void }) {
+  const t = useTranslations('Admin');
+  const tCommon = useTranslations('Common');
+  const labels = useAdminLabels();
+  const errorText = useAdminErrorText();
+  const [draft, setDraft] = useState<RuleDraft>({
+    kind: row?.kind ?? 'axis',
+    target: row?.owner_uuid ?? '',
+    trigger: row?.conditioner_uuid ?? '',
+    values: row?.condition_values ?? [],
+  });
+  const [options, setOptions] = useState<Options>();
+  const [failure, setFailure] = useState<unknown>();
+  const [incomplete, setIncomplete] = useState(false);
+  const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    void loadRows();
-  }, [loadRows]);
+    let active = true;
+    Promise.all([fetchAll('axes/'), fetchAll('sections/'), fetchAll('conditioners/')])
+      .then(([axes, sections, conditioners]) => {
+        if (active) setOptions({ axes, sections, conditioners });
+      })
+      .catch(caught => {
+        if (active) setFailure(caught);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
-  useEffect(() => {
-    void loadOptions();
-  }, [loadOptions]);
+  const targets = options?.[RULE_KINDS.find(kind => kind.value === draft.kind)!.resource] ?? [];
+  const accepted = possibleValues(options?.conditioners.find(item => item.uuid === draft.trigger));
+  const change = (part: Partial<RuleDraft>) => setDraft(current => ({ ...current, ...part }));
 
-  const openCreate = () => {
-    setKind('axis');
-    setOwnerUuid('');
-    setConditionerUuid('');
-    setConditionValues('true');
-    setError(null);
-    setIsFormOpen(true);
-  };
-
-  const submit = () => {
-    if (!ownerUuid || !conditionerUuid) {
-      setError('Pick an owner and a conditioner before saving the rule');
+  const save = async (event: React.FormEvent) => {
+    event.preventDefault();
+    const values = draft.values.map(value => value.trim()).filter(Boolean);
+    if (!draft.target || !draft.trigger || !values.length || draft.target === draft.trigger) {
+      setIncomplete(true);
       return;
     }
-
-    const values = conditionValues
-      .split('\n')
-      .map(value => value.trim())
-      .filter(Boolean);
-
-    startTransition(async () => {
-      try {
-        await saveRule(kind, ownerUuid, {
-          name: `Rule ${kind} ${ownerUuid.slice(0, 8)}`,
-          condition_values: values,
-          conditioner_uuid: conditionerUuid,
-        });
-        setIsFormOpen(false);
-        await loadRows();
-      } catch (caught) {
-        setError(caught instanceof Error ? caught.message : 'Could not save the rule');
-      }
-    });
+    setBusy(true);
+    setFailure(undefined);
+    try {
+      const { path, body } = ruleRequest({ ...draft, values });
+      await adminRequest(path, { method: 'POST', body });
+      // There is no edit in the API: the new rule goes in first, so nothing is lost if this fails.
+      if (row) await adminRequest(rulePath(row), { method: 'DELETE' });
+      onSaved();
+    } catch (caught) {
+      setFailure(caught);
+      setBusy(false);
+    }
   };
 
-  const remove = (row: RuleRow) => {
-    startTransition(async () => {
-      try {
-        await deleteRule(row.uuid, row.kind);
-        await loadRows();
-      } catch (caught) {
-        setError(caught instanceof Error ? caught.message : 'Could not delete the rule');
-      }
-    });
+  const picker = (id: 'target' | 'trigger', label: string, list: AdminRow[]) => (
+    <label className="block space-y-1 text-sm font-semibold">
+      <span>{label}</span>
+      <select
+        className={inputClass}
+        value={draft[id]}
+        disabled={!options}
+        onChange={event =>
+          change(id === 'trigger' ? { trigger: event.target.value, values: [] } : { target: event.target.value })
+        }
+      >
+        <option value="">{options ? '—' : t('loading')}</option>
+        {list.toSorted(byName).map(item => (
+          <option key={String(item.uuid)} value={String(item.uuid)}>
+            {String(item.name)}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+
+  return (
+    <Modal isOpen onClose={onClose} maxWidth="max-w-2xl" title={t(row ? 'rule_edit' : 'rule_new')}>
+      <form onSubmit={save} className="space-y-5 p-6">
+        <PanelError>{failure ? errorText(failure) : incomplete ? t('rule_incomplete') : ''}</PanelError>
+        <div className="grid gap-5 md:grid-cols-2">
+          <label className="block space-y-1 text-sm font-semibold">
+            <span>{t('rule_kind')}</span>
+            <select
+              className={inputClass}
+              value={draft.kind}
+              onChange={event => change({ kind: event.target.value as RuleKind, target: '' })}
+            >
+              {RULE_KINDS.map(kind => (
+                <option key={kind.value} value={kind.value}>
+                  {labels.option(kind.value)}
+                </option>
+              ))}
+            </select>
+          </label>
+          {picker('target', t('rule_target'), targets)}
+          {picker('trigger', t('rule_trigger'), options?.conditioners ?? [])}
+          <fieldset className="space-y-1 text-sm">
+            <legend className="font-semibold">{t('rule_values')}</legend>
+            {accepted ? (
+              <ul className="border-border max-h-48 overflow-y-auto rounded-md border p-2">
+                {accepted.map(value => (
+                  <li key={value}>
+                    <label className="flex items-center gap-2 py-1">
+                      <input
+                        type="checkbox"
+                        className="accent-primary"
+                        checked={draft.values.includes(value)}
+                        onChange={event =>
+                          change({
+                            values: event.target.checked
+                              ? [...draft.values, value]
+                              : draft.values.filter(item => item !== value),
+                          })
+                        }
+                      />
+                      {labels.option(value)}
+                    </label>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <>
+                <textarea
+                  rows={4}
+                  className={inputClass}
+                  aria-label={t('rule_values')}
+                  disabled={!draft.trigger}
+                  value={draft.values.join('\n')}
+                  onChange={event => change({ values: event.target.value.split('\n') })}
+                />
+                <p className="text-muted-foreground text-xs">{t('one_per_line')}</p>
+              </>
+            )}
+          </fieldset>
+        </div>
+        <div className="flex flex-wrap justify-end gap-3">
+          <Button type="button" variant="ghost" onClick={onClose}>
+            {tCommon('cancel')}
+          </Button>
+          <Button type="submit" isLoading={busy} disabled={!options}>
+            {t('save_now')}
+          </Button>
+        </div>
+      </form>
+    </Modal>
+  );
+}
+
+export function RulesManager() {
+  const t = useTranslations('Admin');
+  const labels = useAdminLabels();
+  const errorText = useAdminErrorText();
+  const [rows, setRows] = useState<RuleRow[]>();
+  const [failure, setFailure] = useState<unknown>();
+  const [version, setVersion] = useState(0);
+  const [kind, setKind] = useState<'' | RuleKind>('');
+  const [search, setSearch] = useState('');
+  const [shown, setShown] = useState(PAGE);
+  const [editing, setEditing] = useState<{ row?: RuleRow }>();
+  const [deleting, setDeleting] = useState<RuleRow>();
+
+  useEffect(() => {
+    let active = true;
+    fetchAll<RuleRow>('conditions/rules/')
+      .then(list => {
+        if (!active) return;
+        setRows(list);
+        setFailure(undefined);
+      })
+      .catch(caught => {
+        if (active) setFailure(caught);
+      });
+    return () => {
+      active = false;
+    };
+  }, [version]);
+
+  const reload = useCallback(() => setVersion(current => current + 1), []);
+  const found = useMemo(() => {
+    const text = plainText(search.trim());
+    return (rows ?? []).filter(
+      row =>
+        (!kind || row.kind === kind) &&
+        plainText(`${row.owner_name} ${row.owner_context} ${row.conditioner_name}`).includes(text),
+    );
+  }, [rows, kind, search]);
+  const name = (row: RuleRow) => row.owner_name ?? row.owner_uuid;
+  const done = (message: string) => {
+    setEditing(undefined);
+    toast.success(message);
+    reload();
   };
 
   return (
-    <section className="flex flex-col gap-4">
-      <header className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h2 className="text-foreground text-xl font-semibold">Rules</h2>
-          <p className="text-muted-foreground text-sm">
-            A rule hides its target until the chosen conditioner has one of the listed values.
-          </p>
-        </div>
-        <div className="flex items-center gap-2">
-          <select
-            aria-label="Filter by target"
-            className={inputClassName}
-            value={filterKind}
-            onChange={event => setFilterKind(event.target.value as '' | Kind)}
-          >
-            <option value="">All targets</option>
-            {KINDS.map(entry => (
-              <option key={entry.value} value={entry.value}>
-                {entry.label}
-              </option>
-            ))}
-          </select>
-          <button
-            type="button"
-            onClick={openCreate}
-            className="bg-primary text-primary-foreground rounded-md px-4 py-2 text-sm font-semibold"
-          >
-            Add
-          </button>
-        </div>
-      </header>
-
-      {error ? (
-        <p className="border-destructive/40 bg-destructive/10 text-destructive rounded-md border px-3 py-2 text-sm">
-          {error}
-        </p>
-      ) : null}
-
+    <section className="space-y-6">
+      <PanelHeader title={t('resources.rules')} description={t('resources_help.rules')}>
+        <Button onClick={() => setEditing({})}>{t('add')}</Button>
+      </PanelHeader>
+      <div className="flex flex-wrap gap-3">
+        <input
+          type="search"
+          className={`${inputClass} max-w-md`}
+          placeholder={t('search')}
+          aria-label={t('search')}
+          value={search}
+          onChange={event => setSearch(event.target.value)}
+        />
+        <select
+          className={cn(inputClass, 'w-auto')}
+          aria-label={t('rule_kind')}
+          value={kind}
+          onChange={event => setKind(event.target.value as '' | RuleKind)}
+        >
+          <option value="">{t('rule_all')}</option>
+          {RULE_KINDS.map(item => (
+            <option key={item.value} value={item.value}>
+              {labels.option(item.value)}
+            </option>
+          ))}
+        </select>
+      </div>
+      <PanelError onRetry={reload}>{failure ? errorText(failure) : ''}</PanelError>
       <div className="border-border overflow-x-auto rounded-lg border">
-        <table className="w-full min-w-[720px] border-collapse text-sm">
-          <thead className="bg-muted text-muted-foreground text-left">
+        <table className="w-full min-w-[760px] text-left text-sm">
+          <thead className="bg-secondary text-muted-foreground">
             <tr>
-              <th className="px-3 py-2 font-medium">Target</th>
-              <th className="px-3 py-2 font-medium">Name</th>
-              <th className="px-3 py-2 font-medium">Where</th>
-              <th className="px-3 py-2 font-medium">Visible when</th>
-              <th className="px-3 py-2 font-medium">Values</th>
-              <th className="px-3 py-2 font-medium">Actions</th>
+              {['rule_target', 'rule_trigger', 'rule_values', 'actions'].map(column => (
+                <th key={column} scope="col" className="px-4 py-3 font-semibold">
+                  {t(column)}
+                </th>
+              ))}
             </tr>
           </thead>
-          <tbody>
-            {rows.map(row => (
-              <tr key={row.uuid} className="border-border border-t">
-                <td className="text-muted-foreground px-3 py-2">{row.kind}</td>
-                <td className="text-foreground px-3 py-2">{row.owner_name ?? row.owner_uuid}</td>
-                <td className="text-muted-foreground px-3 py-2">{row.owner_context ?? '—'}</td>
-                <td className="text-muted-foreground px-3 py-2">{row.conditioner_name ?? row.conditioner_uuid}</td>
-                <td className="text-muted-foreground px-3 py-2">
-                  {row.condition_values?.length ? row.condition_values.join(', ') : 'true'}
+          <tbody className="divide-border divide-y">
+            {found.slice(0, shown).map(row => (
+              <tr key={`${row.kind}-${row.uuid}`}>
+                <td className="px-4 py-3">
+                  <p className="font-semibold">{name(row)}</p>
+                  <p className="text-muted-foreground text-xs">
+                    {[labels.option(row.kind), row.owner_context].filter(Boolean).join(' · ')}
+                  </p>
                 </td>
-                <td className="px-3 py-2">
-                  <button
-                    type="button"
-                    onClick={() => remove(row)}
-                    className="border-destructive/50 text-destructive rounded border px-2 py-1 text-xs"
-                  >
-                    Delete
-                  </button>
+                <td className="text-muted-foreground px-4 py-3">{row.conditioner_name ?? row.conditioner_uuid}</td>
+                <td className="text-muted-foreground px-4 py-3">
+                  {(row.condition_values.length ? row.condition_values : ['true']).map(labels.option).join(', ')}
+                </td>
+                <td className="px-4 py-3">
+                  <div className="flex gap-2">
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={() => setEditing({ row })}
+                      aria-label={t('edit_named', { name: name(row) })}
+                    >
+                      {t('edit')}
+                    </Button>
+                    <Button
+                      size="sm"
+                      variant="destructive"
+                      onClick={() => setDeleting(row)}
+                      aria-label={t('delete_named', { name: name(row) })}
+                    >
+                      {t('delete')}
+                    </Button>
+                  </div>
                 </td>
               </tr>
             ))}
-            {loading ? (
-              <tr>
-                <td className="text-muted-foreground px-3 py-6 text-center" colSpan={6}>
-                  Loading…
-                </td>
-              </tr>
-            ) : rows.length === 0 ? (
-              <tr>
-                <td className="text-muted-foreground px-3 py-6 text-center" colSpan={6}>
-                  No rules yet.
-                </td>
-              </tr>
-            ) : null}
           </tbody>
         </table>
+        {!found.length && (
+          <p className="text-muted-foreground p-6 text-center text-sm">
+            {t(rows ? 'no_records' : failure ? 'not_loaded' : 'loading')}
+          </p>
+        )}
       </div>
-
-      {isFormOpen ? (
-        <div className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-black/50 p-4">
-          <div className="border-border bg-card mt-10 w-full max-w-2xl rounded-lg border p-5">
-            <h3 className="text-card-foreground mb-4 text-lg font-semibold">Create rule</h3>
-            <div className="grid gap-3 md:grid-cols-2">
-              <div className="flex flex-col gap-1">
-                <label htmlFor="rule-kind" className="text-muted-foreground text-xs font-medium">
-                  Target
-                </label>
-                <select
-                  id="rule-kind"
-                  className={inputClassName}
-                  value={kind}
-                  onChange={event => {
-                    setKind(event.target.value as Kind);
-                    setOwnerUuid('');
-                  }}
-                >
-                  {KINDS.map(entry => (
-                    <option key={entry.value} value={entry.value}>
-                      {entry.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <div className="flex flex-col gap-1">
-                <label htmlFor="rule-owner" className="text-muted-foreground text-xs font-medium">
-                  {kindConfig.ownerLabel}
-                </label>
-                <select
-                  id="rule-owner"
-                  className={inputClassName}
-                  value={ownerUuid}
-                  onChange={event => setOwnerUuid(event.target.value)}
-                >
-                  <option value="">—</option>
-                  {owners.map(option => (
-                    <option key={String(option.value)} value={String(option.value)}>
-                      {option.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <div className="flex flex-col gap-1">
-                <label htmlFor="rule-conditioner" className="text-muted-foreground text-xs font-medium">
-                  Visible when
-                </label>
-                <select
-                  id="rule-conditioner"
-                  className={inputClassName}
-                  value={conditionerUuid}
-                  onChange={event => setConditionerUuid(event.target.value)}
-                >
-                  <option value="">—</option>
-                  {conditioners.map(option => (
-                    <option key={String(option.value)} value={String(option.value)}>
-                      {option.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <div className="flex flex-col gap-1">
-                <label htmlFor="rule-values" className="text-muted-foreground text-xs font-medium">
-                  Accepted values (one per line, empty means true)
-                </label>
-                <textarea
-                  id="rule-values"
-                  className={`${inputClassName} h-24`}
-                  value={conditionValues}
-                  onChange={event => setConditionValues(event.target.value)}
-                />
-              </div>
-            </div>
-            <div className="mt-5 flex justify-end gap-2">
-              <button
-                type="button"
-                onClick={() => setIsFormOpen(false)}
-                className="border-border text-foreground rounded-md border px-4 py-2 text-sm"
-              >
-                Cancel
-              </button>
-              <button
-                type="button"
-                disabled={pending}
-                onClick={submit}
-                className="bg-primary text-primary-foreground rounded-md px-4 py-2 text-sm font-semibold disabled:opacity-50"
-              >
-                {pending ? 'Saving…' : 'Save'}
-              </button>
-            </div>
-          </div>
-        </div>
-      ) : null}
+      {found.length > shown && (
+        <Button variant="outline" onClick={() => setShown(current => current + PAGE)}>
+          {t('show_more')}
+        </Button>
+      )}
+      {editing && <RuleForm row={editing.row} onClose={() => setEditing(undefined)} onSaved={() => done(t('saved'))} />}
+      {deleting && (
+        <ConfirmDialog
+          title={t('rule_delete_title')}
+          action={t('delete')}
+          onConfirm={async () => {
+            await adminRequest(rulePath(deleting), { method: 'DELETE' });
+            done(t('deleted'));
+          }}
+          onClose={() => setDeleting(undefined)}
+        >
+          <p>{t('rule_delete_help', { name: name(deleting) })}</p>
+        </ConfirmDialog>
+      )}
     </section>
   );
 }

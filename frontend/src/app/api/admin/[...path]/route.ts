@@ -2,57 +2,50 @@ import { cookies } from 'next/headers';
 import { NextResponse, type NextRequest } from 'next/server';
 
 import { env } from '@/env';
+import { renewAccessToken } from '@/lib/session';
 
-async function proxy(request: NextRequest, path: string[]): Promise<NextResponse> {
-  const cookieStore = await cookies();
-  const token = cookieStore.get('access_token')?.value;
-  const search = request.nextUrl.search;
-  const suffix = path.join('/');
-  const target = `${env.NEXT_PUBLIC_API_BASE_URL}/api/admin/${suffix ? `${suffix}/` : ''}${search}`;
-
-  const hasBody = !['GET', 'HEAD'].includes(request.method);
-  const response = await fetch(target, {
-    method: request.method,
-    headers: {
-      'Content-Type': 'application/json',
-      'Accept-Language': request.headers.get('accept-language') ?? 'es',
-      ...(token ? { Authorization: `Bearer ${token}` } : {}),
-    },
-    body: hasBody ? await request.text() : undefined,
-    cache: 'no-store',
-  });
-
-  const body = await response.text();
-  return new NextResponse(body, {
-    status: response.status,
-    headers: {
-      'Content-Type': response.headers.get('content-type') ?? 'application/json',
-      'Cache-Control': 'private, no-store',
-      ...(response.headers.get('content-disposition')
-        ? { 'Content-Disposition': response.headers.get('content-disposition')! }
-        : {}),
-    },
-  });
-}
+// A little under the limit of the function that runs this route.
+const TIMEOUT_MS = 28_000;
 
 type RouteContext = { params: Promise<{ path: string[] }> };
 
-export async function GET(request: NextRequest, context: RouteContext): Promise<NextResponse> {
-  return proxy(request, (await context.params).path);
+async function proxy(request: NextRequest, { params }: RouteContext): Promise<NextResponse> {
+  const path = (await params).path.map(encodeURIComponent).join('/');
+  const target = `${env.NEXT_PUBLIC_API_BASE_URL}/api/admin/${path}/${request.nextUrl.search}`;
+  const body = ['GET', 'HEAD'].includes(request.method) ? undefined : await request.text();
+  const signal = AbortSignal.timeout(TIMEOUT_MS);
+  const send = (token?: string) =>
+    fetch(target, {
+      method: request.method,
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept-Language': request.headers.get('accept-language') ?? 'es',
+        ...(token ? { Authorization: `Bearer ${token}` } : {}),
+      },
+      body: body || undefined,
+      cache: 'no-store',
+      signal,
+    });
+
+  try {
+    let response = await send((await cookies()).get('access_token')?.value);
+    if (response.status === 401) {
+      const renewed = await renewAccessToken();
+      if (renewed.status === 'ok') response = await send(renewed.token);
+    }
+    const disposition = response.headers.get('content-disposition');
+    return new NextResponse(response.status === 204 ? null : await response.text(), {
+      status: response.status,
+      headers: {
+        'Content-Type': response.headers.get('content-type') ?? 'application/json',
+        'Cache-Control': 'private, no-store',
+        ...(disposition ? { 'Content-Disposition': disposition } : {}),
+      },
+    });
+  } catch (error) {
+    console.error('Admin API unavailable:', error instanceof Error ? error.name : 'unknown');
+    return NextResponse.json({}, { status: 504 });
+  }
 }
 
-export async function POST(request: NextRequest, context: RouteContext): Promise<NextResponse> {
-  return proxy(request, (await context.params).path);
-}
-
-export async function PUT(request: NextRequest, context: RouteContext): Promise<NextResponse> {
-  return proxy(request, (await context.params).path);
-}
-
-export async function PATCH(request: NextRequest, context: RouteContext): Promise<NextResponse> {
-  return proxy(request, (await context.params).path);
-}
-
-export async function DELETE(request: NextRequest, context: RouteContext): Promise<NextResponse> {
-  return proxy(request, (await context.params).path);
-}
+export { proxy as GET, proxy as POST, proxy as PUT, proxy as PATCH, proxy as DELETE };
