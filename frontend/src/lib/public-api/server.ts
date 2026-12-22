@@ -1,7 +1,13 @@
 import 'server-only';
+import { unstable_cache } from 'next/cache';
+import { PHASE_PRODUCTION_BUILD } from 'next/constants';
 import { env } from '@/env';
 import type { Locale } from '@/lib/seo';
-import type { EntityComparison, PublicEntityDetail, PublicEntityPage, SitemapEntity } from './types';
+import type { EntityCard } from '@/lib/client/models/EntityCard';
+import type { EntityComparison } from '@/lib/client/models/EntityComparison';
+import type { EntityDetail } from '@/lib/client/models/EntityDetail';
+import type { EntityPage } from '@/lib/client/models/EntityPage';
+import type { EntitySitemapRow } from '@/lib/client/models/EntitySitemapRow';
 
 /** One hour, the same as the CDN: an edit in the panel is public soon and the API stays almost idle. */
 export const CATALOGUE_REVALIDATE = 3_600;
@@ -20,12 +26,41 @@ async function get<T>(path: string, locale: Locale): Promise<T | null> {
 }
 
 export const fetchEntity = (key: string, locale: Locale) =>
-  get<PublicEntityDetail>(`/api/entities/${encodeURIComponent(key)}/`, locale);
+  get<EntityDetail>(`/api/entities/${encodeURIComponent(key)}/`, locale);
 
 export const fetchEntityPage = (locale: Locale, limit: number, offset = 0) =>
-  get<PublicEntityPage>(`/api/entities/?limit=${limit}&offset=${offset}`, locale);
+  get<EntityPage>(`/api/entities/?limit=${limit}&offset=${offset}`, locale);
 
-export const fetchSitemapEntities = () => get<SitemapEntity[]>('/api/entities/sitemap/', 'es');
+const PAGE_SIZE = 100;
+
+/** The whole catalogue, already in alphabetical order. */
+export async function fetchAllEntities(locale: Locale): Promise<EntityCard[]> {
+  const first = await fetchEntityPage(locale, PAGE_SIZE);
+  if (!first) return [];
+  const offsets = Array.from({ length: Math.ceil(first.count / PAGE_SIZE) - 1 }, (_, i) => (i + 1) * PAGE_SIZE);
+  const rest = await Promise.all(offsets.map(offset => fetchEntityPage(locale, PAGE_SIZE, offset)));
+  return [first, ...rest].flatMap(page => page?.results ?? []);
+}
+
+const retrySoon = unstable_cache(async () => Date.now(), ['catalogue-retry'], { revalidate: 60 });
+
+/**
+ * A page made during the build cannot fail because the API is unavailable: it is published
+ * without that data and tried again within a minute. Later errors keep the last good page.
+ */
+export async function duringBuild<T>(load: () => Promise<T>): Promise<T | undefined> {
+  try {
+    return await load();
+  } catch (error) {
+    if (process.env.NEXT_PHASE !== PHASE_PRODUCTION_BUILD) throw error;
+    await retrySoon();
+    return undefined;
+  }
+}
+
+export const fetchSitemapEntities = () => get<EntitySitemapRow[]>('/api/entities/sitemap/', 'es');
 
 export const fetchComparison = (a: string, b: string, locale: Locale) =>
   get<EntityComparison>(`/api/entities/compare/${a}/${b}/`, locale);
+
+/** Only what the cards show travels inside the HTML. */

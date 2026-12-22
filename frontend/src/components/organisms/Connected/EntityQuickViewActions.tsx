@@ -2,11 +2,11 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
-import type { Profile } from '@/lib/client/models/Profile';
+import type { ProfileSummary } from '@/lib/client/models/ProfileSummary';
 import { Link } from '@/components/atoms/SmartLink';
 import { formatPeriod } from '@/lib/period';
 
-function profileName(profile: Profile, locale: string) {
+function profileName(profile: ProfileSummary, locale: string) {
   return locale === 'es' ? profile.name_es : profile.name_en;
 }
 
@@ -14,7 +14,7 @@ function profileHref(locale: string, uuid: string) {
   return `/${locale}/profiles/${uuid}`;
 }
 
-export function EntityQuickViewActions({ entityUuid, profiles }: { entityUuid: string; profiles: Profile[] }) {
+export function EntityQuickViewActions({ href, profiles }: { href: string; profiles: ProfileSummary[] }) {
   const locale = useLocale();
   const t = useTranslations('Connected');
   const [isStagePickerOpen, setIsStagePickerOpen] = useState(false);
@@ -124,7 +124,7 @@ export function EntityQuickViewActions({ entityUuid, profiles }: { entityUuid: s
     <nav aria-label={t('quick_actions')} className="border-border mt-2 border-t pt-5">
       <div className="grid gap-3 sm:grid-cols-2">
         <Link
-          href={`/${locale}/entities/${entityUuid}`}
+          href={href}
           className="border-border bg-background text-foreground hover:bg-accent focus-visible:ring-ring inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border px-4 text-sm font-bold transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
         >
           <span aria-hidden="true" className="material-symbols-outlined text-xl">

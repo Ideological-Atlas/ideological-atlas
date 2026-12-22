@@ -1,8 +1,6 @@
-'use client';
-
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import type { EntityView } from '@/lib/client/models/EntityView';
+import type { MediaEntity } from '@/lib/public-api/types';
 
 const SILHOUETTE_PLATE = '#f8fafc';
 
@@ -13,8 +11,22 @@ function silhouetteSurface(colour?: string | null): string {
   return `color-mix(in srgb, #${full} 42%, white)`;
 }
 
-/** One media treatment for cards, quick views, entity pages and comparisons. */
-export function AtlasMedia({ entity }: { entity: EntityView }) {
+/** The optimiser refuses SVG files, which need no resizing anyway. */
+const isVector = (url: string) => /\.svg(\?|$)/i.test(url);
+
+/**
+ * One media treatment for cards, quick views, entity pages and comparisons.
+ * `sizes` is the width of the frame, so the browser downloads no more pixels than it shows.
+ */
+export function AtlasMedia({
+  entity,
+  sizes = '(min-width: 1280px) 300px, (min-width: 640px) 50vw, 100vw',
+  priority = false,
+}: {
+  entity: MediaEntity;
+  sizes?: string;
+  priority?: boolean;
+}) {
   const t = useTranslations('Connected');
   const silhouette = entity.media?.style === 'silhouette';
   const adaptedSymbol = entity.media?.style === 'adapted-symbol';
@@ -28,7 +40,7 @@ export function AtlasMedia({ entity }: { entity: EntityView }) {
         className="absolute inset-0"
         style={
           fullBleed
-            ? { backgroundColor: entity.color }
+            ? { backgroundColor: entity.color ?? undefined }
             : silhouette
               ? {
                   backgroundColor: silhouetteSurface(entity.color),
@@ -40,11 +52,13 @@ export function AtlasMedia({ entity }: { entity: EntityView }) {
       >
         <Image
           fill
-          unoptimized
+          sizes={sizes}
+          preload={priority}
+          unoptimized={isVector(entity.image_url)}
           src={entity.image_url}
           alt={entity.image_alt || entity.name}
           style={{
-            objectFit: silhouette ? 'contain' : fullBleed ? 'cover' : entity.media?.fit || 'contain',
+            objectFit: fullBleed || (!silhouette && entity.media?.fit === 'cover') ? 'cover' : 'contain',
             objectPosition: silhouette || fullBleed ? '50% 50%' : entity.media?.framing || '50% 35%',
           }}
         />
@@ -66,7 +80,11 @@ export function AtlasMedia({ entity }: { entity: EntityView }) {
       {pendingFigure ? (
         <span className="text-muted-foreground text-xs">{t('silhouette_pending')}</span>
       ) : (
-        <span aria-hidden="true" className="material-symbols-outlined text-5xl" style={{ color: entity.color }}>
+        <span
+          aria-hidden="true"
+          className="material-symbols-outlined text-5xl"
+          style={{ color: entity.color ?? undefined }}
+        >
           {t(`icon_${entity.entity_type}`)}
         </span>
       )}

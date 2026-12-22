@@ -1,18 +1,16 @@
 'use client';
 
 import { useId, useState } from 'react';
-import { useLocale, useTranslations } from 'next-intl';
-import type { EntityView } from '@/lib/client/models/EntityView';
+import { useTranslations } from 'next-intl';
 
 export type PerspectiveType = 'neutral' | 'supporter' | 'detractor';
 
-export function EntityPerspectives({ entity }: { entity: EntityView }) {
-  const locale = useLocale() === 'en' ? 'en' : 'es';
+/** The three texts are always in the page, so a search engine reads all of them. */
+export function EntityPerspectives({ texts }: { texts: Record<PerspectiveType, string> }) {
   const t = useTranslations('Encyclopedia');
   const connected = useTranslations('Connected');
   const [active, setActive] = useState<PerspectiveType>('neutral');
   const id = useId();
-  const text = entity[`description_${active}_${locale}`] || (active === 'neutral' ? entity.description : '');
   const tabs: Array<{
     id: PerspectiveType;
     icon: string;
@@ -48,9 +46,10 @@ export function EntityPerspectives({ entity }: { entity: EntityView }) {
         {tabs.map(tab => (
           <button
             key={tab.id}
+            type="button"
             role="tab"
             id={`${id}-${tab.id}`}
-            aria-controls={`${id}-panel`}
+            aria-controls={`${id}-${tab.id}-panel`}
             aria-selected={active === tab.id}
             tabIndex={active === tab.id ? 0 : -1}
             onClick={() => setActive(tab.id)}
@@ -85,15 +84,19 @@ export function EntityPerspectives({ entity }: { entity: EntityView }) {
           </button>
         ))}
       </div>
-      <div
-        id={`${id}-panel`}
-        role="tabpanel"
-        aria-labelledby={`${id}-${active}`}
-        tabIndex={0}
-        className="text-muted-foreground text-sm leading-relaxed whitespace-pre-line"
-      >
-        {text || connected('perspective_missing')}
-      </div>
+      {tabs.map(tab => (
+        <div
+          key={tab.id}
+          id={`${id}-${tab.id}-panel`}
+          role="tabpanel"
+          aria-labelledby={`${id}-${tab.id}`}
+          tabIndex={0}
+          hidden={active !== tab.id}
+          className="text-muted-foreground leading-relaxed whitespace-pre-line"
+        >
+          {texts[tab.id] || connected('perspective_missing')}
+        </div>
+      ))}
     </section>
   );
 }

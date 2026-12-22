@@ -9,7 +9,7 @@ export const SITE_URL = env.NEXT_PUBLIC_SITE_URL.replace(/\/$/, '');
 export const SITE_NAME: Record<Locale, string> = { es: 'Atlas Ideológico', en: 'Ideological Atlas' };
 const OG_LOCALE: Record<Locale, string> = { es: 'es_ES', en: 'en_GB' };
 /** The landing page people search for has its own address in each language. */
-export const POLITICAL_TEST_SLUG: Record<Locale, string> = { es: 'test-politico', en: 'political-test' };
+export const POLITICAL_TEST_PATH: Record<Locale, string> = { es: '/test-politico', en: '/political-test' };
 const DESCRIPTION_LENGTH = 160;
 
 export const isLocale = (value: string): value is Locale => (LOCALES as readonly string[]).includes(value);
