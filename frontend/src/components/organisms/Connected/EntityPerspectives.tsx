@@ -20,20 +20,20 @@ export function EntityPerspectives({ texts }: { texts: Record<PerspectiveType, s
     {
       id: 'supporter',
       icon: 'thumb_up',
-      colorClass: 'text-affinity-identical',
-      activeClass: 'bg-affinity-identical/10 text-affinity-identical ring-affinity-identical/40',
+      colorClass: 'text-emerald-700 dark:text-emerald-400',
+      activeClass: 'bg-affinity-identical/10 text-emerald-700 dark:text-emerald-400 ring-affinity-identical/40',
     },
     {
       id: 'neutral',
       icon: 'balance',
-      colorClass: 'text-affinity-compatible',
-      activeClass: 'bg-affinity-compatible/10 text-affinity-compatible ring-affinity-compatible/40',
+      colorClass: 'text-blue-700 dark:text-blue-300',
+      activeClass: 'bg-affinity-compatible/10 text-blue-700 dark:text-blue-300 ring-affinity-compatible/40',
     },
     {
       id: 'detractor',
       icon: 'thumb_down',
-      colorClass: 'text-affinity-opposite',
-      activeClass: 'bg-affinity-opposite/10 text-affinity-opposite ring-affinity-opposite/40',
+      colorClass: 'text-red-700 dark:text-red-300',
+      activeClass: 'bg-affinity-opposite/10 text-red-700 dark:text-red-300 ring-affinity-opposite/40',
     },
   ];
   return (

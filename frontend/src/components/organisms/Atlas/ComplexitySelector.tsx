@@ -86,7 +86,7 @@ export function ComplexitySelector({
               className={clsx(
                 'group relative flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-sm font-medium transition-all duration-200',
                 isSelected
-                  ? 'bg-primary text-white shadow-lg shadow-blue-500/20'
+                  ? 'bg-primary text-primary-foreground shadow-lg'
                   : 'text-muted-foreground hover:bg-secondary hover:text-foreground',
               )}
             >

@@ -1,7 +1,6 @@
 import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
 import localFont from 'next/font/local';
 import { ApiConfigProvider } from '@/providers/ApiConfigProvider';
 import { AppLayout } from '@/providers/AppLayout';
@@ -12,11 +11,6 @@ import { isLocale, LOCALES, SITE_NAME, SITE_URL, toLocale } from '@/lib/seo';
 import { ViewTransitions } from 'next-view-transitions';
 import { Toaster } from 'sonner';
 import '@/app/globals.css';
-
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-});
 
 /** Only the icons the site uses; `pnpm icons:update` rebuilds it. */
 const icons = localFont({
@@ -66,9 +60,7 @@ export default async function LocaleLayout({
   return (
     <ViewTransitions>
       <html lang={locale} suppressHydrationWarning>
-        <body
-          className={`${inter.variable} ${icons.variable} bg-background text-foreground overflow-x-hidden font-sans`}
-        >
+        <body className={`${icons.variable} bg-background text-foreground overflow-x-hidden font-sans`}>
           <I18nProvider locale={locale}>
             <ApiConfigProvider>
               <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>

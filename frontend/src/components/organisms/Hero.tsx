@@ -23,6 +23,7 @@ export function Hero() {
           <div className="flex flex-col items-center gap-10 px-4 py-10 text-center lg:flex-row lg:gap-16 lg:text-left">
             <div className="flex flex-col items-center justify-center gap-6 lg:w-1/2 lg:items-start">
               <SectionHeader
+                as="h1"
                 title={t('title')}
                 subtitle={t('subtitle')}
                 align="left"

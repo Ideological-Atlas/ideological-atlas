@@ -134,9 +134,9 @@
   }
 
   .dark {
-    --primary: #338f39;
-    --primary-hover: #2e8033;
-    --primary-foreground: #ffffff;
+    --primary: #45b04d;
+    --primary-hover: #5ec466;
+    --primary-foreground: #03150a;
     --background: #020617;
     --foreground: #f8fafc;
     --card: #0f172a;
@@ -166,7 +166,7 @@
     --other-user-strong-foreground: #000000;
     --border: #1e293b;
     --input: #1e293b;
-    --ring: #338f39;
+    --ring: #45b04d;
 
     --affinity-identical: #059669;
     --affinity-almost-identical: #10b981;

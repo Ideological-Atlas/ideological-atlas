@@ -46,7 +46,7 @@ export function SourceList({
               <span className="text-primary min-w-0 font-medium break-words underline underline-offset-4 group-hover:no-underline">
                 {source.title}
                 <span aria-hidden="true" className="ml-1 text-xs">
-                  ↗
+                  ↗︎
                 </span>
               </span>
             </a>

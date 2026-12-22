@@ -54,7 +54,7 @@ export function Features() {
               >
                 <span
                   aria-hidden="true"
-                  className="border-muted bg-primary relative z-10 flex size-7 items-center justify-center rounded-full border-4 text-xs font-black text-white"
+                  className="border-muted bg-primary text-primary-foreground relative z-10 flex size-7 items-center justify-center rounded-full border-4 text-xs font-black"
                 >
                   {index + 1}
                 </span>

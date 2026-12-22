@@ -162,7 +162,7 @@ export default function PrivacyPolicyPage() {
                 }}
                 className="scroll-mt-28"
               >
-                <div className="bg-primary relative overflow-hidden rounded-2xl p-8 text-white shadow-lg">
+                <div className="bg-primary text-primary-foreground relative overflow-hidden rounded-2xl p-8 shadow-lg">
                   <div className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-white/10 blur-3xl"></div>
                   <div className="absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-black/10 blur-3xl"></div>
                   <div className="relative z-10 flex flex-col justify-between gap-6 md:flex-row md:items-center">
@@ -171,7 +171,7 @@ export default function PrivacyPolicyPage() {
                         <span className="material-symbols-outlined">mail</span>
                         {t('contact_title')}
                       </h2>
-                      <p className="mb-6 max-w-lg text-white/90">{t('contact_desc')}</p>
+                      <p className="mb-6 max-w-lg opacity-90">{t('contact_desc')}</p>
                       <div className="flex flex-col gap-2">
                         <a
                           href="mailto:legal@ideologicalatlas.com"

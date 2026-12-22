@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
-import { Button } from '@/components/atoms/Button';
+import { button } from '@/components/atoms/button-variants';
 import { clsx } from 'clsx';
 
 interface SidebarItem {
@@ -62,7 +62,7 @@ export function LegalSidebar({ items }: { items: SidebarItem[] }) {
       <div className="sticky top-24 space-y-8">
         <div className="flex flex-col gap-4">
           <div className="border-border flex flex-col border-b pb-2">
-            <h1 className="text-foreground text-sm font-bold tracking-wider uppercase">{t('table_of_contents')}</h1>
+            <h2 className="text-foreground text-sm font-bold tracking-wider uppercase">{t('table_of_contents')}</h2>
           </div>
           <nav aria-label="Navigation" className="flex flex-col gap-1">
             {items.map(item => {
@@ -103,10 +103,11 @@ export function LegalSidebar({ items }: { items: SidebarItem[] }) {
         <div className="bg-card border-border rounded-xl border p-5 shadow-sm">
           <h3 className="text-foreground mb-2 text-sm font-bold">{t('need_help_title')}</h3>
           <p className="text-muted-foreground mb-4 text-xs leading-relaxed">{t('need_help_desc')}</p>
-          <a href="mailto:support@ideologicalatlas.com" className="w-full">
-            <Button variant="secondary" className="w-full text-xs">
-              {t('open_ticket')}
-            </Button>
+          <a
+            href="mailto:support@ideologicalatlas.com"
+            className={button({ variant: 'secondary', className: 'w-full text-xs' })}
+          >
+            {t('open_ticket')}
           </a>
         </div>
       </div>

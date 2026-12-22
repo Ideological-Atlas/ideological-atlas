@@ -2,7 +2,7 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
-import { Button } from '@/components/atoms/Button';
+import { button } from '@/components/atoms/button-variants';
 
 const catalogueCategories = [
   { id: 'thought', icon: 'auto_stories' },
@@ -70,10 +70,8 @@ export function RoadmapSection() {
           ))}
         </div>
 
-        <Link href={`/${locale}/about`} className="mt-8">
-          <Button variant="outline" className="w-full">
-            {t('trust_cta')}
-          </Button>
+        <Link href={`/${locale}/about`} className={button({ variant: 'outline', className: 'mt-8 w-full' })}>
+          {t('trust_cta')}
         </Link>
       </article>
     </section>

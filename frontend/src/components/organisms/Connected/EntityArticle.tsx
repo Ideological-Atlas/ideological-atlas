@@ -41,7 +41,7 @@ export function EntityLinks({ entity }: { entity: EntityView }) {
         >
           {t('wikipedia')}
           {language !== locale ? ` (${language.toUpperCase()})` : ''}{' '}
-          <span className="text-muted-foreground text-xs">{t('new_tab')} ↗</span>
+          <span className="text-muted-foreground text-xs">{t('new_tab')} ↗︎</span>
         </a>
       )}
       {media && (
@@ -74,7 +74,7 @@ export function EntityLinks({ entity }: { entity: EntityView }) {
             </p>
             <p>{media.modifications}</p>
             <a className="text-primary underline" href={media.source_url} target="_blank" rel="noopener noreferrer">
-              {t('image_original')} ↗
+              {t('image_original')} ↗︎
             </a>
             {media.license_url && (
               <a
@@ -83,7 +83,7 @@ export function EntityLinks({ entity }: { entity: EntityView }) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {t('license')} ↗
+                {t('license')} ↗︎
               </a>
             )}
           </div>
@@ -163,7 +163,9 @@ export function EntityArticle({
                 </span>
               </span>
               <span className="text-muted-foreground mt-1 block text-sm">
-                {formatPeriod(profile.period_start, profile.period_end)} · {t(`scope_${profile.scope ?? 'general'}`)}
+                {[formatPeriod(profile.period_start, profile.period_end), t(`scope_${profile.scope ?? 'general'}`)]
+                  .filter(Boolean)
+                  .join(' · ')}
               </span>
               <span className="text-primary mt-3 inline-flex items-center gap-1 text-xs font-bold tracking-wide uppercase">
                 {t('open_atlas')}
