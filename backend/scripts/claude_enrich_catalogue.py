@@ -646,13 +646,15 @@ def build_review_tasks(
     return tasks
 
 
-def missing_reviews(run: Run, catalogue: dict) -> int:
+def missing_reviews(run: Run, catalogue: dict) -> set[tuple[str, str]]:
+    """Profile and axis of every value that still needs a second reading."""
     verdicts = review.verdicts_by_axis(run.results())
-    return sum(
-        review.verdict_for(row, verdicts.get((task.owner, axis))) is None
+    return {
+        (task.owner, axis)
         for task, rows in positions_to_review(run, catalogue)
         for axis, (row, _) in rows.items()
-    )
+        if review.verdict_for(row, verdicts.get((task.owner, axis))) is None
+    }
 
 
 def request_params(task: Task, effort: str, ttl: str, max_tokens: int) -> dict:
@@ -1491,6 +1493,7 @@ def apply_run(
     unsupported: str | None,
     in_place: bool = False,
     allow_unreviewed: bool = False,
+    drop_unreviewed: bool = False,
     today: str | None = None,
 ) -> dict[str, int]:
     """Write both fixtures and a change log. In place, the originals are kept first."""
@@ -1499,18 +1502,31 @@ def apply_run(
     if any(result["phase"] == "positions" for result in results) and unsupported is None:
         raise SystemExit("Indica --unsupported no_evidence o --unsupported estimate.")
     catalogue = load_json(fixtures / CATALOGUE_NAME)
-    missing = 0 if allow_unreviewed else missing_reviews(run, catalogue)
-    if missing:
+    missing = set() if allow_unreviewed else missing_reviews(run, catalogue)
+    if missing and not drop_unreviewed:
         raise SystemExit(
-            f"Faltan {missing} verificaciones obligatorias: ejecuta la fase review o usa "
-            "--allow-unreviewed. No se ha escrito nada."
+            f"Faltan {len(missing)} verificaciones obligatorias: ejecuta la fase review o usa "
+            "--drop-unreviewed (los descarta) o --allow-unreviewed (los acepta). "
+            "No se ha escrito nada."
         )
+    readings = [
+        {
+            **result,
+            "axes": {
+                axis: {"status": "no_evidence"}
+                if (result["profile_uuid"], axis) in missing
+                else row
+                for axis, row in result["axes"].items()
+            },
+        }
+        for result in review.reviewed_results(results)
+    ]
     justifications = load_json(fixtures / JUSTIFICATIONS_NAME)
     described = apply_descriptions(catalogue, results, today)
     positioned = apply_positions(
         catalogue,
         justifications,
-        list(review.reviewed_results(results)),
+        readings,
         load_axes(fixtures),
         unsupported=unsupported or "no_evidence",
         version=f"{MODEL}-{run.folder.name}",
@@ -1795,6 +1811,9 @@ def parser() -> argparse.ArgumentParser:
     writing.add_argument("--output", type=Path, help="folder for the applied copy")
     writing.add_argument("--unsupported", choices=("no_evidence", "estimate"))
     writing.add_argument(
+        "--drop-unreviewed", action="store_true", help="treat values without a review as rejected"
+    )
+    writing.add_argument(
         "--allow-unreviewed", action="store_true", help="apply without the mandatory reviews"
     )
     writing.add_argument("--in-place", action="store_true", help="replace the fixtures")
@@ -1857,6 +1876,7 @@ def main(argv: list[str] | None = None) -> int:
             unsupported=args.unsupported,
             in_place=args.in_place,
             allow_unreviewed=args.allow_unreviewed,
+            drop_unreviewed=args.drop_unreviewed,
         )
         print(f"Escrito en {FIXTURES if args.in_place else output}: {counts}")
         return 0

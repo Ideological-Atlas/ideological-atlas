@@ -610,6 +610,8 @@ class ApplyTests(WorkspaceCase):
             self.apply(unsupported="no_evidence")
         rows = self.positions(self.apply(unsupported="no_evidence", allow_unreviewed=True)[0])
         self.assertEqual(rows[self.axes[0]["uuid"]]["value"], -60)
+        rows = self.positions(self.apply(unsupported="no_evidence", drop_unreviewed=True)[0])
+        self.assertEqual(rows[self.axes[0]["uuid"]]["status"], "no_evidence")
 
     def test_verdicts_reach_the_applied_copy_and_the_report(self):
         adjusted = {"verdict": "adjust", "value": -30, "margin_left": 20, "margin_right": 25}
