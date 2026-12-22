@@ -1,6 +1,6 @@
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
-import { POLITICAL_TEST_SLUG, toLocale } from '@/lib/seo';
+import { POLITICAL_TEST_PATH, toLocale } from '@/lib/seo';
 
 export function CTA() {
   const t = useTranslations('CTA');
@@ -28,7 +28,7 @@ export function CTA() {
               {t('button')}
             </Link>
             <Link
-              href={`/${locale}/${POLITICAL_TEST_SLUG[toLocale(locale)]}`}
+              href={`/${locale}${POLITICAL_TEST_PATH[toLocale(locale)]}`}
               className="text-primary rounded-sm text-sm font-semibold underline-offset-4 hover:underline"
             >
               {t('secondary')}

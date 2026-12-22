@@ -1,7 +1,7 @@
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
 import { SUPPORT_EMAIL } from '@/lib/brand';
-import { POLITICAL_TEST_SLUG, toLocale } from '@/lib/seo';
+import { POLITICAL_TEST_PATH, toLocale } from '@/lib/seo';
 
 const LINK_CLASS =
   'hover:text-primary text-muted-foreground inline-flex min-h-11 items-center text-sm transition-colors';
@@ -13,7 +13,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   const links = [
-    { key: 'political_test', href: `/${locale}/${POLITICAL_TEST_SLUG[locale]}` },
+    { key: 'political_test', href: `/${locale}${POLITICAL_TEST_PATH[locale]}` },
     { key: 'index', href: `/${locale}/encyclopedia/index` },
     { key: 'compare', href: `/${locale}/compare` },
     { key: 'support', href: `/${locale}/contribute` },

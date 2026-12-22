@@ -16,7 +16,7 @@ const publicIntlMiddleware = createMiddleware({ ...intlConfig, localeCookie: fal
 
 /** Pages that are the same for every visitor, so the CDN can share them. */
 const SHARED_PAGES =
-  /^\/(?:(?:about|features|contribute|encyclopedia|encyclopedia\/index|compare|test-politico|political-test)|(?:legal|entities|compare)\/[^/]+)?$/;
+  /^\/(?:(?:about|features|contribute|encyclopedia|encyclopedia\/index|compare|test-politico|political-test)|legal\/[^/]+|(?:entities|compare)\/[^/]+(?:\/opengraph-image[^/]*)?)?$/;
 
 export const isSharedPage = (pathnameWithoutLocale: string): boolean => SHARED_PAGES.test(pathnameWithoutLocale);
 

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { JsonLd } from '@/components/atoms/JsonLd';
+import { TrackView } from '@/components/atoms/TrackView';
 import { CTA } from '@/components/organisms/CTA';
 import { Features } from '@/components/organisms/Features';
 import { Hero } from '@/components/organisms/Hero';
@@ -56,6 +57,7 @@ export default async function Home({ params }: Params) {
           ],
         }}
       />
+      <TrackView name="home_view" />
       <HomeTemplate hero={<Hero />} features={<Features />} cta={<CTA />} />
     </>
   );
