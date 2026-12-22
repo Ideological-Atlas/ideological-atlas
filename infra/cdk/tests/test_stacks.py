@@ -1,11 +1,15 @@
 import json
+import shutil
+import subprocess
 import tempfile
 import unittest
+from fnmatch import fnmatchcase
 from pathlib import Path
 
 import aws_cdk as cdk
 from aws_cdk.assertions import Match, Template
 
+from components.nextjs_site import MAX_BEHAVIORS, PUBLIC_PAGES, viewer_request_code
 from config import StackConfig
 from stacks.app_stack import AppStack
 
@@ -206,7 +210,7 @@ class AppStackTestCase(unittest.TestCase):
             key: value["Properties"]["CachePolicyConfig"] for key, value in resources.items()
         }
         public_id, public = next(
-            (key, value) for key, value in policies.items() if value["MaxTTL"] == 60
+            (key, value) for key, value in policies.items() if value["MaxTTL"] == 3600
         )
         self.assertEqual(public["MinTTL"], 0)
         variants = public["ParametersInCacheKeyAndForwardedToOrigin"]
@@ -226,28 +230,108 @@ class AppStackTestCase(unittest.TestCase):
             for entry in behaviours
             if entry.get("CachePolicyId") == {"Ref": public_id}
         }
-        self.assertEqual(
-            cached_paths,
-            {
-                f"/{locale}{path}"
-                for locale in ("es", "en")
-                for path in (
-                    "",
-                    "/about",
-                    "/features",
-                    "/contribute",
-                    "/legal/terms-of-use",
-                    "/legal/privacy-policy",
-                )
-            },
+        self.assertEqual(cached_paths, set(PUBLIC_PAGES))
+        for private in ("/es/profile", "/es/answers/x", "/es/admin", "/api/admin/entities/x", "/"):
+            self.assertFalse(any(fnmatchcase(private, page) for page in cached_paths), private)
+        for shared in ("/es", "/en/entities/marxism", "/es/compare/a-vs-b", "/es/legal/terms"):
+            self.assertTrue(any(fnmatchcase(shared, page) for page in cached_paths), shared)
+
+    def test_the_real_public_files_fit_in_the_distribution(self) -> None:
+        public = Path(__file__).parents[3] / "frontend" / "public"
+        # OpenNext adds a pattern per entry of `public` to its four own ones.
+        self.assertLessEqual(4 + len(list(public.iterdir())) + len(PUBLIC_PAGES), MAX_BEHAVIORS)
+
+    def test_pages_are_forgotten_when_a_build_enters_service(self) -> None:
+        call = next(
+            resource["Properties"]["Update"]
+            for resource in self.template.find_resources("Custom::AWS").values()
+            if "createInvalidation" in json.dumps(resource["Properties"])
         )
+        self.assertIn("test-build-id", json.dumps(call))
+        deployments = self.template.find_resources("Custom::CDKBucketDeployment").values()
+        prune = {
+            row["Properties"]["DestinationBucketKeyPrefix"]: row["Properties"]["Prune"]
+            for row in deployments
+        }
+        self.assertEqual(prune, {"_assets": False, "_cache": True})
+
+    def test_every_behaviour_sends_the_security_headers(self) -> None:
+        for distribution in self.template.find_resources("AWS::CloudFront::Distribution").values():
+            config = distribution["Properties"]["DistributionConfig"]
+            for behaviour in [config["DefaultCacheBehavior"], *config.get("CacheBehaviors", [])]:
+                self.assertIn("ResponseHeadersPolicyId", behaviour)
+
+    def test_viewer_request_redirects_www_once_and_fixes_the_forwarded_host(self) -> None:
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("Node is not available")
+        code = viewer_request_code("example.com", ["www.example.com"])
+        query = "{a: {value: '1'}, b: {value: '2', multiValue: [{value: '2'}, {value: 'x%20y'}]}}"
+        script = f"""{code}
+        const run = (host, querystring) => handler({{request: {{
+            uri: '/es/entities/x', querystring,
+            headers: {{host: {{value: host}}, 'x-forwarded-host': {{value: 'evil.example'}}}},
+        }}}});
+        const moved = run('www.example.com', {query});
+        const plain = run('www.example.com', {{}});
+        const kept = run('example.com', {{}});
+        console.log(JSON.stringify([
+            moved.statusCode, moved.headers.location.value, plain.headers.location.value,
+            kept.statusCode ?? null, kept.headers['x-forwarded-host'].value,
+        ]));"""
+        output = subprocess.run([node, "-e", script], capture_output=True, text=True, check=True)
+        self.assertEqual(
+            json.loads(output.stdout),
+            [
+                301,
+                "https://example.com/es/entities/x?a=1&b=2&b=x%20y",
+                "https://example.com/es/entities/x",
+                None,
+                "example.com",
+            ],
+        )
+
+    def test_main_table_cannot_be_deleted_by_mistake(self) -> None:
+        self.template.has_resource_properties(
+            "AWS::DynamoDB::Table",
+            {"TableName": "ideological_atlas", "DeletionProtectionEnabled": True},
+        )
+
+    def test_catalogue_bucket_is_private_and_outside_every_distribution(self) -> None:
+        buckets = self.template.find_resources("AWS::S3::Bucket")
+        name = next(key for key in buckets if key.startswith("CatalogueBucket"))
+        self.assertTrue(
+            buckets[name]["Properties"]["PublicAccessBlockConfiguration"]["RestrictPublicBuckets"]
+        )
+        distributions = self.template.find_resources("AWS::CloudFront::Distribution")
+        self.assertNotIn(name, json.dumps(distributions))
+        functions = self.template.find_resources("AWS::Lambda::Function").values()
+        users = {
+            function["Properties"].get("FunctionName")
+            for function in functions
+            if "CATALOGUE_BUCKET"
+            in function["Properties"].get("Environment", {}).get("Variables", {})
+        }
+        self.assertEqual(users, {"ideological-atlas-api", "ideological-atlas-worker"})
+        self.assertIn("CatalogueBucketName", self.template.to_json()["Outputs"])
+
+    def test_every_function_has_a_limited_log_group(self) -> None:
+        functions = self.template.find_resources("AWS::Lambda::Function")
+        retained = json.dumps(
+            [
+                row["Properties"]["LogGroupName"]
+                for row in self.template.find_resources("Custom::LogRetention").values()
+            ]
+        )
+        for name in functions:
+            self.assertIn(f'"{name}"', retained)
 
     def test_image_cache_separates_source_size_quality_and_format(self) -> None:
         policies = self.template.find_resources("AWS::CloudFront::CachePolicy")
         image = next(
             value["Properties"]["CachePolicyConfig"]
             for value in policies.values()
-            if value["Properties"]["CachePolicyConfig"]["MaxTTL"] != 60
+            if value["Properties"]["CachePolicyConfig"]["MaxTTL"] != 3600
         )
         variants = image["ParametersInCacheKeyAndForwardedToOrigin"]
         self.assertEqual(set(variants["QueryStringsConfig"]["QueryStrings"]), {"url", "w", "q"})

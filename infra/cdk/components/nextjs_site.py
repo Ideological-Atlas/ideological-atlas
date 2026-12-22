@@ -54,6 +54,64 @@ from constructs import Construct
 MANIFEST_FILE = "open-next.output.json"
 ASSETS_PREFIX = "_assets"
 CACHE_PREFIX = "_cache"
+LOG_RETENTION = logs.RetentionDays.TWO_WEEKS
+MAX_BEHAVIORS = 25
+
+# Pages that are the same for every visitor: `SHARED_PAGES` in frontend/src/proxy.ts. The cookies
+# are not part of the cache key, so never add here a page that depends on the session. `??` is the
+# language; it also keeps `/api/admin/connected/entities/...` out of `/*/entities/*`.
+PUBLIC_PAGES = (
+    "/??",
+    "/??/about",
+    "/??/features",
+    "/??/contribute",
+    "/??/legal/*",
+    "/??/entities/*",
+    "/??/encyclopedia",
+    "/??/encyclopedia/index",
+    "/??/compare*",
+    "/??/test-politico",
+    "/??/political-test",
+    "/sitemap.xml",
+    "/robots.txt",
+)
+
+# The origin does not receive the Host header, and it trusts `x-forwarded-host`. Writing it here
+# keeps a visitor from choosing it and leaving a redirect to another site in the shared cache.
+VIEWER_REQUEST = """
+var CANONICAL = %s;
+var ALTERNATE = %s;
+
+function handler(event) {
+    var request = event.request;
+    var host = request.headers.host ? request.headers.host.value.toLowerCase() : CANONICAL;
+    if (ALTERNATE.indexOf(host) !== -1) {
+        var query = [];
+        for (var name in request.querystring) {
+            var parameter = request.querystring[name];
+            var values = parameter.multiValue || [parameter];
+            for (var i = 0; i < values.length; i++) {
+                query.push(values[i].value === '' ? name : name + '=' + values[i].value);
+            }
+        }
+        var location = 'https://' + CANONICAL + request.uri;
+        if (query.length) {
+            location += '?' + query.join('&');
+        }
+        return {
+            statusCode: 301,
+            statusDescription: 'Moved Permanently',
+            headers: { location: { value: location } }
+        };
+    }
+    request.headers['x-forwarded-host'] = { value: host };
+    return request;
+}
+"""
+
+
+def viewer_request_code(canonical_host: str, alternate_hosts: list[str]) -> str:
+    return VIEWER_REQUEST % (json.dumps(canonical_host), json.dumps(alternate_hosts))
 
 
 class NextJsSite(Construct):
@@ -71,7 +129,8 @@ class NextJsSite(Construct):
         *,
         open_next_path: str,
         certificate_arn: str,
-        domain_names: list[str],
+        canonical_host: str,
+        alternate_hosts: list[str],
         environment: dict[str, str],
         removal_policy: RemovalPolicy = RemovalPolicy.RETAIN,
     ) -> None:
@@ -111,7 +170,9 @@ class NextJsSite(Construct):
                 sources=[s3deploy.Source.asset(assets_path)],
                 destination_bucket=self.assets_bucket,
                 destination_key_prefix=ASSETS_PREFIX,
-                prune=True,
+                # Pages opened or cached before a deployment still ask for the previous scripts.
+                prune=False,
+                log_retention=LOG_RETENTION,
             )
         ]
         if os.path.isdir(cache_path):
@@ -123,6 +184,7 @@ class NextJsSite(Construct):
                     destination_bucket=self.assets_bucket,
                     destination_key_prefix=CACHE_PREFIX,
                     prune=True,
+                    log_retention=LOG_RETENTION,
                 )
             )
 
@@ -171,7 +233,7 @@ class NextJsSite(Construct):
                 "OPEN_NEXT_BUILD_ID": build_id,
                 **environment,
             },
-            log_retention=logs.RetentionDays.TWO_WEEKS,
+            log_retention=LOG_RETENTION,
         )
         self.assets_bucket.grant_read_write(self.server_function, f"{CACHE_PREFIX}/*")
         self.tag_cache_table.grant_read_write_data(self.server_function)
@@ -219,7 +281,7 @@ class NextJsSite(Construct):
                     "BUCKET_NAME": self.assets_bucket.bucket_name,
                     "BUCKET_KEY_PREFIX": ASSETS_PREFIX,
                 },
-                log_retention=logs.RetentionDays.TWO_WEEKS,
+                log_retention=LOG_RETENTION,
             )
             self.assets_bucket.grant_read(self.image_function, f"{ASSETS_PREFIX}/*")
             image_url = self.image_function.add_function_url(
@@ -255,7 +317,7 @@ class NextJsSite(Construct):
                     "REVALIDATION_QUEUE_REGION": stack.region,
                     "OPEN_NEXT_BUILD_ID": build_id,
                 },
-                log_retention=logs.RetentionDays.TWO_WEEKS,
+                log_retention=LOG_RETENTION,
             )
             self.assets_bucket.grant_read_write(self.revalidation_function, f"{CACHE_PREFIX}/*")
             self.tag_cache_table.grant_read_write_data(self.revalidation_function)
@@ -282,7 +344,7 @@ class NextJsSite(Construct):
                     "CACHE_DYNAMO_TABLE": self.tag_cache_table.table_name,
                     "OPEN_NEXT_BUILD_ID": build_id,
                 },
-                log_retention=logs.RetentionDays.TWO_WEEKS,
+                log_retention=LOG_RETENTION,
             )
             self.tag_cache_table.grant_read_write_data(initialization_function)
 
@@ -293,6 +355,7 @@ class NextJsSite(Construct):
             cr.AwsCustomResource(
                 self,
                 "TagCacheInitialization",
+                log_retention=LOG_RETENTION,
                 on_create=cr.AwsSdkCall(
                     service="Lambda",
                     action="invoke",
@@ -323,6 +386,17 @@ class NextJsSite(Construct):
                 ),
             )
 
+        self.security_headers = self._security_headers()
+        self.viewer_request = cloudfront.Function(
+            self,
+            "ViewerRequest",
+            runtime=cloudfront.FunctionRuntime.JS_2_0,
+            code=cloudfront.FunctionCode.from_inline(
+                viewer_request_code(canonical_host, alternate_hosts)
+            ),
+            comment="Redirects to the main domain and fixes x-forwarded-host",
+        )
+
         image_cache = cloudfront.CachePolicy(
             self,
             "ImageCache",
@@ -340,7 +414,8 @@ class NextJsSite(Construct):
             "PublicPageCache",
             min_ttl=Duration.seconds(0),
             default_ttl=Duration.seconds(0),
-            max_ttl=Duration.seconds(60),
+            # Static pages ask for a year. An edit in the panel must be visible long before.
+            max_ttl=Duration.hours(1),
             query_string_behavior=cloudfront.CacheQueryStringBehavior.all(),
             header_behavior=cloudfront.CacheHeaderBehavior.allow_list(
                 "rsc",
@@ -365,6 +440,7 @@ class NextJsSite(Construct):
                     origin=assets_origin,
                     viewer_protocol_policy=cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
                     cache_policy=cloudfront.CachePolicy.CACHING_OPTIMIZED,
+                    response_headers_policy=self.security_headers,
                     compress=True,
                 )
             elif origin_name == "imageOptimizer" and image_origin is not None:
@@ -375,38 +451,28 @@ class NextJsSite(Construct):
                     origin_request_policy=(
                         cloudfront.OriginRequestPolicy.ALL_VIEWER_EXCEPT_HOST_HEADER
                     ),
+                    response_headers_policy=self.security_headers,
                     compress=True,
                 )
             elif origin_name == "default":
                 additional_behaviors[normalized_pattern] = self._server_behavior(server_origin)
 
-        # Only build-time public pages can share HTML. Account routes keep caching disabled.
-        for locale in ("es", "en"):
-            for path in (
-                "",
-                "/about",
-                "/features",
-                "/contribute",
-                "/legal/terms-of-use",
-                "/legal/privacy-policy",
-            ):
-                additional_behaviors[f"/{locale}{path}"] = cloudfront.BehaviorOptions(
-                    origin=server_origin,
-                    viewer_protocol_policy=cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
-                    cache_policy=public_cache,
-                    # Server Actions still need cookies; only GET/HEAD responses are cached.
-                    origin_request_policy=cloudfront.OriginRequestPolicy.ALL_VIEWER_EXCEPT_HOST_HEADER,
-                    allowed_methods=cloudfront.AllowedMethods.ALLOW_ALL,
-                    cached_methods=cloudfront.CachedMethods.CACHE_GET_HEAD,
-                    compress=True,
-                )
+        # Account pages, the panel and shared results keep the default behaviour, without cache.
+        for pattern in PUBLIC_PAGES:
+            if pattern not in additional_behaviors:
+                additional_behaviors[pattern] = self._server_behavior(server_origin, public_cache)
+        if len(additional_behaviors) > MAX_BEHAVIORS:
+            raise ValueError(
+                f"CloudFront allows {MAX_BEHAVIORS} path patterns and the site needs "
+                f"{len(additional_behaviors)}. Move loose files of frontend/public into a folder."
+            )
 
         self.distribution = cloudfront.Distribution(
             self,
             "Distribution",
             default_behavior=self._server_behavior(server_origin),
             additional_behaviors=additional_behaviors,
-            domain_names=domain_names,
+            domain_names=[canonical_host, *alternate_hosts],
             certificate=acm.Certificate.from_certificate_arn(self, "Certificate", certificate_arn),
             minimum_protocol_version=cloudfront.SecurityPolicyProtocol.TLS_V1_2_2021,
             http_version=cloudfront.HttpVersion.HTTP2_AND_3,
@@ -436,14 +502,89 @@ class NextJsSite(Construct):
                 source_arn=distribution_arn,
             )
 
-    @staticmethod
-    def _server_behavior(origin: cloudfront.IOrigin) -> cloudfront.BehaviorOptions:
+        self._invalidate_after_deployment(build_id)
+
+    def _invalidate_after_deployment(self, build_id: str) -> None:
+        """Forget the pages of the previous build once the new one is in service."""
+        call = cr.AwsSdkCall(
+            service="CloudFront",
+            action="createInvalidation",
+            parameters={
+                "DistributionId": self.distribution.distribution_id,
+                "InvalidationBatch": {
+                    "CallerReference": build_id,
+                    "Paths": {"Quantity": 1, "Items": ["/*"]},
+                },
+            },
+            physical_resource_id=cr.PhysicalResourceId.of("invalidation"),
+        )
+        invalidation = cr.AwsCustomResource(
+            self,
+            "Invalidation",
+            on_create=call,
+            on_update=call,
+            install_latest_aws_sdk=False,
+            log_retention=LOG_RETENTION,
+            policy=cr.AwsCustomResourcePolicy.from_statements(
+                [
+                    iam.PolicyStatement(
+                        actions=["cloudfront:CreateInvalidation"],
+                        resources=[self.distribution.distribution_arn],
+                    )
+                ]
+            ),
+        )
+        invalidation.node.add_dependency(self.distribution, self.server_function)
+
+    def _security_headers(self) -> cloudfront.ResponseHeadersPolicy:
+        """Same values as `securityHeaders` in frontend/next.config.ts, also for static files."""
+        return cloudfront.ResponseHeadersPolicy(
+            self,
+            "SecurityHeaders",
+            security_headers_behavior=cloudfront.ResponseSecurityHeadersBehavior(
+                strict_transport_security=cloudfront.ResponseHeadersStrictTransportSecurity(
+                    access_control_max_age=Duration.days(365), override=True
+                ),
+                content_type_options=cloudfront.ResponseHeadersContentTypeOptions(override=True),
+                frame_options=cloudfront.ResponseHeadersFrameOptions(
+                    frame_option=cloudfront.HeadersFrameOption.SAMEORIGIN, override=True
+                ),
+                referrer_policy=cloudfront.ResponseHeadersReferrerPolicy(
+                    referrer_policy=cloudfront.HeadersReferrerPolicy.STRICT_ORIGIN_WHEN_CROSS_ORIGIN,
+                    override=True,
+                ),
+            ),
+            custom_headers_behavior=cloudfront.ResponseCustomHeadersBehavior(
+                custom_headers=[
+                    cloudfront.ResponseCustomHeader(
+                        header="Permissions-Policy",
+                        value="camera=(), microphone=(), geolocation=()",
+                        override=True,
+                    )
+                ]
+            ),
+        )
+
+    def _server_behavior(
+        self,
+        origin: cloudfront.IOrigin,
+        cache_policy: cloudfront.ICachePolicy | None = None,
+    ) -> cloudfront.BehaviorOptions:
         return cloudfront.BehaviorOptions(
             origin=origin,
             viewer_protocol_policy=cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
-            cache_policy=cloudfront.CachePolicy.CACHING_DISABLED,
+            cache_policy=cache_policy or cloudfront.CachePolicy.CACHING_DISABLED,
             origin_request_policy=cloudfront.OriginRequestPolicy.ALL_VIEWER_EXCEPT_HOST_HEADER,
+            # Server Actions are POSTs with cookies; only GET and HEAD responses are cached.
             allowed_methods=cloudfront.AllowedMethods.ALLOW_ALL,
+            cached_methods=cloudfront.CachedMethods.CACHE_GET_HEAD,
+            response_headers_policy=self.security_headers,
+            function_associations=[
+                cloudfront.FunctionAssociation(
+                    function=self.viewer_request,
+                    event_type=cloudfront.FunctionEventType.VIEWER_REQUEST,
+                )
+            ],
             compress=True,
         )
 

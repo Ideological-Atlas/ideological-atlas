@@ -27,9 +27,12 @@ A single DynamoDB table named `ideological_atlas` (PK/SK + GSI1) with partitions
 | `LOOKUP#` | Email, username, verification token, reset token and answer hash indexes |
 | `STATUS#UNVERIFIED` | Index of accounts pending verification |
 | `AUDIT#LOG` | Panel change history |
+| `EVENTS` | Anonymous daily counters, without address or identifier |
 
 The in-memory content cache is invalidated through the `CONTENT/VERSION` counter, so catalog reads do
-not hit DynamoDB on every request.
+not hit DynamoDB on every request. A new Lambda instance reads the catalogue already prepared from a
+private S3 bucket (`CATALOGUE_BUCKET`) and goes back to DynamoDB when the copy is missing or belongs
+to another version. That copy includes drafts: it must never live in the media bucket.
 
 ## Local setup
 
@@ -86,18 +89,22 @@ suite validates the CloudFormation templates.
 
 ## Deployment
 
-Deployment always runs **from the local machine**, with the credentials and tokens from `.env`
-(never from GitHub Actions, which only runs checks):
+Deployment runs **from the local machine**, with the credentials and tokens from `.env`:
 
 ```bash
 make bootstrap   # only the first time, per account and region
 make deploy
 ```
 
-`make deploy` builds both artifacts (the Lambda zip and the OpenNext bundle with the production
-`NEXT_PUBLIC_*` values) and then chains three steps: ACM certificate issuance and DNS validation with
-OpenTofu, `cdk deploy` of the whole AWS infrastructure, and publication of the final DNS records in
-Cloudflare pointing at CloudFront and API Gateway.
+`make deploy` stops when the local copy lacks commits of `origin/main`, which would undo them in
+production. It builds both artifacts (the Lambda zip and the OpenNext bundle with the production
+`NEXT_PUBLIC_*` values) and then chains four steps: ACM certificate issuance and DNS validation with
+OpenTofu, `cdk deploy` of the whole AWS infrastructure, publication of the final DNS records in
+Cloudflare pointing at CloudFront and API Gateway, and preparation of the catalogue snapshot.
+
+CloudFront keeps the public pages for up to one hour. Each deployment of a new build empties that
+cache; an edit in the panel appears when the hour passes, or at once with
+`aws cloudfront create-invalidation --distribution-id <FrontendDistributionId> --paths "/*"`.
 
 The OpenNext bundle is built with the Node version pinned in `frontend/.nvmrc`: newer npm releases
 reject the flags used to install `sharp`, so the target fails early with a clear message instead of
@@ -133,10 +140,45 @@ It uploads `content/fixtures/flags` to the media bucket, imports the fixtures in
 and creates the panel superuser from `SUPERUSER_*`. While the account stays in the SES sandbox, only
 verified recipients receive email (registration and password reset messages included).
 
+`make seed-production` overwrites what was edited in the panel. Run `make export-production` first to
+bring the connected catalogue back to `content/fixtures` and review the difference with git.
+
+Accounts created before the panel listed them join the list when they sign in. `make index-users`
+adds all of them at once; it only needs to run one time.
+
 ### CI
 
 `.github/workflows/ci.yml` runs lint, type checks, tests with coverage, dependency audit, `gitleaks`
 and `codespell`. It contains no deployment step.
+
+### Deployment from GitHub (optional)
+
+`.github/workflows/deploy.yml` deploys `main` when somebody starts it by hand, without stored AWS
+keys. It does nothing until it is configured:
+
+1. In IAM, add the identity provider `https://token.actions.githubusercontent.com` with audience
+   `sts.amazonaws.com`.
+2. Create a role that trusts that provider only for this repository and environment. Its trust policy
+   needs these conditions:
+
+   ```json
+   {
+     "StringEquals": {
+       "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
+       "token.actions.githubusercontent.com:sub": "repo:<owner>/<repository>:environment:production"
+     }
+   }
+   ```
+
+   The role needs `sts:AssumeRole` on `arn:aws:iam::<account>:role/cdk-*` and `lambda:InvokeFunction`
+   on the `ideological-atlas-worker` function, nothing else.
+3. In GitHub, create the environment `production`, add yourself as a required reviewer and limit it
+   to the `main` branch.
+4. Add the repository variables `AWS_DEPLOY_ROLE_ARN`, `AWS_ACCOUNT_ID`, `GOOGLE_CLIENT_ID`,
+   `NEXT_PUBLIC_HERO_IMAGE_URL` and, last, `DEPLOY_ENABLED` with the value `true`.
+
+Certificates and DNS records stay out of this workflow: OpenTofu keeps its state on the local
+machine, so changes in `infra/tofu` still need `make deploy`.
 
 ## E2E
 

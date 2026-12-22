@@ -1,5 +1,8 @@
+from typing import cast
+
 from aws_cdk import (
     CfnOutput,
+    CfnResource,
     Duration,
     RemovalPolicy,
     Stack,
@@ -57,6 +60,9 @@ from constructs import Construct
 from components.nextjs_site import NextJsSite
 from config import StackConfig
 
+# Logical name that CDK gives to its log retention function.
+LOG_RETENTION_PROVIDER = "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a"
+
 
 class AppStack(Stack):
     def __init__(
@@ -80,8 +86,10 @@ class AppStack(Stack):
         table = self._create_table()
         media_bucket, media_distribution = self._create_media(media_certificate_arn)
 
+        catalogue_bucket = self._create_catalogue_bucket()
+
         api_function, worker_function = self._create_functions(
-            table, media_bucket, parameter_prefix
+            table, media_bucket, catalogue_bucket, parameter_prefix
         )
 
         self._create_api(api_function, api_certificate_arn)
@@ -93,7 +101,8 @@ class AppStack(Stack):
             "Frontend",
             open_next_path=config.frontend_open_next_path,
             certificate_arn=frontend_certificate_arn,
-            domain_names=[config.frontend_host, config.www_host],
+            canonical_host=config.frontend_host,
+            alternate_hosts=[config.www_host],
             environment={
                 "NEXT_PUBLIC_API_BASE_URL": f"https://{config.api_host}",
                 "NEXT_PUBLIC_API_VERSION": config.api_version,
@@ -119,11 +128,36 @@ class AppStack(Stack):
         )
         CfnOutput(self, "TableName", value=table.table_name)
         CfnOutput(self, "MediaBucketName", value=media_bucket.bucket_name)
+        CfnOutput(self, "CatalogueBucketName", value=catalogue_bucket.bucket_name)
         CfnOutput(
             self,
             "MediaDomain",
             value=media_distribution.distribution_domain_name,
             description="CloudFront domain of the media bucket",
+        )
+        self._limit_log_retention_logs()
+
+    def _limit_log_retention_logs(self) -> None:
+        """The function that sets the retention of every log group forgets its own."""
+        provider = self.node.try_find_child(LOG_RETENTION_PROVIDER)
+        if provider is None:
+            raise ValueError("CDK has renamed the function that sets the log retention")
+        logs.LogRetention(
+            self,
+            "LogRetentionOwnLogs",
+            log_group_name=f"/aws/lambda/{cast(CfnResource, provider.node.default_child).ref}",
+            retention=logs.RetentionDays.TWO_WEEKS,
+        )
+
+    def _create_catalogue_bucket(self) -> s3.Bucket:
+        """Private copy of the whole catalogue, drafts included. No distribution reads it."""
+        return s3.Bucket(
+            self,
+            "CatalogueBucket",
+            block_public_access=s3.BlockPublicAccess.BLOCK_ALL,
+            encryption=s3.BucketEncryption.S3_MANAGED,
+            enforce_ssl=True,
+            removal_policy=RemovalPolicy.RETAIN,
         )
 
     def _create_table(self) -> dynamodb.Table:
@@ -139,6 +173,7 @@ class AppStack(Stack):
                 point_in_time_recovery_enabled=True
             ),
             removal_policy=RemovalPolicy.RETAIN,
+            deletion_protection=True,
         )
         table.add_global_secondary_index(
             index_name="GSI1",
@@ -183,6 +218,7 @@ class AppStack(Stack):
                 origin=origins.S3BucketOrigin.with_origin_access_control(bucket),
                 viewer_protocol_policy=cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
                 cache_policy=cloudfront.CachePolicy.CACHING_OPTIMIZED,
+                response_headers_policy=cloudfront.ResponseHeadersPolicy.SECURITY_HEADERS,
                 compress=True,
             ),
             domain_names=[self.config.media_host],
@@ -196,7 +232,11 @@ class AppStack(Stack):
         return bucket, distribution
 
     def _create_functions(
-        self, table: dynamodb.Table, media_bucket: s3.Bucket, parameter_prefix: str
+        self,
+        table: dynamodb.Table,
+        media_bucket: s3.Bucket,
+        catalogue_bucket: s3.Bucket,
+        parameter_prefix: str,
     ) -> tuple[lambda_.Function, lambda_.Function]:
         common_environment = {
             "ENVIRONMENT": "prod",
@@ -205,6 +245,7 @@ class AppStack(Stack):
             "SSM_LOAD_ON_STARTUP": "true",
             "TABLE_NAME": table.table_name,
             "MEDIA_BUCKET": media_bucket.bucket_name,
+            "CATALOGUE_BUCKET": catalogue_bucket.bucket_name,
             "SES_CONFIGURATION_SET": f"{self.config.stack_name}-events",
             "POWERS_TOOLS_LOG_LEVEL": "INFO",
             "CORS_ALLOWED_ORIGINS": (
@@ -234,7 +275,8 @@ class AppStack(Stack):
             architecture=lambda_.Architecture.ARM_64,
             handler="app.worker.handler.handler",
             code=lambda_.Code.from_asset(self.config.backend_artifact),
-            memory_size=512,
+            # Building the catalogue keeps all of it in memory.
+            memory_size=1024,
             timeout=Duration.minutes(5),
             environment=common_environment,
             log_retention=logs.RetentionDays.TWO_WEEKS,
@@ -243,6 +285,7 @@ class AppStack(Stack):
         for function in (api_function, worker_function):
             table.grant_read_write_data(function)
             media_bucket.grant_read_write(function)
+            catalogue_bucket.grant_read_write(function)
             function.add_to_role_policy(
                 iam.PolicyStatement(
                     actions=["ssm:GetParametersByPath", "ssm:GetParameter"],

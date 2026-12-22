@@ -34,14 +34,17 @@ BACKEND_COMPOSE := docker compose $(BACKEND_ENV_FILE) -f $(BACKEND_DIR)/compose.
 NODE_VERSION := $(shell tr -d 'v \n' < $(FRONTEND_DIR)/.nvmrc 2>/dev/null)
 NODE_BIN_DIR := $(HOME)/.nvm/versions/node/v$(NODE_VERSION)/bin
 CDK_ACCOUNT := $(if $(filter CHANGE-ME,$(AWS_ACCOUNT_ID)),,$(AWS_ACCOUNT_ID))
-MEDIA_BUCKET_NAME = $$(python3 -c "import json;print(json.load(open('$(CDK_DIR)/cdk-outputs.json'))['$(STACK_NAME)-app']['MediaBucketName'])")
+STACK_OUTPUT = $$(python3 -c "import json;print(json.load(open('$(CDK_DIR)/cdk-outputs.json'))['$(STACK_NAME)-app'].get('$(1)', ''))")
+PRODUCTION_CLI = TABLE_NAME=$(TABLE_NAME) MEDIA_BUCKET=$$media CATALOGUE_BUCKET=$$catalogue \
+	MEDIA_BASE_URL=$(MEDIA_BASE_URL) JWT_SECRET=$(JWT_SECRET) SES_USE_LOCAL_SMTP=false \
+	uv run python -m app.cli
 
 .DEFAULT_GOAL := help
 
 help:
 	@awk 'BEGIN {FS = ":.*## "} /^[a-zA-Z_-]+:.*## / {printf "\033[36m%-22s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
 
-.PHONY: help install dev frontend down seed seed-production superuser credentials test lint typecheck format ci build build-backend build-frontend bootstrap infra-check synth deploy deploy-certs deploy-aws deploy-dns diff destroy logs e2e e2e-api e2e-ui
+.PHONY: help install dev frontend down seed seed-production export-production index-users superuser credentials test lint typecheck format ci build build-backend build-frontend bootstrap infra-check synth deploy deploy-check deploy-certs deploy-aws deploy-dns deploy-catalogue diff destroy logs e2e e2e-api e2e-ui
 
 install: ## Install backend, frontend and infrastructure dependencies
 	@cd $(BACKEND_DIR) && uv sync
@@ -71,16 +74,19 @@ credentials: ## Show the local panel superuser credentials from .env
 	@echo "Contraseña: $(SUPERUSER_PASSWORD)"
 
 seed-production: ## Import the fixtures and create the superuser in the deployed stack
-	@bucket=$(MEDIA_BUCKET_NAME); \
+	@media=$(call STACK_OUTPUT,MediaBucketName); catalogue=$(call STACK_OUTPUT,CatalogueBucketName); \
 	cd $(BACKEND_DIR) && \
-	TABLE_NAME=$(TABLE_NAME) MEDIA_BUCKET=$$bucket MEDIA_BASE_URL=$(MEDIA_BASE_URL) JWT_SECRET=$(JWT_SECRET) \
-		SES_USE_LOCAL_SMTP=false \
-		uv run python -m app.cli import-content \
-			--fixtures ../content/fixtures --media ../content/fixtures/flags
-	@bucket=$(MEDIA_BUCKET_NAME); \
+	$(PRODUCTION_CLI) import-content --fixtures ../content/fixtures --media ../content/fixtures/flags && \
+	$(PRODUCTION_CLI) create-superuser
+
+export-production: ## Bring the connected catalogue edited in the panel back to content/fixtures
+	@media=$(call STACK_OUTPUT,MediaBucketName); catalogue=; \
 	cd $(BACKEND_DIR) && \
-	TABLE_NAME=$(TABLE_NAME) MEDIA_BUCKET=$$bucket JWT_SECRET=$(JWT_SECRET) \
-		uv run python -m app.cli create-superuser
+	$(PRODUCTION_CLI) export-content --output ../content/fixtures/13_connected_catalogue.json
+
+index-users: ## Add to the panel listing the accounts created before it existed (once)
+	@media=$(call STACK_OUTPUT,MediaBucketName); catalogue=; \
+	cd $(BACKEND_DIR) && $(PRODUCTION_CLI) index-users
 
 test: ## Run the backend, frontend and infrastructure test suites
 	@$(BACKEND_COMPOSE) run --rm backend sh -c "uv run coverage run -m unittest discover -s tests -t . && uv run coverage report"
@@ -141,7 +147,20 @@ infra-check: ## Run the CDK tests and the OpenTofu checks
 synth: ## Synthesize the CloudFormation templates (requires make build)
 	@$(CDK) synth
 
-deploy: build deploy-certs deploy-aws deploy-dns ## Full deployment from the local machine
+deploy: deploy-check build deploy-certs deploy-aws deploy-dns deploy-catalogue ## Full deployment from the local machine
+
+deploy-check: ## Refuse to deploy a copy that lacks commits of origin/main (SKIP_DEPLOY_CHECK=1 to skip)
+	@if [ -n "$(SKIP_DEPLOY_CHECK)" ]; then exit 0; fi; \
+	if ! git fetch --quiet origin main; then \
+		echo "origin/main could not be read, so this copy may be outdated. Nothing was deployed."; \
+		exit 1; \
+	fi; \
+	missing=$$(git rev-list --count HEAD..FETCH_HEAD); \
+	if [ "$$missing" -gt 0 ]; then \
+		echo "This copy lacks $$missing commits of origin/main and would undo them in production."; \
+		echo "Run 'git pull' and deploy again."; \
+		exit 1; \
+	fi
 
 deploy-certs: ## Issue the ACM certificates and publish the SSM parameters before CDK
 	@$(TOFU) init -input=false
@@ -166,6 +185,14 @@ deploy-certs: ## Issue the ACM certificates and publish the SSM parameters befor
 
 deploy-aws: ## Deploy the AWS infrastructure with CDK
 	@$(CDK) deploy --all --require-approval never --outputs-file cdk-outputs.json
+
+deploy-catalogue: ## Prepare the private catalogue snapshot so that no visitor waits for it
+	@output=$$(mktemp); \
+	failure=$$(aws lambda invoke --region $(AWS_REGION) --function-name $(STACK_NAME)-worker \
+		--cli-read-timeout 310 --cli-binary-format raw-in-base64-out \
+		--payload '{"action":"build_catalogue"}' --query FunctionError --output text $$output) || exit 1; \
+	if [ "$$failure" != "None" ]; then cat $$output; echo; exit 1; fi; \
+	echo "Catalogue snapshot ready"
 
 deploy-dns: ## Publish the final DNS records in Cloudflare
 	@$(TOFU) apply -input=false -auto-approve
