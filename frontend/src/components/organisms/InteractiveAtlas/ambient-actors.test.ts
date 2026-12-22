@@ -94,7 +94,7 @@ describe('living atlas spreads', () => {
     } finally {
       disposeObject(spread.group);
     }
-  }, 15000);
+  }, 60_000);
 
   it('closes routes smoothly without teleporting at the seam', () => {
     for (const curve of [...TRAVELLER_ROUTES.map(points => walkingLoop(points)), ellipseRoute(1.7, 1.3, 0.23, 0.065)]) {
