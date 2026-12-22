@@ -39,7 +39,7 @@ over the real fixtures (723 published entities, 726 profiles) and 289 answers:
 | Complete discovery | 5,374 ms | 286 ms |
 | Discovery of one small level | 2,145 ms | 23 ms |
 | Discovery response | 4,206 KB (812 KB gzip) | 786 KB (130 KB gzip) |
-| Preparing the catalogue in a new instance | about 2,800 ms from DynamoDB items | 345 ms from the snapshot |
+| Preparing the catalogue in a new instance | not measured (2,760 ms with the new code when the snapshot is missing) | 345 ms from the snapshot |
 
 The 20 rankings compared (two sets of answers, two languages, every level) are identical to the
 previous ones. The snapshot is two objects of 1.1 MB and 0.9 MB in a private bucket, each marked with
