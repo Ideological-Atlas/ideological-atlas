@@ -116,6 +116,7 @@
     font-family: var(--font-icons);
     /* A box of the final size while the font loads, never the name of the icon. */
     width: 1em;
+    flex-shrink: 0;
     overflow: hidden;
     font-weight: normal;
     font-style: normal;

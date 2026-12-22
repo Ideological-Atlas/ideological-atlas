@@ -84,8 +84,8 @@ export function Header() {
           </div>
         </div>
 
-        <div className="hidden flex-1 justify-end gap-6 lg:flex">
-          <nav aria-label={t('main')} className="flex items-center gap-5 xl:gap-8">
+        <div className="hidden flex-1 justify-end gap-6 xl:flex">
+          <nav aria-label={t('main')} className="flex items-center gap-6">
             {navLinks.map(({ key, href }) => {
               const isActive = href !== '#' && (href === `/${locale}` ? pathname === href : pathname.startsWith(href));
               return (
@@ -123,7 +123,7 @@ export function Header() {
           </div>
         </div>
 
-        <div className="flex items-center gap-4 lg:hidden">
+        <div className="flex items-center gap-4 xl:hidden">
           <button
             type="button"
             aria-label={t(isMobileMenuOpen ? 'close_menu' : 'open_menu')}
@@ -147,7 +147,7 @@ export function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3, ease: 'easeInOut' }}
-            className="bg-background fixed inset-x-0 top-[73px] z-40 flex h-[calc(100dvh-73px)] flex-col lg:hidden"
+            className="bg-background fixed inset-x-0 top-[73px] z-40 flex h-[calc(100dvh-73px)] flex-col xl:hidden"
           >
             <nav aria-label={t('main')} className="flex-1 overflow-y-auto px-6 py-6">
               <div className="flex flex-col gap-6">
