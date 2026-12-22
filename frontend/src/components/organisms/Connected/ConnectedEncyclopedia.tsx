@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useRef, useState } from 'react';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import { useCatalogueFacets } from '@/hooks/features/useCatalogueFacets';
 import { useCataloguePage } from '@/hooks/features/useCataloguePage';
 import { useCatalogueQuery } from '@/hooks/features/useCatalogueQuery';
@@ -11,26 +11,35 @@ import { QuickView } from './EntityQuickView';
 
 const NO_FACETS = { values: {}, labels: {} };
 const ignore = () => {};
+const SEARCH = 'input[type="search"]';
+
+/** What someone wrote in the HTML from the server before the page could listen to it. */
+function readEarlySearch() {
+  const input = document.querySelector<HTMLInputElement>(`[data-early] ${SEARCH}`);
+  return input ? { text: input.value, focused: document.activeElement === input } : undefined;
+}
 
 /** The first page is part of the HTML; the address of the visitor is only known in the browser. */
 export function ConnectedEncyclopedia({ initial }: { initial?: EntityPage }) {
   return (
     <Suspense
       fallback={
-        <EncyclopediaView
-          query={EMPTY_QUERY}
-          draft=""
-          facets={NO_FACETS}
-          data={initial}
-          loading={!initial}
-          failed={false}
-          onType={ignore}
-          onFilter={ignore}
-          onClear={ignore}
-          onPage={ignore}
-          onOpen={ignore}
-          onRetry={ignore}
-        />
+        <div data-early className="contents">
+          <EncyclopediaView
+            query={EMPTY_QUERY}
+            draft=""
+            facets={NO_FACETS}
+            data={initial}
+            loading={!initial}
+            failed={false}
+            onType={ignore}
+            onFilter={ignore}
+            onClear={ignore}
+            onPage={ignore}
+            onOpen={ignore}
+            onRetry={ignore}
+          />
+        </div>
       }
     >
       <Encyclopedia initial={initial} />
@@ -43,9 +52,17 @@ function Encyclopedia({ initial }: { initial?: EntityPage }) {
   const { data, loading, failed, retry } = useCataloguePage(query, initial);
   const facets = useCatalogueFacets();
   const [selected, setSelected] = useState<string>();
+  const [early] = useState(readEarlySearch);
+  const root = useRef<HTMLDivElement>(null);
   const results = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (early?.text) type(early.text);
+    if (early?.focused) root.current?.querySelector<HTMLInputElement>(SEARCH)?.focus();
+  }, [early, type]);
+
   return (
-    <>
+    <div ref={root} className="contents">
       {selected && <QuickView uuid={selected} close={() => setSelected(undefined)} />}
       <EncyclopediaView
         query={query}
@@ -66,6 +83,6 @@ function Encyclopedia({ initial }: { initial?: EntityPage }) {
         onOpen={setSelected}
         onRetry={retry}
       />
-    </>
+    </div>
   );
 }
