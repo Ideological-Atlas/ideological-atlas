@@ -56,7 +56,7 @@ test.describe('Admin panel', () => {
     await expect(page.getByText('Posiciones documentadas', { exact: true })).toBeVisible();
     // Published content is reviewed before it is saved, and saving needs a change.
     const dialog = page.getByRole('dialog');
-    const note = page.getByLabel('Interpretación (ES)', { exact: true });
+    const note = page.getByRole('textbox', { name: 'Interpretación (ES)', exact: true });
     const interpretation = await note.inputValue();
     for (const text of [`${interpretation} (E2E)`, interpretation]) {
       await note.fill(text);
@@ -83,7 +83,11 @@ test.describe('Admin panel', () => {
     }
     // Discard the unsaved media draft before the reference-validation test.
     await page.getByRole('button', { name: `${profile.name_es} Publicado`, exact: true }).click();
+    // The record is read again and replaces the form.
+    const reopened = page.waitForResponse(r => r.url().includes(`/connected/profiles/${profile.uuid}`));
     await dialog.getByRole('button', { name: 'Descartar cambios' }).click();
+    await reopened;
+    await expect(page.getByRole('button', { name: 'Quitar imagen' })).toHaveCount(0);
     await page.getByText('Contenido editorial (JSON)', { exact: true }).click();
     const jsonField = page.getByLabel('Contenido editorial (JSON)', { exact: true });
     const original = JSON.parse(await jsonField.inputValue());

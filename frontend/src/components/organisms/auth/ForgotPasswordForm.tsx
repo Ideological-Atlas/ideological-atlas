@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import Link from 'next/link';
+import { Link } from '@/components/atoms/SmartLink';
 import { motion } from 'framer-motion';
 
 import { Button } from '@/components/atoms/Button';

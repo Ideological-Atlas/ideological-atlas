@@ -79,3 +79,16 @@ test('failed structure can be retried', async ({ page }) => {
   await expect(page.locator('#atlas-sections')).toBeVisible();
   expect(attempts).toBe(2);
 });
+
+// Next prefetches a redirected link again and again for as long as it is on screen.
+for (const path of ['/es/register', '/es/forgot-password', '/es/atlas'])
+  test(`the links of ${path} are not prefetched through a redirect`, async ({ page }) => {
+    const redirected: string[] = [];
+    page.on('response', response => {
+      if (response.url().includes('_rsc=') && response.status() >= 300 && response.status() < 400)
+        redirected.push(response.url());
+    });
+    await page.goto(path);
+    await page.waitForTimeout(2_000);
+    expect(redirected).toEqual([]);
+  });
