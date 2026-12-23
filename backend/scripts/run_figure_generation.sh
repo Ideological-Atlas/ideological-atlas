@@ -18,7 +18,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 QUEUE="$ROOT/content/editorial/figure-generation-queue.json"
 WORK="${FACE_WORK_DIR:-/tmp/atlas-faces/work}"
 OUT="${FACE_OUT_DIR:-/tmp/atlas-faces}"
-STYLE="${FACE_STYLE_REFERENCE:-generated_images/01a0a06f-5444-7da3-8bcd-9d6df18c4613/exec-7dd61be6-744f-4a69-a138-9b32f2f07bfe.png}"
+STYLE="${FACE_STYLE_REFERENCE:?set it to the PNG of an approved atlas silhouette}"
 CONCURRENCY="${1:-4}"
 
 mkdir -p "$WORK" "$OUT"

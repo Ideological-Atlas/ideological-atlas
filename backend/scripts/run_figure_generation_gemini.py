@@ -4,7 +4,8 @@ Same method as the built-in image tool: identity from the credited reference pho
 style from an approved atlas silhouette, then the flat paper-cut normalisation. Writes
 ``/tmp/atlas-faces/<uuid>.png`` per figure and a results file for the ledger step.
 
-Run it with the interpreter that has numpy and scipy, so candidates can be scored:
+Set ``FACE_STYLE_REFERENCE`` to the PNG of that silhouette. Run it with the interpreter that
+has numpy and scipy, so candidates can be scored:
 
     /tmp/atlas-vectorize/bin/python backend/scripts/run_figure_generation_gemini.py --candidates 2
 """
@@ -13,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -27,10 +29,6 @@ from normalize_generated_silhouette import normalize  # noqa: E402
 from PIL import Image  # noqa: E402
 
 QUEUE = ROOT / "content/editorial/figure-generation-queue.json"
-STYLE = Path(
-    "generated_images/01a0a06f-5444-7da3-8bcd-9d6df18c4613/"
-    "exec-7dd61be6-744f-4a69-a138-9b32f2f07bfe.png"
-)
 OUT_DIR = Path("/tmp/atlas-faces")
 RESULTS = Path("/tmp/faces-results-gemini.json")
 
@@ -84,7 +82,7 @@ def main() -> None:
             row["uuid"],
             row["name"],
             reference,
-            STYLE,
+            Path(os.environ["FACE_STYLE_REFERENCE"]),
             raw,
             model=args.model,
             variant=variant,

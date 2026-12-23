@@ -114,7 +114,7 @@ def generate(item: dict, identity: dict, key: str, model: str, provider: str) ->
             str(value) for key, value in facts.items() if key.startswith("description")
         )
         web = []
-        folder = Path(evidence.get("cache_dir", ""))
+        folder = ROOT / evidence.get("cache_dir", "")
         for row in evidence.get("web", [])[:3]:
             path = folder / row["path"]
             if path.exists():

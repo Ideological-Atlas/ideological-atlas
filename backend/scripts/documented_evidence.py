@@ -237,7 +237,7 @@ def fetch_text(url: str) -> tuple[int, str, str]:
 
 def record_source(evidence: dict, url: str, title: str, publisher: str, text: str) -> None:
     digest = hashlib.sha256(text.encode("utf-8")).hexdigest()[:24]
-    folder = Path(evidence["cache_dir"]) / "web"
+    folder = ROOT / evidence["cache_dir"] / "web"
     _write(folder / f"{digest}.txt", text)
     evidence["web"] = [row for row in evidence.get("web", []) if row.get("url") != url]
     evidence["web"].append(
@@ -261,7 +261,7 @@ def collect(entity: dict, identity: dict, extra_urls: list[str] | None = None) -
     evidence = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
     evidence.setdefault("entity_uuid", uuid)
     evidence.setdefault("name_es", entity.get("name_es"))
-    evidence["cache_dir"] = str(folder)
+    evidence["cache_dir"] = str(folder.relative_to(ROOT))
     evidence.setdefault("web", [])
 
     es_title = identity.get("wiki_es")
@@ -352,7 +352,7 @@ def prompt_material(
     if en:
         parts.append(f"MATERIAL EN: {en[:limit_wiki_en]}")
     for row in (evidence.get("web") or [])[:web_items]:
-        folder = Path(evidence["cache_dir"])
+        folder = ROOT / evidence["cache_dir"]
         path = folder / row["path"]
         text = path.read_text(encoding="utf-8") if path.exists() else ""
         if text:
