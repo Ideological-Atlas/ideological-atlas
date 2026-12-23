@@ -116,8 +116,9 @@ export function useAtlasController(contextSectionLabel: string) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else if (navigationState.hasNextLevel) {
       const incomplete = displaySections.filter(sec => {
-        const progress = sectionProgressMap[sec.uuid] || 0;
-        return progress < 100;
+        // A section whose questions are all hidden has no progress, and nothing left to answer.
+        const progress = sectionProgressMap[sec.uuid];
+        return progress !== undefined && progress < 100;
       });
 
       if (incomplete.length > 0) {

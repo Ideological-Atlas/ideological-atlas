@@ -58,7 +58,8 @@ export function useAtlasProgress({ checkVisibility }: UseAtlasProgressProps) {
             }
           });
         }
-        sMap[sec.uuid] = secTotal > 0 ? Math.round((secAnswered / secTotal) * 100) : 100;
+        // With every question still hidden there is nothing to complete, so it gets no mark.
+        if (secTotal > 0) sMap[sec.uuid] = Math.round((secAnswered / secTotal) * 100);
       });
 
       cMap[c.uuid] = totalItems > 0 ? Math.round((answeredItems / totalItems) * 100) : 100;
