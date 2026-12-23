@@ -14,6 +14,7 @@ import {
   mergeConditionerAnswers,
   type ConditionRule,
 } from '@/lib/domain/atlas-visibility';
+import { sharedAnswers } from '@/lib/domain/shared-answers';
 import type { IdeologySection } from '@/lib/client/models/IdeologySection';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
 import type { AxisBreakdown } from '@/lib/client/models/AxisBreakdown';
@@ -149,15 +150,7 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
     try {
       const publicData = await AnswersSyncService.retrieveShared(targetUuid);
 
-      const theirAxis = publicData.answers?.axis_answers || {};
-      const theirCond = publicData.answers?.conditioners_answers || {};
-
-      if (Object.keys(theirAxis).length === 0 && Array.isArray(publicData.answers?.axis)) {
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        publicData.answers.axis.forEach((item: any) => {
-          theirAxis[item.uuid] = item;
-        });
-      }
+      const { axes: theirAxis, conditioners: theirCond } = sharedAnswers(publicData.answers);
 
       setState(prev => ({
         ...prev,
