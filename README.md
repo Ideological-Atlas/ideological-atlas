@@ -148,6 +148,9 @@ adds all of them at once; it only needs to run one time.
 
 ### CI
 
+It only starts by hand, from the Actions tab or with `gh workflow run CI --ref <branch>`, because each
+run uses up the free plan. `make ci` runs the same checks locally.
+
 `.github/workflows/ci.yml` runs lint, type checks, tests with coverage, dependency audit, `gitleaks`
 and `codespell`. It contains no deployment step.
 

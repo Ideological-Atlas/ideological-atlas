@@ -1,8 +1,8 @@
 name: CI
 
+# Only by hand, from the Actions tab or with `gh workflow run CI --ref <branch>`: each run uses up
+# the free minutes and downloads of the plan.
 on:
-  push:
-  pull_request:
   workflow_dispatch:
 
 jobs:
