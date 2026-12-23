@@ -12,8 +12,21 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      # The free plan includes 10 GB of LFS downloads a month. Only these tests read the content,
+      # and it is downloaded again only when it changes. The archive is never needed.
+      - name: Identify the content
+        id: content
+        run: echo "id=$(git lfs ls-files --long --include 'content/fixtures/**' | sha256sum | cut -c 1-32)" >> "$GITHUB_OUTPUT"
+
+      - name: Restore the content
+        uses: actions/cache@v4
         with:
-          lfs: true
+          path: .git/lfs
+          key: lfs-${{ steps.content.outputs.id }}
+
+      - name: Download the content
+        run: git lfs pull --include "content/fixtures/**"
 
       - name: Install uv
         uses: astral-sh/setup-uv@v5
@@ -62,8 +75,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          lfs: true
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
@@ -113,8 +124,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          lfs: true
 
       - name: Install uv
         uses: astral-sh/setup-uv@v5
@@ -149,7 +158,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          lfs: true
           fetch-depth: 0
 
       - name: Secret scanning
@@ -170,8 +178,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          lfs: true
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
