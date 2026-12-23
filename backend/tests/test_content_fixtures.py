@@ -241,7 +241,7 @@ class FixtureIntegrityTest(unittest.TestCase):
                 upper = fields.get("axis_max_value")
                 lower = -1000 if lower is None else lower
                 upper = 1000 if upper is None else upper
-                if value > lower and value <= upper:
+                if (value > lower or lower <= -100) and value <= upper:
                     result = "true"
             combined[pk] = result
 
@@ -257,6 +257,63 @@ class FixtureIntegrityTest(unittest.TestCase):
             ):
                 visible.add(axis)
         return visible
+
+    def retired(self, fields: dict[str, Any]) -> bool:
+        return fields.get("visible") is False
+
+    def requirements(self, kind: str, pk: int, seen: tuple = ()) -> dict[tuple, set]:
+        """Answers that show an item, following its rules to the first question."""
+        if (kind, pk) in seen:
+            return {}
+        rules = self.axis_rules if kind == "axis" else self.conditioner_rules
+        owner = "axis" if kind == "axis" else "target_conditioner"
+        needed: dict[tuple, set] = {}
+
+        def need(key: tuple, values: set) -> None:
+            needed[key] = needed[key] & values if key in needed else set(values)
+
+        for rule in rules:
+            if rule[owner] != pk:
+                continue
+            context = self.conditioners[rule["conditioner"]]
+            accepted = set(rule["condition_values_es"])
+            if context["type"] == "axis_range":
+                source = ("axis", context["source_axis"])
+                lower, upper = context["axis_min_value"], context["axis_max_value"]
+                inside = {
+                    value
+                    for value in range(-100, 101)
+                    if (value > lower or lower <= -100) and value <= upper
+                }
+                need(source, inside if "true" in accepted else set(range(-100, 101)) - inside)
+            else:
+                source = ("conditioner", rule["conditioner"])
+                need(source, accepted & set(context["accepted_values_es"]))
+            for key, values in self.requirements(*source, (*seen, (kind, pk))).items():
+                need(key, values)
+        return needed
+
+    def test_every_live_question_can_be_reached(self) -> None:
+        items = [("axis", pk) for pk in self.real_axes if not self.retired(self.axes[pk])] + [
+            ("conditioner", pk)
+            for pk, fields in self.conditioners.items()
+            if fields["type"] != "axis_range" and not self.retired(fields)
+        ]
+        for kind, pk in items:
+            for (source, uuid), values in self.requirements(kind, pk).items():
+                known = self.axes if source == "axis" else self.conditioners
+                with self.subTest(item=(kind, pk), source=(source, uuid)):
+                    self.assertFalse(self.retired(known[uuid]), "depends on a retired question")
+                    self.assertTrue(values, "its rules contradict each other")
+
+    def test_rule_values_exist_in_both_languages(self) -> None:
+        for rule in (*self.section_rules, *self.axis_rules, *self.conditioner_rules):
+            context = self.conditioners[rule["conditioner"]]
+            spanish, english = context["accepted_values_es"], context["accepted_values_en"]
+            self.assertTrue(rule["condition_values_es"], rule["uuid"])
+            self.assertLessEqual(set(rule["condition_values_es"]), set(spanish), rule["uuid"])
+            if "[TEST" not in context["name_es"]:
+                self.assertEqual(len(spanish), len(english), context["name_es"])
 
     def test_no_answer_profile_is_starved_of_questions(self) -> None:
         centre = dict.fromkeys(self.real_axes, 0)
@@ -342,8 +399,8 @@ class FixtureIntegrityTest(unittest.TestCase):
             if fields.get("type") != "axis_range" and "[TEST" not in (fields.get("name_es") or "")
         ]
         self.assertEqual(len(real_contexts), 35)
-        self.assertEqual(len(self.axis_rules), 138)
-        self.assertEqual(len(self.conditioner_rules), 42)
+        self.assertEqual(len(self.axis_rules), 110)
+        self.assertEqual(len(self.conditioner_rules), 39)
 
     def test_documented_context_assessments_follow_the_editorial_rules(self) -> None:
         """Every applied assessment must be publishable as written."""

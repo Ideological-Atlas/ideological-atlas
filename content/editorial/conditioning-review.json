@@ -164,15 +164,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 35,
     "uuid": "839f4250-049b-4137-bb29-4119f8aabf05",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "The source question was retired, so the rule hid its owner from everyone."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 36,
     "uuid": "d252d8bf-57e5-4205-a41c-9b5727c97a5c",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "The source question was retired, so the rule hid its owner from everyone."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -200,7 +200,7 @@
     "pk": 41,
     "uuid": "50f0184f-37e5-419f-aa91-5f6d265aa79c",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Only whoever prefers a republic has to decide when the monarch leaves."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -332,8 +332,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 95,
     "uuid": "82a0d2db-e70b-4f9c-90e9-e4989813d41a",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -381,15 +381,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 116,
     "uuid": "baa89d13-6a24-4bb5-9a53-d77c238cbde8",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 117,
     "uuid": "abb242c3-62bf-4e86-9b56-a8af7beee7c4",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -423,8 +423,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 143,
     "uuid": "9834d497-4b2b-4b48-b708-88b481ff7544",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -550,7 +550,7 @@
     "pk": 203,
     "uuid": "6eab0e45-66c7-49ed-8536-b48d47863d1c",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Follow-up about public research: it depends on wanting public research, not private."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -564,7 +564,7 @@
     "pk": 205,
     "uuid": "7964bb04-ce15-464e-9b63-2bdb67eb1671",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Follow-up about public research: it depends on wanting public research, not private."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -584,15 +584,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 210,
     "uuid": "1ee4eb61-7800-49de-9f93-93cab79efd1c",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 219,
     "uuid": "2caef35f-f0e5-4804-9b6b-51e02113d4ca",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -605,15 +605,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 227,
     "uuid": "68494175-493d-4dc1-b56a-ac4e3e26d475",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 229,
     "uuid": "6ffaac61-9ffb-4366-b53f-1b251e15fb57",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -633,8 +633,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 234,
     "uuid": "96fa8e3b-7e3e-4576-879c-15c9edc9c9f2",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -661,8 +661,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 249,
     "uuid": "fd343622-c6c8-4ce5-84e6-414f8253ec78",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -675,8 +675,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 251,
     "uuid": "da0ab7ca-6faf-4b37-a7e1-3264036239c5",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -696,8 +696,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 262,
     "uuid": "1513f27d-6c47-4fd0-9dda-747d3e620c47",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -738,22 +738,22 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 286,
     "uuid": "11846578-3bad-4494-95cc-b2b18bc23896",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 287,
     "uuid": "e317d99a-c335-49a9-8661-b953b29ca26f",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 292,
     "uuid": "467db328-8ab2-49ea-ad7d-9fbc9693f0e4",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -780,15 +780,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 297,
     "uuid": "a771c880-a2c3-48ff-a1af-2c8c9140fb0c",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 298,
     "uuid": "c1a4da20-dfb9-4abc-8828-5a91346b2b61",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -801,15 +801,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 301,
     "uuid": "0e32aee5-c375-4beb-a391-a63249bcdc3a",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 302,
     "uuid": "f41ac7c2-cb45-49c6-b252-5deda5f00a50",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -836,8 +836,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 322,
     "uuid": "c8876f06-4e1a-43d6-adb4-96dcb91de7cf",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -857,8 +857,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 329,
     "uuid": "ecd2c117-e7ca-459d-b5d3-d3c93f3f73b0",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -878,15 +878,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 335,
     "uuid": "f52a3886-113c-4b32-b003-f2335bbdafde",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 336,
     "uuid": "eab0fbb5-e618-4491-9b74-d030d0b87465",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -899,8 +899,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 338,
     "uuid": "7a03964c-905a-472f-96fc-9d4a257d4513",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -913,15 +913,15 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 341,
     "uuid": "3b8d046d-119d-4ff6-a189-6017ba9e8dc9",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
     "pk": 343,
     "uuid": "2ed36302-38cb-4ba1-ba8b-af9ce40e1a7f",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyaxisconditioner",
@@ -976,8 +976,8 @@
     "model": "ideology.ideologyaxisconditioner",
     "pk": 10286,
     "uuid": "11846578-3bad-4494-95cc-b2b18bc23896",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1040,7 +1040,7 @@
     "pk": 10,
     "uuid": "01af68b1-8b79-4c61-901f-12d00aa1d3de",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1054,7 +1054,7 @@
     "pk": 12,
     "uuid": "5b2e2ec0-8206-41d0-8d16-18d4323affb0",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1068,7 +1068,7 @@
     "pk": 14,
     "uuid": "074c246c-dc31-49c0-876d-9820994b7b4c",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1082,7 +1082,7 @@
     "pk": 16,
     "uuid": "afb7208c-b9c9-4696-88ad-b5661deacd8a",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1096,14 +1096,14 @@
     "pk": 18,
     "uuid": "c8c5b56c-1ad4-4485-87d2-ec439624110a",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 19,
     "uuid": "db217c8f-4e77-4277-b807-1307303c4c3a",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1117,7 +1117,7 @@
     "pk": 25,
     "uuid": "00760d77-4494-4fc7-9862-50bc1f8be31b",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1131,7 +1131,7 @@
     "pk": 27,
     "uuid": "55dee9fe-9eb2-41a7-bce5-c2ceb23a54cf",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1145,14 +1145,14 @@
     "pk": 29,
     "uuid": "50b2c0e8-1aa7-49da-a819-861f5b2d9ec5",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 30,
     "uuid": "83b63c18-94f8-4237-a34d-34a54a122cc6",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on accepting secession, not on how fast it should happen."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1214,8 +1214,8 @@
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 42,
     "uuid": "c73ae64e-6fbc-4479-b8b8-737cdc518f67",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "The source question was retired, so the rule hid its owner from everyone."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1235,8 +1235,8 @@
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 45,
     "uuid": "ea539bc1-296c-4c69-86c3-a510b5bb77e3",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "The source question was retired, so the rule hid its owner from everyone."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
@@ -1250,14 +1250,14 @@
     "pk": 47,
     "uuid": "f7947c49-ba84-43e4-9c28-fc06ab7c0a1c",
     "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "reason": "Depends on the tobacco question; it used to depend on the alcohol one."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 48,
     "uuid": "866693d7-beae-4d0b-b9cb-59296e629258",
-    "active": true,
-    "reason": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+    "active": false,
+    "reason": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
   },
   {
     "model": "ideology.ideologyconditionerconditioner",

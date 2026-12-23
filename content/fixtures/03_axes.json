@@ -7417,13 +7417,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.185Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Dere->e14fd4",
       "name_en": null,
       "name_es": "Rule: Auto: Dere->e14fd4",
       "uuid": "839f4250-049b-4137-bb29-4119f8aabf05",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "The source question was retired, so the rule hid its owner from everyone."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 35
@@ -7443,13 +7443,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.190Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Dere->80d3bb",
       "name_en": null,
       "name_es": "Rule: Auto: Dere->80d3bb",
       "uuid": "d252d8bf-57e5-4205-a41c-9b5727c97a5c",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "The source question was retired, so the rule hid its owner from everyone."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 36
@@ -7542,18 +7542,18 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 68,
+      "conditioner": 55,
       "created": "2026-01-29T00:06:29.469Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.472Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Mona->aafefd",
       "name_en": null,
       "name_es": "Rule: Auto: Mona->aafefd",
       "uuid": "50f0184f-37e5-419f-aa91-5f6d265aa79c",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Only whoever prefers a republic has to decide when the monarch leaves."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 41
@@ -8047,13 +8047,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.763Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Impu->768cad",
       "name_en": null,
       "name_es": "Rule: Auto: Impu->768cad",
       "uuid": "82a0d2db-e70b-4f9c-90e9-e4989813d41a",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 95
@@ -8229,13 +8229,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.874Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Lega->275ff5",
       "name_en": null,
       "name_es": "Rule: Auto: Lega->275ff5",
       "uuid": "baa89d13-6a24-4bb5-9a53-d77c238cbde8",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 116
@@ -8255,13 +8255,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.879Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Lega->b7f550",
       "name_en": null,
       "name_es": "Rule: Auto: Lega->b7f550",
       "uuid": "abb242c3-62bf-4e86-9b56-a8af7beee7c4",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 117
@@ -8385,13 +8385,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.040Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Dere->68fc5a",
       "name_en": null,
       "name_es": "Rule: Auto: Dere->68fc5a",
       "uuid": "9834d497-4b2b-4b48-b708-88b481ff7544",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 143
@@ -8848,18 +8848,18 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 92,
+      "conditioner": 93,
       "created": "2026-01-29T00:06:30.398Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.401Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Inve->6003d0",
       "name_en": null,
       "name_es": "Rule: Auto: Inve->6003d0",
       "uuid": "6eab0e45-66c7-49ed-8536-b48d47863d1c",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Follow-up about public research: it depends on wanting public research, not private."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 203
@@ -8900,18 +8900,18 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 92,
+      "conditioner": 93,
       "created": "2026-01-29T00:06:30.409Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.412Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Inve->5dcc5a",
       "name_en": null,
       "name_es": "Rule: Auto: Inve->5dcc5a",
       "uuid": "7964bb04-ce15-464e-9b63-2bdb67eb1671",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Follow-up about public research: it depends on wanting public research, not private."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 205
@@ -8985,13 +8985,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.445Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Sala->e8a2e2",
       "name_en": null,
       "name_es": "Rule: Auto: Sala->e8a2e2",
       "uuid": "1ee4eb61-7800-49de-9f93-93cab79efd1c",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 210
@@ -9011,13 +9011,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.501Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Sala->1bc611",
       "name_en": null,
       "name_es": "Rule: Auto: Sala->1bc611",
       "uuid": "2caef35f-f0e5-4804-9b6b-51e02113d4ca",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 219
@@ -9063,13 +9063,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.549Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Cont->8f2110",
       "name_en": null,
       "name_es": "Rule: Auto: Cont->8f2110",
       "uuid": "68494175-493d-4dc1-b56a-ac4e3e26d475",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 227
@@ -9089,13 +9089,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.562Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Cont->6da6d1",
       "name_en": null,
       "name_es": "Rule: Auto: Cont->6da6d1",
       "uuid": "6ffaac61-9ffb-4366-b53f-1b251e15fb57",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 229
@@ -9167,13 +9167,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.589Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Dere->d6fb6d",
       "name_en": null,
       "name_es": "Rule: Auto: Dere->d6fb6d",
       "uuid": "96fa8e3b-7e3e-4576-879c-15c9edc9c9f2",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 234
@@ -9271,13 +9271,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.676Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Fron->e95319",
       "name_en": null,
       "name_es": "Rule: Auto: Fron->e95319",
       "uuid": "fd343622-c6c8-4ce5-84e6-414f8253ec78",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 249
@@ -9323,13 +9323,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.686Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Fron->6767e2",
       "name_en": null,
       "name_es": "Rule: Auto: Fron->6767e2",
       "uuid": "da0ab7ca-6faf-4b37-a7e1-3264036239c5",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 251
@@ -9401,13 +9401,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.745Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Dere->39f746",
       "name_en": null,
       "name_es": "Rule: Auto: Dere->39f746",
       "uuid": "1513f27d-6c47-4fd0-9dda-747d3e620c47",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 262
@@ -9583,13 +9583,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.887Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Auta->502d76",
       "name_en": null,
       "name_es": "Rule: Auto: Auta->502d76",
       "uuid": "e317d99a-c335-49a9-8661-b953b29ca26f",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 287
@@ -9609,13 +9609,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.914Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Cont->16a6bf",
       "name_en": null,
       "name_es": "Rule: Auto: Cont->16a6bf",
       "uuid": "467db328-8ab2-49ea-ad7d-9fbc9693f0e4",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 292
@@ -9713,13 +9713,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.941Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Demo->60cba1",
       "name_en": null,
       "name_es": "Rule: Auto: Demo->60cba1",
       "uuid": "a771c880-a2c3-48ff-a1af-2c8c9140fb0c",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 297
@@ -9739,13 +9739,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.948Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Conf->2e12cc",
       "name_en": null,
       "name_es": "Rule: Auto: Conf->2e12cc",
       "uuid": "c1a4da20-dfb9-4abc-8828-5a91346b2b61",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 298
@@ -9791,13 +9791,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.966Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Univ->3d3f8c",
       "name_en": null,
       "name_es": "Rule: Auto: Univ->3d3f8c",
       "uuid": "0e32aee5-c375-4beb-a391-a63249bcdc3a",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 301
@@ -9817,13 +9817,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.975Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Cult->92f1a3",
       "name_en": null,
       "name_es": "Rule: Auto: Cult->92f1a3",
       "uuid": "f41ac7c2-cb45-49c6-b252-5deda5f00a50",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 302
@@ -9921,13 +9921,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.098Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Cont->128726",
       "name_en": null,
       "name_es": "Rule: Auto: Cont->128726",
       "uuid": "c8876f06-4e1a-43d6-adb4-96dcb91de7cf",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 322
@@ -9999,13 +9999,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.139Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Proh->c368f0",
       "name_en": null,
       "name_es": "Rule: Auto: Proh->c368f0",
       "uuid": "ecd2c117-e7ca-459d-b5d3-d3c93f3f73b0",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 329
@@ -10077,13 +10077,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.172Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Dere->abf430",
       "name_en": null,
       "name_es": "Rule: Auto: Dere->abf430",
       "uuid": "f52a3886-113c-4b32-b003-f2335bbdafde",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 335
@@ -10103,13 +10103,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.178Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Auta->4952fd",
       "name_en": null,
       "name_es": "Rule: Auto: Auta->4952fd",
       "uuid": "eab0fbb5-e618-4491-9b74-d030d0b87465",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 336
@@ -10155,13 +10155,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.191Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Polí->95d193",
       "name_en": null,
       "name_es": "Rule: Auto: Polí->95d193",
       "uuid": "7a03964c-905a-472f-96fc-9d4a257d4513",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 338
@@ -10207,13 +10207,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.210Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Dere->c2fdf5",
       "name_en": null,
       "name_es": "Rule: Auto: Dere->c2fdf5",
       "uuid": "3b8d046d-119d-4ff6-a189-6017ba9e8dc9",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 341
@@ -10233,13 +10233,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:31.222Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: Auto: Sala->572ee8",
       "name_en": null,
       "name_es": "Rule: Auto: Sala->572ee8",
       "uuid": "2ed36302-38cb-4ba1-ba8b-af9ce40e1a7f",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 343
@@ -10924,13 +10924,13 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:30.880Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Rule: ¿Deberían ->d99767",
       "name_en": null,
       "name_es": "Rule: ¿Deberían ->d99767",
       "uuid": "11846578-3bad-4494-95cc-b2b18bc23896",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyaxisconditioner",
     "pk": 10286

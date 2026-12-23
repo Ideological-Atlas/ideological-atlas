@@ -1994,15 +1994,15 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_min_value": -20,
       "created": "2026-01-29T00:06:29.191Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Militarización",
-      "name_en": "Context: Militarization",
-      "name_es": "Contexto: Militarización",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Fuerzas Armadas",
+      "name_en": "Context: Armed Forces",
+      "name_es": "Contexto: Fuerzas Armadas",
       "source_axis": 64,
       "type": "axis_range",
       "uuid": "0dab8589-1d49-4e9a-81b8-055e8942f825"
@@ -2154,10 +2154,10 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.253Z",
-      "name": "Contexto: Secesión Pactada",
-      "name_en": "Context: Soft Secession",
-      "name_es": "Contexto: Secesión Pactada",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Secesión Inmediata",
+      "name_en": "Context: Immediate Secession",
+      "name_es": "Contexto: Secesión Inmediata",
       "source_axis": 78,
       "type": "axis_range",
       "uuid": "d13d45ec-34da-45e8-b4a2-24fda26f9845"
@@ -2210,16 +2210,16 @@
         "true",
         "false"
       ],
-      "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_max_value": 19,
+      "axis_min_value": -100,
       "created": "2026-01-29T00:06:29.398Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Idioma Único",
-      "name_en": "Context: Single Language",
-      "name_es": "Contexto: Idioma Único",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Clases en Otros Idiomas",
+      "name_en": "Context: Classes in Other Languages",
+      "name_es": "Contexto: Clases en Otros Idiomas",
       "source_axis": 211,
       "type": "axis_range",
       "uuid": "2afa2eb7-d13d-4d09-9344-70d17891ac68"
@@ -2241,16 +2241,16 @@
         "true",
         "false"
       ],
-      "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_max_value": 19,
+      "axis_min_value": -100,
       "created": "2026-01-29T00:06:29.405Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Libertad Horaria",
-      "name_en": "Context: Schedule Freedom",
-      "name_es": "Contexto: Libertad Horaria",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Jornada Limitada",
+      "name_en": "Context: Limited Working Hours",
+      "name_es": "Contexto: Jornada Limitada",
       "source_axis": 225,
       "type": "axis_range",
       "uuid": "82e92969-7297-4473-b848-22b7349d49bd"
@@ -2397,15 +2397,15 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_min_value": -20,
       "created": "2026-01-29T00:06:29.440Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Alcohol Libre",
-      "name_en": "Context: Free Alcohol",
-      "name_es": "Contexto: Alcohol Libre",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Alcohol Permitido",
+      "name_en": "Context: Alcohol Allowed",
+      "name_es": "Contexto: Alcohol Permitido",
       "source_axis": 141,
       "type": "axis_range",
       "uuid": "2985207b-29db-4aad-a17a-57809a3bc901"
@@ -2433,10 +2433,10 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.453Z",
-      "name": "Contexto: Listas Cerradas",
-      "name_en": "Context: Closed Lists",
-      "name_es": "Contexto: Listas Cerradas",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Listas Abiertas",
+      "name_en": "Context: Open Lists",
+      "name_es": "Contexto: Listas Abiertas",
       "source_axis": 268,
       "type": "axis_range",
       "uuid": "a42b23ec-0438-4a67-a778-c410b97fcfa6"
@@ -2495,10 +2495,10 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.468Z",
-      "name": "Contexto: Absolutismo",
-      "name_en": "Context: Absolutism",
-      "name_es": "Contexto: Absolutismo",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Monarquía Simbólica",
+      "name_en": "Context: Symbolic Monarchy",
+      "name_es": "Contexto: Monarquía Simbólica",
       "source_axis": 73,
       "type": "axis_range",
       "uuid": "f6991cf9-269a-4eb7-8c93-5d294adae528"
@@ -2521,12 +2521,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_min_value": -20,
       "created": "2026-01-29T00:06:29.489Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Contexto: Plurinacionalidad",
       "name_en": "Context: Plurinationality",
       "name_es": "Contexto: Plurinacionalidad",
@@ -2557,10 +2557,10 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.498Z",
-      "name": "Contexto: Delito de Secesión",
-      "name_en": "Context: Secession Crime",
-      "name_es": "Contexto: Delito de Secesión",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Secesión Permitida",
+      "name_en": "Context: Secession Allowed",
+      "name_es": "Contexto: Secesión Permitida",
       "source_axis": 77,
       "type": "axis_range",
       "uuid": "3571f645-8a77-41ae-a6d1-513f94c71e69"
@@ -2613,16 +2613,16 @@
         "true",
         "false"
       ],
-      "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_max_value": 19,
+      "axis_min_value": -100,
       "created": "2026-01-29T00:06:29.523Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Secularismo",
-      "name_en": "Context: Secularism",
-      "name_es": "Contexto: Secularismo",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Influencia Religiosa en el Gobierno",
+      "name_en": "Context: Religious Influence in Government",
+      "name_es": "Contexto: Influencia Religiosa en el Gobierno",
       "source_axis": 81,
       "type": "axis_range",
       "uuid": "9f67c1e8-d34b-4c8e-9b14-fce179269e6e"
@@ -2707,15 +2707,15 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_min_value": -20,
       "created": "2026-01-29T00:06:29.628Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Federalismo",
-      "name_en": "Context: Federalism",
-      "name_es": "Contexto: Federalismo",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Autonomía Territorial",
+      "name_en": "Context: Regional Autonomy",
+      "name_es": "Contexto: Autonomía Territorial",
       "source_axis": 75,
       "type": "axis_range",
       "uuid": "85c8eaa2-92f1-41ea-b0c6-6294b1acc4da"
@@ -2836,10 +2836,10 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.957Z",
-      "name": "Contexto: Secesión Permitida",
-      "name_en": "Context: Allowed Secession",
-      "name_es": "Contexto: Secesión Permitida",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Delito de Secesión",
+      "name_en": "Context: Secession as a Crime",
+      "name_es": "Contexto: Delito de Secesión",
       "source_axis": 77,
       "type": "axis_range",
       "uuid": "759a4796-bd8c-4c45-994d-0106f6fdc2fe"
@@ -2924,12 +2924,12 @@
         "false"
       ],
       "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_min_value": -20,
       "created": "2026-01-29T00:06:30.042Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Contexto: Policía Estatal",
       "name_en": "Context: State Police",
       "name_es": "Contexto: Policía Estatal",
@@ -3078,16 +3078,16 @@
         "true",
         "false"
       ],
-      "axis_max_value": -50,
+      "axis_max_value": 19,
       "axis_min_value": -100,
       "created": "2026-01-29T00:06:30.212Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Sanidad Socializada",
-      "name_en": "Context: Socialized Healthcare",
-      "name_es": "Contexto: Sanidad Socializada",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Sanidad Pública",
+      "name_en": "Context: Public Healthcare",
+      "name_es": "Contexto: Sanidad Pública",
       "source_axis": 183,
       "type": "axis_range",
       "uuid": "8062e360-2557-4eb0-bfab-e6da42a07053"
@@ -3233,16 +3233,16 @@
         "true",
         "false"
       ],
-      "axis_max_value": -50,
+      "axis_max_value": 19,
       "axis_min_value": -100,
       "created": "2026-01-29T00:06:30.418Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: I+D Estatal",
-      "name_en": "Context: State R&D",
-      "name_es": "Contexto: I+D Estatal",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Investigación Pública",
+      "name_en": "Context: Public Research",
+      "name_es": "Contexto: Investigación Pública",
       "source_axis": 212,
       "type": "axis_range",
       "uuid": "2792c148-5a2b-4748-96b5-bb1e4233c445"
@@ -3295,16 +3295,16 @@
         "true",
         "false"
       ],
-      "axis_max_value": 100,
-      "axis_min_value": 50,
+      "axis_max_value": 19,
+      "axis_min_value": -100,
       "created": "2026-01-29T00:06:30.439Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-09-14T00:00:00.000Z",
-      "name": "Contexto: Libertad Salarial",
-      "name_en": "Context: Wage Freedom",
-      "name_es": "Contexto: Libertad Salarial",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Salario Mínimo Legal",
+      "name_en": "Context: Statutory Minimum Wage",
+      "name_es": "Contexto: Salario Mínimo Legal",
       "source_axis": 102,
       "type": "axis_range",
       "uuid": "25157250-58c6-4925-84cf-fe211662d38d"
@@ -3903,6 +3903,37 @@
   },
   {
     "fields": {
+      "accepted_values": [
+        "true",
+        "false"
+      ],
+      "accepted_values_en": [
+        "true",
+        "false"
+      ],
+      "accepted_values_es": [
+        "true",
+        "false"
+      ],
+      "axis_max_value": 100,
+      "axis_min_value": -20,
+      "created": "2026-12-23T00:00:00.000Z",
+      "description": null,
+      "description_en": null,
+      "description_es": null,
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Contexto: Tabaco Permitido",
+      "name_en": "Context: Tobacco Allowed",
+      "name_es": "Contexto: Tabaco Permitido",
+      "source_axis": 142,
+      "type": "axis_range",
+      "uuid": "7c0f7a0e-5d0b-4c52-9a55-3c1f0f3f2c19"
+    },
+    "model": "ideology.ideologyconditioner",
+    "pk": 119
+  },
+  {
+    "fields": {
       "condition_values": [
         "true"
       ],
@@ -4118,19 +4149,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.255Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.258Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Cataluña",
       "name_en": "Rule: Soft Secession -> Catalan Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Cataluña",
       "target_conditioner": 20,
       "uuid": "01af68b1-8b79-4c61-901f-12d00aa1d3de",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 10
@@ -4170,19 +4201,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.265Z",
       "description": "Define el marco nacional al que se aplica esta ideología o conjunto de ideas. Selecciona 'Indiferente' para ideologías globalistas o internacionalistas.",
       "description_en": "Defines the national framework to which this ideology or set of ideas applies. Select 'Indifferent' for globalist or internationalist ideologies.",
       "description_es": "Define el marco nacional al que se aplica esta ideología o conjunto de ideas. Selecciona 'Indiferente' para ideologías globalistas o internacionalistas.",
-      "modified": "2026-01-29T00:06:29.268Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Contexto Nacional",
       "name_en": "National Context",
       "name_es": "Contexto Nacional",
       "target_conditioner": 21,
       "uuid": "5b2e2ec0-8206-41d0-8d16-18d4323affb0",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 12
@@ -4222,19 +4253,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.275Z",
       "description": "Especifica si la ideología se circunscribe a una comunidad autónoma concreta o si aplica al conjunto del estado (Indiferente).",
       "description_en": "Specifies if the ideology is circumscribed to a specific autonomous community or if it applies to the state as a whole (Indifferent).",
       "description_es": "Especifica si la ideología se circunscribe a una comunidad autónoma concreta o si aplica al conjunto del estado (Indiferente).",
-      "modified": "2026-01-29T00:06:29.278Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Contexto Regional (España)",
       "name_en": "Regional Context (Spain)",
       "name_es": "Contexto Regional (España)",
       "target_conditioner": 22,
       "uuid": "074c246c-dc31-49c0-876d-9820994b7b4c",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 14
@@ -4274,19 +4305,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.285Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.288Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Canarias",
       "name_en": "Rule: Soft Secession -> Canary Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Canarias",
       "target_conditioner": 23,
       "uuid": "afb7208c-b9c9-4696-88ad-b5661deacd8a",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 16
@@ -4326,19 +4357,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.294Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.297Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Baleares",
       "name_en": "Rule: Soft Secession -> Balearic Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Baleares",
       "target_conditioner": 24,
       "uuid": "c8c5b56c-1ad4-4485-87d2-ec439624110a",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 18
@@ -4352,19 +4383,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.300Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.302Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Madrid",
       "name_en": "Rule: Soft Secession -> Madrid Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Madrid",
       "target_conditioner": 25,
       "uuid": "db217c8f-4e77-4277-b807-1307303c4c3a",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 19
@@ -4404,19 +4435,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.326Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.329Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Escocia",
       "name_en": "Rule: Soft Secession -> Scottish Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Escocia",
       "target_conditioner": 26,
       "uuid": "00760d77-4494-4fc7-9862-50bc1f8be31b",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 25
@@ -4456,19 +4487,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.336Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.339Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Gales",
       "name_en": "Rule: Soft Secession -> Welsh Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Gales",
       "target_conditioner": 27,
       "uuid": "55dee9fe-9eb2-41a7-bce5-c2ceb23a54cf",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 27
@@ -4508,19 +4539,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.346Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.349Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Irlanda N.",
       "name_en": "Rule: Soft Secession -> N. Ireland Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Irlanda N.",
       "target_conditioner": 28,
       "uuid": "50b2c0e8-1aa7-49da-a819-861f5b2d9ec5",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 29
@@ -4534,19 +4565,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 57,
+      "conditioner": 70,
       "created": "2026-01-29T00:06:29.351Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.354Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Secesión Pactada -> Indep. Cornualles",
       "name_en": "Rule: Soft Secession -> Cornish Indep.",
       "name_es": "Regla: Secesión Pactada -> Indep. Cornualles",
       "target_conditioner": 29,
       "uuid": "83b63c18-94f8-4237-a34d-34a54a122cc6",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on accepting secession, not on how fast it should happen."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 30
@@ -4777,14 +4808,14 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.417Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Nacionalidad Restringida -> Tipo Nacionalidad",
       "name_en": "Rule: Restricted Citizenship -> Citizenship Type",
       "name_es": "Regla: Nacionalidad Restringida -> Tipo Nacionalidad",
       "target_conditioner": 40,
       "uuid": "c73ae64e-6fbc-4479-b8b8-737cdc518f67",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "The source question was retired, so the rule hid its owner from everyone."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 42
@@ -4855,14 +4886,14 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.438Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Sufragio Restringido -> Edad Voto",
       "name_en": "Rule: Restricted Suffrage -> Voting Age",
       "name_es": "Regla: Sufragio Restringido -> Edad Voto",
       "target_conditioner": 43,
       "uuid": "ea539bc1-296c-4c69-86c3-a510b5bb77e3",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "The source question was retired, so the rule hid its owner from everyone."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 45
@@ -4902,19 +4933,19 @@
       "condition_values_es": [
         "true"
       ],
-      "conditioner": 65,
+      "conditioner": 119,
       "created": "2026-01-29T00:06:29.448Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.451Z",
-      "name": "Regla: Alcohol Libre -> Edad Tabaco",
-      "name_en": "Rule: Free Alcohol -> Tobacco Age",
-      "name_es": "Regla: Alcohol Libre -> Edad Tabaco",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "Regla: Tabaco Permitido -> Edad Tabaco",
+      "name_en": "Rule: Tobacco Allowed -> Tobacco Age",
+      "name_es": "Regla: Tabaco Permitido -> Edad Tabaco",
       "target_conditioner": 45,
       "uuid": "f7947c49-ba84-43e4-9c28-fc06ab7c0a1c",
       "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "editorial_note": "Depends on the tobacco question; it used to depend on the alcohol one."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 47
@@ -4933,14 +4964,14 @@
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.458Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Listas Cerradas -> Abolición Partidos",
       "name_en": "Rule: Closed Lists -> Party Abolition",
       "name_es": "Regla: Listas Cerradas -> Abolición Partidos",
       "target_conditioner": 46,
       "uuid": "866693d7-beae-4d0b-b9cb-59296e629258",
-      "active": true,
-      "editorial_note": "Contextual applicability or an explicit institutional follow-up; not a score bonus."
+      "active": false,
+      "editorial_note": "Both ends of the question make sense whatever the answer to the source question; it is no longer a follow-up."
     },
     "model": "ideology.ideologyconditionerconditioner",
     "pk": 48
