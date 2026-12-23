@@ -7,6 +7,7 @@ import {
   checkVisibility,
   computeVirtualConditionerAnswers,
   mergeConditionerAnswers,
+  translateConditionerAnswers,
 } from '@/lib/domain/atlas-visibility';
 
 const axisRangeConditioner = (
@@ -51,6 +52,13 @@ describe('computeVirtualConditionerAnswers', () => {
     const computed = computeVirtualConditionerAnswers({ 'axis-economy': answer(0) }, [proMarket]);
 
     expect(computed['condpromarket']).toBe('false');
+  });
+
+  it('includes the end of the axis when the range starts there', () => {
+    const planning = axisRangeConditioner('cond-planning', 'axis-economy', -100, -50);
+
+    expect(computeVirtualConditionerAnswers({ 'axis-economy': answer(-100) }, [planning])['condplanning']).toBe('true');
+    expect(computeVirtualConditionerAnswers({ 'axis-economy': answer(-49) }, [planning])['condplanning']).toBe('false');
   });
 
   it('excludes the lower bound and includes the upper bound', () => {
@@ -130,5 +138,31 @@ describe('checkVisibility', () => {
 
     expect(checkVisibility([rule(proMonarchy)], answers)).toBe(false);
     expect(checkVisibility([rule(proRepublic)], answers)).toBe(false);
+  });
+});
+
+describe('translateConditionerAnswers', () => {
+  const country = {
+    uuid: 'cond-country',
+    name: 'Country',
+    type: TypeEnum.CATEGORICAL,
+    condition_rules: [],
+    source_axis_uuid: null,
+    accepted_values: ['France', 'Spain'],
+    accepted_values_translated: ['Francia', 'España'],
+  };
+
+  it('keeps matching the rules after a change of language', () => {
+    const translated = translateConditionerAnswers({ condcountry: 'España' }, [country]);
+
+    expect(translated).toEqual({ condcountry: 'Spain' });
+    expect(checkVisibility([rule(country, ['Spain'])], translated)).toBe(true);
+  });
+
+  it('leaves alone what it does not recognise', () => {
+    const answers = { condcountry: 'Spain', other: 'España' };
+
+    expect(translateConditionerAnswers(answers, [country])).toEqual(answers);
+    expect(translateConditionerAnswers({ condcountry: 'Portugal' }, [country])).toEqual({ condcountry: 'Portugal' });
   });
 });

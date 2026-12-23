@@ -90,7 +90,60 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         content.rules.append({"kind": "axis", "owner_uuid": "axis", "conditioner_uuid": "derived"})
         content.build_rule_indexes()
         answers["source"] = CalculationItem(type="axis", value=50)
-        self.assertEqual(active_axes(content, answers), set())
+        self.assertEqual(active_axes(content, answers), {"axis"})
+        self.assertEqual(active_axes(content, {}), set())
+
+    def test_rule_that_nobody_can_meet_does_not_hide_its_owner(self):
+        content = Content(
+            complexities={"level": {"uuid": "level"}},
+            sections={"section": {"complexity_uuid": "level"}},
+            axes={
+                "axis": {"section_uuid": "section"},
+                "retired": {"section_uuid": "section", "visible": False},
+            },
+            conditioners={
+                "derived": {"type": "axis_range", "source_axis_uuid": "retired"},
+                "hidden": {"type": "boolean", "visible": False},
+            },
+        )
+        for conditioner in ("derived", "hidden", "missing"):
+            with self.subTest(conditioner=conditioner):
+                content.rules = [
+                    {
+                        "kind": "axis",
+                        "owner_uuid": "axis",
+                        "conditioner_uuid": conditioner,
+                        "condition_values": ["true"],
+                    }
+                ]
+                content.build_rule_indexes()
+                self.assertEqual(active_axes(content, {}), {"axis"})
+
+    def test_range_from_the_end_of_the_axis_includes_that_end(self):
+        content = Content(
+            complexities={"level": {"uuid": "level"}},
+            sections={"section": {"complexity_uuid": "level"}},
+            axes={"axis": {"section_uuid": "section"}, "source": {"section_uuid": "section"}},
+            conditioners={
+                "derived": {
+                    "type": "axis_range",
+                    "source_axis_uuid": "source",
+                    "axis_min_value": -100,
+                    "axis_max_value": -50,
+                }
+            },
+            rules=[
+                {
+                    "kind": "axis",
+                    "owner_uuid": "axis",
+                    "conditioner_uuid": "derived",
+                    "condition_values": ["true"],
+                }
+            ],
+        )
+        for value, shown in ((-100, True), (-50, True), (-49, False)):
+            answers = {"source": CalculationItem(type="axis", value=value)}
+            self.assertEqual("axis" in active_axes(content, answers), shown, value)
 
     def setUp(self):
         self.content = Content(
@@ -177,8 +230,9 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         data["positions"] = [p for p in data["positions"] if p["axis_uuid"] != "a4"]
         self.answers["a5"] = CalculationItem(type="axis", is_indifferent=True)
         self.answers.pop("a6")
+        self.content.conditioners["unanswered"] = {"type": "categorical"}
         self.content.rules = [
-            {"kind": "axis", "owner_uuid": "a7", "conditioner_uuid": "unknown-context"}
+            {"kind": "axis", "owner_uuid": "a7", "conditioner_uuid": "unanswered"}
         ]
         self.content.build_rule_indexes()
         self.content.axes["a9"]["visible"] = False

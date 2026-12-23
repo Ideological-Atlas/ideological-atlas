@@ -469,6 +469,39 @@ class ImportContentTestCase(BaseTestCase):
         self.assertEqual(len(content.axes), 2)
         self.assertEqual(len(content.rules), 3)
 
+    def test_what_the_fixtures_drop_is_switched_off_but_not_what_the_panel_added(self) -> None:
+        from app.cli.import_content import main
+        from app.repositories import content as content_repo
+        from app.services.content_cache import get_content
+
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            self._write_fixtures(directory)
+            arguments = ["--fixtures", tmp, "--media", tmp, "--skip-media"]
+            self.assertEqual(main(arguments), 0)
+            added = content_repo.put_rule(
+                "axis",
+                AXIS_UUID.replace("-", ""),
+                CONDITIONER_UUID.replace("-", ""),
+                {"name": "Del panel", "condition_values": ["true"]},
+            )
+
+            path = directory / "03_axes.json"
+            rows = json.loads(path.read_text())
+            dropped = {
+                row["fields"]["uuid"].replace("-", "")
+                for row in rows
+                if row["model"] == "ideology.ideologyaxisconditioner"
+            }
+            self.assertTrue(dropped)
+            kept = [row for row in rows if row["model"] != "ideology.ideologyaxisconditioner"]
+            path.write_text(json.dumps(kept))
+            self.assertEqual(main(arguments), 0)
+
+        active = {rule["uuid"]: rule.get("active", True) for rule in get_content(True).rules}
+        self.assertTrue(active[added["uuid"]])
+        self.assertEqual({active[uuid] for uuid in dropped}, {False})
+
     def test_module_entrypoint_dispatches_import_content(self) -> None:
         from app.cli.__main__ import main as cli_main
         from app.services.content_cache import get_content

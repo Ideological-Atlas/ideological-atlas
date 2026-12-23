@@ -33,6 +33,8 @@ export const parseRules = (rules: string | unknown[] | undefined | null): Condit
   return [];
 };
 
+const AXIS_START = -100;
+
 const normalizeAnswers = <T>(answers: Record<string, T>): Record<string, T> => {
   const normalized: Record<string, T> = {};
   Object.entries(answers).forEach(([key, value]) => {
@@ -44,7 +46,8 @@ const normalizeAnswers = <T>(answers: Record<string, T>): Record<string, T> => {
 /**
  * Resolves the value of every `axis_range` conditioner from the user's axis answers.
  *
- * A derived context is active when `axis_min_value < value <= axis_max_value`.
+ * A derived context is active when `axis_min_value < value <= axis_max_value`. A range that
+ * starts at the end of the axis includes that end: -100 is the strongest answer, not a gap.
  * Marking the source axis as indifferent leaves the context inactive: the user has
  * not taken a side, so the follow-up questions that depend on it must not appear.
  */
@@ -62,7 +65,8 @@ export const computeVirtualConditionerAnswers = (
     let result = 'false';
 
     if (axisAnswer && !axisAnswer.is_indifferent && axisAnswer.value !== null) {
-      const min = conditioner.axis_min_value ?? -Infinity;
+      const lower = conditioner.axis_min_value ?? AXIS_START;
+      const min = lower <= AXIS_START ? -Infinity : lower;
       const max = conditioner.axis_max_value ?? Infinity;
       if (axisAnswer.value > min && axisAnswer.value <= max) {
         result = 'true';
@@ -86,6 +90,27 @@ export const mergeConditionerAnswers = (
   ...normalizeAnswers(conditionerAnswers),
   ...virtualAnswers,
 });
+
+/**
+ * Rewrites the stored answers in the language of the loaded questionnaire. They are kept as the
+ * visitor read them, so after a change of language no rule would recognise them and the answers
+ * that depend on them would be removed.
+ */
+export const translateConditionerAnswers = (
+  answers: AnswersByConditioner,
+  conditioners: (IdeologyConditioner & { accepted_values_translated?: string[] | null })[],
+): AnswersByConditioner => {
+  const byUuid = new Map(conditioners.map(item => [normalizeUuid(item.uuid), item]));
+  return Object.fromEntries(
+    Object.entries(answers).map(([uuid, answer]) => {
+      const item = byUuid.get(normalizeUuid(uuid));
+      const values = item?.accepted_values ?? [];
+      if (values.includes(answer)) return [uuid, answer];
+      const position = item?.accepted_values_translated?.indexOf(answer) ?? -1;
+      return [uuid, values[position] ?? answer];
+    }),
+  );
+};
 
 export const checkVisibility = (
   rulesInput: string | ConditionRule[] | undefined | null,

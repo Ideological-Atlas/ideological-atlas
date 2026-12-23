@@ -37,6 +37,7 @@ def private_response(response: Response) -> None:
 @router.get(
     "/api/structure/bootstrap/",
     response_model=StructureBootstrap,
+    response_model_exclude_unset=True,
     operation_id="structureBootstrap",
 )
 def structure_bootstrap(

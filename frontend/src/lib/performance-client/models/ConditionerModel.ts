@@ -9,6 +9,10 @@ export type ConditionerModel = {
   description?: string | null;
   type: string;
   accepted_values?: Array<string> | null;
+  /**
+   * The accepted values in the other language, in the same order.
+   */
+  accepted_values_translated?: Array<string> | null;
   condition_rules?: Array<ConditionerRuleModel>;
   source_axis_uuid?: string | null;
   /**

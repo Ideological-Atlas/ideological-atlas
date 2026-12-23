@@ -3,6 +3,8 @@
 from app.services.calculation import CalculationItem
 from app.services.content_cache import Content
 
+AXIS_START = -100
+
 
 def active_axes(content: Content, answers: dict[str, CalculationItem]) -> set[str]:
     context = {
@@ -20,7 +22,8 @@ def active_axes(content: Content, answers: dict[str, CalculationItem]) -> set[st
             answer
             and answer.value is not None
             and not answer.is_indifferent
-            and (minimum is None or answer.value > minimum)
+            # A range that starts at the end of the axis includes that end.
+            and (minimum is None or minimum <= AXIS_START or answer.value > minimum)
             and (maximum is None or answer.value <= maximum)
         )
         context[uuid] = str(enabled).lower()

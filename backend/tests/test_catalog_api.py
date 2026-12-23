@@ -91,6 +91,32 @@ class StructureApiTestCase(BaseTestCase):
 
         self.assertEqual(serialized["condition_values"], ["true"])
 
+    def test_rule_values_are_written_in_the_language_of_the_options(self) -> None:
+        from app.services.content_cache import Content
+        from app.services.serializers import serialize_rule
+
+        content = Content(
+            conditioners={
+                "country": {
+                    "uuid": "country",
+                    "name_es": "País",
+                    "type": "categorical",
+                    "accepted_values_es": ["Francia", "España"],
+                    "accepted_values_en": ["France", "Spain"],
+                }
+            }
+        )
+        rule = {
+            "uuid": "rule",
+            "conditioner_uuid": "country",
+            "condition_values_es": ["España"],
+            "condition_values_en": ["España"],
+        }
+        for language, expected in (("es", "España"), ("en", "Spain")):
+            serialized = serialize_rule(rule, language, content)
+            self.assertEqual(serialized["condition_values"], [expected])
+            self.assertIn(expected, serialized["conditioner"]["accepted_values"])
+
     def test_list_conditioners_by_complexity(self) -> None:
         response = self.api().get(f"/api/structure/conditioners/{COMPLEXITY_UUID}/aggregated/")
 

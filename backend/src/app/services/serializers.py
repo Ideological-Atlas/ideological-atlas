@@ -72,6 +72,9 @@ def serialize_conditioner(
 
     if item.get("type") != "axis_range":
         payload["accepted_values"] = localized(item, "accepted_values", language) or []
+        other = localized(item, "accepted_values", "en" if language == "es" else "es") or []
+        if depth == 0 and other != payload["accepted_values"]:
+            payload["accepted_values_translated"] = other
 
     if depth < MAX_RULE_DEPTH:
         payload["condition_rules"] = [
@@ -80,6 +83,16 @@ def serialize_conditioner(
         ]
 
     return payload
+
+
+def rule_values(rule: dict[str, Any], language: str, content: Content) -> list[Any]:
+    """Accepted values written as the visitor sees them.
+
+    Most rules only store the Spanish ones, and the client compares them with the answer.
+    """
+    values = localized(rule, "condition_values", language) or []
+    uuid = rule.get("conditioner_uuid", "")
+    return [content.answer_in(uuid, value, language) for value in values]
 
 
 def serialize_rule(
@@ -100,7 +113,7 @@ def serialize_rule(
     # Derived contexts still have an explicit truth value. The client computes
     # that value from the source axis and must compare it with the rule instead
     # of treating an omitted value as an unconditional dependency.
-    payload["condition_values"] = localized(rule, "condition_values", language) or []
+    payload["condition_values"] = rule_values(rule, language, content)
 
     return payload
 
@@ -151,7 +164,7 @@ def serialize_rule_row(rule: dict[str, Any], language: str, content: Content) ->
         "owner_context": owner_context,
         "conditioner_uuid": rule.get("conditioner_uuid"),
         "conditioner_name": localized(conditioner, "name", language),
-        "condition_values": localized(rule, "condition_values", language) or [],
+        "condition_values": rule_values(rule, language, content),
         "created": rule.get("created"),
         "modified": rule.get("modified"),
     }

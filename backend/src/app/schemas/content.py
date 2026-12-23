@@ -52,6 +52,10 @@ class ConditionerModel(BaseModel):
     description: str | None = None
     type: str
     accepted_values: list[str] | None = None
+    accepted_values_translated: list[str] | None = Field(
+        default=None,
+        description="The accepted values in the other language, in the same order.",
+    )
     condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
     source_axis_uuid: str | None = None
     axis_min_value: int | None = Field(

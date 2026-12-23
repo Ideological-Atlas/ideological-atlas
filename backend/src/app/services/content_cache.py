@@ -154,6 +154,19 @@ class Content:
     def __post_init__(self) -> None:
         self.build_rule_indexes()
 
+    def can_be_met(self, rule: dict[str, Any]) -> bool:
+        """Whether somebody can still answer what the rule depends on.
+
+        A rule on a retired question or context would hide its owner from everyone.
+        """
+        conditioner = self.conditioners.get(rule.get("conditioner_uuid", ""))
+        if not conditioner or not conditioner.get("visible", True):
+            return False
+        if conditioner.get("type") != "axis_range":
+            return True
+        source = self.axes.get(conditioner.get("source_axis_uuid") or "")
+        return bool(source and source.get("visible", True))
+
     def build_rule_indexes(self) -> None:
         self.section_rules = {}
         self.axis_rules = {}
@@ -161,7 +174,7 @@ class Content:
         self.conditioner_target_rules = {}
 
         for rule in self.rules:
-            if not rule.get("active", True):
+            if not rule.get("active", True) or not self.can_be_met(rule):
                 continue
             kind = rule.get("kind")
             if kind == "section":
@@ -241,14 +254,14 @@ class Content:
         complexities = conditioner.get("complexity_uuids") or []
         return complexities[0] if complexities else None
 
-    def compute_conditioner_complexities(self, conditioner_uuid: str) -> list[str]:
+    def compute_conditioner_complexities(
+        self, conditioner_uuid: str, seen_uuids: frozenset[str] = frozenset()
+    ) -> list[str]:
         section_complexities: list[str] = []
         axis_complexities: list[str] = []
 
-        for entry in self.rules:
-            if entry.get("conditioner_uuid") != conditioner_uuid:
-                continue
-
+        own = [entry for entry in self.rules if entry.get("conditioner_uuid") == conditioner_uuid]
+        for entry in [entry for entry in own if entry.get("active", True)] or own:
             if entry.get("kind") == "section":
                 section = self.sections.get(entry["owner_uuid"])
                 if section and section.get("complexity_uuid"):
@@ -270,6 +283,18 @@ class Content:
                 source_complexities.append(complexity_uuid)
 
         ordered = section_complexities or axis_complexities or source_complexities
+        if not ordered:
+            # A context question that gates nothing belongs with the ones it followed,
+            # even when that rule is no longer active.
+            seen_uuids = seen_uuids | {conditioner_uuid}
+            for entry in self.rules:
+                parent = entry.get("conditioner_uuid", "")
+                if (
+                    entry.get("kind") == "conditioner"
+                    and entry.get("owner_uuid") == conditioner_uuid
+                    and parent not in seen_uuids
+                ):
+                    ordered += self.compute_conditioner_complexities(parent, seen_uuids)
         seen: list[str] = []
         for value in ordered:
             if value not in seen:

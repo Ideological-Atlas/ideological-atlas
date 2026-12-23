@@ -103,6 +103,16 @@ def load_fixture(directory: Path, key: str) -> list[dict[str, Any]]:
     return payload if isinstance(payload, list) else []
 
 
+# How each kind of the questionnaire is switched off without deleting it.
+RETIRED_FLAG = {
+    "CONTENT#AXIS": "visible",
+    "CONTENT#CONDITIONER": "visible",
+    "CONTENT#RULE": "active",
+}
+# The panel dates what it creates; everything older came from a previous version of the fixtures.
+PANEL_START = "2026-09-13"
+
+
 class Importer:
     def __init__(
         self, fixtures_dir: Path, media_dir: Path, bucket: str | None, skip_media: bool
@@ -113,8 +123,11 @@ class Importer:
         self.skip_media = skip_media
         self.items: list[dict[str, Any]] = []
         self.counters: dict[str, int] = {}
+        self.questionnaire: set[tuple[str, str]] = set()
 
     def add(self, item: dict[str, Any]) -> None:
+        if item.get("gsi1pk") in RETIRED_FLAG:
+            self.questionnaire.add((item["pk"], item["sk"]))
         self.items.append(item)
         if len(self.items) >= 200:
             self.flush()
@@ -216,10 +229,27 @@ class Importer:
         self._import_justifications()
 
         self.flush()
+        self._retire_missing()
         from app.repositories.content import bump_version
 
         bump_version()
         return self.counters
+
+    def _retire_missing(self) -> None:
+        """Switch off the imported questions, contexts and rules that the fixtures dropped.
+
+        They stay stored, with the answers that point to them. What the panel created has no
+        fixture either, and is told apart by its date: the import keeps the one of the fixture.
+        """
+        for partition, flag in RETIRED_FLAG.items():
+            for row in table().query_all(pk=partition, index_name="GSI1"):
+                if (row["pk"], row["sk"]) in self.questionnaire or not row.get(flag, True):
+                    continue
+                if str(row.get("created") or "") >= PANEL_START:
+                    logger.warning("Not in the fixtures, left as it is: %s", row["pk"])
+                    continue
+                table().update(row["pk"], row["sk"], {flag: False})
+                self.bump("retired")
 
     def _drop_old_justifications(self, profile: dict[str, Any]) -> None:
         """Delete the sections that the fixture no longer explains.

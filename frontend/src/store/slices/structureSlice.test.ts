@@ -97,3 +97,24 @@ it('does not extend freshness when reusing a cached bootstrap', async () => {
   await state.getState().fetchAllData();
   expect(PerformanceService.structureBootstrap).toHaveBeenCalledTimes(2);
 });
+
+it('rewrites the stored context answers in the language that loads', async () => {
+  const state = store();
+  state.setState({ conditionerAnswers: { country: 'Spain' } });
+  vi.mocked(PerformanceService.structureBootstrap).mockResolvedValue({
+    ...bootstrap,
+    conditioners: {
+      level: [
+        {
+          uuid: 'country',
+          name: 'País',
+          type: 'categorical',
+          accepted_values: ['España'],
+          accepted_values_translated: ['Spain'],
+        },
+      ],
+    },
+  });
+  await state.getState().fetchAllData();
+  expect(state.getState().conditionerAnswers).toEqual({ country: 'España' });
+});

@@ -7,6 +7,7 @@ import { PerformanceService } from '@/lib/performance-client/services/Performanc
 import { cachedRead, READ_CACHE_MS } from '@/lib/read-cache';
 import { requestScope } from '@/lib/catalog';
 import { getApiLocale } from '@/lib/api-config';
+import { translateConditionerAnswers } from '@/lib/domain/atlas-visibility';
 import type { ConditionerModel } from '@/lib/performance-client/models/ConditionerModel';
 import type { ConditionerRuleModel } from '@/lib/performance-client/models/ConditionerRuleModel';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
@@ -154,6 +155,8 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
           );
           loadedScope = scope;
           loadedAt = bootstrap.fetchedAt;
+          const inThisLanguage = (answers: Record<string, string>) =>
+            translateConditionerAnswers(answers, Object.values(conditioners).flat());
           set(state => ({
             complexities: data.complexities,
             sections,
@@ -163,6 +166,7 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
             isInitialized: true,
             isAnswersInitialized: Boolean(personal),
             answersError: Boolean(account) && !personal,
+            conditionerAnswers: inThisLanguage(state.conditionerAnswers),
             ...(personal
               ? {
                   answers: overlayPending(
@@ -170,10 +174,12 @@ export const createStructureSlice: StateCreator<AtlasStore, [], [], StructureSli
                     state.answers,
                     state.pending.axis,
                   ),
-                  conditionerAnswers: overlayPending(
-                    mergePending(personal.initial.conditionerAnswers, state.conditionerAnswers, remoteConditioners),
-                    state.conditionerAnswers,
-                    state.pending.conditioners,
+                  conditionerAnswers: inThisLanguage(
+                    overlayPending(
+                      mergePending(personal.initial.conditionerAnswers, state.conditionerAnswers, remoteConditioners),
+                      state.conditionerAnswers,
+                      state.pending.conditioners,
+                    ),
                   ),
                 }
               : {}),
