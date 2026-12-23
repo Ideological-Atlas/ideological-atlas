@@ -345,7 +345,7 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "contact": "Contact",
-    "copyright": "All rights reserved.",
+    "copyright": "Open source under the MIT License.",
     "main": "Footer links",
     "political_test": "Political test",
     "index": "A–Z index",
@@ -615,8 +615,8 @@
         "Identity theft."
       ],
       "license_title": "Code and content",
-      "license_desc": "The website’s code is not public. Third-party texts and images keep their authorship and licence, shown on each entry.",
-      "license_quote": "If you would like to reuse something, write to us."
+      "license_desc": "The code and our own content are open under the MIT License: anyone can use, change and share them. Third-party texts and images keep their authorship and licence, shown on each entry.",
+      "license_quote": "If you are unsure how to reuse something, write to us."
     },
     "accounts": {
       "title": "Account Management",
@@ -797,9 +797,9 @@
     },
     "contribute": {
       "title": "Take part in the Atlas",
-      "subtitle": "The project welcomes collaborators. Tell us how you would like to help.",
+      "subtitle": "The Atlas is open source. Suggest changes on GitHub, or write to us and tell us how you would like to help.",
       "role_dev": "Development",
-      "role_dev_desc": "React, Next.js, Django, and system optimization.",
+      "role_dev_desc": "React, Next.js, FastAPI, and system optimization.",
       "role_research": "Research",
       "role_research_desc": "Validation of ideological axes and definitions.",
       "role_design": "Design",
@@ -810,7 +810,8 @@
       "role_data_desc": "Statistical analysis and affinity models.",
       "role_translate": "Translation",
       "role_translate_desc": "Making the Atlas accessible to everyone.",
-      "button": "Write to us"
+      "button": "Write to us",
+      "code_button": "View on GitHub"
     },
     "seo_description": "Why Ideological Atlas exists and how it calculates the affinity between your answers and each ideology, axis by axis and level by level."
   },
@@ -830,7 +831,12 @@
     "donate_button": "Buy us a book",
     "donate_note": "Opens Buy Me a Coffee in a new tab.",
     "qr_alt": "QR code that opens the donation page",
-    "seo_description": "Ideological Atlas is free and has no advertising. See what donations pay for and how you can help keep it running."
+    "open_source_title": "You can also help on GitHub",
+    "open_source_desc": "Ideological Atlas is an open source project. If you have found a mistake, miss something or want to improve an entry, open an issue. If you would rather make the change yourself, send a pull request: we look at every suggestion.",
+    "open_source_issue": "Open an issue",
+    "open_source_code": "View the code",
+    "open_source_note": "Opens GitHub in a new tab. You need a free account to take part.",
+    "seo_description": "Ideological Atlas is free and has no advertising. See how to help with a donation, or with ideas and code on GitHub."
   },
   "Onboarding": {
     "tour": {

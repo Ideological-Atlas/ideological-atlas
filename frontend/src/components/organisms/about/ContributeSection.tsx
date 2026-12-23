@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { button } from '@/components/atoms/button-variants';
-import { SUPPORT_EMAIL } from '@/lib/brand';
+import { REPOSITORY_URL, SUPPORT_EMAIL } from '@/lib/brand';
 import { InfoGrid } from '@/components/molecules/InfoGrid';
 
 export function ContributeSection() {
@@ -30,15 +30,28 @@ export function ContributeSection() {
 
         <InfoGrid items={contributeItems} className="mb-10" />
 
-        <a
-          href={`mailto:${SUPPORT_EMAIL}`}
-          className={button({ variant: 'secondary', size: 'lg', className: 'gap-2 shadow-lg' })}
-        >
-          <span aria-hidden="true" className="material-symbols-outlined">
-            mail
-          </span>
-          {t('contribute.button')}
-        </a>
+        <div className="flex flex-wrap justify-center gap-3">
+          <a
+            href={REPOSITORY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={button({ variant: 'secondary', size: 'lg', className: 'gap-2 shadow-lg' })}
+          >
+            <span aria-hidden="true" className="material-symbols-outlined">
+              code
+            </span>
+            {t('contribute.code_button')}
+          </a>
+          <a
+            href={`mailto:${SUPPORT_EMAIL}`}
+            className={button({ variant: 'secondary', size: 'lg', className: 'gap-2 shadow-lg' })}
+          >
+            <span aria-hidden="true" className="material-symbols-outlined">
+              mail
+            </span>
+            {t('contribute.button')}
+          </a>
+        </div>
       </div>
     </section>
   );

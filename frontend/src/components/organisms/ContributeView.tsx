@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { button } from '@/components/atoms/button-variants';
-import { DONATION_URL } from '@/lib/brand';
+import { DONATION_URL, REPOSITORY_URL } from '@/lib/brand';
 
 const COSTS = [
   { id: 'servers', icon: 'dns' },
@@ -57,6 +57,36 @@ export function ContributeView() {
           <p className="text-primary text-sm font-medium">{t('thank_you')}</p>
         </section>
       </div>
+
+      <section
+        id="open-source"
+        className="bg-card border-border mt-8 flex scroll-mt-24 flex-col items-center gap-4 rounded-2xl border p-6 text-center md:p-8"
+      >
+        <span aria-hidden="true" className="material-symbols-outlined text-primary text-4xl">
+          code
+        </span>
+        <h2 className="text-2xl font-bold">{t('open_source_title')}</h2>
+        <p className="text-muted-foreground max-w-2xl leading-relaxed">{t('open_source_desc')}</p>
+        <div className="flex flex-wrap justify-center gap-3">
+          <a
+            href={`${REPOSITORY_URL}/issues`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={button({ size: 'lg' })}
+          >
+            {t('open_source_issue')}
+          </a>
+          <a
+            href={REPOSITORY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={button({ variant: 'secondary', size: 'lg' })}
+          >
+            {t('open_source_code')}
+          </a>
+        </div>
+        <p className="text-muted-foreground text-sm">{t('open_source_note')}</p>
+      </section>
     </div>
   );
 }

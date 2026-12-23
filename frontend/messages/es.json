@@ -345,7 +345,7 @@
     "privacy": "Privacidad",
     "terms": "Términos",
     "contact": "Contacto",
-    "copyright": "Todos los derechos reservados.",
+    "copyright": "Código abierto con licencia MIT.",
     "main": "Enlaces del pie",
     "political_test": "Test político",
     "index": "Índice A–Z",
@@ -615,8 +615,8 @@
         "Suplantación de identidad."
       ],
       "license_title": "Código y contenidos",
-      "license_desc": "El código de la web no es público. Los textos y las imágenes de terceros conservan su autoría y su licencia, indicadas en cada ficha.",
-      "license_quote": "Si quieres reutilizar algo, escríbenos."
+      "license_desc": "El código y los contenidos propios son abiertos, con licencia MIT: cualquiera puede usarlos, modificarlos y compartirlos. Los textos y las imágenes de terceros conservan su autoría y su licencia, indicadas en cada ficha.",
+      "license_quote": "Si tienes dudas sobre cómo reutilizar algo, escríbenos."
     },
     "accounts": {
       "title": "Gestión de Cuentas",
@@ -797,9 +797,9 @@
     },
     "contribute": {
       "title": "Participa en el Atlas",
-      "subtitle": "El proyecto está abierto a la colaboración. Cuéntanos en qué te gustaría ayudar.",
+      "subtitle": "El Atlas es de código abierto. Propón cambios en GitHub o escríbenos y cuéntanos en qué te gustaría ayudar.",
       "role_dev": "Desarrollo",
-      "role_dev_desc": "React, Next.js, Django y optimización de sistemas.",
+      "role_dev_desc": "React, Next.js, FastAPI y optimización de sistemas.",
       "role_research": "Investigación",
       "role_research_desc": "Validación de ejes ideológicos y definiciones.",
       "role_design": "Diseño",
@@ -810,7 +810,8 @@
       "role_data_desc": "Análisis estadístico y modelos de afinidad.",
       "role_translate": "Traducción",
       "role_translate_desc": "Haciendo el Atlas accesible a todo el mundo.",
-      "button": "Escríbenos"
+      "button": "Escríbenos",
+      "code_button": "Ver en GitHub"
     },
     "seo_description": "Por qué existe Atlas Ideológico y cómo calcula la afinidad entre tus respuestas y cada ideología, eje por eje y nivel por nivel."
   },
@@ -830,7 +831,12 @@
     "donate_button": "Invítanos a un libro",
     "donate_note": "Se abre en Buy Me a Coffee, en una pestaña nueva.",
     "qr_alt": "Código QR que abre la página de donaciones",
-    "seo_description": "Atlas Ideológico es gratuito y no tiene publicidad. Descubre a qué se destinan las donaciones y cómo puedes ayudar a mantenerlo."
+    "open_source_title": "También puedes colaborar en GitHub",
+    "open_source_desc": "Atlas Ideológico es un proyecto de código abierto. Si has visto un error, echas algo en falta o quieres mejorar una ficha, abre una issue. Y si prefieres proponer el cambio tú, envía una pull request: revisamos todas las sugerencias.",
+    "open_source_issue": "Abrir una issue",
+    "open_source_code": "Ver el código",
+    "open_source_note": "Se abre en GitHub, en una pestaña nueva. Hace falta una cuenta gratuita para participar.",
+    "seo_description": "Atlas Ideológico es gratuito y no tiene publicidad. Descubre cómo ayudar con una donación o con ideas y código en GitHub."
   },
   "Onboarding": {
     "tour": {

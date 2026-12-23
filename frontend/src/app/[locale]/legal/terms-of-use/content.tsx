@@ -38,7 +38,7 @@ export default function TermsOfUsePage() {
             <LegalPageHeader
               title={t('title')}
               subtitle={t('subtitle')}
-              lastUpdated={`${t('last_updated')}: 2026-12-22`}
+              lastUpdated={`${t('last_updated')}: 2026-12-23`}
               version={t('version')}
             />
 
