@@ -205,3 +205,10 @@ schema has no duplicate `operationId` values.
 The atlas uses a single structure request and batched affinity summaries. See
 [performance changes and measured results](docs/performance.md) for cache limits, API contracts,
 local benchmarks and deployment verification.
+
+## License
+
+The code and the project's own content are released under the [MIT License](LICENSE): anybody can use,
+change and share them. Photographs, logos, quotations and documents from third parties are not covered
+by it. They keep their own licenses and rights, recorded for the images in
+`content/fixtures/media-manifest.json`.
