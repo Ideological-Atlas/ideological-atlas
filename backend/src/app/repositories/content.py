@@ -664,7 +664,7 @@ def map_ideology_for_calculation(ideology_uuid: str, content: Content) -> dict[s
 
 
 def _map_ideology_for_calculation(ideology_uuid: str, content: Content) -> dict[str, Any]:
-    from app.services.calculation import format_mapped_item
+    from app.services.calculation import format_mapped_item, is_indifferent_answer
 
     mapped: dict[str, Any] = {}
 
@@ -695,13 +695,6 @@ def _map_ideology_for_calculation(ideology_uuid: str, content: Content) -> dict[
         )
 
     return mapped
-
-
-def is_indifferent_answer(answer: str | None) -> bool:
-    terms = {"indifferent", "indiferente", "indifférent"}
-    if not answer:
-        return False
-    return answer.strip().lower() in terms
 
 
 def _refresh_definition_count(ideology_uuid: str) -> None:

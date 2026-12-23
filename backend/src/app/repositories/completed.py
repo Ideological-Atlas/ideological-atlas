@@ -13,7 +13,11 @@ from app.db.keys import (
     normalize_uuid,
 )
 from app.repositories import answers as answers_repo
-from app.services.calculation import CalculationItem, format_mapped_item
+from app.services.calculation import (
+    CalculationItem,
+    format_mapped_item,
+    is_indifferent_answer,
+)
 from app.services.content_cache import Content, get_content
 
 
@@ -179,7 +183,7 @@ def map_answers_for_calculation(
             item_type="conditioner",
             value=content.canonical_answer(conditioner_uuid, value),
             complexity_uuid=content.conditioner_inferred_complexity(conditioner_uuid),
-            is_indifferent=answers_repo.is_indifferent_answer(value),
+            is_indifferent=is_indifferent_answer(value),
         )
 
     return mapped

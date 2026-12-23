@@ -30,6 +30,7 @@ const byName = (a: AdminRow, b: AdminRow) => String(a.name).localeCompare(String
 function RuleForm({ row, onClose, onSaved }: { row?: RuleRow; onClose: () => void; onSaved: () => void }) {
   const t = useTranslations('Admin');
   const tCommon = useTranslations('Common');
+  const atlas = useTranslations('Atlas');
   const labels = useAdminLabels();
   const errorText = useAdminErrorText();
   const [draft, setDraft] = useState<RuleDraft>({
@@ -58,7 +59,10 @@ function RuleForm({ row, onClose, onSaved }: { row?: RuleRow; onClose: () => voi
   }, []);
 
   const targets = options?.[RULE_KINDS.find(kind => kind.value === draft.kind)!.resource] ?? [];
-  const accepted = possibleValues(options?.conditioners.find(item => item.uuid === draft.trigger));
+  const accepted = possibleValues(
+    options?.conditioners.find(item => item.uuid === draft.trigger),
+    atlas('indifferent_status'),
+  );
   const change = (part: Partial<RuleDraft>) => setDraft(current => ({ ...current, ...part }));
 
   const save = async (event: React.FormEvent) => {

@@ -15,6 +15,8 @@ it('dirige cada regla a quien se hace visible', () => {
 
 it('ofrece las respuestas de cada condicionante', () => {
   expect(possibleValues({ type: 'axis_range' })).toEqual(['true', 'false']);
-  expect(possibleValues({ type: 'categorical', accepted_values: ['A', 'B'] })).toEqual(['A', 'B']);
+  expect(possibleValues({ type: 'categorical', accepted_values: ['A', 'B'] })).toEqual(['A', 'B', 'Indiferente']);
+  expect(possibleValues({ type: 'categorical', accepted_values: ['Indifferent', 'B'] })).toEqual(['Indifferent', 'B']);
+  expect(possibleValues({ type: 'boolean' }, 'Indifferent')).toEqual(['true', 'false', 'Indifferent']);
   expect(possibleValues({ type: 'text', accepted_values: [] })).toBeUndefined();
 });

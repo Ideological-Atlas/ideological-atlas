@@ -102,6 +102,8 @@ def context_comparison_rows(
             content.canonical_answer(uuid, mine.value) if mine and mine.value is not None else None
         )
         match = my_answer == target_answer if my_answer is not None else None
+        if match is False and mine and mine.is_indifferent:
+            match = None
         justification = ""
         if assessment:
             justification = getattr(assessment, f"justification_{language}")

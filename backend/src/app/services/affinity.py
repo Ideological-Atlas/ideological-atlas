@@ -155,12 +155,15 @@ class AffinityCalculator:
 
     @classmethod
     def context_modifier(cls, pairs: Iterable[tuple[str, str, bool]]) -> float:
-        """Bounded modifier for pairs of comparable answers and whether one is indifferent."""
+        """Bounded modifier for pairs of comparable answers and whether one is indifferent.
+
+        Whoever is indifferent has not taken a side, so there is nothing to disagree with.
+        """
         bonus = 0.0
         penalty = 0.0
         for answer_a, answer_b, is_indifferent in pairs:
             if answer_a != answer_b:
-                penalty += cls.COND_MISMATCH_PENALTY
+                penalty += 0.0 if is_indifferent else cls.COND_MISMATCH_PENALTY
             elif is_indifferent:
                 bonus += cls.COND_INDIFFERENT_BONUS
             else:

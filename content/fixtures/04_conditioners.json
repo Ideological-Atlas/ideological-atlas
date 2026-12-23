@@ -4665,18 +4665,20 @@
   {
     "fields": {
       "condition_values": [
-        "false"
+        "false",
+        "Indiferente"
       ],
       "condition_values_en": [],
       "condition_values_es": [
-        "false"
+        "false",
+        "Indiferente"
       ],
       "conditioner": 31,
       "created": "2026-01-29T00:06:29.378Z",
       "description": null,
       "description_en": null,
       "description_es": null,
-      "modified": "2026-01-29T00:06:29.381Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "Regla: Permanecer UE -> Salir Eurozona",
       "name_en": "Rule: Stay in EU -> Leave Eurozone",
       "name_es": "Regla: Permanecer UE -> Salir Eurozona",

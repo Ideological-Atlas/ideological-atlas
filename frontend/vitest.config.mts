@@ -15,7 +15,7 @@ export default defineConfig({
     },
     // It imports `next/server` without the extension, which only a bundler resolves.
     server: { deps: { inline: ['next-intl'] } },
-    include: ['src/**/*.test.ts'],
+    include: ['src/**/*.test.{ts,tsx}'],
     // The scenes of the atlas are built for real, which is slow on a busy machine.
     testTimeout: 30_000,
   },

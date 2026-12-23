@@ -1,3 +1,4 @@
+import { INDIFFERENT, isIndifferentAnswer } from '@/lib/domain/atlas-visibility';
 import type { AdminRow } from './form';
 
 export type RuleKind = 'axis' | 'section' | 'conditioner';
@@ -10,11 +11,13 @@ export const RULE_KINDS: { value: RuleKind; resource: 'axes' | 'sections' | 'con
 export type RuleDraft = { kind: RuleKind; target: string; trigger: string; values: string[] };
 
 /** Answers a conditioner can have, or undefined when it takes free text. */
-export function possibleValues(conditioner?: AdminRow): string[] | undefined {
+export function possibleValues(conditioner?: AdminRow, indifferent = INDIFFERENT): string[] | undefined {
   if (!conditioner) return undefined;
-  if (conditioner.type === 'boolean' || conditioner.type === 'axis_range') return ['true', 'false'];
+  if (conditioner.type === 'axis_range') return ['true', 'false'];
+  if (conditioner.type === 'boolean') return ['true', 'false', indifferent];
   const accepted = conditioner.accepted_values as string[] | undefined;
-  return accepted?.length ? accepted : undefined;
+  if (!accepted?.length) return undefined;
+  return accepted.some(isIndifferentAnswer) ? accepted : [...accepted, indifferent];
 }
 
 /**

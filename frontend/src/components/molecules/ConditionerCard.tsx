@@ -8,10 +8,12 @@ import { Dropdown } from '@/components/atoms/Dropdown';
 import { Button } from '@/components/atoms/Button';
 import { Input } from '@/components/atoms/Input';
 import { DependencyBadge } from '@/components/atoms/DependencyBadge';
+import { IndifferentCheckbox } from '@/components/atoms/IndifferentCheckbox';
 import { SourceList } from '@/components/molecules/SourceList';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
 import type { Source } from '@/lib/client/models/Source';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
+import { INDIFFERENT, isIndifferentAnswer } from '@/lib/domain/atlas-visibility';
 
 interface ConditionerCardProps {
   conditioner: IdeologyConditioner;
@@ -47,7 +49,11 @@ export function ConditionerCard({
   variant = 'default',
 }: ConditionerCardProps) {
   const t = useTranslations('Atlas');
-  const [value, setValue] = useState(answer || '');
+  const [selected, setValue] = useState(answer || '');
+  const isIndifferent = isIndifferentAnswer(selected);
+  // It has its own control, so the others show nothing chosen.
+  const value = isIndifferent ? '' : selected;
+  const options = conditioner.accepted_values?.filter((option: unknown) => !isIndifferentAnswer(option));
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const isAnswered = !!answer;
   const isOther = variant === 'other';
@@ -106,13 +112,11 @@ export function ConditionerCard({
         </div>
       );
     }
-    const hasOptions = Array.isArray(conditioner.accepted_values) && conditioner.accepted_values.length > 0;
-
-    if (hasOptions) {
+    if (options?.length) {
       if (readOnly) {
         return (
           <div className="border-border bg-muted text-muted-foreground w-full max-w-xs rounded-lg border px-3 py-2 text-sm font-medium">
-            {value || t('select_placeholder')}
+            {value || (isIndifferent ? t('indifferent_status') : t('select_placeholder'))}
           </div>
         );
       }
@@ -120,7 +124,7 @@ export function ConditionerCard({
         <div className="w-full max-w-xs">
           <Dropdown
             value={value || t('select_placeholder')}
-            options={conditioner.accepted_values}
+            options={options}
             onChange={val => handleChange(String(val))}
             label={t('options_label')}
             suffix=""
@@ -164,6 +168,7 @@ export function ConditionerCard({
   };
 
   const formatOtherAnswer = (val: string) => {
+    if (isIndifferentAnswer(val)) return t('indifferent_status');
     if (conditioner.type === TypeEnum.BOOLEAN) {
       return val === 'true' ? t('yes') : t('no');
     }
@@ -222,6 +227,14 @@ export function ConditionerCard({
 
       <div className="relative z-10 flex flex-col gap-4">
         {renderInput()}
+
+        {onSave && (
+          <IndifferentCheckbox
+            checked={isIndifferent}
+            onToggle={() => (isIndifferent ? handleReset() : handleChange(INDIFFERENT))}
+            disabled={readOnly}
+          />
+        )}
 
         {!readOnly && isOther && otherAnswer && (
           <div

@@ -5,6 +5,8 @@ import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditione
 import type { AnswerData } from '@/types/atlas';
 import {
   checkVisibility,
+  INDIFFERENT,
+  isIndifferentAnswer,
   computeVirtualConditionerAnswers,
   mergeConditionerAnswers,
   translateConditionerAnswers,
@@ -164,5 +166,27 @@ describe('translateConditionerAnswers', () => {
 
     expect(translateConditionerAnswers(answers, [country])).toEqual(answers);
     expect(translateConditionerAnswers({ condcountry: 'Portugal' }, [country])).toEqual({ condcountry: 'Portugal' });
+  });
+});
+
+describe('indifferent context answers', () => {
+  const leave = {
+    uuid: 'cond-leave',
+    name: 'Leave',
+    type: TypeEnum.BOOLEAN,
+    condition_rules: [],
+    source_axis_uuid: null,
+    accepted_values: ['true', 'false'],
+  };
+
+  it('follows the rules that accept it, in either language', () => {
+    for (const value of [INDIFFERENT, 'Indifferent']) {
+      const answers = { condleave: value };
+
+      expect(isIndifferentAnswer(value)).toBe(true);
+      expect(checkVisibility([rule(leave, ['true'])], answers)).toBe(false);
+      expect(checkVisibility([rule(leave, ['false', 'Indifferent'])], answers)).toBe(true);
+    }
+    expect(isIndifferentAnswer(undefined)).toBe(false);
   });
 });

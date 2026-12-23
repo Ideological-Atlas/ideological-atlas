@@ -8,10 +8,12 @@ from app.db.keys import (
     new_uuid,
     normalize_uuid,
 )
-from app.services.calculation import CalculationItem, format_mapped_item
+from app.services.calculation import (
+    CalculationItem,
+    format_mapped_item,
+    is_indifferent_answer,
+)
 from app.services.content_cache import Content, get_content
-
-INDIFFERENT_TERMS = {"indifferent", "indiferente", "indifférent"}
 
 
 def _now() -> str:
@@ -178,12 +180,6 @@ def upsert_conditioner_answer(user_uuid: str, conditioner_uuid: str, answer: str
 def delete_conditioner_answer(user_uuid: str, conditioner_uuid: str) -> None:
     key = conditioner_answer_key(user_uuid, conditioner_uuid)
     table().delete(**key)
-
-
-def is_indifferent_answer(answer: str | None) -> bool:
-    if not answer:
-        return False
-    return answer.strip().lower() in INDIFFERENT_TERMS
 
 
 def map_axis_answers_for_calculation(

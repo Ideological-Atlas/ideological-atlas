@@ -12,6 +12,7 @@ from app.core.i18n import DEFAULT_LANGUAGE
 from app.db.client import table
 from app.db.keys import content_version_key
 from app.services import catalogue_snapshot
+from app.services.calculation import INDIFFERENT, is_indifferent_answer
 
 
 def localized(item: dict[str, Any] | None, field_name: str, language: str) -> Any:
@@ -142,6 +143,8 @@ class Content:
     def answer_in(self, conditioner_uuid: str, value: Any, language: str) -> Any:
         """Translate an accepted value; anything else is returned as it came."""
         position = self._answer_positions(conditioner_uuid).get(str(value or "").strip().lower())
+        if position is None and is_indifferent_answer(value):
+            return INDIFFERENT.get(language, value)
         values = self.conditioners.get(conditioner_uuid, {}).get(f"accepted_values_{language}")
         return (
             value if position is None or not values or position >= len(values) else values[position]

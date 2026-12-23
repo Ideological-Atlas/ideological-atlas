@@ -112,6 +112,18 @@ export const translateConditionerAnswers = (
   );
 };
 
+/** Every context question takes this answer, whether or not it lists it as an option. */
+export const INDIFFERENT = 'Indiferente';
+
+const INDIFFERENT_TERMS = [INDIFFERENT.toLowerCase(), 'indifferent'];
+
+export const isIndifferentAnswer = (answer: unknown): boolean =>
+  INDIFFERENT_TERMS.includes(
+    String(answer ?? '')
+      .trim()
+      .toLowerCase(),
+  );
+
 export const checkVisibility = (
   rulesInput: string | ConditionRule[] | undefined | null,
   conditionerAnswers: AnswersByConditioner,
@@ -143,7 +155,7 @@ export const checkVisibility = (
     }
 
     if (Array.isArray(accepted)) {
-      return accepted.includes(userAnswer);
+      return accepted.includes(userAnswer) || (isIndifferentAnswer(userAnswer) && accepted.some(isIndifferentAnswer));
     }
     return accepted === userAnswer;
   });

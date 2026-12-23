@@ -311,9 +311,21 @@ class FixtureIntegrityTest(unittest.TestCase):
             context = self.conditioners[rule["conditioner"]]
             spanish, english = context["accepted_values_es"], context["accepted_values_en"]
             self.assertTrue(rule["condition_values_es"], rule["uuid"])
-            self.assertLessEqual(set(rule["condition_values_es"]), set(spanish), rule["uuid"])
+            known = {*spanish, "Indiferente"} if context["type"] != "axis_range" else set(spanish)
+            self.assertLessEqual(set(rule["condition_values_es"]), known, rule["uuid"])
             if "[TEST" not in context["name_es"]:
                 self.assertEqual(len(spanish), len(english), context["name_es"])
+
+    def test_indifference_keeps_the_questions_that_need_no_change(self) -> None:
+        """Whoever does not care about leaving the EU still lives in it."""
+        for rule in (*self.axis_rules, *self.conditioner_rules):
+            context = self.conditioners[rule["conditioner"]]
+            if context["type"] == "boolean" and "[TEST" not in context["name_es"]:
+                self.assertEqual(
+                    "Indiferente" in rule["condition_values_es"],
+                    "false" in rule["condition_values_es"],
+                    context["name_es"],
+                )
 
     def test_no_answer_profile_is_starved_of_questions(self) -> None:
         centre = dict.fromkeys(self.real_axes, 0)

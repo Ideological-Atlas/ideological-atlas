@@ -2,6 +2,14 @@ from typing import Any, Literal
 
 from pydantic import BaseModel
 
+INDIFFERENT = {"es": "Indiferente", "en": "Indifferent"}
+INDIFFERENT_TERMS = {"indifferent", "indiferente", "indifférent"}
+
+
+def is_indifferent_answer(answer: Any) -> bool:
+    """Every context question takes this answer, whether or not it lists it as an option."""
+    return str(answer or "").strip().lower() in INDIFFERENT_TERMS
+
 
 class CalculationItem(BaseModel):
     type: Literal["axis", "conditioner"]

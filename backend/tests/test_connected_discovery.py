@@ -119,6 +119,34 @@ class ConnectedDiscoveryTests(unittest.TestCase):
                 content.build_rule_indexes()
                 self.assertEqual(active_axes(content, {}), {"axis"})
 
+    def test_any_context_question_can_be_left_indifferent(self):
+        content = Content(
+            complexities={"level": {"uuid": "level"}},
+            sections={"section": {"complexity_uuid": "level"}},
+            axes={uuid: {"section_uuid": "section"} for uuid in ("how", "inside")},
+            conditioners={
+                "leave": {
+                    "type": "boolean",
+                    "accepted_values_es": ["true", "false"],
+                    "accepted_values_en": ["true", "false"],
+                }
+            },
+            rules=[
+                {
+                    "kind": "axis",
+                    "owner_uuid": owner,
+                    "conditioner_uuid": "leave",
+                    "condition_values_es": values,
+                }
+                for owner, values in (("how", ["true"]), ("inside", ["false", "Indiferente"]))
+            ],
+        )
+        for value in ("Indiferente", "Indifferent"):
+            answers = {"leave": CalculationItem(type="conditioner", value=value)}
+            self.assertEqual(active_axes(content, answers), {"inside"})
+        self.assertEqual(content.answer_in("leave", "Indiferente", "en"), "Indifferent")
+        self.assertEqual(content.answer_in("leave", "Indifferent", "es"), "Indiferente")
+
     def test_range_from_the_end_of_the_axis_includes_that_end(self):
         content = Content(
             complexities={"level": {"uuid": "level"}},

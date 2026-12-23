@@ -4,6 +4,7 @@ import { clsx } from 'clsx';
 import { useTranslations } from 'next-intl';
 import { Slider } from '@/components/molecules/Slider';
 import { DependencyBadge } from '@/components/atoms/DependencyBadge';
+import { IndifferentCheckbox } from '@/components/atoms/IndifferentCheckbox';
 import { AxisHeader } from './axis/AxisHeader';
 import { AxisControls } from './axis/AxisControls';
 import type { IdeologyAxis } from '@/lib/client/models/IdeologyAxis';
@@ -138,33 +139,11 @@ export function AxisCard({
 
       {!readOnly && (
         <div id={isTarget ? 'atlas-axis-indifferent' : undefined} className="flex items-center gap-2">
-          <button
-            type="button"
-            role="checkbox"
-            aria-checked={state.isIndifferent}
-            onClick={actions.toggleIndifferent}
-            className="text-muted-foreground hover:text-foreground group flex min-h-8 items-center gap-2 text-sm transition-colors"
-          >
-            <span
-              aria-hidden="true"
-              className={clsx(
-                'flex h-5 w-5 items-center justify-center rounded border transition-colors',
-                state.isIndifferent
-                  ? 'bg-primary border-primary'
-                  : 'border-muted-foreground group-hover:border-foreground bg-transparent',
-              )}
-              style={
-                state.isIndifferent && customHexColor
-                  ? { backgroundColor: customHexColor, borderColor: customHexColor }
-                  : undefined
-              }
-            >
-              {state.isIndifferent && (
-                <span className="material-symbols-outlined text-primary-foreground text-[16px] font-bold">check</span>
-              )}
-            </span>
-            {t('indifferent_label')}
-          </button>
+          <IndifferentCheckbox
+            checked={state.isIndifferent}
+            onToggle={actions.toggleIndifferent}
+            color={customHexColor}
+          />
         </div>
       )}
 

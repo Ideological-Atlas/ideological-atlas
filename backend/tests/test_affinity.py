@@ -183,6 +183,12 @@ class AffinityCalculatorTestCase(unittest.TestCase):
         self.assertEqual(complexity["conditioner_modifier"], 2.5)
         self.assertEqual(result["total"], 53.5)
 
+    def test_indifference_to_a_context_question_is_not_a_disagreement(self) -> None:
+        self.assertEqual(AffinityCalculator.context_modifier([("indiferente", "true", True)]), 0.0)
+        self.assertEqual(AffinityCalculator.context_modifier([("false", "true", False)]), -5.0)
+        both = [("indiferente", "indiferente", True)]
+        self.assertEqual(AffinityCalculator.context_modifier(both), 2.5)
+
     def test_conditioner_caps(self) -> None:
         data_a = {
             "base": axis_item(50),
