@@ -108,7 +108,7 @@ format: ## Format the code
 	@cd $(CDK_DIR) && uv run ruff format .
 	@cd $(FRONTEND_DIR) && pnpm run format
 
-ci: lint typecheck test ## Run the same checks as GitHub Actions
+ci: lint typecheck test ## Run every check before sending a change
 
 build: build-backend build-frontend ## Build every artifact consumed by CDK
 

@@ -146,42 +146,10 @@ bring the connected catalogue back to `content/fixtures` and review the differen
 Accounts created before the panel listed them join the list when they sign in. `make index-users`
 adds all of them at once; it only needs to run one time.
 
-### CI
+### Checks
 
-It only starts by hand, from the Actions tab or with `gh workflow run CI --ref <branch>`, because each
-run uses up the free plan. `make ci` runs the same checks locally.
-
-`.github/workflows/ci.yml` runs lint, type checks, tests with coverage, dependency audit, `gitleaks`
-and `codespell`. It contains no deployment step.
-
-### Deployment from GitHub (optional)
-
-`.github/workflows/deploy.yml` deploys `main` when somebody starts it by hand, without stored AWS
-keys. It does nothing until it is configured:
-
-1. In IAM, add the identity provider `https://token.actions.githubusercontent.com` with audience
-   `sts.amazonaws.com`.
-2. Create a role that trusts that provider only for this repository and environment. Its trust policy
-   needs these conditions:
-
-   ```json
-   {
-     "StringEquals": {
-       "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-       "token.actions.githubusercontent.com:sub": "repo:<owner>/<repository>:environment:production"
-     }
-   }
-   ```
-
-   The role needs `sts:AssumeRole` on `arn:aws:iam::<account>:role/cdk-*` and `lambda:InvokeFunction`
-   on the `ideological-atlas-worker` function, nothing else.
-3. In GitHub, create the environment `production`, add yourself as a required reviewer and limit it
-   to the `main` branch.
-4. Add the repository variables `AWS_DEPLOY_ROLE_ARN`, `AWS_ACCOUNT_ID`, `GOOGLE_CLIENT_ID`,
-   `NEXT_PUBLIC_HERO_IMAGE_URL` and, last, `DEPLOY_ENABLED` with the value `true`.
-
-Certificates and DNS records stay out of this workflow: OpenTofu keeps its state on the local
-machine, so changes in `infra/tofu` still need `make deploy`.
+The repository does not use GitHub Actions: nothing runs or deploys from GitHub. `make ci` runs lint, type
+checks and tests on your machine.
 
 ## E2E
 
