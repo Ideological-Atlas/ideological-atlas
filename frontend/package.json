@@ -96,6 +96,7 @@
       "picomatch@^2": "2.3.2",
       "picomatch@^4": "4.0.4",
       "path-to-regexp": "^8.4.0",
+      "@opennextjs/aws>path-to-regexp": "^6.3.0",
       "tar": "7.5.8",
       "undici": "7.19.2",
       "fast-xml-parser": "5.3.6",
