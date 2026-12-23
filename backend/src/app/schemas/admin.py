@@ -55,6 +55,7 @@ class ConditionerPayload(BaseModel):
     description_en: str | None = None
     type: str
     accepted_values: list[str] = Field(default_factory=list)
+    multiple: bool = False
     source_axis_uuid: str | None = None
     axis_min_value: int | None = None
     axis_max_value: int | None = None

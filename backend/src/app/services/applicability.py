@@ -1,6 +1,6 @@
 """Visibility rules shared by discovery and profile comparisons."""
 
-from app.services.calculation import CalculationItem
+from app.services.calculation import ANSWER_SEPARATOR, CalculationItem
 from app.services.content_cache import Content
 
 AXIS_START = -100
@@ -49,13 +49,14 @@ def active_axes(content: Content, answers: dict[str, CalculationItem]) -> set[st
                 ):
                     return False
             values = {
-                content.canonical_answer(uuid, value if isinstance(value, str) else str(value))
+                option
                 for field in ("condition_values", "condition_values_es", "condition_values_en")
                 for value in (rule.get(field) or [])
+                for option in content.canonical_answer(uuid, str(value)).split(ANSWER_SEPARATOR)
             }
             if not values and content.conditioners.get(uuid, {}).get("type") == "axis_range":
                 values = {"true"}
-            if context.get(uuid) not in values:
+            if values.isdisjoint((context.get(uuid) or "").split(ANSWER_SEPARATOR)):
                 return False
         return True
 

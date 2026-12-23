@@ -448,6 +448,8 @@ class Importer:
                 "description_en": fields.get("description_en"),
                 "accepted_values_es": accepted_es,
                 "accepted_values_en": accepted_en,
+                "multiple": to_bool(fields.get("multiple"), False),
+                "option_groups": fields.get("option_groups") or {},
                 "type": conditioner_type,
                 "visible": fields.get("visible", True),
                 "source_axis_uuid": axis_map.get(fields.get("source_axis")),

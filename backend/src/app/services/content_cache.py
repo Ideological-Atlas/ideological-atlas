@@ -12,7 +12,7 @@ from app.core.i18n import DEFAULT_LANGUAGE
 from app.db.client import table
 from app.db.keys import content_version_key
 from app.services import catalogue_snapshot
-from app.services.calculation import INDIFFERENT, is_indifferent_answer
+from app.services.calculation import ANSWER_SEPARATOR, INDIFFERENT, is_indifferent_answer
 
 
 def localized(item: dict[str, Any] | None, field_name: str, language: str) -> Any:
@@ -141,7 +141,12 @@ class Content:
         return positions
 
     def answer_in(self, conditioner_uuid: str, value: Any, language: str) -> Any:
-        """Translate an accepted value; anything else is returned as it came."""
+        """Translate an accepted value, or several; anything else is returned as it came."""
+        if ANSWER_SEPARATOR in str(value or ""):
+            chosen = str(value).split(ANSWER_SEPARATOR)
+            return ANSWER_SEPARATOR.join(
+                str(self.answer_in(conditioner_uuid, item, language)) for item in chosen
+            )
         position = self._answer_positions(conditioner_uuid).get(str(value or "").strip().lower())
         if position is None and is_indifferent_answer(value):
             return INDIFFERENT.get(language, value)
@@ -151,8 +156,22 @@ class Content:
         )
 
     def canonical_answer(self, conditioner_uuid: str, value: Any) -> str:
-        """Comparable form of an answer: the same for the Spanish and the English value."""
-        return str(self.answer_in(conditioner_uuid, value, "es") or "").strip().lower()
+        """Comparable form of an answer: the same for the Spanish and the English value.
+
+        Several options are sorted, and one that stands for others is replaced by them.
+        """
+        answer = str(self.answer_in(conditioner_uuid, value, "es") or "").strip().lower()
+        conditioner = self.conditioners.get(conditioner_uuid, {})
+        if not conditioner.get("multiple"):
+            return answer
+        groups = {
+            name.lower(): [member.lower() for member in members]
+            for name, members in (conditioner.get("option_groups") or {}).items()
+        }
+        chosen = {item.strip() for item in answer.split(ANSWER_SEPARATOR)} - {""}
+        return ANSWER_SEPARATOR.join(
+            sorted({member for item in chosen for member in groups.get(item) or [item]})
+        )
 
     def __post_init__(self) -> None:
         self.build_rule_indexes()

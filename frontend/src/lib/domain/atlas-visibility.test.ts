@@ -161,6 +161,14 @@ describe('translateConditionerAnswers', () => {
     expect(checkVisibility([rule(country, ['Spain'])], translated)).toBe(true);
   });
 
+  it('handles every option of a question that takes several', () => {
+    const translated = translateConditionerAnswers({ condcountry: 'España|Francia' }, [country]);
+
+    expect(translated).toEqual({ condcountry: 'Spain|France' });
+    expect(checkVisibility([rule(country, ['France'])], translated)).toBe(true);
+    expect(checkVisibility([rule(country, ['Portugal'])], translated)).toBe(false);
+  });
+
   it('leaves alone what it does not recognise', () => {
     const answers = { condcountry: 'Spain', other: 'España' };
 

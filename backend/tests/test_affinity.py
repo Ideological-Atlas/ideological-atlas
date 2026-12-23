@@ -189,6 +189,12 @@ class AffinityCalculatorTestCase(unittest.TestCase):
         both = [("indiferente", "indiferente", True)]
         self.assertEqual(AffinityCalculator.context_modifier(both), 2.5)
 
+    def test_several_options_agree_in_the_share_they_have_in_common(self) -> None:
+        modifier = AffinityCalculator.context_modifier
+        self.assertEqual(modifier([("inglés|francés", "inglés", False)]), 2.5)
+        self.assertEqual(modifier([("inglés|francés", "francés|inglés", False)]), 5.0)
+        self.assertEqual(modifier([("inglés|francés", "chino", False)]), -5.0)
+
     def test_conditioner_caps(self) -> None:
         data_a = {
             "base": axis_item(50),

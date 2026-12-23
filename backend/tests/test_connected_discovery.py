@@ -147,6 +147,43 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         self.assertEqual(content.answer_in("leave", "Indiferente", "en"), "Indifferent")
         self.assertEqual(content.answer_in("leave", "Indifferent", "es"), "Indiferente")
 
+    def test_question_with_several_answers(self):
+        content = Content(
+            complexities={"level": {"uuid": "level"}},
+            sections={"section": {"complexity_uuid": "level"}},
+            axes={"axis": {"section_uuid": "section"}},
+            conditioners={
+                "faiths": {
+                    "uuid": "faiths",
+                    "type": "categorical",
+                    "multiple": True,
+                    "accepted_values_es": ["Todo el islam", "Suní", "Chií", "Budismo"],
+                    "accepted_values_en": ["All of Islam", "Sunni", "Shia", "Buddhism"],
+                    "option_groups": {"Todo el islam": ["Suní", "Chií"]},
+                }
+            },
+            rules=[
+                {
+                    "kind": "axis",
+                    "owner_uuid": "axis",
+                    "conditioner_uuid": "faiths",
+                    "condition_values_es": ["Suní"],
+                }
+            ],
+        )
+        self.assertEqual(content.answer_in("faiths", "Budismo|Suní", "en"), "Buddhism|Sunni")
+        self.assertEqual(
+            content.canonical_answer("faiths", "All of Islam"),
+            content.canonical_answer("faiths", "Chií|Suní"),
+        )
+        for value, shown in (("Buddhism|Sunni", {"axis"}), ("Budismo|Chií", set())):
+            answers = {
+                "faiths": CalculationItem(
+                    type="conditioner", value=content.canonical_answer("faiths", value)
+                )
+            }
+            self.assertEqual(active_axes(content, answers), shown)
+
     def test_range_from_the_end_of_the_axis_includes_that_end(self):
         content = Content(
             complexities={"level": {"uuid": "level"}},

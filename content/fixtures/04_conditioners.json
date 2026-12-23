@@ -1355,15 +1355,17 @@
       "description": "Evalúa las prioridades educativas y culturales en cuanto al aprendizaje de lenguas extranjeras, indicando preferencias geopolíticas o económicas.",
       "description_en": "Evaluates educational and cultural priorities regarding foreign language learning, indicating geopolitical or economic preferences.",
       "description_es": "Evalúa las prioridades educativas y culturales en cuanto al aprendizaje de lenguas extranjeras, indicando preferencias geopolíticas o económicas.",
-      "modified": "2026-01-29T00:06:28.524Z",
-      "name": "¿Que idioma debería ser obligado en tu país a parte del oficial?",
-      "name_en": "What language should be mandatory in your country besides the official one?",
-      "name_es": "¿Que idioma debería ser obligado en tu país a parte del oficial?",
+      "modified": "2026-12-23T00:00:00.000Z",
+      "name": "¿Qué idiomas deberían ser obligatorios en tu país, además del oficial?",
+      "name_en": "What languages should be mandatory in your country besides the official one?",
+      "name_es": "¿Qué idiomas deberían ser obligatorios en tu país, además del oficial?",
       "source_axis": null,
       "type": "categorical",
       "uuid": "73f5ab8c-f3de-48d3-a7de-3b2b84728499",
       "visible": true,
-      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus.",
+      "multiple": true,
+      "option_groups": {}
     },
     "model": "ideology.ideologyconditioner",
     "pk": 38
@@ -1529,7 +1531,7 @@
       "description": "Evalúa el grado de intolerancia estatal y control sobre la vida privada, identificando posturas extremas que criminalizan comportamientos sexuales consensuados.",
       "description_en": "Evaluates the degree of state intolerance and control over private life, identifying extreme stances that criminalize consensual sexual behaviors.",
       "description_es": "Evalúa el grado de intolerancia estatal y control sobre la vida privada, identificando posturas extremas que criminalizan comportamientos sexuales consensuados.",
-      "modified": "2026-02-03T20:23:15.000Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "¿Qué orientaciones sexuales consideras que deberían perseguirse?",
       "name_en": "What sexual orientations do you consider should be prosecuted?",
       "name_es": "¿Qué orientaciones sexuales consideras que deberían perseguirse?",
@@ -1537,7 +1539,26 @@
       "type": "categorical",
       "uuid": "fe52a076-0e5b-4c96-8943-dd4496e5f6d0",
       "visible": true,
-      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus.",
+      "multiple": true,
+      "option_groups": {
+        "Todas": [
+          "Heterosexualidad",
+          "Homosexualidad",
+          "Bisexualidad",
+          "Otro"
+        ],
+        "Todas excepto la mía": [],
+        "Todas las orientaciones no heterosexuales": [
+          "Homosexualidad",
+          "Bisexualidad",
+          "Otro"
+        ],
+        "Homosexualidad y Bisexualidad": [
+          "Homosexualidad",
+          "Bisexualidad"
+        ]
+      }
     },
     "model": "ideology.ideologyconditioner",
     "pk": 41
@@ -1598,7 +1619,7 @@
       "description": "Mide la libertad religiosa y la persecución de credos específicos, detectando sesgos teocráticos o ateísmo de estado militante.",
       "description_en": "Measures religious freedom and the persecution of specific creeds, detecting theocratic biases or militant state atheism.",
       "description_es": "Mide la libertad religiosa y la persecución de credos específicos, detectando sesgos teocráticos o ateísmo de estado militante.",
-      "modified": "2026-02-03T20:21:49.000Z",
+      "modified": "2026-12-23T00:00:00.000Z",
       "name": "¿Qué religiones consideras que deberían perseguirse?",
       "name_en": "What religions do you consider should be prosecuted?",
       "name_es": "¿Qué religiones consideras que deberían perseguirse?",
@@ -1606,7 +1627,33 @@
       "type": "categorical",
       "uuid": "669aae9f-8b21-44a4-af76-88b293df50c9",
       "visible": true,
-      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus."
+      "editorial_note": "Public contextual question. Its dependencies control applicability; it does not award an affinity bonus.",
+      "multiple": true,
+      "option_groups": {
+        "Todas": [
+          "Cristianismo Católico",
+          "Cristianismo Ortodoxo",
+          "Otra rama del cristianismo",
+          "Islam Suní",
+          "Islam Chií",
+          "Otra rama del Islam",
+          "Hinduismo",
+          "Budismo",
+          "Agnosticismo",
+          "Ateísmo"
+        ],
+        "Todas excepto la mía": [],
+        "Todas las ramas del cristianismo": [
+          "Cristianismo Católico",
+          "Cristianismo Ortodoxo",
+          "Otra rama del cristianismo"
+        ],
+        "Todas las ramas del Islam": [
+          "Islam Suní",
+          "Islam Chií",
+          "Otra rama del Islam"
+        ]
+      }
     },
     "model": "ideology.ideologyconditioner",
     "pk": 42

@@ -104,6 +104,7 @@ export const ADMIN_RESOURCES: Record<AdminResourceKey, AdminResource> = {
         options: ['boolean', 'categorical', 'scale', 'numeric', 'text', 'axis_range'],
       },
       { name: 'accepted_values', type: 'stringlist' },
+      { name: 'multiple', type: 'boolean', defaultValue: false },
       { name: 'source_axis_uuid', type: 'select', optionsFrom: 'axes' },
       { name: 'axis_min_value', type: 'number' },
       { name: 'axis_max_value', type: 'number' },

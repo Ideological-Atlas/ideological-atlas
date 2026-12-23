@@ -75,6 +75,14 @@ def serialize_conditioner(
         other = localized(item, "accepted_values", "en" if language == "es" else "es") or []
         if depth == 0 and other != payload["accepted_values"]:
             payload["accepted_values_translated"] = other
+        if item.get("multiple"):
+            payload["multiple"] = True
+            payload["option_groups"] = {
+                content.answer_in(item["uuid"], name, language): [
+                    content.answer_in(item["uuid"], member, language) for member in members
+                ]
+                for name, members in (item.get("option_groups") or {}).items()
+            }
 
     if depth < MAX_RULE_DEPTH:
         payload["condition_rules"] = [

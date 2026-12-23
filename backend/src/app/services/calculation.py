@@ -2,6 +2,8 @@ from typing import Any, Literal
 
 from pydantic import BaseModel
 
+# Joins the options chosen in a question that takes several.
+ANSWER_SEPARATOR = "|"
 INDIFFERENT = {"es": "Indiferente", "en": "Indifferent"}
 INDIFFERENT_TERMS = {"indifferent", "indiferente", "indifférent"}
 

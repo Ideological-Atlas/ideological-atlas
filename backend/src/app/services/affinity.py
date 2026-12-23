@@ -1,7 +1,7 @@
 from collections.abc import Iterable
 from typing import Any
 
-from app.services.calculation import CalculationItem
+from app.services.calculation import ANSWER_SEPARATOR, CalculationItem
 
 
 class AffinityCalculator:
@@ -153,6 +153,14 @@ class AffinityCalculator:
             )
         return self.context_modifier(pairs)
 
+    @staticmethod
+    def answer_agreement(answer_a: str, answer_b: str) -> float:
+        """Share of the chosen options that both have: 1 when equal, 0 when none is common."""
+        chosen_a, chosen_b = (
+            set(answer.split(ANSWER_SEPARATOR)) for answer in (answer_a, answer_b)
+        )
+        return len(chosen_a & chosen_b) / len(chosen_a | chosen_b)
+
     @classmethod
     def context_modifier(cls, pairs: Iterable[tuple[str, str, bool]]) -> float:
         """Bounded modifier for pairs of comparable answers and whether one is indifferent.
@@ -162,12 +170,13 @@ class AffinityCalculator:
         bonus = 0.0
         penalty = 0.0
         for answer_a, answer_b, is_indifferent in pairs:
-            if answer_a != answer_b:
+            shared = cls.answer_agreement(answer_a, answer_b)
+            if not shared:
                 penalty += 0.0 if is_indifferent else cls.COND_MISMATCH_PENALTY
             elif is_indifferent:
-                bonus += cls.COND_INDIFFERENT_BONUS
+                bonus += cls.COND_INDIFFERENT_BONUS * shared
             else:
-                bonus += cls.COND_MATCH_BONUS
+                bonus += cls.COND_MATCH_BONUS * shared
         return min(bonus, cls.MAX_COND_POSITIVE_CAP) - min(penalty, cls.MAX_COND_NEGATIVE_CAP)
 
     def conditioner_modifier(self, conditioner_keys: set[str] | list[str]) -> float:

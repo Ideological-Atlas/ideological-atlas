@@ -7,6 +7,7 @@ import { motion } from 'framer-motion';
 import { Dropdown } from '@/components/atoms/Dropdown';
 import { Button } from '@/components/atoms/Button';
 import { Input } from '@/components/atoms/Input';
+import { OptionChips } from '@/components/atoms/OptionChips';
 import { DependencyBadge } from '@/components/atoms/DependencyBadge';
 import { IndifferentCheckbox } from '@/components/atoms/IndifferentCheckbox';
 import { SourceList } from '@/components/molecules/SourceList';
@@ -14,9 +15,10 @@ import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditione
 import type { Source } from '@/lib/client/models/Source';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
 import { INDIFFERENT, isIndifferentAnswer } from '@/lib/domain/atlas-visibility';
+import { chosenOptions, toggleOption, type OptionGroups } from '@/lib/domain/context-options';
 
 interface ConditionerCardProps {
-  conditioner: IdeologyConditioner;
+  conditioner: IdeologyConditioner & { multiple?: boolean | null; option_groups?: OptionGroups | null };
   onSave?: (uuid: string, value: string) => void;
   onReset?: (uuid: string) => void;
   answer?: string;
@@ -73,6 +75,12 @@ export function ConditionerCard({
     onSave(conditioner.uuid, newValue);
   };
 
+  const handleToggle = (option: string) => {
+    const next = toggleOption(value, option, options, conditioner.option_groups ?? {});
+    if (next) handleChange(next);
+    else handleReset();
+  };
+
   const handleReset = () => {
     if (readOnly || !onReset) return;
     setValue('');
@@ -112,6 +120,20 @@ export function ConditionerCard({
         </div>
       );
     }
+    if (conditioner.multiple && options?.length) {
+      return (
+        <OptionChips
+          options={options}
+          chosen={chosenOptions(value)}
+          onToggle={handleToggle}
+          label={conditioner.name}
+          hint={t('several_options')}
+          disabled={readOnly}
+          variant={activeBtnVariant === 'other' ? 'other' : 'default'}
+        />
+      );
+    }
+
     if (options?.length) {
       if (readOnly) {
         return (
@@ -172,7 +194,7 @@ export function ConditionerCard({
     if (conditioner.type === TypeEnum.BOOLEAN) {
       return val === 'true' ? t('yes') : t('no');
     }
-    return val;
+    return chosenOptions(val).join(', ');
   };
 
   const targetLabel = targetUsername ? `@${targetUsername}` : t('anonymous_user');

@@ -1,3 +1,4 @@
+import { chosenOptions, joinOptions } from '@/lib/domain/context-options';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
 import type { IdeologyAxisConditioner } from '@/lib/client/models/IdeologyAxisConditioner';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
@@ -105,9 +106,12 @@ export const translateConditionerAnswers = (
     Object.entries(answers).map(([uuid, answer]) => {
       const item = byUuid.get(normalizeUuid(uuid));
       const values = item?.accepted_values ?? [];
-      if (values.includes(answer)) return [uuid, answer];
-      const position = item?.accepted_values_translated?.indexOf(answer) ?? -1;
-      return [uuid, values[position] ?? answer];
+      const translated = chosenOptions(answer).map(option => {
+        if (values.includes(option)) return option;
+        const position = item?.accepted_values_translated?.indexOf(option) ?? -1;
+        return values[position] ?? option;
+      });
+      return [uuid, joinOptions(translated)];
     }),
   );
 };
@@ -155,7 +159,11 @@ export const checkVisibility = (
     }
 
     if (Array.isArray(accepted)) {
-      return accepted.includes(userAnswer) || (isIndifferentAnswer(userAnswer) && accepted.some(isIndifferentAnswer));
+      const options: unknown[] = accepted;
+      return (
+        chosenOptions(userAnswer).some(option => options.includes(option)) ||
+        (isIndifferentAnswer(userAnswer) && accepted.some(isIndifferentAnswer))
+      );
     }
     return accepted === userAnswer;
   });

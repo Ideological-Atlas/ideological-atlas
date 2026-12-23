@@ -364,6 +364,7 @@ def put_conditioner(payload: dict[str, Any], conditioner_uuid: str | None = None
         "description_en": payload.get("description_en"),
         "accepted_values_es": values_es,
         "accepted_values_en": values_en,
+        "multiple": bool(payload.get("multiple")),
         "type": payload.get("type", "categorical"),
         "source_axis_uuid": payload.get("source_axis_uuid"),
         "axis_min_value": payload.get("axis_min_value"),

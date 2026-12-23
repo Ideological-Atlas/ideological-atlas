@@ -56,6 +56,13 @@ class ConditionerModel(BaseModel):
         default=None,
         description="The accepted values in the other language, in the same order.",
     )
+    multiple: bool | None = Field(
+        default=None, description="Whether several options can be chosen, joined by '|'."
+    )
+    option_groups: dict[str, list[str]] | None = Field(
+        default=None,
+        description="Options that stand for others. Without any, it excludes all the rest.",
+    )
     condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
     source_axis_uuid: str | None = None
     axis_min_value: int | None = Field(

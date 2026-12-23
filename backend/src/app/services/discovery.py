@@ -83,6 +83,7 @@ def context_comparison_rows(
     checkpoints, but do not appear as public comparison rows.
     """
     target = profile_context_items(content, profile)
+    written = context_answers(profile)
     assessments = profile.context_assessments
     rows = []
     for conditioner in context_conditioners(content):
@@ -101,16 +102,20 @@ def context_comparison_rows(
         my_answer = (
             content.canonical_answer(uuid, mine.value) if mine and mine.value is not None else None
         )
-        match = my_answer == target_answer if my_answer is not None else None
-        if match is False and mine and mine.is_indifferent:
-            match = None
+        agreement = (
+            None
+            if my_answer is None
+            else AffinityCalculator.answer_agreement(my_answer, target_answer)
+        )
+        if not agreement and mine and mine.is_indifferent:
+            agreement = None
         justification = ""
         if assessment:
             justification = getattr(assessment, f"justification_{language}")
         rows.append(
             {
                 "conditioner": serialize_conditioner(conditioner, language, content),
-                "target_answer": str(content.answer_in(uuid, target_answer, language)),
+                "target_answer": str(content.answer_in(uuid, written[uuid], language)),
                 "target_status": assessment.status if assessment else "answered",
                 "target_source_ids": [
                     source_id for source_id in source_ids if source_id not in INTERNAL_SOURCE_IDS
@@ -119,8 +124,8 @@ def context_comparison_rows(
                 "my_answer": (
                     None if my_answer is None else str(content.answer_in(uuid, my_answer, language))
                 ),
-                "match": match,
-                "affinity": 100.0 if match else 0.0 if match is False else None,
+                "match": None if agreement is None else agreement > 0,
+                "affinity": None if agreement is None else round(agreement * 100, 2),
             }
         )
     return rows

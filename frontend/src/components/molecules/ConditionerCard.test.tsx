@@ -6,7 +6,7 @@ import { ConditionerCard } from './ConditionerCard';
 import { TypeEnum } from '@/lib/client/models/TypeEnum';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
 
-const card = (question: Partial<IdeologyConditioner>, props: object) =>
+const card = (question: Partial<IdeologyConditioner> & { multiple?: boolean }, props: object) =>
   renderToStaticMarkup(
     <NextIntlClientProvider locale="es" messages={messages}>
       <ConditionerCard
@@ -34,4 +34,17 @@ it('does not read the indifference of somebody else as a no', () => {
     { onSave: () => {}, variant: 'other', otherAnswer: 'Indifferent', targetUsername: 'ana' },
   );
   expect(html).toMatch(/@ana:<\/span><span[^>]*>Indiferente</);
+});
+
+it('shows every option of a question that takes several', () => {
+  const languages = { type: TypeEnum.CATEGORICAL, accepted_values: ['Inglés', 'Francés', 'Chino'], multiple: true };
+  const html = card(languages, {
+    onSave: () => {},
+    answer: 'Inglés|Chino',
+    variant: 'other',
+    otherAnswer: 'Francés|Chino',
+  });
+  expect(html.match(/aria-pressed="true"[^>]*>[^<]+/g)?.map(text => text.split('>')[1])).toEqual(['Inglés', 'Chino']);
+  expect(html).toContain('Puedes elegir varias');
+  expect(html).toContain('Francés, Chino');
 });

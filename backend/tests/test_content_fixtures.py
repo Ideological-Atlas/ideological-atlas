@@ -316,6 +316,16 @@ class FixtureIntegrityTest(unittest.TestCase):
             if "[TEST" not in context["name_es"]:
                 self.assertEqual(len(spanish), len(english), context["name_es"])
 
+    def test_option_groups_only_name_options_of_their_question(self) -> None:
+        multiple = {pk: item for pk, item in self.conditioners.items() if item.get("multiple")}
+        self.assertEqual(set(multiple), {38, 41, 42})
+        for context in multiple.values():
+            options = set(context["accepted_values_es"])
+            self.assertFalse(any("|" in option for option in options))
+            for name, members in context["option_groups"].items():
+                self.assertLessEqual({name, *members}, options)
+                self.assertTrue(set(members).isdisjoint(context["option_groups"]))
+
     def test_indifference_keeps_the_questions_that_need_no_change(self) -> None:
         """Whoever does not care about leaving the EU still lives in it."""
         for rule in (*self.axis_rules, *self.conditioner_rules):
