@@ -1,10 +1,11 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { clsx } from 'clsx';
 import { useTranslations } from 'next-intl';
 import { Button } from '@/components/atoms/Button';
 import { QUICK_VALUES } from '@/hooks/controllers/useQuickTest';
+import { axisSides } from '@/lib/domain/axis-sides';
 import type { QuickTestAxis } from '@/lib/client/services/QuickTestService';
 import type { AnswerData } from '@/types/atlas';
 
@@ -17,6 +18,7 @@ interface QuickTestQuestionProps {
   total: number;
   comparing: boolean;
   onChoose: (value: Choice) => void;
+  onClear: () => void;
   onNext: () => void;
   onPrevious?: () => void;
 }
@@ -40,6 +42,7 @@ export function QuickTestQuestion({
   total,
   comparing,
   onChoose,
+  onClear,
   onNext,
   onPrevious,
 }: QuickTestQuestionProps) {
@@ -56,13 +59,20 @@ export function QuickTestQuestion({
     if (index > 0) heading.current?.focus({ preventScroll: true });
   }, [index]);
 
+  const sides = axisSides(axis);
+  // Choosing the same answer again removes it.
+  const toggle = useCallback(
+    (value: Choice) => (value === selected ? onClear() : onChoose(value)),
+    [onChoose, onClear, selected],
+  );
+
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
       const target = event.target as HTMLElement;
       const number = Number(event.key);
-      if (number >= 1 && number <= QUICK_VALUES.length) onChoose(QUICK_VALUES[number - 1]);
-      else if (event.key === '0') onChoose('indifferent');
+      if (number >= 1 && number <= QUICK_VALUES.length) toggle(QUICK_VALUES[number - 1]);
+      else if (event.key === '0') toggle('indifferent');
       else if (event.key === 'Enter' && selected !== undefined && !target.closest('button, a')) onNext();
       else if (event.key === 'Backspace' && !target.closest('input:not([type="radio"]), textarea')) onPrevious?.();
       else return;
@@ -70,7 +80,7 @@ export function QuickTestQuestion({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [onChoose, onNext, onPrevious, selected]);
+  }, [toggle, onNext, onPrevious, selected]);
 
   const labels: Record<(typeof QUICK_VALUES)[number], string> = {
     [-80]: t('strongly', { side: axis.left_label ?? '' }),
@@ -97,6 +107,10 @@ export function QuickTestQuestion({
         aria-label={label}
         checked={selected === value}
         onChange={() => onChoose(value)}
+        // A marked radio reports no change when it is pressed again, only the click.
+        onClick={() => {
+          if (selected === value) onClear();
+        }}
       />
       {content}
     </label>
@@ -127,16 +141,22 @@ export function QuickTestQuestion({
       </div>
 
       <section className="border-border bg-card flex flex-1 flex-col gap-8 rounded-2xl border p-5 shadow-sm sm:flex-none sm:p-8">
-        {/* The description of every question only repeats its two ends, so it is left out here. */}
         <h1 ref={heading} tabIndex={-1} className="text-2xl leading-tight font-black outline-none sm:text-3xl">
           {axis.name}
         </h1>
 
         <fieldset className="mt-auto space-y-5 sm:mt-0">
           <legend className="sr-only">{axis.name}</legend>
-          <div aria-hidden="true" className="grid grid-cols-2 gap-6 text-sm leading-snug font-bold sm:text-base">
-            <span className="break-words">{axis.left_label}</span>
-            <span className="text-right break-words">{axis.right_label}</span>
+          <div className="grid grid-cols-2 gap-6 text-sm leading-snug">
+            {[
+              { label: axis.left_label, meaning: sides.left, align: '' },
+              { label: axis.right_label, meaning: sides.right, align: 'text-right' },
+            ].map(({ label, meaning, align }) => (
+              <div key={align} className={clsx('space-y-1.5 break-words', align)}>
+                <p className="font-bold sm:text-base">{label}</p>
+                {meaning && <p className="text-muted-foreground">{meaning}</p>}
+              </div>
+            ))}
           </div>
           <div className="flex items-center justify-between gap-1">
             {QUICK_VALUES.map((value, position) =>
@@ -159,9 +179,23 @@ export function QuickTestQuestion({
               ),
             )}
           </div>
-          <p aria-hidden="true" className="text-muted-foreground min-h-10 text-center text-sm">
-            {selected === undefined || selected === 'indifferent' ? t('choose') : labels[selected]}
-          </p>
+          <div className="flex min-h-16 flex-col items-center gap-1 text-center text-sm">
+            <p aria-hidden="true" className="text-muted-foreground">
+              {selected === undefined ? t('choose') : selected === 'indifferent' ? t('indifferent') : labels[selected]}
+            </p>
+            {selected !== undefined && (
+              <button
+                type="button"
+                onClick={() => {
+                  onClear();
+                  heading.current?.focus({ preventScroll: true });
+                }}
+                className="text-primary min-h-9 rounded-sm px-2 font-semibold underline-offset-4 hover:underline"
+              >
+                {t('clear')}
+              </button>
+            )}
+          </div>
           {option(
             'indifferent',
             t('indifferent'),

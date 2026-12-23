@@ -55,6 +55,7 @@ export function QuickTestView() {
             total={test.axes.length}
             comparing={Boolean(target)}
             onChoose={test.choose}
+            onClear={test.clear}
             onNext={test.next}
             onPrevious={test.index > 0 ? test.previous : undefined}
           />

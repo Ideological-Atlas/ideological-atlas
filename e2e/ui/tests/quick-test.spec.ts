@@ -4,7 +4,7 @@ const axes = ["Uno", "Dos", "Tres"].map((name, index) => ({
   uuid: `0000000000000000000000000000000${index + 1}`,
   section_uuid: "000000000000000000000000000000aa",
   name: `Pregunta ${name}`,
-  description: null,
+  description: `Izquierda ${name}: Lo que implica un lado.\nDerecha ${name}: Lo que implica el otro.`,
   left_label: `Izquierda ${name}`,
   right_label: `Derecha ${name}`,
 }));
@@ -69,4 +69,32 @@ test("the next button is always within reach on a phone", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Siguiente" })).toBeInViewport({
     ratio: 1,
   });
+});
+
+test("an answer can be removed to skip the question", async ({ page }) => {
+  const middle = page.getByRole("radio", { name: "En un punto intermedio" });
+  const skip = page.getByRole("button", { name: "Saltar" });
+  await expect(page.getByText("Lo que implica un lado.")).toBeVisible();
+  await expect(page.getByText("Lo que implica el otro.")).toBeVisible();
+
+  await page.getByTitle("En un punto intermedio").click();
+  await expect(middle).toBeChecked();
+  await expect(skip).toHaveCount(0);
+  await page.getByTitle("En un punto intermedio").click();
+  await expect(middle).not.toBeChecked();
+  await expect(skip).toBeVisible();
+
+  await page.getByTitle("Me resulta indiferente").click();
+  await page.getByRole("button", { name: "Quitar respuesta" }).click();
+  await expect(skip).toBeVisible();
+
+  await page.keyboard.press("2");
+  await expect(skip).toHaveCount(0);
+  await page.keyboard.press("2");
+  await skip.click();
+  await expect(
+    page.getByRole("heading", { name: "Pregunta Dos" }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Anterior" }).click();
+  await expect(skip).toBeVisible();
 });
