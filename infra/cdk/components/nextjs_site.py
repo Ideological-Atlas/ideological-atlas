@@ -78,6 +78,8 @@ PUBLIC_PAGES = (
 
 # The origin does not receive the Host header, and it trusts `x-forwarded-host`. Writing it here
 # keeps a visitor from choosing it and leaving a redirect to another site in the shared cache.
+# OpenNext renews an expired page by asking for it through this distribution. A copy from the cache
+# would answer that request and the page would stay old, so each one gets a cache key of its own.
 VIEWER_REQUEST = """
 var CANONICAL = %s;
 var ALTERNATE = %s;
@@ -105,6 +107,10 @@ function handler(event) {
         };
     }
     request.headers['x-forwarded-host'] = { value: host };
+    delete request.headers['x-revalidation-id'];
+    if (request.headers['x-prerender-revalidate']) {
+        request.headers['x-revalidation-id'] = { value: event.context.requestId };
+    }
     return request;
 }
 """
@@ -423,6 +429,7 @@ class NextJsSite(Construct):
                 "next-router-prefetch",
                 "next-router-segment-prefetch",
                 "next-url",
+                "x-revalidation-id",
             ),
             cookie_behavior=cloudfront.CacheCookieBehavior.none(),
             enable_accept_encoding_gzip=True,

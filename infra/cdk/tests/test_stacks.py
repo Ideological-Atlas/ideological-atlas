@@ -217,6 +217,7 @@ class AppStackTestCase(unittest.TestCase):
         self.assertEqual(variants["CookiesConfig"]["CookieBehavior"], "none")
         self.assertIn("rsc", variants["HeadersConfig"]["Headers"])
         self.assertIn("next-router-state-tree", variants["HeadersConfig"]["Headers"])
+        self.assertIn("x-revalidation-id", variants["HeadersConfig"]["Headers"])
         distributions = self.template.find_resources("AWS::CloudFront::Distribution")
         behaviours = [
             behaviour
@@ -290,6 +291,24 @@ class AppStackTestCase(unittest.TestCase):
                 "example.com",
             ],
         )
+
+    def test_a_cached_copy_never_answers_the_renewal_of_a_page(self) -> None:
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("Node is not available")
+        script = f"""{viewer_request_code("example.com", [])}
+        const run = (requestId, extra) => handler({{context: {{requestId}}, request: {{
+            uri: '/es/entities/x', querystring: {{}},
+            headers: {{host: {{value: 'example.com'}}, ...extra}},
+        }}}}).headers['x-revalidation-id']?.value ?? null;
+        const renewal = {{'x-prerender-revalidate': {{value: 'token'}}}};
+        const forged = {{'x-revalidation-id': {{value: 'chosen'}}}};
+        console.log(JSON.stringify([
+            run('a', renewal), run('b', {{...renewal, ...forged}}),
+            run('c', forged), run('d', {{}}),
+        ]));"""
+        output = subprocess.run([node, "-e", script], capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(output.stdout), ["a", "b", None, None])
 
     def test_main_table_cannot_be_deleted_by_mistake(self) -> None:
         self.template.has_resource_properties(
