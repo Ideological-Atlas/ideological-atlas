@@ -139,7 +139,10 @@ class PositionJustificationChunkTests(unittest.TestCase):
                 stderr="",
             )
 
-        with patch.object(justifications.subprocess, "run", side_effect=fake_run) as run:
+        with (
+            patch.object(justifications.shutil, "which", return_value="codex"),
+            patch.object(justifications.subprocess, "run", side_effect=fake_run) as run,
+        ):
             result = justifications.codex_cli_call(
                 "gpt-6-luna", {"system": "sistema", "user": "solicitud"}
             )
