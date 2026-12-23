@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { createActorModels } from './actor-models';
 import { ellipseRoute, groundRoute, TRAVELLER_ROUTES, walkingLoop } from './actor-routes';
 import { paperHeight } from './book-geometry';
+import type { Steps } from './in-slices';
 import { palette, type Chapter } from './palette';
 
 export interface AmbientActor {
@@ -41,12 +42,12 @@ function followRoute(
   return actor;
 }
 
-export function buildActors(
+export function* buildActors(
   chapter: Chapter,
   side: number,
   surface: THREE.Group,
   models: ReturnType<typeof createActorModels>,
-) {
+): Steps<AmbientActor[]> {
   const actors: AmbientActor[] = [];
   const colors = [palette.roof, palette.waterDeep, palette.gold];
   if (chapter === 'landscapes') {
@@ -56,6 +57,7 @@ export function buildActors(
       actors.push(
         followRoute(models.person(colors[index], true), route, 28 + index * 7 + (side > 0 ? 3 : 0), index * 0.37 + 0.1),
       );
+      yield;
     }
   } else if (chapter === 'connections') {
     if (side < 0) {
@@ -83,6 +85,7 @@ export function buildActors(
           (index * 0.29 + (side > 0 ? 0.18 : 0.05)) % 1,
         ),
       );
+      yield;
     }
   }
   return actors;

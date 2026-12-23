@@ -177,3 +177,12 @@ test("atlas keeps its illustration when WebGL is unavailable", async ({
     page.getByRole("link", { name: "Hacer el test rápido" }),
   ).toBeVisible();
 });
+
+test("links answer while the atlas is still being prepared", async ({
+  page,
+}) => {
+  await page.goto("/es", { waitUntil: "commit" });
+  const link = page.locator('main a[href="/es/encyclopedia"]').first();
+  await link.click();
+  await expect(page).toHaveURL(/\/es\/encyclopedia$/, { timeout: 5000 });
+});

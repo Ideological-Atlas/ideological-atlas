@@ -1,9 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import * as THREE from 'three';
-import { buildSpread } from './landscapes';
+import { buildSpread as buildSpreadInSteps } from './landscapes';
+import type { Steps } from './in-slices';
 import { disposeObject, paperHeight } from './book-geometry';
-import { CHAPTERS } from './palette';
-import { ellipseRoute, TRAVELLER_ROUTES, walkingLoop } from './actor-routes';
+import { CHAPTERS, type Chapter } from './palette';
+import { ellipseRoute, surfaceHeights, TRAVELLER_ROUTES, walkingLoop } from './actor-routes';
+
+function complete<T>(steps: Steps<T>): T {
+  for (;;) {
+    const step = steps.next();
+    if (step.done) return step.value;
+  }
+}
+
+const buildSpread = (chapter: Chapter) => complete(buildSpreadInSteps(chapter));
 
 function actors(group: THREE.Group) {
   return group.children.flatMap(half => half.children.filter(child => child instanceof THREE.Group));
@@ -30,6 +40,32 @@ describe('living atlas spreads', () => {
       disposeObject(spread.group);
     }
   });
+
+  it.each(CHAPTERS)(
+    '%s gives the height that a ray from above would find',
+    chapter => {
+      const spread = buildSpread(chapter);
+      const ray = new THREE.Raycaster();
+      const down = new THREE.Vector3(0, -1, 0);
+      try {
+        spread.group.updateMatrixWorld(true);
+        spread.group.children.forEach((half, side) => {
+          const points = Array.from({ length: 60 }, (_, index) => {
+            const x = 0.2 + ((index * 0.6180339) % 1) * 2.1;
+            return new THREE.Vector3(side ? x : -x, 0, -1.4 + ((index * 0.7548776) % 1) * 2.8);
+          });
+          const surface = half.children.filter(child => child instanceof THREE.Mesh);
+          surfaceHeights(points, half as THREE.Group).forEach((height, index) => {
+            ray.set(new THREE.Vector3(points[index].x, 3, points[index].z), down);
+            expect(height).toBeCloseTo(ray.intersectObjects(surface)[0].point.y, 4);
+          });
+        });
+      } finally {
+        disposeObject(spread.group);
+      }
+    },
+    30_000,
+  );
 
   it('does not advance the other spread clock', () => {
     const first = buildSpread('society');

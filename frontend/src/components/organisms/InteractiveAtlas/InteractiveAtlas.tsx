@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { HERO_IMAGE_SRC } from '@/lib/brand';
 import type { AtlasScene } from './atlas-scene';
+import { pageIsIdle } from './in-slices';
 import { CHAPTERS } from './palette';
 import styles from './InteractiveAtlas.module.css';
 
@@ -58,41 +59,50 @@ export function InteractiveAtlas() {
   useEffect(() => {
     const element = canvas.current;
     if (!element) return;
-    let cancelled = false;
+    const cancellation = new AbortController();
+    const { signal } = cancellation;
     let currentScene: AtlasScene | null = null;
     const observer = new IntersectionObserver(
       async ([entry]) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
         try {
+          // The still image is already there: links and buttons must answer before the relief.
+          await pageIsIdle(signal);
+          if (signal.aborted) return;
           const { createAtlasScene } = await import('./atlas-scene');
-          if (cancelled) return;
-          currentScene = createAtlasScene(element, {
-            ambientEnabled: ambientPreference.current,
-            onMotionPreference: setReducedMotion,
-            onChange: (index, busy) => {
-              setPage(index);
-              setTurning(busy);
+          const created = await createAtlasScene(
+            element,
+            {
+              ambientEnabled: ambientPreference.current,
+              onMotionPreference: setReducedMotion,
+              onChange: (index, busy) => {
+                setPage(index);
+                setTurning(busy);
+              },
+              onError: () => {
+                currentScene?.dispose();
+                currentScene = null;
+                scene.current = null;
+                setTurning(false);
+                setStatus('error');
+              },
             },
-            onError: () => {
-              currentScene?.dispose();
-              currentScene = null;
-              scene.current = null;
-              setTurning(false);
-              setStatus('error');
-            },
-          });
-          scene.current = currentScene;
+            signal,
+          );
+          if (signal.aborted) return created.dispose();
+          currentScene = created;
+          scene.current = created;
           setStatus('ready');
         } catch {
-          if (!cancelled) setStatus('error');
+          if (!signal.aborted) setStatus('error');
         }
       },
       { rootMargin: '150px' },
     );
     observer.observe(element);
     return () => {
-      cancelled = true;
+      cancellation.abort();
       observer.disconnect();
       currentScene?.dispose();
       scene.current = null;

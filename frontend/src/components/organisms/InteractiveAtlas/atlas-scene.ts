@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { buildBook, disposeObject, material, mesh, PAGE_WIDTH, pageGeometry, paperHeight } from './book-geometry';
-import { buildSpread } from './landscapes';
+import { inSlices, type Steps } from './in-slices';
+import { buildSpread, type Spread } from './landscapes';
 import { CHAPTERS, palette } from './palette';
 import { createPageTexture } from './page-texture';
 
@@ -30,7 +31,25 @@ function foldHalf(half: THREE.Object3D, scale: number) {
   half.position.y = paperHeight(PAGE_WIDTH / 2) * (1 - scale);
 }
 
-export function createAtlasScene(canvas: HTMLCanvasElement, options: SceneOptions): AtlasScene {
+function* buildPieces(): Steps<{ book: THREE.Group; animatedSpreads: Spread[]; pageTextures: THREE.Texture[] }> {
+  const book = yield* buildBook();
+  const animatedSpreads: Spread[] = [];
+  const pageTextures: THREE.Texture[] = [];
+  for (const chapter of CHAPTERS) {
+    animatedSpreads.push(yield* buildSpread(chapter));
+    pageTextures.push(createPageTexture(chapter));
+    yield;
+  }
+  return { book, animatedSpreads, pageTextures };
+}
+
+/** Rejects when the signal is aborted before the scene is ready. Nothing is left behind. */
+export async function createAtlasScene(
+  canvas: HTMLCanvasElement,
+  options: SceneOptions,
+  signal: AbortSignal,
+): Promise<AtlasScene> {
+  const { book, animatedSpreads, pageTextures } = await inSlices(buildPieces(), signal);
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'low-power' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
   renderer.shadowMap.enabled = true;
@@ -58,16 +77,13 @@ export function createAtlasScene(canvas: HTMLCanvasElement, options: SceneOption
   fill.position.set(4, 3, -3);
   scene.add(fill);
 
-  const book = buildBook();
   book.rotation.y = REST_ROTATION;
   scene.add(book);
-  const animatedSpreads = CHAPTERS.map(buildSpread);
   const spreads = animatedSpreads.map(spread => spread.group);
   spreads.forEach((spread, index) => {
     spread.visible = index === 0;
     book.add(spread);
   });
-  const pageTextures = CHAPTERS.map(createPageTexture);
   const leafMaterial = material(palette.paper, { side: THREE.DoubleSide, map: pageTextures[0] });
   const leaf = mesh(pageGeometry(1, 0.02), leafMaterial);
   leaf.visible = false;
@@ -78,6 +94,21 @@ export function createAtlasScene(canvas: HTMLCanvasElement, options: SceneOption
   shadow.position.y = -0.24;
   shadow.castShadow = false;
   scene.add(shadow);
+
+  function release() {
+    leafMaterial.map = null;
+    pageTextures.forEach(texture => texture.dispose());
+    disposeObject(scene);
+    key.shadow.dispose();
+    renderer.dispose();
+  }
+
+  // The graphics card prepares its programs on its own; the first frame would otherwise wait for them.
+  await renderer.compileAsync(scene, camera);
+  if (signal.aborted) {
+    release();
+    throw signal.reason;
+  }
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let motionReduced = reducedMotion.matches;
@@ -287,11 +318,7 @@ export function createAtlasScene(canvas: HTMLCanvasElement, options: SceneOption
       canvas.removeEventListener('webglcontextlost', contextLost);
       document.removeEventListener('visibilitychange', visibilityChanged);
       reducedMotion.removeEventListener('change', motionPreferenceChanged);
-      leafMaterial.map = null;
-      pageTextures.forEach(texture => texture.dispose());
-      disposeObject(scene);
-      key.shadow.dispose();
-      renderer.dispose();
+      release();
     },
   };
 }

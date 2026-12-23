@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { material, mesh, pageGeometry, paperHeight, path } from './book-geometry';
 import { palette, type Chapter } from './palette';
+import type { Steps } from './in-slices';
 import { mergeMeshes } from './merge-meshes';
 import { createActorModels } from './actor-models';
 import { buildActors, type AmbientActor } from './ambient-actors';
@@ -33,7 +34,7 @@ function contour(x: number, z: number, rx: number, rz: number, height: number, c
   return object;
 }
 
-function mountain(x: number, z: number, rx: number, rz: number, levels: number, seed: number) {
+function* mountain(x: number, z: number, rx: number, rz: number, levels: number, seed: number): Steps<THREE.Group> {
   const group = new THREE.Group();
   for (let level = 0; level < levels; level++) {
     const ratio = Math.pow(1 - level / levels, 1.15);
@@ -49,6 +50,7 @@ function mountain(x: number, z: number, rx: number, rz: number, levels: number, 
         seed,
       ),
     );
+    yield;
   }
   return group;
 }
@@ -179,35 +181,46 @@ function river() {
   return group;
 }
 
-function terrain(side: number) {
+function* terrain(side: number): Steps<THREE.Group> {
   const group = new THREE.Group();
   group.add(mapGround(side));
+  yield;
   if (side < 0) {
-    group.add(mountain(-1.17, -0.95, 0.86, 0.6, 16, 1));
-    group.add(mountain(-2.0, -0.67, 0.32, 0.63, 10, 3));
-    group.add(mountain(-0.56, 1.03, 0.37, 0.47, 8, 5));
-    group.add(mountain(-2.02, 1.04, 0.27, 0.44, 6, 1));
+    group.add(yield* mountain(-1.17, -0.95, 0.86, 0.6, 16, 1));
+    group.add(yield* mountain(-2.0, -0.67, 0.32, 0.63, 10, 3));
+    group.add(yield* mountain(-0.56, 1.03, 0.37, 0.47, 8, 5));
+    group.add(yield* mountain(-2.02, 1.04, 0.27, 0.44, 6, 1));
     group.add(lake(-1.38, 0.55, 0.84, 0.72, 2));
+    yield;
     group.add(route(TRAVELLER_ROUTES[0], palette.gold));
+    yield;
     group.add(route(TRAVELLER_ROUTES[1], palette.water));
+    yield;
   } else {
-    group.add(mountain(1.84, -1.0, 0.47, 0.5, 13, 2));
-    group.add(mountain(0.39, -1.23, 0.26, 0.28, 7, 3));
-    group.add(mountain(1.78, 0.76, 0.52, 0.59, 12, 6));
-    group.add(mountain(1.62, -0.15, 0.38, 0.42, 8, 1));
+    group.add(yield* mountain(1.84, -1.0, 0.47, 0.5, 13, 2));
+    group.add(yield* mountain(0.39, -1.23, 0.26, 0.28, 7, 3));
+    group.add(yield* mountain(1.78, 0.76, 0.52, 0.59, 12, 6));
+    group.add(yield* mountain(1.62, -0.15, 0.38, 0.42, 8, 1));
     group.add(river());
+    yield;
     group.add(lake(2.08, -0.02, 0.2, 0.29, 4));
+    yield;
     group.add(route(TRAVELLER_ROUTES[2], palette.gold));
+    yield;
     group.add(route(TRAVELLER_ROUTES[3], palette.gold));
+    yield;
   }
-  for (let i = 0; i < 10; i++)
+  for (let i = 0; i < 10; i++) {
     group.add(tree(side * (0.27 + i * 0.057), (side < 0 ? -0.05 : 1.3) + Math.sin(i * 2) * 0.1, 0.55));
+    yield;
+  }
   return group;
 }
 
-function islands(side: number) {
+function* islands(side: number): Steps<THREE.Group> {
   const group = new THREE.Group();
   group.add(mapGround(side, palette.water));
+  yield;
   const locations =
     side < 0
       ? [
@@ -223,7 +236,7 @@ function islands(side: number) {
           [0.83, 1.02, 0.3],
         ];
   for (const [x, z, size] of locations) {
-    group.add(mountain(side * x, z, size, size * 0.9, 5, x * 10));
+    group.add(yield* mountain(side * x, z, size, size * 0.9, 5, x * 10));
   }
   const connection = locations.map(([x, z]) => new THREE.Vector3(side * x, paperHeight(x) + 0.35, z));
   for (let i = 0; i < connection.length - 1; i++) {
@@ -232,6 +245,7 @@ function islands(side: number) {
     const middle = start.clone().lerp(end, 0.5);
     middle.y += 0.4;
     group.add(path([start, middle, end], palette.gold, 0.014));
+    yield;
   }
   for (let i = 0; i < 13; i++) {
     const x = side * (0.48 + ((i * 7) % 17) * 0.105);
@@ -247,14 +261,16 @@ function islands(side: number) {
         0.006,
       ),
     );
+    yield;
   }
   return group;
 }
 
-function town(side: number) {
+function* town(side: number): Steps<THREE.Group> {
   const group = new THREE.Group();
   group.add(mapGround(side));
-  group.add(mountain(side * 1.55, -1.0, 0.65, 0.39, 7, 2));
+  yield;
+  group.add(yield* mountain(side * 1.55, -1.0, 0.65, 0.39, 7, 2));
   for (let i = 0; i < 15; i++) {
     const x = side * (0.58 + (i % 5) * 0.31 + (side > 0 ? Math.sin(i) * 0.04 : 0));
     const z = -0.42 + Math.floor(i / 5) * 0.43;
@@ -270,8 +286,12 @@ function town(side: number) {
       window.position.set(x + dx, paperHeight(x) + 0.09 + height * 0.6, z + 0.112);
       group.add(window);
     }
+    yield;
   }
-  for (let i = 0; i < 12; i++) group.add(tree(side * (0.5 + i * 0.14), 0.91 + Math.sin(i * 2) * 0.16));
+  for (let i = 0; i < 12; i++) {
+    group.add(tree(side * (0.5 + i * 0.14), 0.91 + Math.sin(i * 2) * 0.16));
+    yield;
+  }
   group.add(
     route(
       [
@@ -287,7 +307,12 @@ function town(side: number) {
   return group;
 }
 
-export function buildSpread(chapter: Chapter) {
+export interface Spread {
+  group: THREE.Group;
+  update: (deltaSeconds: number) => void;
+}
+
+export function* buildSpread(chapter: Chapter): Steps<Spread> {
   const group = new THREE.Group();
   const models = createActorModels();
   const actors: AmbientActor[] = [];
@@ -295,10 +320,11 @@ export function buildSpread(chapter: Chapter) {
   for (const side of [-1, 1]) {
     const half = new THREE.Group();
     half.add(mesh(pageGeometry(side), material(palette.paper, { side: THREE.DoubleSide })));
-    const content = chapter === 'landscapes' ? terrain(side) : chapter === 'connections' ? islands(side) : town(side);
+    const build = chapter === 'landscapes' ? terrain : chapter === 'connections' ? islands : town;
+    const content = yield* build(side);
     half.add(content, compass(side));
-    const surface = mergeMeshes(half);
-    const inhabitants = buildActors(chapter, side, surface, models);
+    const surface = yield* mergeMeshes(half);
+    const inhabitants = yield* buildActors(chapter, side, surface, models);
     inhabitants.forEach(actor => surface.add(actor.group));
     actors.push(...inhabitants);
     group.add(surface);

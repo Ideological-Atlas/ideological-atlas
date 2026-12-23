@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { palette } from './palette';
+import type { Steps } from './in-slices';
 import { mergeMeshes } from './merge-meshes';
 
 export const PAGE_WIDTH = 2.55;
@@ -46,7 +47,7 @@ export function path(points: THREE.Vector3[], color: string, radius = 0.012) {
   return mesh(new THREE.TubeGeometry(curve, 80, radius, 6, false), material(color));
 }
 
-export function buildBook() {
+export function* buildBook(): Steps<THREE.Group> {
   const book = new THREE.Group();
   const paper = material(palette.paper, { side: THREE.DoubleSide });
   const edge = material(palette.paperEdge, { side: THREE.DoubleSide });
@@ -54,6 +55,7 @@ export function buildBook() {
   for (const side of [-1, 1]) {
     for (let layer = 0; layer < 14; layer++) {
       book.add(mesh(pageGeometry(side, -0.2 + layer * 0.015), layer % 3 === 0 ? edge : paper));
+      yield;
     }
     for (const offset of [-0.24, -0.28]) {
       book.add(mesh(pageGeometry(side, offset, PAGE_WIDTH + 0.1, PAGE_DEPTH + 0.16), cover));
@@ -74,7 +76,7 @@ export function buildBook() {
   ribbon.rotation.x = -Math.PI / 2 + 0.2;
   ribbon.position.set(0.1, 0.055, 1.88);
   book.add(ribbon);
-  return mergeMeshes(book);
+  return yield* mergeMeshes(book);
 }
 
 export function disposeObject(root: THREE.Object3D) {

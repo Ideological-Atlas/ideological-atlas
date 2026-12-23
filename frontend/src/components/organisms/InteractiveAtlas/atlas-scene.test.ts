@@ -13,6 +13,7 @@ vi.mock('three', async importOriginal => {
         setPixelRatio: vi.fn(),
         setSize: vi.fn(),
         render: vi.fn(),
+        compileAsync: vi.fn(async () => undefined),
         dispose: vi.fn(),
       };
     }),
@@ -24,7 +25,7 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-it('gates ambient frames, preserves spread clocks and cleans up scheduling', () => {
+it('gates ambient frames, preserves spread clocks and cleans up scheduling', async () => {
   let time = 0;
   let nextId = 0;
   const frames = new Map<number, FrameRequestCallback>();
@@ -58,12 +59,16 @@ it('gates ambient frames, preserves spread clocks and cleans up scheduling', () 
   );
   const canvas = Object.assign(new EventTarget(), { getBoundingClientRect: () => ({ width: 600, height: 450 }) });
   const onMotionPreference = vi.fn();
-  const api = createAtlasScene(canvas as unknown as HTMLCanvasElement, {
-    ambientEnabled: true,
-    onMotionPreference,
-    onChange: vi.fn(),
-    onError: vi.fn(),
-  });
+  const api = await createAtlasScene(
+    canvas as unknown as HTMLCanvasElement,
+    {
+      ambientEnabled: true,
+      onMotionPreference,
+      onChange: vi.fn(),
+      onError: vi.fn(),
+    },
+    new AbortController().signal,
+  );
   const renderer = vi.mocked(THREE.WebGLRenderer).mock.results[0].value as THREE.WebGLRenderer;
   const render = vi.mocked(renderer.render);
   function advance(milliseconds: number) {

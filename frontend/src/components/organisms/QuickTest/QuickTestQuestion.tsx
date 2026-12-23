@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { clsx } from 'clsx';
 import { useTranslations } from 'next-intl';
 import { Button } from '@/components/atoms/Button';
@@ -21,7 +21,6 @@ interface QuickTestQuestionProps {
   onPrevious?: () => void;
 }
 
-const ADVANCE_MS = 260;
 const SIZES = [
   'size-14 sm:size-16',
   'size-11 sm:size-13',
@@ -46,7 +45,6 @@ export function QuickTestQuestion({
 }: QuickTestQuestionProps) {
   const t = useTranslations('QuickTest');
   const heading = useRef<HTMLHeadingElement>(null);
-  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const selected: Choice | undefined = answer?.is_indifferent
     ? 'indifferent'
     : typeof answer?.value === 'number'
@@ -56,25 +54,15 @@ export function QuickTestQuestion({
   useEffect(() => {
     // A new question replaces the previous one: move there whoever follows the page by voice or keyboard.
     if (index > 0) heading.current?.focus({ preventScroll: true });
-    return () => clearTimeout(timer.current);
   }, [index]);
-
-  const chooseAndAdvance = useCallback(
-    (value: Choice) => {
-      onChoose(value);
-      clearTimeout(timer.current);
-      timer.current = setTimeout(onNext, ADVANCE_MS);
-    },
-    [onChoose, onNext],
-  );
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
       const target = event.target as HTMLElement;
       const number = Number(event.key);
-      if (number >= 1 && number <= QUICK_VALUES.length) chooseAndAdvance(QUICK_VALUES[number - 1]);
-      else if (event.key === '0') chooseAndAdvance('indifferent');
+      if (number >= 1 && number <= QUICK_VALUES.length) onChoose(QUICK_VALUES[number - 1]);
+      else if (event.key === '0') onChoose('indifferent');
       else if (event.key === 'Enter' && selected !== undefined && !target.closest('button, a')) onNext();
       else if (event.key === 'Backspace' && !target.closest('input:not([type="radio"]), textarea')) onPrevious?.();
       else return;
@@ -82,7 +70,7 @@ export function QuickTestQuestion({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [chooseAndAdvance, onNext, onPrevious, selected]);
+  }, [onChoose, onNext, onPrevious, selected]);
 
   const labels: Record<(typeof QUICK_VALUES)[number], string> = {
     [-80]: t('strongly', { side: axis.left_label ?? '' }),
@@ -109,10 +97,6 @@ export function QuickTestQuestion({
         aria-label={label}
         checked={selected === value}
         onChange={() => onChoose(value)}
-        // Arrow keys also fire a click, with no pointer behind it: only a tap moves on by itself.
-        onClick={event => {
-          if (event.detail > 0) chooseAndAdvance(value);
-        }}
       />
       {content}
     </label>
@@ -143,14 +127,10 @@ export function QuickTestQuestion({
       </div>
 
       <section className="border-border bg-card flex flex-1 flex-col gap-8 rounded-2xl border p-5 shadow-sm sm:flex-none sm:p-8">
-        <div className="space-y-3">
-          <h1 ref={heading} tabIndex={-1} className="text-2xl leading-tight font-black outline-none sm:text-3xl">
-            {axis.name}
-          </h1>
-          {axis.description && (
-            <p className="text-muted-foreground leading-relaxed whitespace-pre-line">{axis.description}</p>
-          )}
-        </div>
+        {/* The description of every question only repeats its two ends, so it is left out here. */}
+        <h1 ref={heading} tabIndex={-1} className="text-2xl leading-tight font-black outline-none sm:text-3xl">
+          {axis.name}
+        </h1>
 
         <fieldset className="mt-auto space-y-5 sm:mt-0">
           <legend className="sr-only">{axis.name}</legend>
@@ -195,7 +175,8 @@ export function QuickTestQuestion({
           )}
         </fieldset>
 
-        <div className="flex items-center justify-between gap-3">
+        {/* Within reach on a phone, however long the question is. */}
+        <div className="bg-card border-border sticky bottom-0 -mx-5 -mb-5 flex items-center justify-between gap-3 rounded-b-2xl border-t px-5 py-3 sm:static sm:m-0 sm:border-0 sm:p-0">
           <Button variant="ghost" onClick={onPrevious} disabled={!onPrevious}>
             <span aria-hidden="true" className="material-symbols-outlined text-[20px]">
               arrow_back
