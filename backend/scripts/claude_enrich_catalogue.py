@@ -100,6 +100,8 @@ REVIEWED_PREFIXES = ("direct-evidence", "documentary-")
 
 LIMITS = {"wiki_es": 36_000, "wiki_en": 18_000, "web": 6_000}
 MAX_WEB_DOCUMENTS = 4
+# Characters read of each article listed in ``evidence/extra.json`` or ``evidence/more.json``.
+EXTRA_LIMIT = 30_000
 MIN_MATERIAL = 1_500
 TRUNCATED = "\n[… documento recortado]"
 
@@ -240,6 +242,15 @@ def provenance(position: dict) -> str:
     return "documentada" if sources - METHOD_SOURCES else "sin_fuente"
 
 
+def is_explained(position: dict | None) -> bool:
+    """A value with cited documents, not an estimate that only kept its old source."""
+    return (
+        position is not None
+        and provenance(position) == "documentada"
+        and position.get("justification_es") != NOTES["estimate"][0]
+    )
+
+
 def published(rows: Iterable[dict]) -> list[dict]:
     return [row for row in rows if row.get("status") == "published"]
 
@@ -296,8 +307,42 @@ def downloaded_path(url: str) -> Path:
     return DATA / "evidence" / f"{hashlib.sha1(url.encode()).hexdigest()}.txt"
 
 
+def article_list(name: str, folder: Path | None = None) -> dict[str, Any]:
+    """Articles chosen by hand or by search for some cards, by entity uuid."""
+    path = (folder or DATA / "evidence") / name
+    return load_json(path) if path.exists() else {}
+
+
+def _article_row(url: str, stored: str = "") -> tuple[str, str, str, str, int]:
+    language = url.removeprefix("https://")[:2]
+    name = urllib.parse.unquote(url.rsplit("/wiki/", 1)[-1]).replace("_", " ")
+    text = _read(DATA / "evidence" / stored if stored else downloaded_path(url))
+    return url, f"Wikipedia ({language}): {name}", "Wikipedia", text, EXTRA_LIMIT
+
+
+def _documents(rows: list[tuple[str, str, str, str, int]]) -> list[Document]:
+    documents: list[Document] = []
+    for url, title, publisher, text, limit in rows:
+        clean, cut = trim(text, limit)
+        if len(clean) >= 200:
+            identifier = f"S{len(documents) + 1}"
+            documents.append(Document(identifier, url, title, publisher, clean, truncated=cut))
+    return documents
+
+
+def additional_documents(entity: dict) -> list[Document]:
+    """Texts that the first reading did not have: ``{uuid: [{"url", "path"}]}``."""
+    rows = article_list("more.json").get(entity["uuid"], [])
+    return _documents([_article_row(row["url"], row["path"]) for row in rows])
+
+
 def load_documents(entity: dict, editorial: Path = EDITORIAL) -> list[Document]:
-    """Documents the model may cite. A source without text is never offered."""
+    """Documents the model may cite. A source without text is never offered.
+
+    ``evidence/extra.json`` completes or corrects the articles of a card:
+    ``{uuid: {"add": [urls], "skip": [urls]}}``.
+    """
+    extra = article_list("extra.json").get(entity["uuid"], {})
     folder = editorial / "evidence-cache" / entity["uuid"]
     index = load_json(folder / "index.json") if (folder / "index.json").exists() else {}
     urls = entity.get("wikipedia_urls") or {}
@@ -316,13 +361,8 @@ def load_documents(entity: dict, editorial: Path = EDITORIAL) -> list[Document]:
     for row in (index.get("web") or [])[:MAX_WEB_DOCUMENTS]:
         text = _read(folder / row["path"])
         rows.append((row["url"], row["title"], row["publisher"], text, LIMITS["web"]))
-    documents: list[Document] = []
-    for url, title, publisher, text, limit in rows:
-        clean, cut = trim(text, limit)
-        if len(clean) >= 200:
-            identifier = f"S{len(documents) + 1}"
-            documents.append(Document(identifier, url, title, publisher, clean, truncated=cut))
-    return documents
+    rows = [row for row in rows if row[0] not in extra.get("skip", [])]
+    return _documents([*rows, *(_article_row(url) for url in extra.get("add", []))])
 
 
 def has_material(documents: list[Document]) -> bool:
@@ -558,6 +598,7 @@ def build_tasks(
     only: set[str] | None = None,
     axes_per_request: int = 140,
     editorial: Path = EDITORIAL,
+    additional: bool = False,
 ) -> tuple[list[Task], list[dict]]:
     """Return the requests and the entities skipped for lack of documents."""
     entities = {row["uuid"]: row for row in published(catalogue["entities"])}
@@ -573,7 +614,14 @@ def build_tasks(
         targets |= {row["entity_uuid"] for row in pending}
     if only:
         targets &= only
-    documents = {uuid: load_documents(entities[uuid], editorial) for uuid in sorted(targets)}
+    if additional:
+        targets &= set(article_list("more.json"))
+    documents = {
+        uuid: additional_documents(entities[uuid])
+        if additional
+        else load_documents(entities[uuid], editorial)
+        for uuid in sorted(targets)
+    }
     skipped = [entities[uuid] for uuid, files in documents.items() if not has_material(files)]
     documents = {uuid: files for uuid, files in documents.items() if has_material(files)}
     if pilot:
@@ -628,6 +676,8 @@ def positions_to_review(
         living = is_living(task.entity, task.documents)
         old = {row["axis_uuid"]: row for row in profiles[uuid]["positions"]}
         for axis, row in result["axes"].items():
+            if run.state.get("additional") and is_explained(old.get(axis)):
+                continue
             reasons = review.review_reasons(row, old.get(axis), living)
             if reasons:
                 found[uuid][axis] = (row, reasons)
@@ -1433,8 +1483,12 @@ def apply_positions(
     unsupported: str,
     version: str,
     today: str,
+    additional: bool = False,
 ) -> list[dict]:
     """Replace the positions of every profile whose requests are all complete.
+
+    ``additional`` only fills the axes that still have no cited explanation and
+    leaves the rest of the profile as it was.
 
     ``unsupported="no_evidence"`` empties the axes without evidence.
     ``unsupported="estimate"`` keeps their old value, labelled as an estimate.
@@ -1452,9 +1506,16 @@ def apply_positions(
         positions: list[dict] = []
         sections: dict[str, dict[str, dict]] = defaultdict(dict)
         cited: set[str] = set()
+        if additional:
+            for section in detailed.get(profile_uuid, {}).get("sections", []):
+                sections[section["section_uuid"]].update(section["axes"])
         for axis in axes:
             uuid = axis["uuid"]
             row, result = rows[uuid]
+            if additional and (is_explained(old.get(uuid)) or row["status"] != "numeric"):
+                if uuid in old:
+                    positions.append(old[uuid])
+                continue
             identifiers = [item["source"] for item in row.get("evidence", [])]
             sources = sorted(add_sources(catalogue, known, result, identifiers, today))
             cited.update(sources)
@@ -1549,6 +1610,7 @@ def apply_run(
         unsupported=unsupported or "no_evidence",
         version=f"{MODEL}-{run.folder.name}",
         today=today,
+        additional=bool(run.state.get("additional")),
     )
     check_catalogue(catalogue)
     stamp = time.strftime("%Y%m%dT%H%M%S")
@@ -1808,6 +1870,9 @@ def parser() -> argparse.ArgumentParser:
     cli.add_argument("--phase", choices=(*PHASES, REVIEW, "all"), default="descriptions")
     cli.add_argument("--scope", choices=("weak", "all"), default="weak")
     cli.add_argument("--pilot", type=int, default=0, metavar="N", help="a varied sample of N cards")
+    cli.add_argument(
+        "--additional", action="store_true", help="read more.json and only add what was missing"
+    )
     cli.add_argument("--entity", action="append", default=[], metavar="UUID")
     cli.add_argument("--effort", choices=EFFORTS, default="low")
     cli.add_argument("--cache-ttl", choices=tuple(CACHE_WRITE_FACTOR), default="1h")
@@ -1921,8 +1986,11 @@ def main(argv: list[str] | None = None) -> int:
             pilot=args.pilot,
             only=only,
             axes_per_request=args.axes_per_request,
+            additional=args.additional,
         )
     if args.submit:
+        if args.additional:
+            run.state["additional"] = True
         batches = submit(
             make_client(),
             run,

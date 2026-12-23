@@ -543,6 +543,13 @@ class ApplyTests(WorkspaceCase):
         rows = {row["uuid"]: row for row in catalogue["profiles"]}
         return {row["axis_uuid"]: row for row in rows[self.profile["uuid"]]["positions"]}
 
+    def replace_position(self, position: dict) -> None:
+        self.addCleanup(self.catalogue_path.write_bytes, self.catalogue_path.read_bytes())
+        catalogue = enrich.load_json(self.catalogue_path)
+        rows = catalogue["profiles"][0]["positions"]
+        rows[:] = [position if row["axis_uuid"] == position["axis_uuid"] else row for row in rows]
+        enrich.write_json(self.catalogue_path, catalogue)
+
     def test_copy_replaces_values_and_reasons_and_leaves_the_fixtures_alone(self):
         before = self.catalogue_path.read_bytes()
         self.store("descriptions", "positions")
@@ -573,6 +580,22 @@ class ApplyTests(WorkspaceCase):
         )
         self.assertEqual(rows[uuid]["value"], old[uuid]["value"])
         self.assertIn("sin evidencia", rows[uuid]["justification_es"])
+
+    def test_additional_run_only_fills_what_had_no_explanation(self):
+        self.store("positions")
+        catalogue = enrich.load_json(self.catalogue_path)
+        before = self.positions(catalogue)
+        source = next(row["uuid"] for row in catalogue["sources"] if row["uuid"][:4] == "web-")
+        uuid = self.axes[0]["uuid"]
+        self.run_state.state["additional"] = True
+        for explained in (False, True):
+            old = {**before[uuid], "status": "numeric", "value": 7, "source_ids": [source]}
+            old["justification_es"] = "Motivo." if explained else enrich.NOTES["estimate"][0]
+            self.replace_position(old)
+            rows = self.positions(self.apply(unsupported="estimate")[0])
+            self.assertEqual(rows[uuid]["value"] == 7, explained)
+            others = {key: row for key, row in rows.items() if key != uuid}
+            self.assertEqual(others, {key: before[key] for key in others})
 
     def test_incomplete_profile_is_left_untouched(self):
         self.store("positions", axes=self.axes[:140])
