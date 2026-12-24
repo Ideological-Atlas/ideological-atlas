@@ -7,7 +7,7 @@ import { twMerge } from 'tailwind-merge';
 import { SliderThumb } from '@/components/atoms/slider/SliderThumb';
 import { DEFAULT_MARGIN } from '@/lib/domain/answer-defaults';
 import { SliderMidpoints } from '@/components/atoms/slider/SliderMidpoints';
-import { nearestStance, type AxisMidpoint } from '@/lib/domain/axis-midpoints';
+import { nearestStances, type AxisMidpoint } from '@/lib/domain/axis-midpoints';
 import { SliderTrackVisuals } from '@/components/atoms/slider/SliderTrackVisuals';
 
 interface SliderProps {
@@ -116,9 +116,10 @@ export const Slider = ({
   };
   const nearest =
     midpoints.length && !isIndifferent && !isNotAnswered
-      ? nearestStance(value, midpoints, { left: leftLabel, right: rightLabel })
-      : undefined;
-  const nearestText = nearest ? `. ${t('slider_near')} ${nearest.label}` : '';
+      ? nearestStances(value, midpoints, { left: leftLabel, right: rightLabel })
+      : [];
+  const nearestText =
+    nearest.length > 1 ? `. ${t('slider_between')}` : nearest.length ? `. ${t('slider_near')} ${nearest[0].label}` : '';
   const interactive = !readOnly && Boolean(onChange);
   const controls = interactive && {
     left: {

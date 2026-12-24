@@ -4,18 +4,20 @@ export interface AxisMidpoint {
   label: string;
 }
 
-/** The named stance closest to a position. Both ends count as stances too. */
-export function nearestStance(
+/** The named stance closest to a position, or both when it is halfway. Both ends count as stances too. */
+export function nearestStances(
   position: number,
   midpoints: AxisMidpoint[],
   ends: { left?: string; right?: string },
-): AxisMidpoint | undefined {
-  const stances = [{ value: -100, label: ends.left ?? '' }, ...midpoints, { value: 100, label: ends.right ?? '' }];
-  return stances
-    .filter(stance => stance.label)
-    .reduce<
-      AxisMidpoint | undefined
-    >((best, stance) => (best && Math.abs(best.value - position) <= Math.abs(stance.value - position) ? best : stance), undefined);
+): AxisMidpoint[] {
+  const stances = [
+    { value: -100, label: ends.left ?? '' },
+    ...midpoints,
+    { value: 100, label: ends.right ?? '' },
+  ].filter(stance => stance.label);
+  const distance = (stance: AxisMidpoint) => Math.abs(stance.value - position);
+  const shortest = Math.min(...stances.map(distance));
+  return stances.filter(stance => distance(stance) === shortest);
 }
 
 /** Widest share of the track, in percent, that every label can take without touching the next one. */

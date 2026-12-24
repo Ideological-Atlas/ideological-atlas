@@ -4,8 +4,8 @@ import { midpointWidth, type AxisMidpoint } from '@/lib/domain/axis-midpoints';
 
 interface SliderMidpointsProps {
   midpoints: AxisMidpoint[];
-  /** The stance next to the answer, or nothing when there is no position to compare with. */
-  nearest?: AxisMidpoint;
+  /** The stance next to the answer: two when it is halfway, none when there is no position to compare with. */
+  nearest: AxisMidpoint[];
   color: string;
   isDraft?: boolean;
 }
@@ -21,6 +21,7 @@ export function SliderMidpoints({ midpoints, nearest, color, isDraft = false }: 
   // Custom colours can be too light to read as text.
   const textColor = `color-mix(in srgb, ${color} 80%, var(--foreground))`;
   const width = midpointWidth(midpoints);
+  const isNear = (value: number) => nearest.some(stance => stance.value === value);
 
   return (
     <div className="@container w-full" data-testid="axis-midpoints">
@@ -31,25 +32,26 @@ export function SliderMidpoints({ midpoints, nearest, color, isDraft = false }: 
               key={value}
               className={clsx(
                 'absolute top-0 h-1.5 w-1.5 -translate-x-1/2 rounded-full transition-colors',
-                value !== nearest?.value && 'bg-muted-foreground/60',
+                !isNear(value) && 'bg-muted-foreground/60',
               )}
               style={{
                 left: `${toPercent(value)}%`,
-                backgroundColor: value === nearest?.value ? color : undefined,
+                backgroundColor: isNear(value) ? color : undefined,
               }}
             />
           ))}
         </div>
         {/* Room for the longest label is always reserved, so that moving the answer never moves the page. */}
         <p className="min-h-16 px-1 pt-2 text-center text-sm leading-snug text-balance">
-          {nearest && (
+          {nearest.length > 1 && <span className="text-muted-foreground">{t('slider_between')}</span>}
+          {nearest.length === 1 && (
             <>
               <span className="text-muted-foreground block text-xs">{t('slider_near')}</span>
               <span
                 className={clsx('font-semibold', isDraft && 'text-muted-foreground')}
                 style={isDraft ? undefined : { color: textColor }}
               >
-                {nearest.label}
+                {nearest[0].label}
               </span>
             </>
           )}
@@ -58,7 +60,7 @@ export function SliderMidpoints({ midpoints, nearest, color, isDraft = false }: 
 
       <ul className="text-muted-foreground hidden min-h-12 text-xs leading-tight @xl:grid @xl:grid-cols-1">
         {midpoints.map(({ value, label }) => {
-          const active = value === nearest?.value && !isDraft;
+          const active = isNear(value) && !isDraft;
           return (
             <li
               key={value}
