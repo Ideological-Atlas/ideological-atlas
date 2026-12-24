@@ -117,6 +117,21 @@ test('preserves documentary quotes in their original language', async t => {
   assert.deepEqual(result.errors, []);
 });
 
+test('rejects guillemets and semicolons in public texts', async t => {
+  const root = await createFixture(
+    t,
+    { Common: { cancel: 'Cancel', styled: "<b style='color: red; margin: 0'>Hi</b>" } },
+    { Common: { cancel: 'Pulsa «Cancelar»', styled: "<b style='color: red; margin: 0'>Hola</b>" } },
+    {
+      '01-example.json': [{ fields: { name_en: 'One; two', name_es: 'Uno, dos', source_url: 'https://a.b/?a=1;b=2' } }],
+    },
+  );
+
+  const result = await checkI18n({ root });
+  expectFailure(result, /es\.json: use "quotes" and no semicolons at: Common\.cancel$/m);
+  expectFailure(result, /fields\.name_en: use "quotes" and no semicolons/);
+});
+
 test('fixes fixture translation order', async t => {
   const root = await createFixture(
     t,

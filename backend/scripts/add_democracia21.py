@@ -74,8 +74,8 @@ def position(axis: dict, *, miriam: bool) -> dict:
         "margin_left": 0,
         "margin_right": 0,
         "source_ids": [],
-        "justification_es": f"No se ha verificado una declaración directa de {subject_es} que permita situar su posición entre «{axis['left_label_es']}» y «{axis['right_label_es']}». Este eje queda pendiente de la revisión documental tras la presentación; la falta de evidencia no equivale a neutralidad ni permite copiar posiciones de otras entidades.",
-        "justification_en": f"No direct statement by {subject_en} has been verified that places their position between ‘{axis.get('left_label_en') or axis['left_label_es']}’ and ‘{axis.get('right_label_en') or axis['right_label_es']}’. Documentary review following the launch remains pending; missing evidence does not imply neutrality or justify copying another entity's positions.",
+        "justification_es": f'No se ha verificado una declaración directa de {subject_es} que permita situar su posición entre "{axis["left_label_es"]}" y "{axis["right_label_es"]}". Este eje queda pendiente de la revisión documental tras la presentación. La falta de evidencia no equivale a neutralidad ni permite copiar posiciones de otras entidades.',
+        "justification_en": f"No direct statement by {subject_en} has been verified that places their position between ‘{axis.get('left_label_en') or axis['left_label_es']}’ and ‘{axis.get('right_label_en') or axis['right_label_es']}’. Documentary review following the launch remains pending. Missing evidence does not imply neutrality or justify copying another entity's positions.",
     }
     if miriam and uuid == JUDICIAL_AXIS:
         row.update(
@@ -105,8 +105,8 @@ def profile(entity: dict, axes: list[dict], contexts: list[dict]) -> dict:
         "status": "draft",
         "scope": "general",
         "source_ids": entity["source_ids"],
-        "interpretation_es": "Borrador con evidencia directa exclusivamente. Revisión documental pendiente tras la presentación del diez de octubre. Las relaciones biográficas y organizativas no transfieren puntuaciones; los ejes sin respaldo permanecen sin evidencia.",
-        "interpretation_en": "Draft using direct evidence only. Documentary review after the tenth-of-October launch remains pending. Biographical and organisational relationships do not transfer scores; unsupported axes remain without evidence.",
+        "interpretation_es": "Borrador con evidencia directa exclusivamente. Revisión documental pendiente tras la presentación del diez de octubre. Las relaciones biográficas y organizativas no transfieren puntuaciones. Los ejes sin respaldo permanecen sin evidencia.",
+        "interpretation_en": "Draft using direct evidence only. Documentary review after the tenth-of-October launch remains pending. Biographical and organisational relationships do not transfer scores. Unsupported axes remain without evidence.",
         "positions": [position(axis, miriam=miriam) for axis in axes],
         "context_answers": {},
         "context_assessments": {
@@ -114,8 +114,8 @@ def profile(entity: dict, axes: list[dict], contexts: list[dict]) -> dict:
                 "status": "no_evidence",
                 "answer": None,
                 "source_ids": [],
-                "justification_es": f"No se ha verificado una declaración directa que responda a «{question['name_es']}». Pregunta pendiente de revisión documental; no se sustituye la ausencia de evidencia por una respuesta indiferente ni por una deducción biográfica.",
-                "justification_en": f"No direct statement answering ‘{question.get('name_en') or question['name_es']}’ has been verified. Documentary review remains pending; missing evidence is not replaced with an indifferent answer or a biographical inference.",
+                "justification_es": f'No se ha verificado una declaración directa que responda a "{question["name_es"]}". Pregunta pendiente de revisión documental. No se sustituye la ausencia de evidencia por una respuesta indiferente ni por una deducción biográfica.',
+                "justification_en": f"No direct statement answering ‘{question.get('name_en') or question['name_es']}’ has been verified. Documentary review remains pending. Missing evidence is not replaced with an indifferent answer or a biographical inference.",
                 "model": "editorial-direct-evidence",
                 "generated_at": DATE,
             }

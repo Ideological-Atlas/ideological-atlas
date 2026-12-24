@@ -255,7 +255,7 @@ def main():
                 right_label_en=right_en,
             )
             revised["description_es"] = (
-                f"Sitúa tu preferencia entre «{left}» y «{right}». Los extremos son referencias: puedes elegir posiciones intermedias y un margen. Esta pregunta no determina tus respuestas en otros niveles."
+                f'Sitúa tu preferencia entre "{left}" y "{right}". Los extremos son referencias: puedes elegir posiciones intermedias y un margen. Esta pregunta no determina tus respuestas en otros niveles.'
             )
             revised["description_en"] = (
                 f"Place your preference between ‘{left_en}’ and ‘{right_en}’. The endpoints are references: intermediate positions and a margin are available. This question does not determine your answers at other levels."

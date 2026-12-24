@@ -288,6 +288,14 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         rows = comparison_rows(self.content, self.answers, target, level, comparison, "en")
         return comparison, {row["axis_uuid"]: row for row in rows}
 
+    def test_display_rows_name_the_stances_between_both_ends(self):
+        self.content.axes["a0"]["midpoints"] = [
+            {"label_en": "Mixed", "label_es": "Mixta", "value": 0},
+        ]
+        _, rows = self.display_rows(Profile.model_validate(self.content.profiles["figura"]))
+        self.assertEqual(rows["a0"]["midpoints"], [{"value": 0, "label": "Mixed"}])
+        self.assertEqual(rows["a1"]["midpoints"], [])
+
     def test_display_rows_distinguish_exclusions_without_hiding_axes(self):
         data = self.content.profiles["figura"]
         for index, state in ((1, "open"), (2, "not_applicable"), (3, "no_evidence")):

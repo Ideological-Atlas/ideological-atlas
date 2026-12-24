@@ -15,7 +15,7 @@ from app.services.profile_index import (
     profile_index,
     takes_sides,
 )
-from app.services.serializers import serialize_conditioner
+from app.services.serializers import serialize_conditioner, serialize_midpoints
 
 CATEGORIES = ("pensamiento", "movimiento", "organizacion", "figura", "regimen")
 CONTEXT_COMPARISON_COMPLEXITY = 4
@@ -261,6 +261,7 @@ def comparison_rows(
                     "description": localized(axis, "description", language) or "",
                     "left_label": localized(axis, "left_label", language) or "",
                     "right_label": localized(axis, "right_label", language) or "",
+                    "midpoints": serialize_midpoints(axis, language),
                     "section_uuid": section["uuid"],
                     "section_name": localized(section, "name", language) or "",
                     "section_description": localized(section, "description", language) or "",

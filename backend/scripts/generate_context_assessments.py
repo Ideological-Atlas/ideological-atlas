@@ -396,7 +396,7 @@ Cómo decidir:
    derives una respuesta de un eje que no aparezca en ese bloque.
 3. Si el material trata la cuestión, respóndela con él.
 4. Si no la trata, deduce la respuesta de la doctrina, el programa o la práctica documentada de la
-   entidad y preséntala como consecuencia («su defensa de… implica…», «de ahí su rechazo a…»).
+   entidad y preséntala como consecuencia (\"su defensa de… implica…\", \"de ahí su rechazo a…\").
 5. Si tampoco hay doctrina que la determine, responde con la posición pública de la entidad que conozcas
    con certeza (por ejemplo, su apoyo al derecho a decidir, su oposición a la pena de muerte o su
    rechazo de la salida de la Unión Europea). No inventes detalles concretos: ni fechas, ni leyes, ni
@@ -417,7 +417,7 @@ Formato de la respuesta:
 - Justificación: un único párrafo por idioma, de 260 a 520 caracteres, enciclopédico y neutral, que
   explique POR QUÉ esa entidad responde eso, apoyándose en el rasgo o la práctica que lo sostiene.
 - Prohibido escribir cifras: ni años, ni porcentajes, ni ordinales. Los hechos con fecha se describen
-  con palabras («tras el golpe de estado», «en la década de los noventa»).
+  con palabras (\"tras el golpe de estado\", \"en la década de los noventa\").
 - Cita entre una y dos fuentes de la lista FUENTES PERMITIDAS copiando su URL exacta. Ninguna otra.
 
 Devuelve exclusivamente este JSON, sin texto adicional:
@@ -493,7 +493,7 @@ def prompt(
     expected = expected_national_context(entity, conditioner)
     if expected:
         lines.append(
-            f"- Respuesta esperada según el catálogo de identidad: «{expected}». Mantenla salvo que el "
+            f'- Respuesta esperada según el catálogo de identidad: "{expected}". Mantenla salvo que el '
             "material de referencia la contradiga."
         )
     lines += [
@@ -773,7 +773,7 @@ def run_profile(
             if abs(value) >= 10:
                 pole = axis["left_es"] if value < 0 else axis["right_es"]
                 side = "lado izquierdo" if value < 0 else "lado derecho"
-                direction = f"{side} «{pole}» ({value}/100)"
+                direction = f'{side} "{pole}" ({value}/100)'
         positioned[position["axis_uuid"]] = {
             "name_es": axis.get("name_es") or "",
             "direction": direction,

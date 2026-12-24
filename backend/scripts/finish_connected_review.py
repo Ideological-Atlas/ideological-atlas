@@ -97,8 +97,8 @@ def main():
             "relation_type": kind,
             "status": "published",
             "source_ids": [source],
-            "note_es": "Relación histórica de identidad y liderazgo; no transmite respuestas ni puntuaciones.",
-            "note_en": "Historical identity/leadership relationship; it does not transfer answers or scores.",
+            "note_es": "Relación histórica de identidad y liderazgo. No transmite respuestas ni puntuaciones.",
+            "note_en": "Historical identity/leadership relationship. It does not transfer answers or scores.",
         }
 
     # A second stage is independently read, not copied from the 1979 profile.
@@ -201,8 +201,8 @@ def main():
                     "axis_uuid": axes[264],
                     "status": "not_applicable",
                     "value": None,
-                    "justification_es": "La regulación de inteligencia artificial no corresponde al contexto de este texto de 1689; no se extrapola una opinión moderna.",
-                    "justification_en": "AI regulation is outside the context of this 1689 text; no modern opinion is extrapolated.",
+                    "justification_es": "La regulación de inteligencia artificial no corresponde al contexto de este texto de 1689. No se extrapola una opinión moderna.",
+                    "justification_en": "AI regulation is outside the context of this 1689 text. No modern opinion is extrapolated.",
                     "source_ids": ["locke"],
                 }
             )

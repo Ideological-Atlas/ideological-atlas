@@ -112,8 +112,8 @@ negativos corresponden siempre al primer polo de la escala y los positivos al se
 interpretación tal cual; nunca inviertas el lado.
 
 Prohibido escribir cifras en la justificación: ni la puntuación, ni los márgenes, ni porcentajes, ni años,
-ni ordinales. Los hechos con fecha se describen en palabras («tras el autogolpe», «en la década de los
-noventa», «a comienzos del siglo veinte»).
+ni ordinales. Los hechos con fecha se describen en palabras (\"tras el autogolpe\", \"en la década de los
+noventa\", \"a comienzos del siglo veinte\").
 
 Formato obligatorio por eje, en español de España y en inglés británico:
 - {format_rule} Longitud por idioma: {length_range} caracteres en total. Si superas el máximo indicado, la respuesta se considera inválida.
@@ -122,7 +122,7 @@ Formato obligatorio por eje, en español de España y en inglés británico:
   solo rasgos documentados para formular una inferencia prudente; no conviertas el valor catalogado en
   una afirmación probada ni atribuyas una preferencia a partir de su cercanía al centro. En ambos casos,
   deja claro qué polo corresponde al valor conservado. No basta
-  con afirmar que la entidad «defiende», «prioriza» o «favorece» algo en abstracto. Nunca niegues el lado
+  con afirmar que la entidad \"defiende\", \"prioriza\" o \"favorece\" algo en abstracto. Nunca niegues el lado
   indicado ni argumentes a favor del polo contrario.
 - Segundo párrafo: matiza la posición (el margen declarado, las tensiones internas, lo que la aleja del
   extremo) y contrástala con el polo opuesto solo cuando haya base documental para ello. Si el material
@@ -132,8 +132,8 @@ Formato obligatorio por eje, en español de España y en inglés británico:
   qué hechos sostienen esa moderación. Si no hay evidencia directa, no la llames neutral, moderada ni
   equidistante: contextualiza el vacío documental y presenta el centro únicamente como ubicación del catálogo.
 - Si la posición no es numérica, explica por qué ese eje no se puntúa para esa entidad.
-- Prohibidas las frases de relleno («esto lo sitúa claramente en ese extremo», «se diferencia de la
-  alternativa opuesta», «resulta evidente que»): cada frase debe aportar información.
+- Prohibidas las frases de relleno (\"esto lo sitúa claramente en ese extremo\", \"se diferencia de la
+  alternativa opuesta\", \"resulta evidente que\"): cada frase debe aportar información.
 - Tono enciclopédico y neutral, sin juicios morales propios ni lenguaje de campaña.
 
 Fuentes: cita entre una y tres fuentes de la lista "FUENTES PERMITIDAS" que recibirás, copiando su URL
@@ -1412,7 +1412,7 @@ def build_prompt(
                 f"{index}. ID: {index}",
                 f"   Bloque: {axis['block_es']}",
                 f"   Eje: {axis['name_es']} / {axis['name_en']}",
-                f"   Escala: «{axis['left_es']}» (valores negativos) frente a «{axis['right_es']}» (valores positivos)",
+                f'   Escala: "{axis["left_es"]}" (valores negativos) frente a "{axis["right_es"]}" (valores positivos)',
                 f"   Definición del eje: {clip(axis.get('description_es') or axis.get('description_en') or '', 500)}",
                 f"   Posición de la entidad: {item['value_label']} → {position_direction(axis, item['position'])}",
             ]
@@ -1486,7 +1486,7 @@ def position_direction(axis: dict, position: dict) -> str:
         "leve": "ligeramente",
         "centro": "en el centro",
     }[band]
-    return f"{grado} del lado {side} «{pole}»"
+    return f'{grado} del lado {side} "{pole}"'
 
 
 def row_score(row: dict) -> tuple[int, int, int]:

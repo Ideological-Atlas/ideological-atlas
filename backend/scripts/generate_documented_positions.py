@@ -678,8 +678,8 @@ def main() -> int:
                 "scope_axis_uuids": [],
                 "scope_label_es": "",
                 "scope_label_en": "",
-                "interpretation_es": "Perfil construido eje a eje a partir de fuentes documentales; las escalas sin evidencia suficiente permanecen sin resolver.",
-                "interpretation_en": "Profile built axis by axis from documentary sources; scales without sufficient evidence remain unresolved.",
+                "interpretation_es": "Perfil construido eje a eje a partir de fuentes documentales. Las escalas sin evidencia suficiente permanecen sin resolver.",
+                "interpretation_en": "Profile built axis by axis from documentary sources. Scales without sufficient evidence remain unresolved.",
                 "source_ids": [],
                 "positions": [],
             }

@@ -24,8 +24,8 @@ ASSIGNMENTS = {
     ),
     "Internal resistance to apartheid": (
         "freedom-charter.svg",
-        "Carta de la Libertad y ciudadanía compartida; ilustración editorial, no emblema oficial",
-        "Freedom Charter and shared citizenship; editorial illustration, not an official emblem",
+        "Carta de la Libertad y ciudadanía compartida, ilustración editorial, no emblema oficial",
+        "Freedom Charter and shared citizenship, editorial illustration, not an official emblem",
     ),
     "Conservative Party (UK)": (
         "conservative-programme.svg",
@@ -34,8 +34,8 @@ ASSIGNMENTS = {
     ),
     "Suffragism": (
         "seneca-falls.svg",
-        "Voto y declaración de Seneca Falls; ilustración editorial",
-        "Ballot and Seneca Falls declaration; editorial illustration",
+        "Voto y declaración de Seneca Falls, ilustración editorial",
+        "Ballot and Seneca Falls declaration, editorial illustration",
     ),
 }
 

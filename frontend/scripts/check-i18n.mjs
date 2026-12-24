@@ -10,6 +10,8 @@ const CANONICAL_LANGUAGE = 'en';
 const FIXTURES_DIRECTORY = 'content/fixtures';
 const LOCALIZED_FIELD_PATTERN = /^(.*)_(en|es)$/;
 const MAX_FIXTURE_ERRORS_PER_FILE = 20;
+// House style: straight quotes, and commas or full stops instead of semicolons.
+const UNWANTED_PUNCTUATION = /[«»]|;(?=\s)/;
 const SCRIPT_DIRECTORY = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = path.resolve(SCRIPT_DIRECTORY, '..', '..');
 
@@ -90,6 +92,7 @@ function describeCatalog(
     kinds: new Map(),
     orders: new Map(),
     nonStringValues: [],
+    strings: [],
   },
 ) {
   if (Array.isArray(value)) {
@@ -113,6 +116,7 @@ function describeCatalog(
   const kind = typeof value;
   state.kinds.set(prefix, kind);
   if (kind !== 'string') state.nonStringValues.push(prefix || '<root>');
+  else state.strings.push([prefix, value]);
   return state;
 }
 
@@ -149,6 +153,12 @@ function validateCatalog(root, language, catalog, canonicalDescription) {
   }
   if (unordered.length > 0) {
     errors.push(`${filePath}: keys are not in canonical order at: ${unordered.join(', ')}`);
+  }
+  const mispunctuated = description.strings
+    .filter(([, text]) => UNWANTED_PUNCTUATION.test(text.replace(/<[^>]*>/g, '')))
+    .map(([key]) => key);
+  if (mispunctuated.length > 0) {
+    errors.push(`${filePath}: use "quotes" and no semicolons at: ${mispunctuated.join(', ')}`);
   }
 
   return { errors, description };
@@ -231,6 +241,13 @@ function validateFixtureNode(value, fileName, prefix, collector) {
   }
 
   for (const [key, item] of Object.entries(value)) {
+    const isPublicText = /^(?:.+_)?(?:en|es)$/.test(key) && !key.startsWith('evidence_quote');
+    if (isPublicText && typeof item === 'string' && UNWANTED_PUNCTUATION.test(item)) {
+      addFixtureError(
+        collector,
+        `${fixtureLocation(fileName, childPath(prefix, key, false))}: use "quotes" and no semicolons`,
+      );
+    }
     validateFixtureNode(item, fileName, childPath(prefix, key, false), collector);
   }
 }

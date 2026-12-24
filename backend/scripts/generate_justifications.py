@@ -99,7 +99,7 @@ def axis_justification(
     if definition.get("is_indifferent"):
         return (
             f"{name} considera {axis_name} una cuestión secundaria o abierta, no un compromiso "
-            f"definitorio. Por eso se mantiene indiferente entre «{left_label}» y «{right_label}», "
+            f'definitorio. Por eso se mantiene indiferente entre "{left_label}" y "{right_label}", '
             f"dejando que el asunto se resuelva según las circunstancias o conforme a otros "
             f"principios.\n\n{context} Esta indiferencia es deliberada: indica que este eje no "
             f"aporta información suficiente para describir el núcleo de la ideología."
@@ -109,14 +109,14 @@ def axis_justification(
         if (value or 0) > 0
         else left_label
         if (value or 0) < 0
-        else f"un equilibrio entre «{left_label}» y «{right_label}»"
+        else f'un equilibrio entre "{left_label}" y "{right_label}"'
     )
     measure = quote_fragment(
-        axis_description, f"la relación entre «{left_label}» y «{right_label}»"
+        axis_description, f'la relación entre "{left_label}" y "{right_label}"'
     )
     return (
-        f"{name} sitúa «{axis_name}» hacia «{direction}», con un valor de referencia de {value} "
-        f"sobre 100. El eje se describe así: «{measure}». Esa descripción aclara qué tipo de "
+        f'{name} sitúa "{axis_name}" hacia "{direction}", con un valor de referencia de {value} '
+        f'sobre 100. El eje se describe así: "{measure}". Esa descripción aclara qué tipo de '
         f"decisión política representa la escala y conecta la dirección elegida con los "
         f"principios generales de la ideología.\n\n"
         f"{context} En conjunto, ese punto de partida doctrinal explica por qué adopta esta "
@@ -144,11 +144,11 @@ def conditioner_justification(
             f"central commitments."
         )
     return (
-        f"En «{conditioner_name}», {name} se asocia con la respuesta «{answer}». La pregunta se "
-        f"formula en estos términos: «{quote_fragment(description, conditioner_name)}». La "
+        f'En "{conditioner_name}", {name} se asocia con la respuesta "{answer}". La pregunta se '
+        f'formula en estos términos: "{quote_fragment(description, conditioner_name)}". La '
         f"respuesta hace explícito, por tanto, el contexto institucional, cultural o estratégico "
         f"en el que se aplican los principios de la ideología.\n\n{context} Ese punto de partida "
-        f"doctrinal ayuda a entender por qué «{answer}» es una respuesta coherente para {name}: "
+        f'doctrinal ayuda a entender por qué "{answer}" es una respuesta coherente para {name}: '
         f"adapta la ideología a la condición planteada sin sustituir sus compromisos centrales."
     )
 

@@ -190,17 +190,17 @@ IDENTITY_EN = {
 
 DIRECTION_ES = {
     "left": {
-        "extreme": "en el extremo de «{label}»",
-        "strong": "con claridad del lado de «{label}»",
-        "moderate": "con una inclinación moderada hacia «{label}»",
-        "slight": "apenas hacia «{label}»",
+        "extreme": 'en el extremo de "{label}"',
+        "strong": 'con claridad del lado de "{label}"',
+        "moderate": 'con una inclinación moderada hacia "{label}"',
+        "slight": 'apenas hacia "{label}"',
         "centre": "prácticamente en el centro de la escala",
     },
     "right": {
-        "extreme": "en el extremo de «{label}»",
-        "strong": "con claridad del lado de «{label}»",
-        "moderate": "con una inclinación moderada hacia «{label}»",
-        "slight": "apenas hacia «{label}»",
+        "extreme": 'en el extremo de "{label}"',
+        "strong": 'con claridad del lado de "{label}"',
+        "moderate": 'con una inclinación moderada hacia "{label}"',
+        "slight": 'apenas hacia "{label}"',
         "centre": "prácticamente en el centro de la escala",
     },
 }
@@ -466,14 +466,14 @@ def describe_spanish(axis, entity, position, block, basis, variant):
         reason = clean_text(lower_first(authored))
     elif documented:
         reason = (
-            "por su perfil documentado: «" + clean_text(first_sentence(documented, limit=90)) + "»"
+            'por su perfil documentado: "' + clean_text(first_sentence(documented, limit=90)) + '"'
         )
     appositive = short_appositive(entity, "es") if not definition else ""
-    block_phrase = f"En «{block}»"
+    block_phrase = f'En "{block}"'
     axis_sentence = (
-        f"{block_phrase}, «{axis['name_es']}»."
+        f'{block_phrase}, "{axis["name_es"]}".'
         if labels_redundant(axis, "es")
-        else f"{block_phrase}, «{axis['name_es']}» opone «{left}» y «{right}»."
+        else f'{block_phrase}, "{axis["name_es"]}" opone "{left}" y "{right}".'
     )
     subject = f"{name} —{appositive}—" if appositive else name
     if margin == "point":
@@ -570,7 +570,7 @@ def missing_reason_es(axis: dict, entity: dict, position: dict, anchors: str) ->
     name = entity["name_es"]
     if position["status"] == "not_applicable":
         return (
-            f"El eje «{axis['name_es']}» no se puntúa para {name}: la definición heredada de esta "
+            f'El eje "{axis["name_es"]}" no se puntúa para {name}: la definición heredada de esta '
             "identidad lo declara indiferente, así que el perfil lo marca como no aplicable en lugar "
             "de colocar un valor central que no le corresponde.\n\n"
             "Los márgenes quedan a cero por el mismo motivo: sin posición declarada no hay intervalo "
@@ -578,7 +578,7 @@ def missing_reason_es(axis: dict, entity: dict, position: dict, anchors: str) ->
         )
     return (
         f"Ninguna de las referencias usadas para {name} ({anchors}) documenta el eje "
-        f"«{axis['name_es']}», así que el perfil se marca sin evidencia.\n\n"
+        f'"{axis["name_es"]}", así que el perfil se marca sin evidencia.\n\n'
         "La ausencia se conserva como dato: completar el eje exige una fuente propia de la entidad, "
         "no copiar la posición de una referencia parecida."
     )

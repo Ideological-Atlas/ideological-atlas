@@ -49,6 +49,7 @@ export function ComparisonAxis({
           description: row.description,
           left_label: row.left_label,
           right_label: row.right_label,
+          midpoints: row.midpoints,
           condition_rules: [],
         }}
         answerData={mine ?? undefined}

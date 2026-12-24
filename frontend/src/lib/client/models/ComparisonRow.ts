@@ -2,6 +2,7 @@
 /* istanbul ignore file */
 /* tslint:disable */
 
+import type { AxisMidpointModel } from './AxisMidpointModel';
 import type { ComparisonAnswer } from './ComparisonAnswer';
 import type { PublicPosition } from './PublicPosition';
 export type ComparisonRow = {
@@ -10,6 +11,7 @@ export type ComparisonRow = {
   description?: string;
   left_label: string;
   right_label: string;
+  midpoints?: Array<AxisMidpointModel>;
   section_uuid: string;
   section_name: string;
   section_description?: string;

@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 
 from pydantic import BaseModel, Field, model_validator
 
-from app.schemas.content import ConditionerModel
+from app.schemas.content import AxisMidpointModel, ConditionerModel
 
 EntityType = Literal["pensamiento", "movimiento", "organizacion", "figura", "regimen"]
 ReviewStatus = Literal["draft", "reviewed", "published", "retired"]
@@ -492,6 +492,7 @@ class ComparisonRow(BaseModel):
     description: str = ""
     left_label: str
     right_label: str
+    midpoints: list[AxisMidpointModel] = Field(default_factory=list)
     section_uuid: str
     section_name: str
     section_description: str = ""

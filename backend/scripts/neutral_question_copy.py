@@ -21,7 +21,7 @@ def main():
         left, right = fields["left_label_es"], fields["right_label_es"]
         left_en, right_en = fields["left_label_en"], fields["right_label_en"]
         fields["description_es"] = (
-            f"Esta pregunta contrasta «{left}» y «{right}». Sitúa tu preferencia entre esas referencias; los extremos no son las únicas respuestas posibles. El margen permite expresar un intervalo de posiciones aceptables. No presupone tus motivos ni modifica tus respuestas en otros niveles."
+            f'Esta pregunta contrasta "{left}" y "{right}". Sitúa tu preferencia entre esas referencias. Los extremos no son las únicas respuestas posibles. El margen permite expresar un intervalo de posiciones aceptables. No presupone tus motivos ni modifica tus respuestas en otros niveles.'
         )
         fields["description_en"] = (
             f"This question contrasts ‘{left_en}’ with ‘{right_en}’. Place your preference between these reference points; the endpoints are not the only possible answers. The margin expresses a range of acceptable positions. No motives are assumed and answers at other levels are not changed."

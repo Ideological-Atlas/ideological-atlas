@@ -107,7 +107,7 @@ MESSAGES: dict[str, dict[str, str]] = {
         "en": "That change has no previous state and cannot be reverted.",
     },
     "export_too_large": {
-        "es": "El catálogo es demasiado grande para descargarlo. Usa «make export-production».",
+        "es": 'El catálogo es demasiado grande para descargarlo. Usa "make export-production".',
         "en": "The catalogue is too large to download. Use `make export-production`.",
     },
     "audit_changed_later": {

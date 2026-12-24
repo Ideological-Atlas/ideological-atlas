@@ -82,7 +82,7 @@ def _meaning(axis: dict) -> str:
 def proposals_prompt(rows: Iterable[tuple[dict, dict]]) -> str:
     lines = ["\nPROPUESTAS"]
     for axis, row in rows:
-        quotes = "\n".join(f"  «{item['quote']}» [{item['source']}]" for item in row["evidence"])
+        quotes = "\n".join(f'  "{item["quote"]}" [{item["source"]}]' for item in row["evidence"])
         lines.append(
             f"\nEje {axis['number']}\n"
             f"- Extremo IZQUIERDO (-100): {axis['left_es']}\n"

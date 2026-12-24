@@ -164,8 +164,8 @@ def main():
             "relation_type": kind,
             "source_ids": [sid],
             "status": "published",
-            "note_es": "Vínculo conceptual documentado; no hereda valores numéricos.",
-            "note_en": "Documented conceptual link; no numeric inheritance.",
+            "note_es": "Vínculo conceptual documentado. No hereda valores numéricos.",
+            "note_en": "Documented conceptual link, no numeric inheritance.",
         }
     data["sources"] = list(sources.values())
     data["relations"] = list(relations.values())

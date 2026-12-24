@@ -27,8 +27,8 @@ def main():
                 "margin_left": 10,
                 "margin_right": 10,
                 "source_ids": [source],
-                "justification_es": "El documento rechaza la subordinación jurídica por pertenencia racial y defiende derechos iguales. Esto respalda el polo de igualdad legal de la pregunta revisada; no se infieren privilegios ni posiciones sobre otros asuntos.",
-                "justification_en": "The document rejects legal subordination by racial membership and advocates equal rights. This supports the revised question's legal-equality pole; no special privileges or positions on other matters are inferred.",
+                "justification_es": "El documento rechaza la subordinación jurídica por pertenencia racial y defiende derechos iguales. Esto respalda el polo de igualdad legal de la pregunta revisada. No se infieren privilegios ni posiciones sobre otros asuntos.",
+                "justification_en": "The document rejects legal subordination by racial membership and advocates equal rights. This supports the revised question's legal-equality pole. No special privileges or positions on other matters are inferred.",
             }
             added.append(position)
         if "thatcher" in sources:

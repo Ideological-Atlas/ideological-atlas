@@ -801,8 +801,8 @@ def main() -> None:
             "scope_axis_uuids": [v["axis_uuid"] for v in values] if scope == "thematic" else [],
             "scope_label_es": "Derechos civiles" if scope == "thematic" else "",
             "scope_label_en": "Civil rights" if scope == "thematic" else "",
-            "interpretation_es": "Estimación editorial situada en la escala de cada pregunta: ±90 compromiso casi íntegro con un polo; ±65 orientación fuerte; ±30 preferencia parcial; 0 combinación. Los márgenes expresan incertidumbre interpretativa, no probabilidad estadística. Solo cubre el documento y periodo indicados. Las preguntas omitidas carecen de evidencia suficiente; no significan neutralidad.",
-            "interpretation_en": "Editorial estimate on each question's scale: ±90 near-total commitment to one pole; ±65 strong orientation; ±30 partial preference; 0 a combination. Margins express interpretive uncertainty, not statistical probability. Limited to the stated document and period. Omitted questions lack sufficient evidence and do not indicate neutrality.",
+            "interpretation_es": "Estimación editorial situada en la escala de cada pregunta: ±90 compromiso casi íntegro con un polo, ±65 orientación fuerte, ±30 preferencia parcial. 0 combinación. Los márgenes expresan incertidumbre interpretativa, no probabilidad estadística. Solo cubre el documento y periodo indicados. Las preguntas omitidas carecen de evidencia suficiente. No significan neutralidad.",
+            "interpretation_en": "Editorial estimate on each question's scale: ±90 near-total commitment to one pole, ±65 strong orientation, ±30 partial preference. 0 a combination. Margins express interpretive uncertainty, not statistical probability. Limited to the stated document and period. Omitted questions lack sufficient evidence and do not indicate neutrality.",
             "source_ids": sources,
             "positions": values,
         }

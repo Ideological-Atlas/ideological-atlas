@@ -393,8 +393,8 @@
           "status": "no_evidence",
           "answer": null,
           "source_ids": [],
-          "justification_en": "The Galician Nationalist Bloc focuses on Galician nationalism and the self‑determination of Galicia. Its official communications do not address the question of the Balearic Islands’ independence; no evidence indicates support or opposition. Therefore its stance on that issue cannot be determined.",
-          "justification_es": "El Bloque Nacionalista Galego se centra en la defensa del nacionalismo gallego y la autodeterminación de Galicia. Su programa político y comunicados oficiales no abordan la cuestión de la independencia de las Islas Baleares; no existe evidencia de apoyo o rechazo a esa causa. Por lo tanto, no se puede determinar su postura.",
+          "justification_en": "The Galician Nationalist Bloc focuses on Galician nationalism and the self‑determination of Galicia. Its official communications do not address the question of the Balearic Islands’ independence. No evidence indicates support or opposition. Therefore its stance on that issue cannot be determined.",
+          "justification_es": "El Bloque Nacionalista Galego se centra en la defensa del nacionalismo gallego y la autodeterminación de Galicia. Su programa político y comunicados oficiales no abordan la cuestión de la independencia de las Islas Baleares. No existe evidencia de apoyo o rechazo a esa causa. Por lo tanto, no se puede determinar su postura.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:44:11Z"
         },
@@ -696,8 +696,8 @@
             "web-e31d7ba3e479287f",
             "web-e1bc54312ae59b65"
           ],
-          "justification_en": "The CUP rejects the centralism of the Spanish State and does not seek a federal model within Spain; its goal is a full break and the creation of an independent republic for the Catalan Countries. It also does not adopt a reformist federalism, so its political orientation points to a confederal arrangement among independent entities, aligning with its defense of absolute autonomy.",
-          "justification_es": "La CUP rechaza de plano el centralismo del Estado español y no aspira a un modelo federal dentro de España; su objetivo es la ruptura total y la creación de una república independiente para los Països Catalans. Tampoco adopta el federalismo reformista, por lo que su orientación política apunta a una organización confederal entre entidades independientes, alineándose con su defensa de la autonomía absoluta.",
+          "justification_en": "The CUP rejects the centralism of the Spanish State and does not seek a federal model within Spain. Its goal is a full break and the creation of an independent republic for the Catalan Countries. It also does not adopt a reformist federalism, so its political orientation points to a confederal arrangement among independent entities, aligning with its defense of absolute autonomy.",
+          "justification_es": "La CUP rechaza de plano el centralismo del Estado español y no aspira a un modelo federal dentro de España. Su objetivo es la ruptura total y la creación de una república independiente para los Països Catalans. Tampoco adopta el federalismo reformista, por lo que su orientación política apunta a una organización confederal entre entidades independientes, alineándose con su defensa de la autonomía absoluta.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:38:05Z"
         },
@@ -719,8 +719,8 @@
           "source_ids": [
             "web-e31d7ba3e479287f"
           ],
-          "justification_en": "The reference material on the Popular Unity Candidacy states only its support for the independence of Catalonia and the Catalan Countries, with no mention of the Basque Country or a commitment to its sovereignty. There are no public statements or internal documents indicating support for Basque independence; therefore, it cannot be concluded that the CUP favours it.",
-          "justification_es": "El material de referencia sobre la Candidatura de Unidad Popular señala únicamente su defensa de la independencia de Cataluña y los Països Catalanes, sin mencionar al País Vasco ni un compromiso con su soberanía. No existen declaraciones públicas ni documentos internos que indiquen apoyo a la independencia vasca; por tanto, no se puede concluir que la CUP esté a favor de ella.",
+          "justification_en": "The reference material on the Popular Unity Candidacy states only its support for the independence of Catalonia and the Catalan Countries, with no mention of the Basque Country or a commitment to its sovereignty. There are no public statements or internal documents indicating support for Basque independence. Therefore, it cannot be concluded that the CUP favours it.",
+          "justification_es": "El material de referencia sobre la Candidatura de Unidad Popular señala únicamente su defensa de la independencia de Cataluña y los Països Catalanes, sin mencionar al País Vasco ni un compromiso con su soberanía. No existen declaraciones públicas ni documentos internos que indiquen apoyo a la independencia vasca. Por tanto, no se puede concluir que la CUP esté a favor de ella.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:38:38Z"
         },
@@ -819,8 +819,8 @@
           "status": "not_applicable",
           "answer": null,
           "source_ids": [],
-          "justification_en": "The CUP, as a Catalan independentist party, focuses on Catalonia’s independence and its eventual exit from the EU. It does not address the issue of Spain’s membership; thus the question about Spain is not applicable to the entity.",
-          "justification_es": "La CUP, como partido independentista catalán, se centra en la independencia del territorio catalán y en su eventual salida de la UE. No aborda la cuestión de la permanencia de España en la Unión Europea; por tanto la pregunta sobre España no se aplica a la entidad.",
+          "justification_en": "The CUP, as a Catalan independentist party, focuses on Catalonia’s independence and its eventual exit from the EU. It does not address the issue of Spain’s membership. Thus the question about Spain is not applicable to the entity.",
+          "justification_es": "La CUP, como partido independentista catalán, se centra en la independencia del territorio catalán y en su eventual salida de la UE. No aborda la cuestión de la permanencia de España en la Unión Europea. Por tanto la pregunta sobre España no se aplica a la entidad.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:40:20Z"
         },
@@ -967,8 +967,8 @@
           "source_ids": [
             "web-e1bc54312ae59b65"
           ],
-          "justification_en": "The Popular Unity Candidacy operates within the electoral and democratic framework of Catalonia. It contests local and regional elections through assemblies and candidacies, providing representation. The party does not advocate abolishing political parties; its agenda focuses on independence and equality within the existing party system, reflecting a commitment to democratic participation.",
-          "justification_es": "La Candidatura de Unidad Popular opera dentro del marco electoral y democrático de Cataluña. Participa en elecciones locales y autonómicas a través de asambleas y candidaturas, ejerciendo la representación política. No promueve la supresión de partidos; su programa se orienta a la independencia y la igualdad dentro del sistema partidario existente, demostrando un compromiso con la democracia participativa.",
+          "justification_en": "The Popular Unity Candidacy operates within the electoral and democratic framework of Catalonia. It contests local and regional elections through assemblies and candidacies, providing representation. The party does not advocate abolishing political parties. Its agenda focuses on independence and equality within the existing party system, reflecting a commitment to democratic participation.",
+          "justification_es": "La Candidatura de Unidad Popular opera dentro del marco electoral y democrático de Cataluña. Participa en elecciones locales y autonómicas a través de asambleas y candidaturas, ejerciendo la representación política. No promueve la supresión de partidos. Su programa se orienta a la independencia y la igualdad dentro del sistema partidario existente, demostrando un compromiso con la democracia participativa.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:46:12Z"
         }
@@ -1412,8 +1412,8 @@
             "web-81d181a9ba4994db",
             "web-a841e9837f29cc7f"
           ],
-          "justification_en": "Under Felipe González, the PSOE strengthened democratic consolidation and territorial unity in Spain. The government did not promote or support Catalonia's independence; it focused on European integration and internal modernization, without advancing secessionist measures. This stance is evident in the lack of legislative initiatives or public statements favoring independence.",
-          "justification_es": "Durante el mandato de Felipe González, el PSOE consolidó la democracia y reforzó la unidad territorial de España. No se promovió ni apoyó la independencia de Cataluña; el gobierno centró sus esfuerzos en la integración europea y la modernización interna, sin impulsar la secesión catalana. Esta postura se refleja en la ausencia de iniciativas legislativas o declaraciones públicas que favorezcan la independencia.",
+          "justification_en": "Under Felipe González, the PSOE strengthened democratic consolidation and territorial unity in Spain. The government did not promote or support Catalonia's independence. It focused on European integration and internal modernization, without advancing secessionist measures. This stance is evident in the lack of legislative initiatives or public statements favoring independence.",
+          "justification_es": "Durante el mandato de Felipe González, el PSOE consolidó la democracia y reforzó la unidad territorial de España. No se promovió ni apoyó la independencia de Cataluña. El gobierno centró sus esfuerzos en la integración europea y la modernización interna, sin impulsar la secesión catalana. Esta postura se refleja en la ausencia de iniciativas legislativas o declaraciones públicas que favorezcan la independencia.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T23:20:40Z"
         },
@@ -2002,7 +2002,7 @@
             "web-b60a4bf2fa467e30",
             "web-6c33f8cc488b4f5e"
           ],
-          "justification_en": "Under José María Aznar’s governments, Spain had no statutes criminalising sexual orientation; anti‑discrimination laws were in force and homosexuality had been decriminalised long before. Consequently, the regime did not support prosecuting any sexual orientation. in public policy.",
+          "justification_en": "Under José María Aznar’s governments, Spain had no statutes criminalising sexual orientation. Anti‑discrimination laws were in force and homosexuality had been decriminalised long before. Consequently, the regime did not support prosecuting any sexual orientation. in public policy.",
           "justification_es": "Durante el gobierno de José María Aznar, España no promulgó leyes que criminalicen la orientación sexual. La legislación vigente prohibía la discriminación y la homosexualidad había sido descriminalizada años antes. Por tanto, el régimen no promovía la persecución de ninguna orientación sexual.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T23:26:53Z"
@@ -2149,8 +2149,8 @@
           "status": "no_evidence",
           "answer": null,
           "source_ids": [],
-          "justification_en": "There is no record of ETA expressing support for Catalonian independence; its agenda focused on Basque independence, so we cannot affirm a stance on Catalonia.",
-          "justification_es": "No existe registro de ETA que exprese apoyo a la independencia catalana; su agenda se centró en la independencia vasca, por tanto no se puede afirmar ninguna posición sobre Cataluña.",
+          "justification_en": "There is no record of ETA expressing support for Catalonian independence. Its agenda focused on Basque independence, so we cannot affirm a stance on Catalonia.",
+          "justification_es": "No existe registro de ETA que exprese apoyo a la independencia catalana. Su agenda se centró en la independencia vasca, por tanto no se puede afirmar ninguna posición sobre Cataluña.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T23:23:24Z"
         },
@@ -2188,7 +2188,7 @@
           "status": "no_evidence",
           "answer": null,
           "source_ids": [],
-          "justification_en": "ETA focused on Basque independence, with no documented stance on the Balearic Islands. The group's manifestos and public statements concern only the Basque region; there is no record of support for Balearic self‑determination. Authorized sources on ETA, including its declarations, do not mention the Balearic Islands as a target of its campaign, nor any declaration of backing for their independence.",
+          "justification_en": "ETA focused on Basque independence, with no documented stance on the Balearic Islands. The group's manifestos and public statements concern only the Basque region. There is no record of support for Balearic self‑determination. Authorized sources on ETA, including its declarations, do not mention the Balearic Islands as a target of its campaign, nor any declaration of backing for their independence.",
           "justification_es": "ETA se centró en la independencia del País Vasco, sin manifestar posición sobre las Islas Baleares. Su programa y acciones se dirigieron exclusivamente a la región vasca y sus territorios. No hay registro de apoyo a la autodeterminación balear. El material autorizado de ETA, que incluye sus manifiestos y declaraciones públicas, no menciona a las Islas Baleares como objetivo de su lucha. Tampoco se ha documentado ningún acto o declaración de apoyo a la independencia de esa región.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T23:25:08Z"
@@ -3317,7 +3317,7 @@
           "source_ids": [
             "web-6e8aae6c11027900"
           ],
-          "justification_en": "Podemos, a Spanish left‑wing party, has supported Spain’s membership in the European Union and the single currency as a means of integration and economic development. It rejects euros‑zone exit proposals; instead it seeks reforms within the EU framework, not leaving the euro.",
+          "justification_en": "Podemos, a Spanish left‑wing party, has supported Spain’s membership in the European Union and the single currency as a means of integration and economic development. It rejects euros‑zone exit proposals. Instead it seeks reforms within the EU framework, not leaving the euro.",
           "justification_es": "Podemos, partido español de izquierda moderada a extrema, ha defendido la pertenencia de España a la Unión Europea y la moneda única como herramienta de integración y desarrollo económico, rechazando ideas de salida de la Eurozona. Su participación en el gobierno y su enfoque crítico a las políticas de austeridad no incluye una postura de abandono del euro, sino la reforma de la UE.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:31:23Z"
@@ -3478,7 +3478,7 @@
             "web-0d188259de97efe6"
           ],
           "justification_en": "Teruel Existe functions under Spain’s civil legal framework, refusing to involve religious jurisdiction in public policy. Its documented stance on civil law and lack of reference to religious authority signal a secular, indifferent position toward any particular religious tradition.",
-          "justification_es": "Teruel Existe opera dentro del marco jurídico civil español y no promueve la intervención de la religión en la esfera pública; su posición declarada es de ley civil y no aborda cuestiones de jurisdicción religiosa. Esto indica una postura secular e indiferente respecto a una tradición religiosa específica.",
+          "justification_es": "Teruel Existe opera dentro del marco jurídico civil español y no promueve la intervención de la religión en la esfera pública. Su posición declarada es de ley civil y no aborda cuestiones de jurisdicción religiosa. Esto indica una postura secular e indiferente respecto a una tradición religiosa específica.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:37:55Z"
         },
@@ -3696,8 +3696,8 @@
           "status": "no_evidence",
           "answer": null,
           "source_ids": [],
-          "justification_en": "Teruel Existe concentrates on infrastructure and services for the province of Teruel and the fight against depopulation; its materials and public statements do not address capital punishment. There is no evidence of support or opposition to the death penalty in its discourse or program.",
-          "justification_es": "Teruel Existe se centra en la reivindicación de infraestructuras y servicios para la provincia de Teruel y la lucha contra la despoblación; su material y comunicados públicos no abordan la cuestión de la pena capital. No existe evidencia de apoyo ni de oposición a la pena de muerte en su discurso ni en su programa.",
+          "justification_en": "Teruel Existe concentrates on infrastructure and services for the province of Teruel and the fight against depopulation. Its materials and public statements do not address capital punishment. There is no evidence of support or opposition to the death penalty in its discourse or program.",
+          "justification_es": "Teruel Existe se centra en la reivindicación de infraestructuras y servicios para la provincia de Teruel y la lucha contra la despoblación. Su material y comunicados públicos no abordan la cuestión de la pena capital. No existe evidencia de apoyo ni de oposición a la pena de muerte en su discurso ni en su programa.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:40:13Z"
         },
@@ -3896,8 +3896,8 @@
           "source_ids": [
             "web-2261ba0a01bd28a0"
           ],
-          "justification_en": "UCD was a centrist coalition that steered Spain’s transition to democracy and the drafting of a constitution that affirmed the unity of the Spanish State. The party’s platform did not endorse Galician separatism; it aimed at national cohesion. Hence it would not support Galician independence.",
-          "justification_es": "UCD fue una coalición centrada en la transición y la consolidación de la democracia en España; su programa defendía la unidad del Estado español y la reforma constitucional. No hay registro de apoyo a movimientos nacionalistas de Galicia. Por ello la postura es contraria a la independencia gallega.",
+          "justification_en": "UCD was a centrist coalition that steered Spain’s transition to democracy and the drafting of a constitution that affirmed the unity of the Spanish State. The party’s platform did not endorse Galician separatism. It aimed at national cohesion. Hence it would not support Galician independence.",
+          "justification_es": "UCD fue una coalición centrada en la transición y la consolidación de la democracia en España. Su programa defendía la unidad del Estado español y la reforma constitucional. No hay registro de apoyo a movimientos nacionalistas de Galicia. Por ello la postura es contraria a la independencia gallega.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:30:47Z"
         },
@@ -4069,8 +4069,8 @@
           "status": "not_applicable",
           "answer": null,
           "source_ids": [],
-          "justification_en": "The Union of the Democratic Centre is a political coalition and later party, not a sovereign state; thus it lacks the authority to determine or grant citizenship rights, including birth‑right nationality criteria. The query about jus soli or jus sanguinis applies only to entities with jurisdiction over citizenship.",
-          "justification_es": "La Unión de Centro Democrático es una coalición y luego partido político español, no un Estado soberano; por lo tanto, no posee autoridad para establecer o conceder derechos de ciudadanía, incluidos los criterios de nacionalidad por nacimiento. La pregunta sobre jus soli o jus sanguinis se aplica únicamente a entidades con competencias jurí­dicas sobre la ciudadanía.",
+          "justification_en": "The Union of the Democratic Centre is a political coalition and later party, not a sovereign state. Thus it lacks the authority to determine or grant citizenship rights, including birth‑right nationality criteria. The query about jus soli or jus sanguinis applies only to entities with jurisdiction over citizenship.",
+          "justification_es": "La Unión de Centro Democrático es una coalición y luego partido político español, no un Estado soberano. Por lo tanto, no posee autoridad para establecer o conceder derechos de ciudadanía, incluidos los criterios de nacionalidad por nacimiento. La pregunta sobre jus soli o jus sanguinis se aplica únicamente a entidades con competencias jurí­dicas sobre la ciudadanía.",
           "model": "openai/gpt-oss-20b",
           "generated_at": "2026-09-15T22:34:17Z"
         },

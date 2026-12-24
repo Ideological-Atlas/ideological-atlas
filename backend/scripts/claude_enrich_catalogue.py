@@ -1742,7 +1742,7 @@ def _report_positions(
         if row.get("status") != "numeric":
             continue
         previous = old.get(axis["uuid"])
-        quotes = " / ".join(f"«{item['quote']}» ({item['source']})" for item in row["evidence"])
+        quotes = " / ".join(f'"{item["quote"]}" ({item["source"]})' for item in row["evidence"])
         cells = (
             f"{axis['left_es']} ↔ {axis['right_es']}",
             _score(previous),
