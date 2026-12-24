@@ -35,7 +35,7 @@ export function getAffinityBadgeStyles(val: number): AffinityLevel {
       solidClass: 'bg-affinity-very-high text-white shadow-affinity-very-high/20',
     };
   }
-  if (val >= 60) {
+  if (val >= 70) {
     return {
       labelKey: 'affinity_high',
       colorClass: 'text-affinity-high',
@@ -44,7 +44,7 @@ export function getAffinityBadgeStyles(val: number): AffinityLevel {
       solidClass: 'bg-affinity-high text-white shadow-affinity-high/20',
     };
   }
-  if (val >= 45) {
+  if (val >= 55) {
     return {
       labelKey: 'affinity_compatible',
       colorClass: 'text-affinity-compatible',
