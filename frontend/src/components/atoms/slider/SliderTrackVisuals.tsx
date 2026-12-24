@@ -47,7 +47,7 @@ export function SliderTrackVisuals({
       <div
         className={clsx(
           'pointer-events-none absolute top-1/2 right-0 left-0 h-1.5 w-full -translate-y-1/2 rounded-full',
-          isNotAnswered ? 'bg-muted border-border border border-dashed' : 'bg-secondary/40',
+          isNotAnswered ? 'bg-muted border-border border border-dashed' : 'bg-muted-foreground/20',
         )}
       />
 

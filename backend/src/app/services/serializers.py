@@ -193,6 +193,13 @@ def serialize_section(
     }
 
 
+def serialize_midpoints(item: dict[str, Any], language: str) -> list[dict[str, Any]]:
+    return [
+        {"value": int(point["value"]), "label": localized(point, "label", language)}
+        for point in item.get("midpoints") or []
+    ]
+
+
 def serialize_axis(
     item: dict[str, Any], language: str, content: Content, depth: int = 0
 ) -> dict[str, Any]:
@@ -202,6 +209,7 @@ def serialize_axis(
         "description": localized(item, "description", language),
         "left_label": localized(item, "left_label", language),
         "right_label": localized(item, "right_label", language),
+        "midpoints": serialize_midpoints(item, language),
         "condition_rules": [
             serialize_rule(rule, language, content, depth)
             for rule in content.axis_rules.get(item["uuid"], [])

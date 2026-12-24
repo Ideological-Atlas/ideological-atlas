@@ -2,6 +2,7 @@
 /* istanbul ignore file */
 /* tslint:disable */
 
+import type { AxisMidpointModel } from './AxisMidpointModel';
 import type { IdeologyAxisConditioner } from './IdeologyAxisConditioner';
 export type IdeologyAxis = {
   readonly uuid: string;
@@ -21,5 +22,9 @@ export type IdeologyAxis = {
    * Label for the end or maximum value of the axis (e.g., 'Total Liberty').
    */
   right_label: string;
+  /**
+   * Named stances between both ends, when there are any.
+   */
+  midpoints?: Array<AxisMidpointModel>;
   readonly condition_rules: Array<IdeologyAxisConditioner>;
 };

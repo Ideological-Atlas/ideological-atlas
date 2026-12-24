@@ -9,6 +9,9 @@ import { axisSides } from '@/lib/domain/axis-sides';
 import type { QuickTestAxis } from '@/lib/client/services/QuickTestService';
 import type { AnswerData } from '@/types/atlas';
 
+/** How far a named stance can be from one of the answers and still be an example of it. */
+const STANCE_REACH = 15;
+
 type Choice = (typeof QUICK_VALUES)[number] | 'indifferent';
 
 interface QuickTestQuestionProps {
@@ -24,11 +27,11 @@ interface QuickTestQuestionProps {
 }
 
 const SIZES = [
-  'size-14 sm:size-16',
-  'size-11 sm:size-13',
-  'size-9 sm:size-10',
-  'size-11 sm:size-13',
-  'size-14 sm:size-16',
+  'size-11 min-[360px]:size-14 sm:size-16',
+  'size-10 min-[360px]:size-11 sm:size-13',
+  'size-8 min-[360px]:size-9 sm:size-10',
+  'size-10 min-[360px]:size-11 sm:size-13',
+  'size-11 min-[360px]:size-14 sm:size-16',
 ];
 
 /** The offered position closest to an answer given with the full slider. */
@@ -90,6 +93,12 @@ export function QuickTestQuestion({
     80: t('strongly', { side: axis.right_label ?? '' }),
   };
 
+  // The five answers are not exactly where the stances are, only next to them.
+  const example =
+    typeof selected === 'number'
+      ? axis.midpoints?.find(({ value }) => Math.abs(value - selected) <= STANCE_REACH)?.label
+      : undefined;
+
   const option = (value: Choice, label: string, content: React.ReactNode, className: string) => (
     <label
       key={value}
@@ -145,7 +154,7 @@ export function QuickTestQuestion({
           {axis.name}
         </h1>
 
-        <fieldset className="mt-auto space-y-5 sm:mt-0">
+        <fieldset className="mt-auto min-w-0 space-y-5 sm:mt-0">
           <legend className="sr-only">{axis.name}</legend>
           <div className="grid grid-cols-2 gap-6 text-sm leading-snug">
             {[
@@ -166,7 +175,7 @@ export function QuickTestQuestion({
                 <span
                   aria-hidden="true"
                   className={clsx(
-                    'flex items-center justify-center rounded-full border-[3px] transition-colors',
+                    'flex shrink-0 items-center justify-center rounded-full border-[3px] transition-colors',
                     SIZES[position],
                     selected === value
                       ? 'border-primary bg-primary text-primary-foreground'
@@ -179,10 +188,20 @@ export function QuickTestQuestion({
               ),
             )}
           </div>
-          <div className="flex min-h-16 flex-col items-center gap-1 text-center text-sm">
+          <div
+            className={clsx(
+              'flex flex-col items-center gap-1 text-center text-sm',
+              axis.midpoints?.length ? 'min-h-28' : 'min-h-16',
+            )}
+          >
             <p aria-hidden="true" className="text-muted-foreground">
               {selected === undefined ? t('choose') : selected === 'indifferent' ? t('indifferent') : labels[selected]}
             </p>
+            {example && (
+              <p aria-live="polite" className="text-foreground text-base leading-snug font-semibold text-balance">
+                {t('example', { stance: example })}
+              </p>
+            )}
             {selected !== undefined && (
               <button
                 type="button"

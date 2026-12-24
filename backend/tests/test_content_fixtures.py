@@ -103,6 +103,21 @@ class FixtureIntegrityTest(unittest.TestCase):
             if fields.get("type") == "axis_range"
         }
 
+    def test_stances_between_the_ends_fit_under_the_slider(self) -> None:
+        found = 0
+        for entry in self.axes_entries:
+            points = entry["fields"].get("midpoints") or []
+            values = [point["value"] for point in points]
+            found += bool(points)
+            with self.subTest(axis=entry["pk"]):
+                self.assertLessEqual(len(points), 3)
+                self.assertEqual(values, sorted(set(values)))
+                self.assertTrue(set(values) <= {-75, -50, -25, 0, 25, 50, 75})
+                for point in points:
+                    for language in ("es", "en"):
+                        self.assertTrue(0 < len(point[f"label_{language}"]) <= 42, point)
+        self.assertGreater(found, 0)
+
     def test_rules_reference_existing_items(self) -> None:
         for rule in self.axis_rules:
             self.assertIn(rule["axis"], self.axes, f"axis rule on missing axis {rule['axis']}")

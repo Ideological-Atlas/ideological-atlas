@@ -6,11 +6,14 @@ import { clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 import { SliderThumb } from '@/components/atoms/slider/SliderThumb';
 import { DEFAULT_MARGIN } from '@/lib/domain/answer-defaults';
+import { SliderMidpoints } from '@/components/atoms/slider/SliderMidpoints';
+import { nearestStance, type AxisMidpoint } from '@/lib/domain/axis-midpoints';
 import { SliderTrackVisuals } from '@/components/atoms/slider/SliderTrackVisuals';
 
 interface SliderProps {
   leftLabel?: string;
   rightLabel?: string;
+  midpoints?: AxisMidpoint[];
   value: number;
   marginLeft: number;
   marginRight: number;
@@ -43,6 +46,7 @@ export const Slider = ({
   className,
   leftLabel,
   rightLabel,
+  midpoints = [],
   value,
   marginLeft,
   marginRight,
@@ -110,6 +114,11 @@ export const Slider = ({
     if (position === 0) return t('slider_center');
     return t('slider_towards', { percent: Math.abs(position), side: (position < 0 ? leftLabel : rightLabel) ?? '' });
   };
+  const nearest =
+    midpoints.length && !isIndifferent && !isNotAnswered
+      ? nearestStance(value, midpoints, { left: leftLabel, right: rightLabel })
+      : undefined;
+  const nearestText = nearest ? `. ${t('slider_near')} ${nearest.label}` : '';
   const interactive = !readOnly && Boolean(onChange);
   const controls = interactive && {
     left: {
@@ -126,7 +135,7 @@ export const Slider = ({
       value,
       min: -100,
       max: 100,
-      valueText: describe(value),
+      valueText: describe(value) + nearestText,
       onChange: moveCenter,
       onCommit,
     },
@@ -144,7 +153,7 @@ export const Slider = ({
     hasOther && topLabel
       ? `${topLabel}: ${otherIsNotAnswered ? otherNotAnsweredLabel : otherIsIndifferent ? otherIndifferentLabel : describe(otherValue ?? 0)}`
       : null,
-    `${bottomLabel ?? t('slider_position')}: ${isNotAnswered ? notAnsweredLabel : isIndifferent ? indifferentLabel : describe(value)}`,
+    `${bottomLabel ?? t('slider_position')}: ${isNotAnswered ? notAnsweredLabel : isIndifferent ? indifferentLabel : describe(value) + nearestText}`,
   ]
     .filter(Boolean)
     .join('. ');
@@ -366,6 +375,10 @@ export const Slider = ({
           </div>
         </div>
       </div>
+
+      {midpoints.length > 0 && (
+        <SliderMidpoints midpoints={midpoints} nearest={nearest} color={activeColor} isDraft={isDraft} />
+      )}
 
       <div className="text-muted-foreground mt-2 grid grid-cols-2 gap-4 px-1 text-[10px] font-bold tracking-wide uppercase">
         <span className="min-w-0 break-words">{leftLabel}</span>

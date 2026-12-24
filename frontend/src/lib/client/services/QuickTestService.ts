@@ -1,6 +1,7 @@
 import type { CancelablePromise } from '../core/CancelablePromise';
 import { OpenAPI } from '../core/OpenAPI';
 import { request } from '../core/request';
+import type { AxisMidpoint } from '@/lib/domain/axis-midpoints';
 
 export interface QuickTestAxis {
   uuid: string;
@@ -9,6 +10,7 @@ export interface QuickTestAxis {
   description: string | null;
   left_label: string | null;
   right_label: string | null;
+  midpoints?: AxisMidpoint[];
 }
 
 export interface QuickTest {

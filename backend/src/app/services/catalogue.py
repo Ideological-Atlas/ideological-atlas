@@ -10,6 +10,7 @@ from app.services.content_cache import Content, localized
 from app.services.facet_names import folded, place_label, place_value, topic_key, topic_label
 from app.services.media import media_url
 from app.services.profile_index import IndexedProfile, ProfileIndex, profile_index
+from app.services.serializers import serialize_midpoints
 
 LANGUAGES = ("es", "en")
 CARD_FIELDS = ("uuid", "entity_type", "color", "period_start", "period_end")
@@ -293,6 +294,7 @@ def quick_test(content: Content, language: str) -> dict[str, Any]:
                     field: localized(content.axes[uuid], field, language) or ""
                     for field in ("name", "description", "left_label", "right_label")
                 },
+                "midpoints": serialize_midpoints(content.axes[uuid], language),
             }
             for uuid in axes
         ],

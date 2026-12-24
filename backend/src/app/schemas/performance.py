@@ -6,7 +6,13 @@ from app.schemas.answers import (
     ConditionerAnswerReadModel,
 )
 from app.schemas.connected import CategoryAvailability, DiscoveryLevel, ProfileAffinity
-from app.schemas.content import AxisModel, ComplexityModel, ConditionerModel, SectionModel
+from app.schemas.content import (
+    AxisMidpointModel,
+    AxisModel,
+    ComplexityModel,
+    ConditionerModel,
+    SectionModel,
+)
 
 
 class StructureBootstrap(BaseModel):
@@ -24,6 +30,7 @@ class QuickTestAxis(BaseModel):
     description: str
     left_label: str
     right_label: str
+    midpoints: list[AxisMidpointModel] = Field(default_factory=list)
 
 
 class QuickTest(BaseModel):

@@ -845,6 +845,23 @@
       "left_label": "Planificación estatal absoluta",
       "left_label_en": "Absolute state planning",
       "left_label_es": "Planificación estatal absoluta",
+      "midpoints": [
+        {
+          "label_en": "The state runs key sectors",
+          "label_es": "El Estado dirige los sectores clave",
+          "value": -50
+        },
+        {
+          "label_en": "Welfare state with a market",
+          "label_es": "Estado social con mercado",
+          "value": 0
+        },
+        {
+          "label_en": "Minimal state",
+          "label_es": "Estado mínimo",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.392Z",
       "name": "Planificación estatal absoluta vs Anarquía",
       "name_en": "Absolute state planning vs Anarchy",
@@ -867,6 +884,23 @@
       "left_label": "Estado sin elecciones",
       "left_label_en": "State without elections",
       "left_label_es": "Estado sin elecciones",
+      "midpoints": [
+        {
+          "label_en": "Limited or controlled elections",
+          "label_es": "Elecciones limitadas o controladas",
+          "value": -50
+        },
+        {
+          "label_en": "Representative democracy",
+          "label_es": "Democracia representativa",
+          "value": 25
+        },
+        {
+          "label_en": "Representatives and frequent referendums",
+          "label_es": "Representantes y referendos frecuentes",
+          "value": 75
+        }
+      ],
       "modified": "2026-01-29T00:06:28.395Z",
       "name": "Estado sin elecciones vs Democracia directa",
       "name_en": "State without elections vs Direct democracy",
@@ -911,6 +945,23 @@
       "left_label": "Estado policial",
       "left_label_en": "Police state",
       "left_label_es": "Estado policial",
+      "midpoints": [
+        {
+          "label_en": "Police with expanded powers",
+          "label_es": "Policía con poderes reforzados",
+          "value": -50
+        },
+        {
+          "label_en": "Police under judicial oversight",
+          "label_es": "Policía con control judicial",
+          "value": 0
+        },
+        {
+          "label_en": "Smaller police force, more mediation",
+          "label_es": "Policía reducida y más mediación",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.399Z",
       "name": "Estado policial vs Abolición fuerzas de seguridad interna",
       "name_en": "Police state vs Abolition of internal security forces",
@@ -955,6 +1006,23 @@
       "left_label": "Secesionismo promovido",
       "left_label_en": "Promoted secessionism",
       "left_label_es": "Secesionismo promovido",
+      "midpoints": [
+        {
+          "label_en": "Agreed independence referendum",
+          "label_es": "Referéndum de independencia pactado",
+          "value": -50
+        },
+        {
+          "label_en": "Federalism or broad autonomy",
+          "label_es": "Federalismo o amplia autonomía",
+          "value": 0
+        },
+        {
+          "label_en": "Limited autonomy",
+          "label_es": "Autonomía limitada",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.403Z",
       "name": "Secesionismo promovido vs Integridad territorial absoluta",
       "name_en": "Promoted secessionism vs Absolute territorial integrity",
@@ -977,6 +1045,23 @@
       "left_label": "Libre mercado",
       "left_label_en": "Free market",
       "left_label_es": "Libre mercado",
+      "midpoints": [
+        {
+          "label_en": "Lightly regulated market",
+          "label_es": "Mercado con poca regulación",
+          "value": -50
+        },
+        {
+          "label_en": "Mixed economy",
+          "label_es": "Economía mixta",
+          "value": 0
+        },
+        {
+          "label_en": "Key sectors publicly owned",
+          "label_es": "Sectores clave en manos públicas",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.406Z",
       "name": "Libre mercado vs Economía dirigida",
       "name_en": "Free market vs Planned economy",
@@ -999,6 +1084,23 @@
       "left_label": "Salarios estipulados",
       "left_label_en": "Stipulated wages",
       "left_label_es": "Salarios estipulados",
+      "midpoints": [
+        {
+          "label_en": "Binding agreements by sector",
+          "label_es": "Convenios obligatorios por sector",
+          "value": -50
+        },
+        {
+          "label_en": "Minimum wage plus bargaining",
+          "label_es": "Salario mínimo y negociación",
+          "value": 0
+        },
+        {
+          "label_en": "Company-level deals with legal minimums",
+          "label_es": "Acuerdos por empresa, con mínimos legales",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.408Z",
       "name": "Salarios estipulados vs Mercado laboral libre",
       "name_en": "Stipulated wages vs Free labor market",
@@ -1043,6 +1145,23 @@
       "left_label": "Todo subsidiado",
       "left_label_en": "Everything subsidized",
       "left_label_es": "Todo subsidiado",
+      "midpoints": [
+        {
+          "label_en": "Broad support in many sectors",
+          "label_es": "Ayudas amplias en muchos sectores",
+          "value": -50
+        },
+        {
+          "label_en": "Support for essentials",
+          "label_es": "Ayudas a lo esencial",
+          "value": 0
+        },
+        {
+          "label_en": "Temporary support only",
+          "label_es": "Ayudas solo temporales",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.412Z",
       "name": "Todo subsidiado vs Nada subsidiado",
       "name_en": "Everything subsidized vs Nothing subsidized",
@@ -1065,6 +1184,23 @@
       "left_label": "Autarquía",
       "left_label_en": "Autarky",
       "left_label_es": "Autarquía",
+      "midpoints": [
+        {
+          "label_en": "High tariffs on imports",
+          "label_es": "Aranceles altos a lo importado",
+          "value": -50
+        },
+        {
+          "label_en": "Protection for some sectors only",
+          "label_es": "Protección solo en algunos sectores",
+          "value": 0
+        },
+        {
+          "label_en": "Free trade agreements",
+          "label_es": "Acuerdos de libre comercio",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.414Z",
       "name": "Autarquía vs Apertura total",
       "name_en": "Autarky vs Total openness",
@@ -1131,6 +1267,23 @@
       "left_label": "Redistribución total",
       "left_label_en": "Total redistribution",
       "left_label_es": "Redistribución total",
+      "midpoints": [
+        {
+          "label_en": "High, very progressive taxes",
+          "label_es": "Impuestos altos y muy progresivos",
+          "value": -50
+        },
+        {
+          "label_en": "Moderate, progressive taxes",
+          "label_es": "Impuestos moderados y progresivos",
+          "value": 0
+        },
+        {
+          "label_en": "Low taxes for the basics",
+          "label_es": "Impuestos bajos para lo básico",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.420Z",
       "name": "Redistribución total vs Abolición de impuestos",
       "name_en": "Total redistribution vs Abolition of taxes",
@@ -1153,6 +1306,23 @@
       "left_label": "Renta universal",
       "left_label_en": "Universal income",
       "left_label_es": "Renta universal",
+      "midpoints": [
+        {
+          "label_en": "Minimum income for those in need",
+          "label_es": "Renta mínima para quien la necesite",
+          "value": -50
+        },
+        {
+          "label_en": "Conditional aid, such as unemployment pay",
+          "label_es": "Ayudas con requisitos, como el paro",
+          "value": 0
+        },
+        {
+          "label_en": "Aid in extreme cases only",
+          "label_es": "Ayudas solo en casos extremos",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.422Z",
       "name": "Renta universal vs Sin ayudas económicas estatales",
       "name_en": "Universal income vs No state economic aid",
@@ -1197,6 +1367,23 @@
       "left_label": "Sanidad 100% pública",
       "left_label_en": "100% public healthcare",
       "left_label_es": "Sanidad 100% pública",
+      "midpoints": [
+        {
+          "label_en": "Public, with a private option",
+          "label_es": "Pública, con opción privada",
+          "value": -50
+        },
+        {
+          "label_en": "Mixed: public and private",
+          "label_es": "Mixta: pública y privada",
+          "value": 0
+        },
+        {
+          "label_en": "Private, with help for those in need",
+          "label_es": "Privada, con ayuda a quien no llegue",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.428Z",
       "name": "Sanidad 100% pública vs Sanidad 100% privada",
       "name_en": "100% public healthcare vs 100% private healthcare",
@@ -1219,6 +1406,23 @@
       "left_label": "Pensión garantizada",
       "left_label_en": "Guaranteed pension",
       "left_label_es": "Pensión garantizada",
+      "midpoints": [
+        {
+          "label_en": "Public pension based on contributions",
+          "label_es": "Pensión pública según lo cotizado",
+          "value": -50
+        },
+        {
+          "label_en": "Public pension plus private savings",
+          "label_es": "Pensión pública más ahorro privado",
+          "value": 0
+        },
+        {
+          "label_en": "Own savings and a minimum pension",
+          "label_es": "Ahorro propio y pensión mínima",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.430Z",
       "name": "Pensión garantizada vs Sin pensiones",
       "name_en": "Guaranteed pension vs No pensions",
@@ -1264,6 +1468,23 @@
       "left_label": "Ecologismo radical",
       "left_label_en": "Radical environmentalism",
       "left_label_es": "Ecologismo radical",
+      "midpoints": [
+        {
+          "label_en": "Strong limits, even with less growth",
+          "label_es": "Límites fuertes, aunque se crezca menos",
+          "value": -50
+        },
+        {
+          "label_en": "Growth within environmental limits",
+          "label_es": "Crecer con límites ambientales",
+          "value": 0
+        },
+        {
+          "label_en": "Growth with minimal rules",
+          "label_es": "Crecer con normas mínimas",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.433Z",
       "name": "Ecologismo radical vs Productivismo ilimitado",
       "name_en": "Radical environmentalism vs Unlimited productivism",
@@ -1286,6 +1507,18 @@
       "left_label": "Libertad de culto",
       "left_label_en": "Freedom of worship",
       "left_label_es": "Libertad de culto",
+      "midpoints": [
+        {
+          "label_en": "Official religion, others free",
+          "label_es": "Religión oficial, con libertad para otras",
+          "value": 0
+        },
+        {
+          "label_en": "Other faiths in private only",
+          "label_es": "Otros cultos, solo en privado",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.435Z",
       "name": "Libertad de culto vs Culto concreto obligatorio",
       "name_en": "Freedom of worship vs Mandatory specific worship",
@@ -1308,6 +1541,18 @@
       "left_label": "Multiculturalismo",
       "left_label_en": "Multiculturalism",
       "left_label_es": "Multiculturalismo",
+      "midpoints": [
+        {
+          "label_en": "Shared rules, own culture",
+          "label_es": "Normas comunes y cultura propia",
+          "value": 0
+        },
+        {
+          "label_en": "Local culture in public life",
+          "label_es": "Cultura local en la vida pública",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.439Z",
       "name": "Multiculturalismo vs Asimilacionismo",
       "name_en": "Multiculturalism vs Assimilationism",
@@ -1352,6 +1597,23 @@
       "left_label": "Aborto libre sin restricción",
       "left_label_en": "Unrestricted free abortion",
       "left_label_es": "Aborto libre sin restricción",
+      "midpoints": [
+        {
+          "label_en": "On request up to a time limit",
+          "label_es": "Libre hasta un plazo",
+          "value": -50
+        },
+        {
+          "label_en": "Only on certain grounds",
+          "label_es": "Solo en ciertos supuestos",
+          "value": 25
+        },
+        {
+          "label_en": "Only if life is at risk",
+          "label_es": "Solo si peligra la vida",
+          "value": 75
+        }
+      ],
       "modified": "2026-01-29T00:06:28.443Z",
       "name": "Aborto libre sin restricción vs Prohibición total",
       "name_en": "Unrestricted free abortion vs Total ban",
@@ -1374,6 +1636,23 @@
       "left_label": "Estado desarmado",
       "left_label_en": "Disarmed state",
       "left_label_es": "Estado desarmado",
+      "midpoints": [
+        {
+          "label_en": "Minimal, purely defensive forces",
+          "label_es": "Fuerzas mínimas, solo defensivas",
+          "value": -50
+        },
+        {
+          "label_en": "Moderate professional army",
+          "label_es": "Ejército profesional moderado",
+          "value": 0
+        },
+        {
+          "label_en": "Large, growing army",
+          "label_es": "Ejército grande y en expansión",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.446Z",
       "name": "Estado desarmado vs Estado militarizado",
       "name_en": "Disarmed state vs Militarized state",
@@ -1462,6 +1741,23 @@
       "left_label": "Intervención militar directa en conflictos externos",
       "left_label_en": "Direct military intervention in external conflicts",
       "left_label_es": "Intervención militar directa en conflictos externos",
+      "midpoints": [
+        {
+          "label_en": "Intervene only with allies",
+          "label_es": "Intervenir solo junto a aliados",
+          "value": -50
+        },
+        {
+          "label_en": "Send arms or aid, no troops",
+          "label_es": "Enviar armas o ayuda, sin tropas",
+          "value": 0
+        },
+        {
+          "label_en": "Diplomacy and humanitarian aid only",
+          "label_es": "Solo diplomacia y ayuda humanitaria",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.453Z",
       "name": "Intervención militar directa en conflictos externos vs Neutralidad estricta",
       "name_en": "Direct military intervention in external conflicts vs Strict neutrality",
@@ -3869,6 +4165,23 @@
       "left_label": "Patentes farmacéuticas perpetuas",
       "left_label_en": "Perpetual pharmaceutical patents",
       "left_label_es": "Patentes farmacéuticas perpetuas",
+      "midpoints": [
+        {
+          "label_en": "Longer exclusivity than today",
+          "label_es": "Exclusiva más larga que la actual",
+          "value": -50
+        },
+        {
+          "label_en": "About 20 years, as today",
+          "label_es": "Exclusiva de unos 20 años, como ahora",
+          "value": 0
+        },
+        {
+          "label_en": "Exclusivity for a few years",
+          "label_es": "Exclusiva de pocos años",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.783Z",
       "name": "Patentes farmacéuticas perpetuas vs Abolición de propiedad intelectual médica",
       "name_en": "Perpetual pharmaceutical patents vs Abolition of medical intellectual property",
@@ -5926,6 +6239,23 @@
       "left_label": "Soberanía de chips (Fundiciones nacionales)",
       "left_label_en": "Chip sovereignty (National foundries)",
       "left_label_es": "Soberanía de chips (Fundiciones nacionales)",
+      "midpoints": [
+        {
+          "label_en": "Make some of them at home",
+          "label_es": "Fabricar aquí una parte",
+          "value": -50
+        },
+        {
+          "label_en": "Make them with other countries",
+          "label_es": "Fabricarlos junto a otros países",
+          "value": 0
+        },
+        {
+          "label_en": "Buy abroad, keep own reserves",
+          "label_es": "Comprarlos fuera, con reservas propias",
+          "value": 50
+        }
+      ],
       "modified": "2026-01-29T00:06:28.986Z",
       "name": "Soberanía de chips (Fundiciones nacionales) vs Dependencia del mercado global de semiconductores",
       "name_en": "Chip sovereignty (National foundries) vs Dependence on global semiconductor market",

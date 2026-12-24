@@ -85,12 +85,20 @@ class SectionModel(BaseModel):
     condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
 
 
+class AxisMidpointModel(BaseModel):
+    value: int = Field(description="Where the stance sits between -100 and 100.")
+    label: str
+
+
 class AxisModel(BaseModel):
     uuid: str
     name: str
     description: str | None = None
     left_label: str
     right_label: str
+    midpoints: list[AxisMidpointModel] = Field(
+        default_factory=list, description="Named stances between both ends, when there are any."
+    )
     condition_rules: list[ConditionerRuleModel] = Field(default_factory=list)
 
 

@@ -407,6 +407,7 @@ class Importer:
                 "left_label_en": fields.get("left_label_en") or fields.get("left_label"),
                 "right_label_es": fields.get("right_label_es") or fields.get("right_label"),
                 "right_label_en": fields.get("right_label_en") or fields.get("right_label"),
+                "midpoints": fields.get("midpoints") or [],
                 "section_uuid": section_map.get(fields.get("section")),
                 "visible": to_bool(fields.get("visible"), True),
                 "created": fields.get("created"),

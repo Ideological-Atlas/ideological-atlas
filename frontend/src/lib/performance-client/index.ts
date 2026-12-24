@@ -7,6 +7,7 @@ export type { AffinityBatchRequest } from './models/AffinityBatchRequest';
 export type { AffinityBatchResponse } from './models/AffinityBatchResponse';
 export type { AxisAnswerInput } from './models/AxisAnswerInput';
 export type { AxisAnswerReadModel } from './models/AxisAnswerReadModel';
+export type { AxisMidpointModel } from './models/AxisMidpointModel';
 export type { AxisModel } from './models/AxisModel';
 export type { CardMedia } from './models/CardMedia';
 export type { CategoryAvailability } from './models/CategoryAvailability';

@@ -158,6 +158,7 @@ export function AxisCard({
         <Slider
           leftLabel={axis.left_label}
           rightLabel={axis.right_label}
+          midpoints={axis.midpoints}
           value={state.value}
           marginLeft={state.marginLeft}
           marginRight={state.marginRight}
