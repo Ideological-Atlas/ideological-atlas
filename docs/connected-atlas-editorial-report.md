@@ -48,7 +48,7 @@ Las fichas muestran autoría, licencia, procedencia, modificaciones y textos alt
 
 Los dos archivos completos de recuperación contienen 288 y 291 archivos, respectivamente. Se verificaron los SHA-256 del archivo y de cada miembro, incluidos los cambios sin commit. No se reinició DynamoDB ni se alteraron las credenciales existentes.
 
-La afinidad usa el mismo nivel para las cinco categorías, todos los perfiles publicados elegibles, cobertura mínima del 70 % y al menos tres preguntas comparables —o todas las disponibles si el nivel tiene menos—. Un ámbito temático estrecho no rebaja ese mínimo. La indiferencia no suma coincidencia. No hay media global, bonus por condicionadores ni copia entre niveles. Los empates, exclusiones y errores parciales se conservan.
+La afinidad usa el mismo nivel para las cinco categorías, todos los perfiles publicados elegibles, cobertura mínima del 70 % (30 % en el cuarto nivel desde diciembre de 2026) y al menos tres preguntas comparables —o todas las disponibles si el nivel tiene menos—. Un ámbito temático estrecho no rebaja ese mínimo. La indiferencia no suma coincidencia. No hay media global, bonus por condicionadores ni copia entre niveles. Los empates, exclusiones y errores parciales se conservan.
 
 La interfaz presenta resultados permanentes, clasificaciones por categoría y comparaciones con fuentes. El confeti usa la paleta de todos los primeros puestos, incluidos empates; se prueba ejecución única y movimiento reducido. Se corrigió además la protección de rutas que confundía `/profiles/…` con el perfil privado `/profile`.
 

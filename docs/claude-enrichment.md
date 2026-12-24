@@ -168,6 +168,10 @@ posiciones. Las 30 superaron la validación a la primera.
 
 ## Efecto en la web de vaciar posiciones
 
+> Desde el 24 de diciembre de 2026 el cuarto nivel exige solo el 30 % de cobertura y las 159 fichas con
+> menos base ya no conservan estimaciones: lo que no tiene fuente queda como `no_evidence`. Lo que
+> sigue describe la situación anterior.
+
 `compare_profile` solo muestra un perfil si comparte al menos tres ejes con el visitante y cubre el
 70 % de los que ha respondido. Si solo quedaran los valores documentados hoy y el visitante
 respondiera todo, serían elegibles 61 perfiles en el nivel binario, 58 en el tridimensional, 59 en el

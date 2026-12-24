@@ -392,6 +392,23 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         self.content.profiles["figura"]["positions"].pop()
         self.assertEqual(discover(self.content, self.answers, "es")["categories"]["figura"], [])
 
+    def test_the_last_level_accepts_thirty_percent_coverage(self):
+        self.content.complexities["high"]["complexity"] = 4
+        for known, eligible in ((3, True), (2, False)):
+            self.content.profiles["figura"] = profile(
+                "figura", "figura", {f"a{i}": 50 for i in range(known)}
+            )
+            result = discover(self.content, self.answers, "es")
+            self.assertEqual(bool(result["categories"]["figura"]), eligible)
+            comparison = compare_profile(
+                self.content,
+                self.answers,
+                Profile.model_validate(self.content.profiles["figura"]),
+                self.content.complexities["high"],
+                "es",
+            )
+            self.assertEqual(comparison["eligible"], eligible)
+
     def test_almost_empty_profile_has_no_affinity(self):
         for sided, eligible in ((39, False), (40, True)):
             values = {f"a{i}": 50 if i < sided else 0 for i in range(100)}

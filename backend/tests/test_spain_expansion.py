@@ -86,8 +86,8 @@ class SpainCatalogueTest(unittest.TestCase):
             for position in profile["positions"]:
                 self.assertTrue(position.get("justification_es"), position["axis_uuid"])
                 self.assertTrue(position.get("justification_en"), position["axis_uuid"])
-                # A question that makes no sense for the entity must not get an invented value.
-                if position["status"] == "not_applicable":
+                # A question without a documented answer must not get an invented value.
+                if position["status"] in {"not_applicable", "no_evidence"}:
                     self.assertIsNone(position.get("value"))
                     continue
                 self.assertEqual(position["status"], "numeric")

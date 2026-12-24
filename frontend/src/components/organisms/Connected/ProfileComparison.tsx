@@ -19,6 +19,7 @@ import { ProfileComparisonSidebar } from './ProfileComparisonSidebar';
 import { useComparisonContext } from '@/hooks/controllers/useComparisonContext';
 import { useSectionJustifications } from '@/hooks/controllers/useSectionJustifications';
 import { ConditionerList } from '@/components/organisms/Atlas/ConditionerList';
+import { minimumCoverage } from '@/lib/coverage';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
 
 export function ProfileComparison({ uuid, level }: { uuid: string; level?: string }) {
@@ -119,7 +120,9 @@ export function ProfileComparison({ uuid, level }: { uuid: string; level?: strin
       );
       const compared = items.filter(row => row.affinity != null);
       const eligible =
-        compared.length >= Math.min(3, items.length) && answered.length > 0 && compared.length / answered.length >= 0.7;
+        compared.length >= Math.min(3, items.length) &&
+        answered.length > 0 &&
+        compared.length / answered.length >= minimumCoverage(activeLevel?.complexity);
       return [section.uuid, eligible ? compared.reduce((sum, row) => sum + row.affinity!, 0) / compared.length : null];
     }),
   );

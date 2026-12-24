@@ -20,6 +20,10 @@ from app.services.serializers import serialize_conditioner, serialize_midpoints
 CATEGORIES = ("pensamiento", "movimiento", "organizacion", "figura", "regimen")
 CONTEXT_COMPARISON_COMPLEXITY = 4
 MINIMUM_COVERAGE = 0.7
+# The last level asks about hundreds of concrete matters and nobody has a known stance on most of
+# them. Asking for 70 % there only rewarded profiles filled in with guesses.
+DETAILED_LEVEL_COMPLEXITY = 4
+DETAILED_LEVEL_COVERAGE = 0.3
 
 # Internal method references are documented in the repository, but they are not
 # documentary sources and never reach the public interface.
@@ -28,6 +32,12 @@ INTERNAL_SOURCE_IDS = {
     "legacy-fixture-context",
     "editorial-blend-positions",
 }
+
+
+def minimum_coverage(level: dict[str, Any]) -> float:
+    """Share of the visitor's answers that a profile must also answer to get an affinity."""
+    detailed = level.get("complexity") == DETAILED_LEVEL_COMPLEXITY
+    return DETAILED_LEVEL_COVERAGE if detailed else MINIMUM_COVERAGE
 
 
 def includes_context_comparison(level: dict[str, Any] | None) -> bool:
@@ -352,7 +362,9 @@ def compare_profile(
         for position in profile.positions
         if position.status == "numeric" and position.value is not None
     )
-    eligible = defined and minimum > 0 and len(compared) >= minimum and coverage >= MINIMUM_COVERAGE
+    eligible = (
+        defined and minimum > 0 and len(compared) >= minimum and coverage >= minimum_coverage(level)
+    )
     unavailable_reason = (
         None
         if eligible
@@ -423,6 +435,7 @@ class LevelRanking:
         self.content = content
         self.language = language
         self.minimum = level["minimum_axes"]
+        self.minimum_coverage = minimum_coverage(level)
         self.answers: list[tuple[str, Position, dict[Position, float]]] = []
         for uuid in sorted(active):
             mine = source.get(uuid)
@@ -460,7 +473,7 @@ class LevelRanking:
                 known[theirs] = affinity
             scores.append(affinity)
         coverage = len(scores) / len(answers)
-        if len(scores) < self.minimum or coverage < MINIMUM_COVERAGE:
+        if len(scores) < self.minimum or coverage < self.minimum_coverage:
             return None
 
         modifier = AffinityCalculator.context_modifier(

@@ -1,7 +1,7 @@
 """Conservative coverage gate, independent of user answers and ranking scores."""
 
 from app.services.content_cache import Content, localized
-from app.services.discovery import CATEGORIES, level_axes
+from app.services.discovery import CATEGORIES, level_axes, minimum_coverage
 from app.services.profile_index import profile_index
 
 
@@ -42,7 +42,9 @@ def coverage_matrix(content: Content, language: str = "es") -> dict:
                         "stage": profile.data[f"name_{language}"],
                         "numeric_axes": len(covered),
                         "coverage": round(coverage, 4),
-                        "eligible": minimum > 0 and len(covered) >= minimum and coverage >= 0.7,
+                        "eligible": minimum > 0
+                        and len(covered) >= minimum
+                        and coverage >= minimum_coverage(level),
                     }
                 )
             eligible_entities = {p["entity_uuid"] for p in candidates if p["eligible"]}

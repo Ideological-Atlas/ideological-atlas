@@ -4,6 +4,7 @@ import { useTranslations } from 'next-intl';
 import { HeroSection } from '@/components/molecules/HeroSection';
 import { FeatureSplit } from '@/components/molecules/FeatureSplit';
 import { AlgorithmSection } from '@/components/organisms/about/AlgorithmSection';
+import { EvidenceSection } from '@/components/organisms/about/EvidenceSection';
 import { ContributeSection } from '@/components/organisms/about/ContributeSection';
 import { HERO_IMAGE_SRC } from '@/lib/brand';
 
@@ -39,6 +40,8 @@ export function AboutView() {
           />
 
           <AlgorithmSection />
+
+          <EvidenceSection />
 
           <ContributeSection />
         </div>
