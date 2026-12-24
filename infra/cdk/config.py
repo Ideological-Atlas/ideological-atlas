@@ -20,6 +20,9 @@ class StackConfig:
     google_client_id: str
     jwt_secret: str
     superuser_email: str
+    # Euros per month that the AWS account can cost.
+    monthly_budget: float = 10
+    budget_alert_email: str = ""
     api_version: str = "v1"
     hero_image_url: str = "https://media.ideologicalatlas.com/hero.jpg"
     github_url: str = "https://github.com/Ideological-Atlas"
@@ -56,6 +59,9 @@ class StackConfig:
             or os.environ.get("NEXT_PUBLIC_GOOGLE_CLIENT_ID", ""),
             jwt_secret=os.environ.get("JWT_SECRET", ""),
             superuser_email=os.environ.get("SUPERUSER_EMAIL", ""),
+            monthly_budget=float(os.environ.get("MONTHLY_BUDGET") or 10),
+            budget_alert_email=os.environ.get("BUDGET_ALERT_EMAIL")
+            or os.environ.get("SUPERUSER_EMAIL", ""),
             api_version=os.environ.get("NEXT_PUBLIC_API_VERSION", "v1"),
             hero_image_url=os.environ.get(
                 "NEXT_PUBLIC_HERO_IMAGE_URL",

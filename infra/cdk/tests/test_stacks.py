@@ -83,48 +83,48 @@ def build_assets(directory: Path) -> tuple[Path, Path]:
     return open_next, artifact
 
 
+def synthesize(directory: Path) -> tuple[AppStack, Template]:
+    open_next, artifact = build_assets(directory)
+    config = StackConfig(
+        account="123456789012",
+        region="eu-west-3",
+        edge_region="us-east-1",
+        stack_name="ideological-atlas",
+        domain_name="ideologicalatlas.com",
+        frontend_host="ideologicalatlas.com",
+        www_host="www.ideologicalatlas.com",
+        api_host="backend.ideologicalatlas.com",
+        media_host="media.ideologicalatlas.com",
+        backend_artifact=str(artifact),
+        frontend_open_next_path=str(open_next),
+        frontend_asset_path=str(open_next / "assets"),
+        ses_from_email="noreply@ideologicalatlas.com",
+        google_client_id="client-id",
+        jwt_secret="secret",
+        superuser_email="admin@ideologicalatlas.com",
+        budget_alert_email="alerts@ideologicalatlas.com",
+        api_version="v1",
+        hero_image_url="https://media.ideologicalatlas.com/hero.jpg",
+        github_url="https://github.com/Ideological-Atlas",
+    )
+    stack = AppStack(
+        cdk.App(),
+        "ideological-atlas-app",
+        config=config,
+        env=cdk.Environment(account=config.account, region=config.region),
+    )
+    return stack, Template.from_stack(stack)
+
+
 class AppStackTestCase(unittest.TestCase):
     tmpdir: tempfile.TemporaryDirectory
-    config: StackConfig
     stack: AppStack
     template: Template
 
     @classmethod
     def setUpClass(cls) -> None:
         cls.tmpdir = tempfile.TemporaryDirectory()
-        directory = Path(cls.tmpdir.name)
-        open_next, artifact = build_assets(directory)
-
-        cls.config = StackConfig(
-            account="123456789012",
-            region="eu-west-3",
-            edge_region="us-east-1",
-            stack_name="ideological-atlas",
-            domain_name="ideologicalatlas.com",
-            frontend_host="ideologicalatlas.com",
-            www_host="www.ideologicalatlas.com",
-            api_host="backend.ideologicalatlas.com",
-            media_host="media.ideologicalatlas.com",
-            backend_artifact=str(artifact),
-            frontend_open_next_path=str(open_next),
-            frontend_asset_path=str(open_next / "assets"),
-            ses_from_email="noreply@ideologicalatlas.com",
-            google_client_id="client-id",
-            jwt_secret="secret",
-            superuser_email="admin@ideologicalatlas.com",
-            api_version="v1",
-            hero_image_url="https://media.ideologicalatlas.com/hero.jpg",
-            github_url="https://github.com/Ideological-Atlas",
-        )
-
-        app = cdk.App()
-        cls.stack = AppStack(
-            app,
-            "ideological-atlas-app",
-            config=cls.config,
-            env=cdk.Environment(account=cls.config.account, region=cls.config.region),
-        )
-        cls.template = Template.from_stack(cls.stack)
+        cls.stack, cls.template = synthesize(Path(cls.tmpdir.name))
 
     @classmethod
     def tearDownClass(cls) -> None:
@@ -199,7 +199,7 @@ class AppStackTestCase(unittest.TestCase):
         )
 
     def test_scheduler_rules_created(self) -> None:
-        self.template.resource_count_is("AWS::Scheduler::Schedule", 2)
+        self.template.resource_count_is("AWS::Scheduler::Schedule", 3)
 
     def test_cloudfront_distributions_created(self) -> None:
         self.template.resource_count_is("AWS::CloudFront::Distribution", 2)
@@ -359,7 +359,7 @@ class AppStackTestCase(unittest.TestCase):
 
     def test_ses_configuration_set_and_sns_topic(self) -> None:
         self.template.resource_count_is("AWS::SES::ConfigurationSet", 1)
-        self.template.resource_count_is("AWS::SNS::Topic", 1)
+        self.template.resource_count_is("AWS::SNS::Topic", 2)
 
     def test_media_bucket_blocks_public_access(self) -> None:
         self.template.has_resource_properties(

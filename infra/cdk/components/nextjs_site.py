@@ -1,6 +1,6 @@
 import json
 import os
-from typing import Any
+from typing import Any, cast
 
 from aws_cdk import (
     Duration,
@@ -51,11 +51,16 @@ from aws_cdk import (
 )
 from constructs import Construct
 
+from components import budget
+
 MANIFEST_FILE = "open-next.output.json"
 ASSETS_PREFIX = "_assets"
 CACHE_PREFIX = "_cache"
 LOG_RETENTION = logs.RetentionDays.TWO_WEEKS
 MAX_BEHAVIORS = 25
+SERVER_MEMORY = 1536
+IMAGE_MEMORY = 1536
+REVALIDATION_MEMORY = 1024
 
 # Pages that are the same for every visitor: `SHARED_PAGES` in frontend/src/proxy.ts. The cookies
 # are not part of the cache key, so never add here a page that depends on the session. `??` is the
@@ -80,12 +85,25 @@ PUBLIC_PAGES = (
 # keeps a visitor from choosing it and leaving a redirect to another site in the shared cache.
 # OpenNext renews an expired page by asking for it through this distribution. A copy from the cache
 # would answer that request and the page would stay old, so each one gets a cache key of its own.
+# The budget guard rewrites `PAUSED` in production: keep that line as `RUNNING_FLAG` has it.
 VIEWER_REQUEST = """
 var CANONICAL = %s;
 var ALTERNATE = %s;
+var PAUSED = false;
 
 function handler(event) {
     var request = event.request;
+    if (PAUSED) {
+        var language = /^\\/en(\\/|$)/.test(request.uri) ? 'en' : 'es';
+        return {
+            statusCode: 302,
+            statusDescription: 'Found',
+            headers: {
+                location: { value: '/budget/' + language + '.html' },
+                'cache-control': { value: 'no-store' }
+            }
+        };
+    }
     var host = request.headers.host ? request.headers.host.value.toLowerCase() : CANONICAL;
     if (ALTERNATE.indexOf(host) !== -1) {
         var query = [];
@@ -201,6 +219,8 @@ class NextJsSite(Construct):
             sort_key=dynamodb.Attribute(name="path", type=dynamodb.AttributeType.STRING),
             billing_mode=dynamodb.BillingMode.PAY_PER_REQUEST,
             time_to_live_attribute="expire",
+            max_read_request_units=budget.TAG_READS,
+            max_write_request_units=budget.TAG_WRITES,
             removal_policy=removal_policy,
         )
         self.tag_cache_table.add_global_secondary_index(
@@ -208,6 +228,8 @@ class NextJsSite(Construct):
             partition_key=dynamodb.Attribute(name="path", type=dynamodb.AttributeType.STRING),
             sort_key=dynamodb.Attribute(name="revalidatedAt", type=dynamodb.AttributeType.NUMBER),
             projection_type=dynamodb.ProjectionType.ALL,
+            max_read_request_units=budget.TAG_READS,
+            max_write_request_units=budget.TAG_WRITES,
         )
 
         self.revalidation_queue = sqs.Queue(
@@ -225,7 +247,8 @@ class NextJsSite(Construct):
             architecture=lambda_.Architecture.ARM_64,
             handler="index.handler",
             code=lambda_.Code.from_asset(server_path),
-            memory_size=1536,
+            memory_size=SERVER_MEMORY,
+            reserved_concurrent_executions=budget.SERVER_CONCURRENCY,
             timeout=Duration.seconds(30),
             environment={
                 "NODE_ENV": "production",
@@ -255,6 +278,14 @@ class NextJsSite(Construct):
                 "ServerIntegration", self.server_function
             ),
         )
+        default_stage = self.server_api.default_stage
+        assert default_stage is not None
+        cast(
+            apigwv2.CfnStage, default_stage.node.default_child
+        ).default_route_settings = apigwv2.CfnStage.RouteSettingsProperty(
+            throttling_rate_limit=budget.SERVER_RATE,
+            throttling_burst_limit=budget.SERVER_BURST,
+        )
         server_origin = origins.HttpOrigin(
             f"{self.server_api.api_id}.execute-api.{stack.region}.{stack.url_suffix}",
             protocol_policy=cloudfront.OriginProtocolPolicy.HTTPS_ONLY,
@@ -270,6 +301,9 @@ class NextJsSite(Construct):
             origin_path=f"/{ASSETS_PREFIX}",
         )
 
+        self.guarded_functions = [
+            budget.GuardedFunction(self.server_function, SERVER_MEMORY, budget.SERVER_CONCURRENCY)
+        ]
         image_origin = None
         if image_path is not None:
             self.image_function = lambda_.Function(
@@ -279,7 +313,8 @@ class NextJsSite(Construct):
                 architecture=lambda_.Architecture.ARM_64,
                 handler="index.handler",
                 code=lambda_.Code.from_asset(image_path),
-                memory_size=1536,
+                memory_size=IMAGE_MEMORY,
+                reserved_concurrent_executions=budget.IMAGE_CONCURRENCY,
                 timeout=Duration.seconds(30),
                 environment={
                     "NODE_ENV": "production",
@@ -288,6 +323,9 @@ class NextJsSite(Construct):
                     "BUCKET_KEY_PREFIX": ASSETS_PREFIX,
                 },
                 log_retention=LOG_RETENTION,
+            )
+            self.guarded_functions.append(
+                budget.GuardedFunction(self.image_function, IMAGE_MEMORY, budget.IMAGE_CONCURRENCY)
             )
             self.assets_bucket.grant_read(self.image_function, f"{ASSETS_PREFIX}/*")
             image_url = self.image_function.add_function_url(
@@ -311,7 +349,8 @@ class NextJsSite(Construct):
                 architecture=lambda_.Architecture.ARM_64,
                 handler="index.handler",
                 code=lambda_.Code.from_asset(revalidation_path),
-                memory_size=1024,
+                memory_size=REVALIDATION_MEMORY,
+                reserved_concurrent_executions=budget.REVALIDATION_CONCURRENCY,
                 timeout=Duration.minutes(1),
                 environment={
                     "NODE_ENV": "production",
@@ -324,6 +363,13 @@ class NextJsSite(Construct):
                     "OPEN_NEXT_BUILD_ID": build_id,
                 },
                 log_retention=LOG_RETENTION,
+            )
+            self.guarded_functions.append(
+                budget.GuardedFunction(
+                    self.revalidation_function,
+                    REVALIDATION_MEMORY,
+                    budget.REVALIDATION_CONCURRENCY,
+                )
             )
             self.assets_bucket.grant_read_write(self.revalidation_function, f"{CACHE_PREFIX}/*")
             self.tag_cache_table.grant_read_write_data(self.revalidation_function)

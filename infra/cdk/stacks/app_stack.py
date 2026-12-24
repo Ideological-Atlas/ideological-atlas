@@ -57,9 +57,12 @@ from aws_cdk import (
 )
 from constructs import Construct
 
-from components.nextjs_site import NextJsSite
+from components import budget
+from components.nextjs_site import ASSETS_PREFIX, NextJsSite
 from config import StackConfig
 
+API_MEMORY = 2048
+WORKER_MEMORY = 1024
 # Logical name that CDK gives to its log retention function.
 LOG_RETENTION_PROVIDER = "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a"
 
@@ -92,7 +95,7 @@ class AppStack(Stack):
             table, media_bucket, catalogue_bucket, parameter_prefix
         )
 
-        self._create_api(api_function, api_certificate_arn)
+        api_id = self._create_api(api_function, api_certificate_arn)
         self._create_schedules(worker_function)
         self._create_email(worker_function)
 
@@ -113,6 +116,36 @@ class AppStack(Stack):
             },
         )
         frontend.server_function.node.add_dependency(api_function)
+
+        budget.BudgetGuard(
+            self,
+            "BudgetGuard",
+            stack_name=config.stack_name,
+            monthly_budget=config.monthly_budget,
+            alert_email=config.budget_alert_email,
+            functions=[
+                budget.GuardedFunction(api_function, API_MEMORY, budget.API_CONCURRENCY),
+                budget.GuardedFunction(worker_function, WORKER_MEMORY, budget.WORKER_CONCURRENCY),
+                *frontend.guarded_functions,
+            ],
+            apis=[
+                budget.GuardedApi(api_id, budget.API_RATE, budget.API_BURST),
+                budget.GuardedApi(
+                    frontend.server_api.api_id,
+                    budget.SERVER_RATE,
+                    budget.SERVER_BURST,
+                    renders=True,
+                ),
+            ],
+            tables=[
+                budget.GuardedTable(table.table_name, "GSI1"),
+                budget.GuardedTable(frontend.tag_cache_table.table_name, "revalidate"),
+            ],
+            distributions=[frontend.distribution, media_distribution],
+            viewer_function=frontend.viewer_request,
+            status_bucket=frontend.assets_bucket,
+            status_key=f"{ASSETS_PREFIX}/budget/status.json",
+        )
 
         CfnOutput(
             self,
@@ -169,6 +202,8 @@ class AppStack(Stack):
             sort_key=dynamodb.Attribute(name="sk", type=dynamodb.AttributeType.STRING),
             billing_mode=dynamodb.BillingMode.PAY_PER_REQUEST,
             time_to_live_attribute="ttl",
+            max_read_request_units=budget.TABLE_READS,
+            max_write_request_units=budget.TABLE_WRITES,
             point_in_time_recovery_specification=dynamodb.PointInTimeRecoverySpecification(
                 point_in_time_recovery_enabled=True
             ),
@@ -180,6 +215,8 @@ class AppStack(Stack):
             partition_key=dynamodb.Attribute(name="gsi1pk", type=dynamodb.AttributeType.STRING),
             sort_key=dynamodb.Attribute(name="gsi1sk", type=dynamodb.AttributeType.STRING),
             projection_type=dynamodb.ProjectionType.ALL,
+            max_read_request_units=budget.TABLE_READS,
+            max_write_request_units=budget.TABLE_WRITES,
         )
         return table
 
@@ -261,7 +298,8 @@ class AppStack(Stack):
             architecture=lambda_.Architecture.ARM_64,
             handler="app.main.handler",
             code=lambda_.Code.from_asset(self.config.backend_artifact),
-            memory_size=2048,
+            memory_size=API_MEMORY,
+            reserved_concurrent_executions=budget.API_CONCURRENCY,
             timeout=Duration.seconds(29),
             environment=common_environment,
             log_retention=logs.RetentionDays.TWO_WEEKS,
@@ -276,7 +314,8 @@ class AppStack(Stack):
             handler="app.worker.handler.handler",
             code=lambda_.Code.from_asset(self.config.backend_artifact),
             # Building the catalogue keeps all of it in memory.
-            memory_size=1024,
+            memory_size=WORKER_MEMORY,
+            reserved_concurrent_executions=budget.WORKER_CONCURRENCY,
             timeout=Duration.minutes(5),
             environment=common_environment,
             log_retention=logs.RetentionDays.TWO_WEEKS,
@@ -304,7 +343,7 @@ class AppStack(Stack):
 
         return api_function, worker_function
 
-    def _create_api(self, api_function: lambda_.Function, certificate_arn: str) -> None:
+    def _create_api(self, api_function: lambda_.Function, certificate_arn: str) -> str:
         http_api = apigwv2.HttpApi(
             self,
             "HttpApi",
@@ -334,7 +373,9 @@ class AppStack(Stack):
             http_api=http_api,
             stage_name="$default",
             auto_deploy=True,
-            throttle=apigwv2.ThrottleSettings(rate_limit=50, burst_limit=100),
+            throttle=apigwv2.ThrottleSettings(
+                rate_limit=budget.API_RATE, burst_limit=budget.API_BURST
+            ),
         )
 
         domain = apigwv2.DomainName(
@@ -348,6 +389,7 @@ class AppStack(Stack):
         apigwv2.ApiMapping(self, "ApiMapping", api=http_api, domain_name=domain, stage=stage)
 
         CfnOutput(self, "ApiDomainName", value=domain.regional_domain_name)
+        return http_api.api_id
 
     def _create_schedules(self, worker_function: lambda_.Function) -> None:
         for schedule_id, action, expression in (

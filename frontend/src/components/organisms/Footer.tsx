@@ -1,6 +1,7 @@
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
 import { SUPPORT_EMAIL } from '@/lib/brand';
+import { budgetPath } from '@/lib/budget';
 import { POLITICAL_TEST_PATH, toLocale } from '@/lib/seo';
 
 const LINK_CLASS =
@@ -32,6 +33,11 @@ export function Footer() {
               </Link>
             </li>
           ))}
+          <li>
+            <a className={LINK_CLASS} href={budgetPath(locale)}>
+              {t('costs')}
+            </a>
+          </li>
           <li>
             <a className={LINK_CLASS} href={`mailto:${SUPPORT_EMAIL}`}>
               {t('contact')}

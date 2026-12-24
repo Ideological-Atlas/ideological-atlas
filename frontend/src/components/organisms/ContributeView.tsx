@@ -1,7 +1,8 @@
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { button } from '@/components/atoms/button-variants';
 import { DONATION_URL, REPOSITORY_URL } from '@/lib/brand';
+import { budgetPath } from '@/lib/budget';
 
 const COSTS = [
   { id: 'servers', icon: 'dns' },
@@ -11,6 +12,7 @@ const COSTS = [
 
 export function ContributeView() {
   const t = useTranslations('ContributePage');
+  const locale = useLocale();
   return (
     <div className="mx-auto w-full max-w-5xl px-5 py-14 md:py-24">
       <header className="mx-auto max-w-2xl space-y-4 text-center">
@@ -36,6 +38,12 @@ export function ContributeView() {
                 </li>
               ))}
             </ul>
+            <a
+              href={budgetPath(locale)}
+              className="text-primary mt-4 inline-flex min-h-11 items-center font-medium underline underline-offset-4"
+            >
+              {t('costs_link')}
+            </a>
           </section>
         </div>
 

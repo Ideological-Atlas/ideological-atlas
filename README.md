@@ -110,6 +110,30 @@ The OpenNext bundle is built with the Node version pinned in `frontend/.nvmrc`: 
 reject the flags used to install `sharp`, so the target fails early with a clear message instead of
 deploying a broken image optimizer.
 
+### Monthly budget
+
+AWS never stops by itself when a budget is spent, and the bill arrives hours late. Three layers keep
+the account under `MONTHLY_BUDGET` (10 euros by default); a dollar counts as a euro and VAT is added.
+
+1. **Speed limits**, always on: copies of each Lambda function, requests per second of both APIs and
+   DynamoDB units per second. They are in `infra/cdk/components/budget.py`, and a test checks that
+   reaching all of them at once until the guard reacts costs less than the reserve.
+2. **The budget guard** (`infra/cdk/budget_guard`), every two minutes: it turns the usage of the month
+   into money and corrects it with the bill. At 80 % of the budget it stops the functions and the
+   APIs, and every page redirects to `/budget/es.html` or `/budget/en.html`. At 92.5 %, or after a
+   flood of a million requests in ten minutes, it disables CloudFront too, and then not even that
+   page answers. If it cannot measure for half an hour, it pauses the site.
+3. **Emails** from AWS Budgets at 25, 50, 80 and 100 %, and from the guard when the level changes or
+   it fails three times in a row. There are no CloudWatch alarms, so nothing warns when the guard does
+   not run at all: the budget page then shows an old date. The address must accept the subscription that AWS sends after the first deployment.
+
+The site comes back by itself on the 1st (UTC), or 24 hours after a flood. A deployment does not
+reopen it: raise `MONTHLY_BUDGET` and deploy. `make seed-production` writes with your own credentials,
+so the pause does not stop it, although its cost counts.
+
+CloudFront has no speed limit, so a flood of tens of millions of requests in the few minutes that it
+takes to disable it is the one case that can go over the budget.
+
 ### Before the first deployment
 
 1. Register the domain in Cloudflare and create an API token with `Zone:DNS:Edit` and `Zone:Zone:Read`.

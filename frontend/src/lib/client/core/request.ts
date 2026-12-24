@@ -8,6 +8,7 @@ import type { ApiResult } from '@/lib/client/core/ApiResult';
 import { CancelablePromise } from '@/lib/client/core/CancelablePromise';
 import type { OnCancel } from '@/lib/client/core/CancelablePromise';
 import type { OpenAPIConfig } from '@/lib/client/core/OpenAPI';
+import { leaveIfPaused } from '@/lib/budget';
 import { refreshAuthTokenClean } from '@/lib/client/auth/clean-actions';
 import { toast } from 'sonner';
 
@@ -360,6 +361,10 @@ export const request = <T>(config: OpenAPIConfig, options: RequestOptions): Canc
       }
     } catch (error) {
       if (onCancel.isCancelled) return;
+      // A stopped API answers 429 or 503, or nothing that the browser lets the page read.
+      if (error instanceof ApiError ? [429, 503].includes(error.status) : error instanceof TypeError) {
+        void leaveIfPaused(localized(config, 'es', 'en'));
+      }
       if (options.silent) {
         reject(error);
         return;

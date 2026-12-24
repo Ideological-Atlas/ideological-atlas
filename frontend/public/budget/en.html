@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What the Atlas costs this month | Ideological Atlas</title>
+    <meta name="description" content="What the Ideological Atlas servers cost this month and the maximum budget." />
+    <link rel="canonical" href="https://ideologicalatlas.com/budget/en.html" />
+    <link rel="alternate" hreflang="es" href="https://ideologicalatlas.com/budget/es.html" />
+    <link rel="alternate" hreflang="en" href="https://ideologicalatlas.com/budget/en.html" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="budget.css" />
+    <script src="budget.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/en"><img src="/logo.svg" alt="" width="32" height="32" />Ideological Atlas</a>
+      <a href="es.html" lang="es" hreflang="es">Español</a>
+    </header>
+    <main>
+      <h1>What the Atlas costs this month</h1>
+      <p class="intro">
+        Ideological Atlas is free and has no ads. To keep it sustainable, the servers have a maximum budget each month.
+      </p>
+
+      <section class="card" aria-live="polite">
+        <p id="status" class="status">Checking what has been spent this month…</p>
+        <noscript><p>Turn on JavaScript to see what has been spent this month.</p></noscript>
+        <div id="figures" hidden>
+          <p class="label">Spent this month</p>
+          <p class="amount"><strong id="spent"></strong> of <span id="budget"></span></p>
+          <div
+            id="bar"
+            class="bar"
+            role="progressbar"
+            aria-label="Spent this month"
+            aria-valuemin="0"
+            aria-valuemax="100"
+          >
+            <span id="fill"></span>
+          </div>
+          <p id="note" class="note"></p>
+          <h2>Where the money goes</h2>
+          <dl id="costs"></dl>
+          <p id="updated" class="note"></p>
+        </div>
+      </section>
+
+      <div class="actions">
+        <a id="home" class="button" href="/en">Go to the Atlas</a>
+        <a class="button secondary" href="https://www.buymeacoffee.com/martingaldk" rel="noopener noreferrer">
+          Help pay for the servers
+        </a>
+      </div>
+
+      <section>
+        <h2>Why is there a limit?</h2>
+        <p>
+          The project is independent and has no advertising income. A peak of visits or an attack could multiply the
+          bill in a few hours, so the site pauses itself before the budget runs out.
+        </p>
+        <h2>How is it calculated?</h2>
+        <p>
+          Every few minutes the use of the servers is counted and its cost is estimated, taxes included. The estimate is
+          cautious: the final bill may be a little lower. The pause comes slightly before the maximum to leave some
+          room.
+        </p>
+        <h2>When does it come back?</h2>
+        <p>
+          If the site is paused because of the budget, it comes back by itself on the 1st of the next month (UTC). Your
+          saved answers are not lost.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
