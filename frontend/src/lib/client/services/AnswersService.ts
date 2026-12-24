@@ -103,6 +103,28 @@ export class AnswersService {
     });
   }
   /**
+   * Compare inline answers with a CompletedAnswer
+   * Calculates the affinity between the answers in the body and a target CompletedAnswer, without storing them.
+   * @param targetAnswerUuid UUID of the target CompletedAnswer
+   * @param requestBody
+   * @returns Affinity
+   * @throws ApiError
+   */
+  public static answersCompletedAffinityCreate(
+    targetAnswerUuid: string,
+    requestBody: CompletedAnswerRequest,
+  ): CancelablePromise<Affinity> {
+    return __request(OpenAPI, {
+      method: 'POST',
+      url: '/api/answers/completed/{target_answer_uuid}/affinity/',
+      path: {
+        target_answer_uuid: targetAnswerUuid,
+      },
+      body: requestBody,
+      mediaType: 'application/json',
+    });
+  }
+  /**
    * Retrieve specific completed answer
    * Returns the details of a specific completed answer by its UUID.
    * @param uuid

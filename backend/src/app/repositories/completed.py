@@ -189,6 +189,11 @@ def map_answers_for_calculation(
     return mapped
 
 
+def map_input_for_calculation(data: dict[str, Any]) -> dict[str, CalculationItem]:
+    """Answers sent with a request, ready to compare without storing them."""
+    return map_answers_for_calculation({"answers": _build_from_input(data)})
+
+
 def copy_to_user(answer_uuid: str, user_uuid: str) -> dict[str, Any] | None:
     item = get_by_uuid(answer_uuid)
     if not item:

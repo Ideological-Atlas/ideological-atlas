@@ -1,3 +1,4 @@
+import math
 from collections.abc import Iterable
 from typing import Any
 
@@ -8,11 +9,14 @@ class AffinityCalculator:
     MAX_AFFINITY = 100.0
     MIN_AFFINITY = 0.0
     PARTIAL_INDIFFERENCE_SCORE = 51.0
-    MAX_POSSIBLE_GAP = 200.0
+    MAX_DISTANCE = 200.0
+    # Distance that the margins of either side accept counts this much of the rest.
+    ACCEPTED_DISTANCE_WEIGHT = 0.5
+    DISTANCE_EXPONENT = 2.5
 
     COND_MATCH_BONUS = 5.0
     COND_INDIFFERENT_BONUS = 2.5
-    COND_MISMATCH_PENALTY = 5.0
+    COND_MISMATCH_PENALTY = 2.5
 
     MAX_COND_POSITIVE_CAP = 15.0
     MAX_COND_NEGATIVE_CAP = 20.0
@@ -200,11 +204,9 @@ class AffinityCalculator:
         if indifferent_a or indifferent_b:
             return self.PARTIAL_INDIFFERENCE_SCORE
 
-        return self._compute_quadratic_affinity(item_a, item_b)
+        return self._compute_numeric_affinity(item_a, item_b)
 
-    def _compute_quadratic_affinity(
-        self, data_a: CalculationItem, data_b: CalculationItem
-    ) -> float:
+    def _compute_numeric_affinity(self, data_a: CalculationItem, data_b: CalculationItem) -> float:
         return self.numeric_affinity(
             (data_a.value, data_a.margin_left, data_a.margin_right),
             (data_b.value, data_b.margin_left, data_b.margin_right),
@@ -214,32 +216,18 @@ class AffinityCalculator:
     def numeric_affinity(
         cls, answer_a: tuple[float, float, float], answer_b: tuple[float, float, float]
     ) -> float:
-        """Affinity between two values with their left and right margins."""
+        """Affinity between two values with their left and right margins.
+
+        It falls gradually with the distance, so close answers stay close to 100.
+        """
         value_1, margin_left_1, margin_right_1 = map(float, answer_a)
         value_2, margin_left_2, margin_right_2 = map(float, answer_b)
 
-        min_1, max_1 = value_1 - margin_left_1, value_1 + margin_right_1
-        min_2, max_2 = value_2 - margin_left_2, value_2 + margin_right_2
-
-        gap = 0.0
-        if min_1 > max_2:
-            gap = min_1 - max_2
-        elif min_2 > max_1:
-            gap = min_2 - max_1
-
-        if gap > 0:
-            ratio = min(gap / cls.MAX_POSSIBLE_GAP, 1.0)
-            return 50.0 * ((1.0 - ratio) ** 2)
-
         distance = abs(value_1 - value_2)
-        contact_distance = (
-            (margin_right_1 + margin_left_2)
-            if value_1 < value_2
-            else (margin_right_2 + margin_left_1)
+        tolerance = (
+            margin_right_1 + margin_left_2 if value_1 < value_2 else margin_right_2 + margin_left_1
         )
-
-        if distance == 0:
-            return 100.0
-
-        ratio = min(distance / contact_distance, 1.0) if contact_distance > 0 else 1.0
-        return 50.0 + (50.0 * ((1.0 - ratio) ** 2))
+        accepted = min(distance, tolerance)
+        effective = distance - accepted + accepted * cls.ACCEPTED_DISTANCE_WEIGHT
+        ratio = min(effective / cls.MAX_DISTANCE, 1.0)
+        return cls.MAX_AFFINITY * math.pow(1.0 - ratio, cls.DISTANCE_EXPONENT)

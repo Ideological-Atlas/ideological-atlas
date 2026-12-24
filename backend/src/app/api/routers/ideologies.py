@@ -10,6 +10,7 @@ from app.core.pagination import DEFAULT_PAGE_SIZE, paginate
 from app.db.keys import normalize_uuid
 from app.repositories import completed as completed_repo
 from app.repositories import content as content_repo
+from app.schemas.answers import CompletedAnswerRequest
 from app.services.affinity import AffinityCalculator
 from app.services.affinity_payload import build_affinity_payload
 from app.services.content_cache import get_content, localized
@@ -176,17 +177,11 @@ def _source_data(
     raise BadRequestError(language.text("anonymous_source_required"))
 
 
-@router.get("/api/ideologies/{ideology_uuid}/affinity/")
-def ideology_affinity(
-    ideology_uuid: str,
-    request: Request,
-    language: Language = Depends(get_language),
-    source_answer_uuid: str | None = None,
+def _affinity_with(
+    ideology_uuid: str, source_data: dict[str, Any], language: Language
 ) -> dict[str, Any]:
     identifier, ideology = _get_ideology(ideology_uuid)
     content = get_content()
-
-    source_data = _source_data(request, language, source_answer_uuid)
     target_data = content_repo.map_ideology_for_calculation(identifier, content)
 
     calculation = AffinityCalculator(source_data, target_data).calculate_detailed()
@@ -197,6 +192,29 @@ def ideology_affinity(
         "target_ideology",
         serialize_target_ideology(ideology, language.code),
     )
+
+
+@router.get("/api/ideologies/{ideology_uuid}/affinity/")
+def ideology_affinity(
+    ideology_uuid: str,
+    request: Request,
+    language: Language = Depends(get_language),
+    source_answer_uuid: str | None = None,
+) -> dict[str, Any]:
+    _get_ideology(ideology_uuid)
+    source_data = _source_data(request, language, source_answer_uuid)
+    return _affinity_with(ideology_uuid, source_data, language)
+
+
+@router.post("/api/ideologies/{ideology_uuid}/affinity/")
+def ideology_affinity_with_answers(
+    ideology_uuid: str,
+    payload: CompletedAnswerRequest,
+    language: Language = Depends(get_language),
+) -> dict[str, Any]:
+    """Compare the answers in the request with an ideology, without storing them."""
+    source_data = completed_repo.map_input_for_calculation(payload.model_dump())
+    return _affinity_with(ideology_uuid, source_data, language)
 
 
 @router.get("/api/ideologies/{ideology_uuid}/definitions/axis/")

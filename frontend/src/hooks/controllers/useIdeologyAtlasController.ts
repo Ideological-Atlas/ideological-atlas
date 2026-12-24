@@ -3,7 +3,6 @@ import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useAtlasStore, type AnswerData, type AnswerUpdatePayload } from '@/store/useAtlasStore';
 import { IdeologiesService } from '@/lib/client/services/IdeologiesService';
-import { AnswersService } from '@/lib/client/services/AnswersService';
 import { answersPayload } from '@/hooks/features/useComparisonSource';
 import type { IdeologyDetail } from '@/lib/client/models/IdeologyDetail';
 import type { IdeologyAxisDefinitionUpsertRequest } from '@/lib/client/models/IdeologyAxisDefinitionUpsertRequest';
@@ -70,21 +69,12 @@ export function useIdeologyAtlasController(ideologyUuid: string, contextSectionL
     if (!ideologyUuid) return;
 
     try {
-      let completedAnswerUuid: string | undefined = undefined;
+      const payload = answersPayload(useAtlasStore.getState());
+      if (!isAuthenticated && !payload.axis.length && !payload.conditioners.length) return;
 
-      if (!isAuthenticated) {
-        try {
-          const snapshot = await AnswersService.answersCompletedGenerateCreate(
-            answersPayload(useAtlasStore.getState()),
-          );
-          completedAnswerUuid = snapshot.uuid;
-        } catch (e) {
-          console.error('Error creating snapshot for affinity', e);
-          return;
-        }
-      }
-
-      const affinityData = await IdeologiesService.ideologiesAffinityRetrieve(ideologyUuid, completedAnswerUuid);
+      const affinityData = isAuthenticated
+        ? await IdeologiesService.ideologiesAffinityRetrieve(ideologyUuid)
+        : await IdeologiesService.ideologiesAffinityCreate(ideologyUuid, payload);
 
       const axMap: Record<string, { affinity: number | null; my_answer: AnswerData | null }> = {};
       const compMap: Record<string, number | null> = {};

@@ -93,15 +93,13 @@ export function usePublicAtlasController(targetUuid: string, contextLabel: strin
 
   const updateAffinityCalculation = useCallback(async () => {
     try {
-      let sourceUuid: string | undefined;
-      if (!isAuthenticated) {
-        const payload = answersPayload(useAtlasStore.getState());
-        // Nothing to compare yet: the page invites the visitor to answer instead.
-        if (!payload.axis.length && !payload.conditioners.length) return;
-        sourceUuid = (await AnswersService.answersCompletedGenerateCreate(payload)).uuid;
-      }
+      const payload = answersPayload(useAtlasStore.getState());
+      // Nothing to compare yet: the page invites the visitor to answer instead.
+      if (!isAuthenticated && !payload.axis.length && !payload.conditioners.length) return;
 
-      const affinityData = await AnswersService.answersCompletedAffinityRetrieve(targetUuid, sourceUuid);
+      const affinityData = isAuthenticated
+        ? await AnswersService.answersCompletedAffinityRetrieve(targetUuid)
+        : await AnswersService.answersCompletedAffinityCreate(targetUuid, payload);
 
       const compMap: Record<string, number | null> = {};
       const secMap: Record<string, number | null> = {};

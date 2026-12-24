@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 from tests.support import (
     AXIS_TWO_UUID,
@@ -328,6 +329,38 @@ class AffinityEndpointTestCase(BaseTestCase):
 
         response = self.api().get(f"/api/answers/completed/{snapshot['uuid']}/affinity/")
         self.assertEqual(response.status_code, 400)
+
+    def test_comparing_inline_answers_matches_a_snapshot_and_stores_nothing(self) -> None:
+        client = self.api()
+        target = client.post(
+            "/api/answers/completed/generate/",
+            json={"axis": [{"uuid": AXIS_UUID, "value": 100}], "conditioners": []},
+        ).json()
+        mine = {
+            "axis": [{"uuid": AXIS_UUID, "value": 60, "margin_left": 0, "margin_right": 10}],
+            "conditioners": [{"uuid": CONDITIONER_UUID, "value": "laica"}],
+        }
+        paths = [
+            f"/api/answers/completed/{target['uuid']}/affinity/",
+            f"/api/ideologies/{IDEOLOGY_UUID}/affinity/",
+        ]
+
+        with patch("app.db.client.DynamoTable.put") as put:
+            inline = [client.post(path, json=mine) for path in paths]
+        put.assert_not_called()
+
+        source = client.post("/api/answers/completed/generate/", json=mine).json()["uuid"]
+        for path, response in zip(paths, inline, strict=True):
+            self.assertEqual(response.status_code, 200, response.text)
+            self.assertIsNotNone(response.json()["total_affinity"])
+            stored = client.get(f"{path}?source_answer_uuid={source}")
+            self.assertEqual(response.json(), stored.json())
+
+    def test_comparing_inline_answers_with_an_unknown_result_returns_404(self) -> None:
+        response = self.api().post(
+            f"/api/answers/completed/{'7' * 32}/affinity/", json={"axis": [], "conditioners": []}
+        )
+        self.assertEqual(response.status_code, 404)
 
     def test_partial_overlap_between_axes(self) -> None:
         _, token = self.create_verified_user()

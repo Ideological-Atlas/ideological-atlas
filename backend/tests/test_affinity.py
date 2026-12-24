@@ -1,4 +1,5 @@
 import unittest
+from itertools import pairwise
 
 from app.services.affinity import AffinityCalculator
 from app.services.calculation import CalculationItem
@@ -81,28 +82,28 @@ class AffinityCalculatorTestCase(unittest.TestCase):
             {"axis_1": axis_item(10)}, {"axis_1": axis_item(40)}
         ).calculate_detailed()
 
-        self.assertEqual(result["total"], 36.12)
+        self.assertEqual(result["total"], 66.61)
 
     def test_gap_logic_min1_greater_max2(self) -> None:
         result = AffinityCalculator(
             {"axis_1": axis_item(40)}, {"axis_1": axis_item(10)}
         ).calculate_detailed()
 
-        self.assertEqual(result["total"], 36.12)
+        self.assertEqual(result["total"], 66.61)
 
     def test_contact_distance_v1_less_than_v2(self) -> None:
         result = AffinityCalculator(
             {"axis_1": axis_item(10, 5, 5)}, {"axis_1": axis_item(14, 5, 5)}
         ).calculate_detailed()
 
-        self.assertEqual(result["total"], 68.0)
+        self.assertEqual(result["total"], 97.52)
 
     def test_contact_distance_v1_greater_than_v2(self) -> None:
         result = AffinityCalculator(
             {"axis_1": axis_item(20, 5, 5)}, {"axis_1": axis_item(15, 5, 5)}
         ).calculate_detailed()
 
-        self.assertEqual(result["total"], 62.5)
+        self.assertEqual(result["total"], 96.9)
 
     def test_perfect_match(self) -> None:
         result = AffinityCalculator(
@@ -117,6 +118,24 @@ class AffinityCalculatorTestCase(unittest.TestCase):
         ).calculate_detailed()
 
         self.assertEqual(result["total"], 0.0)
+
+    def test_close_answers_without_margins_stay_close_to_a_perfect_match(self) -> None:
+        def score(distance: int) -> float:
+            return AffinityCalculator.numeric_affinity((-100, 0, 0), (distance - 100, 0, 0))
+
+        scores = [score(distance) for distance in range(201)]
+
+        self.assertGreater(score(1), 98.0)
+        self.assertEqual(scores, sorted(scores, reverse=True))
+        self.assertLess(max(a - b for a, b in pairwise(scores)), 1.5)
+
+    def test_wider_margins_never_lower_the_affinity(self) -> None:
+        scores = [
+            AffinityCalculator.numeric_affinity((0, 0, margin), (60, 0, 0))
+            for margin in range(0, 101, 10)
+        ]
+
+        self.assertEqual(scores, sorted(scores))
 
     def test_missing_complexity_is_ignored(self) -> None:
         result = AffinityCalculator(
@@ -180,12 +199,12 @@ class AffinityCalculatorTestCase(unittest.TestCase):
         complexity = result["complexities"][0]
 
         self.assertEqual(complexity["base_affinity"], 51.0)
-        self.assertEqual(complexity["conditioner_modifier"], 2.5)
-        self.assertEqual(result["total"], 53.5)
+        self.assertEqual(complexity["conditioner_modifier"], 5.0)
+        self.assertEqual(result["total"], 56.0)
 
     def test_indifference_to_a_context_question_is_not_a_disagreement(self) -> None:
         self.assertEqual(AffinityCalculator.context_modifier([("indiferente", "true", True)]), 0.0)
-        self.assertEqual(AffinityCalculator.context_modifier([("false", "true", False)]), -5.0)
+        self.assertEqual(AffinityCalculator.context_modifier([("false", "true", False)]), -2.5)
         both = [("indiferente", "indiferente", True)]
         self.assertEqual(AffinityCalculator.context_modifier(both), 2.5)
 
@@ -193,7 +212,7 @@ class AffinityCalculatorTestCase(unittest.TestCase):
         modifier = AffinityCalculator.context_modifier
         self.assertEqual(modifier([("inglés|francés", "inglés", False)]), 2.5)
         self.assertEqual(modifier([("inglés|francés", "francés|inglés", False)]), 5.0)
-        self.assertEqual(modifier([("inglés|francés", "chino", False)]), -5.0)
+        self.assertEqual(modifier([("inglés|francés", "chino", False)]), -2.5)
 
     def test_conditioner_caps(self) -> None:
         data_a = {

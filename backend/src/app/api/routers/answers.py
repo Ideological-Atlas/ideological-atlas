@@ -20,6 +20,7 @@ from app.schemas.answers import (
 )
 from app.services.affinity import AffinityCalculator
 from app.services.affinity_payload import build_affinity_payload
+from app.services.calculation import CalculationItem
 from app.services.content_cache import get_content
 
 router = APIRouter(tags=["answers"])
@@ -222,31 +223,20 @@ def retrieve_completed_answer(
     return _serialize_completed(item, optional_user(request), language)
 
 
-@router.get("/api/answers/completed/{target_answer_uuid}/affinity/")
-def completed_answer_affinity(
-    target_answer_uuid: str,
-    request: Request,
-    language: Language = Depends(get_language),
-    source_answer_uuid: str | None = None,
-) -> dict[str, Any]:
-    content = get_content()
-    target_identifier = normalize_uuid(target_answer_uuid) or target_answer_uuid
-    target = completed_repo.get_by_uuid(target_identifier)
+def _shared_result(answer_uuid: str, language: Language) -> dict[str, Any]:
+    target = completed_repo.get_by_uuid(normalize_uuid(answer_uuid) or answer_uuid)
     if not target:
         raise NotFoundError(language.text("completed_answer_not_found"))
+    return target
 
-    user = optional_user(request)
-    if source_answer_uuid:
-        source_identifier = normalize_uuid(source_answer_uuid) or source_answer_uuid
-        source_snapshot = completed_repo.get_by_uuid(source_identifier)
-        if not source_snapshot:
-            raise NotFoundError(language.text("source_answer_not_found"))
-        source_data = completed_repo.map_answers_for_calculation(source_snapshot, content)
-    else:
-        if not user:
-            raise BadRequestError(language.text("anonymous_source_required"))
-        source_data = answers_repo.map_answers_for_calculation(user["uuid"], content)
 
+def _affinity_with(
+    target: dict[str, Any],
+    source_data: dict[str, CalculationItem],
+    user: dict[str, Any] | None,
+    language: Language,
+) -> dict[str, Any]:
+    content = get_content()
     target_data = completed_repo.map_answers_for_calculation(target, content)
     calculation = AffinityCalculator(source_data, target_data).calculate_detailed()
 
@@ -259,6 +249,43 @@ def completed_answer_affinity(
         "target_user",
         users_repo.to_public_user(target_user) if target_user else None,
     )
+
+
+@router.get("/api/answers/completed/{target_answer_uuid}/affinity/")
+def completed_answer_affinity(
+    target_answer_uuid: str,
+    request: Request,
+    language: Language = Depends(get_language),
+    source_answer_uuid: str | None = None,
+) -> dict[str, Any]:
+    content = get_content()
+    target = _shared_result(target_answer_uuid, language)
+    user = optional_user(request)
+    if source_answer_uuid:
+        source_identifier = normalize_uuid(source_answer_uuid) or source_answer_uuid
+        source_snapshot = completed_repo.get_by_uuid(source_identifier)
+        if not source_snapshot:
+            raise NotFoundError(language.text("source_answer_not_found"))
+        source_data = completed_repo.map_answers_for_calculation(source_snapshot, content)
+    else:
+        if not user:
+            raise BadRequestError(language.text("anonymous_source_required"))
+        source_data = answers_repo.map_answers_for_calculation(user["uuid"], content)
+
+    return _affinity_with(target, source_data, user, language)
+
+
+@router.post("/api/answers/completed/{target_answer_uuid}/affinity/")
+def completed_answer_affinity_with_answers(
+    target_answer_uuid: str,
+    payload: CompletedAnswerRequest,
+    request: Request,
+    language: Language = Depends(get_language),
+) -> dict[str, Any]:
+    """Compare the answers in the request with a shared result, without storing them."""
+    target = _shared_result(target_answer_uuid, language)
+    source_data = completed_repo.map_input_for_calculation(payload.model_dump())
+    return _affinity_with(target, source_data, optional_user(request), language)
 
 
 @router.post("/api/answers/completed/{uuid}/copy/", status_code=status.HTTP_201_CREATED)

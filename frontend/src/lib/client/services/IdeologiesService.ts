@@ -2,6 +2,7 @@
 /* istanbul ignore file */
 /* tslint:disable */
 
+import type { CompletedAnswerRequest } from '../models/CompletedAnswerRequest';
 import type { IdeologyAffinity } from '../models/IdeologyAffinity';
 import type { IdeologyAxisDefinition } from '../models/IdeologyAxisDefinition';
 import type { IdeologyAxisDefinitionUpsertRequest } from '../models/IdeologyAxisDefinitionUpsertRequest';
@@ -96,6 +97,28 @@ export class IdeologiesService {
       query: {
         source_answer_uuid: sourceAnswerUuid,
       },
+    });
+  }
+  /**
+   * Compare inline answers with an Ideology
+   * Calculates the affinity between the answers in the body and a target Ideology, without storing them.
+   * @param ideologyUuid UUID of the target Ideology
+   * @param requestBody
+   * @returns IdeologyAffinity
+   * @throws ApiError
+   */
+  public static ideologiesAffinityCreate(
+    ideologyUuid: string,
+    requestBody: CompletedAnswerRequest,
+  ): CancelablePromise<IdeologyAffinity> {
+    return __request(OpenAPI, {
+      method: 'POST',
+      url: '/api/ideologies/{ideology_uuid}/affinity/',
+      path: {
+        ideology_uuid: ideologyUuid,
+      },
+      body: requestBody,
+      mediaType: 'application/json',
     });
   }
   /**
