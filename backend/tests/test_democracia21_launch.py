@@ -88,13 +88,16 @@ class Democracia21LaunchTests(unittest.TestCase):
             self.assertEqual(set(profile["context_assessments"]), questions)
             national = "ea9aae1e9fe942c187627ceb02673b94"
             europe = "47a93f3de5ae4d5390085ba5b75f0d26"
-            self.assertEqual(profile["context_answers"], {national: "España", europe: "false"})
+            answers = profile["context_answers"]
+            self.assertEqual(answers[national], "España")
+            self.assertEqual(answers[europe], "false")
             for key, row in profile["context_assessments"].items():
-                if key in {national, europe}:
+                if key in answers:
                     self.assertEqual(row["status"], "answered")
+                    self.assertEqual(row["answer"], answers[key])
                     self.assertTrue(row["source_ids"])
                 else:
-                    self.assertEqual(row["status"], "no_evidence")
+                    self.assertIn(row["status"], {"no_evidence", "not_applicable"})
                     self.assertIsNone(row["answer"])
                     self.assertEqual(row["source_ids"], [])
 

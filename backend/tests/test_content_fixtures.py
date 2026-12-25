@@ -427,7 +427,10 @@ class FixtureIntegrityTest(unittest.TestCase):
                     or conditioner.get("accepted_values")
                     or []
                 )
-                self.assertIn(answer, accepted, f"invalid answer for context {conditioner_uuid}")
+                self.assertTrue(
+                    set(answer.split("|")) <= set(accepted),
+                    f"invalid answer for context {conditioner_uuid}",
+                )
 
     def test_context_catalogue_and_dependency_graph_are_complete(self) -> None:
         real_contexts = [
@@ -476,7 +479,11 @@ class FixtureIntegrityTest(unittest.TestCase):
                     or conditioner.get("accepted_values")
                     or []
                 )
-                self.assertIn(assessment["answer"], accepted)
+                chosen = assessment["answer"].split("|")
+                self.assertTrue(set(chosen) <= set(accepted), assessment["answer"])
+                self.assertEqual(len(chosen), len(set(chosen)))
+                if len(chosen) > 1:
+                    self.assertTrue(conditioner.get("multiple"), conditioner.get("name_es"))
                 sources = assessment.get("source_ids") or []
                 self.assertTrue(sources, "answered context needs sources")
                 self.assertTrue(
@@ -485,12 +492,9 @@ class FixtureIntegrityTest(unittest.TestCase):
                 )
                 for language in ("es", "en"):
                     text = assessment[f"justification_{language}"]
-                    self.assertGreaterEqual(len(text), 200)
+                    # Dates and figures are welcome: they let anyone check the vote or statement.
+                    self.assertGreaterEqual(len(text), 60)
                     self.assertLessEqual(len(text), 700)
-                    self.assertIsNone(
-                        next((char for char in text if char.isdigit()), None),
-                        f"justification_{language} contains digits: {text}",
-                    )
         self.assertGreater(seen, 0, "no documented context assessments in the catalogue")
 
     def test_planning_followups_are_hidden_until_planning_is_selected(self) -> None:

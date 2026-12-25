@@ -1,6 +1,6 @@
 # Contextos documentados: respuestas y justificaciones
 
-15 de septiembre de 2026.
+15 de septiembre de 2026. Actualizado el 25 de diciembre de 2026.
 
 Las treinta y cinco preguntas públicas de contexto (contexto nacional, estructura
 territorial, OTAN, Unión Europea, Oriente Próximo, pena de muerte, idioma,
@@ -10,7 +10,29 @@ definiciones de ideología y, donde no había ninguna, aplicaba heurísticas por
 palabras clave. El resultado era con frecuencia falso: Ada Colau aparecía como
 «Sionismo/Pro-Israel».
 
-## Cómo se generan ahora
+## Revisión de diciembre de 2026
+
+Todas las respuestas de las 725 fichas se volvieron a decidir desde cero. Las anteriores, unas
+heredadas y otras generadas con modelos pequeños, atribuían posturas sin base, por ejemplo la pena
+de muerte a figuras democráticas. Ahora cada respuesta se apoya en una prueba concreta: una
+declaración, un voto, una ley, un programa o un documento propio, con su enlace.
+
+Reglas que siguen esas respuestas:
+
+- El texto dice qué prueba hay y de cuándo es. Puede llevar fechas y cifras, y mide entre 60 y 700
+  caracteres por idioma. Antes se exigían al menos 200 y ninguna cifra, lo que obligaba a rellenar
+  y a esconder el dato que permite comprobarlo.
+- El voto de un grupo vale para quien tenía escaño ese día, y el texto lo cuenta así.
+- El silencio no es una respuesta. Si no hay prueba, la pregunta queda en `no_evidence`, no se
+  muestra y no suma ni resta afinidad.
+- En las preguntas que admiten varias opciones, la respuesta las une con "|".
+- `not_applicable` se usa cuando la pregunta no se plantea por el país, la época o la propia
+  posición de la ficha.
+
+Lo que sigue describe la herramienta anterior, que se conserva por si hace falta, pero no debe
+volver a ejecutarse sobre fichas ya revisadas.
+
+## Cómo se generaban en septiembre de 2026
 
 `backend/scripts/generate_context_assessments.py` decide cada pregunta con el
 mismo grounding que las justificaciones de eje: el extracto y las secciones de

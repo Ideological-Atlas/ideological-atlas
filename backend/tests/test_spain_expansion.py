@@ -163,7 +163,9 @@ class SpainCatalogueTest(unittest.TestCase):
                     or conditions[uuid].get("accepted_values")
                     or []
                 )
-                self.assertIn(assessment["answer"], accepted, item["name_es"])
+                self.assertTrue(
+                    set(assessment["answer"].split("|")) <= set(accepted), item["name_es"]
+                )
                 sources = assessment.get("source_ids") or []
                 self.assertTrue(sources, item["name_es"])
                 self.assertTrue(set(sources) <= public_sources, item["name_es"])
