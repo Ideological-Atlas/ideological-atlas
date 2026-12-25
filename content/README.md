@@ -67,6 +67,9 @@ figuras políticas, movimientos y etapas de gobierno. La cadena completa está e
 [`../docs/spain-democracy-expansion.md`](../docs/spain-democracy-expansion.md) y
 el lote de trabajo en `editorial/batches/batch-spain-democracy.json`.
 
+La ampliación de Reino Unido y Estados Unidos, con sus criterios y sus fechas de
+revisión, está en [`../docs/uk-usa-expansion.md`](../docs/uk-usa-expansion.md).
+
 ```sh
 python backend/scripts/spain_identity.py
 python backend/scripts/build_spain_portraits.py
