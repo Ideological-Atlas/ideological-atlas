@@ -839,14 +839,14 @@
   {
     "entity_uuid": "ceab605665615d1c9131432fcc4298b6",
     "name": "Adolf Hitler",
-    "path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v4.png",
+    "path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-geometric-v5.png",
     "status": "reviewed",
-    "review_note": "User explicitly selected this supplied image for the website, accepting its opaque white background. File preserved byte-for-byte.",
-    "author": "Ilustración aportada por el usuario / user-supplied illustration",
-    "modifications": "User-supplied illustration used unchanged at the user's explicit request. Opaque white background preserved.",
-    "rights_status": "pending",
-    "reviewed_at": "2026-09-26",
-    "tool": "user-supplied illustration; copied unchanged",
+    "review_note": "Comparada con la fotografía acreditada de 1937 y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos principales, no lleva insignias y el exterior es transparente.",
+    "author": "Bundesarchiv, Bild 183-S33882, unknown author, silhouette: Atlas Ideológico",
+    "modifications": "Geometric black-and-white illustration drawn with flat polygons from the credited 1937 photograph. Simplified facial traits, opaque white details, no insignia and transparent exterior. Original reference preserved unchanged.",
+    "rights_status": "attribution_verified",
+    "reviewed_at": "2026-12-25",
+    "tool": "backend/scripts/draw_geometric_portrait.py",
     "prompt": "",
     "previous_attempts": [
       {
@@ -881,23 +881,35 @@
       {
         "path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-transparent-v3.png",
         "reason": "Replaced with the new illustration supplied and explicitly approved by the user on 2026-09-26."
+      },
+      {
+        "path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v4.png",
+        "reason": "Opaque white background, soft curves and square crop; replaced at the user's request on 2026-12-25 to match the other cards."
       }
     ],
     "alpha_review": {
-      "status": "opaque_accepted_by_user",
-      "mode": "RGB",
+      "status": "reviewed",
+      "mode": "RGBA",
       "size": [
-        1254,
-        1254
-      ]
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 895969,
+      "white_detail_pixels": 294701,
+      "sha256": "547dfc72806447c9292f5af1cbc64129535c6987866cb321bc3179409cd18f5d"
     },
     "reference_media": {
-      "original_path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v4.png",
-      "source_url": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v4.png",
-      "license": "No verificada; pendiente antes de publicar / Unverified; pending before publication",
-      "license_url": ""
+      "original_path": "Connected/ceab605665615d1c9131432fcc4298b6-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
-    "sha256": "7a4bc5f2713ac8c4668eebc96a94556588d7197fdc3f6ea93991b2e9eb270dee"
+    "sha256": "547dfc72806447c9292f5af1cbc64129535c6987866cb321bc3179409cd18f5d",
+    "visual_style": "geometric"
   },
   {
     "entity_uuid": "00a5ece91f0756e293a5904c36db6f16",

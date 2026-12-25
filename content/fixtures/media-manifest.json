@@ -4290,24 +4290,24 @@
     "entity_uuid": "ceab605665615d1c9131432fcc4298b6",
     "name": "Adolf Hitler",
     "media": {
-      "path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v4.png",
-      "original_path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v4.png",
+      "path": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-geometric-v5.png",
+      "original_path": "Connected/ceab605665615d1c9131432fcc4298b6-reference.jpg",
       "role": "portrait",
-      "alt_en": "Black-and-white illustration of Adolf Hitler",
-      "alt_es": "Ilustración en blanco y negro de Adolf Hitler",
-      "source_url": "Connected/ceab605665615d1c9131432fcc4298b6-silhouette-supplied-v4.png",
-      "author": "Ilustración aportada por el usuario / user-supplied illustration",
-      "license": "No verificada, pendiente antes de publicar / Unverified, pending before publication",
-      "license_url": "",
-      "modifications": "User-supplied illustration used unchanged at the user's explicit request. Opaque white background preserved.",
+      "alt_en": "Black-and-white silhouette of Adolf Hitler",
+      "alt_es": "Silueta en blanco y negro de Adolf Hitler",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored.jpg",
+      "author": "Bundesarchiv, Bild 183-S33882, unknown author, silhouette: Atlas Ideológico",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "modifications": "Geometric black-and-white illustration drawn with flat polygons from the credited 1937 photograph. Simplified facial traits, opaque white details, no insignia and transparent exterior. Original reference preserved unchanged.",
       "framing": "50% 50%",
       "style": "silhouette",
       "fit": "contain",
-      "sha256": "7a4bc5f2713ac8c4668eebc96a94556588d7197fdc3f6ea93991b2e9eb270dee"
+      "sha256": "547dfc72806447c9292f5af1cbc64129535c6987866cb321bc3179409cd18f5d"
     },
     "review_status": "reviewed",
-    "sha256": "7a4bc5f2713ac8c4668eebc96a94556588d7197fdc3f6ea93991b2e9eb270dee",
-    "reason": "User-supplied silhouette illustration stored as received, transparent background and card framing already present."
+    "sha256": "547dfc72806447c9292f5af1cbc64129535c6987866cb321bc3179409cd18f5d",
+    "reason": "Reviewed geometric portrait."
   },
   {
     "entity_uuid": "7bcabb1f749756879a2bab64e8237938",

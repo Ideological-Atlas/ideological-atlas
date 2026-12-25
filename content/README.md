@@ -159,6 +159,6 @@ uv run --directory backend python scripts/validate_connected_release.py --archiv
 
 Debe fallar mientras quede alguna revisión individual, alguna figura sin silueta aprobada o alguna de las 20 celdas categoría/nivel sin dos entidades distintas elegibles con perfiles generales. Las etapas de una misma entidad no cuentan como entidades adicionales. El denominador conservador incluye todos los ejes públicos del nivel, incluidos los condicionados; no acredita elegibilidad universal para cualquier contexto de usuario.
 
-Tras la ampliación curada, la matriz de las 20 celdas pasa; el control estricto sigue fallando por las 78.622 revisiones heredadas pendientes y los derechos de la imagen aportada para Hitler.
+Tras la ampliación curada, la matriz de las 20 celdas pasa; el control estricto sigue fallando por las 78.622 revisiones heredadas pendientes.
 
 `backend/scripts/index_legacy_review.py` crea un registro por posición/respuesta original y conserva decisiones al repetirse. Indexar no aprueba: los 78.622 registros siguen pendientes hasta su revisión documental. El editor ofrece la matriz de cobertura y exportación privada de las cuatro colecciones del catálogo, sin usuarios ni respuestas. Véase el [estado de recuperación](../docs/connected-atlas-recovery-status.md).
