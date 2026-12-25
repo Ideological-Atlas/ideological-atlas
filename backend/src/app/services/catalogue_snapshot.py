@@ -15,6 +15,7 @@ from functools import lru_cache
 from typing import Any, Literal
 
 import boto3
+import pydantic_core
 from botocore.config import Config
 from botocore.exceptions import BotoCoreError, ClientError
 
@@ -40,16 +41,29 @@ def _key(kind: Kind) -> str:
 
 
 def read(kind: Kind, version: str) -> dict[str, Any] | None:
+    """Object of exactly that version."""
+    stored = read_stored(kind, version)
+    return stored[1] if stored else None
+
+
+def read_stored(kind: Kind, version: str | None = None) -> tuple[str, dict[str, Any]] | None:
+    """Stored object with its version. `version` discards any other one before downloading it."""
     if not settings.catalogue_bucket:
         return None
     try:
         response = _client().get_object(Bucket=settings.catalogue_bucket, Key=_key(kind))
         metadata = response.get("Metadata", {})
-        if metadata.get("version") != version or metadata.get("format") != FORMAT:
+        stored = metadata.get("version")
+        if (
+            not stored
+            or (version is not None and stored != version)
+            or metadata.get("format") != FORMAT
+        ):
             response["Body"].close()
             return None
-        payload = json.loads(gzip.decompress(response["Body"].read()))
-        return payload if isinstance(payload, dict) else None
+        # Twice as fast as the standard library over these megabytes, with the same result.
+        payload = pydantic_core.from_json(gzip.decompress(response["Body"].read()))
+        return (stored, payload) if isinstance(payload, dict) else None
     except ClientError as exc:
         if exc.response.get("Error", {}).get("Code") not in {"NoSuchKey", "404"}:
             logger.warning("Catalogue snapshot %s could not be read: %s", kind, exc)

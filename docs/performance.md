@@ -45,6 +45,24 @@ The 20 rankings compared (two sets of answers, two languages, every level) are i
 previous ones. The snapshot is two objects of 1.1 MB and 0.9 MB in a private bucket, each marked with
 the version it was built from. The network time of DynamoDB and S3 is not included.
 
+## Faster comparisons and cold starts
+
+Measured on 25 December 2026 over the production catalogue (750 published profiles), as processor time
+of one local core, with every question answered:
+
+| Step | Previous | New |
+| --- | ---: | ---: |
+| Complete discovery request | 217 ms | 64 ms |
+| Ranking of the most detailed level | 191 ms | 34 ms |
+| Importing the API in a new instance | 2,870 ms | 900 ms |
+
+- 48 rankings (twelve sets of answers, both languages, every level) are byte for byte identical to the
+  previous ones. The affinity of two whole numbers can only take 401 values, so a ranking looks them up.
+- The Lambda package includes its bytecode. Without it, every cold start compiled all the code again.
+- A comparison does not read the profiles from DynamoDB. After a publication the worker prepares the new
+  index (`make deploy-catalogue`) and visitors keep the previous one meanwhile, instead of reading more
+  than 200 MB each. If nobody prepares it in 15 minutes, the instance that needs it does.
+
 ## Behaviour and API contracts
 
 - `GET /api/structure/bootstrap/` returns the localized catalogue structure and its version in one

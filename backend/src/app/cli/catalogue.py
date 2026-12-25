@@ -13,7 +13,7 @@ from app.db.keys import user_gsi
 from app.schemas.connected import ConnectedCatalogue
 from app.services.content_cache import SETTLE_SECONDS, get_content, invalidate_content
 from app.services.editorial_export import EDITORIAL, exported_records, in_original_form
-from app.services.profile_index import clear_profile_index, profile_index
+from app.services.profile_index import build_profile_index, clear_profile_index
 
 
 def build(argv: list[str] | None = None) -> int:
@@ -30,7 +30,7 @@ def build(argv: list[str] | None = None) -> int:
         logger.info("Waiting %s seconds for the last edit to reach the index", SETTLE_SECONDS)
         time.sleep(SETTLE_SECONDS + 1)
     content = get_content(force_reload=True)
-    profiles = profile_index(content)
+    profiles = build_profile_index(content)
     logger.info(
         "Catalogue %s ready: %s entities and %s published profiles",
         content.version,

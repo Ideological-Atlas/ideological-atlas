@@ -2,7 +2,7 @@ from typing import Any
 
 from app.core.errors import NotFoundError
 from app.schemas.connected import Profile
-from app.services.affinity import AffinityCalculator
+from app.services.affinity import ROUNDED_AFFINITIES, AffinityCalculator
 from app.services.applicability import active_axes
 from app.services.calculation import CalculationItem
 from app.services.catalogue import LANGUAGES, entity_card, entity_slugs
@@ -10,7 +10,6 @@ from app.services.content_cache import Content, localized
 from app.services.media import media_url
 from app.services.profile_index import (
     IndexedProfile,
-    Position,
     context_answers,
     profile_index,
     takes_sides,
@@ -421,7 +420,7 @@ class LevelRanking:
     """Scores indexed profiles of one level against one set of answers.
 
     Everything that depends only on the answers is worked out once: the active
-    questions, the answered ones and the affinity of each value already seen.
+    questions and the answered ones.
     """
 
     def __init__(
@@ -436,7 +435,7 @@ class LevelRanking:
         self.language = language
         self.minimum = level["minimum_axes"]
         self.minimum_coverage = minimum_coverage(level)
-        self.answers: list[tuple[str, Position, dict[Position, float]]] = []
+        self.answers: list[tuple[str, int, int, int]] = []
         for uuid in sorted(active):
             mine = source.get(uuid)
             if (
@@ -444,7 +443,7 @@ class LevelRanking:
                 and is_numeric(mine)
                 and content.axis_definition_complexity(uuid)[1] == level["uuid"]
             ):
-                self.answers.append((uuid, (mine.value, mine.margin_left, mine.margin_right), {}))
+                self.answers.append((uuid, mine.value, mine.margin_left, mine.margin_right))
         self.context = {
             uuid: (content.canonical_answer(uuid, item.value), item.is_indifferent)
             for uuid, item in source.items()
@@ -463,15 +462,20 @@ class LevelRanking:
 
         positions = profile.positions
         scores: list[float] = []
-        for uuid, mine, known in answers:
+        # Same result as `AffinityCalculator.numeric_affinity`, for some 200,000 pairs per request.
+        for uuid, value, left, right in answers:
             theirs = positions.get(uuid)
             if theirs is None:
                 continue
-            affinity = known.get(theirs)
-            if affinity is None:
-                affinity = round(AffinityCalculator.numeric_affinity(mine, theirs), 2)
-                known[theirs] = affinity
-            scores.append(affinity)
+            target, target_left, target_right = theirs
+            if value < target:
+                distance = target - value
+                tolerance = right + target_left
+            else:
+                distance = value - target
+                tolerance = target_right + left
+            accepted = tolerance if tolerance < distance else distance
+            scores.append(ROUNDED_AFFINITIES[2 * distance - accepted])
         coverage = len(scores) / len(answers)
         if len(scores) < self.minimum or coverage < self.minimum_coverage:
             return None

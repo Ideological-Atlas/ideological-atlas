@@ -382,11 +382,16 @@ def is_settled(version: str) -> bool:
     Partitions are read through an eventually consistent index. What is read just
     after an edit may miss it, so it is neither stored nor kept for long.
     """
+    return version_age(version) > SETTLE_SECONDS
+
+
+def version_age(version: str) -> float:
+    """Seconds since that version was announced; infinite when it carries no date."""
     try:
         edited = datetime.strptime(version[:14], "%Y%m%d%H%M%S").replace(tzinfo=UTC)
     except ValueError:
-        return True
-    return (datetime.now(UTC) - edited).total_seconds() > SETTLE_SECONDS
+        return float("inf")
+    return (datetime.now(UTC) - edited).total_seconds()
 
 
 def get_profile(profile_uuid: str) -> dict[str, Any] | None:

@@ -129,6 +129,56 @@ class SnapshotTestCase(BaseTestCase):
         self.assertEqual(stage.data["name_es"], "Otra etapa")
         self.assertEqual(stage.positions, {AXIS_UUID: (80, 0, 0)})
 
+    def publish_new_value(self, value: int) -> None:
+        """What a publication does: write the profile and announce another version."""
+        from app.db.client import table
+        from app.db.keys import content_gsi
+        from app.repositories.content import bump_version
+
+        stage = profile("ent", "stage", {AXIS_UUID: value})
+        key = {"pk": "PROFILE#stage", "sk": "META"}
+        table().put({**key, **content_gsi("PROFILE", "stage"), **stage})
+        bump_version()
+
+    def test_visitors_keep_the_previous_index_while_the_new_one_is_prepared(self) -> None:
+        from app.worker.handler import handler
+
+        def value() -> int:
+            index = self.index.profile_index(self.cache.get_content(force_reload=True))
+            return index["stage"].positions[AXIS_UUID][0]
+
+        self.assertEqual(value(), 80)
+        self.publish_new_value(-20)
+        unread = patch.object(
+            self.index, "build_index", side_effect=AssertionError("whole partition read")
+        )
+        with unread:
+            self.assertEqual(value(), 80)
+            # A new instance has nothing in memory and starts from the stored one.
+            self.forget()
+            self.assertEqual(value(), 80)
+            with patch.object(self.index.catalogue_snapshot, "read_stored") as download:
+                self.assertEqual(value(), 80)
+                download.assert_not_called()
+
+        # The panel always gets the version it asks for.
+        panel = self.index.all_profiles(self.cache.get_content())
+        self.assertEqual(panel["stage"].positions[AXIS_UUID][0], -20)
+
+        self.publish_new_value(35)
+        self.forget()
+        self.assertEqual(handler({"action": "build_catalogue"}), {"status": 0})
+        self.forget()
+        with unread:
+            self.assertEqual(value(), 35)
+
+    def test_an_index_that_nobody_prepares_is_built_in_the_end(self) -> None:
+        self.index.profile_index(self.cache.get_content())
+        self.publish_new_value(-20)
+        with patch.object(self.index, "REBUILD_GRACE_SECONDS", -10):
+            index = self.index.profile_index(self.cache.get_content(force_reload=True))
+        self.assertEqual(index["stage"].positions[AXIS_UUID][0], -20)
+
     def test_profiles_follow_the_version_of_other_instances(self) -> None:
         from app.db.client import table
         from app.db.keys import content_version_key

@@ -231,3 +231,17 @@ class AffinityCalculator:
         effective = distance - accepted + accepted * cls.ACCEPTED_DISTANCE_WEIGHT
         ratio = min(effective / cls.MAX_DISTANCE, 1.0)
         return cls.MAX_AFFINITY * math.pow(1.0 - ratio, cls.DISTANCE_EXPONENT)
+
+
+def _affinity_at(half_points: int) -> float:
+    distance = (half_points + 1) // 2
+    return AffinityCalculator.numeric_affinity((0, 0, 2 * distance - half_points), (distance, 0, 0))
+
+
+# Values and margins are whole numbers and an accepted point counts half, so there are only 401
+# possible effective distances. A ranking looks them up instead of raising to a power each time:
+# the index is twice the distance minus the part of it that the margins accept.
+ROUNDED_AFFINITIES = tuple(
+    round(_affinity_at(half_points), 2)
+    for half_points in range(int(2 * AffinityCalculator.MAX_DISTANCE) + 1)
+)

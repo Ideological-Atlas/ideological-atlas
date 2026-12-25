@@ -1,7 +1,7 @@
 import unittest
 from itertools import pairwise
 
-from app.services.affinity import AffinityCalculator
+from app.services.affinity import ROUNDED_AFFINITIES, AffinityCalculator
 from app.services.calculation import CalculationItem
 
 COMPLEXITY = "comp1"
@@ -21,6 +21,15 @@ def axis_item(value=None, margin_left=0, margin_right=0, is_indifferent=False):
 
 
 class AffinityCalculatorTestCase(unittest.TestCase):
+    def test_the_table_of_the_rankings_matches_the_formula(self) -> None:
+        for distance in range(201):
+            for tolerance in range(0, 401, 7):
+                exact = AffinityCalculator.numeric_affinity(
+                    (-100, 0, tolerance), (distance - 100, 0, 0)
+                )
+                accepted = min(distance, tolerance)
+                self.assertEqual(ROUNDED_AFFINITIES[2 * distance - accepted], round(exact, 2))
+
     def test_unmatched_axes_return_null(self) -> None:
         result = AffinityCalculator(
             {"axis_1": axis_item(50)}, {"axis_2": axis_item(50)}

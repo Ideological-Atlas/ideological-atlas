@@ -6,14 +6,16 @@ hundredth of the size.
 """
 
 import threading
+import time
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field
 from typing import Any
 
+from app.core.config import settings
 from app.db.client import table
 from app.schemas.connected import Profile
 from app.services import catalogue_snapshot
-from app.services.content_cache import Content, is_settled
+from app.services.content_cache import Content, is_settled, version_age
 
 SUMMARY_FIELDS = (
     "uuid",
@@ -46,7 +48,7 @@ def takes_sides(values: Iterable[int]) -> bool:
     Otherwise all of them would look alike, even if they belong to rival parties.
     """
     known = list(values)
-    defined = sum(abs(value) > CENTRE_WIDTH for value in known)
+    defined = sum(1 for value in known if value > CENTRE_WIDTH or value < -CENTRE_WIDTH)
     return len(known) < MINIMUM_POSITIONS_TO_JUDGE or defined / len(known) >= MINIMUM_DEFINED_SHARE
 
 
@@ -145,10 +147,13 @@ def from_document(document: dict[str, Any]) -> ProfileIndex:
         flat = row["positions"]
         index[row["data"]["uuid"]] = IndexedProfile(
             row["data"],
-            {
-                axes[flat[start]]: (flat[start + 1], flat[start + 2], flat[start + 3])
-                for start in range(0, len(flat), 4)
-            },
+            dict(
+                zip(
+                    map(axes.__getitem__, flat[::4]),
+                    zip(flat[1::4], flat[2::4], flat[3::4], strict=True),
+                    strict=True,
+                )
+            ),
             row["context"],
             row["valid"],
         )
@@ -159,14 +164,25 @@ _lock = threading.Lock()
 # Version, every profile and the published ones.
 _cached: tuple[str, ProfileIndex, ProfileIndex] | None = None
 
+# Building the index reads more than 200 MB and takes about 25 seconds. After a publication the
+# worker does it, and meanwhile visitors keep the previous index instead of waiting. If nobody has
+# prepared the new one after this long, the instance that needs it builds it.
+REBUILD_GRACE_SECONDS = 900
+SNAPSHOT_RETRY_SECONDS = 20
+# Version whose index is still being prepared, and when to look for it again.
+_awaited: tuple[str, float] | None = None
+
 
 def clear_profile_index() -> None:
-    global _cached
-    _cached = None
+    global _cached, _awaited
+    _cached = _awaited = None
 
 
 def profile_index(content: Content) -> ProfileIndex:
-    """Published profiles for the catalogue version of `content`."""
+    """Published profiles for the catalogue version of `content`.
+
+    For a few seconds after a publication they may still be the previous ones.
+    """
     if content.profiles:
         # Fixtures and scripts hold the whole profiles in memory.
         return published(build_index(content.profiles.values()))
@@ -175,24 +191,47 @@ def profile_index(content: Content) -> ProfileIndex:
 
 def all_profiles(content: Content) -> ProfileIndex:
     """Every profile, drafts included. Only for the panel."""
-    return _load(content.profiles_version)[1]
+    return _load(content.profiles_version, exact=True)[1]
 
 
-def _load(version: str) -> tuple[str, ProfileIndex, ProfileIndex]:
-    global _cached
+def build_profile_index(content: Content) -> ProfileIndex:
+    """Index of exactly this version, read from the table and stored when it is missing."""
+    return _load(content.profiles_version, exact=True)[2]
+
+
+def _load(version: str, *, exact: bool = False) -> tuple[str, ProfileIndex, ProfileIndex]:
+    global _cached, _awaited
     cached = _cached
     if cached and cached[0] == version:
         return cached
     with _lock:
         if _cached and _cached[0] == version:
             return _cached
-        document = catalogue_snapshot.read("profiles", version)
-        if document:
-            index = from_document(document)
-        else:
-            index = build_index(table().iterate(pk="CONTENT#PROFILE", index_name="GSI1"))
-            if is_settled(version):
-                catalogue_snapshot.write("profiles", version, to_document(index))
+        may_wait = (
+            not exact
+            and bool(settings.catalogue_bucket)
+            and version_age(version) < REBUILD_GRACE_SECONDS
+        )
+        if (
+            may_wait
+            and _cached
+            and _awaited
+            and _awaited[0] == version
+            and time.monotonic() < _awaited[1]
+        ):
+            return _cached
+        # An instance that already has an index only downloads the one it needs.
+        wanted = None if may_wait and not _cached else version
+        stored = catalogue_snapshot.read_stored("profiles", wanted)
+        if stored and (stored[0] == version or may_wait):
+            index = from_document(stored[1])
+            _cached = (stored[0], index, published(index))
+        if _cached and (_cached[0] == version or may_wait):
+            _awaited = (version, time.monotonic() + SNAPSHOT_RETRY_SECONDS)
+            return _cached
+        index = build_index(table().iterate(pk="CONTENT#PROFILE", index_name="GSI1"))
+        if is_settled(version):
+            catalogue_snapshot.write("profiles", version, to_document(index))
         _cached = (version, index, published(index))
         return _cached
 
