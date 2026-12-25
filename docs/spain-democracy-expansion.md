@@ -121,9 +121,9 @@ y 31 relaciones, y se pusieron al día 46 fichas españolas. El catálogo queda 
 perfiles y 78 relaciones. Cada posición y cada respuesta de contexto cita una fuente. Lo que no se
 pudo probar queda como `no_evidence`.
 
-Los retratos siguen el estilo geométrico aprobado y parten de fotografías con licencia libre. Emilio
-Delgado no tiene ninguna, así que su ficha lleva un busto neutro sin rasgos, declarado en el texto
-alternativo y en los créditos. Aliança Catalana, Ara Més y los Sindicatos de Inquilinas llevan una
+Los retratos siguen el estilo geométrico aprobado y parten de fotografías con licencia libre. La
+excepción es Emilio Delgado: su referencia es la foto pública de su perfil, que no tiene licencia
+libre, no se guarda en el repositorio y consta en los créditos. Aliança Catalana, Ara Més y los Sindicatos de Inquilinas llevan una
 marca propia con siglas, no su logotipo oficial.
 
 Conviene revisar estas fichas cuando se forme el nuevo Gobierno.

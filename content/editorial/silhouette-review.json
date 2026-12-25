@@ -4881,37 +4881,37 @@
   {
     "entity_uuid": "e473674870f35bdea36461e1a5cc0066",
     "name": "Emilio Delgado",
-    "path": "Connected/e473674870f35bdea36461e1a5cc0066-silhouette-geometric-v1.png",
+    "path": "Connected/e473674870f35bdea36461e1a5cc0066-silhouette-geometric-v2.png",
     "status": "reviewed",
     "visual_style": "geometric",
     "reviewed_at": "2026-12-25",
     "tool": "built-in image_gen",
-    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia placeholder for an entry without any free photograph. Create ONE geometric black-and-white ANONYMOUS bust that depicts nobody in particular.\nThe INPUT is ONLY the APPROVED STYLE reference. Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy the identity, face or hair of the person in it.\nGeometric cut-paper bust built from large angular black and opaque white planes. The head is a plain faceted polygonal shape split into one black plane and one white plane, like an abstract mannequin: NO eyes, NO eyebrows, NO nose, NO mouth, NO ears, NO hair, NO beard, NO glasses. Upper shoulders in a plain dark jacket and open white shirt collar, no tie. Clean straight edges, very few broad shapes, readable at small card size. Centered, frontal, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no texture. No text, question mark, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Emilio Delgado.\nINPUT 1 is the IDENTITY reference for Emilio Delgado: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Emilio Delgado only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail. Omit the microphone. Keep the small hoop earring and the head turned to the side as in the photograph.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
     "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
     "author": "Atlas Ideológico with AI image generation",
-    "rights_status": "original_illustration",
-    "sha256": "d919701692197287ab8f0608efdd2314dcbd8b19632dc22cd59cc6c4b6d20bb3",
-    "review_note": "No hay fotografía con licencia libre. Busto neutro sin rasgos del rostro, declarado como tal en el texto alternativo y en los créditos.",
+    "rights_status": "reference_only_disclosed",
+    "sha256": "b4de6b0bd008609bd6bdb247dd38e076749c62dfb9ae48266fefdc42f4a9ada3",
+    "review_note": "Comparada con la fotografía pública de perfil y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos, el peinado y el pendiente, y el exterior es transparente. La fotografía no se guarda en el repositorio.",
     "alpha_review": {
       "status": "reviewed",
       "mode": "RGBA",
       "size": [
-        1105,
-        1423
+        1244,
+        1264
       ],
       "alpha_extrema": [
         0,
         255
       ],
-      "transparent_pixels": 886378,
-      "white_detail_pixels": 274510,
-      "sha256": "d919701692197287ab8f0608efdd2314dcbd8b19632dc22cd59cc6c4b6d20bb3"
+      "transparent_pixels": 816217,
+      "white_detail_pixels": 321302,
+      "sha256": "b4de6b0bd008609bd6bdb247dd38e076749c62dfb9ae48266fefdc42f4a9ada3"
     },
-    "modifications": "Busto geométrico anónimo generado con IA. No representa a la persona: no había ninguna fotografía con licencia libre, así que se dejó sin rasgos a propósito. / AI-generated anonymous geometric bust. It does not depict the person: no freely licensed photograph was available, so facial features were left out on purpose.",
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA. Su referencia de identidad es la fotografía pública de perfil de la persona, que no tiene licencia libre y no se redistribuye aquí. / AI-generated geometric black-and-white illustration. Its identity reference is the public profile photograph of the person, which has no free licence and is not redistributed here.",
     "reference_media": {
-      "original_path": "Connected/e473674870f35bdea36461e1a5cc0066-silhouette-geometric-v1.png",
-      "source_url": "https://es.wikipedia.org/wiki/Emilio_Delgado_Orgaz",
-      "license": "Original project illustration, no third-party photograph used",
+      "original_path": "Connected/e473674870f35bdea36461e1a5cc0066-silhouette-geometric-v2.png",
+      "source_url": "https://www.facebook.com/people/Emilio-Delgado-Orgaz/61573873391240/",
+      "license": "Original project illustration, the reference photograph is not included",
       "license_url": ""
     }
   },
