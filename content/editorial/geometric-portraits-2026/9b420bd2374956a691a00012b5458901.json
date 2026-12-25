@@ -1,0 +1,25 @@
+{
+  "entity_uuid": "9b420bd2374956a691a00012b5458901",
+  "name": "Juanfran Pérez Llorca",
+  "reference": "Connected/9b420bd2374956a691a00012b5458901-reference.jpg",
+  "previous_path": null,
+  "status": "generated",
+  "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Juanfran Pérez Llorca.\nINPUT 1 is the IDENTITY reference for Juanfran Pérez Llorca: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Juanfran Pérez Llorca only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+  "validation": {
+    "mode": "RGBA",
+    "size": [
+      1105,
+      1424
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "sha256": "c1a9a14f00318148878d0e36f052abd81a400e2eb2954c4fda66ce8fa7a4246c"
+  },
+  "path": "Connected/9b420bd2374956a691a00012b5458901-silhouette-geometric-v1.png",
+  "tool": "built-in image_gen",
+  "style": "geometric",
+  "visual_review": "passed",
+  "reviewed_at": "2026-12-25"
+}

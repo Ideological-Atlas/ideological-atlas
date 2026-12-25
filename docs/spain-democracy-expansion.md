@@ -113,3 +113,17 @@ en más de cuatro de cada cinco filas.
 Las siluetas de las figuras nuevas están pendientes de generación y revisión
 visual; hasta entonces la interfaz muestra el aviso de silueta pendiente, con el
 retrato acreditado de Wikidata conservado como referencia.
+
+## Ampliación tras las elecciones del 29 de noviembre de 2026
+
+El 25 de diciembre de 2026 se añadieron 25 entidades (19 figuras, 5 organizaciones y un movimiento)
+y 31 relaciones, y se pusieron al día 46 fichas españolas. El catálogo queda en 779 entidades, 751
+perfiles y 78 relaciones. Cada posición y cada respuesta de contexto cita una fuente. Lo que no se
+pudo probar queda como `no_evidence`.
+
+Los retratos siguen el estilo geométrico aprobado y parten de fotografías con licencia libre. Emilio
+Delgado no tiene ninguna, así que su ficha lleva un busto neutro sin rasgos, declarado en el texto
+alternativo y en los créditos. Aliança Catalana, Ara Més y los Sindicatos de Inquilinas llevan una
+marca propia con siglas, no su logotipo oficial.
+
+Conviene revisar estas fichas cuando se forme el nuevo Gobierno.
