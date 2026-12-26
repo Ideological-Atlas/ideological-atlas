@@ -9,7 +9,13 @@ from pathlib import Path
 import aws_cdk as cdk
 from aws_cdk.assertions import Match, Template
 
-from components.nextjs_site import MAX_BEHAVIORS, PUBLIC_PAGES, viewer_request_code
+from components.nextjs_site import (
+    IMAGE_REQUEST,
+    MAX_BEHAVIORS,
+    PUBLIC_PAGES,
+    SITE_LOCALES,
+    viewer_request_code,
+)
 from config import StackConfig
 from stacks.app_stack import AppStack
 
@@ -249,6 +255,14 @@ class AppStackTestCase(unittest.TestCase):
             if "createInvalidation" in json.dumps(resource["Properties"])
         )
         self.assertIn("test-build-id", json.dumps(call))
+        text = json.dumps(call)
+        for renewed in ("/es*", "/en*", "/sitemap.xml", "/_next/image?url=%2F*"):
+            self.assertIn(renewed, text)
+        for kept in ("/*", "/_next/image*", "/_next/*"):
+            self.assertNotIn(f'\\"{kept}\\"', text)
+        proxy = Path(__file__).parents[3] / "frontend" / "src" / "proxy.ts"
+        languages = ", ".join(f"'{locale}'" for locale in SITE_LOCALES)
+        self.assertIn(f"locales: [{languages}]", proxy.read_text(encoding="utf-8"))
         deployments = self.template.find_resources("Custom::CDKBucketDeployment").values()
         prune = {
             row["Properties"]["DestinationBucketKeyPrefix"]: row["Properties"]["Prune"]
@@ -356,6 +370,35 @@ class AppStackTestCase(unittest.TestCase):
         self.assertEqual(set(variants["QueryStringsConfig"]["QueryStrings"]), {"url", "w", "q"})
         self.assertIn("Accept", variants["HeadersConfig"]["Headers"])
         self.assertEqual(image["MinTTL"], 0)
+
+    def test_browsers_share_the_same_optimised_image(self) -> None:
+        script = f"""{IMAGE_REQUEST}
+const ask = accept => handler({{
+  request: {{ headers: accept ? {{ accept: {{ value: accept }} }} : {{}} }},
+}}).headers.accept.value;
+console.log(JSON.stringify([
+  ask('image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'),
+  ask('image/webp,image/avif,image/jxl,image/heic,video/*;q=0.8,*/*;q=0.5'),
+  ask('*/*'),
+  ask(''),
+]));"""
+        node = shutil.which("node")
+        if node is None:
+            self.skipTest("node is not installed")
+        answer = subprocess.run([node, "-e", script], capture_output=True, text=True, check=True)
+        self.assertEqual(
+            json.loads(answer.stdout), ["image/webp", "image/webp", "image/*", "image/*"]
+        )
+        distributions = self.template.find_resources("AWS::CloudFront::Distribution").values()
+        behaviour = next(
+            row
+            for distribution in distributions
+            for row in distribution["Properties"]["DistributionConfig"].get("CacheBehaviors", [])
+            if row["PathPattern"] == "/_next/image*"
+        )
+        self.assertEqual(
+            [row["EventType"] for row in behaviour["FunctionAssociations"]], ["viewer-request"]
+        )
 
     def test_ses_configuration_set_and_sns_topic(self) -> None:
         self.template.resource_count_is("AWS::SES::ConfigurationSet", 1)

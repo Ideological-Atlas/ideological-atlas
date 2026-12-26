@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 from typing import Any, cast
@@ -80,6 +81,29 @@ PUBLIC_PAGES = (
     "/sitemap.xml",
     "/robots.txt",
 )
+
+# Addresses that may change with a build. Optimised copies of catalogue images are left out: their
+# source gets a new name when it changes, and preparing all of them again takes long enough for
+# visitors to meet pages without pictures. Copies of the files in `public` do start over.
+SITE_LOCALES = ("es", "en")
+RENEWED_PATHS = (
+    *(f"/{locale}*" for locale in SITE_LOCALES),
+    "/sitemap.xml",
+    "/robots.txt",
+    "/_next/image?url=%2F*",
+)
+
+# Each browser words `Accept` in its own way, which would keep a copy of the same image for each.
+# The optimizer only cares about WebP support, so that is all the cache key needs to tell apart.
+IMAGE_REQUEST = """
+function handler(event) {
+  var request = event.request;
+  var accept = request.headers.accept ? request.headers.accept.value : '';
+  var webp = accept.indexOf('image/webp') !== -1;
+  request.headers.accept = { value: webp ? 'image/webp' : 'image/*' };
+  return request;
+}
+"""
 
 # The origin does not receive the Host header, and it trusts `x-forwarded-host`. Writing it here
 # keeps a visitor from choosing it and leaving a redirect to another site in the shared cache.
@@ -449,6 +473,13 @@ class NextJsSite(Construct):
             comment="Redirects to the main domain and fixes x-forwarded-host",
         )
 
+        image_request = cloudfront.Function(
+            self,
+            "ImageRequest",
+            runtime=cloudfront.FunctionRuntime.JS_2_0,
+            code=cloudfront.FunctionCode.from_inline(IMAGE_REQUEST),
+            comment="Shares each optimised image between browsers",
+        )
         image_cache = cloudfront.CachePolicy(
             self,
             "ImageCache",
@@ -482,6 +513,7 @@ class NextJsSite(Construct):
             enable_accept_encoding_brotli=True,
         )
         additional_behaviors: dict[str, cloudfront.BehaviorOptions] = {}
+        renewed_paths = list(RENEWED_PATHS)
         for behavior in manifest.get("behaviors", []):
             pattern = str(behavior.get("pattern", ""))
             origin_name = str(behavior.get("origin", ""))
@@ -489,6 +521,9 @@ class NextJsSite(Construct):
                 continue
             normalized_pattern = f"/{pattern.lstrip('/')}"
             if origin_name == "s3":
+                # Files under `_next` carry a hash in their name and never go stale.
+                if not normalized_pattern.startswith("/_next/"):
+                    renewed_paths.append(normalized_pattern)
                 additional_behaviors[normalized_pattern] = cloudfront.BehaviorOptions(
                     origin=assets_origin,
                     viewer_protocol_policy=cloudfront.ViewerProtocolPolicy.REDIRECT_TO_HTTPS,
@@ -506,6 +541,12 @@ class NextJsSite(Construct):
                     ),
                     response_headers_policy=self.security_headers,
                     compress=True,
+                    function_associations=[
+                        cloudfront.FunctionAssociation(
+                            function=image_request,
+                            event_type=cloudfront.FunctionEventType.VIEWER_REQUEST,
+                        )
+                    ],
                 )
             elif origin_name == "default":
                 additional_behaviors[normalized_pattern] = self._server_behavior(server_origin)
@@ -555,18 +596,21 @@ class NextJsSite(Construct):
                 source_arn=distribution_arn,
             )
 
-        self._invalidate_after_deployment(build_id)
+        self._invalidate_after_deployment(build_id, renewed_paths)
 
-    def _invalidate_after_deployment(self, build_id: str) -> None:
+    def _invalidate_after_deployment(self, build_id: str, paths: list[str]) -> None:
         """Forget the pages of the previous build once the new one is in service."""
+        # CloudFront refuses a known reference with other paths, so the paths are part of it.
+        digest = hashlib.sha256("\n".join(paths).encode()).hexdigest()[:8]
+        reference = f"{build_id}-{digest}"
         call = cr.AwsSdkCall(
             service="CloudFront",
             action="createInvalidation",
             parameters={
                 "DistributionId": self.distribution.distribution_id,
                 "InvalidationBatch": {
-                    "CallerReference": build_id,
-                    "Paths": {"Quantity": 1, "Items": ["/*"]},
+                    "CallerReference": reference,
+                    "Paths": {"Quantity": len(paths), "Items": paths},
                 },
             },
             physical_resource_id=cr.PhysicalResourceId.of("invalidation"),

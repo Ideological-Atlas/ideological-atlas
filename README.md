@@ -104,7 +104,9 @@ Cloudflare pointing at CloudFront and API Gateway, and preparation of the catalo
 
 CloudFront keeps the public pages for up to one hour. Each deployment of a new build empties that
 cache; an edit in the panel appears when the hour passes, or at once with
-`aws cloudfront create-invalidation --distribution-id <FrontendDistributionId> --paths "/*"`.
+`aws cloudfront create-invalidation --distribution-id <FrontendDistributionId> --paths "/es*" "/en*"
+"/sitemap.xml"`. Do not use `"/*"`: it also drops the optimised images, and pages lack pictures while
+they are prepared again.
 
 The OpenNext bundle is built with the Node version pinned in `frontend/.nvmrc`: newer npm releases
 reject the flags used to install `sharp`, so the target fails early with a clear message instead of
