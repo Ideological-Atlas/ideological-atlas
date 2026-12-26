@@ -7483,38 +7483,38 @@
   {
     "entity_uuid": "cd274df205f65b2bb5c12016ad86ddcc",
     "name": "Johnny Harris",
-    "path": "Connected/cd274df205f65b2bb5c12016ad86ddcc-silhouette-geometric-v1.png",
+    "path": "Connected/cd274df205f65b2bb5c12016ad86ddcc-silhouette-geometric-v2.png",
     "status": "reviewed",
     "visual_style": "geometric",
     "reviewed_at": "2026-12-26",
     "tool": "built-in image_gen",
-    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Johnny Harris.\nINPUT 1 is the IDENTITY reference for Johnny Harris: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Johnny Harris only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Johnny Harris.\nINPUT 1 is the IDENTITY reference for Johnny Harris: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Johnny Harris only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail: keep the knitted beanie worn back on the head with straight side-swept hair showing in front, the short full beard, and a plain crew-neck jumper. Leave out the chain and every letter or object of the background.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
     "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
-    "author": "Dictionary10101, silhouette: Atlas Ideológico with AI image generation",
-    "rights_status": "attribution_verified",
-    "sha256": "619795a0d433833379c85010c567bb75cc916d2a8193a461f993da15828e4662",
-    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "author": "Atlas Ideológico with AI image generation",
+    "rights_status": "reference_only_disclosed",
+    "sha256": "84b9aaff1bc1db5ded8c649c7a6d6e7e43a65fbcf3d9bac39d4e118194789d88",
+    "review_note": "La versión anterior partía de la foto de otra persona, un actor inglés con el mismo nombre. Esta se ha comparado con una fotografía del periodista y con el estilo aprobado de Pedro Sánchez. La fotografía no se guarda en el repositorio.",
     "alpha_review": {
       "status": "reviewed",
       "mode": "RGBA",
       "size": [
-        1105,
-        1423
+        1122,
+        1402
       ],
       "alpha_extrema": [
         0,
         255
       ],
-      "transparent_pixels": 741868,
-      "white_detail_pixels": 307177,
-      "sha256": "619795a0d433833379c85010c567bb75cc916d2a8193a461f993da15828e4662"
+      "transparent_pixels": 792572,
+      "white_detail_pixels": 248022,
+      "sha256": "84b9aaff1bc1db5ded8c649c7a6d6e7e43a65fbcf3d9bac39d4e118194789d88"
     },
-    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA. Su referencia de identidad es una fotografía de prensa de la persona, sin licencia libre conocida, que no se redistribuye aquí. / AI-generated geometric black-and-white illustration. Its identity reference is a press photograph of the person, which has no known free licence and is not redistributed here.",
     "reference_media": {
-      "original_path": "Connected/cd274df205f65b2bb5c12016ad86ddcc-reference.jpg",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Johnny_Harris.jpg",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      "original_path": "Connected/cd274df205f65b2bb5c12016ad86ddcc-silhouette-geometric-v2.png",
+      "source_url": "https://en.wikipedia.org/wiki/Johnny_Harris_(journalist)",
+      "license": "Original project illustration, the reference photograph is not included",
+      "license_url": ""
     }
   },
   {
