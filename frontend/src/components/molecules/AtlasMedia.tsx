@@ -31,7 +31,8 @@ export function AtlasMedia({
   const silhouette = entity.media?.style === 'silhouette';
   const adaptedSymbol = entity.media?.style === 'adapted-symbol';
   const fullBleed = adaptedSymbol || entity.media?.style === 'illustration';
-  const pendingFigure = entity.entity_type === 'figura' && !silhouette;
+  const isPerson = entity.entity_type === 'figura' || entity.entity_type === 'opinion';
+  const pendingFigure = isPerson && !silhouette;
   if (entity.image_url && !pendingFigure) {
     return (
       <div

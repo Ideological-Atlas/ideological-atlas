@@ -108,7 +108,7 @@ class EntitySymbolTests(unittest.TestCase):
             entity
             for entity in self.catalogue["entities"]
             if entity["status"] != "retired"
-            and entity["entity_type"] == "figura"
+            and entity["entity_type"] in {"figura", "opinion"}
             and entity.get("media", {}).get("style") == "silhouette"
         ]
         reviewed = {
@@ -129,7 +129,7 @@ class EntitySymbolTests(unittest.TestCase):
         figures = [
             entity
             for entity in self.catalogue["entities"]
-            if entity["status"] != "retired" and entity["entity_type"] == "figura"
+            if entity["status"] != "retired" and entity["entity_type"] in {"figura", "opinion"}
         ]
         colors = json.loads(
             (REPO_ROOT / "content/editorial/figure-color-decisions.json").read_text(

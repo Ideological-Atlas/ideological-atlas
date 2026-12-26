@@ -70,6 +70,9 @@ el lote de trabajo en `editorial/batches/batch-spain-democracy.json`.
 La ampliación de Reino Unido y Estados Unidos, con sus criterios y sus fechas de
 revisión, está en [`../docs/uk-usa-expansion.md`](../docs/uk-usa-expansion.md).
 
+Los criterios de la categoría de generadores de opinión están en
+[`../docs/opinion-makers.md`](../docs/opinion-makers.md).
+
 ```sh
 python backend/scripts/spain_identity.py
 python backend/scripts/build_spain_portraits.py

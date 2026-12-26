@@ -76,6 +76,7 @@ def list_ideologies(
                 "movimiento",
                 "organizacion",
                 "figura",
+                "opinion",
                 "regimen",
             }:
                 items = [

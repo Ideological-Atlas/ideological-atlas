@@ -9,6 +9,7 @@ const catalogueCategories = [
   { id: 'movement', icon: 'groups' },
   { id: 'organisation', icon: 'account_balance' },
   { id: 'figure', icon: 'person' },
+  { id: 'opinion', icon: 'radio' },
   { id: 'regime', icon: 'history_edu' },
 ] as const;
 

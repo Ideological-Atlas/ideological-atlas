@@ -18,7 +18,8 @@ export function DiscoveryList({ data }: { data: DiscoveryAffinityResponse }) {
     setShown(PAGE);
   };
   const items = data.categories[selected] ?? [];
-  const thematic = DISCOVERY_CATEGORIES.flatMap(category => data.thematic[category] ?? []);
+  // By category, like the general rankings: a columnist and a politician never share a list.
+  const thematic = DISCOVERY_CATEGORIES.filter(category => data.thematic[category]?.length);
   const level = data.complexity?.uuid;
   return (
     <div className="space-y-16">
@@ -33,15 +34,11 @@ export function DiscoveryList({ data }: { data: DiscoveryAffinityResponse }) {
           <p className="text-muted-foreground max-w-md text-sm leading-relaxed">{t('highlights_intro')}</p>
         </div>
       </section>
-      <div className="grid items-stretch gap-6 md:grid-cols-2 xl:grid-cols-6">
+      <div className="grid items-stretch gap-6 md:grid-cols-2 xl:grid-cols-3">
         {DISCOVERY_CATEGORIES.map(category => {
           const rows = data.categories[category] ?? [];
-          const wide = category === 'figura' || category === 'regimen';
           return (
-            <section
-              key={category}
-              className={`flex min-w-0 flex-col gap-3 ${wide ? 'xl:col-span-3' : 'xl:col-span-2'}`}
-            >
+            <section key={category} className="flex min-w-0 flex-col gap-3">
               <div className="border-border flex items-center justify-between gap-3 border-b pb-3">
                 <div className="flex min-w-0 items-center gap-2">
                   <span
@@ -139,11 +136,18 @@ export function DiscoveryList({ data }: { data: DiscoveryAffinityResponse }) {
         <section className="space-y-4 border-t pt-8">
           <h2 className="text-2xl font-bold">{t('thematic')}</h2>
           <p className="text-muted-foreground text-sm">{t('thematic_description')}</p>
-          {thematic.map(item => (
-            <div key={item.profile_uuid}>
-              <p className="mb-2 text-sm font-semibold">{item.scope_label}</p>
-              <DiscoveryCard item={item} level={level} />
-            </div>
+          {thematic.map(category => (
+            <section key={category} aria-labelledby={`thematic-${category}`} className="space-y-4">
+              <h3 id={`thematic-${category}`} className="text-lg font-bold">
+                {t(`category_${category}`)}
+              </h3>
+              {data.thematic[category].map(item => (
+                <div key={item.profile_uuid}>
+                  <p className="mb-2 text-sm font-semibold">{item.scope_label}</p>
+                  <DiscoveryCard item={item} level={level} />
+                </div>
+              ))}
+            </section>
           ))}
         </section>
       )}

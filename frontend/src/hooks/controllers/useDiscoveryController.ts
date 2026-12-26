@@ -11,7 +11,14 @@ import { useConfetti } from '@/hooks/useConfetti';
 import { useComparisonSource } from '@/hooks/features/useComparisonSource';
 import { hasEnoughAnswers, isNumericAnswer } from '@/lib/domain/comparison-minimum';
 
-export const DISCOVERY_CATEGORIES = ['pensamiento', 'movimiento', 'organizacion', 'figura', 'regimen'] as const;
+export const DISCOVERY_CATEGORIES = [
+  'pensamiento',
+  'movimiento',
+  'organizacion',
+  'figura',
+  'opinion',
+  'regimen',
+] as const;
 export type DiscoveryCategory = (typeof DISCOVERY_CATEGORIES)[number];
 
 interface DiscoveryOptions {

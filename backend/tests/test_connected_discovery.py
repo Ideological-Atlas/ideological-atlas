@@ -279,6 +279,35 @@ class ConnectedDiscoveryTests(unittest.TestCase):
             [row["profile_uuid"] for row in result["categories"]["figura"]], ["figura", "later"]
         )
 
+    def test_opinion_makers_never_share_a_ranking_with_political_figures(self):
+        before = discover(self.content, self.answers, "es")
+        self.content.entities["columnist"] = {
+            **self.content.entities["opinion"],
+            "uuid": "columnist",
+        }
+        self.content.profiles["columnist"] = profile(
+            "columnist", "columnist", {f"a{i}": 50 for i in range(10)}
+        )
+        self.content.profiles["economist"] = profile(
+            "opinion",
+            "economist",
+            {f"a{i}": 50 for i in range(10)},
+            scope="thematic",
+            scope_axis_uuids=["a0", "a1", "a2"],
+        )
+        after = discover(self.content, self.answers, "es")
+        for category in CATEGORIES:
+            if category != "opinion":
+                self.assertEqual(after["categories"][category], before["categories"][category])
+                self.assertEqual(after["thematic"][category], [])
+        self.assertEqual(
+            {row["profile_uuid"] for row in after["categories"]["opinion"]},
+            {"opinion", "columnist"},
+        )
+        self.assertEqual(
+            [row["profile_uuid"] for row in after["thematic"]["opinion"]], ["economist"]
+        )
+
     def display_rows(self, target):
         for collection in (self.content.sections, self.content.axes):
             for uuid, row in collection.items():

@@ -26,6 +26,11 @@ export function EvidenceSection() {
       </div>
 
       <div className="bg-card border-border mt-6 rounded-2xl border p-6 shadow-sm">
+        <h3 className="text-foreground font-bold">{t('opinion_title')}</h3>
+        <p className="text-muted-foreground mt-2 text-sm leading-relaxed">{t('opinion_desc')}</p>
+      </div>
+
+      <div className="bg-card border-border mt-6 rounded-2xl border p-6 shadow-sm">
         <h3 className="text-foreground font-bold">{t('why_title')}</h3>
         <div className="text-muted-foreground mt-2 flex flex-col gap-3 text-sm leading-relaxed">
           <p>{t('why_p1')}</p>

@@ -8,7 +8,7 @@ from pydantic import BaseModel, Field, model_validator
 
 from app.schemas.content import AxisMidpointModel, ConditionerModel
 
-EntityType = Literal["pensamiento", "movimiento", "organizacion", "figura", "regimen"]
+EntityType = Literal["pensamiento", "movimiento", "organizacion", "figura", "opinion", "regimen"]
 ReviewStatus = Literal["draft", "reviewed", "published", "retired"]
 ContextAssessmentStatus = Literal["answered", "not_applicable", "no_evidence"]
 

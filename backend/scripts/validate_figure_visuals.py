@@ -42,7 +42,7 @@ def validate_figure_visuals(fixtures: Path) -> list[str]:
     figures = [
         entity
         for entity in catalogue["entities"]
-        if entity["status"] != "retired" and entity["entity_type"] == "figura"
+        if entity["status"] != "retired" and entity["entity_type"] in {"figura", "opinion"}
     ]
     figure_ids = {entity["uuid"] for entity in figures}
     silhouettes_required = {

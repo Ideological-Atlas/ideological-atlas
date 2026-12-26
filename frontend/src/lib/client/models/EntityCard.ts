@@ -23,6 +23,7 @@ export namespace EntityCard {
     MOVIMIENTO = 'movimiento',
     ORGANIZACION = 'organizacion',
     FIGURA = 'figura',
+    OPINION = 'opinion',
     REGIMEN = 'regimen',
   }
 }

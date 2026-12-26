@@ -40,6 +40,7 @@ export namespace Entity {
     MOVIMIENTO = 'movimiento',
     ORGANIZACION = 'organizacion',
     FIGURA = 'figura',
+    OPINION = 'opinion',
     REGIMEN = 'regimen',
   }
   export enum status {

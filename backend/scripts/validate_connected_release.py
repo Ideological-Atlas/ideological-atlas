@@ -36,7 +36,7 @@ def validate(fixtures: Path) -> list[str]:
         if entity.status != "retired" and not entity.media:
             errors.append(f"No reviewed media for {entity.name_es}")
         if (
-            entity.entity_type == "figura"
+            entity.entity_type in {"figura", "opinion"}
             and entity.status != "retired"
             and entity.media
             and entity.media.role != "portrait"
@@ -97,7 +97,7 @@ def validate(fixtures: Path) -> list[str]:
                 "silhouettes": sum(
                     bool(e.media and e.media.style == "silhouette")
                     for e in data.entities
-                    if e.status != "retired" and e.entity_type == "figura"
+                    if e.status != "retired" and e.entity_type in {"figura", "opinion"}
                 ),
                 "numeric_positions": sum(
                     p.status == "numeric" for profile in data.profiles for p in profile.positions
@@ -152,7 +152,7 @@ def validate_visual(fixtures: Path) -> list[str]:
     )
     errors = []
     for entity in catalogue["entities"]:
-        if entity["entity_type"] != "figura" or entity["status"] == "retired":
+        if entity["entity_type"] not in {"figura", "opinion"} or entity["status"] == "retired":
             continue
         media, decision = entity.get("media") or {}, decisions.get(entity["uuid"], {})
         if (

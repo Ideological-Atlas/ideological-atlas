@@ -28,7 +28,7 @@ def main() -> None:
                 "uuid": fields["uuid"],
                 "entity_type": kind,
                 "path": f"flags/{fields['uuid'].replace('-', '')}.png",
-                "role": "silhouette" if kind == "figura" else "symbol",
+                "role": "silhouette" if kind in {"figura", "opinion"} else "symbol",
                 "alt_es": fields.get("image_alt_es") or fields.get("name_es"),
                 "alt_en": fields.get("image_alt_en") or fields.get("name_en"),
                 "review_status": "pending",

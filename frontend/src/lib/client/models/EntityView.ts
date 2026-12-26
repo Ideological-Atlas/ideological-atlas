@@ -48,6 +48,7 @@ export namespace EntityView {
     MOVIMIENTO = 'movimiento',
     ORGANIZACION = 'organizacion',
     FIGURA = 'figura',
+    OPINION = 'opinion',
     REGIMEN = 'regimen',
   }
   export enum status {

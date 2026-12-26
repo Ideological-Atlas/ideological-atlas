@@ -16,7 +16,9 @@ from app.services.profile_index import (
 )
 from app.services.serializers import serialize_conditioner, serialize_midpoints
 
-CATEGORIES = ("pensamiento", "movimiento", "organizacion", "figura", "regimen")
+# "opinion" is for people known for giving opinions, not for holding office. They are ranked apart
+# from "figura" so that a columnist never competes with a politician.
+CATEGORIES = ("pensamiento", "movimiento", "organizacion", "figura", "opinion", "regimen")
 CONTEXT_COMPARISON_COMPLEXITY = 4
 MINIMUM_COVERAGE = 0.7
 # The last level asks about hundreds of concrete matters and nobody has a known stance on most of

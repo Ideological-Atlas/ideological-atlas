@@ -378,7 +378,7 @@ def is_living(entity: dict, documents: list[Document]) -> bool:
     Spanish articles open with the dates of birth and death, so only a range that
     starts at the very first year of the text is trusted.
     """
-    if entity.get("entity_type") != "figura" or entity.get("period_end"):
+    if entity.get("entity_type") not in {"figura", "opinion"} or entity.get("period_end"):
         return False
     for document in documents:
         if document.publisher == "Wikipedia" and "es.wikipedia" in document.url:
@@ -566,7 +566,7 @@ def pilot_entities(
     """Fixed, varied sample: each kind of card, with currents of thought filling the rest."""
 
     def kind(entity: dict) -> str:
-        if entity["entity_type"] == "figura":
+        if entity["entity_type"] in {"figura", "opinion"}:
             living = is_living(entity, documents[entity["uuid"]])
             return "figura viva" if living else "figura histórica"
         return entity["entity_type"]

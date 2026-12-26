@@ -19,7 +19,7 @@ export const generateStaticParams = () => [];
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
 
-const SCHEMA_TYPE: Record<string, string> = { figura: 'Person', organizacion: 'Organization' };
+const SCHEMA_TYPE: Record<string, string> = { figura: 'Person', opinion: 'Person', organizacion: 'Organization' };
 
 function structuredData(entity: EntityView, url: string) {
   const sameAs = [
@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     path: entityPaths(data.entity),
     title: t(`entity_seo_${data.entity.entity_type}`, { name: data.entity.name }),
     description: data.entity.description,
-    type: data.entity.entity_type === 'figura' ? 'profile' : 'article',
+    type: SCHEMA_TYPE[data.entity.entity_type] === 'Person' ? 'profile' : 'article',
     image: false,
   });
 }

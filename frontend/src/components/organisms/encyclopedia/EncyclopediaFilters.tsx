@@ -11,7 +11,7 @@ import type { Religion } from '@/lib/client/models/Religion';
 import type { Tag } from '@/lib/client/models/Tag';
 import type { SortOption } from '@/hooks/controllers/useEncyclopediaController';
 
-const TIPOS = ['pensamiento', 'movimiento', 'organizacion', 'figura', 'regimen'] as const;
+const TIPOS = ['pensamiento', 'movimiento', 'organizacion', 'figura', 'opinion', 'regimen'] as const;
 const ALCANCES = ['universal', 'nacional', 'regional', 'sectorial'] as const;
 const EPOCAS = ['clásica', 'moderna', 'contemporánea', 'transhistórica'] as const;
 

@@ -5,6 +5,7 @@ import type { EntityDetail } from '@/lib/client/models/EntityDetail';
 import { entityHref } from '@/lib/entity-links';
 import type { EntityView } from '@/lib/client/models/EntityView';
 import type { Source } from '@/lib/client/models/Source';
+import { SUPPORT_EMAIL } from '@/lib/brand';
 import { formatPeriod } from '@/lib/period';
 import { EntityPerspectives } from './EntityPerspectives';
 import { SourceList } from '@/components/molecules/SourceList';
@@ -144,6 +145,17 @@ export function EntityArticle({
         )}
       </div>
       <EntityLinks entity={entity} />
+      {entity.entity_type === 'opinion' && (
+        <aside className="border-border bg-card text-muted-foreground rounded-xl border p-4 text-sm leading-relaxed">
+          {t.rich('opinion_note', {
+            mail: chunks => (
+              <a href={`mailto:${SUPPORT_EMAIL}`} className="text-primary underline underline-offset-4">
+                {chunks}
+              </a>
+            ),
+          })}
+        </aside>
+      )}
       <section className="space-y-3">
         <h2 className="text-xl font-bold">{t('profiles')}</h2>
         {data.profiles.length ? (

@@ -177,6 +177,7 @@ IDENTITY_ES = {
     "movimiento": "{name}, movimiento político y social",
     "organizacion": "{name}, organización política",
     "figura": "{name}, figura política",
+    "opinion": "{name}, conocida voz de opinión",
     "regimen": "{name}, régimen histórico",
 }
 
@@ -185,6 +186,7 @@ IDENTITY_EN = {
     "movimiento": "{name}, a political and social movement",
     "organizacion": "{name}, a political organisation",
     "figura": "{name}, a political figure",
+    "opinion": "{name}, a well-known opinion maker",
     "regimen": "{name}, a historical regime",
 }
 
@@ -289,6 +291,7 @@ TYPE_WORD_ES = {
     "movimiento": "Movimiento político y social",
     "organizacion": "Organización política",
     "figura": "Figura política",
+    "opinion": "Voz de opinión",
     "regimen": "Régimen histórico",
 }
 
@@ -297,6 +300,7 @@ TYPE_WORD_EN = {
     "movimiento": "Political and social movement",
     "organizacion": "Political organisation",
     "figura": "Political figure",
+    "opinion": "Opinion maker",
     "regimen": "Historical regime",
 }
 
@@ -442,7 +446,7 @@ def identity_clause(entity: dict, language: str) -> str:
     elif start:
         clause += (
             f" ({'desde' if language == 'es' and end is None else 'n.'} {start})"
-            if entity["entity_type"] == "figura"
+            if entity["entity_type"] in {"figura", "opinion"}
             else f" ({start}–)"
         )
     if place:

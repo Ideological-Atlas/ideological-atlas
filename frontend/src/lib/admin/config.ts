@@ -127,7 +127,7 @@ export const ADMIN_RESOURCES: Record<AdminResourceKey, AdminResource> = {
       {
         name: 'entity_type',
         type: 'select',
-        options: ['pensamiento', 'movimiento', 'organizacion', 'figura', 'regimen'],
+        options: ['pensamiento', 'movimiento', 'organizacion', 'figura', 'opinion', 'regimen'],
         defaultValue: 'pensamiento',
       },
       { name: 'parent_uuid', type: 'select', optionsFrom: 'ideologies' },
