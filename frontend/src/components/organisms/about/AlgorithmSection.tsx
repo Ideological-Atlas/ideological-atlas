@@ -10,7 +10,7 @@ export function AlgorithmSection() {
     <section className="mb-32">
       <SectionHeader title={t('algorithm.title')} subtitle={t('algorithm.subtitle')} className="mb-16" />
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-2">
         <AlgorithmCard
           title={t('algorithm.indifference_title')}
           description={t('algorithm.indifference_desc')}
@@ -30,6 +30,17 @@ export function AlgorithmSection() {
             <div className="flex flex-col gap-1 text-[10px]">
               <span>{t('algorithm.quadratic_formula_overlap')}</span>
               <span>{t('algorithm.quadratic_formula_gap')}</span>
+            </div>
+          }
+        />
+        <AlgorithmCard
+          title={t('algorithm.ideas_title')}
+          description={t('algorithm.ideas_desc')}
+          icon="balance"
+          formula={
+            <div className="flex flex-col gap-1 text-[10px]">
+              <span>{t('algorithm.ideas_formula_score')}</span>
+              <span>{t('algorithm.ideas_formula_weight')}</span>
             </div>
           }
         />

@@ -57,7 +57,7 @@ of one local core, with every question answered:
 | Importing the API in a new instance | 2,870 ms | 900 ms |
 
 - 48 rankings (twelve sets of answers, both languages, every level) are byte for byte identical to the
-  previous ones. The affinity of two whole numbers can only take 401 values, so a ranking looks them up.
+  previous ones. Two whole numbers can only be at 401 distances, so a ranking looks up their score.
 - The Lambda package includes its bytecode. Without it, every cold start compiled all the code again.
 - A comparison does not read the profiles from DynamoDB. After a publication the worker prepares the new
   index (`make deploy-catalogue`) and visitors keep the previous one meanwhile, instead of reading more

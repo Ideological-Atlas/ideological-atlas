@@ -501,6 +501,9 @@ class ComparisonRow(BaseModel):
     justification: str
     my_answer: ComparisonAnswer | None
     affinity: float | None
+    # What the question adds to the affinity, from -100 to 100, and how much it counts.
+    score: float | None = None
+    weight: float | None = None
     reason: (
         Literal[
             "unanswered",

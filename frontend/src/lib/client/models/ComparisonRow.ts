@@ -20,6 +20,8 @@ export type ComparisonRow = {
   justification: string;
   my_answer: ComparisonAnswer | null;
   affinity: number | null;
+  score?: number | null;
+  weight?: number | null;
   reason:
     | 'unanswered'
     | 'indifferent'

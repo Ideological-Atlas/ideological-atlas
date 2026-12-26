@@ -637,5 +637,5 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         result = compare_profile(
             self.content, self.answers, target, self.content.complexities["high"], "es"
         )
-        self.assertEqual(result["context_modifier"], 5.0)
+        self.assertEqual(result["context_modifier"], 2.0)
         self.assertEqual(result["affinity"], 100.0)

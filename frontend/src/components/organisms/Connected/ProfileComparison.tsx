@@ -20,6 +20,7 @@ import { useComparisonContext } from '@/hooks/controllers/useComparisonContext';
 import { useSectionJustifications } from '@/hooks/controllers/useSectionJustifications';
 import { ConditionerList } from '@/components/organisms/Atlas/ConditionerList';
 import { minimumCoverage } from '@/lib/coverage';
+import { ideaAffinity } from '@/lib/idea-affinity';
 import type { IdeologyConditioner } from '@/lib/client/models/IdeologyConditioner';
 
 export function ProfileComparison({ uuid, level }: { uuid: string; level?: string }) {
@@ -123,7 +124,7 @@ export function ProfileComparison({ uuid, level }: { uuid: string; level?: strin
         compared.length >= Math.min(3, items.length) &&
         answered.length > 0 &&
         compared.length / answered.length >= minimumCoverage(activeLevel?.complexity, entity.entity_type);
-      return [section.uuid, eligible ? compared.reduce((sum, row) => sum + row.affinity!, 0) / compared.length : null];
+      return [section.uuid, eligible ? ideaAffinity(compared) : null];
     }),
   );
   const nextLevel = sectionIndex === sections.length - 1 && levelIndex < levels.length - 1;

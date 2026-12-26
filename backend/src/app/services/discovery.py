@@ -2,11 +2,17 @@ from typing import Any
 
 from app.core.errors import NotFoundError
 from app.schemas.connected import Profile
-from app.services.affinity import ROUNDED_AFFINITIES, AffinityCalculator
+from app.services.affinity import AffinityCalculator
 from app.services.applicability import active_axes
 from app.services.calculation import CalculationItem
 from app.services.catalogue import LANGUAGES, entity_card, entity_slugs
 from app.services.content_cache import Content, localized
+from app.services.idea_affinity import (
+    context_adjustment,
+    idea_affinity,
+    idea_score,
+    idea_weight,
+)
 from app.services.media import media_url
 from app.services.profile_index import (
     IndexedProfile,
@@ -249,7 +255,7 @@ def comparison_rows(
     """Display every public axis in order, independently of aggregate eligibility."""
     active = active_axes(content, source) if active is None else active
     positions = {position.axis_uuid: position for position in profile.positions}
-    scores = {row["axis_uuid"]: row["affinity"] for row in comparison["axes"]}
+    compared = {row["axis_uuid"]: row for row in comparison["axes"]}
     rows = []
     for section in content.sections_of(level["uuid"]):
         for axis in content.axes_of(section["uuid"]):
@@ -293,7 +299,10 @@ def comparison_rows(
                     }
                     if mine
                     else None,
-                    "affinity": scores.get(uuid),
+                    **{
+                        key: compared[uuid][key] if uuid in compared else None
+                        for key in ("affinity", "score", "weight")
+                    },
                     "reason": reason,
                 }
             )
@@ -316,7 +325,6 @@ def compare_profile(
     if profile.scope == "thematic":
         in_level &= set(profile.scope_axis_uuids)
     user_axes = {uuid for uuid in in_level if is_numeric(source.get(uuid))}
-    target_context = profile_context_items(content, profile)
     positions = {position.axis_uuid: position for position in profile.positions}
     compared, excluded = [], []
     for uuid in sorted(in_level):
@@ -340,22 +348,18 @@ def compare_profile(
         if reason:
             excluded.append({**detail, "reason": reason})
             continue
-        if position is None:
+        if position is None or position.value is None:
             raise RuntimeError("A comparable axis requires a profile position")
         mine = source[uuid]
-        theirs = CalculationItem(
-            type="axis",
-            value=position.value,
-            margin_left=position.margin_left,
-            margin_right=position.margin_right,
-        )
-        score = AffinityCalculator({uuid: mine}, {uuid: theirs})._calculate_axis_score(uuid, True)
-        if score is None:
-            raise RuntimeError("A comparable axis requires a numeric affinity score")
+        answer = (mine.value, mine.margin_left, mine.margin_right)
+        stance = (position.value, position.margin_left, position.margin_right)
         compared.append(
             {
                 **detail,
-                "affinity": round(score, 2),
+                # How close both answers are. The total uses `score` and `weight` instead.
+                "affinity": round(AffinityCalculator.numeric_affinity(answer, stance), 2),
+                "score": idea_score(answer, stance),
+                "weight": idea_weight(position.value),
                 "my_answer": mine.model_dump(),
                 "position": public_position(position),
                 "justification": getattr(position, f"justification_{language}"),
@@ -383,23 +387,18 @@ def compare_profile(
         if not defined
         else "insufficient_coverage"
     )
-    base_score = sum(row["affinity"] for row in compared) / len(compared) if eligible else None
     context_modifier = (
-        AffinityCalculator(source, target_context).conditioner_modifier(
-            set(source) & set(target_context)
+        context_adjustment(
+            (content.canonical_answer(uuid, own.value), str(theirs.value), own.is_indifferent)
+            for uuid, theirs in profile_context_items(content, profile).items()
+            if (own := source.get(uuid))
         )
-        if base_score is not None
+        if eligible
         else 0.0
     )
     score = (
-        round(
-            max(
-                AffinityCalculator.MIN_AFFINITY,
-                min(AffinityCalculator.MAX_AFFINITY, base_score + context_modifier),
-            ),
-            2,
-        )
-        if base_score is not None
+        idea_affinity(((row["score"], row["weight"]) for row in compared), context_modifier)
+        if eligible
         else None
     )
     media = profile.media.model_dump() if profile.media else None
@@ -473,32 +472,21 @@ class LevelRanking:
             return None
 
         positions = profile.positions
-        scores: list[float] = []
-        # Same result as `AffinityCalculator.numeric_affinity`, for some 200,000 pairs per request.
+        scores: list[tuple[float, float]] = []
         for uuid, value, left, right in answers:
             theirs = positions.get(uuid)
-            if theirs is None:
-                continue
-            target, target_left, target_right = theirs
-            if value < target:
-                distance = target - value
-                tolerance = right + target_left
-            else:
-                distance = value - target
-                tolerance = target_right + left
-            accepted = tolerance if tolerance < distance else distance
-            scores.append(ROUNDED_AFFINITIES[2 * distance - accepted])
+            if theirs is not None:
+                scores.append((idea_score((value, left, right), theirs), idea_weight(theirs[0])))
         coverage = len(scores) / len(answers)
         required = self.minimum_coverage[entity["entity_type"]]
         if len(scores) < self.minimum or coverage < required:
             return None
 
-        modifier = AffinityCalculator.context_modifier(
+        modifier = context_adjustment(
             (answer, self.content.canonical_answer(uuid, other), is_indifferent)
             for uuid, (answer, is_indifferent) in self.context.items()
             if (other := profile.context.get(uuid))
         )
-        total = sum(scores) / len(scores) + modifier
         return {
             "profile_uuid": profile.uuid,
             "entity": entity_card(self.content, entity, self.language, data.get("media")),
@@ -508,13 +496,7 @@ class LevelRanking:
             "editorial_version": data["editorial_version"],
             "scope": data["scope"],
             "scope_label": data[f"scope_label_{self.language}"],
-            "affinity": round(
-                max(
-                    AffinityCalculator.MIN_AFFINITY,
-                    min(AffinityCalculator.MAX_AFFINITY, total),
-                ),
-                2,
-            ),
+            "affinity": idea_affinity(scores, modifier),
             "context_modifier": round(modifier, 2),
             "coverage": round(coverage, 4),
             "comparable_axes": len(scores),

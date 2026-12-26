@@ -8,6 +8,12 @@ from typing import Any
 from app.services.affinity import AffinityCalculator
 from app.services.content_cache import Content, localized
 from app.services.facet_names import folded, place_label, place_value, topic_key, topic_label
+from app.services.idea_affinity import (
+    context_adjustment,
+    idea_affinity,
+    idea_score,
+    idea_weight,
+)
 from app.services.media import media_url
 from app.services.profile_index import IndexedProfile, ProfileIndex, profile_index
 from app.services.serializers import serialize_midpoints
@@ -222,13 +228,20 @@ def compare_entities(
     if not scores:
         return result
 
-    modifier = AffinityCalculator.context_modifier(
+    modifier = context_adjustment(
         (content.canonical_answer(uuid, answer), content.canonical_answer(uuid, other), False)
         for uuid, answer in one.context.items()
         if (other := two.context.get(uuid))
     )
-    result["affinity"] = round(
-        max(0.0, min(100.0, sum(scores.values()) / len(scores) + modifier)), 2
+    result["affinity"] = idea_affinity(
+        (
+            (
+                idea_score(one.positions[uuid], two.positions[uuid]),
+                (idea_weight(one.positions[uuid][0]) + idea_weight(two.positions[uuid][0])) / 2,
+            )
+            for uuid in scores
+        ),
+        modifier,
     )
 
     def value(profile: IndexedProfile, uuid: str) -> int:
