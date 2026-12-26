@@ -27,6 +27,7 @@ propia persona la ha declarado en público con claridad.
 | Situación | Ficha | Perfil |
 |---|---|---|
 | Posturas probadas en la mayor parte de las preguntas | Completa | General, en la lista de su categoría |
+| Posturas probadas en pocas preguntas | Completa | General, solo visible en los niveles donde llega al mínimo |
 | Solo ha opinado a fondo de economía | Completa | Temático, en "Afinidades temáticas" |
 | No ha declarado una orientación | Solo lectura | Ninguno |
 
