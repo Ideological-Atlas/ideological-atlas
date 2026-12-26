@@ -188,7 +188,9 @@ export function EntityArticle({
             </Link>
           ))
         ) : (
-          <p className="text-muted-foreground text-sm">{t('no_profiles')}</p>
+          <p className="text-muted-foreground text-sm">
+            {t(entity.entity_type === 'opinion' ? 'no_profiles_opinion' : 'no_profiles')}
+          </p>
         )}
       </section>
       {children}

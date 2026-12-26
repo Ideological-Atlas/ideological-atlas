@@ -79,11 +79,13 @@ export default async function EntityPage({ params }: Params) {
         items={[{ label: tConnected('encyclopedia'), href: `/${locale}/encyclopedia` }, { label: entity.name }]}
       />
       <EntityArticle data={data}>
-        <TestInvitation
-          title={t('compare_with_you', { name: entity.name })}
-          text={t('compare_with_you_text')}
-          label={t('compare_with_you_button')}
-        />
+        {data.profiles.length > 0 && (
+          <TestInvitation
+            title={t('compare_with_you', { name: entity.name })}
+            text={t('compare_with_you_text')}
+            label={t('compare_with_you_button')}
+          />
+        )}
         {comparisons.length > 0 && (
           <section className="space-y-3">
             <h2 className="text-xl font-bold">{t('comparisons_of', { name: entity.name })}</h2>

@@ -19,7 +19,8 @@ Solo lo que la persona ha dicho o escrito en público. No valen la opinión de s
 invitados, el resumen de un crítico ni lo que se supone por afinidad de bando. La ironía y la
 provocación no fijan una posición. Las pruebas antiguas llevan la fecha en el texto.
 
-No se recogen datos de salud, familia, creencias íntimas, pleitos ni investigaciones.
+No se recogen datos de salud, familia, pleitos ni investigaciones. La religión solo consta si la
+propia persona la ha declarado en público con claridad.
 
 ## Cómo se compara
 
