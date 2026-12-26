@@ -203,7 +203,15 @@ export function EntityArticle({
               href={entityHref(locale, other)}
               className="border-border hover:border-primary block rounded-xl border p-4 text-sm"
             >
-              <span className="text-muted-foreground">{t(`relation_${relation.relation_type}_${direction}`)}</span>{' '}
+              <span className="text-muted-foreground">
+                {t(
+                  relation.relation_type === 'advocated_by' &&
+                    direction === 'incoming' &&
+                    entity.entity_type === 'opinion'
+                    ? 'relation_advocates'
+                    : `relation_${relation.relation_type}_${direction}`,
+                )}
+              </span>{' '}
               <span className="font-semibold">{other.name} →</span>
             </Link>
           ))}
