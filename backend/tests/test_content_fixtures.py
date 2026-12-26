@@ -378,12 +378,16 @@ class FixtureIntegrityTest(unittest.TestCase):
 
         self.assertTrue(ConnectedCatalogue.model_validate(load("13_connected_catalogue.json")))
 
-    def test_five_categories_have_published_independent_profiles(self) -> None:
+    def test_categories_have_published_independent_profiles(self) -> None:
         catalogue = load("13_connected_catalogue.json")
         entities = {entity["uuid"]: entity for entity in catalogue["entities"]}
         published = [p for p in catalogue["profiles"] if p["status"] == "published"]
         kinds = {entities[p["entity_uuid"]]["entity_type"] for p in published}
-        self.assertEqual(kinds, {"pensamiento", "movimiento", "organizacion", "figura", "regimen"})
+        # Opinion makers arrive in their own batches, after the code that knows the category.
+        self.assertEqual(
+            kinds - {"opinion"},
+            {"pensamiento", "movimiento", "organizacion", "figura", "regimen"},
+        )
         self.assertLess(len({p["entity_uuid"] for p in published}), len(published))
         for profile in published:
             self.assertTrue(profile["source_ids"])
@@ -654,7 +658,11 @@ class FixtureIntegrityTest(unittest.TestCase):
         published = [item for item in profiles if item["status"] == "published"]
         profile_entities = {item["entity_uuid"] for item in profiles}
         self.assertGreaterEqual(len(entities), 480)
-        self.assertTrue(set(entities) <= profile_entities)
+        # An opinion maker who has not stated a leaning can be read but is never compared.
+        without_profile = set(entities) - profile_entities
+        self.assertLessEqual(
+            {entities[uuid]["entity_type"] for uuid in without_profile}, {"opinion"}
+        )
         self.assertTrue(all(len(item["positions"]) in {279, 280} for item in published))
 
     def test_curated_additions_cover_every_required_category(self) -> None:
