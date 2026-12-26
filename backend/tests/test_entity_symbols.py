@@ -49,7 +49,8 @@ class EntitySymbolTests(unittest.TestCase):
         hashes = set()
         for entity in self.targets:
             media = entity["media"]
-            filename = f"{entity['uuid']}-symbol-v1.svg"
+            filename = Path(media["path"]).name
+            self.assertRegex(filename, rf"^{entity['uuid']}-symbol-v\d+\.svg$")
             asset = FIXTURES / "connected-media" / filename
             self.assertTrue(asset.is_file(), entity["name_es"])
             digest = hashlib.sha256(asset.read_bytes()).hexdigest()
@@ -83,7 +84,7 @@ class EntitySymbolTests(unittest.TestCase):
             for forbidden in ("<image", "<foreignObject", "<script", "href=", "url("):
                 self.assertNotIn(forbidden, source)
 
-    def test_thoughts_and_movements_have_unique_full_bleed_visuals(self) -> None:
+    def test_thoughts_and_movements_have_full_bleed_visuals_that_mean_something(self) -> None:
         by_uuid = {entity["uuid"]: entity for entity in self.catalogue["entities"]}
         targets = [
             by_uuid[entity_uuid]
@@ -91,8 +92,15 @@ class EntitySymbolTests(unittest.TestCase):
             if entity_uuid in by_uuid
         ]
         self.assertEqual({entity["uuid"] for entity in targets}, set(self.decisions_for_visuals))
-        slugs = {row["icon_slug"] for row in self.decisions_for_visuals.values()}
-        self.assertEqual(len(slugs), len(targets))
+        for row in self.decisions_for_visuals.values():
+            self.assertTrue(row.get("meaning_es", "").strip(), row["name_es"])
+        undecided = [
+            entity["name_es"]
+            for entity in self.catalogue["entities"]
+            if "-visual-" in (entity.get("media") or {}).get("path", "")
+            and entity["uuid"] not in self.decisions_for_visuals
+        ]
+        self.assertEqual(undecided, [])
         hashes = set()
         for entity in targets:
             media = entity["media"]

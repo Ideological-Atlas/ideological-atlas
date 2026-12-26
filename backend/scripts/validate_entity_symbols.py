@@ -38,8 +38,10 @@ def validate_entity_symbols(fixtures: Path) -> list[str]:
     for entity in targets:
         media = entity.get("media") or {}
         decision = decisions.get(entity["uuid"], {})
-        filename = f"{entity['uuid']}-symbol-v1.svg"
+        filename = Path(media.get("path", "")).name
         path = fixtures / "connected-media" / filename
+        if not re.fullmatch(rf"{entity['uuid']}-symbol-v\d+\.svg", filename):
+            errors.append(f"Unexpected symbol name: {entity['name_es']}")
         if media.get("role") != "symbol" or media.get("style") != SYMBOL_STYLE:
             errors.append(f"Unadapted organisation/regime symbol: {entity['name_es']}")
         if media.get("path") != f"Connected/{filename}" or media.get("original_path") != media.get(

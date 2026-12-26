@@ -1,4 +1,8 @@
-"""Build the unique editorial pictograms for thoughts and movements."""
+"""Build the editorial pictograms for thoughts and movements.
+
+Every decision says in `meaning_es` what its icon stands for. Several entities may share an icon:
+until December 2026 none could be repeated, so most ended up with one unrelated to the idea.
+"""
 
 from __future__ import annotations
 
@@ -14,6 +18,10 @@ FIXTURES = ROOT / "content/fixtures"
 MEDIA = FIXTURES / "connected-media"
 LEDGER = ROOT / "content/editorial/entity-visual-decisions.json"
 ICON_ROOT = ROOT / "frontend/node_modules/@material-symbols/svg-400/outlined"
+GLYPHS = ROOT / "content/editorial/symbol-glyphs.json"
+GLYPH_PREFIX = "glyph:"
+# Images are cached for a year, so a new drawing needs a new name.
+VERSION = "v2"
 IVORY = "#fff8e8"
 OVERLAY = "#101827"
 
@@ -23,6 +31,10 @@ def load_json(path: Path):
 
 
 def icon_path(slug: str) -> tuple[str, str]:
+    """Drawing from Material Symbols, or from a free font for the emblems it lacks."""
+    if slug.startswith(GLYPH_PREFIX):
+        glyph = load_json(GLYPHS)[slug.removeprefix(GLYPH_PREFIX)]
+        return glyph["view_box"], glyph["path"]
     source = (ICON_ROOT / f"{slug}.svg").read_text(encoding="utf-8")
     view_box = re.search(r'viewBox="([^"]+)"', source)
     path_data = re.search(r'<path[^>]*d="([^"]+)"', source)
@@ -76,14 +88,14 @@ def main() -> None:
             raise SystemExit(
                 f"Visual decision points to a non-buildable entity: {entity['name_es']}"
             )
-    if len({row["icon_slug"] for row in ledger}) != len(ledger):
-        raise SystemExit("Each thought or movement must use a unique icon slug")
+    if not all(row.get("meaning_es", "").strip() for row in ledger):
+        raise SystemExit("Every entity visual decision must say what its icon stands for")
     if sum(row.get("status") == "reviewed" for row in ledger) != len(ledger):
         raise SystemExit("Every entity visual decision must be reviewed")
 
     for row in ledger:
         entity = entities[row["entity_uuid"]]
-        filename = f"{entity['uuid']}-visual-v1.svg"
+        filename = f"{entity['uuid']}-visual-{VERSION}.svg"
         path = MEDIA / filename
         source = render(entity, row["icon_slug"])
         if args.check:
@@ -96,14 +108,14 @@ def main() -> None:
             "path": f"Connected/{filename}",
             "original_path": f"Connected/{filename}",
             "role": "editorial",
-            "alt_es": f"Pictograma editorial único de {entity['name_es']}",
-            "alt_en": f"Unique editorial pictogram for {entity['name_en']}",
+            "alt_es": f"Pictograma editorial de {entity['name_es']}",
+            "alt_en": f"Editorial pictogram for {entity['name_en']}",
             "source_url": row["source_url"],
-            "author": "Atlas Ideológico · pictograma editorial sobre Material Symbols",
-            "license": "Apache-2.0 (icono base); composición original del proyecto",
+            "author": f"Atlas Ideológico · pictograma editorial sobre {row['source_author']}",
+            "license": f"{row['source_license']} (icono base), composición original del proyecto",
             "license_url": row["source_license_url"],
             "modifications": (
-                "Icono recoloreado y compuesto en el sistema visual del atlas; "
+                "Icono recoloreado y compuesto en el sistema visual del atlas, "
                 "geometría de fondo única por entidad."
             ),
             "framing": "50% 50%",
@@ -112,7 +124,7 @@ def main() -> None:
         }
 
     if args.check:
-        print(f"Validated {len(ledger)} unique thought and movement pictograms")
+        print(f"Validated {len(ledger)} thought and movement pictograms")
         return
 
     catalogue_path = FIXTURES / "13_connected_catalogue.json"
@@ -134,7 +146,7 @@ def main() -> None:
     manifest_path.write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    print(f"Built {len(ledger)} unique thought and movement pictograms")
+    print(f"Built {len(ledger)} thought and movement pictograms")
 
 
 if __name__ == "__main__":

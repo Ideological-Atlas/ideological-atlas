@@ -1,10 +1,12 @@
-"""Validate unique full-bleed pictograms for thoughts and movements."""
+"""Validate full-bleed pictograms for thoughts and movements."""
 
 from __future__ import annotations
 
 import hashlib
 import json
 from pathlib import Path
+
+from build_entity_visuals import VERSION
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -26,14 +28,19 @@ def validate_entity_visuals(fixtures: Path) -> list[str]:
     target_ids = {entity["uuid"] for entity in targets}
     if set(decisions) != target_ids or len(decisions) != len(target_ids):
         errors.append("Visual ledger contains missing or retired thought and movement entities")
-    if len({row["icon_slug"] for row in ledger}) != len(ledger):
-        errors.append("Thought and movement icons must all use a unique slug")
+    for row in ledger:
+        if not row.get("meaning_es", "").strip():
+            errors.append(f"Nobody said what the icon stands for: {row['name_es']}")
+    for entity in catalogue["entities"]:
+        path = (entity.get("media") or {}).get("path", "")
+        if "-visual-" in path and entity["uuid"] not in decisions:
+            errors.append(f"Icon without a reviewed decision: {entity['name_es']}")
 
     hashes: dict[str, str] = {}
     for entity in targets:
         media = entity.get("media") or {}
         decision = decisions.get(entity["uuid"], {})
-        filename = f"{entity['uuid']}-visual-v1.svg"
+        filename = f"{entity['uuid']}-visual-{VERSION}.svg"
         path = fixtures / "connected-media" / filename
         if media.get("style") != "illustration" or media.get("fit") != "cover":
             errors.append(f"Thought or movement is not full-bleed: {entity['name_es']}")
@@ -63,7 +70,7 @@ def main() -> int:
     for error in errors:
         print(f"ERROR: {error}")
     if not errors:
-        print("Unique thought and movement visuals passed.")
+        print("Thought and movement visuals passed.")
     return int(bool(errors))
 
 

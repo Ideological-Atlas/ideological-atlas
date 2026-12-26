@@ -52,7 +52,11 @@ propias de la entidad antes de presentar el perfil como definitivo.
   artículo canónico, comprueba redirecciones y guarda el identificador de Wikidata en
   `content/editorial/curated-identity.json`. Las 175 entidades nuevas quedaron
   verificadas; la aplicación nunca consulta Wikipedia en tiempo de navegación.
-- Pensamientos y movimientos reciben un pictograma editorial vectorial único y full-bleed. Organizaciones
+- Pensamientos y movimientos reciben un pictograma editorial vectorial full-bleed. Cada decisión de
+  `content/editorial/entity-visual-decisions.json` explica en `meaning_es` qué representa el icono, y sin
+  esa explicación las pruebas fallan. Varias fichas pueden compartir icono: hasta diciembre de 2026 no se
+  podía repetir ninguno y casi todos acababan sin relación con la idea. Las imágenes se guardan en caché un
+  año, así que un dibujo nuevo necesita un nombre nuevo (`-v2`, `-v3`). Organizaciones
   y regímenes usan una recreación monocroma de su marca o emblema principal, revisada
   en `content/editorial/symbol-decisions.json`, con el mismo tratamiento gráfico que el
   resto del catálogo y sin redistribuir los archivos oficiales.
