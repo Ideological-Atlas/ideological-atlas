@@ -7183,5 +7183,745 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
+  },
+  {
+    "entity_uuid": "d0b5c93371385dbe95fd7c4b55217586",
+    "name": "Ben Shapiro",
+    "path": "Connected/d0b5c93371385dbe95fd7c4b55217586-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Ben Shapiro.\nINPUT 1 is the IDENTITY reference for Ben Shapiro: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Ben Shapiro only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.\nIMPORTANT likeness traits: short dark full beard and moustache covering the jaw and chin, drawn as one solid black angular mass; swept-up short dark hair; thick straight eyebrows; softer, slightly rounded cheeks; neutral, calm expression, not frowning.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Gage Skidmore, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "e7726d64abf76ed00d0e121c0a923f3a54f709599e1fcfa7e5db82194e27bcef",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 824457,
+      "white_detail_pixels": 334576,
+      "sha256": "e7726d64abf76ed00d0e121c0a923f3a54f709599e1fcfa7e5db82194e27bcef"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/d0b5c93371385dbe95fd7c4b55217586-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ben_Shapiro_December_2025_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "a3fcb628046b58f4b8b28e8c02dc7d1a",
+    "name": "Daniel Lacalle",
+    "path": "Connected/a3fcb628046b58f4b8b28e8c02dc7d1a-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Daniel Lacalle.\nINPUT 1 is the IDENTITY reference for Daniel Lacalle: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Daniel Lacalle only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "PP Comunidad de Madrid, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "359b98080865ce46bab1333e85fcf31b64d624c9ec4db0947f0e9bab886eba93",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 772593,
+      "white_detail_pixels": 357567,
+      "sha256": "359b98080865ce46bab1333e85fcf31b64d624c9ec4db0947f0e9bab886eba93"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/a3fcb628046b58f4b8b28e8c02dc7d1a-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Daniel_Lacalle)_Foro_Espa%C3%B1a_sin_Filtros_-_Daniel_Lacalle_01_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "entity_uuid": "ed878ebb7ca558db89d080d02f11d9a9",
+    "name": "Eduardo Garzón",
+    "path": "Connected/ed878ebb7ca558db89d080d02f11d9a9-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Eduardo Garzón.\nINPUT 1 is the IDENTITY reference for Eduardo Garzón: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Eduardo Garzón only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Ipar Hegoa Fundazioak, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "9cd258bd0d3966f0f956c0dd582749738a6e97dcad07271146c6c148e01df16a",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 760453,
+      "white_detail_pixels": 385836,
+      "sha256": "9cd258bd0d3966f0f956c0dd582749738a6e97dcad07271146c6c148e01df16a"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/ed878ebb7ca558db89d080d02f11d9a9-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_Garz%C3%B3n_Espinosa_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "entity_uuid": "2cd1d64f69e753d29d82d4a86abcb590",
+    "name": "Enrique Krauze",
+    "path": "Connected/2cd1d64f69e753d29d82d4a86abcb590-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Enrique Krauze.\nINPUT 1 is the IDENTITY reference for Enrique Krauze: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Enrique Krauze only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Andres Rod, derivative work: Cubalove, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "0831c16e0ad9f192141d048d087f987a6a4eff418332009f5318619b341bc76f",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1107,
+        1421
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 825239,
+      "white_detail_pixels": 353862,
+      "sha256": "0831c16e0ad9f192141d048d087f987a6a4eff418332009f5318619b341bc76f"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/2cd1d64f69e753d29d82d4a86abcb590-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enrique_Krauze.jpg",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "entity_uuid": "9d1a3fceb3b0562ab11ea1232eb8c1e3",
+    "name": "Eugénie Bastié",
+    "path": "Connected/9d1a3fceb3b0562ab11ea1232eb8c1e3-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Eugénie Bastié.\nINPUT 1 is the IDENTITY reference for Eugénie Bastié: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Eugénie Bastié only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "© Peter Potrowl, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "a1f835bd9dc296646f5663444d81a00ba0789f8eb7c8317a4c60892d5a888410",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 612394,
+      "white_detail_pixels": 388526,
+      "sha256": "a1f835bd9dc296646f5663444d81a00ba0789f8eb7c8317a4c60892d5a888410"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/9d1a3fceb3b0562ab11ea1232eb8c1e3-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Versailles_-_Eug%C3%A9nie_Basti%C3%A9_-_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "09599ad536fe592d9c4f2e661bf841f4",
+    "name": "Federico Jiménez Losantos",
+    "path": "Connected/09599ad536fe592d9c4f2e661bf841f4-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Federico Jiménez Losantos.\nINPUT 1 is the IDENTITY reference for Federico Jiménez Losantos: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Federico Jiménez Losantos only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Patrickpedia, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "b999f746605c8f33364db8e7d5ac6d182e712f3486ad5e2f9dd55167d2121ce2",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 731084,
+      "white_detail_pixels": 344917,
+      "sha256": "b999f746605c8f33364db8e7d5ac6d182e712f3486ad5e2f9dd55167d2121ce2"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/09599ad536fe592d9c4f2e661bf841f4-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Federico_Jim%C3%A9nez_Losantos-sept_17.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "e568a79018465e149db51ee40250964c",
+    "name": "Grace Blakeley",
+    "path": "Connected/e568a79018465e149db51ee40250964c-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Grace Blakeley.\nINPUT 1 is the IDENTITY reference for Grace Blakeley: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Grace Blakeley only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Novara Media, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "f6487663769c390601cc82935dd9a9f0f31c149a774de90266d6c41c943a3719",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 658668,
+      "white_detail_pixels": 356543,
+      "sha256": "f6487663769c390601cc82935dd9a9f0f31c149a774de90266d6c41c943a3719"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/e568a79018465e149db51ee40250964c-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grace_blakeley_novara_2019_3.png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "entity_uuid": "887dfb3f323355af93181bd73095460e",
+    "name": "Ignacio Escolar",
+    "path": "Connected/887dfb3f323355af93181bd73095460e-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Ignacio Escolar.\nINPUT 1 is the IDENTITY reference for Ignacio Escolar: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Ignacio Escolar only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "eldiario.es, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "882c4a781ed97d642916620e36a95729921cd80ab77a1eac0a9448afde5891d7",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1424
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 810453,
+      "white_detail_pixels": 242167,
+      "sha256": "882c4a781ed97d642916620e36a95729921cd80ab77a1eac0a9448afde5891d7"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/887dfb3f323355af93181bd73095460e-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ignacio_Escolar_(segundo_aniversario_de_eldiario.es).jpg",
+      "license": "CC BY-SA 3.0 es",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+    }
+  },
+  {
+    "entity_uuid": "cd274df205f65b2bb5c12016ad86ddcc",
+    "name": "Johnny Harris",
+    "path": "Connected/cd274df205f65b2bb5c12016ad86ddcc-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Johnny Harris.\nINPUT 1 is the IDENTITY reference for Johnny Harris: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Johnny Harris only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Dictionary10101, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "619795a0d433833379c85010c567bb75cc916d2a8193a461f993da15828e4662",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 741868,
+      "white_detail_pixels": 307177,
+      "sha256": "619795a0d433833379c85010c567bb75cc916d2a8193a461f993da15828e4662"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/cd274df205f65b2bb5c12016ad86ddcc-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Johnny_Harris.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "eb0be31a7b3553bb92a36d18d63435a3",
+    "name": "Juan Manuel de Prada",
+    "path": "Connected/eb0be31a7b3553bb92a36d18d63435a3-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Juan Manuel de Prada.\nINPUT 1 is the IDENTITY reference for Juan Manuel de Prada: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Juan Manuel de Prada only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Universidad de Navarra, Manuel Castells, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "08e8a77d2d320ca567c460b12096bb614642b4bcbed7be091027d48afa1db28c",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1424
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 696020,
+      "white_detail_pixels": 353039,
+      "sha256": "08e8a77d2d320ca567c460b12096bb614642b4bcbed7be091027d48afa1db28c"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/eb0be31a7b3553bb92a36d18d63435a3-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JuanManueldePrada2007.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  {
+    "entity_uuid": "6b6fb28d70905563b7d9ddd3bb8b27ac",
+    "name": "Juan Ramón Rallo",
+    "path": "Connected/6b6fb28d70905563b7d9ddd3bb8b27ac-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Juan Ramón Rallo.\nINPUT 1 is the IDENTITY reference for Juan Ramón Rallo: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Juan Ramón Rallo only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "NEWMEDIA UFM, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "1798427bbddc97da8dfe4f4f25b8bd2d3242d01c0fd4891f4754b15f20930a9f",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 825198,
+      "white_detail_pixels": 332131,
+      "sha256": "1798427bbddc97da8dfe4f4f25b8bd2d3242d01c0fd4891f4754b15f20930a9f"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/6b6fb28d70905563b7d9ddd3bb8b27ac-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Econom%C3%ADa_pol%C3%ADtica,_liberalismo_y_capitalismo_Juan_Ram%C3%B3n_Rallo.png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "entity_uuid": "7d4410b4440d5290ae926b2cd32a552d",
+    "name": "Laura Ingraham",
+    "path": "Connected/7d4410b4440d5290ae926b2cd32a552d-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Laura Ingraham.\nINPUT 1 is the IDENTITY reference for Laura Ingraham: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Laura Ingraham only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Gage Skidmore, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "93c1fbd87554d35f9f743e5fed9e8d703774886627e53e72ff9f2fe52fe1cf4d",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 660064,
+      "white_detail_pixels": 581002,
+      "sha256": "93c1fbd87554d35f9f743e5fed9e8d703774886627e53e72ff9f2fe52fe1cf4d"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/7d4410b4440d5290ae926b2cd32a552d-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laura_Ingraham_(52586549149)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  {
+    "entity_uuid": "71793e6b04ca579a92b1e67302c0d3ae",
+    "name": "Martin Wolf",
+    "path": "Connected/71793e6b04ca579a92b1e67302c0d3ae-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Martin Wolf.\nINPUT 1 is the IDENTITY reference for Martin Wolf: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Martin Wolf only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Crawford Forum, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "fb6aef248be0ea68eed3329a1a5ec40e752d56de8fd2a61f1b8f47294e73ec48",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 744724,
+      "white_detail_pixels": 433543,
+      "sha256": "fb6aef248be0ea68eed3329a1a5ec40e752d56de8fd2a61f1b8f47294e73ec48"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/71793e6b04ca579a92b1e67302c0d3ae-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Martin_Wolf_2015.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "entity_uuid": "05c63ce151d25d7fbdf268e179d9068f",
+    "name": "Mathieu Bock-Côté",
+    "path": "Connected/05c63ce151d25d7fbdf268e179d9068f-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Mathieu Bock-Côté.\nINPUT 1 is the IDENTITY reference for Mathieu Bock-Côté: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Mathieu Bock-Côté only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Asclepias, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "073cdbdd0bcf5a8463590814de66d02271148ac88767c18a7a2298e8b85d7a85",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 774450,
+      "white_detail_pixels": 343719,
+      "sha256": "073cdbdd0bcf5a8463590814de66d02271148ac88767c18a7a2298e8b85d7a85"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/05c63ce151d25d7fbdf268e179d9068f-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mathieu_Bock-C%C3%B4t%C3%A9_2017-01-25.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "entity_uuid": "ba82c3c80a3759cdbdea808b6faf6a0a",
+    "name": "Naomi Klein",
+    "path": "Connected/ba82c3c80a3759cdbdea808b6faf6a0a-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Naomi Klein.\nINPUT 1 is the IDENTITY reference for Naomi Klein: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Naomi Klein only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "John Mathew Smith & www.celebrity-photos.com, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "9455e0b988c5a85d901974d7a03179d4b7465b24b5e4658a1fc532ee1491dd6a",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 574626,
+      "white_detail_pixels": 413200,
+      "sha256": "9455e0b988c5a85d901974d7a03179d4b7465b24b5e4658a1fc532ee1491dd6a"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/ba82c3c80a3759cdbdea808b6faf6a0a-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naomi_Klein_2026_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "0d7257819c5f57ed953972b6a1ea3a91",
+    "name": "Owen Jones",
+    "path": "Connected/0d7257819c5f57ed953972b6a1ea3a91-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Owen Jones.\nINPUT 1 is the IDENTITY reference for Owen Jones: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Owen Jones only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Jwslubbock, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "177c242a389ec88d5f1da83615ce18ded0a03b09ff6ae2540c200fe689454b5d",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1106,
+        1422
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 752278,
+      "white_detail_pixels": 261674,
+      "sha256": "177c242a389ec88d5f1da83615ce18ded0a03b09ff6ae2540c200fe689454b5d"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/0d7257819c5f57ed953972b6a1ea3a91-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Owen_Jones_April_2024_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "42ad15ee1ca057ef831ec94ea5c020ae",
+    "name": "Pilar Rahola",
+    "path": "Connected/42ad15ee1ca057ef831ec94ea5c020ae-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Pilar Rahola.\nINPUT 1 is the IDENTITY reference for Pilar Rahola: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Pilar Rahola only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "www.pilarrahola.com, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "de8f2a1c343ec0f25113ce0fa41a11c5286aae3ed512a6d1df63f2018480c4e2",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1098,
+        1432
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 676115,
+      "white_detail_pixels": 372780,
+      "sha256": "de8f2a1c343ec0f25113ce0fa41a11c5286aae3ed512a6d1df63f2018480c4e2"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/42ad15ee1ca057ef831ec94ea5c020ae-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pilar_Rahola_(cropped).jpg",
+      "license": "Copyrighted free use",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pilar_Rahola_(cropped).jpg"
+    }
+  },
+  {
+    "entity_uuid": "3e78b895ce575a75b036b6710b18f584",
+    "name": "Slavoj Žižek",
+    "path": "Connected/3e78b895ce575a75b036b6710b18f584-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Slavoj Žižek.\nINPUT 1 is the IDENTITY reference for Slavoj Žižek: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Slavoj Žižek only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Amrei-Marie, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "5758712232a26b51d4e106b3379b1e5bf08525f8cd0dec0801a0a22af230912c",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1103,
+        1426
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 684130,
+      "white_detail_pixels": 320183,
+      "sha256": "5758712232a26b51d4e106b3379b1e5bf08525f8cd0dec0801a0a22af230912c"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/3e78b895ce575a75b036b6710b18f584-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Slavoj_%C5%BDi%C5%BEek_2015_(closeup).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "c3231351590a5c8a9c4350e06290091c",
+    "name": "Thomas Piketty",
+    "path": "Connected/c3231351590a5c8a9c4350e06290091c-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Thomas Piketty.\nINPUT 1 is the IDENTITY reference for Thomas Piketty: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Thomas Piketty only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "librairie mollat, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "2a57260854a05cba02e9f32f8c734cb84b45e5b6910d4a65d57db543f88a2144",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 744986,
+      "white_detail_pixels": 327471,
+      "sha256": "2a57260854a05cba02e9f32f8c734cb84b45e5b6910d4a65d57db543f88a2144"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/c3231351590a5c8a9c4350e06290091c-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Piketty2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "entity_uuid": "58c76ee2989c5fcbba70d423d816671a",
+    "name": "Yayo Herrero",
+    "path": "Connected/58c76ee2989c5fcbba70d423d816671a-silhouette-geometric-v1.png",
+    "status": "reviewed",
+    "visual_style": "geometric",
+    "reviewed_at": "2026-12-26",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Asset: Atlas Ideológico political encyclopedia portrait. Create ONE geometric black-and-white silhouette of Yayo Herrero.\nINPUT 1 is the IDENTITY reference for Yayo Herrero: preserve their recognizable main traits, hairstyle, hairline, face proportions, glasses or beard if present, age and characteristic clothing, simplifying drastically.\nINPUT 2 is ONLY the APPROVED STYLE reference (Pedro Sánchez). Match its angular flat graphic treatment, degree of simplification, framing and bold shapes. Do NOT copy Pedro's identity; depict Yayo Herrero only.\nGeometric cut-paper bust built from large angular black and opaque white planes. Chiselled polygonal jaw, nose, cheek and eyebrows; hair simplified into a few angular masses. Clean straight edges, a small number of broad shapes, minimal detail, readable at small card size. Almost cubist simplification but readily recognizable. No fine lines or tiny facets. Consistent centered head-and-upper-shoulders portrait, near frontal or mild three-quarter view, entire head and shoulders included, head approximately 60 percent canvas height, about 8 percent transparent margin around whole bust. Clothing appropriate to identity reference, minimal detail.\nSTRICT palette: pure solid black and opaque white only; exterior truly transparent with alpha, no background panel or drawn checkerboard. No gradients, no realistic skin modelling, no texture, no intricate wrinkles, no fine hair or fabric detail. No text, label, signature, numbers, border, symbols, scenery or watermark. Neutral educational depiction.",
+    "style_reference": "Connected/832ae05bd3fb588da20fbd6f05448307-silhouette-geometric-v1.png",
+    "author": "Dani Blanco, Argia.eus, silhouette: Atlas Ideológico with AI image generation",
+    "rights_status": "attribution_verified",
+    "sha256": "505ba4440cb8ce16e00c1576e65569f42519931384e070ed6fb5d1b2478a6fbf",
+    "review_note": "Comparada con la fotografía acreditada y con el estilo aprobado de Pedro Sánchez. Se reconocen los rasgos y el peinado, solo hay blanco y negro, y el exterior es transparente.",
+    "alpha_review": {
+      "status": "reviewed",
+      "mode": "RGBA",
+      "size": [
+        1105,
+        1423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 645200,
+      "white_detail_pixels": 266377,
+      "sha256": "505ba4440cb8ce16e00c1576e65569f42519931384e070ed6fb5d1b2478a6fbf"
+    },
+    "modifications": "Ilustración geométrica en blanco y negro generada con IA a partir de la fotografía acreditada. Formas planas y angulosas, rasgos simplificados, detalles blancos opacos y exterior transparente. La fotografía se conserva a menor tamaño. / AI-generated geometric black-and-white illustration based on the credited identity reference. Flat angular shapes, simplified facial traits, opaque white details and transparent exterior. The reference photograph is kept at a reduced size.",
+    "reference_media": {
+      "original_path": "Connected/58c76ee2989c5fcbba70d423d816671a-reference.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yayo_Herrero_2022_(facecrop).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   }
 ]

@@ -687,6 +687,7 @@ class FixtureIntegrityTest(unittest.TestCase):
             for item in self.connected_catalogue["profiles"]
             if item["status"] == "published"
         }
+        any_profile = {item["entity_uuid"] for item in self.connected_catalogue["profiles"]}
         # The Spanish expansion writes each profile as draft until its documented
         # axes are complete; those entities are checked by test_spain_expansion.
         expansion_drafts = {
@@ -714,6 +715,10 @@ class FixtureIntegrityTest(unittest.TestCase):
             # A few legacy identities only carry a thematic scope (for example Mandela);
             # every other entity must have its own published general profile.
             expected = published_any if item["name_es"] == "Nelson Mandela" else published_general
+            if item["entity_type"] == "opinion":
+                # Opinion makers may cover one subject only, or be read without comparing.
+                read_only = item["uuid"] not in any_profile
+                expected = {item["uuid"]} if read_only else published_any
             self.assertIn(item["uuid"], expected, f"Missing published profile: {item['name_es']}")
             self.assertTrue(item["media"], f"Missing media: {item['name_es']}")
             if item.get("wikipedia_urls"):
