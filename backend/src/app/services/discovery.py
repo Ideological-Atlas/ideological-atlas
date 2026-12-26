@@ -25,6 +25,9 @@ MINIMUM_COVERAGE = 0.7
 # them. Asking for 70 % there only rewarded profiles filled in with guesses.
 DETAILED_LEVEL_COMPLEXITY = 4
 DETAILED_LEVEL_COVERAGE = 0.3
+# Opinion makers are only credited with what they have said in public, never with the programme of
+# a party, so they answer fewer of those matters. Their ranking is apart: nobody else is affected.
+OPINION_DETAILED_LEVEL_COVERAGE = 0.2
 
 # Internal method references are documented in the repository, but they are not
 # documentary sources and never reach the public interface.
@@ -35,10 +38,11 @@ INTERNAL_SOURCE_IDS = {
 }
 
 
-def minimum_coverage(level: dict[str, Any]) -> float:
+def minimum_coverage(level: dict[str, Any], category: str) -> float:
     """Share of the visitor's answers that a profile must also answer to get an affinity."""
-    detailed = level.get("complexity") == DETAILED_LEVEL_COMPLEXITY
-    return DETAILED_LEVEL_COVERAGE if detailed else MINIMUM_COVERAGE
+    if level.get("complexity") != DETAILED_LEVEL_COMPLEXITY:
+        return MINIMUM_COVERAGE
+    return OPINION_DETAILED_LEVEL_COVERAGE if category == "opinion" else DETAILED_LEVEL_COVERAGE
 
 
 def includes_context_comparison(level: dict[str, Any] | None) -> bool:
@@ -363,8 +367,12 @@ def compare_profile(
         for position in profile.positions
         if position.status == "numeric" and position.value is not None
     )
+    category = content.entities[profile.entity_uuid]["entity_type"]
     eligible = (
-        defined and minimum > 0 and len(compared) >= minimum and coverage >= minimum_coverage(level)
+        defined
+        and minimum > 0
+        and len(compared) >= minimum
+        and coverage >= minimum_coverage(level, category)
     )
     unavailable_reason = (
         None
@@ -436,7 +444,9 @@ class LevelRanking:
         self.content = content
         self.language = language
         self.minimum = level["minimum_axes"]
-        self.minimum_coverage = minimum_coverage(level)
+        self.minimum_coverage = {
+            category: minimum_coverage(level, category) for category in CATEGORIES
+        }
         self.answers: list[tuple[str, int, int, int]] = []
         for uuid in sorted(active):
             mine = source.get(uuid)
@@ -479,7 +489,8 @@ class LevelRanking:
             accepted = tolerance if tolerance < distance else distance
             scores.append(ROUNDED_AFFINITIES[2 * distance - accepted])
         coverage = len(scores) / len(answers)
-        if len(scores) < self.minimum or coverage < self.minimum_coverage:
+        required = self.minimum_coverage[entity["entity_type"]]
+        if len(scores) < self.minimum or coverage < required:
             return None
 
         modifier = AffinityCalculator.context_modifier(

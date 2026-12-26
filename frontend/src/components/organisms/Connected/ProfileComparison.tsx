@@ -122,7 +122,7 @@ export function ProfileComparison({ uuid, level }: { uuid: string; level?: strin
       const eligible =
         compared.length >= Math.min(3, items.length) &&
         answered.length > 0 &&
-        compared.length / answered.length >= minimumCoverage(activeLevel?.complexity);
+        compared.length / answered.length >= minimumCoverage(activeLevel?.complexity, entity.entity_type);
       return [section.uuid, eligible ? compared.reduce((sum, row) => sum + row.affinity!, 0) / compared.length : null];
     }),
   );

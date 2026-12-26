@@ -9,6 +9,8 @@ el comparador, y un columnista nunca compite con un político.
 - Opina en público sobre política, economía o sociedad, con obra reciente y accesible.
 - Su relevancia consta en dos fuentes distintas de la propia persona.
 - No ocupa un cargo político ni dirige un partido. Si lo ocupa después, pasa a `figura`.
+- Quien ha sido candidato, ha tenido un cargo político o ha dirigido un partido o un movimiento
+  político es `figura`, aunque hoy se dedique a opinar.
 - No ha llamado a la violencia ni ha sido condenada por ello.
 - Cada tanda se reparte entre corrientes políticas y escuelas económicas. El equilibrio se mide antes
   de escribir las fichas, no después.
@@ -31,7 +33,9 @@ propia persona la ha declarado en público con claridad.
 | Solo ha opinado a fondo de economía | Completa | Temático, en "Afinidades temáticas" |
 | No ha declarado una orientación | Solo lectura | Ninguno |
 
-Se aplican los mismos mínimos que al resto: 70 % en los tres primeros niveles y 30 % en el cuarto.
+Se pide el 70 % en los tres primeros niveles, como al resto, y el 20 % en el cuarto, donde las demás
+categorías necesitan el 30 %. Aquí solo cuenta lo que la persona ha dicho y nunca el programa de un
+partido, así que casi nadie llega al 30 %. Como tienen lista propia, no adelantan a nadie de otra.
 Los perfiles temáticos se agrupan por categoría y solo se ordenan entre sí si tienen el mismo ámbito.
 
 ## Correcciones

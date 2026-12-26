@@ -421,6 +421,27 @@ class ConnectedDiscoveryTests(unittest.TestCase):
         self.content.profiles["figura"]["positions"].pop()
         self.assertEqual(discover(self.content, self.answers, "es")["categories"]["figura"], [])
 
+    def test_opinion_makers_need_twenty_percent_in_the_last_level_only(self):
+        for i in range(10, 20):
+            self.content.axes[f"a{i}"] = {**self.content.axes["a0"], "name_es": f"Eje {i}"}
+            self.answers[f"a{i}"] = self.answers["a0"]
+        for complexity, known, eligible in ((4, 4, True), (4, 3, False), (3, 13, False)):
+            self.content.complexities["high"]["complexity"] = complexity
+            stances = {f"a{i}": 50 for i in range(known)}
+            self.content.profiles["opinion"] = profile("opinion", "opinion", stances)
+            self.content.profiles["figura"] = profile("figura", "figura", stances)
+            result = discover(self.content, self.answers, "es")
+            self.assertEqual(bool(result["categories"]["opinion"]), eligible)
+            self.assertEqual(result["categories"]["figura"], [])
+            comparison = compare_profile(
+                self.content,
+                self.answers,
+                Profile.model_validate(self.content.profiles["opinion"]),
+                self.content.complexities["high"],
+                "es",
+            )
+            self.assertEqual(comparison["eligible"], eligible)
+
     def test_the_last_level_accepts_thirty_percent_coverage(self):
         self.content.complexities["high"]["complexity"] = 4
         for known, eligible in ((3, True), (2, False)):
