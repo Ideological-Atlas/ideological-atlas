@@ -2,6 +2,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { JsonLd } from '@/components/atoms/JsonLd';
 import { Link } from '@/components/atoms/SmartLink';
 import { button } from '@/components/atoms/button-variants';
+import { AnswersLink } from '@/components/molecules/AnswersLink';
 import { COMPARISONS } from '@/lib/comparisons';
 import { toLocale } from '@/lib/seo';
 
@@ -33,12 +34,8 @@ export function PoliticalTestView() {
         <h1 className="text-4xl leading-[1.08] font-black tracking-tight text-balance md:text-6xl">{t('title')}</h1>
         <p className="text-muted-foreground mt-6 text-lg leading-relaxed md:text-xl">{t('intro')}</p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link href={`/${locale}/test`} className={button({ size: 'lg' })}>
-            {t('start')}
-          </Link>
-          <Link href={`/${locale}/atlas`} className={button({ variant: 'outline', size: 'lg' })}>
-            {t('full')}
-          </Link>
+          <AnswersLink to="affinities" label={t('start')} className={button({ size: 'lg' })} />
+          <AnswersLink to="atlas" label={t('full')} className={button({ variant: 'outline', size: 'lg' })} />
         </div>
       </header>
 

@@ -71,6 +71,7 @@ export default async function EntityPage({ params }: Params) {
     getTranslations('Compare'),
   ]);
   const comparisons = comparisonsOf(entity.uuid);
+  const profile = data.profiles.find(({ scope }) => scope !== 'thematic') ?? data.profiles[0];
   return (
     <div className="mx-auto w-full max-w-3xl px-5 py-8 md:py-10">
       <TrackView name="entity_viewed" />
@@ -79,11 +80,16 @@ export default async function EntityPage({ params }: Params) {
         items={[{ label: tConnected('encyclopedia'), href: `/${locale}/encyclopedia` }, { label: entity.name }]}
       />
       <EntityArticle data={data}>
-        {data.profiles.length > 0 && (
+        {profile && (
           <TestInvitation
             title={t('compare_with_you', { name: entity.name })}
             text={t('compare_with_you_text')}
             label={t('compare_with_you_button')}
+            comparable={{
+              href: `/${locale}/profiles/${profile.uuid}`,
+              text: t('compare_with_you_answered_text'),
+              label: t('compare_with_you_answered_button'),
+            }}
           />
         )}
         {comparisons.length > 0 && (

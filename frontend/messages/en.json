@@ -204,7 +204,9 @@
     "show_all": "Show All",
     "load_failed": "Could not load the data.",
     "retry": "Retry",
-    "breadcrumb": "Breadcrumb"
+    "breadcrumb": "Breadcrumb",
+    "my_affinities": "See my affinities",
+    "my_atlas": "My Atlas"
   },
   "Navigation": {
     "home": "Home",
@@ -277,7 +279,10 @@
     "title": "Start with your own answers",
     "text": "Complete the Atlas at your own pace, then come back to explore your affinities.",
     "button": "Take the test",
-    "secondary": "How the test works"
+    "secondary": "How the test works",
+    "answered_title": "Your answers are ready",
+    "answered_text": "See who you agree with most, and come back to your answers whenever you change your mind.",
+    "answered_secondary": "Review my answers"
   },
   "Auth": {
     "login_title": "Sign In",
@@ -990,7 +995,9 @@
     "compare_with_you": "Do you agree with {name}?",
     "compare_with_you_text": "Take the quick test and check your affinity, question by question.",
     "compare_with_you_button": "Take the test",
-    "comparisons_of": "Comparisons with {name}"
+    "comparisons_of": "Comparisons with {name}",
+    "compare_with_you_answered_text": "You already have answers to compare. Check your affinity, question by question.",
+    "compare_with_you_answered_button": "See my affinity"
   },
   "Compare": {
     "title": "Political comparisons",
@@ -1019,7 +1026,9 @@
     "group_regimenes": "Historical regimes",
     "you_title": "Who are you closest to?",
     "you_text": "Answer a few questions and compare your positions with every entity in the catalogue.",
-    "you_button": "Take the quick test"
+    "you_button": "Take the quick test",
+    "you_answered_text": "Your answers can already be compared with every entity in the catalogue.",
+    "you_answered_button": "See my affinities"
   },
   "PoliticalTest": {
     "seo_title": "Free political test: find your ideology",
@@ -1132,7 +1141,8 @@
     "deepen": "Go deeper in the atlas",
     "share": "Share my result",
     "ranking": "See the full ranking",
-    "save": "Save to an account"
+    "save": "Save to an account",
+    "caveat_complete": "You have answered the whole Atlas. An affinity does not assign you an ideology or mean you support anyone."
   },
   "Admin": {
     "title": "Admin panel",

@@ -204,7 +204,9 @@
     "show_all": "Mostrar todo",
     "load_failed": "No se han podido cargar los datos.",
     "retry": "Reintentar",
-    "breadcrumb": "Ruta de navegación"
+    "breadcrumb": "Ruta de navegación",
+    "my_affinities": "Ver mis afinidades",
+    "my_atlas": "Mi Atlas"
   },
   "Navigation": {
     "home": "Inicio",
@@ -277,7 +279,10 @@
     "title": "Empieza por tus propias respuestas",
     "text": "Completa el Atlas a tu ritmo y vuelve después para explorar tus afinidades.",
     "button": "Hacer el test",
-    "secondary": "Cómo funciona el test"
+    "secondary": "Cómo funciona el test",
+    "answered_title": "Tus respuestas ya están listas",
+    "answered_text": "Mira con quién coincides más y vuelve a tus respuestas cuando cambies de opinión.",
+    "answered_secondary": "Revisar mis respuestas"
   },
   "Auth": {
     "login_title": "Iniciar Sesión",
@@ -990,7 +995,9 @@
     "compare_with_you": "¿Coincides con {name}?",
     "compare_with_you_text": "Responde el test rápido y comprueba tu afinidad, pregunta por pregunta.",
     "compare_with_you_button": "Hacer el test",
-    "comparisons_of": "Comparaciones con {name}"
+    "comparisons_of": "Comparaciones con {name}",
+    "compare_with_you_answered_text": "Ya tienes respuestas para comparar. Comprueba tu afinidad, pregunta por pregunta.",
+    "compare_with_you_answered_button": "Ver mi afinidad"
   },
   "Compare": {
     "title": "Comparaciones políticas",
@@ -1019,7 +1026,9 @@
     "group_regimenes": "Regímenes históricos",
     "you_title": "¿Y tú, a quién te acercas más?",
     "you_text": "Responde unas pocas preguntas y compara tus posiciones con todas las entidades del catálogo.",
-    "you_button": "Hacer el test rápido"
+    "you_button": "Hacer el test rápido",
+    "you_answered_text": "Tus respuestas ya se pueden comparar con todas las entidades del catálogo.",
+    "you_answered_button": "Ver mis afinidades"
   },
   "PoliticalTest": {
     "seo_title": "Test político gratis: descubre tu ideología",
@@ -1132,7 +1141,8 @@
     "deepen": "Profundizar en el atlas",
     "share": "Compartir mi resultado",
     "ranking": "Ver la clasificación completa",
-    "save": "Guardar en una cuenta"
+    "save": "Guardar en una cuenta",
+    "caveat_complete": "Has respondido todo el Atlas. Una afinidad no te asigna una ideología ni supone apoyar a nadie."
   },
   "Admin": {
     "title": "Panel de administración",

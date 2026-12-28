@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
 import { button } from '@/components/atoms/button-variants';
+import { AnswersLink } from '@/components/molecules/AnswersLink';
 import { MagneticBackground } from '@/components/molecules/MagneticBackground';
 
 const atlasBranches = [
@@ -36,9 +37,7 @@ export function FeaturesHero() {
           <p className="text-muted-foreground mt-7 max-w-xl text-lg leading-8 md:text-xl">{t('hero_subtitle')}</p>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <Link href={`/${locale}/atlas`} className={button({ size: 'lg' })}>
-              {t('hero_primary_cta')}
-            </Link>
+            <AnswersLink to="atlas" label={t('hero_primary_cta')} className={button({ size: 'lg' })} />
             <Link href={`/${locale}/encyclopedia`} className={button({ variant: 'outline', size: 'lg' })}>
               {t('hero_secondary_cta')}
             </Link>

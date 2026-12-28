@@ -4,6 +4,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { motion } from 'framer-motion';
 import { button } from '@/components/atoms/button-variants';
 import { Link } from '@/components/atoms/SmartLink';
+import { AnswersLink } from '@/components/molecules/AnswersLink';
 import { MagneticBackground } from '@/components/molecules/MagneticBackground';
 import { SectionHeader } from '@/components/molecules/SectionHeader';
 import { InteractiveAtlas } from '@/components/organisms/InteractiveAtlas/InteractiveAtlas';
@@ -37,18 +38,16 @@ export function Hero() {
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start"
               >
-                <Link
-                  href={`/${locale}/test`}
+                <AnswersLink
+                  to="affinities"
+                  label={t('primary_cta')}
                   className={button({ size: 'lg', className: 'shadow-primary/20 w-full px-6 shadow-lg sm:w-auto' })}
-                >
-                  {t('primary_cta')}
-                </Link>
-                <Link
-                  href={`/${locale}/atlas`}
+                />
+                <AnswersLink
+                  to="atlas"
+                  label={t('secondary_cta')}
                   className={button({ variant: 'outline', size: 'lg', className: 'w-full px-6 sm:w-auto' })}
-                >
-                  {t('secondary_cta')}
-                </Link>
+                />
               </motion.div>
               <Link
                 href={`/${locale}/encyclopedia`}

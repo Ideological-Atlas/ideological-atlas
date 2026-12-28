@@ -6,6 +6,7 @@ import { button } from '../atoms/button-variants';
 import { ThemeSwitch } from '../atoms/ThemeSwitch';
 import { LanguageSwitcher } from '../molecules/LanguageSwitcher';
 import { UserMenu } from '../molecules/UserMenu';
+import { AnswersLink } from '@/components/molecules/AnswersLink';
 import { Link } from '@/components/atoms/SmartLink';
 import Image from 'next/image';
 import { clsx } from 'clsx';
@@ -117,9 +118,11 @@ export function Header() {
             })}
           </nav>
           <div className="flex items-center gap-2">
-            <Link href={`/${locale}/atlas`} className={button({ variant: 'primary', className: 'max-w-[480px]' })}>
-              {tCommon('get_started')}
-            </Link>
+            <AnswersLink
+              to="atlas"
+              label={tCommon('get_started')}
+              className={button({ variant: 'primary', className: 'max-w-[480px]' })}
+            />
 
             {mounted && isAuthenticated ? (
               <UserMenu user={user} onLogout={handleLogout} />
@@ -200,6 +203,11 @@ export function Header() {
               </div>
               {mounted && isAuthenticated ? (
                 <div className="flex flex-col gap-4">
+                  <AnswersLink
+                    to="atlas"
+                    label={tCommon('get_started')}
+                    className={button({ variant: 'primary', size: 'lg', className: 'w-full shadow-lg' })}
+                  />
                   <Link
                     href={`/${locale}/profile`}
                     className={button({ variant: 'secondary', className: 'w-full justify-start gap-2' })}
@@ -235,12 +243,11 @@ export function Header() {
                   >
                     {tCommon('sign_in')}
                   </Link>
-                  <Link
-                    href={`/${locale}/atlas`}
+                  <AnswersLink
+                    to="atlas"
+                    label={tCommon('get_started')}
                     className={button({ variant: 'primary', size: 'lg', className: 'w-full shadow-lg' })}
-                  >
-                    {tCommon('get_started')}
-                  </Link>
+                  />
                 </div>
               )}
             </motion.div>

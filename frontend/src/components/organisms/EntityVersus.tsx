@@ -133,7 +133,16 @@ export function EntityVersus({ comparison, data }: { comparison: CuratedComparis
       <AxisList title={t('agreements')} axes={data.agreements} a={a} b={b} />
       <p className="text-muted-foreground mt-6 text-sm">{t('scale')}</p>
       <div className="mt-12">
-        <TestInvitation title={t('you_title')} text={t('you_text')} label={t('you_button')} />
+        <TestInvitation
+          title={t('you_title')}
+          text={t('you_text')}
+          label={t('you_button')}
+          comparable={{
+            href: `/${locale}/atlas/discovery`,
+            text: t('you_answered_text'),
+            label: t('you_answered_button'),
+          }}
+        />
       </div>
       <nav aria-labelledby="other-comparisons" className="mt-12">
         <h2 id="other-comparisons" className="mb-4 text-xl font-bold">

@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useLocale, useTranslations } from 'next-intl';
-import { Link } from '@/components/atoms/SmartLink';
+import { useTranslations } from 'next-intl';
+import { AnswersLink } from '@/components/molecules/AnswersLink';
 import { AnswersSyncNotice } from '@/components/molecules/AnswersSyncNotice';
 import { CompareInvite } from '@/components/molecules/CompareInvite';
 import { LoadError } from '@/components/molecules/LoadError';
@@ -29,7 +29,6 @@ export function PublicAtlasView({ uuid }: PublicAtlasViewProps) {
   const t = useTranslations('Atlas');
   const tShare = useTranslations('Share');
   const tConnected = useTranslations('Connected');
-  const locale = useLocale();
   const { state, loading, failure, retry, actions } = usePublicAtlasController(uuid, t('context_section'));
   const { isAuthenticated, user: authUser } = useAuthStore();
 
@@ -43,12 +42,11 @@ export function PublicAtlasView({ uuid }: PublicAtlasViewProps) {
     return (
       <div className="mx-auto flex max-w-lg flex-col items-center gap-6 px-4 py-16 text-center">
         <StatusMessage icon="link_off" title={tShare('not_found_title')} description={tShare('not_found_help')} />
-        <Link
-          href={`/${locale}/test`}
+        <AnswersLink
+          to="affinities"
+          label={tConnected('quick_test')}
           className="bg-primary text-primary-foreground hover:bg-primary-hover rounded-lg px-6 py-3 font-bold"
-        >
-          {tConnected('quick_test')}
-        </Link>
+        />
       </div>
     );
   if (failure || structureError)

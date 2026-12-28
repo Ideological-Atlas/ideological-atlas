@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
+import { AnswersLink } from '@/components/molecules/AnswersLink';
 
 const JOURNEY_STEPS = [
   { id: 'respond', icon: 'tune' },
@@ -23,15 +24,15 @@ export function Features() {
             <p className="text-muted-foreground mt-6 max-w-lg text-lg leading-relaxed">{t('subtitle')}</p>
 
             <div className="mt-5 flex flex-wrap items-center gap-x-6">
-              <Link
-                href={`/${locale}/atlas`}
+              <AnswersLink
+                to="atlas"
+                label={t('start_link')}
                 className="text-primary hover:text-primary-hover focus-visible:outline-primary inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-bold whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-4"
               >
-                {t('start_link')}
                 <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                   arrow_forward
                 </span>
-              </Link>
+              </AnswersLink>
               <Link
                 href={`/${locale}/encyclopedia`}
                 className="text-muted-foreground hover:text-foreground focus-visible:outline-primary inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-4"

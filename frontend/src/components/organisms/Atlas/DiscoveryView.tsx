@@ -109,10 +109,10 @@ export function DiscoveryView() {
                 <h2 className="text-xl font-bold">{t('start_title')}</h2>
                 <p className="text-muted-foreground my-3">{t('start_description')}</p>
                 <Link
-                  href={`/${locale}/test`}
+                  href={`/${locale}${answered ? '/atlas' : '/test'}`}
                   className="bg-primary text-primary-foreground inline-flex rounded-lg px-5 py-3 font-semibold"
                 >
-                  {t('quick_test')}
+                  {t(answered ? 'answer' : 'quick_test')}
                 </Link>
               </div>
             )}
