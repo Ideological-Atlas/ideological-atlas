@@ -59,8 +59,7 @@ export function Header() {
   }, []);
 
   const handleLogout = () => {
-    logout();
-    resetAtlas();
+    void logout().finally(resetAtlas);
     router.refresh();
     router.replace(`/${locale}`);
   };

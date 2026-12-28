@@ -2,8 +2,7 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/components/atoms/SmartLink';
-import { isNumericAnswer, MINIMUM_ANSWERS } from '@/lib/domain/comparison-minimum';
-import { useAtlasStore } from '@/store/useAtlasStore';
+import { useAnswerStage } from '@/hooks/features/useAnswerStage';
 import { useStoreHydrated } from '@/hooks/features/useComparisonSource';
 
 /** Asks whoever opens a shared result to answer too, unless they already have enough to compare. */
@@ -11,8 +10,8 @@ export function CompareInvite({ uuid, username }: { uuid: string; username?: str
   const t = useTranslations('Share');
   const locale = useLocale();
   const hydrated = useStoreHydrated();
-  const answered = useAtlasStore(s => Object.values(s.answers).filter(isNumericAnswer).length);
-  if (!hydrated || answered >= MINIMUM_ANSWERS) return null;
+  const stage = useAnswerStage();
+  if (!hydrated || stage === 'comparable') return null;
 
   return (
     <section
