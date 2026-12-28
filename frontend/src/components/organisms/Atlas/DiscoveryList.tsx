@@ -102,7 +102,7 @@ export function DiscoveryList({ data }: { data: DiscoveryAffinityResponse }) {
           );
         })}
       </div>
-      <section id="category-ranking" className="scroll-mt-24 space-y-5">
+      <section id="category-ranking" className="scroll-mt-2 space-y-5">
         <h2 className="text-2xl font-bold">{t('rankings')}</h2>
         <div role="group" aria-label={t('categories')} className="flex flex-wrap gap-2">
           {DISCOVERY_CATEGORIES.map(category => (

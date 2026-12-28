@@ -148,7 +148,7 @@ export function ProfileComparison({ uuid, level }: { uuid: string; level?: strin
         />
         {controller.error && <LoadError onRetry={controller.retry} />}
         {(controller.saveError || context.error) && (
-          <p role="alert" className="text-destructive text-sm">
+          <p role="alert" className="text-danger text-sm">
             {t('save_failed')}
           </p>
         )}

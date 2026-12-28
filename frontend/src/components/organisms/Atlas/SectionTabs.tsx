@@ -8,6 +8,7 @@ import { Portal } from '@/components/atoms/Portal';
 import type { IdeologySection } from '@/lib/client/models/IdeologySection';
 import { getAffinityBadgeStyles } from '@/lib/affinity-utils';
 import { useTranslations } from 'next-intl';
+import { useKeepInSight } from '@/hooks/useKeepInSight';
 
 interface SectionTabsProps {
   sections: IdeologySection[];
@@ -32,6 +33,7 @@ interface SectionTabProps {
 function SectionTab({ section, isSelected, onSelect, affinity, variant, index, progress }: SectionTabProps) {
   const [showTooltip, setShowTooltip] = useState(false);
   const tCommon = useTranslations('Common');
+  const t = useTranslations('Atlas');
   const isOther = variant === 'other';
 
   const hasAffinity = affinity !== undefined && affinity !== null;
@@ -43,13 +45,18 @@ function SectionTab({ section, isSelected, onSelect, affinity, variant, index, p
   return (
     <div
       id={isContext ? 'atlas-section-tab-context' : `atlas-section-tab-${index}`}
+      data-selected={isSelected}
       className={clsx(
-        'group relative flex items-center gap-2 px-4 py-3 text-sm font-medium transition-colors',
+        'group relative flex shrink-0 items-center gap-2 px-4 py-3 text-sm font-medium whitespace-nowrap transition-colors',
         isSelected ? (isOther ? 'text-other-user' : 'text-primary') : 'text-muted-foreground hover:text-foreground',
         showTooltip ? 'z-50' : 'z-0',
       )}
     >
-      <button onClick={onSelect} className="flex items-center gap-2 focus:outline-none">
+      <button
+        onClick={onSelect}
+        aria-current={isSelected ? 'true' : undefined}
+        className="flex items-center gap-2 rounded-sm"
+      >
         <span>{section.name}</span>
         {progress !== undefined &&
           !isContext &&
@@ -73,8 +80,11 @@ function SectionTab({ section, isSelected, onSelect, affinity, variant, index, p
               e.stopPropagation();
               setShowTooltip(!showTooltip);
             }}
+            aria-label={`${tCommon('info')}: ${section.name}`}
+            aria-expanded={showTooltip}
             className={clsx(
-              'flex h-4 w-4 cursor-help items-center justify-center rounded-full border text-[9px] font-bold transition-all',
+              // The circle is small, the area that answers to a finger is not.
+              "relative flex h-4 w-4 cursor-help items-center justify-center rounded-full border text-[9px] font-bold transition-all before:absolute before:-inset-y-3.5 before:-right-3 before:-left-1.5 before:content-['']",
               isSelected
                 ? 'border-current opacity-60 hover:opacity-100'
                 : 'border-muted-foreground text-muted-foreground hover:border-foreground hover:text-foreground',
@@ -117,7 +127,8 @@ function SectionTab({ section, isSelected, onSelect, affinity, variant, index, p
                           e.stopPropagation();
                           setShowTooltip(false);
                         }}
-                        className="text-muted-foreground hover:text-foreground p-1"
+                        aria-label={t('close_modal')}
+                        className="text-muted-foreground hover:text-foreground -m-2 flex size-11 items-center justify-center"
                       >
                         <span className="material-symbols-outlined text-lg">close</span>
                       </button>
@@ -167,6 +178,8 @@ export function SectionTabs({
   variant = 'default',
   sectionProgressMap = {},
 }: SectionTabsProps) {
+  const row = useKeepInSight<HTMLDivElement>(selectedId);
+
   if (isLoading) {
     return (
       <div className="flex gap-4">
@@ -178,7 +191,11 @@ export function SectionTabs({
   }
 
   return (
-    <div className="border-border flex flex-wrap gap-2 border-b">
+    // One row to swipe on a phone, however many sections the level has; they wrap where there is room.
+    <div
+      ref={row}
+      className="border-border scroll-row flex gap-2 overflow-x-auto border-b md:flex-wrap md:overflow-visible"
+    >
       {sections.map((sec, index) => {
         let affinity: number | null | undefined = undefined;
         if (affinityMap) {

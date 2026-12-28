@@ -87,7 +87,7 @@ export function EntityCardActions({
   return (
     <nav
       aria-label={t('quick_actions')}
-      className="border-border relative z-10 mt-auto grid gap-2 border-t p-4 sm:grid-cols-2"
+      className="border-border relative z-10 mt-auto grid grid-cols-2 gap-2 border-t p-4"
     >
       <Link
         href={entityHref(locale, entity)}

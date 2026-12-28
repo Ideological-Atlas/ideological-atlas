@@ -60,7 +60,7 @@ export function IncompleteLevelModal({
           <Button
             variant="ghost"
             onClick={onContinue}
-            className="text-muted-foreground hover:text-destructive order-2 sm:order-1 sm:flex-1"
+            className="text-muted-foreground hover:text-danger order-2 sm:order-1 sm:flex-1"
           >
             {t('incomplete_modal_continue')}
           </Button>

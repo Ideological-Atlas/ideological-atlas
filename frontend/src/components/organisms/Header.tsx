@@ -39,13 +39,10 @@ export function Header() {
   }, [pathname]);
 
   useEffect(() => {
-    if (isMobileMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'unset';
-    }
+    // An empty value gives the body back its own classes when the menu closes.
+    document.body.style.overflow = isMobileMenuOpen ? 'hidden' : '';
     return () => {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = '';
     };
   }, [isMobileMenuOpen]);
 
@@ -150,7 +147,7 @@ export function Header() {
             className="bg-background fixed inset-x-0 top-[73px] z-40 flex h-[calc(100dvh-73px)] flex-col xl:hidden"
           >
             <nav aria-label={t('main')} className="flex-1 overflow-y-auto px-6 py-6">
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-2">
                 {navLinks.map(({ key, href }, i) => {
                   const isActive =
                     href !== '#' && (href === `/${locale}` ? pathname === href : pathname.startsWith(href));
@@ -165,7 +162,7 @@ export function Header() {
                         href={href}
                         onClick={() => setIsMobileMenuOpen(false)}
                         className={clsx(
-                          'block text-2xl font-bold transition-colors',
+                          'flex min-h-13 items-center text-2xl font-bold transition-colors',
                           isActive ? 'text-primary' : 'text-foreground',
                         )}
                       >

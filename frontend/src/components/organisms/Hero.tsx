@@ -35,24 +35,24 @@ export function Hero() {
                 initial={false}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className="flex flex-wrap justify-center gap-3 lg:justify-start"
+                className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start"
               >
                 <Link
                   href={`/${locale}/test`}
-                  className={button({ size: 'lg', className: 'shadow-primary/20 px-6 shadow-lg' })}
+                  className={button({ size: 'lg', className: 'shadow-primary/20 w-full px-6 shadow-lg sm:w-auto' })}
                 >
                   {t('primary_cta')}
                 </Link>
                 <Link
                   href={`/${locale}/atlas`}
-                  className={button({ variant: 'outline', size: 'lg', className: 'px-6' })}
+                  className={button({ variant: 'outline', size: 'lg', className: 'w-full px-6 sm:w-auto' })}
                 >
                   {t('secondary_cta')}
                 </Link>
               </motion.div>
               <Link
                 href={`/${locale}/encyclopedia`}
-                className="text-primary rounded-sm text-sm font-semibold underline-offset-4 hover:underline"
+                className="text-primary -my-3 inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline-offset-4 hover:underline"
               >
                 {t('encyclopedia_link')}
               </Link>

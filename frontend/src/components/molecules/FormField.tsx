@@ -24,7 +24,7 @@ export const FormField = forwardRef<HTMLInputElement, FormFieldProps>(
           {...props}
         />
         {error && (
-          <p id={`${id}-error`} className="text-destructive mt-1 text-xs">
+          <p id={`${id}-error`} className="text-danger mt-1 text-xs">
             {error}
           </p>
         )}

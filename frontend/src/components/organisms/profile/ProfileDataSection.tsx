@@ -110,7 +110,7 @@ export function ProfileDataSection({ user }: { user: Me }) {
   };
 
   return (
-    <section id="data" className="bg-card border-border scroll-mt-28 rounded-2xl border p-6 shadow-sm md:p-8">
+    <section id="data" className="bg-card border-border scroll-mt-6 rounded-2xl border p-6 shadow-sm md:p-8">
       <div className="border-border mb-6 border-b pb-4">
         <h2 className="text-foreground text-xl font-bold">{t('data_title')}</h2>
         <p className="text-muted-foreground mt-1 text-sm">{t('data_desc')}</p>
@@ -125,7 +125,7 @@ export function ProfileDataSection({ user }: { user: Me }) {
             {t('export_action')}
           </Button>
         </div>
-        <div className="border-destructive/40 flex flex-col gap-4 rounded-xl border p-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="border-danger/40 flex flex-col gap-4 rounded-xl border p-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h3 className="font-bold">{t('delete_title')}</h3>
             <p className="text-muted-foreground text-sm">{t('delete_help')}</p>

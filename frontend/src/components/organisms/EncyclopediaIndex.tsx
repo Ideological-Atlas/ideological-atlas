@@ -36,10 +36,14 @@ export function EncyclopediaIndex({ entities }: { entities: IndexEntry[] }) {
         </p>
       </header>
       {groups.length > 0 && (
-        <nav aria-label={t('index_letters')} className="mt-6">
-          <ul className="flex flex-wrap gap-1">
+        // On a phone the list is very long: the letters stay at hand under the header, in a row to swipe.
+        <nav
+          aria-label={t('index_letters')}
+          className="bg-background/95 border-border sticky top-[76px] z-30 -mx-5 mt-6 border-b px-5 py-2 backdrop-blur md:static md:mx-0 md:border-0 md:bg-transparent md:p-0 md:backdrop-blur-none"
+        >
+          <ul className="scroll-row flex gap-1 overflow-x-auto md:flex-wrap md:overflow-visible">
             {groups.map(([letter]) => (
-              <li key={letter}>
+              <li key={letter} className="shrink-0">
                 <a
                   href={`#letter-${letter}`}
                   className="border-border hover:border-primary hover:text-primary inline-flex size-11 items-center justify-center rounded-lg border font-bold transition-colors"
@@ -52,7 +56,7 @@ export function EncyclopediaIndex({ entities }: { entities: IndexEntry[] }) {
         </nav>
       )}
       {groups.map(([letter, entries]) => (
-        <section key={letter} id={`letter-${letter}`} className="mt-10 scroll-mt-24">
+        <section key={letter} id={`letter-${letter}`} className="mt-10 scroll-mt-18 md:scroll-mt-2">
           <h2 className="border-border mb-2 border-b pb-2 text-2xl font-black">{letter}</h2>
           <ul className="gap-x-8 sm:columns-2 lg:columns-3">
             {entries.map(entity => (

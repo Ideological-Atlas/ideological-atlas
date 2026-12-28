@@ -22,10 +22,10 @@ export function Features() {
             </h2>
             <p className="text-muted-foreground mt-6 max-w-lg text-lg leading-relaxed">{t('subtitle')}</p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <div className="mt-5 flex flex-wrap items-center gap-x-6">
               <Link
                 href={`/${locale}/atlas`}
-                className="text-primary hover:text-primary-hover focus-visible:outline-primary inline-flex items-center gap-2 rounded-sm text-sm font-bold whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-4"
+                className="text-primary hover:text-primary-hover focus-visible:outline-primary inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-bold whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-4"
               >
                 {t('start_link')}
                 <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
@@ -34,7 +34,7 @@ export function Features() {
               </Link>
               <Link
                 href={`/${locale}/encyclopedia`}
-                className="text-muted-foreground hover:text-foreground focus-visible:outline-primary inline-flex items-center gap-2 rounded-sm text-sm font-semibold whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-4"
+                className="text-muted-foreground hover:text-foreground focus-visible:outline-primary inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-4"
               >
                 {t('explore_link')}
               </Link>

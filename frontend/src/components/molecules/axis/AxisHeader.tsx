@@ -91,7 +91,7 @@ export function AxisHeader({
                 onKeyDown={e => {
                   if (e.key === 'Escape') setShowDescription(false);
                 }}
-                className="text-muted-foreground hover:text-foreground hover:bg-secondary flex h-5 w-5 cursor-help items-center justify-center rounded-full border border-current text-[10px] font-bold transition-colors"
+                className="text-muted-foreground hover:text-foreground hover:bg-secondary relative flex h-5 w-5 cursor-help items-center justify-center rounded-full border border-current text-[10px] font-bold transition-colors before:absolute before:-inset-3 before:content-['']"
                 onClick={e => {
                   e.stopPropagation();
                   setShowDescription(!showDescription);
@@ -132,9 +132,11 @@ export function AxisHeader({
                               e.stopPropagation();
                               setShowDescription(false);
                             }}
-                            className="text-muted-foreground hover:text-foreground"
+                            className="text-muted-foreground hover:text-foreground -m-2.5 flex size-11 items-center justify-center"
                           >
-                            <span className="material-symbols-outlined">close</span>
+                            <span aria-hidden="true" className="material-symbols-outlined">
+                              close
+                            </span>
                           </button>
                         </div>
                         <p className="text-base leading-relaxed font-normal whitespace-pre-line">{axis.description}</p>

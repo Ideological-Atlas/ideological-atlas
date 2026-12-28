@@ -41,7 +41,7 @@ export function ResetPasswordForm({ token }: ResetPasswordFormProps) {
                 icon="link_off"
                 title={t('invalid_token_title')}
                 description={t('invalid_token_description')}
-                iconClassName="text-destructive"
+                iconClassName="text-danger"
               />
             </motion.div>
             <motion.div variants={itemVariants}>

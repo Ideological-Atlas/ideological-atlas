@@ -114,7 +114,7 @@ export function ProfileForm() {
 
             <section
               id="preferences"
-              className="bg-card border-border scroll-mt-28 rounded-2xl border p-6 shadow-sm md:p-8"
+              className="bg-card border-border scroll-mt-6 rounded-2xl border p-6 shadow-sm md:p-8"
             >
               <div className="border-border mb-6 border-b pb-4">
                 <h2 className="text-foreground text-xl font-bold">{t('preferences_title')}</h2>
@@ -141,10 +141,7 @@ export function ProfileForm() {
               </div>
             </section>
 
-            <section
-              id="privacy"
-              className="bg-card border-border scroll-mt-28 rounded-2xl border p-6 shadow-sm md:p-8"
-            >
+            <section id="privacy" className="bg-card border-border scroll-mt-6 rounded-2xl border p-6 shadow-sm md:p-8">
               <div className="border-border mb-6 border-b pb-4">
                 <h2 className="text-foreground text-xl font-bold">{t('privacy_title')}</h2>
                 <p className="text-muted-foreground mt-1 text-sm">{t('privacy_desc')}</p>

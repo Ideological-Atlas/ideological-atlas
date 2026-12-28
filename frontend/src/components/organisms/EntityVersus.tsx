@@ -45,7 +45,7 @@ function EntityCard({ entity, name }: { entity: CardData; name: string }) {
 function Marker({ side, value }: { side: Side; value: number }) {
   return (
     <span
-      className="ring-background absolute top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full ring-2"
+      className="ring-background border-foreground/60 absolute top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border ring-2"
       style={{ left: offset(value), backgroundColor: side.colour }}
     />
   );
@@ -83,7 +83,7 @@ function AxisList({ title, axes, a, b }: { title: string; axes: EntityComparison
                   <li key={side.name} className="flex items-baseline gap-2">
                     <span
                       aria-hidden="true"
-                      className="size-2.5 shrink-0 rounded-full"
+                      className="border-foreground/60 size-2.5 shrink-0 rounded-full border"
                       style={{ backgroundColor: side.colour }}
                     />
                     {describe(side, value, row)}

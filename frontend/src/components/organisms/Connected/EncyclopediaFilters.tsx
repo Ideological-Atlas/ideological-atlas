@@ -71,7 +71,7 @@ export function EncyclopediaFilters({
         </span>
       </button>
       <div id={panelId} className={`mt-4 space-y-4 sm:block ${expanded ? '' : 'hidden'}`}>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           <label className="min-w-0 text-sm">
             {t('type')}
             <select

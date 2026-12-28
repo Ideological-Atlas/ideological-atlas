@@ -68,7 +68,7 @@ export function ContributeView() {
 
       <section
         id="open-source"
-        className="bg-card border-border mt-8 flex scroll-mt-24 flex-col items-center gap-4 rounded-2xl border p-6 text-center md:p-8"
+        className="bg-card border-border mt-8 flex scroll-mt-2 flex-col items-center gap-4 rounded-2xl border p-6 text-center md:p-8"
       >
         <span aria-hidden="true" className="material-symbols-outlined text-primary text-4xl">
           code

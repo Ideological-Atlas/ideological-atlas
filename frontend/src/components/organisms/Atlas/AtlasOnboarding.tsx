@@ -83,7 +83,11 @@ export function AtlasOnboarding({ mode = 'atlas', autoWelcome = true }: AtlasOnb
     const button = document.getElementById('atlas-header-toggle');
     if (!button || (button.getAttribute('aria-expanded') === 'true') === (action === 'expand')) return;
     button.click();
-    setTimeout(() => driverObj.current?.refresh(), 400);
+    setTimeout(() => {
+      // The page gets shorter under the highlight: bring the button back into sight on a phone.
+      if (action === 'collapse') button.scrollIntoView({ block: 'center' });
+      driverObj.current?.refresh();
+    }, 400);
   }, []);
 
   const startTour = useCallback(() => {

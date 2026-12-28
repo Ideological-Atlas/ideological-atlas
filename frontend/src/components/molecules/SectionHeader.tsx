@@ -1,4 +1,5 @@
 import { clsx } from 'clsx';
+import { cn } from '@/lib/utils';
 
 interface SectionHeaderProps {
   title: string;
@@ -20,7 +21,7 @@ export function SectionHeader({
 }: SectionHeaderProps) {
   return (
     <div
-      className={clsx(
+      className={cn(
         'flex flex-col gap-4',
         align === 'center' ? 'items-center text-center' : 'items-start text-left',
         className,

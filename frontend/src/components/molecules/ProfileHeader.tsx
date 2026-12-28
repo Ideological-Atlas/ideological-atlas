@@ -98,8 +98,9 @@ export function ProfileHeader({ user, affinity, isPublic, createdDate }: Profile
     : 'conic-gradient(from 0deg, var(--other-user), var(--other-user-strong), var(--other-user))';
 
   return (
-    <div className="bg-card border-border sticky top-20 z-30 mb-8 flex flex-col items-start justify-between gap-6 rounded-2xl border p-6 shadow-md transition-all duration-300 md:flex-row md:items-center">
-      <div className="flex items-center gap-6">
+    // It follows the reader only where it fits in one row: on a phone it would cover a third of the screen.
+    <div className="bg-card border-border z-30 flex flex-col items-start justify-between gap-4 rounded-2xl border p-4 shadow-md transition-all duration-300 md:sticky md:top-20 md:mb-8 md:flex-row md:items-center md:gap-6 md:p-6">
+      <div className="flex items-center gap-4 md:gap-6">
         <div className="relative flex shrink-0 items-center justify-center">
           <motion.div
             animate={{ rotate: 360 }}

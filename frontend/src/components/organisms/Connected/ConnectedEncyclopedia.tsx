@@ -15,6 +15,8 @@ const SEARCH = 'input[type="search"]';
 
 /** What someone wrote in the HTML from the server before the page could listen to it. */
 function readEarlySearch() {
+  // Rendered on the server too when the page is not prepared in advance.
+  if (typeof document === 'undefined') return undefined;
   const input = document.querySelector<HTMLInputElement>(`[data-early] ${SEARCH}`);
   return input ? { text: input.value, focused: document.activeElement === input } : undefined;
 }

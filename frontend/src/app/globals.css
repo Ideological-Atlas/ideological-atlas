@@ -27,6 +27,7 @@
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-destructive-hover: var(--destructive-hover);
+  --color-danger: var(--danger);
 
   --color-warning: var(--warning);
   --color-warning-foreground: var(--warning-foreground);
@@ -85,9 +86,11 @@
     --accent: #f1f5f9;
     --accent-hover: #e2e8f0;
     --accent-foreground: #0f172a;
-    --destructive: #ef4444;
-    --destructive-hover: #dc2626;
+    --destructive: #dc2626;
+    --destructive-hover: #b91c1c;
     --destructive-foreground: #ffffff;
+    /* `destructive` fills buttons; `danger` is the same warning as text, borders and tints, readable on each theme. */
+    --danger: #dc2626;
     --warning: #f59e0b;
     --warning-foreground: #ffffff;
     --gold: #fbbf24;
@@ -156,6 +159,7 @@
     --destructive: #7f1d1d;
     --destructive-hover: #991b1b;
     --destructive-foreground: #f8fafc;
+    --danger: #f87171;
     --warning: #d97706;
     --warning-foreground: #ffffff;
     --gold: #fbbf24;
@@ -180,6 +184,11 @@
     --affinity-opposite: #dc2626;
   }
 
+  html {
+    /* Whatever is brought into sight by a link, the keyboard or the tour stays clear of the fixed header. */
+    scroll-padding-top: 5.5rem;
+  }
+
   * {
     @apply border-border;
   }
@@ -191,6 +200,16 @@
     outline: 2px solid var(--ring);
     outline-offset: 2px;
   }
+}
+
+/* Rows that scroll sideways on a phone: the next item half in sight tells there is more. */
+.scroll-row {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+.scroll-row::-webkit-scrollbar {
+  display: none;
 }
 
 .switch-track {
@@ -306,7 +325,7 @@
 }
 
 .driver-popover.driverjs-theme .driver-popover-close-btn:hover {
-  color: var(--destructive) !important;
+  color: var(--danger) !important;
 }
 
 .driver-popover.driverjs-theme .driver-popover-progress-text {

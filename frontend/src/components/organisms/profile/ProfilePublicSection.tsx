@@ -22,7 +22,7 @@ export function ProfilePublicSection({ register, errors }: ProfilePublicSectionP
   };
 
   return (
-    <section id="public-profile" className="bg-card border-border scroll-mt-28 rounded-2xl border p-6 shadow-sm md:p-8">
+    <section id="public-profile" className="bg-card border-border scroll-mt-6 rounded-2xl border p-6 shadow-sm md:p-8">
       <div className="border-border mb-6 border-b pb-4">
         <h2 className="text-foreground text-xl font-bold">{t('public_profile')}</h2>
         <p className="text-muted-foreground mt-1 text-sm">{t('public_profile_desc')}</p>
@@ -35,7 +35,7 @@ export function ProfilePublicSection({ register, errors }: ProfilePublicSectionP
             <span
               className={clsx(
                 'absolute top-1/2 left-3 -translate-y-1/2 transition-colors',
-                errors.username ? 'text-destructive' : 'text-muted-foreground group-focus-within:text-primary',
+                errors.username ? 'text-danger' : 'text-muted-foreground group-focus-within:text-primary',
               )}
             >
               @
@@ -52,7 +52,7 @@ export function ProfilePublicSection({ register, errors }: ProfilePublicSectionP
             />
           </div>
           {errors.username?.message && (
-            <p id="username-error" className="text-destructive mt-1 text-xs font-medium">
+            <p id="username-error" className="text-danger mt-1 text-xs font-medium">
               {getErrorMessage(errors.username.message)}
             </p>
           )}

@@ -29,7 +29,7 @@ export function CTA() {
             </Link>
             <Link
               href={`/${locale}${POLITICAL_TEST_PATH[toLocale(locale)]}`}
-              className="text-primary rounded-sm text-sm font-semibold underline-offset-4 hover:underline"
+              className="text-primary -my-3 inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline-offset-4 hover:underline"
             >
               {t('secondary')}
             </Link>

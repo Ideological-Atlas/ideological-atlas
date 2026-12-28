@@ -54,7 +54,7 @@ export const PasswordField = forwardRef<HTMLInputElement, PasswordFieldProps>(
           {...props}
         />
         {error && (
-          <p id={`${id}-error`} className="text-destructive text-xs">
+          <p id={`${id}-error`} className="text-danger text-xs">
             {error}
           </p>
         )}

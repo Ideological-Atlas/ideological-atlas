@@ -98,7 +98,7 @@ export function AxisCard({
       role="group"
       aria-label={axis.name}
       className={clsx(
-        'relative flex flex-col gap-6 rounded-xl border p-6 shadow-sm transition-all duration-300',
+        'relative flex flex-col gap-5 rounded-xl border p-4 shadow-sm transition-all duration-300 sm:gap-6 sm:p-6',
         !readOnly && 'hover:shadow-md',
         !customHexColor && cardStyle,
         state.isIndifferent && !otherAnswerData && !effectiveHasTarget ? 'opacity-75' : '',

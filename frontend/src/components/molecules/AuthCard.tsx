@@ -32,7 +32,11 @@ export function AuthCard({ children, className, maxWidth = 'max-w-[480px]' }: Au
       variants={containerVariants}
       initial="hidden"
       animate="visible"
-      className={clsx('bg-card border-border w-full rounded-2xl border p-8 shadow-2xl md:p-10', maxWidth, className)}
+      className={clsx(
+        'bg-card border-border w-full rounded-2xl border p-6 shadow-2xl sm:p-8 md:p-10',
+        maxWidth,
+        className,
+      )}
     >
       {children}
     </motion.div>

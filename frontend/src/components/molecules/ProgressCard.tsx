@@ -27,10 +27,16 @@ export function ProgressCard({
   const isOther = variant === 'other';
 
   return (
-    <div className={clsx('bg-card border-border flex flex-col gap-5 rounded-2xl border p-5 shadow-sm', className)}>
-      <div className="flex flex-col gap-3">
-        <div className="flex items-center justify-between">
-          <span className="text-muted-foreground text-sm font-medium">{label}</span>
+    <div
+      className={clsx(
+        'bg-card border-border flex items-center gap-4 rounded-2xl border p-4 shadow-sm',
+        'lg:flex-col lg:items-stretch lg:gap-5 lg:p-5',
+        className,
+      )}
+    >
+      <div className="flex min-w-0 flex-1 flex-col gap-2 lg:gap-3">
+        <div className="flex items-center justify-between gap-3">
+          <span className="text-muted-foreground min-w-0 text-sm font-medium">{label}</span>
           {isLoading ? (
             <span
               className={clsx(
@@ -58,16 +64,22 @@ export function ProgressCard({
       </div>
 
       {onShare && (
-        <div id="atlas-share-btn">
+        <div id="atlas-share-btn" className="shrink-0">
+          {/* Only the icon beside the bar on a phone; the name stays for whoever does not see it. */}
           <Button
             variant="outline"
-            className="border-border hover:bg-secondary w-full"
+            className="border-border hover:bg-secondary size-11 min-w-0 p-0 lg:h-10 lg:w-full lg:px-4"
             onClick={onShare}
-            isLoading={isSharing}
-            disabled={isLoading}
+            aria-busy={isSharing}
+            disabled={isLoading || isSharing}
           >
-            <span className="material-symbols-outlined mr-2 text-[18px]">share</span>
-            {t('share_button')}
+            <span
+              aria-hidden="true"
+              className={clsx('material-symbols-outlined text-[20px] lg:text-[18px]', isSharing && 'animate-spin')}
+            >
+              {isSharing ? 'progress_activity' : 'share'}
+            </span>
+            <span className="sr-only lg:not-sr-only">{t('share_button')}</span>
           </Button>
         </div>
       )}

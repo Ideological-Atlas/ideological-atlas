@@ -259,7 +259,7 @@ export function EditorialFields({
                     : 'Complete provenance, author, licence and alternative text before saving. Uploading does not publish the entry.'}
                 </span>
                 {uploadError && (
-                  <span role="alert" className="text-destructive">
+                  <span role="alert" className="text-danger">
                     {uploadError}
                   </span>
                 )}
@@ -327,11 +327,7 @@ export function EditorialFields({
                   />
                 </label>
               ))}
-              <button
-                type="button"
-                className="text-destructive text-left text-sm"
-                onClick={() => change('media', null)}
-              >
+              <button type="button" className="text-danger text-left text-sm" onClick={() => change('media', null)}>
                 {es ? 'Quitar imagen de este borrador' : 'Remove image from this draft'}
               </button>
             </div>
@@ -415,7 +411,7 @@ export function EditorialFields({
                 />
                 <button
                   type="button"
-                  className="text-destructive text-sm"
+                  className="text-danger text-sm"
                   onClick={() =>
                     change(
                       'positions',

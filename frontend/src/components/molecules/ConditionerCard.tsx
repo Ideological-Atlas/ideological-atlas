@@ -203,7 +203,7 @@ export function ConditionerCard({
     <div
       data-testid="conditioner-card"
       className={clsx(
-        'relative flex flex-col gap-6 rounded-xl border p-6 shadow-sm transition-all duration-300',
+        'relative flex flex-col gap-5 rounded-xl border p-4 shadow-sm transition-all duration-300 sm:gap-6 sm:p-6',
         !readOnly && 'hover:shadow-md',
         isAnswered ? `${activeBorder} ${activeBg}` : 'bg-card border-border',
         isDropdownOpen ? 'z-50' : 'z-0',

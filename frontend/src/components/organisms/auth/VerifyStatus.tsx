@@ -41,7 +41,7 @@ export function VerifyStatus() {
     },
     error: {
       icon: 'error',
-      iconClass: 'text-destructive',
+      iconClass: 'text-danger',
       title: t('title_error'),
       desc: t('description_error'),
     },

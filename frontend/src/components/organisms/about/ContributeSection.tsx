@@ -18,7 +18,7 @@ export function ContributeSection() {
   return (
     <section
       id="contribute"
-      className="bg-primary text-primary-foreground relative scroll-mt-24 overflow-hidden rounded-3xl px-6 py-16 text-center shadow-2xl"
+      className="bg-primary text-primary-foreground relative scroll-mt-2 overflow-hidden rounded-3xl px-6 py-16 text-center shadow-2xl"
     >
       <div
         className="absolute inset-0 opacity-10 mix-blend-soft-light"

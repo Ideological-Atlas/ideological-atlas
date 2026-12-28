@@ -45,7 +45,7 @@ export function RecordPicker({
                 <span className="min-w-0 break-words">{name}</span>
                 <button
                   type="button"
-                  className="text-destructive shrink-0 font-semibold"
+                  className="text-danger shrink-0 font-semibold"
                   aria-label={t('remove_named', { name })}
                   onClick={() => onChange(value.filter(item => item !== uuid))}
                 >

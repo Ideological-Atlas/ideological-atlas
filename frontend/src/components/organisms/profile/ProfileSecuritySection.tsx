@@ -55,7 +55,7 @@ export function ProfileSecuritySection({ user }: { user: Me }) {
   };
 
   return (
-    <section id="security" className="bg-card border-border scroll-mt-28 rounded-2xl border p-6 shadow-sm md:p-8">
+    <section id="security" className="bg-card border-border scroll-mt-6 rounded-2xl border p-6 shadow-sm md:p-8">
       <div className="border-border mb-6 border-b pb-4">
         <h2 className="text-foreground text-xl font-bold">{t('security_title')}</h2>
         <p className="text-muted-foreground mt-1 text-sm">{t('security_desc')}</p>

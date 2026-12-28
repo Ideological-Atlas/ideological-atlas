@@ -161,7 +161,7 @@ export function ResourceField({
         ))}
       {control}
       {(error || value === undefined || field.type === 'stringlist') && (
-        <p id={`${id}-note`} className={`text-xs ${error ? 'text-destructive' : 'text-muted-foreground'}`}>
+        <p id={`${id}-note`} className={`text-xs ${error ? 'text-danger' : 'text-muted-foreground'}`}>
           {error ?? t(value === undefined ? 'unknown_value' : 'one_per_line')}
         </p>
       )}

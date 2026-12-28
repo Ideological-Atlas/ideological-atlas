@@ -13,8 +13,8 @@ const inputStyles = tv({
       default: { input: 'border-transparent' },
       error: {
         input:
-          'border-destructive bg-destructive/10 text-destructive placeholder:text-destructive/50 focus-visible:ring-destructive focus-visible:border-destructive',
-        icon: 'text-destructive',
+          'border-danger bg-danger/10 text-danger placeholder:text-danger/50 focus-visible:ring-danger focus-visible:border-danger',
+        icon: 'text-danger',
       },
     },
     size: {

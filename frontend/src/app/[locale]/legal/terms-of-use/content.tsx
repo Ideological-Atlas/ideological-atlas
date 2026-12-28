@@ -65,7 +65,7 @@ export default function TermsOfUsePage() {
 
               <motion.section
                 id="responsible"
-                className="scroll-mt-28"
+                className="scroll-mt-6"
                 variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}
               >
                 <div className="bg-secondary/10 border-border relative overflow-hidden rounded-2xl border p-8">
@@ -81,7 +81,7 @@ export default function TermsOfUsePage() {
 
                   <div className="grid gap-6 md:grid-cols-2">
                     <div className="bg-card border-border rounded-xl border p-6 shadow-sm">
-                      <div className="bg-destructive/10 text-destructive mb-4 flex h-10 w-10 items-center justify-center rounded-lg">
+                      <div className="bg-danger/10 text-danger mb-4 flex h-10 w-10 items-center justify-center rounded-lg">
                         <span className="material-symbols-outlined">shield_lock</span>
                       </div>
                       <h3 className="text-foreground mb-2 text-lg font-bold">{t('responsible.prohibitions_title')}</h3>
@@ -89,7 +89,7 @@ export default function TermsOfUsePage() {
                       <ul className="text-muted-foreground space-y-2 text-sm">
                         {t.raw('responsible.prohibitions_list').map((item: string, i: number) => (
                           <li key={i} className="flex items-start gap-2">
-                            <span className="text-destructive mt-0.5">•</span> {item}
+                            <span className="text-danger mt-0.5">•</span> {item}
                           </li>
                         ))}
                       </ul>

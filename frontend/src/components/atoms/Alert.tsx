@@ -6,7 +6,7 @@ const alertVariants = tv({
   variants: {
     variant: {
       default: 'bg-secondary/50 border-border text-foreground',
-      destructive: 'bg-destructive/10 text-destructive border-destructive/20',
+      destructive: 'bg-danger/10 text-danger border-danger/20',
       success: 'bg-green-500/10 text-green-600 border-green-500/20 dark:text-green-400',
       warning: 'bg-amber-500/10 text-amber-600 border-amber-500/20 dark:text-amber-500',
       info: 'bg-blue-500/10 text-blue-500 border-blue-500/20',

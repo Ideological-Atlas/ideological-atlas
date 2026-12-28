@@ -56,7 +56,7 @@ export function PanelError({ children, onRetry }: { children: React.ReactNode; o
   return (
     <div
       role="alert"
-      className="border-destructive/40 bg-destructive/10 text-foreground flex flex-wrap items-center justify-between gap-3 rounded-md border px-3 py-2 text-sm break-words"
+      className="border-danger/40 bg-danger/10 text-foreground flex flex-wrap items-center justify-between gap-3 rounded-md border px-3 py-2 text-sm break-words"
     >
       <span className="min-w-0">{children}</span>
       {onRetry && (

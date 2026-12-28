@@ -74,11 +74,7 @@ export function UserMenu({ user, onLogout }: { user: Me | null; onLogout: () => 
             {tNavigation('admin')}
           </Link>
         )}
-        <button
-          type="button"
-          onClick={onLogout}
-          className={`${ITEM_CLASS} text-destructive hover:bg-destructive/10 dark:text-red-300`}
-        >
+        <button type="button" onClick={onLogout} className={`${ITEM_CLASS} text-danger hover:bg-danger/10`}>
           <span aria-hidden="true" className="material-symbols-outlined text-[18px]">
             logout
           </span>

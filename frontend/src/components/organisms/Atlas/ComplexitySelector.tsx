@@ -6,6 +6,7 @@ import { useTranslations } from 'next-intl';
 import { Skeleton } from '@/components/atoms/Skeleton';
 import type { IdeologyAbstractionComplexity } from '@/lib/client/models/IdeologyAbstractionComplexity';
 import { getAffinityLevel } from '@/lib/affinity-utils';
+import { useKeepInSight } from '@/hooks/useKeepInSight';
 
 interface ComplexitySelectorProps {
   complexities: IdeologyAbstractionComplexity[];
@@ -37,12 +38,13 @@ export function ComplexitySelector({
   isProgressLoading = false,
 }: ComplexitySelectorProps) {
   const t = useTranslations('Atlas');
+  const row = useKeepInSight<HTMLDivElement>(selectedId);
 
   if (isLoading) {
     return (
-      <div className="flex flex-col gap-4">
+      <div className="grid grid-cols-2 gap-2 lg:flex lg:flex-col lg:gap-4">
         {Array.from({ length: 4 }).map((_, i) => (
-          <Skeleton key={i} className="h-10 w-full rounded-lg" />
+          <Skeleton key={i} className="h-11 w-full rounded-lg lg:h-10" />
         ))}
       </div>
     );
@@ -60,7 +62,16 @@ export function ComplexitySelector({
   const viewerLabel = viewerUsername ? `@${viewerUsername}` : t('you_label');
 
   return (
-    <div className="flex flex-col gap-2">
+    <div
+      ref={row}
+      className={clsx(
+        'gap-2 lg:flex lg:flex-col',
+        // A phone shows the levels in two columns, or in a row to swipe when each one carries two bars.
+        isComparison
+          ? 'scroll-row -mx-1 flex snap-x overflow-x-auto px-1 py-1 lg:mx-0 lg:overflow-visible lg:p-0'
+          : 'grid grid-cols-2',
+      )}
+    >
       {complexities.map(c => {
         const theirProgress = progressMap[c.uuid] || 0;
         const myProgress = myProgressMap[c.uuid] || 0;
@@ -83,8 +94,9 @@ export function ComplexitySelector({
               key={c.uuid}
               id={`complexity-item-${c.uuid}`}
               onClick={() => onSelect(c.uuid)}
+              aria-pressed={isSelected}
               className={clsx(
-                'group relative flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-sm font-medium transition-all duration-200',
+                'group relative flex min-h-11 w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-sm leading-tight font-medium transition-all duration-200 lg:px-4 lg:py-3 lg:leading-normal',
                 isSelected
                   ? 'bg-primary text-primary-foreground shadow-lg'
                   : 'text-muted-foreground hover:bg-secondary hover:text-foreground',
@@ -141,8 +153,10 @@ export function ComplexitySelector({
             key={c.uuid}
             id={`complexity-item-${c.uuid}`}
             onClick={() => onSelect(c.uuid)}
+            aria-pressed={isSelected}
+            data-selected={isSelected}
             className={clsx(
-              'group relative flex w-full flex-col gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium transition-all duration-200',
+              'group relative flex w-[78%] max-w-72 shrink-0 snap-start flex-col gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium transition-all duration-200 lg:w-full lg:max-w-none',
               isSelected
                 ? 'bg-card border-primary border-2 shadow-lg'
                 : 'bg-card border-border hover:bg-secondary/50 border',

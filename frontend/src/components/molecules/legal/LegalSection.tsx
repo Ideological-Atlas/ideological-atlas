@@ -18,12 +18,7 @@ const itemVariants = {
 
 export function LegalSection({ id, icon, title, children, className }: LegalSectionProps) {
   return (
-    <motion.section
-      id={id}
-      variants={itemVariants}
-      className="scroll-mt-28"
-      viewport={{ once: true, margin: '-100px' }}
-    >
+    <motion.section id={id} variants={itemVariants} className="scroll-mt-6" viewport={{ once: true, margin: '-100px' }}>
       <div className={clsx('bg-card border-border rounded-2xl border p-6 shadow-sm md:p-8', className)}>
         <h2 className="text-foreground mb-6 flex items-center gap-2 text-2xl font-bold">
           <span className="material-symbols-outlined text-primary">{icon}</span>

@@ -61,7 +61,7 @@ export function EncyclopediaView({
         onFilter={onFilter}
         onClear={onClear}
       />
-      <div ref={resultsRef} tabIndex={-1} className="scroll-mt-24 space-y-6 outline-none">
+      <div ref={resultsRef} tabIndex={-1} className="scroll-mt-2 space-y-6 outline-none">
         {failed ? (
           <LoadError onRetry={onRetry} />
         ) : (

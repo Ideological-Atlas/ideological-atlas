@@ -23,12 +23,12 @@ export function PageHeader({ title, description, affinity, variant = 'default' }
   return (
     <section
       id="atlas-header-content"
-      className="border-border bg-card relative flex flex-col items-center justify-center gap-2 overflow-hidden rounded-2xl border p-6 text-center shadow-sm md:p-8"
+      className="border-border bg-card relative flex flex-col items-center justify-center gap-2 overflow-hidden rounded-2xl border px-5 py-4 text-center shadow-sm md:p-8"
     >
       <WavyBackground variant={variant} />
-      <div className="relative z-10 flex w-full flex-col items-center gap-4">
-        <div className="flex flex-col items-center gap-4">
-          <h1 className="text-foreground text-3xl font-black tracking-tight md:text-4xl">{title}</h1>
+      <div className="relative z-10 flex w-full flex-col items-center gap-1 md:gap-4">
+        <div className="flex flex-col items-center gap-3 md:gap-4">
+          <h1 className="text-foreground text-2xl font-black tracking-tight text-balance md:text-4xl">{title}</h1>
 
           {affinityStyle && affinity !== null && affinity !== undefined && (
             <div className="flex flex-col items-center gap-2">
@@ -68,7 +68,7 @@ export function PageHeader({ title, description, affinity, variant = 'default' }
         <button
           id="atlas-header-toggle"
           onClick={() => setIsExpanded(!isExpanded)}
-          className="text-muted-foreground hover:bg-background/50 hover:text-foreground flex h-8 w-8 items-center justify-center rounded-full backdrop-blur-sm transition-colors"
+          className="text-muted-foreground hover:bg-background/50 hover:text-foreground flex size-10 items-center justify-center rounded-full backdrop-blur-sm transition-colors md:size-8"
           aria-expanded={isExpanded}
           aria-label={t('toggle_description')}
         >

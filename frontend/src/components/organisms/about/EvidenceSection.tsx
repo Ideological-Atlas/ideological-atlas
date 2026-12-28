@@ -6,7 +6,7 @@ export function EvidenceSection() {
   const t = useTranslations('AboutPage.evidence');
 
   return (
-    <section id="method" className="mb-32 scroll-mt-24">
+    <section id="method" className="mb-32 scroll-mt-2">
       <SectionHeader title={t('title')} subtitle={t('subtitle')} className="mb-16" />
 
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

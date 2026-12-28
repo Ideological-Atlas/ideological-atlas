@@ -22,9 +22,10 @@ export function AtlasSidebar({ state, actions, loading, onDiscoveryClick, onRest
 
   return (
     <>
-      <div className="mb-6 flex flex-col gap-1 px-1">
-        <h2 className="text-foreground text-lg font-bold tracking-tight">{t('complexity_level')}</h2>
-        <p className="text-muted-foreground text-xs">{t('complexity_subtitle')}</p>
+      {/* On a phone the questions come right after: only what is needed to choose a level. */}
+      <div className="mb-3 flex flex-col gap-1 px-1 lg:mb-6">
+        <h2 className="text-foreground text-base font-bold tracking-tight lg:text-lg">{t('complexity_level')}</h2>
+        <p className="text-muted-foreground hidden text-xs lg:block">{t('complexity_subtitle')}</p>
       </div>
 
       <div id="atlas-complexity-list">
@@ -43,13 +44,13 @@ export function AtlasSidebar({ state, actions, loading, onDiscoveryClick, onRest
           <ProgressCard
             label={t('progress_label', { name: state.selectedComplexityObj?.name || '' })}
             percentage={state.selectedProgress}
-            className="mt-6"
+            className="mt-3 lg:mt-6"
             onShare={actions.share}
             isSharing={loading.isGeneratingShare}
             isLoading={loading.isStructureLoading}
           />
 
-          <div className="mt-4" id="atlas-discovery-btn">
+          <div className="mt-3 lg:mt-4" id="atlas-discovery-btn">
             <Button
               onClick={onDiscoveryClick}
               variant="primary"
@@ -63,7 +64,7 @@ export function AtlasSidebar({ state, actions, loading, onDiscoveryClick, onRest
         </div>
       )}
 
-      <div className="mt-4 flex justify-center">
+      <div className="mt-2 flex justify-center lg:mt-4">
         <Button
           variant="ghost"
           size="sm"

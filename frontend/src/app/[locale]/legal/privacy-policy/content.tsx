@@ -160,7 +160,7 @@ export default function PrivacyPolicyPage() {
                   hidden: { opacity: 0, scale: 0.95 },
                   visible: { opacity: 1, scale: 1, transition: { type: 'spring' } },
                 }}
-                className="scroll-mt-28"
+                className="scroll-mt-6"
               >
                 <div className="bg-primary text-primary-foreground relative overflow-hidden rounded-2xl p-8 shadow-lg">
                   <div className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-white/10 blur-3xl"></div>

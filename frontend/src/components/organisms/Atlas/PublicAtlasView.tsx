@@ -79,16 +79,16 @@ export function PublicAtlasView({ uuid }: PublicAtlasViewProps) {
   return (
     <>
       {!isSelfView && (
-        <div className="mx-auto w-full max-w-[1400px] px-5 pt-8 empty:hidden md:px-10">
+        <div className="mx-auto w-full max-w-[1400px] px-5 pt-6 empty:hidden md:px-10 md:pt-8">
           <CompareInvite uuid={uuid} username={targetUser?.username} />
         </div>
       )}
       <AtlasTemplate
         sidebar={
           <>
-            <div className="mb-6 flex flex-col gap-1 px-1">
-              <h2 className="text-foreground text-lg font-bold tracking-tight">{t('complexity_level')}</h2>
-              <p className="text-muted-foreground text-xs">{t('complexity_subtitle')}</p>
+            <div className="mb-3 flex flex-col gap-1 px-1 lg:mb-6">
+              <h2 className="text-foreground text-base font-bold tracking-tight lg:text-lg">{t('complexity_level')}</h2>
+              <p className="text-muted-foreground hidden text-xs lg:block">{t('complexity_subtitle')}</p>
             </div>
 
             <ComplexitySelector
