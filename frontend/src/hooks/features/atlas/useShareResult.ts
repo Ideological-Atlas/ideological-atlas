@@ -30,6 +30,11 @@ export function useShareResult() {
   const trigger = useRef<HTMLElement | null>(null);
 
   const share = useCallback(async () => {
+    const { axis, conditioners } = answersPayload(useAtlasStore.getState());
+    if (!useAuthStore.getState().isAuthenticated && !axis.length && !conditioners.length) {
+      toast.info(t('nothing_to_share'));
+      return;
+    }
     trigger.current = document.activeElement as HTMLElement | null;
     setIsGenerating(true);
     try {

@@ -15,6 +15,8 @@ import { useEffect, useState } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 
+const DESKTOP_HEADER = '(min-width: 80rem)';
+
 export function Header() {
   const t = useTranslations('Navigation');
   const tCommon = useTranslations('Common');
@@ -45,6 +47,15 @@ export function Header() {
       document.body.style.overflow = '';
     };
   }, [isMobileMenuOpen]);
+
+  useEffect(() => {
+    const desktop = window.matchMedia(DESKTOP_HEADER);
+    const closeOnDesktop = () => {
+      if (desktop.matches) setIsMobileMenuOpen(false);
+    };
+    desktop.addEventListener('change', closeOnDesktop);
+    return () => desktop.removeEventListener('change', closeOnDesktop);
+  }, []);
 
   const handleLogout = () => {
     logout();
@@ -144,9 +155,9 @@ export function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3, ease: 'easeInOut' }}
-            className="bg-background fixed inset-x-0 top-[73px] z-40 flex h-[calc(100dvh-73px)] flex-col xl:hidden"
+            className="bg-background fixed inset-x-0 top-[73px] z-40 flex h-[calc(100dvh-73px)] flex-col overflow-y-auto overscroll-contain xl:hidden"
           >
-            <nav aria-label={t('main')} className="flex-1 overflow-y-auto px-6 py-6">
+            <nav aria-label={t('main')} className="flex-[1_0_auto] px-6 py-6">
               <div className="flex flex-col gap-2">
                 {navLinks.map(({ key, href }, i) => {
                   const isActive =
